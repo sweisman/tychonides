@@ -6,65 +6,106 @@ assertion-v10-1f9e3aa41821d81a4505,tycho-oo-10,25,Moon,ecliptic_longitude,Leovit
 assertion-v10-bc80065cafce01b41a91,tycho-oo-10,25,Moon,ecliptic_longitude,Leovitius,1570-01-16,main,,printed sign,65.100000,3,0,,,"not compared, no printed hour",358.6,,,
 assertion-v10-49721d77472e5361694e,tycho-oo-10,25,Moon,ecliptic_longitude,Prutenic,1570-01-16,main,,printed sign,64.333333,3,0,,,"not compared, no printed hour",358.6,,,
 assertion-v10-da0e9e4403490d959ceb,tycho-oo-10,25,Moon,ecliptic_longitude,Prutenic,1570-01-16,main,,printed sign,64.333333,3,0,,,"not compared, no printed hour",358.6,,,
+assertion-v10-ac4ea7e4cf7d67173d21,tycho-oo-10,48,Moon,ecliptic_longitude,Prutenic,1577-04-02,main,,printed sign,202.289167,0,0,,,"not compared, no printed hour",444.8,,,
+assertion-v10-29eb172f6888efe7c7e9,tycho-oo-10,378,Moon,ecliptic_longitude,Maestlin,1585-01-02,main,,printed sign,69.166667,3,0,,,"not compared, no printed hour",431.8,,,
+assertion-v10-bf60d6fa96b7b4f4f862,tycho-oo-10,378,Moon,ecliptic_longitude,Maestlin,1585-01-02,main,,printed sign,69.216667,3,0,,,"not compared, no printed hour",431.8,,,
+assertion-v10-56691430fe30c071dc55,tycho-oo-10,378,Moon,ecliptic_longitude,Leovitius,1585-02-27,main,,printed sign,86.233333,2,0,,,"not compared, no printed hour",419.1,,,
+assertion-v10-85d0ebadb17c7808037d,tycho-oo-10,378,Moon,ecliptic_longitude,Maestlin,1585-02-27,main,,printed sign,86.450000,2,0,,,"not compared, no printed hour",419.1,,,
+assertion-v10-483a57f351a9a7ba2de1,tycho-oo-10,379,Moon,ecliptic_longitude,"Prutenic, corrected",1585-04-26,main,,printed sign,137.441667,1,0,,,"not compared, no printed hour",427.0,,,
+assertion-v10-b7f76fdfe8218ed31369,tycho-oo-10,379,Moon,ecliptic_longitude,"Prutenic, corrected",1585-09-06,main,,printed sign,75.879167,2,0,,,"not compared, no printed hour",405.6,,,
+assertion-v10-939267f9db43e92ba48a,tycho-oo-10,381,Moon,ecliptic_longitude,Leovitius,1585-09-10,main,,printed sign,134.550000,2,0,,,"not compared, no printed hour",448.0,,,
+assertion-v10-70d64b81d2794cb8271b,tycho-oo-10,381,Moon,ecliptic_longitude,Prutenic,1585-09-10,main,,printed sign,103.466667,2,0,,,"not compared, no printed hour",448.0,,,
+assertion-v10-4523c4939313e7f1adad,tycho-oo-10,381,Moon,ecliptic_longitude,Leovitius,1585-10-22,main,,printed sign,335.133333,2,0,,,"not compared, no printed hour",356.3,,,
+assertion-v10-3f149377fa93f622ff70,tycho-oo-10,381,Moon,ecliptic_longitude,Maestlin,1585-10-22,main,,printed sign,334.566667,2,0,,,"not compared, no printed hour",356.3,,,
+assertion-v11-34ad7efcd0bb9878ed27,tycho-oo-11,22,Moon,ecliptic_longitude,Alphonsine,1586-09-23,main,,printed sign,67.166667,4,0,,,"not compared, no printed hour",373.2,,,
+assertion-v11-a93c3915299bc945af0e,tycho-oo-11,22,Moon,ecliptic_longitude,Copernicus,1586-09-23,main,,printed sign,66.816667,4,0,,,"not compared, no printed hour",373.2,,,
 assertion-v11-6e55e992a2aa343f4684,tycho-oo-11,31,Moon,ecliptic_latitude,Alphonsine,1586-10-24,main,,printed direction,-4.891667,0,0,,,"not compared, no printed hour",10.5,,,
 assertion-v11-c89f654d35bfaf708367,tycho-oo-11,31,Moon,ecliptic_latitude,Alphonsine,1586-10-24,main,,printed direction,-4.887500,0,0,,,"not compared, no printed hour",10.5,,,
 assertion-v11-9dfeadc0667a55fd30a7,tycho-oo-11,31,Moon,ecliptic_latitude,Prutenic,1586-10-24,main,,printed direction,-4.916667,0,0,,,"not compared, no printed hour",10.5,,,
 assertion-v11-fb52547c3cdaf6d047ee,tycho-oo-11,31,Moon,ecliptic_latitude,Prutenic,1586-10-24,main,,printed direction,-4.087500,0,0,,,"not compared, no printed hour",10.5,,,
-assertion-v11-8978067f9462b2fe1afe,tycho-oo-11,31,Moon,ecliptic_longitude,Alphonsine,1586-10-24,main,,printed sign,116.250000,0,0,,,"not compared, no printed hour",402.5,,,
-assertion-v11-c84a1b0790025d0d7766,tycho-oo-11,31,Moon,ecliptic_longitude,Alphonsine,1586-10-24,main,,printed sign,116.408333,0,0,,,"not compared, no printed hour",402.5,,,
-assertion-v11-0bb4687b129f6caf7641,tycho-oo-11,31,Moon,ecliptic_longitude,Prutenic,1586-10-24,main,,printed sign,116.250000,0,0,,,"not compared, no printed hour",402.5,,,
-assertion-v11-381b13a47964ec205c2b,tycho-oo-11,31,Moon,ecliptic_longitude,Prutenic,1586-10-24,main,,printed sign,116.083333,0,0,,,"not compared, no printed hour",402.5,,,
+assertion-v11-8978067f9462b2fe1afe,tycho-oo-11,31,Moon,ecliptic_longitude,Alphonsine,1586-10-24,main,,printed sign,116.250000,2,0,,,"not compared, no printed hour",402.5,,,
+assertion-v11-c84a1b0790025d0d7766,tycho-oo-11,31,Moon,ecliptic_longitude,Alphonsine,1586-10-24,main,,printed sign,116.408333,2,0,,,"not compared, no printed hour",402.5,,,
+assertion-v11-0bb4687b129f6caf7641,tycho-oo-11,31,Moon,ecliptic_longitude,Prutenic,1586-10-24,main,,printed sign,116.250000,2,0,,,"not compared, no printed hour",402.5,,,
+assertion-v11-381b13a47964ec205c2b,tycho-oo-11,31,Moon,ecliptic_longitude,Prutenic,1586-10-24,main,,printed sign,116.083333,2,0,,,"not compared, no printed hour",402.5,,,
 assertion-v11-02a11f5cce1f6324f35c,tycho-oo-11,32,Moon,ecliptic_latitude,Alphonsine,1586-10-25,main,,printed direction,-4.533333,0,0,,,"not compared, no printed hour",18.9,,,
 assertion-v11-70cd305d230356e58884,tycho-oo-11,32,Moon,ecliptic_latitude,Alphonsine,1586-10-25,main,,printed direction,-4.516667,0,0,,,"not compared, no printed hour",18.9,,,
 assertion-v11-d385d8c5bae3c35fe0d1,tycho-oo-11,32,Moon,ecliptic_latitude,Alphonsine,1586-10-25,main,,printed direction,-4.516667,0,0,,,"not compared, no printed hour",18.9,,,
 assertion-v11-38387f23f1fd23e3e7a7,tycho-oo-11,32,Moon,ecliptic_latitude,Prutenic,1586-10-25,main,,printed direction,-4.533333,0,0,,,"not compared, no printed hour",18.9,,,
 assertion-v11-609a1a54fd947475586f,tycho-oo-11,32,Moon,ecliptic_latitude,Prutenic,1586-10-25,main,,printed direction,-4.558333,0,0,,,"not compared, no printed hour",18.9,,,
 assertion-v11-a1f6df2e02ab072139d7,tycho-oo-11,32,Moon,ecliptic_latitude,Prutenic,1586-10-25,main,,printed direction,-4.537500,0,0,,,"not compared, no printed hour",18.9,,,
-assertion-v11-4e2389a0a70b291bd90d,tycho-oo-11,32,Moon,ecliptic_longitude,Alphonsine,1586-10-25,main,,printed sign,129.941667,0,0,,,"not compared, no printed hour",412.4,,,
-assertion-v11-5b181d974830a0e0f1ea,tycho-oo-11,32,Moon,ecliptic_longitude,Alphonsine,1586-10-25,main,,printed sign,130.555556,0,0,,,"not compared, no printed hour",412.4,,,
-assertion-v11-6f1cdb5b2d064da4e3c0,tycho-oo-11,32,Moon,ecliptic_longitude,Alphonsine,1586-10-25,main,,printed sign,130.366667,0,0,,,"not compared, no printed hour",412.4,,,
-assertion-v11-46e40debc628acc4fc09,tycho-oo-11,32,Moon,ecliptic_longitude,Prutenic,1586-10-25,main,,printed sign,130.408333,0,0,,,"not compared, no printed hour",412.4,,,
-assertion-v11-daf947843d4969152a79,tycho-oo-11,32,Moon,ecliptic_longitude,Prutenic,1586-10-25,main,,printed sign,129.950000,0,0,,,"not compared, no printed hour",412.4,,,
-assertion-v11-e74978b89826beff0ff2,tycho-oo-11,32,Moon,ecliptic_longitude,Prutenic,1586-10-25,main,,printed sign,130.600000,0,0,,,"not compared, no printed hour",412.4,,,
+assertion-v11-4e2389a0a70b291bd90d,tycho-oo-11,32,Moon,ecliptic_longitude,Alphonsine,1586-10-25,main,,printed sign,129.941667,3,0,,,"not compared, no printed hour",412.4,,,
+assertion-v11-5b181d974830a0e0f1ea,tycho-oo-11,32,Moon,ecliptic_longitude,Alphonsine,1586-10-25,main,,printed sign,130.555556,3,0,,,"not compared, no printed hour",412.4,,,
+assertion-v11-6f1cdb5b2d064da4e3c0,tycho-oo-11,32,Moon,ecliptic_longitude,Alphonsine,1586-10-25,main,,printed sign,130.366667,3,0,,,"not compared, no printed hour",412.4,,,
+assertion-v11-46e40debc628acc4fc09,tycho-oo-11,32,Moon,ecliptic_longitude,Prutenic,1586-10-25,main,,printed sign,130.408333,3,0,,,"not compared, no printed hour",412.4,,,
+assertion-v11-daf947843d4969152a79,tycho-oo-11,32,Moon,ecliptic_longitude,Prutenic,1586-10-25,main,,printed sign,129.950000,3,0,,,"not compared, no printed hour",412.4,,,
+assertion-v11-e74978b89826beff0ff2,tycho-oo-11,32,Moon,ecliptic_longitude,Prutenic,1586-10-25,main,,printed sign,130.600000,3,0,,,"not compared, no printed hour",412.4,,,
 assertion-v11-06f213bf894e555432da,tycho-oo-11,32,Moon,ecliptic_latitude,Alphonsine,1586-10-26,main,,printed direction,-3.733333,0,0,,,"not compared, no printed hour",26.9,,,
 assertion-v11-8ea1bb5f8f032f14a845,tycho-oo-11,32,Moon,ecliptic_latitude,Alphonsine,1586-10-26,main,,printed direction,-3.850000,0,0,,,"not compared, no printed hour",26.9,,,
 assertion-v11-7c5cfcafd9d703b3ec8d,tycho-oo-11,32,Moon,ecliptic_latitude,Prutenic,1586-10-26,main,,printed direction,-3.850000,0,0,,,"not compared, no printed hour",26.9,,,
 assertion-v11-ccfd0b84d8707f560965,tycho-oo-11,32,Moon,ecliptic_latitude,Prutenic,1586-10-26,main,,printed direction,-3.750000,0,0,,,"not compared, no printed hour",26.9,,,
-assertion-v11-042f48d78a788e407e03,tycho-oo-11,32,Moon,ecliptic_longitude,Alphonsine,1586-10-26,main,,printed sign,146.883333,1,0,,,"not compared, no printed hour",422.7,,,
-assertion-v11-6cb031d5d47ac8d4f37a,tycho-oo-11,32,Moon,ecliptic_longitude,Alphonsine,1586-10-26,main,,printed sign,145.166667,1,0,,,"not compared, no printed hour",422.7,,,
-assertion-v11-48310a0a1f10bc91f4de,tycho-oo-11,32,Moon,ecliptic_longitude,Prutenic,1586-10-26,main,,printed sign,147.166667,1,0,,,"not compared, no printed hour",422.7,,,
-assertion-v11-a1a5d2564288a939decb,tycho-oo-11,32,Moon,ecliptic_longitude,Prutenic,1586-10-26,main,,printed sign,145.416667,1,0,,,"not compared, no printed hour",422.7,,,
+assertion-v11-042f48d78a788e407e03,tycho-oo-11,32,Moon,ecliptic_longitude,Alphonsine,1586-10-26,main,,printed sign,146.883333,3,0,,,"not compared, no printed hour",422.7,,,
+assertion-v11-6cb031d5d47ac8d4f37a,tycho-oo-11,32,Moon,ecliptic_longitude,Alphonsine,1586-10-26,main,,printed sign,145.166667,3,0,,,"not compared, no printed hour",422.7,,,
+assertion-v11-48310a0a1f10bc91f4de,tycho-oo-11,32,Moon,ecliptic_longitude,Prutenic,1586-10-26,main,,printed sign,147.166667,3,0,,,"not compared, no printed hour",422.7,,,
+assertion-v11-a1a5d2564288a939decb,tycho-oo-11,32,Moon,ecliptic_longitude,Prutenic,1586-10-26,main,,printed sign,145.416667,3,0,,,"not compared, no printed hour",422.7,,,
 assertion-v11-9b1832d886f45f450a18,tycho-oo-11,142,Moon,ecliptic_latitude,Alphonsine,1587-01-06,main,,printed direction,-0.950000,1,0,,,"not compared, no printed hour",30.5,,,
 assertion-v11-4e632b7983bcc134acdd,tycho-oo-11,142,Moon,ecliptic_latitude,Copernicus,1587-01-06,main,,printed direction,-0.975000,1,0,,,"not compared, no printed hour",30.5,,,
-assertion-v11-e45de3749b42dcf6643c,tycho-oo-11,142,Moon,ecliptic_longitude,Alphonsine,1587-01-06,main,,printed sign,23.033333,1,0,,,"not compared, no printed hour",353.7,,,
-assertion-v11-89816eefec9f24ac63e9,tycho-oo-11,142,Moon,ecliptic_longitude,Copernicus,1587-01-06,main,,printed sign,23.200000,1,0,,,"not compared, no printed hour",353.7,,,
+assertion-v11-e45de3749b42dcf6643c,tycho-oo-11,142,Moon,ecliptic_longitude,Alphonsine,1587-01-06,main,,printed sign,23.033333,2,0,,,"not compared, no printed hour",353.7,,,
+assertion-v11-89816eefec9f24ac63e9,tycho-oo-11,142,Moon,ecliptic_longitude,Copernicus,1587-01-06,main,,printed sign,23.200000,2,0,,,"not compared, no printed hour",353.7,,,
+assertion-v11-38ea4cf68ba2775ac959,tycho-oo-11,142,Moon,ecliptic_longitude,Tycho Brahe,1587-01-06,main,,printed sign,23.355556,2,0,,,"not compared, no printed hour",353.7,,,
 assertion-v11-258586d661eaf03a189b,tycho-oo-11,156,Moon,ecliptic_latitude,Alphonsine,1587-08-04,main,,printed direction,4.933333,1,0,,,"not compared, no printed hour",4.1,,,
 assertion-v11-5a5d2ffb9658747f0b41,tycho-oo-11,156,Moon,ecliptic_latitude,Prutenic,1587-08-04,main,,printed direction,4.950000,1,0,,,"not compared, no printed hour",4.1,,,
-assertion-v11-9540ec253be6aa3e3738,tycho-oo-11,156,Moon,ecliptic_longitude,Alphonsine,1587-08-04,main,,printed sign,277.933333,1,0,,,"not compared, no printed hour",418.3,,,
-assertion-v11-80fb89c910628214fbc5,tycho-oo-11,156,Moon,ecliptic_longitude,Prutenic,1587-08-04,main,,printed sign,278.350000,1,0,,,"not compared, no printed hour",418.3,,,
+assertion-v11-9540ec253be6aa3e3738,tycho-oo-11,156,Moon,ecliptic_longitude,Alphonsine,1587-08-04,main,,printed sign,277.933333,3,0,,,"not compared, no printed hour",418.3,,,
+assertion-v11-80fb89c910628214fbc5,tycho-oo-11,156,Moon,ecliptic_longitude,Prutenic,1587-08-04,main,,printed sign,278.350000,3,0,,,"not compared, no printed hour",418.3,,,
 assertion-v11-80be821e90a9c1c92f95,tycho-oo-11,157,Moon,ecliptic_latitude,Alphonsine,1587-08-05,main,,printed direction,4.633333,1,0,,,"not compared, no printed hour",12.8,,,
 assertion-v11-91a68de3eb5f7f33e64a,tycho-oo-11,157,Moon,ecliptic_latitude,Prutenic,1587-08-05,main,,printed direction,4.655556,1,0,,,"not compared, no printed hour",12.8,,,
-assertion-v11-970e0dba83abf0d8a709,tycho-oo-11,157,Moon,ecliptic_longitude,Alphonsine,1587-08-05,main,,printed sign,291.866667,2,0,,,"not compared, no printed hour",413.2,,,
-assertion-v11-aeac0909b559688236a6,tycho-oo-11,157,Moon,ecliptic_longitude,Prutenic,1587-08-05,main,,printed sign,292.133333,2,0,,,"not compared, no printed hour",413.2,,,
+assertion-v11-970e0dba83abf0d8a709,tycho-oo-11,157,Moon,ecliptic_longitude,Alphonsine,1587-08-05,main,,printed sign,291.866667,3,0,,,"not compared, no printed hour",413.2,,,
+assertion-v11-aeac0909b559688236a6,tycho-oo-11,157,Moon,ecliptic_longitude,Prutenic,1587-08-05,main,,printed sign,292.133333,3,0,,,"not compared, no printed hour",413.2,,,
 assertion-v11-2e226952a97370a92181,tycho-oo-11,161,Moon,ecliptic_latitude,Alphonsine,1587-08-17,main,,printed direction,-4.787500,0,0,,,"not compared, no printed hour",5.6,,,
 assertion-v11-dcdd7eeddf7694c02de6,tycho-oo-11,161,Moon,ecliptic_latitude,Prutenic,1587-08-17,main,,printed direction,-4.800000,0,0,,,"not compared, no printed hour",5.6,,,
-assertion-v11-31e67d954139b1dc7e89,tycho-oo-11,161,Moon,ecliptic_longitude,Alphonsine,1587-08-17,main,,printed sign,74.033333,0,0,,,"not compared, no printed hour",365.3,,,
-assertion-v11-a9bfa48aa3af73ee3df8,tycho-oo-11,161,Moon,ecliptic_longitude,Prutenic,1587-08-17,main,,printed sign,73.733333,0,0,,,"not compared, no printed hour",365.3,,,
+assertion-v11-31e67d954139b1dc7e89,tycho-oo-11,161,Moon,ecliptic_longitude,Alphonsine,1587-08-17,main,,printed sign,74.033333,1,0,,,"not compared, no printed hour",365.3,,,
+assertion-v11-a9bfa48aa3af73ee3df8,tycho-oo-11,161,Moon,ecliptic_longitude,Prutenic,1587-08-17,main,,printed sign,73.733333,1,0,,,"not compared, no printed hour",365.3,,,
 assertion-v11-21e6b5c47a850a9e4d4c,tycho-oo-11,162,Moon,ecliptic_latitude,Alphonsine,1587-08-18,main,,printed direction,-5.000000,0,0,,,"not compared, no printed hour",1.5,,,
 assertion-v11-d94ee81cc7ddfdebedaf,tycho-oo-11,162,Moon,ecliptic_latitude,Prutenic,1587-08-18,main,,printed direction,-4.991667,0,0,,,"not compared, no printed hour",1.5,,,
-assertion-v11-1b4e385871d6792febb7,tycho-oo-11,162,Moon,ecliptic_longitude,Alphonsine,1587-08-18,main,,printed sign,87.100000,0,0,,,"not compared, no printed hour",373.2,,,
-assertion-v11-77d8e1a19c5cb663acba,tycho-oo-11,162,Moon,ecliptic_longitude,Prutenic,1587-08-18,main,,printed sign,86.700000,0,0,,,"not compared, no printed hour",373.2,,,
+assertion-v11-1b4e385871d6792febb7,tycho-oo-11,162,Moon,ecliptic_longitude,Alphonsine,1587-08-18,main,,printed sign,87.100000,1,0,,,"not compared, no printed hour",373.2,,,
+assertion-v11-77d8e1a19c5cb663acba,tycho-oo-11,162,Moon,ecliptic_longitude,Prutenic,1587-08-18,main,,printed sign,86.700000,1,0,,,"not compared, no printed hour",373.2,,,
 assertion-v11-69e7a734d0dc1b569f15,tycho-oo-11,265,Moon,ecliptic_longitude,"Prutenic, corrected",1588-02-25,main,,within the sign,1.873889,1,0,,,"not compared, no printed hour",360.7,,,
 assertion-v11-a086de498d1e82d2528f,tycho-oo-11,266,Moon,ecliptic_longitude,"Prutenic, corrected",1588-02-27,main,,within the sign,27.793056,1,0,,,"not compared, no printed hour",373.8,,,
 assertion-v12-a01493e17b48f766f360,tycho-oo-12,20,Moon,ecliptic_latitude,Leovitius,1590-12-28,main,,printed direction,-2.475000,0,0,,,"not compared, no printed hour",31.2,,,
-assertion-v12-e1389c4cc39c070bd1c6,tycho-oo-12,20,Moon,ecliptic_longitude,Leovitius,1590-12-28,main,,printed sign,84.755556,0,0,,,"not compared, no printed hour",403.0,,,
-assertion-v12-09e8e8a5a6e5cbb1ea59,tycho-oo-12,20,Moon,ecliptic_longitude,Maestlin,1590-12-28,main,,printed sign,84.922222,0,0,,,"not compared, no printed hour",403.0,,,
-assertion-v12-fbda8f70c455e6393c90,tycho-oo-12,119,Moon,ecliptic_longitude,Prutenic,1591-01-05,main,,within the sign,25.996667,0,0,,,"not compared, no printed hour",355.9,,,
+assertion-v12-e1389c4cc39c070bd1c6,tycho-oo-12,20,Moon,ecliptic_longitude,Leovitius,1590-12-28,main,,printed sign,84.755556,5,0,,,"not compared, no printed hour",403.0,,,
+assertion-v12-09e8e8a5a6e5cbb1ea59,tycho-oo-12,20,Moon,ecliptic_longitude,Maestlin,1590-12-28,main,,printed sign,84.922222,5,0,,,"not compared, no printed hour",403.0,,,
+assertion-v12-4466563b9c94cd948aa4,tycho-oo-12,24,Moon,ecliptic_longitude,Alphonsine,1590-12-30,main,,printed sign,109.483333,0,0,,,"not compared, no printed hour",388.5,,,
+assertion-v12-fe8db6b98a43d6cc4107,tycho-oo-12,24,Moon,ecliptic_longitude,Copernicus,1590-12-30,main,,printed sign,108.622778,0,0,,,"not compared, no printed hour",388.5,,,
+assertion-v12-31138a26b4c109f1c7e5,tycho-oo-12,24,Moon,ecliptic_longitude,Peurbach,1590-12-30,main,,printed sign,109.450000,0,0,,,"not compared, no printed hour",388.5,,,
+assertion-v12-fbda8f70c455e6393c90,tycho-oo-12,119,Moon,ecliptic_longitude,Prutenic,1591-01-05,main,,within the sign,25.996667,3,0,,,"not compared, no printed hour",355.9,,,
+assertion-v12-6490843cbf45af98967d,tycho-oo-12,126,Moon,ecliptic_longitude,Alphonsine,1591-08-23,main,,printed sign,330.500000,2,0,,,"not compared, no printed hour",433.8,,,
+assertion-v12-e8c723819f9a7bb80944,tycho-oo-12,126,Moon,ecliptic_longitude,Copernicus,1591-08-23,main,,printed sign,330.733333,2,0,,,"not compared, no printed hour",433.8,,,
 assertion-v12-7439b5d9874955deb17f,tycho-oo-12,126,Moon,ecliptic_latitude,Alphonsine,1591-12-16,main,,printed direction,-3.666667,2,0,,,"not compared, no printed hour",26.6,,,
-assertion-v12-15857b7cbc2f1ea494e4,tycho-oo-12,126,Moon,ecliptic_longitude,Alphonsine,1591-12-16,main,,printed sign,48.533333,1,0,,,"not compared, no printed hour",439.5,,,
-assertion-v12-89e63b44126212e20548,tycho-oo-12,206,Moon,ecliptic_longitude,Prutenic,1592-08-21,main,,within the sign,24.747222,0,0,,,"not compared, no printed hour",422.7,,,
-assertion-v12-aa50507f429d96651176,tycho-oo-12,271,Moon,ecliptic_latitude,Alphonsine,1593-03-15,main,,printed direction,0.166667,0,0,,,"not compared, no printed hour",27.0,,,
-assertion-v12-0c87873492f55b11eda4,tycho-oo-12,271,Moon,ecliptic_longitude,Alphonsine,1593-03-15,main,,printed sign,288.650000,0,0,,,"not compared, no printed hour",355.4,,,
+assertion-v12-15857b7cbc2f1ea494e4,tycho-oo-12,126,Moon,ecliptic_longitude,Alphonsine,1591-12-16,main,,printed sign,48.533333,2,0,,,"not compared, no printed hour",439.5,,,
+assertion-v12-195078f84fd84483db07,tycho-oo-12,126,Moon,ecliptic_longitude,Prutenic,1591-12-16,main,,printed sign,48.566667,2,0,,,"not compared, no printed hour",439.5,,,
+assertion-v12-713f28f5bec1a00cc515,tycho-oo-12,192,Moon,ecliptic_longitude,"Prutenic, corrected",1592-02-12,main,,printed sign,98.741667,2,0,,,"not compared, no printed hour",412.6,,,
+assertion-v12-3590c856b673158524d8,tycho-oo-12,195,Moon,ecliptic_longitude,Prutenic,1592-05-07,main,,printed sign,142.176667,0,0,,,"not compared, no printed hour",397.5,,,
+assertion-v12-89e63b44126212e20548,tycho-oo-12,206,Moon,ecliptic_longitude,Prutenic,1592-08-21,main,,within the sign,24.747222,1,0,,,"not compared, no printed hour",422.7,,,
+assertion-v12-e052cecd66854749f50e,tycho-oo-12,209,Moon,ecliptic_longitude,Prutenic,1592-09-04,main,,printed sign,272.217222,3,0,,,"not compared, no printed hour",357.4,,,
+assertion-v12-d94657e7440c515aed9f,tycho-oo-12,330,Moon,ecliptic_longitude,Leovitius,1594-12-10,main,,printed sign,7.500000,2,0,,,"not compared, no printed hour",358.6,,,
+assertion-v12-9c77b5c1fac4ad37a72a,tycho-oo-12,330,Moon,ecliptic_longitude,Magini,1594-12-10,main,,printed sign,7.066667,2,0,,,"not compared, no printed hour",358.6,,,
+assertion-v12-0fe7f2e653167f6df88c,tycho-oo-12,330,Moon,ecliptic_longitude,Leovitius,1594-12-11,main,,printed sign,20.583333,2,0,,,"not compared, no printed hour",364.3,,,
+assertion-v12-c3481f5a6ce394177738,tycho-oo-12,330,Moon,ecliptic_longitude,Magini,1594-12-11,main,,printed sign,19.933333,2,0,,,"not compared, no printed hour",364.3,,,
+assertion-v12-06785e0a80e7bdce7db9,tycho-oo-12,330,Moon,ecliptic_longitude,Leovitius,1594-12-14,main,,printed sign,60.033333,1,0,,,"not compared, no printed hour",394.2,,,
+assertion-v12-16edbc1fb35587c72a93,tycho-oo-12,330,Moon,ecliptic_longitude,Magini,1594-12-14,main,,printed sign,59.816667,1,0,,,"not compared, no printed hour",394.2,,,
+assertion-v12-9805ad6cb3040c314e90,tycho-oo-12,330,Moon,ecliptic_longitude,Leovitius,1594-12-15,main,,printed sign,73.883333,3,0,,,"not compared, no printed hour",406.3,,,
+assertion-v12-261f416b803c4956f610,tycho-oo-12,330,Moon,ecliptic_longitude,Magini,1594-12-15,main,,printed sign,73.700000,3,0,,,"not compared, no printed hour",406.3,,,
+assertion-v12-07db89b8070b983bb2c7,tycho-oo-12,330,Moon,ecliptic_longitude,Leovitius,1594-12-20,main,,printed sign,132.750000,2,0,,,"not compared, no printed hour",437.4,,,
+assertion-v12-93c7e8de30cb2715262c,tycho-oo-12,330,Moon,ecliptic_longitude,Magini,1594-12-20,main,,printed sign,132.816667,2,0,,,"not compared, no printed hour",437.4,,,
+assertion-v12-f0f22841740ea56d14a2,tycho-oo-12,330,Moon,ecliptic_longitude,Leovitius,1594-12-21,main,,printed sign,149.000000,3,0,,,"not compared, no printed hour",434.2,,,
+assertion-v12-f282a7cb140ff1b786b4,tycho-oo-12,330,Moon,ecliptic_longitude,Magini,1594-12-21,main,,printed sign,148.683333,3,0,,,"not compared, no printed hour",434.2,,,
+assertion-v12-f531a7bdece248ec77b4,tycho-oo-12,330,Moon,ecliptic_longitude,Leovitius,1594-12-22,main,,printed sign,164.233333,2,0,,,"not compared, no printed hour",428.9,,,
+assertion-v12-8d639b6ef672533c55d5,tycho-oo-12,330,Moon,ecliptic_longitude,Magini,1594-12-22,main,,printed sign,163.583333,2,0,,,"not compared, no printed hour",428.9,,,
+assertion-v12-356151d4a321700cec53,tycho-oo-12,330,Moon,ecliptic_longitude,Leovitius,1594-12-23,main,,printed sign,179.450000,3,0,,,"not compared, no printed hour",422.4,,,
+assertion-v12-05a9ec076e81c19f6bf6,tycho-oo-12,330,Moon,ecliptic_longitude,Magini,1594-12-23,main,,printed sign,178.850000,3,0,,,"not compared, no printed hour",422.4,,,
+assertion-v12-7983fd883eb642e3601b,tycho-oo-12,330,Moon,ecliptic_longitude,Leovitius,1594-12-26,main,,printed sign,222.233333,2,0,,,"not compared, no printed hour",403.0,,,
+assertion-v12-e190b8e600742ab585ff,tycho-oo-12,330,Moon,ecliptic_longitude,Magini,1594-12-26,main,,printed sign,222.633333,2,0,,,"not compared, no printed hour",403.0,,,
+assertion-v12-360332c7e5352b80e58b,tycho-oo-12,330,Moon,ecliptic_longitude,Leovitius,1594-12-27,main,,printed sign,235.766667,3,0,,,"not compared, no printed hour",397.4,,,
+assertion-v12-657d08de4419910555d8,tycho-oo-12,330,Moon,ecliptic_longitude,Magini,1594-12-27,main,,printed sign,236.383333,3,0,,,"not compared, no printed hour",397.4,,,
 assertion-v11-7da6ba3be5d473b25d35,tycho-oo-11,77,Mercury,ecliptic_longitude,Prutenic,1586-01-23,main,,printed sign,330.666667,2,0,329.825000,331.207448,nominal noon,37.8,50.50,-32.45,-82.95
 assertion-v11-d17d49bfadbae0c190b3,tycho-oo-11,77,Mercury,ecliptic_longitude,Prutenic,1586-01-23,main,,printed sign,329.550000,2,0,329.825000,331.207448,nominal noon,37.8,-16.50,-99.45,-82.95
 assertion-v11-ff6b46f49668c4da047b,tycho-oo-11,79,Mercury,ecliptic_latitude,Alphonsine,1586-10-25,main,,printed direction,1.733333,0,0,,2.253008,"nominal noon, no log value",1.1,,-31.18,
@@ -101,23 +142,33 @@ assertion-v12-3ff62641a2e4814d8e54,tycho-oo-12,226,Mercury,ecliptic_longitude,Al
 assertion-v12-36ba311dcdbfd175bcd6,tycho-oo-12,226,Mercury,ecliptic_longitude,Copernicus,1592-02-06,main,,within the sign,15.112500,3,3,345.339352,345.256480,printed hours,24.0,-13.61,-8.64,4.97
 assertion-v12-7c427d11871331c0363f,tycho-oo-12,479,Mercury,ecliptic_latitude,Alphonsine,1595-04-11,main,,printed direction,2.000000,0,0,,2.831730,"nominal noon, no log value",0.9,,-49.90,
 assertion-v12-7e38c5669cbc830a05a3,tycho-oo-12,479,Mercury,ecliptic_latitude,Copernicus,1595-04-11,main,,printed direction,2.750000,0,0,,2.831730,"nominal noon, no log value",0.9,,-4.90,
+assertion-v13-780c054f65693d33214d,tycho-oo-13,273,Mercury,ecliptic_longitude,Alphonsine,1601-04-29,calendar unrecorded,,printed sign,60.850000,1,0,59.833333,62.962497,nominal noon,2.7,61.00,-126.75,-187.75
+assertion-v13-3d10b5196aeb6a0ad098,tycho-oo-13,273,Mercury,ecliptic_longitude,Copernicus,1601-04-29,calendar unrecorded,,printed sign,59.233333,1,0,59.833333,62.962497,nominal noon,2.7,-36.00,-223.75,-187.75
 assertion-v10-3735277775594624121f,tycho-oo-10,5,Venus,ecliptic_longitude,Carelli,1564-05-01,main,,printed sign,84.050000,1,0,85.000000,83.244768,nominal noon,35.7,-57.00,48.31,105.31
 assertion-v10-6c0b0f31b092bc698923,tycho-oo-10,5,Venus,ecliptic_longitude,Stadius,1564-05-01,main,,printed sign,82.900000,1,0,85.000000,83.244768,nominal noon,35.7,-126.00,-20.69,105.31
 assertion-v10-efa55a333e8ac8ef6461,tycho-oo-10,5,Venus,ecliptic_longitude,Carelli,1564-05-02,main,,printed sign,85.216667,0,0,,84.435649,"nominal noon, no log value",35.7,,46.86,
 assertion-v10-f217ef16eaf46f34204e,tycho-oo-10,5,Venus,ecliptic_longitude,Stadius,1564-05-02,main,,printed sign,84.100000,0,0,,84.435649,"nominal noon, no log value",35.7,,-20.14,
 assertion-v12-17ebd72ef16d0cedc781,tycho-oo-12,71,Venus,ecliptic_latitude,Alphonsine,1590-09-01,main,,printed direction,-0.850000,0,0,,-0.378660,"nominal noon, no log value",2.0,,-28.28,
 assertion-v12-4ff112c28134f74ab973,tycho-oo-12,71,Venus,ecliptic_latitude,Copernicus,1590-09-01,main,,printed direction,-0.366667,0,0,,-0.378660,"nominal noon, no log value",2.0,,0.72,
-assertion-v12-0d97890b3123b9d5449a,tycho-oo-12,71,Venus,ecliptic_longitude,Alphonsine,1590-09-01,main,,printed sign,127.833333,0,0,,127.887125,"nominal noon, no log value",34.7,,-3.23,
-assertion-v12-41177551d2f2475b3c5a,tycho-oo-12,71,Venus,ecliptic_longitude,Copernicus,1590-09-01,main,,printed sign,127.000000,0,0,,127.887125,"nominal noon, no log value",34.7,,-53.23,
+assertion-v12-0d97890b3123b9d5449a,tycho-oo-12,71,Venus,ecliptic_longitude,Alphonsine,1590-09-01,main,,printed sign,127.833333,1,0,127.808333,127.887125,nominal noon,34.7,1.50,-3.23,-4.73
+assertion-v12-41177551d2f2475b3c5a,tycho-oo-12,71,Venus,ecliptic_longitude,Copernicus,1590-09-01,main,,printed sign,127.000000,1,0,127.808333,127.887125,nominal noon,34.7,-48.50,-53.23,-4.73
 assertion-v12-298a9f0f5f8510f316ea,tycho-oo-12,153,Venus,ecliptic_latitude,Alphonsine,1591-09-27,main,,printed direction,-2.283333,4,1,-3.408403,-3.524207,calculation hour,1.8,67.50,74.45,6.95
 assertion-v12-8b4fb2d91950d861642f,tycho-oo-12,156,Venus,ecliptic_latitude,Alphonsine,1591-09-27,main,,printed direction,-2.283333,4,1,-3.408403,-3.512437,nominal noon,1.8,67.50,73.75,6.24
 assertion-v12-da461729cfff6b148214,tycho-oo-12,156,Venus,ecliptic_latitude,Copernicus,1591-09-27,main,,printed direction,-2.716667,4,1,-3.408403,-3.512437,nominal noon,1.8,41.50,47.75,6.24
 assertion-v12-e0a9c6587c151cc9553f,tycho-oo-12,153,Venus,ecliptic_latitude,Copernicus,1591-09-27,main,,printed direction,-0.716667,4,1,-3.408403,-3.524207,calculation hour,1.8,161.50,168.45,6.95
-assertion-v12-226fa142082840bd215c,tycho-oo-12,153,Venus,ecliptic_longitude,Alphonsine,1591-09-27,main,,printed sign,240.000000,1,1,240.528611,240.587901,printed hours,30.0,-31.72,-35.27,-3.56
-assertion-v12-090b65693f35efb478c3,tycho-oo-12,153,Venus,ecliptic_longitude,Copernicus,1591-09-27,main,,printed sign,240.008333,1,1,240.528611,240.587901,printed hours,30.0,-31.22,-34.77,-3.56
+assertion-v12-226fa142082840bd215c,tycho-oo-12,153,Venus,ecliptic_longitude,Alphonsine,1591-09-27,main,,printed sign,240.000000,2,1,242.028611,240.587901,calculation hour,30.0,-121.72,-35.27,86.44
+assertion-v12-660a690dae2f42164b4f,tycho-oo-12,156,Venus,ecliptic_longitude,Alphonsine,1591-09-27,main,,printed sign,240.000000,2,1,242.028611,240.458805,nominal noon,30.0,-121.72,-27.53,94.19
+assertion-v12-090b65693f35efb478c3,tycho-oo-12,153,Venus,ecliptic_longitude,Copernicus,1591-09-27,main,,printed sign,240.008333,2,1,242.028611,240.587901,calculation hour,30.0,-121.22,-34.77,86.44
+assertion-v12-bde8e587f09aad1e1f4f,tycho-oo-12,156,Venus,ecliptic_longitude,Copernicus,1591-09-27,main,,printed sign,240.008333,2,1,242.028611,240.458805,nominal noon,30.0,-121.22,-27.03,94.19
+assertion-v12-1d50ca607fe8d8459dc1,tycho-oo-12,156,Venus,ecliptic_longitude,Alphonsine,1591-11-10,main,,printed sign,272.316667,2,1,273.755556,273.681402,nominal noon,9.4,-86.33,-81.88,4.45
+assertion-v12-9abfd0fdca9d98d8acfb,tycho-oo-12,156,Venus,ecliptic_longitude,Copernicus,1591-11-10,main,,printed sign,274.283333,2,1,273.755556,273.681402,nominal noon,9.4,31.67,36.12,4.45
 assertion-v12-d11bdb0a893ae0128d96,tycho-oo-12,474,Venus,ecliptic_latitude,Alphonsine,1595-09-22,main,,printed direction,0.916667,0,0,,1.444535,"nominal noon, no log value",0.3,,-31.67,
 assertion-v12-e079a998e4efbd8dfc92,tycho-oo-12,474,Venus,ecliptic_latitude,Copernicus,1595-09-22,main,,printed direction,1.116667,0,0,,1.444535,"nominal noon, no log value",0.3,,-19.67,
-assertion-v12-55e984e42fdf25b9703a,tycho-oo-12,474,Venus,ecliptic_longitude,Alphonsine,1595-09-22,main,,printed sign,169.650000,0,0,,169.984507,"nominal noon, no log value",37.3,,-20.07,
+assertion-v12-55e984e42fdf25b9703a,tycho-oo-12,474,Venus,ecliptic_longitude,Alphonsine,1595-09-22,main,,printed sign,169.650000,1,0,169.487500,169.984507,nominal noon,37.3,9.75,-20.07,-29.82
+assertion-v13-581a064f88af5fb9fae0,tycho-oo-13,52,Venus,ecliptic_longitude,Alphonsine,1596-06-11,main,,printed sign,132.800000,1,0,133.266667,132.709169,nominal noon,33.2,-28.00,5.45,33.45
+assertion-v13-035894370ab66ab826ca,tycho-oo-13,52,Venus,ecliptic_longitude,Copernicus,1596-06-11,main,,printed sign,132.750000,1,0,133.266667,132.709169,nominal noon,33.2,-31.00,2.45,33.45
+assertion-v13-45d77edf840469b5cdd0,tycho-oo-13,53,Venus,ecliptic_longitude,Alphonsine,1596-06-20,main,,printed sign,142.450000,1,0,143.063889,142.555459,nominal noon,32.4,-36.83,-6.33,30.51
+assertion-v13-6f80eaee71e2a34ee34b,tycho-oo-13,53,Venus,ecliptic_longitude,Copernicus,1596-06-20,main,,printed sign,141.666667,1,0,143.063889,142.555459,nominal noon,32.4,-83.83,-53.33,30.51
 assertion-v10-1296401d0ea5dc4377a3,tycho-oo-10,4,Mars,ecliptic_latitude,Alphonsine,1563-09-20,away from opposition,,printed direction,-1.500000,0,0,,-2.506989,"nominal noon, no log value",1.0,,60.42,
 assertion-v10-3d9e9e970432b8d79d78,tycho-oo-10,4,Mars,ecliptic_longitude,Alphonsine,1563-09-20,away from opposition,,printed sign,42.666667,0,0,,42.984284,"nominal noon, no log value",3.5,,-19.06,
 assertion-v10-5331823e16bf7f80a20c,tycho-oo-10,5,Mars,ecliptic_longitude,Carelli,1564-04-15,away from opposition,,printed sign,91.916667,0,0,,92.921095,"nominal noon, no log value",17.7,,-60.27,
@@ -477,19 +528,38 @@ assertion-v11-bd06e1dfd1cf1a3967da,tycho-oo-11,329,Jupiter,ecliptic_latitude,Alp
 assertion-v11-44695b260556ee1f977d,tycho-oo-11,329,Jupiter,ecliptic_latitude,Prutenic,1589-02-21,main,,printed direction,1.500000,2,0,1.501528,1.489590,nominal noon,0.0,-0.09,0.62,0.72
 assertion-v11-6edd4f766b76b801157c,tycho-oo-11,329,Jupiter,ecliptic_longitude,Alphonsine,1589-02-21,main,,printed sign,161.583333,2,0,163.033056,162.977227,nominal noon,3.9,-86.98,-83.63,3.35
 assertion-v11-cea7da36b4ad046310d7,tycho-oo-11,329,Jupiter,ecliptic_longitude,Prutenic,1589-02-21,main,,printed sign,163.216667,2,0,163.033056,162.977227,nominal noon,3.9,11.02,14.37,3.35
+assertion-v12-33d53b7d0f07a865ebdc,tycho-oo-12,138,Jupiter,ecliptic_longitude,Alphonsine,1591-04-14,main,,printed sign,222.500000,2,0,224.269167,224.357103,nominal noon,3.7,-106.15,-111.43,-5.28
+assertion-v12-3dc4265039c26406f2bb,tycho-oo-12,138,Jupiter,ecliptic_longitude,Copernicus,1591-04-14,main,,printed sign,224.677778,2,0,224.269167,224.357103,nominal noon,3.7,24.52,19.24,-5.28
 assertion-v12-b2bfff7d2befc4cb3ff7,tycho-oo-12,136,Jupiter,ecliptic_latitude,Alphonsine,1591-04-23,main,,printed direction,1.833333,0,0,,1.305665,"nominal noon, no log value",0.0,,31.66,
+assertion-v12-1f4411f7a95bc2f66fa4,tycho-oo-12,137,Jupiter,ecliptic_longitude,Alphonsine,1591-04-29,main,,printed sign,220.600000,0,0,,222.462169,"nominal noon, no log value",3.8,,-111.73,
+assertion-v12-14980e62f73f414df3de,tycho-oo-12,137,Jupiter,ecliptic_longitude,Copernicus,1591-04-29,main,,printed sign,222.783333,0,0,,222.462169,"nominal noon, no log value",3.8,,19.27,
+assertion-v12-aa50507f429d96651176,tycho-oo-12,271,Jupiter,ecliptic_latitude,Alphonsine,1593-03-15,main,,printed direction,0.166667,1,0,0.012500,-0.047472,nominal noon,0.1,9.25,12.85,3.60
+assertion-v12-0c87873492f55b11eda4,tycho-oo-12,271,Jupiter,ecliptic_longitude,Alphonsine,1593-03-15,main,,printed sign,288.650000,1,0,289.433333,289.167227,nominal noon,3.9,-47.00,-31.03,15.97
+assertion-v12-334cdd29452eb1a19d37,tycho-oo-12,271,Jupiter,ecliptic_longitude,Prutenic,1593-03-15,main,,printed sign,289.300000,1,0,289.433333,289.167227,nominal noon,3.9,-8.00,7.97,15.97
 assertion-v12-14d96569b6e7a0a8f3ec,tycho-oo-12,280,Jupiter,ecliptic_latitude,Alphonsine,1593-06-29,main,,printed direction,-0.083333,3,2,-0.265741,-0.316673,calculation hour,0.1,10.94,14.00,3.06
 assertion-v12-de5b90554232a6a558e7,tycho-oo-12,280,Jupiter,ecliptic_latitude,Copernicus,1593-06-29,main,,printed direction,0.350000,3,2,-0.265741,-0.316673,calculation hour,0.1,36.94,40.00,3.06
 assertion-v12-6a4a76f1bcc14d8fbc84,tycho-oo-12,280,Jupiter,ecliptic_longitude,Alphonsine,1593-06-29,main,,printed sign,286.566667,1,1,287.383333,287.384178,printed hours,3.9,-49.00,-49.05,-0.05
 assertion-v12-d3f87c4db5320305eaf6,tycho-oo-12,280,Jupiter,ecliptic_longitude,Copernicus,1593-06-29,main,,printed sign,287.566667,1,1,287.383333,287.384178,printed hours,3.9,11.00,10.95,-0.05
 assertion-v12-6f8a1c293776d920124e,tycho-oo-12,341,Jupiter,ecliptic_latitude,Alphonsine,1594-10-28,main,,printed direction,-1.166667,0,0,,-1.102328,"nominal noon, no log value",0.1,,-3.86,
 assertion-v12-7d265432d212db91097b,tycho-oo-12,341,Jupiter,ecliptic_latitude,Copernicus,1594-10-28,main,,printed direction,-0.883333,0,0,,-1.102328,"nominal noon, no log value",0.1,,13.14,
-assertion-v12-27fc3e2e6e5f429f3e8f,tycho-oo-12,341,Jupiter,ecliptic_longitude,Alphonsine,1594-10-28,main,,printed sign,318.750000,0,0,,318.506956,"nominal noon, no log value",2.4,,14.58,
-assertion-v12-896390199b862fcf9a51,tycho-oo-12,341,Jupiter,ecliptic_longitude,Copernicus,1594-10-28,main,,printed sign,318.533333,0,0,,318.506956,"nominal noon, no log value",2.4,,1.58,
+assertion-v12-27fc3e2e6e5f429f3e8f,tycho-oo-12,341,Jupiter,ecliptic_longitude,Alphonsine,1594-10-28,main,,printed sign,318.750000,1,0,318.730556,318.506956,nominal noon,2.4,1.17,14.58,13.42
+assertion-v12-896390199b862fcf9a51,tycho-oo-12,341,Jupiter,ecliptic_longitude,Copernicus,1594-10-28,main,,printed sign,318.533333,1,0,318.730556,318.506956,nominal noon,2.4,-11.83,1.58,13.42
+assertion-v13-8381cfa6ec94a0b8c545,tycho-oo-13,150,Jupiter,ecliptic_longitude,Prutenic,1597-11-29,main,,printed sign,70.675000,0,0,,70.485996,"nominal noon, no log value",4.0,,11.34,
 assertion-v10-b9100569a07dbc427e0e,tycho-oo-10,5,Saturn,ecliptic_longitude,Carelli,1564-05-01,main,,printed sign,119.883333,1,0,120.000000,118.224400,nominal noon,2.2,-7.00,99.54,106.54
 assertion-v10-3a75a975d07653bbb3f8,tycho-oo-10,5,Saturn,ecliptic_longitude,Stadius,1564-05-01,main,,printed sign,117.600000,1,0,120.000000,118.224400,nominal noon,2.2,-144.00,-37.46,106.54
 assertion-v10-8157c55e238f71275575,tycho-oo-10,5,Saturn,ecliptic_longitude,Carelli,1564-05-02,main,,printed sign,119.966667,0,0,,118.298341,"nominal noon, no log value",2.2,,100.10,
 assertion-v10-a4ca673ab6294fc487c0,tycho-oo-10,5,Saturn,ecliptic_longitude,Stadius,1564-05-02,main,,printed sign,117.700000,0,0,,118.298341,"nominal noon, no log value",2.2,,-35.90,
+assertion-v10-4cd2d789330ab3ca3fc4,tycho-oo-10,18,Saturn,ecliptic_longitude,Alphonsine,1569-11-09,main,,printed sign,198.183333,0,0,,197.795743,"nominal noon, no log value",3.1,,23.26,
+assertion-v10-f4bd1d6d201420f8a443,tycho-oo-10,33,Saturn,ecliptic_longitude,Alphonsine,1570-03-31,main,,printed sign,198.866667,4,0,198.408333,198.548576,nominal noon,2.3,27.50,19.09,-8.41
+assertion-v10-493acae33325a5f9a6fc,tycho-oo-10,33,Saturn,ecliptic_longitude,Prutenic,1570-03-31,main,,printed sign,198.779167,4,0,198.408333,198.548576,nominal noon,2.3,22.25,13.84,-8.41
+assertion-v10-55ca0e36d905855410ad,tycho-oo-10,33,Saturn,ecliptic_longitude,Prutenic,1570-03-31,main,,printed sign,198.779167,4,0,198.408333,198.548576,nominal noon,2.3,22.25,13.84,-8.41
+assertion-v10-de5570645a9835769e15,tycho-oo-10,409,Saturn,ecliptic_longitude,Copernicus,1585-09-26,main,,printed sign,15.875000,2,0,15.858333,15.890593,nominal noon,2.4,1.00,-0.94,-1.94
+assertion-v11-c50bb1929519cb008eff,tycho-oo-11,47,Saturn,ecliptic_longitude,Alphonsine,1586-09-23,main,,printed sign,33.050000,2,0,30.636111,30.592615,nominal noon,2.2,144.83,147.44,2.61
+assertion-v11-233a8e20f9c1aa170555,tycho-oo-11,47,Saturn,ecliptic_longitude,Copernicus,1586-09-23,main,,printed sign,30.700000,2,0,30.636111,30.592615,nominal noon,2.2,3.83,6.44,2.61
+assertion-v11-4b278a6b0e9198a5c22a,tycho-oo-11,172,Saturn,ecliptic_longitude,Alphonsine,1587-10-23,main,,printed sign,45.600000,1,0,43.026667,43.070386,nominal noon,2.4,154.40,151.78,-2.62
+assertion-v11-edff57da32889f8e1f24,tycho-oo-11,172,Saturn,ecliptic_longitude,Copernicus,1587-10-23,main,,printed sign,42.833333,1,0,43.026667,43.070386,nominal noon,2.4,-11.60,-14.22,-2.62
+assertion-v11-f8733f0cdb9bd53c971c,tycho-oo-11,271,Saturn,ecliptic_longitude,Alphonsine,1588-11-10,main,,printed sign,59.795833,1,0,56.600000,56.639347,nominal noon,2.5,191.75,189.39,-2.36
+assertion-v11-2b853990393d96b79741,tycho-oo-11,271,Saturn,ecliptic_longitude,Copernicus,1588-11-10,main,,printed sign,56.761111,1,0,56.600000,56.639347,nominal noon,2.5,9.67,7.31,-2.36
 assertion-v12-42c3148369f2b7c9cce8,tycho-oo-12,31,Saturn,ecliptic_latitude,Leovitius,1590-07-19,main,,printed direction,-1.105556,0,0,,-1.166962,"nominal noon, no log value",0.0,,3.68,
 assertion-v12-4503b9f18ab46e843de2,tycho-oo-12,31,Saturn,ecliptic_latitude,Maestlin,1590-07-19,main,,printed direction,-1.621389,0,0,,-1.166962,"nominal noon, no log value",0.0,,-27.27,
 assertion-v12-e96335e6197882f7355c,tycho-oo-12,31,Saturn,ecliptic_longitude,Leovitius,1590-07-19,main,,printed sign,86.802222,0,0,,84.159894,"nominal noon, no log value",3.3,,158.54,
@@ -497,33 +567,47 @@ assertion-v12-b64236308dcb1fe95a79,tycho-oo-12,31,Saturn,ecliptic_longitude,Maes
 assertion-v12-e61a7e5ec163a34807e2,tycho-oo-12,32,Saturn,ecliptic_latitude,Maestlin,1590-08-04,main,,printed direction,-1.700000,0,0,,-1.169512,"nominal noon, no log value",0.0,,-31.83,
 assertion-v12-367319b6a372418c8234,tycho-oo-12,32,Saturn,ecliptic_longitude,Maestlin,1590-08-04,main,,printed sign,85.962500,0,0,,85.776981,"nominal noon, no log value",2.8,,11.13,
 assertion-v12-ec242c07cc0c3744c409,tycho-oo-12,32,Saturn,ecliptic_latitude,Alphonsine,1590-08-30,main,,printed direction,-1.216667,0,0,,-1.182862,"nominal noon, no log value",0.0,,-2.03,
-assertion-v12-f064b58561ea68346b0a,tycho-oo-12,32,Saturn,ecliptic_longitude,Alphonsine,1590-08-30,main,,printed sign,90.675000,0,0,,87.738691,"nominal noon, no log value",1.7,,176.18,
+assertion-v12-f064b58561ea68346b0a,tycho-oo-12,32,Saturn,ecliptic_longitude,Alphonsine,1590-08-30,main,,printed sign,90.675000,1,0,87.697222,87.738691,nominal noon,1.7,178.67,176.18,-2.49
+assertion-v12-b6d8ab133a6c92fbd690,tycho-oo-12,32,Saturn,ecliptic_longitude,Maestlin,1590-08-30,main,,printed sign,87.925000,1,0,87.697222,87.738691,nominal noon,1.7,13.67,11.18,-2.49
+assertion-v12-ca087cac01f1981dfde0,tycho-oo-12,33,Saturn,ecliptic_longitude,Leovitius,1590-09-07,main,,printed sign,91.075000,1,0,88.119444,88.138112,nominal noon,1.3,177.33,176.21,-1.12
+assertion-v12-b9d785c02e86ca03a304,tycho-oo-12,33,Saturn,ecliptic_longitude,Maestlin,1590-09-07,main,,printed sign,88.316667,1,0,88.119444,88.138112,nominal noon,1.3,11.83,10.71,-1.12
 assertion-v12-1ac80de850eb33bf4021,tycho-oo-12,128,Saturn,ecliptic_latitude,Alphonsine,1591-10-25,main,,printed direction,-0.666667,0,0,,-0.591167,"nominal noon, no log value",0.0,,-4.53,
 assertion-v12-4c8aa2cc4b66b73fa1ea,tycho-oo-12,128,Saturn,ecliptic_latitude,Copernicus,1591-10-25,main,,printed direction,-1.475000,0,0,,-0.591167,"nominal noon, no log value",0.0,,-53.03,
-assertion-v12-2d43c73db283690675bd,tycho-oo-12,128,Saturn,ecliptic_longitude,Alphonsine,1591-10-25,main,,printed sign,105.722222,0,0,,102.808162,"nominal noon, no log value",0.6,,174.84,
-assertion-v12-1aa019ed1b547149b4cf,tycho-oo-12,128,Saturn,ecliptic_longitude,Copernicus,1591-10-25,main,,printed sign,102.888889,0,0,,102.808162,"nominal noon, no log value",0.6,,4.84,
+assertion-v12-2d43c73db283690675bd,tycho-oo-12,128,Saturn,ecliptic_longitude,Alphonsine,1591-10-25,main,,printed sign,105.722222,1,0,102.833333,102.808162,nominal noon,0.6,173.33,174.84,1.51
+assertion-v12-1aa019ed1b547149b4cf,tycho-oo-12,128,Saturn,ecliptic_longitude,Copernicus,1591-10-25,main,,printed sign,102.888889,1,0,102.833333,102.808162,nominal noon,0.6,3.33,4.84,1.51
+assertion-v12-53f4b0ac77b9cc5e2211,tycho-oo-12,133,Saturn,ecliptic_longitude,Alphonsine,1591-12-04,main,,printed sign,103.716667,1,0,100.741667,100.785903,nominal noon,2.3,178.50,175.85,-2.65
+assertion-v12-8d7f85f59e3fdaf8a43b,tycho-oo-12,133,Saturn,ecliptic_longitude,Copernicus,1591-12-04,main,,printed sign,100.716667,1,0,100.741667,100.785903,nominal noon,2.3,-1.50,-4.15,-2.65
 assertion-v12-7d177f12f03e5a6fdf4b,tycho-oo-12,129,Saturn,ecliptic_latitude,Copernicus,1591-12-06,main,,printed direction,-1.541667,0,0,,-0.547411,"nominal noon, no log value",0.0,,-59.66,
 assertion-v12-b033a0cf95872f9735e5,tycho-oo-12,130,Saturn,ecliptic_latitude,Copernicus,1591-12-06,main,,printed direction,-1.540000,0,0,,-0.547411,"nominal noon, no log value",0.0,,-59.56,
-assertion-v12-753fb4e8e4397a8bdda0,tycho-oo-12,130,Saturn,ecliptic_longitude,Copernicus,1591-12-06,main,,printed sign,100.622222,0,0,,100.632394,"nominal noon, no log value",2.3,,-0.61,
-assertion-v12-f1cfae9590e1f2595b49,tycho-oo-12,129,Saturn,ecliptic_longitude,Copernicus,1591-12-06,main,,printed sign,100.716667,0,0,,100.632394,"nominal noon, no log value",2.3,,5.06,
+assertion-v12-a854dc7e7da1ff031e7b,tycho-oo-12,130,Saturn,ecliptic_longitude,Alphonsine,1591-12-06,main,,printed sign,103.633333,3,0,100.674074,100.632394,nominal noon,2.3,177.56,180.06,2.50
+assertion-v12-b50c3cbd17c1cfd04beb,tycho-oo-12,129,Saturn,ecliptic_longitude,Alphonsine,1591-12-06,main,,printed sign,103.716667,3,0,100.674074,100.632394,nominal noon,2.3,182.56,185.06,2.50
+assertion-v12-def9579272b4384a3683,tycho-oo-12,130,Saturn,ecliptic_longitude,Alphonsine,1591-12-06,main,,printed sign,103.541667,3,0,100.674074,100.632394,nominal noon,2.3,172.06,174.56,2.50
+assertion-v12-753fb4e8e4397a8bdda0,tycho-oo-12,130,Saturn,ecliptic_longitude,Copernicus,1591-12-06,main,,printed sign,100.622222,3,0,100.674074,100.632394,nominal noon,2.3,-3.11,-0.61,2.50
+assertion-v12-9632653ce777861e97b5,tycho-oo-12,130,Saturn,ecliptic_longitude,Copernicus,1591-12-06,main,,printed sign,100.525000,3,0,100.674074,100.632394,nominal noon,2.3,-8.94,-6.44,2.50
+assertion-v12-f1cfae9590e1f2595b49,tycho-oo-12,129,Saturn,ecliptic_longitude,Copernicus,1591-12-06,main,,printed sign,100.716667,3,0,100.674074,100.632394,nominal noon,2.3,2.56,5.06,2.50
 assertion-v12-f925c81477fa600add1b,tycho-oo-12,130,Saturn,ecliptic_latitude,Alphonsine,1591-12-09,main,,printed direction,-0.650000,0,0,,-0.542897,"nominal noon, no log value",0.0,,-6.43,
 assertion-v12-40074f3b8d214eb69e90,tycho-oo-12,130,Saturn,ecliptic_latitude,Copernicus,1591-12-09,main,,printed direction,-1.533333,0,0,,-0.542897,"nominal noon, no log value",0.0,,-59.43,
-assertion-v12-a829d72d29cf268ea89b,tycho-oo-12,130,Saturn,ecliptic_longitude,Alphonsine,1591-12-09,main,,printed sign,103.308333,0,0,,100.396915,"nominal noon, no log value",2.4,,174.69,
-assertion-v12-353864bbf312f35487da,tycho-oo-12,130,Saturn,ecliptic_longitude,Copernicus,1591-12-09,main,,printed sign,100.291667,0,0,,100.396915,"nominal noon, no log value",2.4,,-6.31,
+assertion-v12-a829d72d29cf268ea89b,tycho-oo-12,130,Saturn,ecliptic_longitude,Alphonsine,1591-12-09,main,,printed sign,103.308333,1,0,100.350000,100.396915,nominal noon,2.4,177.50,174.69,-2.81
+assertion-v12-353864bbf312f35487da,tycho-oo-12,130,Saturn,ecliptic_longitude,Copernicus,1591-12-09,main,,printed sign,100.291667,1,0,100.350000,100.396915,nominal noon,2.4,-3.50,-6.31,-2.81
 assertion-v12-8f186251351c838f93a2,tycho-oo-12,131,Saturn,ecliptic_latitude,Alphonsine,1591-12-10,main,,printed direction,-0.650000,0,0,,-0.541346,"nominal noon, no log value",0.0,,-6.52,
 assertion-v12-97c4c021052791d9d53b,tycho-oo-12,131,Saturn,ecliptic_latitude,Copernicus,1591-12-10,main,,printed direction,-1.541667,0,0,,-0.541346,"nominal noon, no log value",0.0,,-60.02,
-assertion-v12-ddcc0469d93f12d0ca5a,tycho-oo-12,131,Saturn,ecliptic_longitude,Alphonsine,1591-12-10,main,,printed sign,103.225000,0,0,,100.317203,"nominal noon, no log value",2.4,,174.47,
-assertion-v12-390477fe590c9d4267f4,tycho-oo-12,131,Saturn,ecliptic_longitude,Copernicus,1591-12-10,main,,printed sign,100.208333,0,0,,100.317203,"nominal noon, no log value",2.4,,-6.53,
+assertion-v12-ddcc0469d93f12d0ca5a,tycho-oo-12,131,Saturn,ecliptic_longitude,Alphonsine,1591-12-10,main,,printed sign,103.225000,1,0,100.273889,100.317203,nominal noon,2.4,177.07,174.47,-2.60
+assertion-v12-390477fe590c9d4267f4,tycho-oo-12,131,Saturn,ecliptic_longitude,Copernicus,1591-12-10,main,,printed sign,100.208333,1,0,100.273889,100.317203,nominal noon,2.4,-3.93,-6.53,-2.60
 assertion-v12-a3bd8bea1134832644f3,tycho-oo-12,131,Saturn,ecliptic_latitude,Alphonsine,1591-12-16,main,,printed direction,-0.616667,0,0,,-0.531551,"nominal noon, no log value",0.1,,-5.11,
 assertion-v12-52a042a8f2545bf5de95,tycho-oo-12,131,Saturn,ecliptic_latitude,Copernicus,1591-12-16,main,,printed direction,-1.533333,0,0,,-0.531551,"nominal noon, no log value",0.1,,-60.11,
-assertion-v12-27c66897f97ec2bdc99d,tycho-oo-12,131,Saturn,ecliptic_longitude,Alphonsine,1591-12-16,main,,printed sign,102.727778,0,0,,99.829527,"nominal noon, no log value",2.5,,173.90,
-assertion-v12-336d0dee32a4410404c2,tycho-oo-12,131,Saturn,ecliptic_longitude,Copernicus,1591-12-16,main,,printed sign,99.711111,0,0,,99.829527,"nominal noon, no log value",2.5,,-7.10,
+assertion-v12-27c66897f97ec2bdc99d,tycho-oo-12,131,Saturn,ecliptic_longitude,Alphonsine,1591-12-16,main,,printed sign,102.727778,1,0,99.794444,99.829527,nominal noon,2.5,176.00,173.90,-2.10
+assertion-v12-336d0dee32a4410404c2,tycho-oo-12,131,Saturn,ecliptic_longitude,Copernicus,1591-12-16,main,,printed sign,99.711111,1,0,99.794444,99.829527,nominal noon,2.5,-5.00,-7.10,-2.10
 assertion-v12-a35def01d080e5c6b192,tycho-oo-12,132,Saturn,ecliptic_latitude,Alphonsine,1591-12-21,main,,printed direction,-0.616667,0,0,,-0.522764,"nominal noon, no log value",0.1,,-5.63,
 assertion-v12-fbddf093b640922435bd,tycho-oo-12,132,Saturn,ecliptic_latitude,Copernicus,1591-12-21,main,,printed direction,-1.533333,0,0,,-0.522764,"nominal noon, no log value",0.1,,-60.63,
-assertion-v12-dadf9aa1fa76058c584f,tycho-oo-12,132,Saturn,ecliptic_longitude,Alphonsine,1591-12-21,main,,printed sign,102.311111,0,0,,99.416468,"nominal noon, no log value",2.5,,173.68,
-assertion-v12-01b9149a1eb47f2a5fe5,tycho-oo-12,132,Saturn,ecliptic_longitude,Copernicus,1591-12-21,main,,printed sign,99.261111,0,0,,99.416468,"nominal noon, no log value",2.5,,-9.32,
+assertion-v12-dadf9aa1fa76058c584f,tycho-oo-12,132,Saturn,ecliptic_longitude,Alphonsine,1591-12-21,main,,printed sign,102.311111,1,0,99.383333,99.416468,nominal noon,2.5,175.67,173.68,-1.99
+assertion-v12-01b9149a1eb47f2a5fe5,tycho-oo-12,132,Saturn,ecliptic_longitude,Copernicus,1591-12-21,main,,printed sign,99.261111,1,0,99.383333,99.416468,nominal noon,2.5,-7.33,-9.32,-1.99
 assertion-v12-594b6b84657a788dfaa6,tycho-oo-12,213,Saturn,ecliptic_latitude,Alphonsine,1592-12-29,main,,printed direction,0.100000,0,0,,0.159347,"nominal noon, no log value",0.1,,-3.56,
+assertion-v12-48726879ed291afeb00d,tycho-oo-12,332,Saturn,ecliptic_longitude,Alphonsine,1594-01-14,main,,printed sign,130.066667,3,0,127.648611,127.792554,nominal noon,2.5,145.08,136.45,-8.64
+assertion-v12-815cef2b9b3868821e77,tycho-oo-12,332,Saturn,ecliptic_longitude,Copernicus,1594-01-14,main,,printed sign,127.533333,3,0,127.648611,127.792554,nominal noon,2.5,-6.92,-15.55,-8.64
+assertion-v12-7439f0af7f2bcfd5395c,tycho-oo-12,337,Saturn,ecliptic_longitude,Alphonsine,1594-12-10,main,,printed sign,146.766667,1,0,144.505556,144.483708,nominal noon,0.8,135.67,136.98,1.31
+assertion-v12-87c166406d1f1278ce0e,tycho-oo-12,337,Saturn,ecliptic_longitude,Prutenic,1594-12-10,main,,printed sign,144.750000,1,0,144.505556,144.483708,nominal noon,0.8,14.67,15.98,1.31
 assertion-v12-05c0d646fb0077a41d65,tycho-oo-12,420,Saturn,ecliptic_latitude,Alphonsine,1595-01-24,main,,printed direction,1.450000,0,0,,1.439721,"nominal noon, no log value",0.1,,0.62,
 assertion-v12-72dba80c3f359161db0b,tycho-oo-12,420,Saturn,ecliptic_latitude,Prutenic,1595-01-24,main,,printed direction,0.608333,0,0,,1.439721,"nominal noon, no log value",0.1,,-49.88,
-assertion-v12-fc35b35e985e9e3e3316,tycho-oo-12,420,Saturn,ecliptic_longitude,Alphonsine,1595-01-24,main,,printed sign,144.025000,0,0,,141.823053,"nominal noon, no log value",2.4,,132.12,
-assertion-v12-5197641ea0b07d6959da,tycho-oo-12,420,Saturn,ecliptic_longitude,Prutenic,1595-01-24,main,,printed sign,141.875000,0,0,,141.823053,"nominal noon, no log value",2.4,,3.12,
+assertion-v12-fc35b35e985e9e3e3316,tycho-oo-12,420,Saturn,ecliptic_longitude,Alphonsine,1595-01-24,main,,printed sign,144.025000,1,0,141.791667,141.823053,nominal noon,2.4,134.00,132.12,-1.88
+assertion-v12-5197641ea0b07d6959da,tycho-oo-12,420,Saturn,ecliptic_longitude,Prutenic,1595-01-24,main,,printed sign,141.875000,1,0,141.791667,141.823053,nominal noon,2.4,5.00,3.12,-1.88
+assertion-v13-6adc40cf1f33beb65361,tycho-oo-13,135,Saturn,ecliptic_longitude,Copernicus,1598-03-07,main,,printed sign,181.458333,0,0,,180.906242,"nominal noon, no log value",2.3,,33.13,

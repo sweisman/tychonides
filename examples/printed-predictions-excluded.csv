@@ -1,23 +1,64 @@
 id,source_id,printed_page,body,quantity,role,model,expression,julian_date,reason
+assertion-v10-05860306c9cb79be656d,tycho-oo-10,395,Venus,ecliptic_longitude,historical_prediction,Alphonsine,7 54 ♉,,no single complete date claim
 assertion-v10-05957464f3f5c9c55fff,tycho-oo-10,6,Saturn,ecliptic_longitude,historical_prediction,Carelli,1.46 ♌ ♄,,no single complete date claim
+assertion-v10-0be69547f237da917aef,tycho-oo-10,395,Jupiter,ecliptic_longitude,historical_prediction,Alphonsine,7 6 ♉,,no single complete date claim
+assertion-v10-0da87ac5b32fbfffec9b,tycho-oo-10,15,Jupiter,ecliptic_longitude,historical_prediction,Stadius,6 27 ♐,,no single complete date claim
 assertion-v10-0de80d0f6fc12a6bb412,tycho-oo-10,258,Saturn,ecliptic_longitude,historical_prediction,Alphonsine,20°32½′ ♓,,no single complete date claim
 assertion-v10-0fcc39f87247e00f203d,tycho-oo-10,6,Mars,ecliptic_longitude,historical_prediction,Carelli,24.20 ♂ ♋,,no single complete date claim
+assertion-v10-13107d74a3a96fb87ea2,tycho-oo-10,254,Jupiter,ecliptic_longitude,historical_prediction,Alphonsine,27 47 ♓,,no single complete date claim
+assertion-v10-1578e6963b252401590a,tycho-oo-10,401,Venus,ecliptic_longitude,historical_prediction,Alphonsine,11 49♋,,no single complete date claim
 assertion-v10-1a50091708c879471419,tycho-oo-10,255,Saturn,ecliptic_longitude,historical_prediction,Maestlin,20°36′30″ ♓,,no single complete date claim
+assertion-v10-1d33f7b30857351161ae,tycho-oo-10,256,Jupiter,ecliptic_longitude,historical_prediction,Alphonsine,24 19½ ♓,,no single complete date claim
+assertion-v10-1d704f3334e0c107697f,tycho-oo-10,400,Venus,ecliptic_longitude,historical_prediction,,11 0½♋,,no single complete date claim
+assertion-v10-24f95d695d44940fdf00,tycho-oo-10,410,Venus,ecliptic_longitude,historical_prediction,Prutenic,11 54½ ♍,,no single complete date claim
+assertion-v10-2a3c0ae7deedc5f83703,tycho-oo-10,260,Jupiter,ecliptic_longitude,historical_prediction,Alphonsine,21 38 ♓,,no single complete date claim
+assertion-v10-41e5b0694dabcf12e144,tycho-oo-10,395,Venus,ecliptic_longitude,historical_prediction,Prutenic,6 48 ♉,,no single complete date claim
 assertion-v10-435520eb7106ae8f2d94,tycho-oo-10,285,Mars,ecliptic_longitude,historical_prediction,Copernicus,11 43 ♋,,no single complete date claim
+assertion-v10-46d038c991d5beac93b7,tycho-oo-10,19,Saturn,ecliptic_longitude,historical_prediction,Stadius,18 12 ♎,,no single complete date claim
+assertion-v10-4f3ed0064fcf65b702be,tycho-oo-10,395,Jupiter,ecliptic_longitude,historical_prediction,Prutenic,6 14 ♉,,no single complete date claim
+assertion-v10-53fa94b3eedc98a57d2f,tycho-oo-10,258,Jupiter,ecliptic_longitude,historical_prediction,Copernicus,22 52 ♓,,no single complete date claim
+assertion-v10-558a52c21ab94ce7f5ce,tycho-oo-10,408,Saturn,ecliptic_longitude,historical_prediction,Prutenic,14 45 ♈,,no single complete date claim
 assertion-v10-5c5197ed4663fb7d862d,tycho-oo-10,258,Saturn,ecliptic_longitude,historical_prediction,Copernicus,19°31½′ ♓,,no single complete date claim
+assertion-v10-66052327929ccee175f7,tycho-oo-10,15,Venus,ecliptic_longitude,historical_prediction,Leovitius,4 0 ♑,,no single complete date claim
+assertion-v10-6b71e7f592678b1fab5e,tycho-oo-10,401,Venus,ecliptic_longitude,historical_prediction,,12 0¼♋,,no single complete date claim
 assertion-v10-7be9bc703b63638a66bd,tycho-oo-10,406,Venus,ecliptic_longitude,historical_prediction,,23°41′ ♌,,no single complete date claim
+assertion-v10-7d22adfc47483aed91c0,tycho-oo-10,258,Jupiter,ecliptic_longitude,historical_prediction,Alphonsine,23 38 ♓,,no single complete date claim
+assertion-v10-81471b6698dfc28b202f,tycho-oo-10,410,Venus,ecliptic_longitude,historical_prediction,Alphonsine,12 5 ♍,,no single complete date claim
+assertion-v10-81655f1860e4561b678b,tycho-oo-10,257,Jupiter,ecliptic_longitude,historical_prediction,Alphonsine,24 10½ ♓,,no single complete date claim
+assertion-v10-81cab70bd15fda473e5a,tycho-oo-10,19,Venus,ecliptic_longitude,historical_prediction,Alphonsine,16 22 ♎,,no single complete date claim
+assertion-v10-855cc81b1c6434244f70,tycho-oo-10,19,Venus,ecliptic_longitude,historical_prediction,Stadius,16 18 ♎,,no single complete date claim
 assertion-v10-8d47c730e7e0484d540e,tycho-oo-10,406,Venus,ecliptic_longitude,historical_prediction,Alphonsine,23°30′ ♌,,no single complete date claim
+assertion-v10-8deb1c30f74fb4ebc3d6,tycho-oo-10,254,Saturn,ecliptic_longitude,historical_prediction,Alphonsine,23 16 ♓,,no single complete date claim
+assertion-v10-8dec6725e49c72dac172,tycho-oo-10,400,Venus,ecliptic_longitude,historical_prediction,Prutenic,10 3 ♋,,no single complete date claim
+assertion-v10-8df38726a10298933f93,tycho-oo-10,254,Jupiter,ecliptic_longitude,historical_prediction,Copernicus,27 2 ♓,,no single complete date claim
+assertion-v10-90dc0c6bd8f6bf4f7c35,tycho-oo-10,400,Venus,ecliptic_longitude,historical_prediction,Alphonsine,10 51 ♋,,no single complete date claim
+assertion-v10-987c8efd05ca2e45945c,tycho-oo-10,255,Jupiter,ecliptic_longitude,historical_prediction,Maestlin,24 35 ♓,,no single complete date claim
 assertion-v10-98e3e7df39fbe3c8db29,tycho-oo-10,6,Jupiter,ecliptic_longitude,historical_prediction,Carelli,4.3 ♌ ♃,,no single complete date claim
+assertion-v10-9efe07f7ee5ed32b94c8,tycho-oo-10,255,Jupiter,ecliptic_longitude,historical_prediction,Alphonsine,25 24½ ♓,,no single complete date claim
+assertion-v10-a88cd0bb073135389c87,tycho-oo-10,15,Venus,ecliptic_longitude,historical_prediction,Stadius,5 40 ♑,,no single complete date claim
 assertion-v10-a944ac6d7ed87063207e,tycho-oo-10,285,Mars,ecliptic_longitude,historical_prediction,Copernicus,p. 101.51,,no single complete date claim
+assertion-v10-ae69e29f9ba9086f3741,tycho-oo-10,408,Saturn,ecliptic_longitude,historical_prediction,Alphonsine,18 10 ♈,,no single complete date claim
 assertion-v10-b8850c5c4414dd0d2dec,tycho-oo-10,257,Saturn,ecliptic_longitude,historical_prediction,Alphonsine,20°52½′ ♓,,no single complete date claim
+assertion-v10-b8898698a7a132724496,tycho-oo-10,401,Venus,ecliptic_longitude,historical_prediction,Prutenic,11 0½♋,,no single complete date claim
+assertion-v10-b8e157fce0098c1db202,tycho-oo-10,254,Saturn,ecliptic_longitude,historical_prediction,Copernicus,22 14 ♓,,no single complete date claim
+assertion-v10-cbcb889a22a8a0f07bdd,tycho-oo-10,256,Jupiter,ecliptic_longitude,historical_prediction,Maestlin,23 32 ♓,,no single complete date claim
+assertion-v10-cca87b5d10958ed9a8b1,tycho-oo-10,260,Jupiter,ecliptic_longitude,historical_prediction,Prutenic,20 52 ♓,,no single complete date claim
 assertion-v10-ce7122c1a467f7e8d116,tycho-oo-10,285,Mars,ecliptic_longitude,historical_prediction,Copernicus,11ᵍ 51′ ♋,,no single complete date claim
+assertion-v10-d0b469b0aa56331a1f76,tycho-oo-10,409,Saturn,ecliptic_longitude,historical_prediction,Alphonsine,17 48⅓ ♈,,no single complete date claim
 assertion-v10-d15052d524ee60c85195,tycho-oo-10,6,Venus,ecliptic_longitude,historical_prediction,Carelli,19 20 ♀ ♋,,no single complete date claim
+assertion-v10-dd182e3b244c6f301f8e,tycho-oo-10,257,Jupiter,ecliptic_longitude,historical_prediction,Copernicus,23 24 ♓,,no single complete date claim
 assertion-v10-dde9abee03a1117c5960,tycho-oo-10,406,Venus,ecliptic_longitude,historical_prediction,Prutenic,23°16′ ♌,,no single complete date claim
+assertion-v10-ebc3a700fd17598a1385,tycho-oo-10,15,Jupiter,ecliptic_longitude,historical_prediction,Leovitius,4 59 ♐,,no single complete date claim
 assertion-v10-ecc8af461f07468ab1b4,tycho-oo-10,257,Saturn,ecliptic_longitude,historical_prediction,Copernicus,19°51½′ ♓,,no single complete date claim
+assertion-v10-f4e1ae0336049d75e1af,tycho-oo-10,408,Saturn,ecliptic_longitude,historical_prediction,Prutenic,16 15 ♈,,no single complete date claim
+assertion-v10-fc95f8212f193a953afb,tycho-oo-10,19,Saturn,ecliptic_longitude,historical_prediction,Alphonsine,18 23 ♎,,no single complete date claim
+assertion-v10-fe3f89edccf549a06998,tycho-oo-10,408,Saturn,ecliptic_longitude,historical_prediction,Alphonsine,16 39 ♈,,no single complete date claim
 assertion-v11-6f65682f602fd67f1edc,tycho-oo-11,63,Jupiter,ecliptic_longitude,historical_prediction,Copernicus,9° 50′ ♋,,no single complete date claim
 assertion-v11-8cea002fa9ad1f8bc0d3,tycho-oo-11,63,Jupiter,ecliptic_latitude,historical_prediction,Alphonsine,0° 9′,,no single complete date claim
 assertion-v11-9cae4ae6435a152dcd1e,tycho-oo-11,63,Jupiter,ecliptic_latitude,historical_prediction,Copernicus,0° 37′,,no single complete date claim
+assertion-v11-b5f37e2c4099b69a49de,tycho-oo-11,52,Saturn,ecliptic_longitude,historical_prediction,Copernicus,29° 12½′ ♈,,no single complete date claim
 assertion-v11-dbf193d2cba2384d5b74,tycho-oo-11,63,Jupiter,ecliptic_longitude,historical_prediction,Alphonsine,9° 59′ ♋,,no single complete date claim
+assertion-v11-ecb511e45ca6b0f6df20,tycho-oo-11,52,Saturn,ecliptic_longitude,historical_prediction,Alphonsine,1° 37½′ ♉,,no single complete date claim
 assertion-v12-03d8fca800ba4a9bbe0e,tycho-oo-12,31,Saturn,ecliptic_latitude,historical_prediction,Alphonsine,1° 36′ 0″,,no single complete date claim
 assertion-v12-42b1ead691f3a3c5d003,tycho-oo-12,479,Mercury,ecliptic_latitude,historical_prediction,Copernicus,1° 59′,,no single complete date claim
 assertion-v12-49af8f102dd0a713827d,tycho-oo-12,479,Mercury,ecliptic_latitude,historical_prediction,Alphonsine,1° 23′,,no single complete date claim
@@ -56,12 +97,14 @@ assertion-v10-5c7a33b807d3a304e7e3,tycho-oo-10,85,Mars,ecliptic_latitude,histori
 assertion-v10-8aeb9411cb31331da704,tycho-oo-10,85,Mars,ecliptic_latitude,historical_prediction,Prutenic,lat. 0,1580-11-17,no printed latitude direction
 assertion-v10-3f26059ef7c17b5313b8,tycho-oo-10,85,Mars,ecliptic_latitude,historical_prediction,Prutenic,1.25,1580-12-10,no printed latitude direction
 assertion-v10-b49da45433df506dcccb,tycho-oo-10,85,Mars,ecliptic_latitude,historical_prediction,Alphonsine,2.8,1580-12-10,no printed latitude direction
+assertion-v10-f4dc82cc97ad9574e5be,tycho-oo-10,307,Moon,ecliptic_longitude,historical_prediction,,25 32 51 ♉,1584-11-06,no model name
 assertion-v10-aa5bfc31e74fde79bcca,tycho-oo-10,388,Mars,ecliptic_latitude,reduction,,4 31 3,1585-01-24,no printed latitude direction
 assertion-v10-148c56eaf3f4a6fec458,tycho-oo-10,390,Mars,ecliptic_longitude,reduction,,21 12 ♌,1585-01-31,superseded by an adopted value on the same date
 assertion-v10-2fe3d6ce50bf49d076ea,tycho-oo-10,390,Mars,ecliptic_longitude,reduction,,21° 11′ 52″ ♌,1585-01-31,superseded by an adopted value on the same date
 assertion-v10-8de004b5d5ef9ca9f0c4,tycho-oo-10,388,Mars,ecliptic_longitude,reduction,,21 18 11 ♌,1585-01-31,superseded by an adopted value on the same date
 assertion-v10-9c44c6aea5e0441ec9c4,tycho-oo-10,390,Mars,ecliptic_longitude,reduction,,21 0 ♌,1585-01-31,superseded by an adopted value on the same date
 assertion-v10-c4e91b4e2b4899e45108,tycho-oo-10,388,Mars,ecliptic_longitude,reduction,,21 18 ♌,1585-01-31,superseded by an adopted value on the same date
+assertion-v10-84896643dd2bc7eec4c2,tycho-oo-10,378,Moon,ecliptic_longitude,historical_prediction,,26 40 13 ♊,1585-02-27,no model name
 assertion-v10-85edf39e1beb6f7ddd29,tycho-oo-10,397,Mars,ecliptic_longitude,historical_prediction,,11 17 51 ♌,1585-03-11,no model name
 assertion-v10-bf1f1313ac53cdd09e2d,tycho-oo-10,397,Mars,ecliptic_longitude,historical_prediction,,11 17 5 ♌,1585-03-12,no model name
 assertion-v10-64ed11ae6565bd0c255d,tycho-oo-10,397,Mars,ecliptic_longitude,historical_prediction,,11 15 56 ♌,1585-03-13,no model name
@@ -183,6 +226,7 @@ assertion-v12-4604271b572e8d832473,tycho-oo-12,279,Jupiter,ecliptic_latitude,red
 assertion-v12-4c5709ea68adac69663b,tycho-oo-12,279,Jupiter,ecliptic_longitude,reduction,,17° 24′ 0″ ♑,1593-06-29,superseded by an adopted value on the same date
 assertion-v12-588847700af5b03c0742,tycho-oo-12,279,Jupiter,ecliptic_longitude,reduction,,17° 24⅔′ ♑,1593-06-29,superseded by an adopted value on the same date
 assertion-v12-594e715f6e9f279afddc,tycho-oo-12,280,Jupiter,ecliptic_latitude,reduction,,0° 18′ 0″,1593-06-29,no printed latitude direction
+assertion-v12-653124f01ff22ec6b085,tycho-oo-12,278,Jupiter,ecliptic_longitude,reduction,,17° 22⅔′ ♑,1593-06-29,superseded by an adopted value on the same date
 assertion-v12-66705b5aa6c3544a427d,tycho-oo-12,280,Jupiter,ecliptic_latitude,reduction,,0° 17′ 40″,1593-06-29,no printed latitude direction
 assertion-v12-903db7e5c86d79f9f454,tycho-oo-12,279,Jupiter,ecliptic_latitude,reduction,,0° 17′ 40″,1593-06-29,no printed latitude direction
 assertion-v12-9921f14814de4c3f886c,tycho-oo-12,279,Jupiter,ecliptic_longitude,reduction,,17° 20′ 50″,1593-06-29,no printed zodiac sign
@@ -191,7 +235,9 @@ assertion-v12-ad8e95c62cb3cebee14c,tycho-oo-12,279,Jupiter,ecliptic_longitude,re
 assertion-v12-b24db59742691ceff876,tycho-oo-12,279,Jupiter,ecliptic_longitude,reduction,,17° 21⅔′,1593-06-29,no printed zodiac sign
 assertion-v12-b2ba0779d24f11bf7b4e,tycho-oo-12,279,Jupiter,ecliptic_latitude,reduction,,0° 17′ 40″,1593-06-29,no printed latitude direction
 assertion-v12-b8d411c632d865f34fa4,tycho-oo-12,279,Jupiter,ecliptic_longitude,reduction,,17° 21′ 15″² ♑,1593-06-29,superseded by an adopted value on the same date
+assertion-v12-e7502b756837ef865772,tycho-oo-12,278,Jupiter,ecliptic_longitude,reduction,,17° 21′ ♑,1593-06-29,superseded by an adopted value on the same date
 assertion-v12-e7e27411dddef7392f23,tycho-oo-12,279,Jupiter,ecliptic_longitude,reduction,,17° 23⅓′,1593-06-29,no printed zodiac sign
+assertion-v12-e8989fe93381e9beb3a6,tycho-oo-12,278,Jupiter,ecliptic_longitude,reduction,,17° 23′ 20″ ♑,1593-06-29,superseded by an adopted value on the same date
 assertion-v12-f1d2ced54184e815b744,tycho-oo-12,279,Jupiter,ecliptic_latitude,reduction,,0° 12⅔′,1593-06-29,no printed latitude direction
 assertion-v12-fe7c0bad314c141a2a15,tycho-oo-12,279,Jupiter,ecliptic_longitude,reduction,,17° 23′ 15″,1593-06-29,no printed zodiac sign
 assertion-v12-38c01b9c3df37042b811,tycho-oo-12,306,Mars,ecliptic_latitude,reduction,,6° 8′ 6″,1593-08-10,no printed latitude direction
@@ -204,13 +250,16 @@ assertion-v12-e1492ef1e384e8ea5248,tycho-oo-12,306,Mars,ecliptic_latitude,reduct
 assertion-v12-b2d36ccaa9d61658238c,tycho-oo-12,299,Mars,ecliptic_latitude,historical_prediction,Copernicus,0° 0′,1593-12-30,no printed latitude direction
 assertion-v12-fd41501f15069833d93c,tycho-oo-12,478,Mercury,ecliptic_latitude,reduction,,2° 52′ 35″,1595-04-11,no printed latitude direction
 assertion-v12-232c50d064ed68d4ad54,tycho-oo-12,443,Mars,ecliptic_latitude,historical_prediction,Alphonsine,2° 0′ decreasing,1595-09-07,no printed latitude direction
+assertion-v12-24022ff0ca2dd9edc82c,tycho-oo-12,372,Moon,ecliptic_longitude,historical_prediction,,9° 18¾′ ♎,1595-09-23,no model name
 assertion-v12-0beeb8e7fcb44cb956ef,tycho-oo-12,445,Mars,ecliptic_latitude,historical_prediction,Copernicus,2° 31′,1595-09-30,no printed latitude direction
 assertion-v12-ef9d0fb20ea8d29a3e5f,tycho-oo-12,445,Mars,ecliptic_latitude,historical_prediction,Alphonsine,1° 18′,1595-09-30,no printed latitude direction
 assertion-v12-9eeaa77592f3f9cbc058,tycho-oo-12,446,Mars,ecliptic_latitude,historical_prediction,Copernicus,2° 9′,1595-10-12,no printed latitude direction
 assertion-v12-f5cb8b24c9282f2942b2,tycho-oo-12,446,Mars,ecliptic_latitude,historical_prediction,Alphonsine,0° 45′,1595-10-12,no printed latitude direction
 assertion-v12-4275345e3d78d05093ab,tycho-oo-12,446,Mars,ecliptic_latitude,historical_prediction,Copernicus,1° 55′,1595-10-16,no printed latitude direction
 assertion-v12-ea2e276de14e55700749,tycho-oo-12,446,Mars,ecliptic_latitude,historical_prediction,Alphonsine,0° 33′,1595-10-16,no printed latitude direction
+assertion-v13-70dc03b7bbac21dffa7e,tycho-oo-13,20,Moon,ecliptic_longitude,historical_prediction,,4 49 ♑,1596-06-28,no model name
 assertion-v13-4cf74e1ab5049235f247,tycho-oo-13,151,Mars,ecliptic_latitude,historical_prediction,Prutenic,2° 33′,1597-12-13,no printed latitude direction
+assertion-v13-0a3f06a965ef861de82a,tycho-oo-13,131,Moon,ecliptic_longitude,historical_prediction,,23 19 52 ♒,1598-08-06,no model name
 assertion-v13-340b10a1a8af767aae5e,tycho-oo-13,180,Mars,ecliptic_longitude,reduction,,1° 2′ 1″ ♌,1599-10-20,superseded by an adopted value on the same date
 assertion-v13-41c3b48c9e5fadd0fd5b,tycho-oo-13,180,Mars,ecliptic_latitude,reduction,,1 19 0 B.,1599-10-20,superseded by an adopted value on the same date
 assertion-v13-453eece41af84c6eb156,tycho-oo-13,180,Mars,ecliptic_latitude,reduction,,1 17 3,1599-10-20,no printed latitude direction

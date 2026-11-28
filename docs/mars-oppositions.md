@@ -57,7 +57,7 @@ hour, for the five oppositions with at least eleven dated nights.
 
 | Opposition | Ptolemaic equant | Copernican circles | Tychonic, Longomontanus | Modern Keplerian elements | JPL DE441 |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| 1585 Jan 30 | 0.36° | 0.38° | 0.06° | 0.04° | 0.04° |
+| 1585 Jan 30 | 0.37° | 0.39° | 0.06° | 0.04° | 0.04° |
 | 1589 Apr 14 | 0.12° | 0.11° | 0.14° | 0.12° | 0.08° |
 | 1591 Jun 8 | 0.07° | 0.08° | 0.19° | 0.01° | 0.03° |
 | 1593 Aug 25 | 0.49° | 0.39° | 0.08° | 0.03° | 0.02° |
@@ -154,7 +154,7 @@ recomputed from DE441: the instant at which the apparent longitude of Mars is
 | --- | ---: | ---: | ---: |
 | 1580 Nov 18 | −1.8′ | −0.84 h | −3.9′ |
 | 1582 Dec 28 | −0.9′ | +1.12 h | +1.9′ |
-| 1585 Jan 30 | +0.3′ | +1.14 h | +3.2′ |
+| 1585 Jan 30 | 0.0′ | +1.14 h | +2.9′ |
 | 1587 Mar 6 | −1.7′ | +3.24 h | +6.4′ |
 | 1589 Apr 14 | −2.0′ | +2.53 h | +4.1′ |
 | 1591 Jun 8 | +1.2′ | −0.45 h | +0.1′ |
@@ -163,7 +163,7 @@ recomputed from DE441: the instant at which the apparent longitude of Mars is
 | 1597 Dec 13 | +0.7′ | −0.38 h | −0.3′ |
 | 1600 Jan 18 | −0.2′ | +2.18 h | +5.4′ |
 | 1602 Feb 20 | −0.5′ | +3.17 h | +7.4′ |
-| 1604 Mar 28 | −0.6′ | +2.50 h | +5.5′ |
+| 1604 Mar 28 | −0.9′ | +2.50 h | +5.2′ |
 | 1608 Jul 24 | −1.7′ | −1.23 h | −4.7′ |
 | 1610 Oct 8 | −1.0′ | −1.66 h | −5.2′ |
 
@@ -192,6 +192,11 @@ declination by about 7′. The two results are consistent. The
 The tenth row is read with January, the month its own mean-longitude column
 requires, where the printed table has June. It reproduces like the others. The
 last four rows postdate Tycho’s death in 1601 and reproduce equally well.
+
+The rebuilt edition of the *Astronomia Danica* reads the observed longitude of
+the third row as ♌ 21° 35⅙′ and that of the twelfth as ♎ 18° 36⅙′, each a third
+of an arcminute below the earlier reading. The third row anchors the 1585
+curves, and its values here follow the new reading.
 
 Limits: the tabulated hours are taken as mean time at Uraniborg, counted from
 noon. The equation of time, up to 16 minutes, is not applied. It can move an

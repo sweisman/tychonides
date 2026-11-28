@@ -45,6 +45,9 @@ MODELS = (
     "Leovitius",
     "Maestlin",
     "Carelli",
+    "Peurbach",
+    "Magini",
+    "Tycho Brahe",
 )
 STYLES = {  # Color and marker for each table or ephemeris with a longitude in the figure.
     "Alphonsine": ("#996019", "o"),

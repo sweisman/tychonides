@@ -154,6 +154,268 @@ class WorkingCatalogueMergeTests(unittest.TestCase):
                     [0, 1],
                 )
 
+    def test_log_interpretation_after_a_date_revision_keeps_the_revised_date(self):
+        from test_catalog_release import CatalogueReleaseTests
+
+        from src.catalog_release import source_value_hash
+        from src.log_interpretations import apply_log_interpretations
+        from src.normalization import normalize_quantity
+
+        source, public, contexts = CatalogueReleaseTests().fixture()
+        reading = dict(
+            source[0],
+            source_expression="4° 49′ 5″ ♎",
+            role="unresolved",
+            quantity="unclassified_numeric_expression",
+            subject="unassigned table entry",
+            flags=["source_notation_unresolved"],
+        )
+        reading["normalized"] = normalize_quantity(reading)
+        projection = dict(
+            public[0],
+            **{k: reading[k] for k in ("role", "quantity", "subject", "flags", "normalized")},
+        )
+        interpretation = dict(
+            quantity="ecliptic_longitude",
+            role="reduction",
+            subject="Sun",
+            reference=None,
+            direction=None,
+            components={"degree": "4", "arcminute": "49", "arcsecond": "5"},
+            zodiac_sign="Libra",
+            flags=[],
+        )
+        decision = dict(
+            quantity_id=reading["id"],
+            volume=11,
+            column=2,
+            printed_page=334,
+            source_expression=reading["source_expression"],
+            source_value_sha256=source_value_hash(reading),
+            interpretation=interpretation,
+            normalized=normalize_quantity(dict(reading, **interpretation)),
+            basis=dict(
+                interpretation,
+                designation="Meridian altitude of the Sun",
+                label="Resp. longitude",
+                column=2,
+            ),
+        )
+
+        def revised(db, kind):
+            """Add the version that a later review of the given kind leaves on the reading."""
+            row = list(db.execute("SELECT * FROM interpretations WHERE version=0").fetchone())
+            row[1] = 1
+            row[-1] = json.dumps(
+                dict(
+                    kind=kind,
+                    role="unresolved",
+                    direction=None,
+                    previous_date_claim_ids=["date-carried"],
+                    date_claim_ids=["date-printed"],
+                )
+            )
+            db.execute("INSERT INTO interpretations VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)", row)
+
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            write_catalogue(root, [reading], [projection], contexts[:1], [], [], [], [], [], [], {})
+            with closing(sqlite3.connect(root / "tychonides.sqlite")) as db:
+                with self.assertRaisesRegex(ValueError, "frozen log reading"), db:
+                    revised(db, "reviewed_reading_revision")
+                    apply_log_interpretations(db, [decision])
+                with db:
+                    revised(db, "reviewed_date_binding")
+                    apply_log_interpretations(db, [decision])
+                version, quantity, subject, value, revision = db.execute(
+                    "SELECT version,quantity,subject,value_exact,revision_json "
+                    "FROM interpretations ORDER BY version DESC"
+                ).fetchone()
+                self.assertEqual(
+                    (version, quantity, subject, value),
+                    (2, "ecliptic_longitude", "Sun", "17345"),
+                )
+                revision = json.loads(revision)
+                self.assertEqual(revision["kind"], "log_reading_interpretation")
+                self.assertEqual(revision["date_claim_ids"], ["date-printed"])
+
+    def test_log_interpretation_of_a_place_from_tables_states_its_source(self):
+        from test_catalog_release import CatalogueReleaseTests
+
+        from src.catalog_release import source_value_hash
+        from src.log_interpretations import apply_log_interpretations
+        from src.normalization import normalize_quantity
+
+        source, public, contexts = CatalogueReleaseTests().fixture()
+        reading = dict(
+            source[0],
+            source_expression="20° 36′ 30″ ♓",
+            role="unresolved",
+            quantity="unclassified_numeric_expression",
+            subject="unassigned table entry",
+            flags=["source_notation_unresolved"],
+        )
+        reading["normalized"] = normalize_quantity(reading)
+        projection = dict(
+            public[0],
+            **{k: reading[k] for k in ("role", "quantity", "subject", "flags", "normalized")},
+        )
+        interpretation = dict(
+            quantity="ecliptic_longitude",
+            role="historical_prediction",
+            subject="Saturn",
+            reference=None,
+            direction=None,
+            components={"degree": "20", "arcminute": "36", "arcsecond": "30"},
+            zodiac_sign="Pisces",
+            flags=["not_an_additional_raw_reading"],
+        )
+        decision = dict(
+            quantity_id=reading["id"],
+            volume=11,
+            column=4,
+            printed_page=334,
+            source_expression=reading["source_expression"],
+            source_value_sha256=source_value_hash(reading),
+            interpretation=interpretation,
+            normalized=normalize_quantity(dict(reading, **interpretation)),
+            basis=dict(
+                interpretation,
+                designation="♄",
+                label="From the Prutenics of Michael Mästlin : longitude",
+                column=4,
+            ),
+        )
+        named = dict(model_name="Maestlin", source_model_label=None, source_model_attribution=None)
+        unnamed = dict(
+            model_name=None,
+            source_model_label="Our ephemerides",
+            source_model_attribution="unnamed_as_stated",
+        )
+        observed = dict(
+            decision,
+            interpretation=dict(interpretation, role="reduction", flags=[]),
+            basis=dict(decision["basis"], role="reduction"),
+            model=named,
+        )
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            write_catalogue(root, [reading], [projection], contexts[:1], [], [], [], [], [], [], {})
+            with closing(sqlite3.connect(root / "tychonides.sqlite")) as db:
+                with self.assertRaisesRegex(ValueError, "model attribution"), db:
+                    apply_log_interpretations(db, [decision])
+                with self.assertRaisesRegex(ValueError, "attribution"), db:
+                    apply_log_interpretations(db, [observed])
+                with self.assertRaisesRegex(ValueError, "attribution"), db:
+                    apply_log_interpretations(
+                        db, [dict(decision, model=dict(named, model_name=None))]
+                    )
+                for model, name in ((unnamed, None), (named, "Maestlin")):
+                    with self.subTest(model=model):
+                        apply_log_interpretations(db, [dict(decision, model=model)])
+                        role, held, revision = db.execute(
+                            "SELECT c.role,c.model_name,i.revision_json FROM catalogue c "
+                            "JOIN interpretations i ON i.quantity_id=c.id AND i.version=c.version"
+                        ).fetchone()
+                        revision = json.loads(revision)
+                        self.assertEqual((role, held), ("historical_prediction", name))
+                        self.assertEqual({key: revision[key] for key in model}, model)
+                        db.rollback()
+
+    def test_log_interpretation_reads_bare_numbers_before_a_sign_as_places_within_it(self):
+        from test_catalog_release import CatalogueReleaseTests
+
+        from src.catalog_release import source_value_hash
+        from src.log_interpretations import apply_log_interpretations
+        from src.normalization import normalize_quantity
+
+        source, public, contexts = CatalogueReleaseTests().fixture()
+        rule = "places_before_zodiac_sign"
+
+        def interpreted(expression, components, unit_rule):
+            reading = dict(
+                source[0],
+                source_expression=expression,
+                role="unresolved",
+                quantity="unclassified_numeric_expression",
+                subject="unassigned table entry",
+                flags=["source_notation_unresolved"],
+            )
+            reading["normalized"] = normalize_quantity(reading)
+            projection = dict(
+                public[0],
+                **{k: reading[k] for k in ("role", "quantity", "subject", "flags", "normalized")},
+            )
+            interpretation = dict(
+                quantity="ecliptic_longitude",
+                role="reduction",
+                subject="Venus",
+                reference=None,
+                direction=None,
+                components=components,
+                zodiac_sign="Virgo",
+                flags=[],
+            )
+            try:
+                normalized = normalize_quantity(dict(reading, **interpretation))
+            except ValueError:
+                normalized = None
+            decision = dict(
+                quantity_id=reading["id"],
+                volume=11,
+                column=2,
+                printed_page=334,
+                source_expression=expression,
+                source_value_sha256=source_value_hash(reading),
+                interpretation=interpretation,
+                normalized=normalized,
+                basis=dict(
+                    interpretation,
+                    designation="♀",
+                    label="Longitude",
+                    column=2,
+                    unit_rule=unit_rule,
+                ),
+            )
+            with tempfile.TemporaryDirectory() as directory:
+                root = Path(directory)
+                write_catalogue(
+                    root, [reading], [projection], contexts[:1], [], [], [], [], [], [], {}
+                )
+                with closing(sqlite3.connect(root / "tychonides.sqlite")) as db:
+                    apply_log_interpretations(db, [decision])
+                    value, revision = db.execute(
+                        "SELECT c.value_exact,i.revision_json FROM catalogue c "
+                        "JOIN interpretations i ON i.quantity_id=c.id AND i.version=c.version"
+                    ).fetchone()
+                    return value, json.loads(revision).get("source_unit_rule")
+
+        self.assertEqual(
+            interpreted("25 2 ♍", {"degree": "25", "arcminute": "2"}, rule), ("90120", rule)
+        )
+        self.assertEqual(
+            interpreted(
+                "7 3½ 30 ♍", {"degree": "7", "arcminute": "3 1/2", "arcsecond": "30"}, rule
+            ),
+            ("25440", rule),
+        )
+        # A ledger written with sorted keys lists the same places in another order.
+        self.assertEqual(
+            interpreted(
+                "7 3½ 30 ♍", {"arcminute": "3 1/2", "arcsecond": "30", "degree": "7"}, rule
+            ),
+            ("25440", rule),
+        )
+        for expression, components, unit_rule in (
+            ("31 2 ♍", {"degree": "31", "arcminute": "2"}, rule),
+            ("25 61 ♍", {"degree": "25", "arcminute": "61"}, rule),
+            ("25 2 ♍", {"arcminute": "25", "arcsecond": "2"}, rule),
+            ("25 2 ♍", {"degree": "25", "arcminute": "2"}, "places_as_they_seem"),
+        ):
+            with self.subTest(expression=expression, components=components, rule=unit_rule):
+                with self.assertRaisesRegex(ValueError, "places within the printed sign"):
+                    interpreted(expression, components, unit_rule)
+
     def test_missing_locus_page_can_be_completed_but_conflicting_pages_are_rejected(self):
         from src.import_collection import _reconciled_locus_claim
 

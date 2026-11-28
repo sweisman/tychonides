@@ -151,12 +151,12 @@ numbers printed in the sources.
 
 - **Longomontanus’s computed longitudes.** His table prints a computed longitude
   for each of fourteen oppositions. The coded first inequality, fed his printed
-  anomaly, comes out lower on every row: by 0.6′ to 2.7′ on thirteen rows and by
+  anomaly, comes out lower on every row: by 0.6′ to 2.3′ on thirteen rows and by
   4.1′ for 1608. The cause is not identified, so the Tychonic curve is a close
   rendering of his table and not an exact one.
 - **Observed opposition longitudes.** At his printed times, counted from noon at
   Uraniborg, DE441 differs from his fourteen observed longitudes by −1.5′ to
-  +4.8′, with a mean of +1.7′.
+  +4.8′, with a mean of +1.8′.
 - **Mean opposition.** The log computes the opposition to the mean Sun at 21h
   46m on October 29 with Mars at 17°56′05″ Taurus. The coded solar model and
   Tychonic curve put it 0.7 hours earlier and 1.4′ lower.
@@ -187,7 +187,7 @@ only.
 ## Inputs and reproduction
 
 **Selection.** The [selection script](../examples/mars_select.py) reads
-[Tychonides 1.4.0](https://github.com/sweisman/tychonides/releases/tag/tychonides-1.4.0)
+[Tychonides 1.4.1](https://github.com/sweisman/tychonides/releases/tag/tychonides-1.4.1)
 and writes the [selected reductions](../examples/mars-observations.csv), the
 [printed predictions](../examples/mars-predictions.csv), the
 [opposition table](../examples/mars-oppositions.csv), and the

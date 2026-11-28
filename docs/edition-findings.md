@@ -139,17 +139,54 @@ three table cells have not been traced to a note. The catalog keeps the title
 figure as written, without a value. See the
 [published source directory](sources.md).
 
+### Progymnasmata: the edition rebuilt on November 27, 2026
+
+The edition was rebuilt with repaired tables and with its editor’s
+corrections set beside the printed figure, as in “4° 5 [recte: 15]′ 34″.” Every
+reading of the book was compared with the rebuilt edition at its own place,
+and release 1.4.1 gives 70 readings the expression that their line now
+prints. In 61 the line carries such a correction. The value follows the
+corrected figure, the expression keeps the printed figure with its mark, and
+the review record keeps the value of the printed figure. Six more are
+longitudes whose sign of the zodiac the editor corrects, and they are counted
+from the corrected sign. In three the edition has changed the numerals.
+
+The catalog does not apply every mark.
+
+- A correction that the editor queries, as in “[recte: 25?]”, is not applied.
+  The reading keeps the printed figure.
+- 22 marks give Dreyer’s recomputation of a figure that Tycho published. 20
+  are positions in Tycho’s catalog of fixed stars, which Dreyer ascribes to
+  an error of calculation or a slip of the pen, among them
+  the place of α Persei. The other two are the end of a lunar eclipse on
+  p.136 and a longitude in the demonstration for Cassiopeia on p.288. The
+  catalog keeps the published figure as the value and holds Dreyer’s figure
+  as a separate record beside it.
+- On p.517 the mark corrects “two degrees” to “twenty-two degrees” in words.
+  The reading keeps 2° and a separate record holds 22°.
+- On p.123 the mark gives the Sun’s place in another form, a count of signs
+  for degrees within Aries. The reading keeps the printed place.
+
+Five places need a decision of the edition before the catalog can read them:
+the letters that stand for figures in “34 / 1S [recte: 18] //” (p.23) and
+“106° c [recte: 0]′” (p.546), the queried figures of “172° 39′ 1[?]25 [recte:
+25]″” (p.88) and “25 [recte: 52]′ 35 [?]″” in the table of lunar parallaxes,
+and the alternative “⟦⅘/⁴⁄₃⟧” on p.632. Each keeps its expression and no value.
+
 ### Progymnasmata: unit marks in the hourly table of the Sun’s mean motion, p.59
 
 The table *In Horis* on printed p.59 gives the Sun’s mean motion in 1 to 24
-hours. The edition now sets each row in one cell and marks its three numbers
-as hours, minutes, and seconds of time, as in “6^h^ 14^m^ 47^s^”. The second
+hours. Until November 27, 2026 the edition set each row in one cell and marked
+its three numbers as hours, minutes, and seconds of time, as in “6^h^ 14^m^
+47^s^”. The second
 and third numbers are the motion in minutes and seconds of arc: in 24 hours
 the row gives 59 8, the daily motion of 59′ 8″. The scan heads the three
 columns *H.*, *M.*, *S.* under the title of the Sun’s mean motion in
-longitude, and the table of days beside it *D.*, *G.*, *M.*, *S.* This is an
-error in the unit marks of the edition. No numeral changes. The catalog holds the
-hours and the motion apart and records the motion as an angle.
+longitude, and the table of days beside it *D.*, *G.*, *M.*, *S.* This was an
+error in the unit marks of the edition. The rebuilt edition sets the hours in
+a column of their own and marks the motion as arc, as in “14′ 47″.” No numeral
+changed. The catalog holds the hours and the motion apart and records the
+motion as an angle.
 
 ## Thesaurus Observationum
 
@@ -400,6 +437,20 @@ from agreement with an ephemeris or with Kassel.
 | XII p.444 | Distance of Mars under “Vice versa, from Aldebaran,” 16° 29′ at 4h 37⅓m, 12 September 1595, morning | Kassel gives the distance of Mars from the eye of Taurus as 9° 29′ on the evening of 11 September. The two differ by 7°. |
 | XII p.446 | Clock “5h 35⅙m” beside a distance of Mars from the bright star of Aries, with the altitude of Mars 44° 44′, 16 October 1595, morning | The row stands between rows of 3h 31⅔m and 3h 37m. The altitudes of Mars beside the distances fall from 45° 15′ at 3h 27¾m to 43° 4′ at 3h 48m. |
 
+### Places of Venus printed twice: XII pp.153 and 156
+
+The entry for 27 September 1591 on p.153 and the collected table on p.156
+give the same places of Venus, and two of them differ between the pages. The
+edition prints each as the catalog has it. No scan of these pages has been
+read yet, so it is open whether the doubt lies in the edition, the print, or
+the log. The catalog keeps each as printed, and the
+[printed predictions study](printed-predictions.md) counts both of each pair.
+
+| Page | Printed | Doubt |
+| --- | --- | --- |
+| XII p.153 and p.156 | The log’s own longitude of Venus, 0° 31′ 43″ ♐ on p.153 and 3° 31′ 43″ ♐ on p.156 | The two differ by 3° and agree in the minutes and seconds. The latitude beside each is 3° 30′ 53″. |
+| XII p.153 and p.156 | Copernican latitude of Venus, 0° 43′ south on p.153 and 2° 43′ south on p.156 | The two differ by 2°. Both pages give the Alphonsine latitude as 2° 17′ south. |
+
 ## Riccioli
 
 ### Astronomia Reformata: suspected year of Tycho’s Mercury observations, pp.346–347
@@ -472,6 +523,42 @@ earlier one in its review record.
 None of these changes has been traced to a note of the edition. See the
 [published source directory](sources.md).
 
+### Astronomia Danica: the edition rebuilt on November 27, 2026
+
+Every fraction of the edition was checked before it was rebuilt, its tables
+were repaired, and its editor’s corrections now stand beside the printed
+figure, as in “2 signs 69° [recte: 29°] 30′ 39″.” Every reading of the book
+was compared with the rebuilt edition at its own place, and release 1.4.1
+gives 211 readings the expression that their line now prints. In 125 the
+edition has changed the numerals, most often a fraction, as in the
+longitude of Mars at the opposition of 1585, ♌ 21 35½ before and ♌ 21 35⅙
+now. In 86 the line carries an editor’s correction. For 82 the value follows
+the corrected figure, the expression keeps the printed figure with its mark,
+and the review record keeps the value of the printed figure. Four cells take
+the mark and keep no value. A correction that the editor queries is not
+applied.
+
+The catalog did not hold 20 readings that the rebuilt edition prints. Release
+1.4.1 adds them. Five are an observation of Saturn at Uraniborg on March 17,
+1591 (p.380): its distances from Aldebaran and Pollux, its declination, and
+the longitude and latitude found from them. Nine are worked times and arcs of
+an eclipse (p.311). The others are single values on pp.175, 188, 228,
+297, and 309, and on p.40 of the appended tract on comets.
+
+Four places are open.
+
+- Row III of the table of oppositions (p.342, January 30, 1585) gives the
+  observed longitude as ♌ 21 35⅙, the computed one as ♌ 21 37, and their
+  difference as “0⅚ +”. The two longitudes differ by 1⅚. Rows IV, VIII, and
+  XII agree with their own figures. The row has not been read on a scan.
+- On p.185 the edition gives a time as “4⅔ hours” and quotes the Latin as
+  “H. 4¼”.
+- On p.297 the attenuation of the shadow’s diameter is given as “about 8⅚
+  gr. of the Earth’s semidiameter”. The unit is not established, and the reading keeps
+  no value.
+- On p.254 the Sun’s place “3° ⅗ of Pisces” is held as two records, 3° and
+  ⅗.
+
 ### Astronomia Danica: an interval stated twice, p.179
 
 The edition gives a corrected interval as “45 days, 3 hours, 42 minutes” and
@@ -480,10 +567,10 @@ repeats the interval as “45 days 3 minutes 42 [seconds]” and gives the Sun�
 mean motion in it as 44° 30′ 22″. That motion fits 45 days 3 hours 42 minutes.
 The scan settles it. At the head of printed p.180 the first statement reads
 *d. 45 hor. 3 minut. 42* and the second *d. 45 hor. 3 min. 42*. The second
-statement of the edition has lost the hours. This is an error of the edition,
-not of the print. The catalog holds the edition’s wording of both statements
-and gives neither a value. The second takes the printed reading once the
-edition is corrected.
+statement of the edition had lost the hours. This was an error of the edition,
+not of the print. The edition rebuilt on November 27, 2026 restores them, and
+release 1.4.1 holds the second statement as 45 days 3 hours 42 minutes. The
+first keeps the edition’s wording, with its note, and no value.
 
 ### Astronomia Danica: suspected unit of a lunar motion, p.317
 

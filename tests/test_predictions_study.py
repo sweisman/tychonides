@@ -50,7 +50,7 @@ class PredictionSelectionTests(unittest.TestCase):
 
         with closing(sqlite3.connect(f"file:{CATALOG}?mode=ro", uri=True)) as db:
             predictions, references, excluded = predictions_select.select(db)
-        self.assertEqual((len(predictions), len(references), len(excluded)), (528, 350, 242))
+        self.assertEqual((len(predictions), len(references), len(excluded)), (612, 458, 291))
         files = {
             "printed-predictions.csv": (predictions_select.PREDICTION_FIELDS, predictions),
             "printed-predictions-references.csv": (predictions_select.REFERENCE_FIELDS, references),
@@ -178,7 +178,7 @@ class PredictionStudyTests(unittest.TestCase):
             for row in printed_predictions.compare()
             if row["de441_time_basis"] == "calculation hour"
         ]
-        self.assertEqual(len(used), 63)
+        self.assertEqual(len(used), 65)
 
 
 if __name__ == "__main__":

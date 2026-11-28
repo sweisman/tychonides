@@ -1,6 +1,6 @@
 # Tychonides catalog
 
-**710,195 quantities and 115,972 source groups** from Tycho Brahe’s four
+**710,213 quantities and 115,972 source groups** from Tycho Brahe’s four
 observing volumes, seven further historical books, JJMO experiments, and JPL,
 USNO, Carlsberg, and Tokyo optical observations.
 The catalog also includes source references, historical calculations and
@@ -14,19 +14,28 @@ along with the calculations and instrument records that give them context.
 
 ## Download
 
-Release **tychonides-1.4.0** provides the verified catalog as GitHub Release
+Release **tychonides-1.4.1** provides the verified catalog as GitHub Release
 assets. Data files are retained by release version, with their checksums in Git.
 No separate storage service is required.
 
-- **[Complete SQLite database](https://github.com/sweisman/tychonides/releases/download/tychonides-1.4.0/tychonides.sqlite.gz)** — decompress once to obtain
+- **[Complete SQLite database](https://github.com/sweisman/tychonides/releases/download/tychonides-1.4.1/tychonides.sqlite.gz)** — decompress once to obtain
   `tychonides.sqlite`. All numerical records, source identities, contextual relationships
   and interpretation versions are in this one database.
-- **[CSV](https://github.com/sweisman/tychonides/releases/download/tychonides-1.4.0/tychonides.csv.gz)** — one row per quantity, with exact values, decimal
+- **[CSV](https://github.com/sweisman/tychonides/releases/download/tychonides-1.4.1/tychonides.csv.gz)** — one row per quantity, with exact values, decimal
   conveniences and scientific qualifications. It is compressed with gzip.
 
 The repository keeps the [manifest](manifest.json) with the checksums of each
 download and of its uncompressed content. Compression reduces download size
 without changing the contents.
+
+Release 1.4.1 reads the *Astronomia Danica* and the *Progymnasmata* again
+from their rebuilt editions. 281 readings take the expression that their line
+now prints, and where the edition sets its editor’s correction beside a
+printed figure the value follows the correction. 20 readings are added. In
+Tycho’s logs, 1,292 values that print a sign of the zodiac become longitudes
+within that sign. Release 1.4.0 had lost the sign of 17 longitudes in the
+database’s `normalized_json`, and this release restores it. The
+[release notes](../../CHANGELOG.md) give the counts.
 
 Release 1.4.0 records the table or ephemeris behind the printed predictions
 and comparisons. 5,017 of them take the name that their page prints, in the
@@ -75,8 +84,9 @@ given review decisions. The 256,802 modern quantities preserve source
 notation, timing conventions, frames, limb information and correction histories.
 Original modern values and separately derived conversions remain distinct.
 Release 1.3.4 merged 225 records that repeated a printed value or held a part
-of one into their readings, 175 in the logs and 50 in the books, so these
-additions sum to 225 more than the catalog holds.
+of one into their readings, 175 in the logs and 50 in the books. Release
+1.4.1 added 20 readings to the books and merged two more. These additions
+therefore sum to 207 more than the catalog holds.
 
 The seven-book coverage page gives the breakdown by interpretation status. Some numerical edition-note
 expressions remain contextual evidence rather than separate quantity rows.

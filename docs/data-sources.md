@@ -55,14 +55,14 @@ parallax corrections remain dependencies of reduced coordinate products.
 | Tycho Brahe, *Thesaurus Observationum*, Opera Omnia X–XIII | Mercury, seven comet accounts, fixed-star observations and catalogs, follow-up readings of the new star of 1572, and supporting records | [Available: 50,647 additional quantities](#full-log-coverage) |
 | [Wayne Pafko, Mars transcription](https://www.pafko.com/tycho/) | Independent transcription used to reconcile entries in Tycho’s books | 923 linked validation controls; not an additional observing program |
 | Tycho Brahe, [*Astronomiae Instauratae Progymnasmata*](https://arsastronomica.com/works/tycho-brahe-astronomiae-instauratae-progymnasmata/) (1610 edition) | Observations, refraction tables, reference coordinates and distance investigations | [22,908 quantities](historical-books-ingestion.md) |
-| Longomontanus, [*Astronomia Danica*](https://arsastronomica.com/works/longomontanus-astronomia-danica/) (1640) | Observations, planetary parameters and historical model formulations | [35,322 quantities](historical-books-ingestion.md) |
+| Longomontanus, [*Astronomia Danica*](https://arsastronomica.com/works/longomontanus-astronomia-danica/) (1640) | Observations, planetary parameters and historical model formulations | [35,340 quantities](historical-books-ingestion.md) |
 | Origanus, [*Ephemerides Brandenburgicae*](https://arsastronomica.com/works/david-origanus-ephemerides-brandenburgicae/) (1609), supplied introductory edition | Calendars, conventions, tables and astronomical examples; no claim of complete daily ephemeris volumes | [88,727 quantities](historical-books-ingestion.md) |
 | Snellius, [*Observationes Hassiacae*](https://arsastronomica.com/works/willebrord-snellius-observationes-hassiacae/) (1618) | Hessian observations and records attributed to other astronomers | [6,189 quantities](historical-books-ingestion.md) |
 | Ursus, [*Fundamentum Astronomicum*](https://arsastronomica.com/works/nicolaus-reimers-ursus-fundamentum-astronomicum/) (1588) | Geometry, reductions and planetary theory | [43 quantities](historical-books-ingestion.md) |
 | Riccioli, [*Astronomia Reformata*](https://arsastronomica.com/works/giovanni-battista-riccioli-astronomia-reformata/) (1665) | Collected observations, numerical theories, refraction and parallax | [114,145 quantities](historical-books-ingestion.md) |
 | Riccioli, [*Almagestum Novum*](https://arsastronomica.com/works/giovanni-battista-riccioli-almagestum-novum-tomus-primus-pars-prior/) (1651), supplied tome-I edition | Observations, astronomical tables and numerical model evidence | [35,791 quantities](historical-books-ingestion.md) |
 
-The supplementary books contribute 303,125 quantities across all bodies within
+The supplementary books contribute 303,143 quantities across all bodies within
 their selected editions. [Coverage and limitations](historical-books-ingestion.md)
 distinguish quantity rows, contextual annotation literals and unresolved cases.
 The [book source guide](sources.md) links editions, PDFs and original witnesses.
@@ -130,7 +130,7 @@ bodies also captured comparison readings, clock and instrument entries,
 correction and reduction material, and separate notes about observing
 circumstances. [Editions and printed witnesses](sources.md)
 
-| Opera Omnia volume | Added in the 1.3.0 intake | Quantities in 1.4.0 |
+| Opera Omnia volume | Added in the 1.3.0 intake | Quantities in 1.4.1 |
 | --- | ---: | ---: |
 | X | 11,737 | 31,766 |
 | XI | 14,807 | 40,125 |
@@ -151,7 +151,7 @@ printed page citations.
 
 #### Interpretation review
 
-[Release 1.4.0](../resources/catalog/README.md#download) contains **710,195 quantities**. The review
+[Release 1.4.1](../resources/catalog/README.md#download) contains **710,213 quantities**. The review
 made for release 1.3.1 classifies 8,341 of the initially unresolved entries and establishes exact
 values for another 14,234 whose uses remain open. It also recovers the complete
 expressions for three earlier readings while preserving their original
@@ -193,6 +193,17 @@ Release 1.4.0 records the table or ephemeris behind the printed predictions
 and comparisons. 5,017 take the name that their page prints, and 482 are
 recorded with the wording of a page that names none. The count of quantities
 is unchanged.
+
+Release 1.4.1 types 1,292 log values that print a sign of the zodiac and that
+the catalog had kept as expressions only. Each becomes a longitude within its
+sign, from the label, heading, or sentence that names it: 879 reductions, 240
+predictions, 103 inputs of a reckoning, and 70 recorded coordinates. 536 such
+values stay untyped, among them star designations and forms that the catalog
+does not yet read. In the *Astronomia Danica* and the *Progymnasmata*, 281
+readings take the expression that the rebuilt editions print, 20 readings are
+added, and two records are merged into their reading. The
+[edition findings](edition-findings.md#astronomia-danica-the-edition-rebuilt-on-november-27-2026)
+give the details.
 
 ## Modern observing programs
 

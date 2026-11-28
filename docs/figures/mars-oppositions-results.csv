@@ -14,27 +14,27 @@ II,1582-12-28,,tycho-oo-10,199,assertion-v10-ede656f5a822029865f9,reduction,16°
 II,1582-12-28,after_noon,tycho-oo-10,199,assertion-v10-f3894f19db8512d09a2f,reduction,16 47 56` ♋,96119/900,1/3,11.1′,printed hour from noon,0.2924,-0.20,-0.10,-0.34,-0.46,1.60
 II,1582-12-30,after_noon,tycho-oo-10,198,assertion-v10-011ce04ab82d73eeb140,reduction,16 2 45` ♋,25451/240,1/2,8.3′,printed hour from noon,2.1688,1.70,2.41,0.69,-0.15,2.00
 II,1582-12-30,,tycho-oo-10,197,assertion-v10-b2b03bef8868767e4b23,reduction,16 0½` ♋,12721/120,1/2,,nominal noon,1.8333,11.66,12.26,10.81,10.09,12.22
-III,1585-01-14,,tycho-oo-10,384,assertion-v10-0dbc201d1f8391b8970c,reduction,27 29½ ♌,17699/120,1/3,16 M. 40,printed hour from noon,-16.1076,-1.70,-0.68,2.25,0.31,1.43
-III,1585-01-14,,tycho-oo-10,384,assertion-v10-14ce862ac4154b111aff,reduction,27 29½ ♌,17699/120,1/3,16 M. 40,printed hour from noon,-16.1076,-1.70,-0.68,2.25,0.31,1.43
-III,1585-01-14,,tycho-oo-10,384,assertion-v10-bae21bed003bf65012de,reduction,27 30 11 ♌,531011/3600,1/3,,nominal noon,-16.8021,10.02,11.02,14.18,12.21,13.34
-III,1585-01-22,,tycho-oo-10,388,assertion-v10-78cdc31e97b4ab0728c5,reduction,24 47¼ ♌,11583/80,1/2,,nominal noon,-8.8021,13.19,14.06,14.90,13.59,14.53
-III,1585-01-22,,tycho-oo-10,388,assertion-v10-cb010f1c8848c748a8d1,reduction,24° 47′ 16″ ♌,130309/900,1/2,,nominal noon,-8.8021,13.17,14.04,14.89,13.58,14.52
-III,1585-01-24,,tycho-oo-10,387,assertion-v10-185398c1e894f3b6df67,reduction,23° 58′ 24 ♌,10798/75,1/4,7¼,printed hour from noon,-6.5000,10.41,11.11,11.52,10.51,11.36
-III,1585-01-24,,tycho-oo-10,388,assertion-v10-7d96dbed7d8f79f831f9,reduction,24 7¼ ♌,34589/240,1/4,,nominal noon,-6.8021,8.44,9.17,9.63,8.57,9.44
-III,1585-01-24,,tycho-oo-10,387,assertion-v10-8342247be783608da93e,reduction,24 4 30 ♌,5763/40,1/4,7¼,printed hour from noon,-6.5000,4.31,5.01,5.42,4.41,5.26
-III,1585-01-24,,tycho-oo-10,387,assertion-v10-e87fcb3b778a44df39dd,reduction,24° 7′ 34″ ♌,259427/1800,1/4,,nominal noon,-6.8021,8.13,8.85,9.31,8.25,9.12
-III,1585-01-31,,tycho-oo-10,390,assertion-v10-f429946947b84dc75d8d,adopted_value,23 34 ♌,4307/30,1,,nominal noon,0.1979,-123.26,-123.28,-123.27,-123.24,-122.42
-III,1585-02-03,,tycho-oo-10,389,assertion-v10-087b96ceff2304f4f3b2,reduction,20 11 13 ♌,504673/3600,1/2,6¼,printed hour from noon,3.4583,1.26,0.78,1.17,1.76,2.70
-III,1585-02-03,,tycho-oo-10,389,assertion-v10-42c92e3eec418c910924,reduction,20 11¼ ♌,2243/16,1/2,6¼,printed hour from noon,3.4583,1.22,0.75,1.14,1.73,2.67
-III,1585-02-04,,tycho-oo-10,389,assertion-v10-0f3381d0ffbca6bdc3dd,reduction,19 47 34 ♌,251627/1800,1/2,6.40,printed hour from noon,4.4757,0.67,0.04,0.64,1.40,2.38
-III,1585-02-04,,tycho-oo-10,389,assertion-v10-196b23e26dc00d76f21c,reduction,19 47½ ♌,3355/24,1/2,6.40,printed hour from noon,4.4757,0.73,0.11,0.70,1.46,2.44
-III,1585-02-17,,tycho-oo-10,392,assertion-v10-3bf57ab2a2cc46c7bc8b,reduction,15 12⅗ ♌,13521/100,1,9⅚,printed hour from noon,17.6076,-6.96,-9.34,-2.78,-0.19,0.75
-III,1585-03-12,,tycho-oo-10,397,assertion-v10-4d7768e3d017137d48b0,reduction,11 45 56♌,118589/900,1/2,9⅓,printed hour from noon,40.5868,-26.04,-28.54,-3.82,-1.45,-0.37
-III,1585-03-12,,tycho-oo-10,397,assertion-v10-8f9f952505f5137e4588,reduction,11 45 56 ♌,118589/900,1/2,9⅓,printed hour from noon,40.5868,-26.04,-28.54,-3.82,-1.45,-0.37
-III,1585-03-16,,tycho-oo-10,397,assertion-v10-6524aacfdfda94093713,reduction,11 51 24♌,39557/300,1/2,7⅚,printed hour from noon,44.5243,-29.70,-31.78,-4.07,-2.14,-1.15
-III,1585-03-16,,tycho-oo-10,397,assertion-v10-8831051db605f8ed612f,reduction,11 51 24 ♌,39557/300,1/2,7⅚,printed hour from noon,44.5243,-29.70,-31.78,-4.07,-2.14,-1.15
-III,1585-03-19,,tycho-oo-10,397,assertion-v10-ab40d0bf03f0e7ea505b,adopted_value,12ᵍ 2′ ♌,3961/30,1,8,printed hour from noon,47.5312,-31.44,-33.14,-3.27,-1.73,-0.81
-III,1585-03-26,,tycho-oo-10,398,assertion-v10-6e1322bb4a1316ea5765,reduction,12 50 ♌,797/6,1,8⅓,printed hour from noon,54.5451,-35.24,-35.87,-1.50,-1.00,-0.07
+III,1585-01-14,,tycho-oo-10,384,assertion-v10-0dbc201d1f8391b8970c,reduction,27 29½ ♌,17699/120,1/3,16 M. 40,printed hour from noon,-16.1076,-2.03,-1.02,1.92,-0.02,1.43
+III,1585-01-14,,tycho-oo-10,384,assertion-v10-14ce862ac4154b111aff,reduction,27 29½ ♌,17699/120,1/3,16 M. 40,printed hour from noon,-16.1076,-2.03,-1.02,1.92,-0.02,1.43
+III,1585-01-14,,tycho-oo-10,384,assertion-v10-bae21bed003bf65012de,reduction,27 30 11 ♌,531011/3600,1/3,,nominal noon,-16.8021,9.69,10.68,13.85,11.88,13.34
+III,1585-01-22,,tycho-oo-10,388,assertion-v10-78cdc31e97b4ab0728c5,reduction,24 47¼ ♌,11583/80,1/2,,nominal noon,-8.8021,12.86,13.72,14.57,13.26,14.53
+III,1585-01-22,,tycho-oo-10,388,assertion-v10-cb010f1c8848c748a8d1,reduction,24° 47′ 16″ ♌,130309/900,1/2,,nominal noon,-8.8021,12.84,13.71,14.55,13.24,14.52
+III,1585-01-24,,tycho-oo-10,387,assertion-v10-185398c1e894f3b6df67,reduction,23° 58′ 24 ♌,10798/75,1/4,7¼,printed hour from noon,-6.5000,10.08,10.78,11.19,10.17,11.36
+III,1585-01-24,,tycho-oo-10,388,assertion-v10-7d96dbed7d8f79f831f9,reduction,24 7¼ ♌,34589/240,1/4,,nominal noon,-6.8021,8.11,8.84,9.29,8.24,9.44
+III,1585-01-24,,tycho-oo-10,387,assertion-v10-8342247be783608da93e,reduction,24 4 30 ♌,5763/40,1/4,7¼,printed hour from noon,-6.5000,3.98,4.68,5.09,4.07,5.26
+III,1585-01-24,,tycho-oo-10,387,assertion-v10-e87fcb3b778a44df39dd,reduction,24° 7′ 34″ ♌,259427/1800,1/4,,nominal noon,-6.8021,7.79,8.52,8.98,7.92,9.12
+III,1585-01-31,,tycho-oo-10,390,assertion-v10-f429946947b84dc75d8d,adopted_value,23 34 ♌,4307/30,1,,nominal noon,0.1979,-123.59,-123.62,-123.61,-123.57,-122.42
+III,1585-02-03,,tycho-oo-10,389,assertion-v10-087b96ceff2304f4f3b2,reduction,20 11 13 ♌,504673/3600,1/2,6¼,printed hour from noon,3.4583,0.92,0.45,0.84,1.43,2.70
+III,1585-02-03,,tycho-oo-10,389,assertion-v10-42c92e3eec418c910924,reduction,20 11¼ ♌,2243/16,1/2,6¼,printed hour from noon,3.4583,0.89,0.42,0.81,1.39,2.67
+III,1585-02-04,,tycho-oo-10,389,assertion-v10-0f3381d0ffbca6bdc3dd,reduction,19 47 34 ♌,251627/1800,1/2,6.40,printed hour from noon,4.4757,0.33,-0.29,0.30,1.06,2.38
+III,1585-02-04,,tycho-oo-10,389,assertion-v10-196b23e26dc00d76f21c,reduction,19 47½ ♌,3355/24,1/2,6.40,printed hour from noon,4.4757,0.40,-0.22,0.37,1.13,2.44
+III,1585-02-17,,tycho-oo-10,392,assertion-v10-3bf57ab2a2cc46c7bc8b,reduction,15 12⅗ ♌,13521/100,1,9⅚,printed hour from noon,17.6076,-7.29,-9.67,-3.11,-0.52,0.75
+III,1585-03-12,,tycho-oo-10,397,assertion-v10-4d7768e3d017137d48b0,reduction,11 45 56♌,118589/900,1/2,9⅓,printed hour from noon,40.5868,-26.37,-28.87,-4.15,-1.79,-0.37
+III,1585-03-12,,tycho-oo-10,397,assertion-v10-8f9f952505f5137e4588,reduction,11 45 56 ♌,118589/900,1/2,9⅓,printed hour from noon,40.5868,-26.37,-28.87,-4.15,-1.79,-0.37
+III,1585-03-16,,tycho-oo-10,397,assertion-v10-6524aacfdfda94093713,reduction,11 51 24♌,39557/300,1/2,7⅚,printed hour from noon,44.5243,-30.02,-32.11,-4.40,-2.47,-1.15
+III,1585-03-16,,tycho-oo-10,397,assertion-v10-8831051db605f8ed612f,reduction,11 51 24 ♌,39557/300,1/2,7⅚,printed hour from noon,44.5243,-30.02,-32.11,-4.40,-2.47,-1.15
+III,1585-03-19,,tycho-oo-10,397,assertion-v10-ab40d0bf03f0e7ea505b,adopted_value,12ᵍ 2′ ♌,3961/30,1,8,printed hour from noon,47.5312,-31.76,-33.46,-3.60,-2.06,-0.81
+III,1585-03-26,,tycho-oo-10,398,assertion-v10-6e1322bb4a1316ea5765,reduction,12 50 ♌,797/6,1,8⅓,printed hour from noon,54.5451,-35.57,-36.19,-1.83,-1.34,-0.07
 IV,1587-01-10,morning,tycho-oo-11,181,assertion-v11-2562d51b2c6fea94e901,reduction,3° 5′ 57″ ♎,219719/1200,1,,nominal noon,-55.3056,-1.92,0.11,6.40,-0.98,4.42
 IV,1587-01-14,,tycho-oo-11,181,assertion-v11-f80660e8256c975db49c,reduction,3° 54′ 0″ ♎,1839/10,1,16⅔^h^,printed hour from noon,-50.6111,-6.36,-4.16,2.11,-4.73,0.66
 IV,1587-01-15,,tycho-oo-11,181,assertion-v11-495fe34cb213edaebdd1,reduction,4° 0′ 48″ ♎,13801/75,1,15^h^ 57^m^,printed hour from noon,-49.6410,-5.78,-3.55,2.67,-4.03,1.36

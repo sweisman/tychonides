@@ -145,8 +145,44 @@ def check_dates(rows):
         row["date_basis"] = "month from the mean-longitude column"
 
 
+def current_cells(cells, readings):
+    """The cells of a table row as the catalog reads them now.
+
+    A row context quotes its cells as the edition printed them when the row was taken in. Where
+    the edition has since corrected a cell, the reading of that cell carries the corrected
+    expression and its review record names the earlier one. Each reading is given as its
+    expression now and at intake. A cell that no reading holds is refused, and so is one that
+    two readings hold with different expressions.
+    """
+    now = {}
+    for number, text in cells.items():
+        held = {expression for expression, first in readings if first == text}
+        if not held:
+            raise ValueError(f"Cell {number} of the row has no reading: {text}")
+        if len(held) > 1:
+            raise ValueError(f"Cell {number} of the row has two readings: {text}")
+        now[number] = held.pop()
+    return now
+
+
+def row_readings(db, row, observed):
+    """The other readings of a table row, each with its expression now and at intake."""
+    readings = []
+    query = """SELECT q.id, c.expression FROM quantity_contexts q JOIN catalogue c ON c.id = q.id
+        WHERE q.context_id = ? AND q.scope_id = ? AND q.id != ?"""
+    for identifier, expression in db.execute(query, (*row, observed)).fetchall():
+        first = expression
+        for (revision,) in db.execute(
+            "SELECT revision_json FROM interpretations WHERE quantity_id = ? ORDER BY version DESC",
+            (identifier,),
+        ):
+            first = json.loads(revision or "{}").get("previous_source_expression", first)
+        readings.append((clean(expression), clean(first)))
+    return readings
+
+
 def oppositions(db):
-    """Rows of the opposition table, read from each observed value's table-row context."""
+    """Rows of the opposition table, read from each observed value's table row."""
     rows = []
     query = """SELECT c.id, c.expression, i.normalized_json FROM catalogue c
         JOIN interpretations i ON i.quantity_id = c.id AND i.version = c.version
@@ -154,16 +190,23 @@ def oppositions(db):
           AND c.subject = 'Mars' AND c.quantity = 'ecliptic_longitude' AND c.role = 'adopted_value'"""
     for identifier, expression, normalized in db.execute(query).fetchall():
         fields = None
-        for (value,) in db.execute(
-            """SELECT c.value_json FROM quantity_contexts q JOIN contexts c
-               ON c.context_id = q.context_id AND c.scope_id = q.scope_id WHERE q.id = ?""",
+        for context, scope, value in db.execute(
+            """SELECT c.context_id, c.scope_id, c.value_json FROM quantity_contexts q
+               JOIN contexts c ON c.context_id = q.context_id AND c.scope_id = q.scope_id
+               WHERE q.id = ?""",
             (identifier,),
         ):
             item = json.loads(value)
             if isinstance(item, dict) and item.get("record_type") == "source_table_row":
                 fields = {n: clean(str(item.get(f"native_field_{n}", ""))) for n in range(1, 13)}
+                row = (context, scope)
         if fields is None:
             raise ValueError("Opposition row without its table context: " + identifier)
+        # The date and hour stand in the context alone. The five cells of the reckoning are
+        # readings, and each is taken as its reading prints it now.
+        fields.update(
+            current_cells({n: fields[n] for n in range(8, 13)}, row_readings(db, row, identifier))
+        )
         rows.append(
             {
                 "number": fields[1],

@@ -15,7 +15,7 @@ observation to measure from, its entry says so. The
 | --- | --- | --- |
 | [Mars reverses direction in 1595](#mars-reverses-direction-in-1595) | Four model geometries against Tycho’s reductions | September to December 1595 |
 | [Mars at the oppositions of 1580 to 1600](#mars-at-the-oppositions-of-1580-to-1600) | A modern ephemeris, three constructions, and printed table predictions against Tycho’s longitudes | 1580 to 1600 |
-| [Printed predictions for the Moon and planets](#printed-predictions-for-the-moon-and-planets) | Table and ephemeris positions printed in the logs against Tycho’s own values, with a modern ephemeris held to the same test | 1563 to 1600 |
+| [Printed predictions for the Moon and planets](#printed-predictions-for-the-moon-and-planets) | Table and ephemeris positions printed in the logs against Tycho’s own values, with a modern ephemeris held to the same test | 1563 to 1601 |
 | [Tycho’s solar theory](#tychos-solar-theory) | His equinoxes, apogee, and eccentricity against a modern ephemeris and his own altitude corrections | 1584 to 1588 |
 | [Historical refraction tables](#historical-refraction-tables) | The printed tables of Tycho and Riccioli against a modern formula | 1602 and 1665 |
 | [Mars, Jupiter, and Saturn corrections](#mars-jupiter-and-saturn-corrections) | Recorded parallax and refraction against modern values | 1582 to 1599 |
@@ -24,7 +24,7 @@ observation to measure from, its entry says so. The
 | [Mars from Kassel and from Uraniborg](#mars-from-kassel-and-from-uraniborg) | Distances of Mars from the same stars on the same nights at two observatories | 1593 and 1595 |
 
 Every study is computed from the current catalog,
-[release 1.4.0](../resources/catalog/README.md#download).
+[release 1.4.1](../resources/catalog/README.md#download).
 
 ## Mars reverses direction in 1595
 
@@ -96,21 +96,24 @@ Every study is computed from the current catalog,
   its hours, JPL DE441 lies a median of 0.8′ from Tycho’s longitude. The
   Copernican longitudes of Mars have a median difference from the log of 17′
   more than 60 days from opposition and 1.9° near it. The Alphonsine medians
-  are 1.4° and 3.6°. For Saturn in 1590 and 1591 the study has no log value.
-  Measured from DE441, the Alphonsine longitudes there run 2.9° ahead and the
-  Copernican ones stay within 10′, while the Copernican latitudes lie about 1°
+  are 1.4° and 3.6°. For Saturn, the sixteen Alphonsine longitudes of 1586 to
+  1595 run 2.2° to 3.2° ahead of the log, and the fourteen Copernican ones of
+  1585 to 1594 stay within 12′ of it. The study has no log latitude for
+  Saturn. Measured from DE441, the Copernican latitudes of 1591 lie about 1°
   south.
-- **Inputs.** 528 printed predictions from 1563 to 1600 and 350 values of the
+- **Inputs.** 612 printed predictions from 1563 to 1601 and 458 values of the
   log on the same dates, [selected from the catalog](../examples/printed-predictions.csv),
   with cached JPL Horizons positions.
-- **Limits.** The log prints an hour for 232 of the 462 comparisons. The other
-  230 use local noon. The 66 predictions of the Moon are listed and
-  not compared. Forty Mars predictions of 1599 and 1600 are set aside because
+- **Limits.** The log prints an hour for 232 of the 505 comparisons. The other
+  273 use local noon. The 107 predictions of the Moon are listed and
+  not compared. Forty-two predictions of 1599 to 1601 are set aside because
   their calendar is not recorded. Samples for Mercury, Venus, and Jupiter are
-  small. Twelve more predictions carry a label that names no table, 35 have
-  no single complete date, and 64 latitudes have no printed direction, so
-  they enter no comparison. DE441 is not tested against the log for Saturn,
-  and in May 1564 the log and DE441 differ by 91′ to 107′.
+  small. Seventeen more predictions carry a label that names no table, 76
+  have no single complete date, and 64 latitudes have no printed direction,
+  so they enter no comparison. The log’s values for Saturn carry no hour, so
+  DE441 is measured against them at noon only. For September 27, 1591 the log
+  prints two longitudes of Venus 3° apart, and both are counted. In May 1564
+  the log and DE441 differ by 91′ to 107′.
 - **Rerun.** `python examples/printed_predictions.py --output docs/figures`
   regenerates the [summary](figures/printed-predictions-summary.csv), the
   [results](figures/printed-predictions-results.csv), the

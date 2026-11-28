@@ -21,6 +21,10 @@ assertion-v10-ff0edced8012a02b2a7c,tycho-oo-10,35,Mars,ecliptic_longitude,adopte
 assertion-v10-26c0b2dde6bab7508d72,tycho-oo-10,27,Mars,ecliptic_longitude,reduction,♌ 29 0,149,1570-02-26,,,,,,1/2
 assertion-v10-f3f146fda803d396bff7,tycho-oo-10,35,Mars,ecliptic_longitude,reduction,29 18 ♌,1493/10,1570-02-26,,,,,,1/2
 assertion-v10-1d490a5d64229943e6fc,tycho-oo-10,31,Mars,ecliptic_longitude,reduction,"24 18 ♌,",1443/10,1570-03-28,,,,,,1
+assertion-v10-57bbc626fac2f4927c6f,tycho-oo-10,31,Saturn,ecliptic_longitude,reduction,18 16 ♎,2974/15,1570-03-31,,,,,,1/4
+assertion-v10-601640004483ed8d814c,tycho-oo-10,32,Saturn,ecliptic_longitude,reduction,18 26 ♎,5953/30,1570-03-31,,,,,,1/4
+assertion-v10-9d0e4de84d6e4e559525,tycho-oo-10,32,Saturn,ecliptic_longitude,reduction,18 31 ♎,11911/60,1570-03-31,,,,,,1/4
+assertion-v10-e2e28565b43fe34fdc17,tycho-oo-10,34,Saturn,ecliptic_longitude,reduction,18 25 ♎,2381/12,1570-03-31,,,,,,1/4
 assertion-v10-1d846981fcb27f11417c,tycho-oo-10,34,Mars,ecliptic_latitude,reduction,1 56 B,29/15,1570-04-26,,,,,,1/3
 assertion-v10-71762637bec7daa284e2,tycho-oo-10,34,Mars,ecliptic_latitude,reduction,1 56 B,29/15,1570-04-26,,,,,,1/3
 assertion-v10-e991df3894eb14c12a72,tycho-oo-10,34,Mars,ecliptic_latitude,reduction,1^g^ and 50′,11/6,1570-04-26,,,,,,1/3
@@ -49,6 +53,9 @@ assertion-v10-6b57eb93df60ce38447a,tycho-oo-10,250,Mars,ecliptic_longitude,reduc
 assertion-v10-e27c95e11ece580544ad,tycho-oo-10,250,Mars,ecliptic_longitude,reduction,29 50 ♋,719/6,1583-04-19,,,,,,1/2
 assertion-v10-866b697532fe2159edb8,tycho-oo-10,321,Mars,ecliptic_latitude,reduction,2 12 24 B.,331/150,1584-11-12,after_noon,,assertion-v10-85f6e274f5d4449df916,13 26 P. M.,48360,1
 assertion-v10-a9e5d266b217159f88dd,tycho-oo-10,321,Mars,ecliptic_longitude,reduction,23 14 15 ♌,11459/80,1584-11-12,after_noon,,assertion-v10-85f6e274f5d4449df916,13 26 P. M.,48360,1
+assertion-v10-2182e7d66d5a8168b711,tycho-oo-10,378,Moon,ecliptic_longitude,reduction,8 59 ♊,4139/60,1585-01-02,,,,,,1/3
+assertion-v10-318721ac7405822a0ecc,tycho-oo-10,378,Moon,ecliptic_longitude,reduction,8 51 ♊,1377/20,1585-01-02,,,,,,1/3
+assertion-v10-a1003d000dd1c205310f,tycho-oo-10,378,Moon,ecliptic_longitude,reduction,8 55 ♊,827/12,1585-01-02,,,,,,1/3
 assertion-v10-250e420dd1f1ac53ed00,tycho-oo-10,384,Mars,ecliptic_latitude,reduction,4 18 18 B.,861/200,1585-01-14,,,,,,1/3
 assertion-v10-3335bcdcc072ace0a25b,tycho-oo-10,384,Mars,ecliptic_latitude,reduction,4 20 B.,13/3,1585-01-14,,,assertion-v10-4781dd4358246bf05937,16 M. 40,60000,1/3
 assertion-v10-f892702104382b6e38eb,tycho-oo-10,384,Mars,ecliptic_latitude,reduction,4 20 B.,13/3,1585-01-14,,,assertion-v10-4781dd4358246bf05937,16 M. 40,60000,1/3
@@ -75,6 +82,8 @@ assertion-v10-0337df7f9c72cefea45b,tycho-oo-10,389,Mars,ecliptic_latitude,reduct
 assertion-v10-94b5edacce5f7f1da50f,tycho-oo-10,389,Mars,ecliptic_latitude,reduction,4 28 B.,67/15,1585-02-04,,,assertion-v10-b94f0604f7e7773ff4df,6.40,24000,1/2
 assertion-v10-0f3381d0ffbca6bdc3dd,tycho-oo-10,389,Mars,ecliptic_longitude,reduction,19 47 34 ♌,251627/1800,1585-02-04,,,assertion-v10-b94f0604f7e7773ff4df,6.40,24000,1/2
 assertion-v10-196b23e26dc00d76f21c,tycho-oo-10,389,Mars,ecliptic_longitude,reduction,19 47½ ♌,3355/24,1585-02-04,,,assertion-v10-b94f0604f7e7773ff4df,6.40,24000,1/2
+assertion-v10-9644cc2ac1508ec7b047,tycho-oo-10,378,Moon,ecliptic_longitude,reduction,26 29¼ ♊,6919/80,1585-02-27,,,,,,1/2
+assertion-v10-a887fc0d1eccffe2aa9d,tycho-oo-10,378,Moon,ecliptic_longitude,reduction,26 27 ♊,1729/20,1585-02-27,,,,,,1/2
 assertion-v10-060a32f1fe1b4765f6ed,tycho-oo-10,397,Mars,ecliptic_latitude,reduction,3 22 3B.,1347/400,1585-03-12,,,assertion-v10-547caf7a792b8b1917ff,9⅓,33600,1/2
 assertion-v10-b34920ede837b393f1d7,tycho-oo-10,397,Mars,ecliptic_latitude,reduction,3 22 3 B.,1347/400,1585-03-12,,,assertion-v10-547caf7a792b8b1917ff,9⅓,33600,1/2
 assertion-v10-4d7768e3d017137d48b0,tycho-oo-10,397,Mars,ecliptic_longitude,reduction,11 45 56♌,118589/900,1585-03-12,,,assertion-v10-547caf7a792b8b1917ff,9⅓,33600,1/2
@@ -91,6 +100,15 @@ assertion-v10-a3239773275f30e3538d,tycho-oo-10,399,Mars,ecliptic_latitude,reduct
 assertion-v10-b66108835c2fc7272f93,tycho-oo-10,399,Mars,ecliptic_latitude,reduction,2 9 B.,43/20,1585-04-15,,,assertion-v10-b21edb124c42fd7edec5,9 50,35400,1/2
 assertion-v10-bb8a24afdae265d24a04,tycho-oo-10,399,Mars,ecliptic_longitude,reduction,17 37½ ♌,1101/8,1585-04-15,,,assertion-v10-b21edb124c42fd7edec5,9 50,35400,1/2
 assertion-v10-db3b9296d620edac65c5,tycho-oo-10,399,Mars,ecliptic_longitude,reduction,17 37½ ♌,1101/8,1585-04-15,,,assertion-v10-b21edb124c42fd7edec5,9 50,35400,1/2
+assertion-v10-6262cd40d5291ce1cf0a,tycho-oo-10,379,Moon,ecliptic_longitude,reduction,17 25 57 ♌,54973/400,1585-04-26,,,,,,1
+assertion-v10-b4a5e881bcc749a9493b,tycho-oo-10,379,Moon,ecliptic_longitude,reduction,15 52 0 ♊,1138/15,1585-09-06,,,,,,1/2
+assertion-v10-f703b98d0583bf81116f,tycho-oo-10,380,Moon,ecliptic_longitude,reduction,16 21 47 ♊,274907/3600,1585-09-06,,,,,,1/2
+assertion-v10-3392f4be2fa0229acc9e,tycho-oo-10,381,Moon,ecliptic_longitude,reduction,13 31 ♋,6211/60,1585-09-10,,,,,,1/2
+assertion-v10-cb74452ea951e192cc89,tycho-oo-10,381,Moon,ecliptic_longitude,reduction,14 12 ♌,671/5,1585-09-10,,,,,,1/2
+assertion-v10-44bc05b9dff55c9e397e,tycho-oo-10,409,Saturn,ecliptic_longitude,reduction,15 50 20 ♈,2851/180,1585-09-26,,,,,,1/2
+assertion-v10-88c8f1f05cadccfc1698,tycho-oo-10,408,Saturn,ecliptic_longitude,reduction,15 52 40 ♈,1429/90,1585-09-26,,,,,,1/2
+assertion-v10-86834d1415d9e9712336,tycho-oo-10,381,Moon,ecliptic_longitude,reduction,4 29 22 ♓,602081/1800,1585-10-22,,,,,,1/2
+assertion-v10-b177c82efb2fe8584595,tycho-oo-10,381,Moon,ecliptic_longitude,reduction,4 29⅓ ♓,15052/45,1585-10-22,,,,,,1/2
 assertion-v11-32b17514fa71dd14f083,tycho-oo-11,77,Mercury,ecliptic_longitude,reduction,0° 19′ ♓,19819/60,1586-01-23,,,,,,1/2
 assertion-v11-b2b2b5991d32c1de4d2c,tycho-oo-11,77,Mercury,ecliptic_longitude,reduction,29° 20′ ♒,988/3,1586-01-23,,,,,,1/2
 assertion-v11-ea242b5d8e23fe27bc97,tycho-oo-11,54,Jupiter,ecliptic_latitude,reduction,0° 4⅓′,-13/180,1586-09-23,,,,,,1/2
@@ -99,12 +117,25 @@ assertion-v11-1785a0865682117bf8d0,tycho-oo-11,54,Jupiter,ecliptic_longitude,red
 assertion-v11-8a61a7c0362a2c2fc28e,tycho-oo-11,54,Jupiter,ecliptic_longitude,reduction,13° 53½′ ♋,12467/120,1586-09-23,,,,,,1/2
 assertion-v11-8fdf1c035db8be16e513,tycho-oo-11,64,Mars,ecliptic_latitude,adopted_value,1° 18½′ north,157/120,1586-09-23,,,,,,1
 assertion-v11-f586dc60d85c35705712,tycho-oo-11,64,Mars,ecliptic_longitude,adopted_value,13° 27½′ ♌,3203/24,1586-09-23,,,,,,1
+assertion-v11-191cb0f26baca71fe400,tycho-oo-11,22,Moon,ecliptic_longitude,reduction,7° 25′ ♊,809/12,1586-09-23,,,,,,1/4
+assertion-v11-5566662f7d12111e985a,tycho-oo-11,30,Moon,ecliptic_longitude,reduction,7° 42′ ♊,677/10,1586-09-23,before_noon,,,,,1/4
+assertion-v11-5d305c421adf70f8e39b,tycho-oo-11,30,Moon,ecliptic_longitude,reduction,7° 32⅚′ ♊,24317/360,1586-09-23,before_noon,,,,,1/4
+assertion-v11-f2cd896e0fae4b4ed6cd,tycho-oo-11,22,Moon,ecliptic_longitude,reduction,7° 25′ ♊,809/12,1586-09-23,,,,,,1/4
+assertion-v11-d6a31b90f82cec2d254b,tycho-oo-11,47,Saturn,ecliptic_longitude,reduction,0° 38⅙′ ♉,11029/360,1586-09-23,,,,,,1/2
+assertion-v11-fde7656859d527734cab,tycho-oo-11,47,Saturn,ecliptic_longitude,reduction,0° 38⅙′ ♉,11029/360,1586-09-23,,,,,,1/2
+assertion-v11-5b602ca1605e30aef6fb,tycho-oo-11,31,Moon,ecliptic_longitude,reduction,26° 53⅓′ ♋,1052/9,1586-10-24,,,,,,1/2
+assertion-v11-6bb5b9340215d7f7a2e5,tycho-oo-11,31,Moon,ecliptic_longitude,reduction,27° 4⅚′ ♋,42149/360,1586-10-24,,,,,,1/2
 assertion-v11-737e16722c923d0c0e03,tycho-oo-11,80,Mercury,ecliptic_longitude,reduction,22° 39′ ♎,4053/20,1586-10-25,before_noon,,,,,1/5
 assertion-v11-86b80e5c0d902eaaf7df,tycho-oo-11,88,Mercury,ecliptic_longitude,reduction,22° 33½′ ♎,24307/120,1586-10-25,,,,,,1/5
 assertion-v11-8fa85a8cc5f975dc3439,tycho-oo-11,88,Mercury,ecliptic_longitude,reduction,22° 37⅓′ ♎,9118/45,1586-10-25,,,,,,1/5
 assertion-v11-c9ca62e5915a0f8a1319,tycho-oo-11,85,Mercury,ecliptic_longitude,reduction,22° 41′ ♎,12161/60,1586-10-25,,,,,,1/5
 assertion-v11-db620263ccaddeaf5515,tycho-oo-11,85,Mercury,ecliptic_longitude,reduction,22° 38¾′ ♎,9727/48,1586-10-25,,,,,,1/5
-assertion-v11-44a44b429d6b619ae459,tycho-oo-11,32,Moon,ecliptic_longitude,reduction,25° 26′ ♌,4363/30,1586-10-26,,,,,,1
+assertion-v11-6bbeecbfba1dfe319cf0,tycho-oo-11,32,Moon,ecliptic_longitude,reduction,10° 43⅙′ ♌,47059/360,1586-10-25,,,,,,1/3
+assertion-v11-7c4268c897eab0e378c0,tycho-oo-11,32,Moon,ecliptic_longitude,reduction,11° 1′ ♌,7861/60,1586-10-25,,,,,,1/3
+assertion-v11-7ee4db7b22d5d50e513c,tycho-oo-11,32,Moon,ecliptic_longitude,reduction,11° 10′ ♌,787/6,1586-10-25,,,,,,1/3
+assertion-v11-0c0da47f2487600c79c5,tycho-oo-11,32,Moon,ecliptic_longitude,reduction,27° 5′ ♌,1765/12,1586-10-26,,,,,,1/3
+assertion-v11-31225b14c0bfeb80a9a3,tycho-oo-11,32,Moon,ecliptic_longitude,reduction,25° 18′ ♌,1453/10,1586-10-26,,,,,,1/3
+assertion-v11-44a44b429d6b619ae459,tycho-oo-11,32,Moon,ecliptic_longitude,reduction,25° 26′ ♌,4363/30,1586-10-26,,,,,,1/3
 assertion-v11-21af211ffff532af6777,tycho-oo-11,79,Mercury,ecliptic_longitude,reduction,26° 42½′ ♎,4961/24,1586-10-29,,,,,,1/6
 assertion-v11-276f1a998e5f8f74a4cb,tycho-oo-11,79,Mercury,ecliptic_longitude,reduction,26° 41′ ♎,12401/60,1586-10-29,,,,,,1/6
 assertion-v11-5e93eac9285c90576d69,tycho-oo-11,80,Mercury,ecliptic_longitude,reduction,26° 41′ ♎,12401/60,1586-10-29,,,,,,1/6
@@ -115,16 +146,24 @@ assertion-v11-202affa79b842623c160,tycho-oo-11,85,Mercury,ecliptic_longitude,red
 assertion-v11-9408f71a7fcaa8fab056,tycho-oo-11,85,Mercury,ecliptic_longitude,reduction,1° 48′ ♏,1059/5,1586-11-02,,,,,,1/2
 assertion-v11-a98caa7db8e922e5151a,tycho-oo-11,86,Mercury,ecliptic_longitude,reduction,1° 48¼′ ♏,50833/240,1586-11-02,,,,,,1/2
 assertion-v11-837949ede3452bb37268,tycho-oo-11,142,Moon,ecliptic_latitude,reduction,1° 49⅙′,-131/72,1587-01-06,,,,,,1
-assertion-v11-ea5befd7ce161c829d42,tycho-oo-11,142,Moon,ecliptic_longitude,reduction,23° 21′ 23″ ♈,84083/3600,1587-01-06,,,,,,1
+assertion-v11-5bf3500c53b450d5d859,tycho-oo-11,142,Moon,ecliptic_longitude,reduction,23° 25′ ♈,281/12,1587-01-06,,,,,,1/2
+assertion-v11-ea5befd7ce161c829d42,tycho-oo-11,142,Moon,ecliptic_longitude,reduction,23° 21′ 23″ ♈,84083/3600,1587-01-06,,,,,,1/2
 assertion-v11-ceeed2a03c5dc845adef,tycho-oo-11,185,Mars,ecliptic_longitude,reduction,24° 32′ ♍,2618/15,1587-03-09,after_noon,,assertion-v11-5b28ec7ad0ad20869999,9½^h^,34200,1
 assertion-v11-1fb8d2d0b5dd27186be0,tycho-oo-11,156,Moon,ecliptic_latitude,reduction,4° 15½′,511/120,1587-08-04,,,,,,1
-assertion-v11-d15b395f728d4218f42f,tycho-oo-11,156,Moon,ecliptic_longitude,reduction,7° 51′ ♑,5557/20,1587-08-04,,,,,,1
+assertion-v11-2a0be2c718443b7bfc77,tycho-oo-11,156,Moon,ecliptic_longitude,reduction,7° 53⅓′ ♑,2501/9,1587-08-04,,,,,,1/3
+assertion-v11-ce70bf086e065060ccd5,tycho-oo-11,157,Moon,ecliptic_longitude,reduction,7° 44′ ♑,4166/15,1587-08-04,,,,,,1/3
+assertion-v11-d15b395f728d4218f42f,tycho-oo-11,156,Moon,ecliptic_longitude,reduction,7° 51′ ♑,5557/20,1587-08-04,,,,,,1/3
 assertion-v11-3f63f36e271024e26a3a,tycho-oo-11,157,Moon,ecliptic_latitude,reduction,3° 57⅙′,1423/360,1587-08-05,,,,,,1
-assertion-v11-7030517018f517cf83f4,tycho-oo-11,158,Moon,ecliptic_longitude,reduction,21° 57′ 48″ ♑,87589/300,1587-08-05,,,,,,1/2
-assertion-v11-db5e55114ea4f18f63a1,tycho-oo-11,157,Moon,ecliptic_longitude,reduction,21° 48½′ ♑,35017/120,1587-08-05,,,,,,1/2
+assertion-v11-635ef798d6c0b0ba290a,tycho-oo-11,157,Moon,ecliptic_longitude,reduction,21° 52⅙′ ♑,105073/360,1587-08-05,,,,,,1/3
+assertion-v11-7030517018f517cf83f4,tycho-oo-11,158,Moon,ecliptic_longitude,reduction,21° 57′ 48″ ♑,87589/300,1587-08-05,,,,,,1/3
+assertion-v11-db5e55114ea4f18f63a1,tycho-oo-11,157,Moon,ecliptic_longitude,reduction,21° 48½′ ♑,35017/120,1587-08-05,,,,,,1/3
+assertion-v11-46f05c29577fb975e7e3,tycho-oo-11,161,Moon,ecliptic_longitude,reduction,13° 37′ ♊,4417/60,1587-08-17,,,,,,1
+assertion-v11-c0333004cc204a93475b,tycho-oo-11,162,Moon,ecliptic_longitude,reduction,26° 21½′ ♊,10363/120,1587-08-18,,,,,,1
+assertion-v11-f812b5fd7313e40a2a3b,tycho-oo-11,172,Saturn,ecliptic_longitude,reduction,13° 1⅗′ ♉,3227/75,1587-10-23,,,,,,1
 assertion-v11-95a10ce251bbaf3fa38c,tycho-oo-11,265,Moon,ecliptic_longitude,reduction,1° 8′ 36″ ♋,27343/300,1588-02-25,,,,,,1
 assertion-v11-de62d032de9e2e58b1a3,tycho-oo-11,266,Moon,ecliptic_longitude,reduction,26° 49⅓′ ♋,5257/45,1588-02-27,,,,,,1
 assertion-v11-1f4c3e7f08fb2874e492,tycho-oo-11,293,Mercury,ecliptic_longitude,reduction,20° 13½′ ♉,2009/40,1588-04-11,,,,,,1
+assertion-v11-7b8d7298d525eccad38e,tycho-oo-11,271,Saturn,ecliptic_longitude,reduction,26° 36′ ♉,283/5,1588-11-10,,,,,,1
 assertion-v11-fc4405d2650006832897,tycho-oo-11,329,Jupiter,ecliptic_latitude,reduction,1° 28′ 10″,529/360,1589-01-30,,,,,,1
 assertion-v11-a1f2a63d980674a9a2d1,tycho-oo-11,329,Jupiter,ecliptic_longitude,reduction,15° 43′ 7″ ♍,596587/3600,1589-01-30,,,,,,1
 assertion-v11-1a37ffd045393c54f5e1,tycho-oo-11,329,Jupiter,ecliptic_latitude,reduction,1° 30′,3/2,1589-02-21,,,,,,1/2
@@ -155,7 +194,20 @@ assertion-v11-db3425e9355493add00d,tycho-oo-11,334,Mars,ecliptic_latitude,reduct
 assertion-v11-4fe291974f019a6f79df,tycho-oo-11,334,Mars,ecliptic_longitude,reduction,0° 43½′,8429/40,1589-04-24,,,assertion-v11-3748ed5d391929f73549,10^h^ 36^m^,38160,1
 assertion-v11-97efeba5a48590fba8cb,tycho-oo-11,334,Mars,ecliptic_latitude,reduction,0° 33⅓′,5/9,1589-04-26,,,assertion-v11-5f7cf10a472fee17734b,11^h^ 14^m^,40440,1
 assertion-v11-480e0600888a3c85cdc3,tycho-oo-11,334,Mars,ecliptic_longitude,reduction,0° 2½′,5041/24,1589-04-26,,,assertion-v11-5f7cf10a472fee17734b,11^h^ 14^m^,40440,1
+assertion-v12-dc22c5575a72b0683a66,tycho-oo-12,32,Saturn,ecliptic_longitude,reduction,27° 41⅚′ ♊,31571/360,1590-08-30,,,,,,1
+assertion-v12-1b75a9a55c18a4788e86,tycho-oo-12,71,Venus,ecliptic_longitude,reduction,7° 48½′ ♌,15337/120,1590-09-01,morning,,,,,1
+assertion-v12-5a8befa8d2a979f9cd9e,tycho-oo-12,33,Saturn,ecliptic_longitude,reduction,28° 7′ 10″ ♊,31723/360,1590-09-07,,,,,,1
+assertion-v12-013811368e750ae23948,tycho-oo-12,29,Moon,ecliptic_longitude,reduction,24° 36′ ♊,423/5,1590-12-28,,,,,,1/5
+assertion-v12-43a495d329d8824686bd,tycho-oo-12,29,Moon,ecliptic_longitude,reduction,24° 46′ ♊,2543/30,1590-12-28,,,,,,1/5
+assertion-v12-7aae4e514f645bdf477d,tycho-oo-12,29,Moon,ecliptic_longitude,reduction,24° 44′ ♊,1271/15,1590-12-28,,,,,,1/5
+assertion-v12-7cd8e9ddf1c8ad476915,tycho-oo-12,29,Moon,ecliptic_longitude,reduction,24° 49′ 30″ ♊,3393/40,1590-12-28,,,,,,1/5
+assertion-v12-a3d3fd1917dc66bb5da5,tycho-oo-12,29,Moon,ecliptic_longitude,reduction,24° 38′ 35″ ♊,60943/720,1590-12-28,,,,,,1/5
+assertion-v12-de22c343ded6866f0e7e,tycho-oo-12,119,Moon,ecliptic_longitude,reduction,26° 48⅙′ ♍,63649/360,1591-01-05,,,,,,1/3
+assertion-v12-e036aab1d2bea1275949,tycho-oo-12,119,Moon,ecliptic_longitude,reduction,26° 46⅙′ ♍,63637/360,1591-01-05,,,,,,1/3
+assertion-v12-e9302dbd78528cc8afa7,tycho-oo-12,119,Moon,ecliptic_longitude,reduction,26° 56′ 27″ ♍,212329/1200,1591-01-05,,,,,,1/3
 assertion-v12-6d417af0789a858f202f,tycho-oo-12,161,Mercury,ecliptic_longitude,reduction,29° 50′ 8″ ♓,80963/225,1591-02-20,,,,,,1
+assertion-v12-0a61be4431f962d84326,tycho-oo-12,135,Jupiter,ecliptic_longitude,reduction,14° 16′ 8″ ♏,100921/450,1591-04-14,,,,,,1/2
+assertion-v12-22ccdc8cf6fe2c4b48eb,tycho-oo-12,138,Jupiter,ecliptic_longitude,reduction,14° 16⅙′ ♏,80737/360,1591-04-14,,,,,,1/2
 assertion-v12-364b118445b420e2c87c,tycho-oo-12,140,Mars,ecliptic_latitude,reduction,1° 24¾′ south,-113/80,1591-04-29,after_midnight,,,,,1/2
 assertion-v12-fdfd36c6889366231d4e,tycho-oo-12,151,Mars,ecliptic_latitude,reduction,1° 24¾′ south,-113/80,1591-04-29,,Julian,assertion-v12-1fc518125185f553e436,14^h^ 0^m^,50400,1/2
 assertion-v12-26a82b99670d2d524349,tycho-oo-12,140,Mars,ecliptic_longitude,reduction,2° 15⅙′ ♑,98011/360,1591-04-29,after_midnight,,,,,1/2
@@ -203,6 +255,8 @@ assertion-v12-ecd65d5e82e4f605d469,tycho-oo-12,144,Mars,ecliptic_latitude,reduct
 assertion-v12-245732594e8836e6f0da,tycho-oo-12,144,Mars,ecliptic_longitude,reduction,21° 12⅓′ ♐,47017/180,1591-06-28,evening,,,,,1/2
 assertion-v12-58195a88f63bc32a5d26,tycho-oo-12,149,Mars,ecliptic_longitude,reduction,21° 9′ 48″ ♐,78349/300,1591-06-28,night,Gregorian,,,,1/2
 assertion-v12-a9a1f9a501c5d03d14a9,tycho-oo-12,151,Mars,ecliptic_latitude,reduction,4° 50′,-29/6,1591-07-17,,Julian,assertion-v12-7224712d7f0a426bc80a,9^h^ 32^m^,34320,1
+assertion-v12-9442ae978f2c4c44502c,tycho-oo-12,126,Moon,ecliptic_longitude,reduction,0° 42′ 47″ ♓,1190567/3600,1591-08-23,,,,,,1/2
+assertion-v12-95c74da5aca7d934f3a9,tycho-oo-12,126,Moon,ecliptic_longitude,reduction,0° 42′ 47″ ♓,1190567/3600,1591-08-23,,,,,,1/2
 assertion-v12-5512b3a36de295a06c12,tycho-oo-12,151,Mars,ecliptic_latitude,reduction,2° 49¾′,-679/240,1591-09-26,,Julian,assertion-v12-2dd2f1b05b04140ca4a2,7^h^ 0^m^,25200,1/2
 assertion-v12-914776602b989071ce65,tycho-oo-12,145,Mars,ecliptic_latitude,reduction,2° 49¾′ south,-679/240,1591-09-26,evening,,,,,1/2
 assertion-v12-b5afb57988a73a345bef,tycho-oo-12,145,Mars,ecliptic_longitude,reduction,18° 34¼′ ♑,69257/240,1591-09-26,evening,,,,,1/2
@@ -211,14 +265,27 @@ assertion-v12-2ef9f4e04e290e59f17a,tycho-oo-12,153,Venus,ecliptic_latitude,reduc
 assertion-v12-4710359297a4b153d90d,tycho-oo-12,156,Venus,ecliptic_latitude,reduction,3° 30′ 53″,-12653/3600,1591-09-27,,,,,,1/4
 assertion-v12-622bf9e7841ba0e65b34,tycho-oo-12,153,Venus,ecliptic_latitude,reduction,3° 26½′,-413/120,1591-09-27,evening,,,,,1/4
 assertion-v12-c8460f8a084edd2f8080,tycho-oo-12,153,Venus,ecliptic_latitude,reduction,3° 9′ 45″,-253/80,1591-09-27,evening,,,,,1/4
-assertion-v12-2d2fbb8b2a35b64e5855,tycho-oo-12,153,Venus,ecliptic_longitude,reduction,0° 31′ 43″ ♐,865903/3600,1591-09-27,evening,,assertion-v12-075c07eda24d133d4346,6^h^ 11^m^,22260,1
+assertion-v12-2d2fbb8b2a35b64e5855,tycho-oo-12,153,Venus,ecliptic_longitude,reduction,0° 31′ 43″ ♐,865903/3600,1591-09-27,evening,,assertion-v12-075c07eda24d133d4346,6^h^ 11^m^,22260,1/2
+assertion-v12-821fa3e0f32a1741d5b8,tycho-oo-12,156,Venus,ecliptic_longitude,reduction,3° 31′ 43″ ♐,876703/3600,1591-09-27,,,,,,1/2
+assertion-v12-47aec6114b07be949b3c,tycho-oo-12,128,Saturn,ecliptic_longitude,reduction,12° 50′ ♋,617/6,1591-10-25,,,,,,1
+assertion-v12-6d3f9e53704625395e50,tycho-oo-12,155,Venus,ecliptic_longitude,reduction,3° 45⅓′ ♑,12319/45,1591-11-10,evening,,assertion-v12-8a466fdf2006ba52ba8b,5^h^ 20^m^,19200,1/2
+assertion-v12-84f5ffcf3f476cec513e,tycho-oo-12,156,Venus,ecliptic_longitude,reduction,3° 45⅓′ ♑,12319/45,1591-11-10,,,,,,1/2
+assertion-v12-3195a43d1dd6410ddd7c,tycho-oo-12,133,Saturn,ecliptic_longitude,reduction,10° 44½′ ♋,12089/120,1591-12-04,,,,,,1
+assertion-v12-2fd079f3032a06bbc3c3,tycho-oo-12,129,Saturn,ecliptic_longitude,reduction,10° 44½′ ♋,12089/120,1591-12-06,,,,,,1/3
+assertion-v12-c45d01d9902e83f0c831,tycho-oo-12,130,Saturn,ecliptic_longitude,reduction,10° 36′ ♋,503/5,1591-12-06,,,,,,1/3
+assertion-v12-e1cef528300007b98875,tycho-oo-12,130,Saturn,ecliptic_longitude,reduction,10° 40⅚′ ♋,7249/72,1591-12-06,,,,,,1/3
+assertion-v12-32c8d44fc5b51e6ff47a,tycho-oo-12,130,Saturn,ecliptic_longitude,reduction,10° 21′ ♋,2007/20,1591-12-09,,,,,,1
 assertion-v12-25b3c335c1d1b5b84423,tycho-oo-12,151,Mars,ecliptic_latitude,reduction,0° 16½′ south,-11/40,1591-12-10,,Julian,assertion-v12-9f02e3ddba1f20e7c60f,5^h^ 26^m^,19560,1/2
 assertion-v12-fb26cb00fa763254ec04,tycho-oo-12,147,Mars,ecliptic_latitude,reduction,0° 16′ 28″ south,-247/900,1591-12-10,evening,,,,,1/2
 assertion-v12-502f8e9e8500e2094440,tycho-oo-12,151,Mars,ecliptic_longitude,reduction,10° 3½′ ♓,40807/120,1591-12-10,,Julian,assertion-v12-9f02e3ddba1f20e7c60f,5^h^ 26^m^,19560,1/2
 assertion-v12-8003cf699fc683aee67f,tycho-oo-12,147,Mars,ecliptic_longitude,reduction,10° 3′ 33″ ♓¹,408071/1200,1591-12-10,evening,,,,,1/2
+assertion-v12-a36055ed8205c5d75bcc,tycho-oo-12,131,Saturn,ecliptic_longitude,reduction,10° 16′ 26″ ♋,180493/1800,1591-12-10,,,,,,1
 assertion-v12-95c2e30d6694b6abb8f9,tycho-oo-12,126,Moon,ecliptic_latitude,reduction,4° 42⅓′,-847/180,1591-12-16,,,,,,1/2
 assertion-v12-96eb7397dddacbad75b0,tycho-oo-12,126,Moon,ecliptic_latitude,reduction,4° 41⅙′,-1687/360,1591-12-16,,,,,,1/2
-assertion-v12-2d4b6a421be0d40d02e4,tycho-oo-12,126,Moon,ecliptic_longitude,reduction,18° 18′ ♉,483/10,1591-12-16,,,,,,1
+assertion-v12-1f526ac53cd44ead28b3,tycho-oo-12,126,Moon,ecliptic_longitude,reduction,18° 7¾′ ♉,11551/240,1591-12-16,,,,,,1/2
+assertion-v12-2d4b6a421be0d40d02e4,tycho-oo-12,126,Moon,ecliptic_longitude,reduction,18° 18′ ♉,483/10,1591-12-16,,,,,,1/2
+assertion-v12-08dff976711119ad4018,tycho-oo-12,131,Saturn,ecliptic_longitude,reduction,9° 47⅔′ ♋,17963/180,1591-12-16,,,,,,1
+assertion-v12-58d9abf23196c277c66a,tycho-oo-12,132,Saturn,ecliptic_longitude,reduction,9° 23′ ♋,5963/60,1591-12-21,,,,,,1
 assertion-v12-8507838012fcead3ded8,tycho-oo-12,220,Mars,ecliptic_latitude,reduction,0° 6¾′ north,9/80,1592-02-03,,,assertion-v12-b93f1bbb2bb7bc4d024c,6^h^ 6^m^,21960,1
 assertion-v12-6861bbd161a39fc7ca2a,tycho-oo-12,220,Mars,ecliptic_longitude,reduction,19° 17⅖′ ♈,1929/100,1592-02-03,,,assertion-v12-b93f1bbb2bb7bc4d024c,6^h^ 6^m^,21960,1
 assertion-v12-1999b95a2a47af879836,tycho-oo-12,225,Mercury,ecliptic_latitude,reduction,0° 50′ 33″ north,337/400,1592-02-03,,,assertion-v12-414ed165c4a0d413d751,5⅔^h^,20400,1/3
@@ -232,6 +299,14 @@ assertion-v12-7e56614f7445da7dfed7,tycho-oo-12,226,Mercury,ecliptic_latitude,red
 assertion-v12-4abe621e735604ed1fe4,tycho-oo-12,226,Mercury,ecliptic_longitude,reduction,15° 18⅓′ ♓,12431/36,1592-02-06,,,assertion-v12-dd6d7b121dbc39084f6f,5^h^ 52^m^,21120,1/3
 assertion-v12-8e1b9d8f30d9cd7c9195,tycho-oo-12,226,Mercury,ecliptic_longitude,reduction,15° 23½′ ♓,41447/120,1592-02-06,,,assertion-v12-25552a2aea6bb79d542e,5^h^ 54^m^,21240,1/3
 assertion-v12-c9c3ee9f415877aba50f,tycho-oo-12,226,Mercury,ecliptic_longitude,reduction,15° 19¼′ ♓,82877/240,1592-02-06,,,assertion-v12-25552a2aea6bb79d542e,5^h^ 54^m^,21240,1/3
+assertion-v12-afb2d8685fbdcdda9ff2,tycho-oo-12,192,Moon,ecliptic_longitude,reduction,7° 50⅔′ ♋,4403/45,1592-02-12,,,,,,1/2
+assertion-v12-d8fe457afa8974f4eb65,tycho-oo-12,192,Moon,ecliptic_longitude,reduction,7° 57′ 36″ ♋,2449/25,1592-02-12,,,,,,1/2
+assertion-v12-2f831f2b43675a780faf,tycho-oo-12,206,Moon,ecliptic_longitude,reduction,24° 38⅗′ ♊,25393/300,1592-08-21,,,,,,1
+assertion-v12-2b0bb10d85d719d51856,tycho-oo-12,209,Moon,ecliptic_longitude,reduction,1° 47′ ♑,16307/60,1592-09-04,,,,,,1/3
+assertion-v12-ab2960632160bcbc49e1,tycho-oo-12,209,Moon,ecliptic_longitude,reduction,1° 51′ 15″ ♑,13049/48,1592-09-04,,,,,,1/3
+assertion-v12-eae160f74df6f5f85c2c,tycho-oo-12,209,Moon,ecliptic_longitude,reduction,1° 51¼′ ♑,13049/48,1592-09-04,,,,,,1/3
+assertion-v12-c5da7d5f568215eef64e,tycho-oo-12,270,Jupiter,ecliptic_latitude,reduction,0° 0¾′,1/80,1593-03-15,,,,,,1
+assertion-v12-6da1783f51a2c00fcd00,tycho-oo-12,270,Jupiter,ecliptic_longitude,reduction,19° 26′ ♑,8683/30,1593-03-15,,,,,,1
 assertion-v12-2f849f57a5c5af52f5d0,tycho-oo-12,280,Jupiter,ecliptic_latitude,reduction,0° 17′ 0″,-17/60,1593-06-29,,,assertion-v12-3204fbc8d586db76aa7f,3½^h^,12600,1/3
 assertion-v12-de6c4f6621eaf10c59bb,tycho-oo-12,279,Jupiter,ecliptic_latitude,reduction,0° 13′ 50″ south,-83/360,1593-06-29,,,,,,1/3
 assertion-v12-ea2cf512bdfdfce6f0bc,tycho-oo-12,280,Jupiter,ecliptic_latitude,reduction,0° 17′,-17/60,1593-06-29,,,assertion-v12-e1abe8ae387ce874b7cf,12^h^,43200,1/3
@@ -297,6 +372,10 @@ assertion-v12-943d9d1207d4aafe63fc,tycho-oo-12,298,Mars,ecliptic_longitude,reduc
 assertion-v12-fdd59a62bc609bdfd230,tycho-oo-12,298,Mars,ecliptic_longitude,reduction,9° 45′ 55″ ♈,7031/720,1593-12-19,,,assertion-v12-22fb9e7c868286954bd4,6^h^ 20^m^,22800,1/4
 assertion-v12-a6023fa7972789e76466,tycho-oo-12,299,Mars,ecliptic_latitude,reduction,0° 24′ 40″ north,37/90,1593-12-30,,,assertion-v12-e7f2c76b58fe186317f6,5½^h^,19800,1
 assertion-v12-9f2155c245ad798060ae,tycho-oo-12,299,Mars,ecliptic_longitude,reduction,16° 2′ 23″ ♈,57743/3600,1593-12-30,,,assertion-v12-e7f2c76b58fe186317f6,5½^h^,19800,1
+assertion-v12-2395326bbcae38f78b89,tycho-oo-12,332,Saturn,ecliptic_longitude,reduction,7° 45′ 0″ ♌,511/4,1594-01-14,,,,,,1/3
+assertion-v12-770a2b2c689fc1791ec1,tycho-oo-12,332,Saturn,ecliptic_longitude,reduction,7° 26¾′ ♌,30587/240,1594-01-14,,,,,,1/3
+assertion-v12-f4554ea5fa3beb431025,tycho-oo-12,331,Saturn,ecliptic_longitude,reduction,7° 45′ 0″ ♌,511/4,1594-01-14,,,,,,1/3
+assertion-v12-4ad8a5078011080a5e52,tycho-oo-12,341,Jupiter,ecliptic_longitude,reduction,18° 43⅚′ ♒,114743/360,1594-10-28,,,,,,1
 assertion-v12-03adb3a280ed627e4aa5,tycho-oo-12,347,Mars,ecliptic_latitude,reduction,0° 19½′ north,13/40,1594-11-29,morning,,assertion-v12-ad622852fdf73eb65166,6^h^ 40^m^,24000,1/3
 assertion-v12-3335323065db71f8a8ea,tycho-oo-12,347,Mars,ecliptic_latitude,reduction,0° 20½′ north,41/120,1594-11-29,morning,,assertion-v12-01b5c4ad739d98d3c961,6⅗^h^,23760,1/3
 assertion-v12-bd01d852924fcacfae10,tycho-oo-12,347,Mars,ecliptic_latitude,reduction,0° 26½′ north,53/120,1594-11-29,morning,,assertion-v12-01b5c4ad739d98d3c961,6⅗^h^,23760,1/3
@@ -307,10 +386,36 @@ assertion-v12-96c4893a358265bb9bcd,tycho-oo-12,348,Mars,ecliptic_latitude,reduct
 assertion-v12-fc5e3233e29ea376eadf,tycho-oo-12,348,Mars,ecliptic_latitude,reduction,0° 19′ 34″ north,587/1800,1594-12-10,morning,,assertion-v12-89cb311198027a14efda,7^h^ 15^m^,26100,1/2
 assertion-v12-10d849169be2a41a51ca,tycho-oo-12,348,Mars,ecliptic_longitude,reduction,26° 5′ ♏,2833/12,1594-12-10,morning,,assertion-v12-89cb311198027a14efda,7^h^ 15^m^,26100,1/2
 assertion-v12-f938f2a56152a71c0f71,tycho-oo-12,348,Mars,ecliptic_longitude,reduction,26° 2′ 34″ ♏,424877/1800,1594-12-10,morning,,assertion-v12-89cb311198027a14efda,7^h^ 15^m^,26100,1/2
+assertion-v12-5c43c41293b119723f34,tycho-oo-12,330,Moon,ecliptic_longitude,reduction,6° 47¾′ ♈,1631/240,1594-12-10,,,,,,1/2
+assertion-v12-96e92799782d9b90cb79,tycho-oo-12,323,Moon,ecliptic_longitude,reduction,6° 47¾′ ♈,1631/240,1594-12-10,,,,,,1/2
+assertion-v12-42d378d26c02baeaf212,tycho-oo-12,337,Saturn,ecliptic_longitude,reduction,24° 30⅓′ ♌,26011/180,1594-12-10,,,,,,1
+assertion-v12-5ad16123c31fc21910ec,tycho-oo-12,324,Moon,ecliptic_longitude,reduction,19° 20⅔′ ♈,1741/90,1594-12-11,,,,,,1/2
+assertion-v12-db062d9cb40297d49d06,tycho-oo-12,330,Moon,ecliptic_longitude,reduction,19° 20⅔′ ♈,1741/90,1594-12-11,,,,,,1/2
+assertion-v12-a50ba8d5557105d4212a,tycho-oo-12,330,Moon,ecliptic_longitude,reduction,29° 5⅓′ ♉,2659/45,1594-12-14,,,,,,1
+assertion-v12-1a1d03b79eac2de02da5,tycho-oo-12,325,Moon,ecliptic_longitude,reduction,29° 5⅓′ ♉,2659/45,1594-12-15,,,,,,1/3
+assertion-v12-6a0dc52f5732ac245871,tycho-oo-12,330,Moon,ecliptic_longitude,reduction,13° 13⅚′ ♊,26363/360,1594-12-15,,,,,,1/3
+assertion-v12-b57acae55d7c402fab64,tycho-oo-12,325,Moon,ecliptic_longitude,reduction,13° 13′ 50″ ♊,26363/360,1594-12-15,,,,,,1/3
+assertion-v12-484a192532b216d82b56,tycho-oo-12,326,Moon,ecliptic_longitude,reduction,13° 49½′ ♌,5353/40,1594-12-20,,,,,,1/2
+assertion-v12-b54a87bcf60f5c5211f8,tycho-oo-12,330,Moon,ecliptic_longitude,reduction,13° 49½′ ♌,5353/40,1594-12-20,,,,,,1/2
+assertion-v12-448f8ba0225114d8b244,tycho-oo-12,327,Moon,ecliptic_longitude,reduction,29° 39½′ ♌,17959/120,1594-12-21,,,,,,1/3
+assertion-v12-c3399ea6ad3c4d3ba41e,tycho-oo-12,330,Moon,ecliptic_longitude,reduction,29° 44½′ ♌,17969/120,1594-12-21,,,,,,1/3
+assertion-v12-f53dcbd2ef1699bd1894,tycho-oo-12,327,Moon,ecliptic_longitude,reduction,29° 38½′ ♌,17957/120,1594-12-21,,,,,,1/3
+assertion-v12-a300b04ecda02d67aef3,tycho-oo-12,328,Moon,ecliptic_longitude,reduction,14° 28¾′ ♍,7895/48,1594-12-22,,,,,,1/2
+assertion-v12-ee2d8e98e1ae23ffb679,tycho-oo-12,330,Moon,ecliptic_longitude,reduction,14° 28¾′ ♍,7895/48,1594-12-22,,,,,,1/2
+assertion-v12-60bb41635f5d47e4aa48,tycho-oo-12,328,Moon,ecliptic_longitude,reduction,29° 20⅗′ ♍,53803/300,1594-12-23,,,,,,1/3
+assertion-v12-acaee34388cc3afd3734,tycho-oo-12,330,Moon,ecliptic_longitude,reduction,29° 27⅚′ ♍,64607/360,1594-12-23,,,,,,1/3
+assertion-v12-f6f844f82f1368660223,tycho-oo-12,328,Moon,ecliptic_longitude,reduction,29° 27⅚′ ♍,64607/360,1594-12-23,,,,,,1/3
+assertion-v12-2f8bdd84e7ba95c0a565,tycho-oo-12,330,Moon,ecliptic_longitude,reduction,12° 3⅓′ ♏,3997/18,1594-12-26,,,,,,1/2
+assertion-v12-739045fbe756ab059d7a,tycho-oo-12,329,Moon,ecliptic_longitude,reduction,12° 3⅓′ ♏,3997/18,1594-12-26,,,,,,1/2
+assertion-v12-6c8ac395b7ed4591235f,tycho-oo-12,330,Moon,ecliptic_longitude,reduction,25° 36′ ♏,1178/5,1594-12-27,,,,,,1/3
+assertion-v12-e414777aa2763ccb5802,tycho-oo-12,330,Moon,ecliptic_longitude,reduction,25° 26′ ♏,7063/30,1594-12-27,,,,,,1/3
+assertion-v12-f51bb14623e59dfaa226,tycho-oo-12,330,Moon,ecliptic_longitude,reduction,24° 46′ ♏,7043/30,1594-12-27,,,,,,1/3
+assertion-v12-995b31cdb42f9fbca262,tycho-oo-12,420,Saturn,ecliptic_longitude,reduction,21° 47′ 30″ ♌,3403/24,1595-01-24,,,,,,1
 assertion-v12-5ba2ab5752adcaa9203c,tycho-oo-12,443,Mars,ecliptic_latitude,reduction,2° 0′ south,-2,1595-09-07,morning,,,,,1/2
 assertion-v12-9d076144d4bdc75e932a,tycho-oo-12,443,Mars,ecliptic_latitude,reduction,1° 0′ south,-1,1595-09-07,morning,,,,,1/2
 assertion-v12-20db458f540ce93400c1,tycho-oo-12,443,Mars,ecliptic_longitude,reduction,24⅓° ♉,163/3,1595-09-07,morning,,,,,1/2
 assertion-v12-e804babe099a9bca3e7c,tycho-oo-12,443,Mars,ecliptic_longitude,reduction,24½° ♉,109/2,1595-09-07,morning,,,,,1/2
+assertion-v12-a8266f608f78b724d4f8,tycho-oo-12,474,Venus,ecliptic_longitude,reduction,19° 29¼′ ♍,13559/80,1595-09-22,,,,,,1
 assertion-v12-059112b0c0b9680ae17c,tycho-oo-12,445,Mars,ecliptic_longitude,reduction,26° 6½′ ♉,6733/120,1595-09-30,before_noon,,assertion-v12-a34dc2b7c78cca0e06f2,4^h^,14400,1
 assertion-v12-f9c426621027d177597c,tycho-oo-12,446,Mars,ecliptic_longitude,reduction,23° 52½′ ♉,431/8,1595-10-12,evening,,,,,1
 assertion-v12-1eb4b7b5b0f47732a503,tycho-oo-12,446,Mars,ecliptic_longitude,reduction,22° 55¾′ ♉,12703/240,1595-10-16,morning,,assertion-v12-36b6ecde0caa664bccb6,3^h^ 35^m^,12900,1
@@ -318,6 +423,8 @@ assertion-v12-80464e7fd0ae59a372d4,tycho-oo-12,447,Mars,ecliptic_latitude,reduct
 assertion-v12-e3c272f19809f7b519a3,tycho-oo-12,447,Mars,ecliptic_latitude,reduction,0° 13′ 0″ south,-13/60,1595-10-25,morning,,,,,1/2
 assertion-v12-8fad832b40a7dee4ed8d,tycho-oo-12,447,Mars,ecliptic_longitude,reduction,19° 53′ 0″ ♉,2993/60,1595-10-25,morning,,assertion-v12-00c2cfb8d02e00670f31,6¾^h^,24300,1/2
 assertion-v12-e12465198fe70aae5c47,tycho-oo-12,447,Mars,ecliptic_longitude,reduction,19° 52′ 0″ ♉,748/15,1595-10-25,morning,,,,,1/2
+assertion-v13-e38df5e05857f7543a8c,tycho-oo-13,52,Venus,ecliptic_longitude,reduction,13 16 0 ♌,1999/15,1596-06-11,,,,,,1
+assertion-v13-6aa9ee4613e52e6bbc00,tycho-oo-13,53,Venus,ecliptic_longitude,reduction,23 3⅚ ♌,51503/360,1596-06-20,,,,,,1
 assertion-v13-268177fcc6839bc50269,tycho-oo-13,154,Mars,ecliptic_longitude,reduction,2° 29′ ♋,5549/60,1597-12-13,after_noon,,assertion-v13-e866513996709b82f114,H. 13 M. 35 p.m.,48900,1/2
 assertion-v13-55e2b8c5e402cbc1f461,tycho-oo-13,151,Mars,ecliptic_longitude,reduction,2 Gr. 28 Mi. ♋,1387/15,1597-12-13,after_noon,,assertion-v13-a0368c4afffaf6856f89,13 hours Mi. 26 p. M.,48360,1/2
 assertion-v13-953c66f64412d4cb581e,tycho-oo-13,180,Mars,ecliptic_latitude,adopted_value,1 18 1 B.,4681/3600,1599-10-20,,,,,,1
@@ -349,3 +456,4 @@ assertion-v13-689838ffec73b92eac8b,tycho-oo-13,224,Mars,ecliptic_latitude,reduct
 assertion-v13-a907b7b0245cac6102a6,tycho-oo-13,224,Mars,ecliptic_latitude,reduction,3 19 45,799/240,1600-03-16,,,,,,1/2
 assertion-v13-0f13396c0aec379a48af,tycho-oo-13,224,Mars,ecliptic_longitude,reduction,29 17 53,429473/3600,1600-03-16,,,,,,1/2
 assertion-v13-28445d5692941516b812,tycho-oo-13,224,Mars,ecliptic_longitude,reduction,29 17 53♋,429473/3600,1600-03-16,,,assertion-v13-9dd7cba65b4645cd3638,H. 9¼,33300,1/2
+assertion-v13-169a4db41aec8e6b7473,tycho-oo-13,273,Mercury,ecliptic_longitude,reduction,29°50′♉,359/6,1601-04-29,,,,,,1

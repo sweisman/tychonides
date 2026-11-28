@@ -28,7 +28,7 @@ from .catalog_release import WORKING_CATALOGUE_VIEW, encoded
 from .core import fraction_text, number
 from .csv_projection import MODEL_FIELDS
 from .date_claims import DAYPARTS
-from .normalization import ANGLE_QUANTITIES, ANGULAR_RATES, normalize_quantity
+from .normalization import ANGLE_QUANTITIES, ANGULAR_RATES, ZODIAC_SIGNS, normalize_quantity
 from .numeric_integrity import NUMBER
 from .vocabulary import load_vocabulary
 
@@ -65,10 +65,19 @@ COMPONENT_ORDER = (
     "proportional_second",
     "mile",
     "mile_minute",
+    "semidiameter",
+    "semidiameter_minute",
+    "semidiameter_second",
     "scalar",
 )
 GROUPED_DIGITS = re.compile(r"(?<=\d),(?=\d{3}(?!\d))")
 PARTS_BETWEEN = " … "  # stands for the printed text between two parts of one value
+# The editor's correction of a printed figure, set after it. A question mark inside the mark
+# means the correction is probable and not certain.
+EDITOR_MARK = re.compile(r"\[recte(\??):([^\]]*)\]")
+UNRESOLVED = "source_notation_unresolved"
+# The longitudes that a reading may count from the start of a named sign.
+SIGNED_LONGITUDES = ("ecliptic_longitude", "orbital_longitude")
 # A record that anything else points to is never merged into another reading.
 REFERENCES = (
     ("groups", "clock_quantity_id"),
@@ -392,6 +401,36 @@ def printed_numbers(text):
     ]
 
 
+def corrected_readings(text):
+    """Every way to read the numbers of an expression that carries the editor's corrections.
+
+    A mark stands after the figure it corrects. A run of its numbers takes the place of a run
+    of the printed numbers that ends at the mark. A queried mark and a mark without numbers
+    correct no number. Without a correction the only reading is the printed one.
+    """
+    readings, at, corrected = [[]], 0, False
+    for mark in EDITOR_MARK.finditer(text):
+        before = printed_numbers(text[at : mark.start()])
+        readings = [reading + before for reading in readings]
+        values = printed_numbers(mark.group(2))
+        if values and "?" not in mark.group():
+            corrected = True
+            runs = [
+                values[first:last]
+                for first in range(len(values))
+                for last in range(first + 1, len(values) + 1)
+            ]
+            readings = [
+                reading[:start] + run
+                for reading in readings
+                for start in range(len(reading))
+                for run in runs
+            ]
+        at = mark.end()
+    rest = printed_numbers(text[at:])
+    return [reading + rest for reading in readings], corrected
+
+
 def run_within(part, whole):
     """Does the sequence stand unbroken inside the other?"""
     return bool(part) and any(
@@ -410,6 +449,109 @@ def printed_in_order(parts, lines):
     return True
 
 
+def standing(expression, lines):
+    """Count the places where the lines print the expression as a number of its own.
+
+    The end of a longer number is another number: "½′" does not stand in "54½′".
+    """
+    count = 0
+    for line in lines:
+        at = line.find(expression)
+        while at >= 0:
+            before = line[max(at - 1, 0) : at]
+            after = line[at + len(expression) : at + len(expression) + 1]
+            if not (expression[0].isnumeric() and before.isdigit()) and not (
+                expression[-1].isdigit() and after.isnumeric()
+            ):
+                count += 1
+            at = line.find(expression, at + 1)
+    return count
+
+
+def corrected_signs(text):
+    """The signs that an unqueried editor's mark of the expression names, by glyph or by name."""
+    return {
+        name
+        for mark in EDITOR_MARK.finditer(text)
+        if "?" not in mark.group()
+        for name, glyph in ZODIAC_SIGNS.items()
+        if glyph in mark.group(2) or re.search(rf"\b{name}\b", mark.group(2))
+    }
+
+
+def restore_sign_origins(db):
+    """Give a longitude back the sign that an edition reading wrote it without.
+
+    Through catalog 1.4.0 an edition reading converted the printed numerals without the sign
+    that the longitude is counted from. The value within the sign stayed, and the place on the
+    ecliptic was dropped. Each version written since the last one that names the sign takes the
+    same conversion again with that sign. A version that is no longer a longitude, or whose
+    value the conversion does not reproduce, stays as it is, and so do the versions after it.
+    """
+    restored = []
+    candidates = [
+        row[0]
+        for row in db.execute(
+            "SELECT DISTINCT quantity_id FROM interpretations "
+            "WHERE json_extract(revision_json,'$.kind')=? "
+            "AND json_extract(normalized_json,'$.zodiac_sign') IS NULL ORDER BY quantity_id",
+            (EDITION_READING,),
+        )
+    ]
+    for identifier in candidates:
+        versions = db.execute(
+            "SELECT version,quantity,subject,reference_object,status,unit,value_exact,"
+            "signed_value_exact,normalized_json,components_json,flags_json,revision_json "
+            "FROM interpretations WHERE quantity_id=? ORDER BY version",
+            (identifier,),
+        ).fetchall()
+        signs = [json.loads(row[8]).get("zodiac_sign") for row in versions]
+        named = [index for index, sign in enumerate(signs) if sign]
+        later = versions[named[-1] + 1 :] if named else []
+        if not later or json.loads(later[0][11] or "{}").get("kind") != EDITION_READING:
+            continue
+        expression, original = db.execute(
+            "SELECT expression,original_json FROM quantities WHERE id=?", (identifier,)
+        ).fetchone()
+        original, changed = json.loads(original), False
+        for row in later:
+            revision = json.loads(row[11] or "{}")
+            if row[1] not in SIGNED_LONGITUDES:
+                break
+            try:
+                trial = normalize_quantity(
+                    dict(
+                        original,
+                        source_expression=revision.get("completed_source_expression", expression),
+                        components=json.loads(row[9]),
+                        quantity=row[1],
+                        subject=row[2],
+                        reference=row[3],
+                        role=revision.get("role", original["role"]),
+                        direction=revision.get("direction", original.get("direction")),
+                        flags=json.loads(row[10]),
+                        zodiac_sign=signs[named[-1]],
+                    )
+                )
+            except ValueError:
+                break
+            if (
+                trial.get("status"),
+                trial.get("unit"),
+                trial.get("magnitude"),
+                trial.get("signed_magnitude"),
+            ) != tuple(row[4:8]):
+                break
+            db.execute(
+                "UPDATE interpretations SET normalized_json=? WHERE quantity_id=? AND version=?",
+                (encoded(trial), identifier, row[0]),
+            )
+            changed = True
+        if changed:
+            restored.append(identifier)
+    return restored
+
+
 def adjacent(first, second):
     """True for two printed pages numbered one apart."""
     try:
@@ -422,7 +564,11 @@ def apply_edition_readings(db, decisions: Iterable[dict], editions: Mapping):
     """Give each reading the whole expression that its line of the bound edition prints.
 
     The earlier expression must be a part of the printed one, or must no longer stand on the
-    cited lines. The reviewed components must carry the printed numerals in order, and the
+    cited lines. The end of a longer number is not that expression. Where the lines still print
+    it as the reading of other records, the decision names each of them, and each must hold
+    that expression on the same page.
+
+    The reviewed components must carry the printed numerals in order, and the
     value comes from the same conversion as every other reading. A longer expression with a
     number that no component can hold keeps no value. A record named as absorbed must hold
     nothing but the rest of the printed expression, or, on the page before or after, one end
@@ -434,8 +580,24 @@ def apply_edition_readings(db, decisions: Iterable[dict], editions: Mapping):
     A value that the page prints in parts, with other text between them or on neighboring
     lines, is decided with its parts. The expression is then the parts in printed order with
     an ellipsis for what stands between, and the cited lines must print them in that order.
+
+    Where the edition sets the editor's correction after a printed figure, the expression keeps
+    the figure with its mark and the components carry the corrected numbers: a run of the
+    numbers of the mark in place of a run of printed numbers that ends at the mark. The record
+    of the revision says so. A queried correction is not taken, and the components are then the
+    printed numbers. A reading that intake left as unresolved notation loses that flag when it
+    takes components from a line that no longer queries the figure.
+
+    A longitude counted from the start of a named sign keeps that sign. Where the editor's
+    unqueried mark corrects the sign itself, a decision on the sign moves the longitude to the
+    sign that the mark prints, and the record of the revision keeps both signs. Before anything
+    is applied, a longitude that an earlier edition reading wrote without its sign takes it
+    back.
     """
     vocabulary = load_vocabulary("historical")
+    # Earlier edition readings are first made whole, so that each new one starts from a
+    # longitude with its sign.
+    restore_sign_origins(db)
     revised_ids, absorbed_ids = [], []
     for decision in decisions:
         identifier = decision["quantity_id"]
@@ -476,9 +638,20 @@ def apply_edition_readings(db, decisions: Iterable[dict], editions: Mapping):
             or not printed_in_order(parts, cited)
         ):
             raise ValueError("The cited lines do not print these parts in order: " + identifier)
-        if old not in new and any(old in line for line in cited):
+        named = list(decision.get("standing", ()))
+        if (
+            len(set(named)) != len(named)
+            or identifier in named
+            or (named and old in new)
+            or any(
+                (other["source_id"], other["printed_page"], flat(other["expression"]))
+                != (current["source_id"], current["printed_page"], old)
+                for other in (current_reading(db, other_id) for other_id in named)
+            )
+            or (old not in new and standing(old, cited) != len(named))
+        ):
             raise ValueError("The cited lines still print the earlier reading: " + identifier)
-        printed = printed_numbers(new)
+        readings, corrected = corrected_readings(new)
         if any(key not in COMPONENT_ORDER for key in components) or (
             components
             and [
@@ -486,16 +659,45 @@ def apply_edition_readings(db, decisions: Iterable[dict], editions: Mapping):
                 for key in COMPONENT_ORDER
                 if key in components
             ]
-            != printed
+            not in readings
         ):
             raise ValueError("Components differ from the printed numerals: " + identifier)
         original = json.loads(current["original_json"])
         kept = carried(current)
+        flags = json.loads(current["flags_json"])
+        # A figure that intake left unresolved is settled once the line prints it without a query.
+        settled = (
+            bool(components)
+            and not held
+            and UNRESOLVED in flags
+            and "[?]" not in EDITOR_MARK.sub("", new)
+        )
+        # A longitude counted from a named sign keeps that sign. The editor's correction of the
+        # sign moves it only where the decision says so and the mark prints the corrected sign.
+        sign = json.loads(current["normalized_json"]).get("zodiac_sign")
+        turn = decision.get("sign")
+        if turn is not None and (
+            tuple(sorted(turn)) != ("previous", "revised")
+            or sign is None
+            or turn["previous"] != sign
+            or turn["revised"] == sign
+            or turn["revised"] not in corrected_signs(new)
+            or revised["quantity"] not in SIGNED_LONGITUDES
+        ):
+            raise ValueError("The line does not print this correction of the sign: " + identifier)
 
-        def converted(expression, parts, typing, original=original, kept=kept):
+        def converted(
+            expression, parts, typing, settled=False, sign=None, original=original, kept=kept
+        ):
+            origin = (
+                dict(zodiac_sign=sign)
+                if sign is not None and typing["quantity"] in SIGNED_LONGITUDES
+                else {}
+            )
             return normalize_quantity(
                 dict(
                     original,
+                    **origin,
                     source_expression=expression,
                     components=parts,
                     quantity=typing["quantity"],
@@ -503,10 +705,15 @@ def apply_edition_readings(db, decisions: Iterable[dict], editions: Mapping):
                     reference=typing["reference"],
                     role=typing["role"],
                     direction=kept["direction"],
+                    flags=[
+                        flag
+                        for flag in original.get("flags", [])
+                        if not (settled and flag == UNRESOLVED)
+                    ],
                 )
             )
 
-        frozen = converted(current["expression"], held, previous)
+        frozen = converted(current["expression"], held, previous, sign=sign)
         # A reading that intake marked incomplete has no value to reproduce. Only a longer
         # printed expression can complete it.
         open_reading = current["status"] == "incomplete" and old != new and old in new
@@ -522,7 +729,13 @@ def apply_edition_readings(db, decisions: Iterable[dict], editions: Mapping):
             current["signed_value_exact"],
         ):
             raise ValueError("The conversion does not reproduce the frozen reading: " + identifier)
-        trial = converted(decision["expression"], components, revised)
+        trial = converted(
+            decision["expression"],
+            components,
+            revised,
+            settled,
+            sign=turn["revised"] if turn else sign,
+        )
         if components:
             sound = trial.get("status") == "exact"
         elif held:  # The longer expression has a number that no component can hold.
@@ -590,6 +803,14 @@ def apply_edition_readings(db, decisions: Iterable[dict], editions: Mapping):
         )
         if revised != previous:
             revision.update(previous=previous, revised=revised)
+        if components and corrected:
+            revision["editor_correction"] = True
+        if turn is not None:
+            revision.update(
+                zodiac_sign=turn["revised"],
+                previous_zodiac_sign=turn["previous"],
+                editor_correction=True,
+            )
         if absorbed:
             revision["absorbed_readings"] = absorbed
         db.execute(
@@ -606,7 +827,9 @@ def apply_edition_readings(db, decisions: Iterable[dict], editions: Mapping):
                 trial["signed_magnitude"],
                 encoded(trial),
                 encoded(components),
-                current["flags_json"],
+                encoded([flag for flag in flags if flag != UNRESOLVED])
+                if settled
+                else current["flags_json"],
                 encoded(revision),
             ),
         )

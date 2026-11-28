@@ -13,13 +13,13 @@ II,sparse,mean Sun opposite Mars at the anchor,0.138,0.273,0.175,0.065
 II,sparse,apsidal line 20 degrees earlier,0.079,0.137,0.081,0.065
 II,sparse,apsidal line 10 degrees earlier,0.120,0.223,0.117,0.065
 II,sparse,apsidal line 10 degrees later,0.285,0.449,0.252,0.065
-III,main,baseline,0.698,0.707,0.628,0.626
-III,main,every date read as Gregorian,2.687,2.695,2.701,2.687
-III,main,every row at local noon,0.708,0.716,0.636,0.633
-III,main,mean Sun opposite Mars at the anchor,0.628,0.630,0.628,0.626
-III,main,apsidal line 20 degrees earlier,0.728,0.703,0.632,0.626
-III,main,apsidal line 10 degrees earlier,0.726,0.722,0.632,0.626
-III,main,apsidal line 10 degrees later,0.656,0.664,0.629,0.626
+III,main,baseline,0.701,0.710,0.630,0.627
+III,main,every date read as Gregorian,2.683,2.691,2.697,2.683
+III,main,every row at local noon,0.710,0.719,0.637,0.634
+III,main,mean Sun opposite Mars at the anchor,0.629,0.632,0.630,0.627
+III,main,apsidal line 20 degrees earlier,0.731,0.706,0.633,0.627
+III,main,apsidal line 10 degrees earlier,0.729,0.725,0.634,0.627
+III,main,apsidal line 10 degrees later,0.658,0.667,0.630,0.627
 IV,sparse,baseline,0.075,0.053,0.060,0.056
 IV,sparse,every date read as Gregorian,2.839,2.827,2.776,2.836
 IV,sparse,every row at local noon,0.172,0.157,0.140,0.163

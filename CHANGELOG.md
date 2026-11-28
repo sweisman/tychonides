@@ -1,5 +1,33 @@
 # Catalog releases
 
+## 1.4.1
+
+This release reads two books again from their rebuilt editions, types 1,292
+log values that print a sign of the zodiac, and repairs a fault of release
+1.4.0. In Tycho’s logs, 1,292 values that the catalog held as untyped
+expressions become longitudes within their printed sign: 879 reductions, 240
+predictions, 141 of them with the name of their table, 103 inputs of a
+reckoning, and 70 recorded coordinates. 536 such values stay untyped. The
+editions of Longomontanus’s *Astronomia Danica* and of the *Progymnasmata*
+were rebuilt on November 27, after every fraction of the first was checked
+and tables of both were repaired. 281 readings take the expression that their
+line now prints, 211 in the *Astronomia Danica* and 70 in the
+*Progymnasmata*. 246 of them change their value, 13 gain one, and one loses
+it. Where the edition sets its editor’s correction beside a printed figure,
+the value now follows the correction and the expression keeps both: 143
+figures and 6 signs of the zodiac. A queried correction is not applied. Where
+the mark gives Dreyer’s recomputation of a figure that Tycho published, the
+catalog keeps the published figure. The release adds 20 readings of the
+*Astronomia Danica* that the catalog did not hold, among them an observation
+of Saturn on March 17, 1591, and merges two records into the reading they
+are part of. In release 1.4.0, 17 longitudes of the books had lost their sign
+of the zodiac in the `normalized_json` of the database, when an earlier
+revision gave them the expression of their line. Their exact values and the
+CSV were not affected, and this release restores the sign. Every revision
+keeps the earlier interpretation and the identity. The release contains
+**710,213 quantities and 115,972 source groups**.
+[Status and limits](docs/status.md)
+
 ## 1.4.0
 
 This release records the table or ephemeris behind the printed predictions

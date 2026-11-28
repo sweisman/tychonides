@@ -308,7 +308,10 @@ An edition reading is the third kind. It gives a reading the whole expression
 that its line of the bound edition prints, where the catalog held a part of
 that expression or a reading that the edition has since corrected. The earlier
 expression must be a part of the printed one or must no longer stand on the
-cited line. The reviewed components must carry the printed numerals in order,
+cited line. The end of a longer number is not that expression. Where the line
+still prints it as the reading of other records, the decision names each of
+them, and each must hold that expression on the same page. The reviewed
+components must carry the printed numerals in order,
 and the value comes from the same conversion as every other reading. A whole
 expression with a number that no component can hold keeps no value. A value
 that the page prints in parts, with other text between them or on separate
@@ -320,6 +323,27 @@ record of a value that its cell prints once. In that last case the reading
 keeps its expression and value and changes only by the record it takes in. The
 reading that remains lists each such record with its identifier, expression,
 and value.
+
+An edition sets the editor's correction after a printed figure as
+`N [recte: X]`. An edition reading keeps the figure and its mark in the
+expression, and the value follows the correction: a run of the numbers of the
+mark takes the place of a run of printed numbers that ends at the mark. The
+review records `editor_correction: true`, and `previous_value_exact` keeps the
+value of the printed figure. A mark that stands apart from its figure, such as
+a note at the end of a table row, is decided in parts. A queried mark
+(`[recte: X?]`) is not taken, and the components stay the printed numbers.
+Nor is a mark that reports a later editor’s recomputation of the author’s own
+result, such as Dreyer’s notes on positions in Tycho’s star catalog. There
+the reading keeps the figure that the work published, and the editor’s figure
+stays a separate record. A reading that intake left as `source_notation_unresolved` loses that flag when
+it takes components from a line that no longer queries the figure.
+
+A longitude counted from the start of a named sign keeps that sign through an
+edition reading. Where the editor's unqueried mark corrects the sign itself, a
+decision on the sign moves the longitude to the sign that the mark prints. The
+review then gives `zodiac_sign` and `previous_zodiac_sign`. Through catalog
+1.4.0 an edition reading wrote such a longitude without its sign. Those
+versions take the sign back before new edition readings are applied.
 
 The catalog records each revision as a new interpretation version. Its
 `interpretation_review` gives the kind (`reviewed_reading_revision`,

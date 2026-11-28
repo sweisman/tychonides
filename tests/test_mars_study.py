@@ -48,6 +48,34 @@ class MarsSelectionTests(unittest.TestCase):
             [row["number"] for row in rows if row["date_basis"] != "printed date"], ["X"]
         )
 
+    def test_a_cell_that_the_edition_corrected_is_read_from_its_reading(self):
+        from mars_select import current_cells
+
+        # The row context quotes the cells as the edition printed them at intake. Each reading
+        # gives its expression now and at intake.
+        eighth = {8: "0 · 9 6 40", 9: "4 · 8 20 0", 10: "28 8 40", 11: "♉ 17 29½", 12: "1¼ −"}
+        readings = [
+            ("0 · 9 6 40", "0 · 9 6 40"),
+            ("0 | 40", "0 | 40"),
+            ("4 · 8 20 0", "4 · 8 20 0"),
+            ("28 8 40", "28 8 40"),
+            ("1½ −", "1¼ −"),
+            ("♉ 17 29⅙", "♉ 17 29½"),
+        ]
+        self.assertEqual(
+            current_cells(eighth, readings),
+            {8: "0 · 9 6 40", 9: "4 · 8 20 0", 10: "28 8 40", 11: "♉ 17 29⅙", 12: "1½ −"},
+        )
+        # The observed place of the twelfth row changed and the computed one, printed with the
+        # same figures, did not. The observed reading is not among the readings passed.
+        twelfth = {11: "♎ 18 36½", 12: "⅓ +"}
+        kept = [("♎ 18 36½", "♎ 18 36½"), ("⅓ +", "⅓ +")]
+        self.assertEqual(current_cells(twelfth, kept), twelfth)
+        with self.assertRaisesRegex(ValueError, "no reading"):
+            current_cells(twelfth, kept[:1])
+        with self.assertRaisesRegex(ValueError, "two readings"):
+            current_cells(twelfth, [*kept, ("♎ 18 36⅙", "♎ 18 36½")])
+
     @unittest.skipUnless(CATALOG, "set TYCHONIDES_CATALOG to the unpacked catalog to run")
     def test_selection_files_match_the_catalog(self):
         import mars_select

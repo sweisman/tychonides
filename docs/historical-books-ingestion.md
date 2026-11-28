@@ -1,11 +1,13 @@
 # Supplementary Historical Collections: Coverage and Limits
 
-Seven historical editions contribute **303,125 quantities and 10,930 source groups**,
+Seven historical editions contribute **303,143 quantities and 10,930 source groups**,
 covering all celestial bodies and relevant supporting material in the selected
 editions. All **4,078 selected source regions** have recorded review decisions.
 The acquisition added 303,175 quantities. Release 1.3.4 merged 50 records
 that held a part of a printed value into the
-[readings they belong to](status.md#audit-of-the-other-works).
+[readings they belong to](status.md#audit-of-the-other-works). Release 1.4.1
+added 20 readings of the *Astronomia Danica* that its rebuilt edition prints
+and merged two more records.
 These records join the earlier Mars and modern collections in the
 [single Tychonides catalog](../resources/catalog/README.md).
 
@@ -13,7 +15,7 @@ These records join the earlier Mars and modern collections in the
 | --- | ---: | ---: | --- |
 | Snellius, *Observationes Hassiacae* | 6,189 | 47 / 47 | Hessian, Bohemian and earlier observations, reductions and observer attributions |
 | Brahe, *Progymnasmata* | 22,908 | 629 / 629 | Recorded observations, stellar and solar material, refraction, parallax and historical calculations |
-| Longomontanus, *Astronomia Danica*, 1640 | 35,322 | 691 / 691 | Observations, reductions, planetary parameters, correction tables and worked calculations |
+| Longomontanus, *Astronomia Danica*, 1640 | 35,340 | 691 / 691 | Observations, reductions, planetary parameters, correction tables and worked calculations |
 | Ursus, *Fundamentum Astronomicum* | 43 | 64 / 64 | Observational material, coordinate reductions and numerical evidence for the stated hypothesis |
 | Origanus, *Ephemerides Brandenburgicae* | 88,727 | 275 / 275 | Material present in the supplied introductory edition, time conventions, correction tables and astronomical examples |
 | Riccioli, *Astronomia Reformata* | 114,145 | 840 / 840 | Collected observations of all bodies, competing reductions, parameters and prediction tables |

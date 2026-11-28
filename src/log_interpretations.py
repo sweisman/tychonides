@@ -1,11 +1,16 @@
-"""Append reviewed interpretations of previously unresolved log readings."""
+"""Append reviewed interpretations of previously unresolved log readings.
+
+A reading is interpreted as intake recorded it, or after revisions that moved only its date.
+"""
 
 from collections.abc import Iterable
 import json
 import re
 
 from .catalog_release import WORKING_CATALOGUE_VIEW, encoded, source_value_hash
+from .catalog_revisions import DATE_REVISION, MODEL_ROLES, attributed
 from .core import fraction_text, number
+from .csv_projection import MODEL_FIELDS
 from .normalization import ANGLE_QUANTITIES, normalize_quantity
 from .numeric_integrity import (
     NUMBER,
@@ -110,13 +115,24 @@ def apply_log_interpretations(db, decisions: Iterable[dict]):
             json.loads(original), source_expression=expression, components=json.loads(components)
         )
         frozen["normalized"] = normalize_quantity(frozen)
+        # A date revision leaves the reading as intake recorded it and moves only its date.
+        # The interpretation may follow such revisions, and it keeps the date they state.
+        later = [
+            json.loads(record or "{}")
+            for (record,) in db.execute(
+                "SELECT revision_json FROM interpretations WHERE quantity_id=? AND version>0 "
+                "ORDER BY version",
+                (identifier,),
+            )
+        ]
         if (
             source_id != f"tycho-oo-{decision['volume']}"
             or not 10 <= decision["volume"] <= 13
             or frozen["role"] != "unresolved"
             or quantity != "unclassified_numeric_expression"
             or status != "unsupported"
-            or version != 0
+            or len(later) != version
+            or any(record.get("kind") != DATE_REVISION for record in later)
             or page != decision["printed_page"]
             or expression != decision["source_expression"]
             or source_value_hash(frozen) != decision["source_value_sha256"]
@@ -150,6 +166,27 @@ def apply_log_interpretations(db, decisions: Iterable[dict]):
             or basis.get("column") != decision["column"]
         ):
             raise ValueError("Log interpretation requires reviewed source labels and roles")
+        # A place that the page gives to tables or an ephemeris is typed together with the
+        # reviewed attribution of that source, in the form a reading revision states it.
+        naming = decision.get("model")
+        model = None
+        if naming is not None or interpretation["role"] in MODEL_ROLES:
+            unstated = dict.fromkeys(MODEL_FIELDS)
+            if naming is not None and not any(key in frozen for key in MODEL_FIELDS):
+                model = attributed(
+                    dict(previous=unstated, revised=naming), unstated, interpretation["role"]
+                )
+            if (
+                model is None
+                or interpretation["role"] != "historical_prediction"
+                or interpretation["quantity"] != "ecliptic_longitude"
+                or interpretation["reference"] is not None
+                or interpretation["direction"] is not None
+                or interpretation["flags"] != ["not_an_additional_raw_reading"]
+            ):
+                raise ValueError(
+                    "A predicted place requires its reviewed model attribution: " + identifier
+                )
         updated = dict(frozen, **interpretation)
         completed = basis.get("completed_source_field")
         if completed:
@@ -237,6 +274,26 @@ def apply_log_interpretations(db, decisions: Iterable[dict]):
             )
             if not witnessed or unmarked_components(literal, places) != parts:
                 raise ValueError("Inherited places differ from the marked column witness")
+        if (unit_rule := basis.get("unit_rule")) is not None:
+            # Bare numbers that end in the glyph of a sign are the degrees, minutes and seconds
+            # within that sign, in this order.
+            places = units[: len(parts)]
+            limits = dict(degree=30, arcminute=60, arcsecond=60)
+            if (
+                unit_rule != "places_before_zodiac_sign"
+                or updated["quantity"] != "ecliptic_longitude"
+                or sign is None
+                or sign_witness
+                or sign_column
+                or sorted(parts) != sorted(places)
+                or unmarked_components(value, places) != parts
+                or any(
+                    not 0 <= number(fraction_text(parts[unit])) < limits[unit] for unit in places
+                )
+            ):
+                raise ValueError(
+                    "Bare numbers are read as places within the printed sign only before its glyph"
+                )
         if clock_witness := basis.get("clock_unit_witness"):
             witnessed = explicit_postfix_clock_components(clock_witness["expression"])
             if not witnessed or unmarked_components(value, tuple(witnessed)) != parts:
@@ -249,7 +306,15 @@ def apply_log_interpretations(db, decisions: Iterable[dict]):
         ):
             raise ValueError("Log interpretation components differ from the recorded numerals")
         updated["normalized"] = normalize_quantity(updated)
-        result = public_assertion(updated)
+        if model is None:
+            result = public_assertion(updated)
+            flags = result["flags"]
+        else:
+            # Intake admits a prediction only for the models on its own list. The reviewed
+            # attribution stands in place of that list, so the place is checked as the same
+            # place reduced from observation would be. The role does not enter the conversion.
+            result = public_assertion(dict(updated, role="reduction", flags=[]))
+            flags = updated["flags"]
         norm = result["normalized"]
         if norm["status"] != "exact" or norm != decision["normalized"]:
             raise ValueError("The reviewed log conversion does not reproduce exactly")
@@ -262,12 +327,18 @@ def apply_log_interpretations(db, decisions: Iterable[dict]):
             printed_page=page,
             column=decision["column"],
         )
+        if later:
+            revision["date_claim_ids"] = later[-1]["date_claim_ids"]
+        if model is not None:
+            revision.update(model)
         if updated["quantity"] == "stellar_magnitude_class":
             revision["source_class_text"] = basis["source_class_text"]
         elif updated["quantity"] in {"annotated_time", "recorded_clock"}:
             revision["source_clock_text"] = basis["source_class_text"]
             if "source_clock_field" in basis:
                 revision["source_clock_field"] = basis["source_clock_field"]
+        if unit_rule is not None:
+            revision["source_unit_rule"] = unit_rule
         if heading:
             revision["source_unit_heading"] = heading
         if witness:
@@ -297,7 +368,7 @@ def apply_log_interpretations(db, decisions: Iterable[dict]):
                 norm["signed_magnitude"],
                 encoded(norm),
                 encoded(parts),
-                encoded(result["flags"]),
+                encoded(flags),
                 encoded(revision),
             ),
         )
