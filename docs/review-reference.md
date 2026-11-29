@@ -338,6 +338,14 @@ the reading keeps the figure that the work published, and the editor’s figure
 stays a separate record. A reading that intake left as `source_notation_unresolved` loses that flag when
 it takes components from a line that no longer queries the figure.
 
+A number that the line writes in two tokens may be one number of the value.
+A fraction set after the unit mark of its whole number belongs to that
+number, as in `30″ 107/171 [recte: 50″ 107/171]`. Where the review of a
+reading names the notation of its table, the correction is read in that
+notation as the printed figure is: a point after the last place of the table
+for a half (`0 0 2. [recte: 0 1 2.]`), or a second number for tenths
+(`1. 4 [recte: 0. 4]`).
+
 A reading that already shows an unqueried mark and holds no value takes the
 value of the corrected figure and keeps its expression. An unqueried mark
 that gives every number of the value settles a figure that the line itself
@@ -349,12 +357,27 @@ nothing else, and it may stand in no event but the reading’s own. The
 reading lists it under `withdrawn_readings` with its identifier, expression,
 and value. In Tycho’s logs the marks cite the Corrigenda of the volume, and
 a reading follows them in the same way. A reading that has its type from a
-reviewed interpretation of the log is not yet revised this way.
+reviewed interpretation of the log is revised the same way. Its review then
+keeps what that interpretation read on the page under `log_interpretation`:
+the designation, the label, the column, and the rule for its units. A value
+of the logs without a type takes the mark into its expression and stays
+without a value. Where the mark corrects the sign of the zodiac printed after
+such a value, the expression takes the sign and the mark as a second part.
 
 A longitude counted from the start of a named sign keeps that sign through an
 edition reading. Where the editor's unqueried mark corrects the sign itself, a
 decision on the sign moves the longitude to the sign that the mark prints. The
-review then gives `zodiac_sign` and `previous_zodiac_sign`. Through catalog
+review then gives `zodiac_sign` and `previous_zodiac_sign`. The mark may stand
+in three places. Where it stands with the figure, in running text or in the
+same cell, the reading takes the sign and its mark into the expression. Where
+the reading already shows the sign with its mark and holds no sign, it takes
+the corrected one and `previous_zodiac_sign` is empty. Where the mark stands
+at a glyph in a cell of its own, at the head of a column or in a row above,
+the reading keeps its expression. The catalog must then record that glyph as
+the `source_coordinate_frame` of the reading’s sign, and the basis is a
+`printed_table_column` whose label prints the glyph with its mark. Every
+reading counted from the glyph is decided, down to the next glyph of the
+column. Through catalog
 1.4.0 an edition reading wrote such a longitude without its sign. Those
 versions take the sign back before new edition readings are applied.
 

@@ -45,8 +45,8 @@ and correction states require source evidence. Follow the existing
 
 ## Numerical coverage and limits
 
-Of these quantities, **295,148 have exact conversions**, **485 are incomplete**
-and **7,492 retain unsupported or unresolved interpretations**. Exactness describes
+Of these quantities, **295,224 have exact conversions**, **484 are incomplete**
+and **7,425 retain unsupported or unresolved interpretations**. Exactness describes
 rational arithmetic under the recorded interpretation, not observational accuracy.
 An unresolved expression is preserved without an invented scalar. Counts include
 historical inputs, calculations, adopted values, bounds and alternatives; they

@@ -54,12 +54,15 @@ the size of the values. See the [published source directory](sources.md).
 
 ### Origanus: a correction without its seconds, p.221
 
-In a table on printed p.221 the edition gives one cell as “311° 25′ 55″
-[recte: 311° 29′]”. The mark states the corrected degrees and minutes and
-leaves out the seconds. The corrected difference in the row above and the
+In a table on printed p.221 the edition gave one cell as “311° 25′ 55″
+[recte: 311° 29′]”. The mark stated the corrected degrees and minutes and
+left out the seconds. The corrected difference in the row above and the
 difference beside the cell both lead to 311° 29′ 55″. The catalog does not
-take a figure that the mark does not state. The reading keeps 311° 25′ 55″
-until the edition gives the corrected figure in full.
+take a figure that the mark does not state, and release 1.4.2 kept
+311° 25′ 55″. The edition of November 29, 2026 gives the corrected figure in
+full, “311° 25′ 55″ [recte: 311° 29′ 55″]”, and no longer queries the
+difference of 58′ 53″ beside it. Release 1.4.3 holds 311° 29′ 55″ for the
+cell and gives the difference its value.
 
 ## Progymnasmata
 

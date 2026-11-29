@@ -1,5 +1,47 @@
 # Catalog releases
 
+## 1.4.3
+
+This release follows the corrections that release 1.4.2 listed as not yet
+followed, and the editor’s corrections of a sign of the zodiac. Sixteen
+readings take the thirteen listed corrections. Nine change their value,
+four gain one, one gives up the value it held, and two stay without one.
+The engine now reads a fraction set after the unit mark of its whole number,
+as in “30″ 107/171 [recte: 50″ 107/171]”, and the two notations of table
+cells that a review had named: a point after the last place for a half, and
+a second number for tenths. One mark of the *Almagestum Novum* (p. 82)
+corrects two figures together, and each now follows it. The longitude of
+Origanus (p. 221) follows its mark, which the edition now gives with its
+seconds, as 311° 29′ 55″. The Sun’s longitude on X p. 363, printed as
+15 43 33 ♉ and corrected by the Corrigenda to 15 43 13, follows them and
+keeps the review of the log that gave it its type. Two untyped values on
+X p. 218 take the corrected sign and its mark into their expression and hold
+no value. One cell of Origanus (p. 64) holds two numbers once corrected and
+gives up its value.
+
+Release 1.4.2 followed the marks that give numerals and passed over the
+marks that give only a sign, as in “♍ [recte: ♏]”. The catalog therefore
+held 99 longitudes in the printed sign, 30° or more from the place that the
+edition gives, and two with no sign. All 101 now take the corrected sign.
+Each keeps its value within the sign, and its review records both signs. 75
+are in Origanus, 23 in Riccioli’s *Astronomia Reformata*, 2 in his
+*Almagestum Novum*, and one is a star of the *Progymnasmata* whose sign
+stands in a cell of its own, which release 1.4.1 had passed over. Five
+take the sign and its mark into their expression. Two that showed the mark
+and held no sign take the corrected one. The other 94 keep their expression:
+four have the sign in a cell of their own row, and 90 are table entries
+counted from a corrected glyph above them, 72 cusps in three of Origanus’s
+tables of houses and 18 longitudes of the Moon in Riccioli’s table of
+ancient lunar eclipses. For 633 readings the value or the sign now follows
+an editor’s correction. The release check recomputes 123,447 marked values.
+The five longitudes that take a sign into their expression are no longer
+among them, because the check reads only expressions made of marked figures.
+No study uses a reading that changed, and all seven
+selections write the same inputs. Every revised reading keeps its earlier
+interpretation and its identity. The release contains
+**710,203 quantities and 115,972 source groups**.
+[Status and limits](docs/status.md)
+
 ## 1.4.2
 
 This release follows the editor’s corrections in the remaining editions and

@@ -76,13 +76,30 @@ PARTS_BETWEEN = " … "  # stands for the printed text between two parts of one 
 # The editor's correction of a printed figure, set after it. A question mark inside the mark
 # means the correction is probable and not certain.
 EDITOR_MARK = re.compile(r"\[recte(\??):([^\]]*)\]")
+# A fraction set after the unit mark of its whole number is a part of that number: 30″ 107/171.
+MARKED_WHOLE = re.compile(r"(?<=\d)[°′″‴⁗]\s*(?=\d+/\d+)")
+# Reviewed notations of a source that write one number in two tokens, each with the mixed number
+# that its form stands for. Intake reads the same forms (normalization.py).
+NOTATION_NUMBERS = {
+    # A point after the last place of a tabular angle is a half of that place.
+    "tabular_dms_terminal_half": (re.compile(r"(?<=\d)\.(?!\d)"), " 1/2"),
+    # A second number, after a point or a space, counts tenths.
+    "paired_decimal_tenths": (
+        re.compile(r"(?<=\d)(?:\s*(?:\.,|[.:])\s*|\s+)(\d)(?!\d)"),
+        r" \1/10",
+    ),
+}
 UNRESOLVED = "source_notation_unresolved"
+# The review that types a value of Tycho's logs which intake left untyped.
+LOG_INTERPRETATION = "log_reading_interpretation"
 # Roles of a record that holds another figure for a reading: the editor's or another source's.
 ALTERNATIVE_ROLES = ("editorial_variant", "source_alternative")
 # The link from such a record to the reading it is another figure for.
 VARIANT_LINK = "variant_of_id"
 # The longitudes that a reading may count from the start of a named sign.
 SIGNED_LONGITUDES = ("ecliptic_longitude", "orbital_longitude")
+# The context that records a printed sign apart from the readings counted from it.
+SIGN_FRAME = "source_coordinate_frame"
 # A record that anything else points to is never merged into another reading.
 REFERENCES = (
     ("groups", "clock_quantity_id"),
@@ -101,7 +118,7 @@ OWNED = (
     ("locus_quantities", "quantity_id"),
     ("quantities", "id"),
 )
-CARRIED_FIELDS = ("completed_source_expression", "date_claim_ids")
+CARRIED_FIELDS = ("completed_source_expression", "date_claim_ids", "log_interpretation")
 READING_FIELDS = ("quantity", "subject", "reference", "role")
 # A value is attributed to a model where the page gives it as that model's place or as the
 # difference of that place from the observed one.
@@ -219,6 +236,13 @@ def carried(current):
     """Keep what an earlier review established and this one does not change."""
     previous = json.loads(current["revision_json"] or "{}")
     kept = {key: previous[key] for key in (*CARRIED_FIELDS, *MODEL_FIELDS) if key in previous}
+    if previous.get("kind") == LOG_INTERPRETATION:
+        # What the review of the log read on the page to type the value: the designation, the
+        # label, the column and the rule for its units.
+        stated = ("kind", "role", "direction", *CARRIED_FIELDS, *MODEL_FIELDS)
+        kept["log_interpretation"] = {
+            key: value for key, value in previous.items() if key not in stated
+        }
     kept["direction"] = previous.get(
         "direction", json.loads(current["original_json"]).get("direction")
     )
@@ -436,6 +460,20 @@ def corrected_readings(text):
     return [reading + rest for reading in readings], corrected
 
 
+def numerals_as_reviewed(text, notation=None):
+    """The expression with each number that it writes in two tokens set as one mixed number.
+
+    A fraction after the unit mark of its whole number belongs to that number. A notation that
+    the review of the reading names is read in its own forms, in the printed figure and in the
+    editor's correction alike.
+    """
+    text = MARKED_WHOLE.sub(" ", text)
+    if notation in NOTATION_NUMBERS:
+        form, mixed = NOTATION_NUMBERS[notation]
+        text = form.sub(mixed, text)
+    return text
+
+
 def whole_correction(text, values):
     """Does an unqueried mark of the expression give every number of the value, from its first?"""
     return bool(values) and any(
@@ -490,6 +528,20 @@ def corrected_signs(text):
         for name, glyph in ZODIAC_SIGNS.items()
         if glyph in mark.group(2) or re.search(rf"\b{name}\b", mark.group(2))
     }
+
+
+def sign_frame(db, original):
+    """The printed expression and the sign of the frame that a longitude takes its sign from.
+
+    Intake records the glyph that heads a column, or stands in a row above, as a context of the
+    readings counted from it.
+    """
+    frames = db.execute(
+        "SELECT DISTINCT value_json FROM contexts WHERE context_id=? AND kind=?",
+        (original.get("zodiac_sign_basis_context_id"), SIGN_FRAME),
+    ).fetchall()
+    value = json.loads(frames[0][0]) if len(frames) == 1 else {}
+    return value.get("source_expression"), value.get("zodiac_sign")
 
 
 def restore_sign_origins(db):
@@ -582,7 +634,11 @@ def apply_edition_readings(db, decisions: Iterable[dict], editions: Mapping):
     that expression on the same page.
 
     The reviewed components must carry the printed numerals in order, and the
-    value comes from the same conversion as every other reading. A longer expression with a
+    value comes from the same conversion as every other reading. A number that the line writes
+    in two tokens may be one number of the value: a fraction set after the unit mark of its
+    whole number, and the forms of a notation that the review of the reading names. A value of
+    the logs that a review of the log typed keeps that review in the record of the revision,
+    and a figure that an earlier review settled converts as settled. A longer expression with a
     number that no component can hold keeps no value. A record named as absorbed must hold
     nothing but the rest of the printed expression, or, on the page before or after, one end
     of a value printed across the page break. It leaves the catalogue, and the reading keeps
@@ -613,9 +669,13 @@ def apply_edition_readings(db, decisions: Iterable[dict], editions: Mapping):
 
     A longitude counted from the start of a named sign keeps that sign. Where the editor's
     unqueried mark corrects the sign itself, a decision on the sign moves the longitude to the
-    sign that the mark prints, and the record of the revision keeps both signs. Before anything
-    is applied, a longitude that an earlier edition reading wrote without its sign takes it
-    back.
+    sign that the mark prints, and the record of the revision keeps both signs. The mark may
+    stand in the reading, which then takes the corrected sign even where it held none. It may
+    also stand at the glyph that the reading takes its sign from, at the head of its column or
+    in a row above: the catalogue must record that glyph as the frame of the reading's sign,
+    the cited label must print it with the mark, and the reading keeps its expression. Before
+    anything is applied, a longitude that an earlier edition reading wrote without its sign
+    takes it back.
     """
     vocabulary = load_vocabulary("historical")
     # Earlier edition readings are first made whole, so that each new one starts from a
@@ -635,6 +695,7 @@ def apply_edition_readings(db, decisions: Iterable[dict], editions: Mapping):
         # A reading without a value that already holds the figure with its mark.
         taking = new == old and not held and bool(components)
         leaving = decision.get("absorbed") or decision.get("withdrawn")
+        turn = decision.get("sign")
         if (
             identifier in revised_ids
             or identifier in absorbed_ids
@@ -649,7 +710,7 @@ def apply_edition_readings(db, decisions: Iterable[dict], editions: Mapping):
             or revised["role"] not in vocabulary["role"]
             or not flat(revised["subject"] or "")
             or not new
-            or (new == old and not leaving and not taking)
+            or (new == old and not leaving and not taking and turn is None)
         ):
             raise ValueError("Edition reading differs from its frozen reading: " + identifier)
         if new == old and not taking and (components != held or revised != previous):
@@ -680,9 +741,12 @@ def apply_edition_readings(db, decisions: Iterable[dict], editions: Mapping):
             or (old not in new and standing(old, cited) != len(named))
         ):
             raise ValueError("The cited lines still print the earlier reading: " + identifier)
+        original = json.loads(current["original_json"])
         readings, corrected = corrected_readings(new)
+        # A number that the line writes in two tokens may also be one number of the value.
+        joined = numerals_as_reviewed(new, original.get("source_unit_notation"))
         if any(key not in COMPONENT_ORDER for key in components) or (
-            components and values not in readings
+            components and values not in [*readings, *corrected_readings(joined)[0]]
         ):
             raise ValueError("Components differ from the printed numerals: " + identifier)
         if taking and not corrected:
@@ -690,7 +754,6 @@ def apply_edition_readings(db, decisions: Iterable[dict], editions: Mapping):
                 "Only an editor's correction gives a value to a reading that keeps its expression: "
                 + identifier
             )
-        original = json.loads(current["original_json"])
         kept = carried(current)
         flags = json.loads(current["flags_json"])
         # A figure that intake left unresolved is settled once the line prints it without a query,
@@ -704,19 +767,41 @@ def apply_edition_readings(db, decisions: Iterable[dict], editions: Mapping):
         # A longitude counted from a named sign keeps that sign. The editor's correction of the
         # sign moves it only where the decision says so and the mark prints the corrected sign.
         sign = json.loads(current["normalized_json"]).get("zodiac_sign")
-        turn = decision.get("sign")
-        if turn is not None and (
-            tuple(sorted(turn)) != ("previous", "revised")
-            or sign is None
-            or turn["previous"] != sign
-            or turn["revised"] == sign
-            or turn["revised"] not in corrected_signs(new)
-            or revised["quantity"] not in SIGNED_LONGITUDES
-        ):
-            raise ValueError("The line does not print this correction of the sign: " + identifier)
+        if turn is not None:
+            shaped = tuple(sorted(turn)) == ("previous", "revised")
+            if shaped and turn["revised"] in corrected_signs(new):
+                printed = True  # The reading shows the mark.
+            elif shaped and sign is not None:
+                # The mark stands at the glyph that the reading takes its sign from.
+                glyph, origin = sign_frame(db, original)
+                label = decision["basis"]["label"]
+                printed = (
+                    origin == sign
+                    and bool(glyph)
+                    and flat(glyph) in flat(EDITOR_MARK.sub(" ", label))
+                    and turn["revised"] in corrected_signs(label)
+                )
+            else:
+                printed = False
+            if (
+                not printed
+                or turn["previous"] != sign
+                or turn["revised"] == sign
+                or revised["quantity"] not in SIGNED_LONGITUDES
+            ):
+                raise ValueError(
+                    "The line does not print this correction of the sign: " + identifier
+                )
 
         def converted(
-            expression, parts, typing, settled=False, sign=None, original=original, kept=kept
+            expression,
+            parts,
+            typing,
+            settled=False,
+            sign=None,
+            original=original,
+            kept=kept,
+            flags=flags,
         ):
             origin = (
                 dict(zodiac_sign=sign)
@@ -734,10 +819,12 @@ def apply_edition_readings(db, decisions: Iterable[dict], editions: Mapping):
                     reference=typing["reference"],
                     role=typing["role"],
                     direction=kept["direction"],
+                    # A figure that this reading settles, or that an earlier review has
+                    # settled, is no longer unresolved.
                     flags=[
                         flag
                         for flag in original.get("flags", [])
-                        if not (settled and flag == UNRESOLVED)
+                        if not ((settled or UNRESOLVED not in flags) and flag == UNRESOLVED)
                     ],
                 )
             )

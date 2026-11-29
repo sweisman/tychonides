@@ -14,19 +14,26 @@ along with the calculations and instrument records that give them context.
 
 ## Download
 
-Release **tychonides-1.4.2** provides the verified catalog as GitHub Release
+Release **tychonides-1.4.3** provides the verified catalog as GitHub Release
 assets. Data files are retained by release version, with their checksums in Git.
 No separate storage service is required.
 
-- **[Complete SQLite database](https://github.com/sweisman/tychonides/releases/download/tychonides-1.4.2/tychonides.sqlite.gz)** — decompress once to obtain
+- **[Complete SQLite database](https://github.com/sweisman/tychonides/releases/download/tychonides-1.4.3/tychonides.sqlite.gz)** — decompress once to obtain
   `tychonides.sqlite`. All numerical records, source identities, contextual relationships
   and interpretation versions are in this one database.
-- **[CSV](https://github.com/sweisman/tychonides/releases/download/tychonides-1.4.2/tychonides.csv.gz)** — one row per quantity, with exact values, decimal
+- **[CSV](https://github.com/sweisman/tychonides/releases/download/tychonides-1.4.3/tychonides.csv.gz)** — one row per quantity, with exact values, decimal
   conveniences and scientific qualifications. It is compressed with gzip.
 
 The repository keeps the [manifest](manifest.json) with the checksums of each
 download and of its uncompressed content. Compression reduces download size
 without changing the contents.
+
+Release 1.4.3 follows the thirteen corrections that release 1.4.2 listed as
+not yet followed, and the editor’s corrections of a sign of the zodiac.
+Sixteen readings take the thirteen corrections, and 101 longitudes that the
+catalog held in the printed sign, or with none, take the corrected sign. The
+[status page](../../docs/status.md#audit-of-the-other-works) names the
+places where a correction gives no value.
 
 Release 1.4.2 follows the editor’s corrections in the other editions and in
 Tycho’s logs. 449 readings take the expression that their line prints with

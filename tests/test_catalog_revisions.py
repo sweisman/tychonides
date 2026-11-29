@@ -15,6 +15,7 @@ from src.catalog_revisions import (
     apply_date_revisions,
     apply_edition_readings,
     apply_reading_revisions,
+    carried,
     restore_sign_origins,
 )
 from src.csv_projection import PUBLISHED_REVIEWS, project_csv
@@ -51,6 +52,13 @@ LINES = [
     "| 9 | 25[?]′ [recte: 53′, per the book's errata] | 6′ 56″ | 25 [recte: 52]′ 3[?]″ |",
     "On the same day, at 8⅔ h, the mean motion of the Sun was 5° 7′ 26″.",
     "- Equated anomaly of the eccentric — 5 58 38 [recte: 5 57 38 — Corrigenda, p. 430]",
+    "which gives an annual motion of 30″ 107/171 [recte: 50″ 107/171] for the star.",
+    "| 5 | 0 0 12. | 0 0 2. [recte: 0 1 2.] |",
+    "| 9999619 | 1. 4 [recte: 0. 4] |",
+    "| 3 | 15 43 33 ♉ [recte: 15 43 13 ♉ — Corrigenda, p. 430] |",
+    "| 8 | 4 | ♋ [recte: ♑] 0° 9′ | ♒ | ♍ [Virgo] [recte: ♏?] |",
+    "| 9 | 5 | 1° 0′ | 1 | 17° 6½′ |",
+    "| Longomōt. | ♐ [recte: ♏] 1 | 58 | 0 |",
 ]
 TEXT = "\n".join(LINES)
 EDITIONS = {SOURCE: {"sha256": hashlib.sha256(TEXT.encode()).hexdigest(), "lines": LINES}}
@@ -1149,6 +1157,75 @@ class EditionReadingTests(DatabaseCase):
         self.assertEqual(self.current(db, "anomaly"), (marked, 1, "1287480", "exact", "arcsecond"))
         self.assertTrue(self.review(db, "anomaly")["editor_correction"])
 
+    def test_a_fraction_after_the_unit_mark_of_its_number_is_corrected_with_it(self):
+        printed, marked = "30″ 107/171", "30″ 107/171 [recte: 50″ 107/171]"
+        db = self.database()
+        with db:
+            from_text(db, "motion", printed, "5237/171", dict(arcsecond="30 107/171"))
+            decision = self.printed(
+                "motion", marked, dict(arcsecond="50 107/171"), 28, first=printed
+            )
+            apply_edition_readings(db, [decision], EDITIONS)
+        self.assertEqual(self.current(db, "motion"), (marked, 1, "8657/171", "exact", "arcsecond"))
+
+    def test_a_reviewed_notation_reads_the_correction_as_it_reads_the_printed_figure(self):
+        cases = (
+            # A point after the last place of a table is a half of that place.
+            (
+                "tabular_dms_terminal_half",
+                CALCULATION,
+                "arcsecond",
+                "0 0 2.",
+                ("5/2", dict(degree="0", arcminute="0", arcsecond="2 1/2")),
+                29,
+                "0 0 2. [recte: 0 1 2.]",
+                ("125/2", dict(degree="0", arcminute="1", arcsecond="2 1/2")),
+            ),
+            # A second number after the point counts tenths.
+            (
+                "paired_decimal_tenths",
+                COUNT,
+                "source_scalar",
+                "1. 4",
+                ("7/5", dict(scalar="7/5")),
+                30,
+                "1. 4 [recte: 0. 4]",
+                ("2/5", dict(scalar="2/5")),
+            ),
+        )
+        for notation, typing, unit, printed, held, line, marked, corrected in cases:
+            for reviewed in (notation, None):
+                db = self.database()
+                with db:
+                    from_text(
+                        db,
+                        "cell",
+                        printed,
+                        *held,
+                        typing=dict(typing, source_unit_notation=reviewed),
+                        unit=unit,
+                    )
+                decision = self.printed(
+                    "cell",
+                    marked,
+                    corrected[1],
+                    line,
+                    first=printed,
+                    previous=dict(typing),
+                    revised=dict(typing),
+                )
+                with self.subTest(notation=notation, reviewed=reviewed):
+                    if reviewed is None:
+                        # Without the review of the notation the point is not a number.
+                        with self.assertRaisesRegex(ValueError, "printed numerals"):
+                            apply_edition_readings(db, [decision], EDITIONS)
+                        continue
+                    with db:
+                        apply_edition_readings(db, [decision], EDITIONS)
+                    self.assertEqual(
+                        self.current(db, "cell"), (marked, 1, corrected[0], "exact", unit)
+                    )
+
     def test_a_correction_of_the_whole_figure_settles_one_that_cannot_be_read(self):
         whole = "25[?]′ [recte: 53′, per the book's errata]"
         db = self.database()
@@ -1668,6 +1745,47 @@ def placing(name, held, whole, components, line, **changes):
     )
 
 
+LOG_REVIEW = dict(
+    kind="log_reading_interpretation",
+    role="reduction",
+    direction=None,
+    source_designation="LOCA SOLIS",
+    source_label="Longitude",
+    printed_page=12,
+    column=6,
+    source_unit_rule="places_before_zodiac_sign",
+)
+
+
+def typed_by_the_log(db, name, expression, components, sign):
+    """Add a value of a log that intake left untyped and a review of the log typed since."""
+    in_sign(db, name, expression, components, sign)
+    identifier = reading(name)
+    typed = list(
+        db.execute("SELECT * FROM interpretations WHERE quantity_id=?", (identifier,)).fetchone()
+    )
+    typed[1], typed[11], typed[12] = 1, "[]", encoded(LOG_REVIEW)
+    db.execute("INSERT INTO interpretations VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)", typed)
+    untyped = dict(
+        quantity="unclassified_numeric_expression",
+        subject="unassigned table entry",
+        role="unresolved",
+        flags=["source_notation_unresolved"],
+    )
+    original = json.loads(
+        db.execute("SELECT original_json FROM quantities WHERE id=?", (identifier,)).fetchone()[0]
+    )
+    db.execute(
+        "UPDATE quantities SET role='unresolved', original_json=? WHERE id=?",
+        (encoded(dict(original, **untyped)), identifier),
+    )
+    db.execute(
+        "UPDATE interpretations SET quantity=?, subject=?, status='unsupported', value_exact=NULL, "
+        "components_json='{}', flags_json=? WHERE quantity_id=? AND version=0",
+        (untyped["quantity"], untyped["subject"], encoded(untyped["flags"]), identifier),
+    )
+
+
 def conversion(db, name, version):
     return json.loads(
         db.execute(
@@ -1729,6 +1847,153 @@ class SignOfLongitudeTests(DatabaseCase):
         with db:
             apply_edition_readings(db, [], EDITIONS)
         self.assertEqual(conversion(db, "place", 1), before)
+
+    def test_a_value_typed_by_a_review_of_the_log_takes_the_editors_correction(self):
+        printed, marked = "15 43 33 ♉", "15 43 33 ♉ [recte: 15 43 13 ♉ — Corrigenda, p. 430]"
+        held = dict(degree="15", arcminute="43", arcsecond="33")
+        db = self.database()
+        with db:
+            typed_by_the_log(db, "sun", printed, held, "Taurus")
+            decision = placing("sun", printed, marked, dict(held, arcsecond="13"), 31, version=1)
+            apply_edition_readings(db, [decision], EDITIONS)
+        after = conversion(db, "sun", 2)
+        self.assertEqual((after["magnitude"], after["zodiac_sign"]), ("56593", "Taurus"))
+        row = exported(db, "sun")
+        self.assertEqual((row["expression"], row["role"]), (marked, "reduction"))
+        review = json.loads(row["scientific_metadata_json"])["interpretation_review"]
+        self.assertEqual((review["kind"], review["editor_correction"]), (EDITION_READING, True))
+        # The review of the log that typed the value stays with it.
+        typed = {
+            key: value
+            for key, value in LOG_REVIEW.items()
+            if key not in ("kind", "role", "direction")
+        }
+        self.assertEqual(review["log_interpretation"], typed)
+        flags = db.execute(
+            "SELECT flags_json FROM interpretations WHERE quantity_id=? AND version=2",
+            (reading("sun"),),
+        ).fetchone()[0]
+        self.assertEqual(flags, "[]")
+
+    def framed(self, db, name, expression, components, sign, glyph):
+        """Add a longitude that takes its sign from a glyph printed apart from it."""
+        in_sign(db, name, expression, components, sign)
+        frame = dict(source_expression=glyph, subject="ecliptic point", zodiac_sign=sign)
+        db.execute(
+            "INSERT INTO contexts VALUES (?,?,?,?,?,?)",
+            ("frame-" + name, SCOPE, "source_coordinate_frame", encoded(frame), SOURCE, "{}"),
+        )
+        original = json.loads(
+            db.execute(
+                "SELECT original_json FROM quantities WHERE id=?", (reading(name),)
+            ).fetchone()[0]
+        )
+        original["zodiac_sign_basis_context_id"] = "frame-" + name
+        db.execute(
+            "UPDATE quantities SET original_json=? WHERE id=?", (encoded(original), reading(name))
+        )
+
+    def below(self, name, expression, components, label, **changes):
+        """A decision on the sign of a reading in the row below the glyph of its column."""
+        return completing(
+            name,
+            source_expression=expression,
+            expression=expression,
+            components=components,
+            previous=dict(PLACE_IN_SIGN),
+            revised=dict(PLACE_IN_SIGN),
+            basis=dict(
+                kind="printed_table_column",
+                label=label,
+                lines=[32, 33],
+                statement="The longitude takes its sign from the glyph above it in its column.",
+            ),
+            **changes,
+        )
+
+    def test_a_longitude_follows_the_correction_of_the_glyph_it_takes_its_sign_from(self):
+        cusp, turn = dict(degree="1", arcminute="0"), dict(previous="Cancer", revised="Capricorn")
+        db = self.database()
+        with db:
+            self.framed(db, "cusp", "1° 0′", cusp, "Cancer", "♋")
+            apply_edition_readings(
+                db, [self.below("cusp", "1° 0′", cusp, "♋ [recte: ♑]", sign=turn)], EDITIONS
+            )
+        after = conversion(db, "cusp", 1)
+        self.assertEqual(
+            [after.get(key) for key in SIGN_FIELDS], ["Capricorn", "start_of_named_sign", "271"]
+        )
+        row = exported(db, "cusp")
+        self.assertEqual((row["expression"], row["value_exact"]), ("1° 0′", "3600"))
+        review = json.loads(row["scientific_metadata_json"])["interpretation_review"]
+        self.assertEqual(
+            (
+                review["zodiac_sign"],
+                review["previous_zodiac_sign"],
+                review["editor_correction"],
+                review["basis"]["kind"],
+                review["basis"]["source_label"],
+            ),
+            ("Capricorn", "Cancer", True, "printed_table_column", "♋ [recte: ♑]"),
+        )
+
+        def refused(decision, sign="Cancer", glyph="♋", frame=True, held=cusp, printed="1° 0′"):
+            db = self.database()
+            with db:
+                if frame:
+                    self.framed(db, "cusp", printed, held, sign, glyph)
+                else:
+                    in_sign(db, "cusp", printed, held, sign)
+            with self.assertRaisesRegex(ValueError, "sign"):
+                apply_edition_readings(db, [decision], EDITIONS)
+
+        sound = self.below("cusp", "1° 0′", cusp, "♋ [recte: ♑]", sign=turn)
+        with self.subTest("the catalog records no frame for the sign"):
+            refused(sound, frame=False)
+        with self.subTest("the frame shows another glyph"):
+            refused(sound, glyph="♌")
+        with self.subTest("the mark corrects the glyph of another sign"):
+            refused(sound, sign="Aquarius", glyph="♒")
+        with self.subTest("the mark is queried"):
+            star = dict(degree="17", arcminute="6 1/2")
+            queried = self.below(
+                "cusp",
+                "17° 6½′",
+                star,
+                "♍ [Virgo] [recte: ♏?]",
+                sign=dict(previous="Virgo", revised="Scorpio"),
+            )
+            refused(queried, sign="Virgo", glyph="♍", held=star, printed="17° 6½′")
+
+    def test_a_longitude_that_shows_the_corrected_sign_and_holds_none_takes_it(self):
+        shown, star = "♐ [recte: ♏] 1 | 58 | 0", dict(degree="1", arcminute="58", arcsecond="0")
+
+        def database():
+            db = self.database()
+            with db:
+                from_text(db, "star", shown, "7080", star, typing=PLACE_IN_SIGN)
+            return db
+
+        db = database()
+        turn = dict(previous=None, revised="Scorpio")
+        with db:
+            apply_edition_readings(
+                db, [placing("star", shown, shown, star, 34, sign=turn)], EDITIONS
+            )
+        after = conversion(db, "star", 1)
+        self.assertEqual(
+            (after["magnitude"], after["zodiac_sign"], after["zodiac_longitude_degrees"]),
+            ("7080", "Scorpio", str(211 + Fraction(29, 30))),
+        )
+        wrong = placing("star", shown, shown, star, 34, sign=dict(previous=None, revised="Libra"))
+        with self.assertRaisesRegex(ValueError, "sign"):
+            apply_edition_readings(database(), [wrong], EDITIONS)
+
+    def test_a_later_review_keeps_the_review_of_the_log(self):
+        typed = dict(source_designation="LOCA SOLIS", source_label="Longitude", column=6)
+        earlier = dict(kind=EDITION_READING, role="reduction", log_interpretation=typed)
+        kept = carried(dict(revision_json=encoded(earlier), original_json="{}"))
+        self.assertEqual(kept["log_interpretation"], typed)
 
     def test_the_editors_correction_of_a_sign_moves_the_longitude(self):
         pan, sun = dict(degree="13", arcminute="35 1/4"), dict(degree="15", arcminute="21 1/2")

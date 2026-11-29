@@ -11,7 +11,7 @@ Last updated November 28, 2026.
 
 | Objective | Status | Done so far | Next step |
 | --- | --- | --- | --- |
-| Observation catalog | Available, [audited](#audit-of-the-tycho-log-records) | [Release 1.4.2](../resources/catalog/README.md#download) holds 710,203 quantities from Tycho’s four logs, seven supplementary books, and modern optical collections. The records of the four logs are audited and corrected. The [other works](#audit-of-the-other-works) have had three audit passes. The open lists of both audits are closed. Printed predictions and comparisons carry the name of their table or ephemeris. | The [planned acquisitions](data-sources.md#planned-ingestions) |
+| Observation catalog | Available, [audited](#audit-of-the-tycho-log-records) | [Release 1.4.3](../resources/catalog/README.md#download) holds 710,203 quantities from Tycho’s four logs, seven supplementary books, and modern optical collections. The records of the four logs are audited and corrected. The [other works](#audit-of-the-other-works) have had three audit passes. The open lists of both audits are closed. Printed predictions and comparisons carry the name of their table or ephemeris. | The [planned acquisitions](data-sources.md#planned-ingestions) |
 | Mars apparent motion and geometry | Nine oppositions compared | [The 1595 retrograde passage](mars-apparent-motion.md) and [the oppositions of 1580 to 1600](mars-oppositions.md) compare Tycho’s reductions with four constructions and the JPL DE441 ephemeris. | The 1600 opposition, once the calendar of its entries is recorded |
 | Historical model comparison | Printed predictions compared | The [printed predictions study](printed-predictions.md) compares every table and ephemeris position the logs print for the five planets with the log and DE441. The opposition study covers Mars near opposition. | The Moon, once the hours of its entries are recorded, then independently reconstructed tables and Ursus’s formulation where the sources permit |
 | Mars, Jupiter, and Saturn parallax | One campaign tested | [Recorded and modern corrections](planetary-parallax-comparisons.md) are compared. [The Mars-to-star distances of 1587](mars-parallax-1587.md) are tested for a parallax. | The campaign of 1582 and 1583, then parallax feasibility |
@@ -24,7 +24,7 @@ Last updated November 28, 2026.
 
 ## State of the catalog rows
 
-Of the 150,268 quantities from Tycho’s four logs in release 1.4.2:
+Of the 150,268 quantities from Tycho’s four logs in release 1.4.3:
 
 | State | Quantities | Share |
 | --- | ---: | ---: |
@@ -620,24 +620,46 @@ and ten records of a figure that the edition no longer gives beside its
 reading left the catalog. 13 records of an editor’s own figure that were
 typed as inputs of a calculation are now editorial variants or additions.
 
-**Corrections not yet followed.** Thirteen readings keep the printed figure
-beside a correction that the catalog cannot yet apply.
+Release 1.4.3 follows the thirteen corrections that release 1.4.2 listed as
+not yet followed. Sixteen readings take them: nine change their value, four
+gain one, one gives up the value it held, and two stay without one. Among
+them are the two figures of the *Almagestum Novum* (p. 82) that one
+mark corrects together, the longitude of Origanus (p. 221) whose mark now
+states its seconds, and the Sun’s longitude on X p. 363, which keeps the
+review of the log that gave it its type.
 
-- Eight readings of Origanus and Riccioli where the correction cannot be set
-  against the figure number for number: it changes part of a number that
-  carries a fraction, the reading spans two cells or holds two numbers, or
-  the printed figure cannot be read.
-- Two places where one correction does not answer to one reading. In
-  Origanus (p. 221) the mark gives 311° 29′ without the seconds of the
-  printed 311° 25′ 55″, as the
-  [edition findings](edition-findings.md#origanus-a-correction-without-its-seconds-p221)
-  describe. In the *Almagestum Novum* (p. 82) one mark corrects two figures
-  at once, “20 or 25” to “40 or 50”.
-- The Sun’s longitude on X p. 363, printed as 15 43 33 ♉ and corrected to
-  15 43 13. The reading has its type from a review of the log, and an
-  edition reading cannot yet carry that review.
-- Two values on X p. 218 that have no type yet, where the Corrigenda change
-  the sign of the zodiac from ♉ to ♈.
+Release 1.4.2 followed the marks that give numerals and passed over the
+marks that give only a sign of the zodiac, as in “♍ [recte: ♏]”. The catalog
+therefore held 99 longitudes in the printed sign, 30° or more from the place
+that the edition gives, and two with no sign. Release 1.4.3 gives all 101
+the corrected sign. Each keeps its value within the sign, and its review
+records both signs. 75 are in Origanus, 23 in the *Astronomia Reformata*, 2
+in the *Almagestum Novum*, and one is a star of the *Progymnasmata*
+(p. 268) that release 1.4.1 had passed over. Eleven stand in the sentence
+or the row of the mark. The other 90 are table entries counted from a
+corrected glyph above them: 72 cusps in three of Origanus’s tables of houses
+(pp. 305, 350, and 359) and 18 longitudes of the Moon in Riccioli’s table
+of ancient lunar eclipses (pp. 114–115).
+
+**Where a correction gives no value.** Every unqueried correction of a
+figure or a sign that stands at a reading is now followed. These places
+remain as they are.
+
+- One cell of Origanus (p. 64) holds two numbers once corrected, “24 [recte:
+  25 24]”. It takes the mark and gives up the 24 that it held as its value.
+- Two values on X p. 218 have no type yet. They take the corrected sign and
+  its mark into their expression and hold no value, like the other 47
+  untyped values that the Corrigenda correct.
+- Two cells of Origanus’s tables of houses (pp. 305 and 350) print the
+  corrected glyph with a figure, “♋ [recte: ♑] 0° 9′” and “♍ [recte: ♏]
+  0° 38′”. The catalog holds no reading for them. The rows below them are
+  corrected.
+- In the *Astronomia Danica* (p. 344) a mark corrects the glyph of Saturn,
+  printed for Capricorn, in the label of the Sun’s true place. The catalog
+  holds the 23° 30′ 40″ of that row as an angle of the calculation, without
+  a sign.
+- A queried correction is not applied, and neither is Dreyer’s recomputation
+  of a figure that Tycho published.
 
 **The modern collections.** A sample of observations of each body in each
 collection was compared with the apparent place from JPL Horizons. The median
@@ -760,8 +782,8 @@ Alphonsine ones of 1586 to 1595 run 2.2° to 3.2° ahead of it and the
 Copernican ones stay within 12′. For September 27, 1591 the log now has two
 longitudes of Venus 3° apart. The study counts both, which moves the two
 predictions of that day from about 31′ behind the log to about 121′ behind.
-On release 1.4.2 all seven selections write the same inputs. No study cites
-a reading that the release changed or withdrew.
+On releases 1.4.2 and 1.4.3 all seven selections write the same inputs. No
+study cites a reading that either release changed or withdrew.
 
 ## Milestones
 
@@ -780,6 +802,7 @@ The research program gives each milestone’s
 
 | Date | Result |
 | --- | --- |
+| November 29, 2026 | Catalog 1.4.3: the thirteen corrections that release 1.4.2 listed as not yet followed, and the editor’s corrections of a sign of the zodiac, which release 1.4.2 had passed over. Sixteen readings take the thirteen corrections: nine change their value and four gain one. 101 longitudes of Origanus, Riccioli, and the *Progymnasmata* move to the corrected sign, 90 of them table entries counted from a corrected glyph above them. No study input changes. 710,203 quantities and 115,972 source groups. |
 | November 29, 2026 | Catalog 1.4.2: the editor’s corrections in Origanus, Riccioli, Snellius, and Tycho’s logs, and the two rebuilt editions read again after their open places were checked on the scans. 449 readings take the expression that their line prints, 350 change their value, and 45 gain one. Ten records of a figure that the rebuilt editions no longer give beside its reading leave the catalog. The release check recomputes corrected values from the corrected figure. No study input changes. 710,203 quantities and 115,972 source groups. |
 | November 28, 2026 | Catalog 1.4.1: the *Astronomia Danica* and the *Progymnasmata* read again from their rebuilt editions. 281 readings take the expression that their line now prints, and 143 figures and 6 signs follow the editor’s correction printed beside them. 20 readings are added. In Tycho’s logs 1,292 values that print a sign of the zodiac become longitudes within that sign. 17 longitudes get back the sign that release 1.4.0 had dropped from `normalized_json`. 710,213 quantities and 115,972 source groups. |
 | November 28, 2026 | [Printed predictions](printed-predictions.md) on release 1.4.1: 84 more predictions, 612 in all, and 108 more values of the log. Saturn’s longitudes are measured from the log. [Mars oppositions](mars-oppositions.md): the 1585 curves follow the rebuilt edition’s reading of their anchor. |
@@ -816,29 +839,23 @@ The [catalog release notes](../CHANGELOG.md) describe each release.
 
 ## Next up
 
-1. **Corrections not yet followed.** Release 1.4.2 follows the editor’s
-   corrections in every edition and in the logs.
-   [Thirteen readings](#audit-of-the-other-works) still keep the printed
-   figure beside a correction. Let an edition reading carry the review of a
-   log value, beginning with the Sun’s longitude on X p. 363, and settle the
-   correction of Origanus p. 221 with the edition.
-2. **Three places in the Mars entries of 1595.** Read the printed pages for
+1. **Three places in the Mars entries of 1595.** Read the printed pages for
    the distances from Aldebaran on XII pp. 443 and 444 and for the clock on
    p. 446, which the [Kassel study](mars-kassel.md#values-set-aside) sets
    aside.
-3. **Printed predictions of the Moon.** Record the hours of the 59 lunar
+2. **Printed predictions of the Moon.** Record the hours of the 59 lunar
    predictions and of the log’s values beside them, then add the Moon to the
    [published comparison](printed-predictions.md).
-4. **The 1600 opposition.** Establish the calendar of the 1599 to 1601 entries
+3. **The 1600 opposition.** Establish the calendar of the 1599 to 1601 entries
    from the printed pages, then add that opposition.
-5. **Refraction tables.** Record the altitude of each entry in Tycho’s lunar
+4. **Refraction tables.** Record the altitude of each entry in Tycho’s lunar
    table, Longomontanus’s tables, and Riccioli’s reprint, then add them to the
    [published comparison](refraction-tables.md). Reproduce Tycho’s refraction
    values from the solar altitudes behind them.
-6. **Printed calculations.** Reproduce selected historical results at their
+5. **Printed calculations.** Reproduce selected historical results at their
    stated epochs from the documented parameters, beginning with the steps from
    the log’s readings to each tabulated opposition and the parallax campaign
    of 1582 and 1583.
-7. **Parallax feasibility.** Test what diurnal parallax the observations could
+6. **Parallax feasibility.** Test what diurnal parallax the observations could
    recover at their actual cadence under declared error assumptions.
-8. **Catalog explorer.** Build the first interactive view of the catalog.
+7. **Catalog explorer.** Build the first interactive view of the catalog.
