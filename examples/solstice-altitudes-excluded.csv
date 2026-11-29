@@ -1,0 +1,65 @@
+source_id,printed_page,julian_date,label,readings,reason
+tycho-oo-11,6,1586-06-05,"Altitude of the Sun, by the revolving quadrant",40,label does not name the meridian
+tycho-oo-11,7,1586-06-06,Altitude of the Sun,47,label does not name the meridian
+tycho-oo-11,7,1586-06-07,Altitude of the Sun,8,label does not name the meridian
+tycho-oo-11,7,1586-06-09,Altitude of the Sun,4,label does not name the meridian
+tycho-oo-11,8,1586-06-12,Altitude of the Sun,23,label does not name the meridian
+tycho-oo-11,8,1586-06-15,Altitude of the Sun,26,label does not name the meridian
+tycho-oo-11,8,1586-06-20,Altitude of the Sun,8,label does not name the meridian
+tycho-oo-11,9,1586-06-20,Altitude of the Sun,5,label does not name the meridian
+tycho-oo-11,9,1586-06-21,Altitude of the Sun,5,label does not name the meridian
+tycho-oo-11,14,1586-12-14,"Altitude, by the Tychonic quadrant",1,label does not name the meridian
+tycho-oo-11,14,1586-12-15,Altitude of the centre,3,label does not name the meridian
+tycho-oo-11,14,1586-12-16,Altitude,3,label does not name the meridian
+tycho-oo-11,137,1587-06-20,Altitude of ⊙,23,label does not name the meridian
+tycho-oo-11,137,1587-06-21,Altitude of ⊙,25,label does not name the meridian
+tycho-oo-11,249,1588-06-10,Altitude of ⊙,18,label does not name the meridian
+tycho-oo-11,249,1588-06-11,1′ 35″,1,label does not name the meridian
+tycho-oo-11,249,1588-06-11,23° 31′ 50″,1,label does not name the meridian
+tycho-oo-11,249,1588-06-11,34° 5′ 10″,1,label does not name the meridian
+tycho-oo-11,249,1588-06-11,57° 35′ 30″,1,label does not name the meridian
+tycho-oo-11,249,1588-06-11,57° 37′ 0″,1,label does not name the meridian
+tycho-oo-11,250,1588-06-12,1′ 34″,1,label does not name the meridian
+tycho-oo-11,250,1588-06-12,23° 31′ 20″,1,label does not name the meridian
+tycho-oo-11,250,1588-06-12,34° 5′ 15″,1,label does not name the meridian
+tycho-oo-11,250,1588-06-12,57° 35′,1,label does not name the meridian
+tycho-oo-11,250,1588-06-12,57° 36′ 34″,1,label does not name the meridian
+tycho-oo-11,250,1588-06-12,Altitude of ⊙,4,label does not name the meridian
+tycho-oo-11,250,1588-06-12,Greatest declination,1,label does not name the meridian
+tycho-oo-11,250,1588-06-13,Altitude of ⊙,6,label does not name the meridian
+tycho-oo-11,250,1588-06-14,Altitude of ⊙,22,label does not name the meridian
+tycho-oo-11,250,1588-06-15,Altitude of ⊙,8,label does not name the meridian
+tycho-oo-11,253,1588-12-06,Altitude of ⊙,6,label does not name the meridian
+tycho-oo-11,253,1588-12-15,Altitude of ⊙,10,label does not name the meridian
+tycho-oo-11,253,1588-12-22,Altitude of ⊙,3,label does not name the meridian
+tycho-oo-11,320,1589-06-11,Altitude of ⊙ by the revolving,25,label does not name the meridian
+tycho-oo-11,320,1589-06-12,Altitude of ⊙,9,label does not name the meridian
+tycho-oo-11,321,1589-06-12,Altitude of ⊙,7,label does not name the meridian
+tycho-oo-11,321,1589-06-12,Altitude of ⊙ by the revolving,18,label does not name the meridian
+tycho-oo-11,321,1589-06-13,Altitude of ⊙,12,label does not name the meridian
+tycho-oo-11,321,1589-06-14,Altitude of ⊙,4,label does not name the meridian
+tycho-oo-11,324,1589-12-15,Observed altitude,1,label does not name the meridian
+tycho-oo-11,325,1589-12-15,Parallax,1,not an instrument reading
+tycho-oo-12,15,1590-12-06,"Parallax at the least distance from the Earth, to be added",1,not an instrument reading
+tycho-oo-12,15,1590-12-10,"Parallax, to be added",1,not an instrument reading
+tycho-oo-12,110,1591-06-12,,4,no single observation label
+tycho-oo-12,110,1591-06-12,Altitude of the Sun,2,label does not name the meridian
+tycho-oo-12,111,1591-06-12,Altitude,1,label does not name the meridian
+tycho-oo-12,111,1591-06-12,Altitude of the Sun,10,label does not name the meridian
+tycho-oo-12,111,1591-06-12,Altitude of the Sun; by the revolving quadrant,1,label does not name the meridian
+tycho-oo-12,111,1591-06-12,Altitude of the Sun; by the steel instrument,1,label does not name the meridian
+tycho-oo-12,112,1591-06-12,Altitude of the Sun,25,label does not name the meridian
+tycho-oo-12,313,1594-12-11,Observed altitude,1,label does not name the meridian
+tycho-oo-12,313,1594-12-11,True altitude,1,not an instrument reading
+tycho-oo-12,313,1594-12-20,Altitude of the Sun by the mural quadrant,1,label does not name the meridian
+tycho-oo-12,313,1594-12-20,Altitude of the Sun by the mural quadrant; by the revolving quadrant,1,label does not name the meridian
+tycho-oo-12,313,1594-12-20,Altitude of the Sun by the mural quadrant; by the steel instrument,1,label does not name the meridian
+tycho-oo-12,314,1594-12-20,Altitude,5,label does not name the meridian
+tycho-oo-12,373,1595-12-04,Apparent altitude,1,not an instrument reading
+tycho-oo-12,373,1595-12-04,True altitude,1,not an instrument reading
+tycho-oo-12,374,1595-12-05,Altitude observed by the revolving quadrant,1,label does not name the meridian
+tycho-oo-12,374,1595-12-05,True altitude of the Sun,1,not an instrument reading
+tycho-oo-12,374,1595-12-06,Altitude observed by the steel instrument,1,label does not name the meridian
+tycho-oo-12,374,1595-12-06,Altitude without parallax,1,label does not name the meridian
+tycho-oo-12,374,1595-12-06,True altitude of the Sun,1,not an instrument reading
+tycho-oo-13,200,1600-12-11,Observed altitude,1,label does not name the meridian

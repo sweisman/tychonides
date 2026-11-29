@@ -1,0 +1,12 @@
+instrument,season,readings,days,mean_arcsec,sd_arcsec
+Tychonic quadrant,summer,6,4,-10.5,11.4
+Tychonic quadrant,winter,1,1,62.2,
+mural quadrant,summer,10,10,-12.2,22.0
+mural quadrant,winter,5,5,-22.4,121.4
+new sextant,winter,1,1,-35.4,
+revolving azimuthal quadrant,winter,1,1,98.2,
+revolving quadrant,summer,30,30,19.9,40.7
+revolving quadrant,winter,19,19,-13.7,72.9
+sextant,winter,1,1,32.2,
+steel instrument,summer,23,23,5.0,25.2
+steel instrument,winter,18,18,-11.6,71.0

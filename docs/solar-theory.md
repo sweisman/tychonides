@@ -9,7 +9,7 @@ corrections he applied to his own measurements. The
 No reading from an instrument enters this study. The ten equinoxes are
 instants Tycho computed from his solar altitudes, so the modern ephemeris is
 the only measure the study has for them. The solar altitudes in his logs are
-not used here.
+not used here. The [solstice study](solstice-altitudes.md) starts from them.
 
 The first chapter of the *Progymnasmata* derives the Sun’s apogee and
 eccentricity for 1588. Tycho prints ten equinoxes from 1584 to 1588, three

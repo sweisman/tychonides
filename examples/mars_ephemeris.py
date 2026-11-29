@@ -46,14 +46,19 @@ def numbers(line):
     return values
 
 
-def fetch(epochs, target="4"):
-    """Longitude and latitude of a Horizons target for each UT Julian date, in the order given."""
+def fetch(epochs, target="4", quantities="31"):
+    """The last two angles Horizons prints for a target at each UT Julian date, in the order given.
+
+    Quantity 31 gives the ecliptic longitude and latitude of date, and quantity 2 the apparent
+    right ascension and declination of date.
+    """
     found = []
     for start in range(0, len(epochs), CHUNK):
         part = epochs[start : start + CHUNK]
         query = {
             **SETTINGS,
             "COMMAND": f"'{target}'",
+            "QUANTITIES": f"'{quantities}'",
             "TLIST": "'" + " ".join(f"{jd:.6f}" for jd in part) + "'",
         }
         request = urllib.request.Request(

@@ -1,0 +1,133 @@
+group,row,panel,id,source_id,printed_page,quantity,expression,value_exact,unit
+table of semidiameters,0,Sun,assertion-sbrahe-progymnasmata-erara-230357e734025a3f6b1e,brahe-progymnasmata-erara,135,angular_semidiameter,15 | 0,900,arcsecond
+table of semidiameters,0,full Moon,assertion-sbrahe-progymnasmata-erara-a62f3ca04b9a48f206b9,brahe-progymnasmata-erara,135,angular_semidiameter,16 | 0,960,arcsecond
+table of semidiameters,0,shadow,assertion-sbrahe-progymnasmata-erara-929a3718a79b5bf6f393,brahe-progymnasmata-erara,135,angular_semidiameter,43 | 0,2580,arcsecond
+table of semidiameters,0,shadow variation,assertion-sbrahe-progymnasmata-erara-d67762d701988c013f35,brahe-progymnasmata-erara,135,calculation_angle,0,0,arcsecond
+table of semidiameters,6,Sun,assertion-sbrahe-progymnasmata-erara-181d294d9f0f56367641,brahe-progymnasmata-erara,135,angular_semidiameter,15 | 0,900,arcsecond
+table of semidiameters,6,full Moon,assertion-sbrahe-progymnasmata-erara-5a99a9f5725cc0381235,brahe-progymnasmata-erara,135,angular_semidiameter,16 | 0,960,arcsecond
+table of semidiameters,6,shadow,assertion-sbrahe-progymnasmata-erara-fe41dc8ca46a42ec6d6f,brahe-progymnasmata-erara,135,angular_semidiameter,43 | 1,2581,arcsecond
+table of semidiameters,6,shadow variation,assertion-sbrahe-progymnasmata-erara-9a268a306ffdc29884b2,brahe-progymnasmata-erara,135,calculation_angle,0,0,arcsecond
+table of semidiameters,12,Sun,assertion-sbrahe-progymnasmata-erara-842ee27478ad814f2f7d,brahe-progymnasmata-erara,135,angular_semidiameter,15 | 1,901,arcsecond
+table of semidiameters,12,full Moon,assertion-sbrahe-progymnasmata-erara-4dcf6bc0a72db9ca5132,brahe-progymnasmata-erara,135,angular_semidiameter,16 | 1,961,arcsecond
+table of semidiameters,12,shadow,assertion-sbrahe-progymnasmata-erara-1bd1a5d35de018add8bd,brahe-progymnasmata-erara,135,angular_semidiameter,43 | 2,2582,arcsecond
+table of semidiameters,12,shadow variation,assertion-sbrahe-progymnasmata-erara-b48eb84dada58de823ed,brahe-progymnasmata-erara,135,calculation_angle,1,1,arcsecond
+table of semidiameters,18,Sun,assertion-sbrahe-progymnasmata-erara-ec03f32bd6c7223b22c1,brahe-progymnasmata-erara,135,angular_semidiameter,15 | 2,902,arcsecond
+table of semidiameters,18,full Moon,assertion-sbrahe-progymnasmata-erara-8e865696013e8c6f7b94,brahe-progymnasmata-erara,135,angular_semidiameter,16 | 3,963,arcsecond
+table of semidiameters,18,shadow,assertion-sbrahe-progymnasmata-erara-efa04a1773b0f048a97e,brahe-progymnasmata-erara,135,angular_semidiameter,43 | 6,2586,arcsecond
+table of semidiameters,18,shadow variation,assertion-sbrahe-progymnasmata-erara-64f6e23c11b7f6b58cd5,brahe-progymnasmata-erara,135,calculation_angle,2,2,arcsecond
+table of semidiameters,24,Sun,assertion-sbrahe-progymnasmata-erara-77811a64c51a5c9f029d,brahe-progymnasmata-erara,135,angular_semidiameter,15 | 3,903,arcsecond
+table of semidiameters,24,full Moon,assertion-sbrahe-progymnasmata-erara-38dbbdacb0a8cd256487,brahe-progymnasmata-erara,135,angular_semidiameter,16 | 5,965,arcsecond
+table of semidiameters,24,shadow,assertion-sbrahe-progymnasmata-erara-3052ef16384e5efc4138,brahe-progymnasmata-erara,135,angular_semidiameter,43 | 9,2589,arcsecond
+table of semidiameters,24,shadow variation,assertion-sbrahe-progymnasmata-erara-088959e3f7faa43ad53e,brahe-progymnasmata-erara,135,calculation_angle,3,3,arcsecond
+table of semidiameters,30,Sun,assertion-sbrahe-progymnasmata-erara-2143a4aca00b750ebd87,brahe-progymnasmata-erara,135,angular_semidiameter,15 | 4,904,arcsecond
+table of semidiameters,30,full Moon,assertion-sbrahe-progymnasmata-erara-ea6cd14ef9cf7070c9e8,brahe-progymnasmata-erara,135,angular_semidiameter,16 | 8,968,arcsecond
+table of semidiameters,30,shadow,assertion-sbrahe-progymnasmata-erara-eb957222465fdc1d4536,brahe-progymnasmata-erara,135,angular_semidiameter,43 | 14,2594,arcsecond
+table of semidiameters,30,shadow variation,assertion-sbrahe-progymnasmata-erara-ef7c75716e18c1a5888b,brahe-progymnasmata-erara,135,calculation_angle,4,4,arcsecond
+table of semidiameters,36,Sun,assertion-sbrahe-progymnasmata-erara-c49d5fbae7e05640aa18,brahe-progymnasmata-erara,135,angular_semidiameter,15 | 6,906,arcsecond
+table of semidiameters,36,full Moon,assertion-sbrahe-progymnasmata-erara-698aa3fd9d2545c10bd0,brahe-progymnasmata-erara,135,angular_semidiameter,16 | 12,972,arcsecond
+table of semidiameters,36,shadow,assertion-sbrahe-progymnasmata-erara-a5bd5f77771c7835ab3a,brahe-progymnasmata-erara,135,angular_semidiameter,43 | 19,2599,arcsecond
+table of semidiameters,36,shadow variation,assertion-sbrahe-progymnasmata-erara-1c204e85ac009cfe0de8,brahe-progymnasmata-erara,135,calculation_angle,6,6,arcsecond
+table of semidiameters,42,Sun,assertion-sbrahe-progymnasmata-erara-2cfa899fe4c4acfba978,brahe-progymnasmata-erara,135,angular_semidiameter,15 | 8,908,arcsecond
+table of semidiameters,42,full Moon,assertion-sbrahe-progymnasmata-erara-490ae735239a0fdb972e,brahe-progymnasmata-erara,135,angular_semidiameter,16 | 16,976,arcsecond
+table of semidiameters,42,shadow,assertion-sbrahe-progymnasmata-erara-377be21d334581596604,brahe-progymnasmata-erara,135,angular_semidiameter,43 | 25,2605,arcsecond
+table of semidiameters,42,shadow variation,assertion-sbrahe-progymnasmata-erara-9479a4de128b8c5c96dd,brahe-progymnasmata-erara,135,calculation_angle,9,9,arcsecond
+table of semidiameters,48,Sun,assertion-sbrahe-progymnasmata-erara-e6bb5d65a7834f0fe2b5,brahe-progymnasmata-erara,135,angular_semidiameter,15 | 10,910,arcsecond
+table of semidiameters,48,full Moon,assertion-sbrahe-progymnasmata-erara-1bb2a70dd23240344da6,brahe-progymnasmata-erara,135,angular_semidiameter,16 | 21,981,arcsecond
+table of semidiameters,48,shadow,assertion-sbrahe-progymnasmata-erara-6d723f5e52645ac4e613,brahe-progymnasmata-erara,135,angular_semidiameter,[?]3 | 33,,arcsecond
+table of semidiameters,48,shadow variation,assertion-sbrahe-progymnasmata-erara-546534733f106ca913a8,brahe-progymnasmata-erara,135,calculation_angle,12,12,arcsecond
+table of semidiameters,54,Sun,assertion-sbrahe-progymnasmata-erara-b6df2b0f7d008e21b91d,brahe-progymnasmata-erara,135,angular_semidiameter,15 | 12,912,arcsecond
+table of semidiameters,54,full Moon,assertion-sbrahe-progymnasmata-erara-8f731a220f788d01f4c6,brahe-progymnasmata-erara,135,angular_semidiameter,16 | 25,985,arcsecond
+table of semidiameters,54,shadow,assertion-sbrahe-progymnasmata-erara-b9b1efefaf43634c187d,brahe-progymnasmata-erara,135,angular_semidiameter,43 | 41,2621,arcsecond
+table of semidiameters,54,shadow variation,assertion-sbrahe-progymnasmata-erara-30fa72090f763b8aab29,brahe-progymnasmata-erara,135,calculation_angle,15,15,arcsecond
+table of semidiameters,60,Sun,assertion-sbrahe-progymnasmata-erara-fd1b783061e31bdbab27,brahe-progymnasmata-erara,135,angular_semidiameter,15 | 15,915,arcsecond
+table of semidiameters,60,full Moon,assertion-sbrahe-progymnasmata-erara-792dfe27cb9a4dcd510c,brahe-progymnasmata-erara,135,angular_semidiameter,16 | 30,990,arcsecond
+table of semidiameters,60,shadow,assertion-sbrahe-progymnasmata-erara-027d4332175336412bff,brahe-progymnasmata-erara,135,angular_semidiameter,43 | 49,2629,arcsecond
+table of semidiameters,60,shadow variation,assertion-sbrahe-progymnasmata-erara-ef0ed9061a6e5c6e3ab7,brahe-progymnasmata-erara,135,calculation_angle,18,18,arcsecond
+table of semidiameters,66,Sun,assertion-sbrahe-progymnasmata-erara-34fc73009decd542ff46,brahe-progymnasmata-erara,135,angular_semidiameter,15 | 18,918,arcsecond
+table of semidiameters,66,full Moon,assertion-sbrahe-progymnasmata-erara-f5060588067ef4a66904,brahe-progymnasmata-erara,135,angular_semidiameter,16 | 36,996,arcsecond
+table of semidiameters,66,shadow,assertion-sbrahe-progymnasmata-erara-9accc363551d26059b3e,brahe-progymnasmata-erara,135,angular_semidiameter,43 | 58,2638,arcsecond
+table of semidiameters,66,shadow variation,assertion-sbrahe-progymnasmata-erara-0ad5cb4d2ed1f00b2b20,brahe-progymnasmata-erara,135,calculation_angle,21,21,arcsecond
+table of semidiameters,72,Sun,assertion-sbrahe-progymnasmata-erara-b0444c3f0124d8e2690e,brahe-progymnasmata-erara,135,angular_semidiameter,15 | 21,921,arcsecond
+table of semidiameters,72,full Moon,assertion-sbrahe-progymnasmata-erara-1608012f0d16b8a43dc2,brahe-progymnasmata-erara,135,angular_semidiameter,16 | 42,1002,arcsecond
+table of semidiameters,72,shadow,assertion-sbrahe-progymnasmata-erara-fc545ac5e1df6f8843d5,brahe-progymnasmata-erara,135,angular_semidiameter,44 | 9,2649,arcsecond
+table of semidiameters,72,shadow variation,assertion-sbrahe-progymnasmata-erara-de5a714de2c8ef00bb64,brahe-progymnasmata-erara,135,calculation_angle,24,24,arcsecond
+table of semidiameters,78,Sun,assertion-sbrahe-progymnasmata-erara-0700feeee11d3f6d2d79,brahe-progymnasmata-erara,135,angular_semidiameter,15 | 24,924,arcsecond
+table of semidiameters,78,full Moon,assertion-sbrahe-progymnasmata-erara-6aaa4f7e0bdd882a20b6,brahe-progymnasmata-erara,135,angular_semidiameter,16 | 48,1008,arcsecond
+table of semidiameters,78,shadow,assertion-sbrahe-progymnasmata-erara-c471ba9e4572694d9e5a,brahe-progymnasmata-erara,135,angular_semidiameter,44 | 20,2660,arcsecond
+table of semidiameters,78,shadow variation,assertion-sbrahe-progymnasmata-erara-e3936ae30c1c67d7343d,brahe-progymnasmata-erara,135,calculation_angle,27,27,arcsecond
+table of semidiameters,84,Sun,assertion-sbrahe-progymnasmata-erara-fdc493d8d0d98253f17b,brahe-progymnasmata-erara,135,angular_semidiameter,15 | 26,926,arcsecond
+table of semidiameters,84,full Moon,assertion-sbrahe-progymnasmata-erara-821cff098112fb157abb,brahe-progymnasmata-erara,135,angular_semidiameter,16 | 54,1014,arcsecond
+table of semidiameters,84,shadow,assertion-sbrahe-progymnasmata-erara-7e69dcd19702c4419044,brahe-progymnasmata-erara,135,angular_semidiameter,44 | 31,2671,arcsecond
+table of semidiameters,84,shadow variation,assertion-sbrahe-progymnasmata-erara-8a38dbd36d01cec15f0d,brahe-progymnasmata-erara,135,calculation_angle,30,30,arcsecond
+table of semidiameters,90,Sun,assertion-sbrahe-progymnasmata-erara-9592441e7d16bd861566,brahe-progymnasmata-erara,135,angular_semidiameter,15 | 29,929,arcsecond
+table of semidiameters,90,full Moon,assertion-sbrahe-progymnasmata-erara-0af0e7f60414a0bd77d0,brahe-progymnasmata-erara,135,angular_semidiameter,17 | 0,1020,arcsecond
+table of semidiameters,90,shadow,assertion-sbrahe-progymnasmata-erara-dde9643e02408012d02a,brahe-progymnasmata-erara,135,angular_semidiameter,44 | 43,2683,arcsecond
+table of semidiameters,90,shadow variation,assertion-sbrahe-progymnasmata-erara-55ee03fb4134488aaa79,brahe-progymnasmata-erara,135,calculation_angle,34,34,arcsecond
+table of semidiameters,96,Sun,assertion-sbrahe-progymnasmata-erara-9ee3d178e3543553b454,brahe-progymnasmata-erara,135,angular_semidiameter,15 | 32,932,arcsecond
+table of semidiameters,96,full Moon,assertion-sbrahe-progymnasmata-erara-503828bc3017d1ad26e9,brahe-progymnasmata-erara,135,angular_semidiameter,17 | 6,1026,arcsecond
+table of semidiameters,96,shadow,assertion-sbrahe-progymnasmata-erara-0336dcdd8aeb15b63afb,brahe-progymnasmata-erara,135,angular_semidiameter,44 | 55,2695,arcsecond
+table of semidiameters,96,shadow variation,assertion-sbrahe-progymnasmata-erara-9934896ae0fb736b4468,brahe-progymnasmata-erara,135,calculation_angle,37,37,arcsecond
+table of semidiameters,102,Sun,assertion-sbrahe-progymnasmata-erara-c122a7984faecf078d63,brahe-progymnasmata-erara,135,angular_semidiameter,15 | 35,935,arcsecond
+table of semidiameters,102,full Moon,assertion-sbrahe-progymnasmata-erara-2b98144796e84c35c474,brahe-progymnasmata-erara,135,angular_semidiameter,17 | 12,1032,arcsecond
+table of semidiameters,102,shadow,assertion-sbrahe-progymnasmata-erara-79392241a6e9ee0e2a55,brahe-progymnasmata-erara,135,angular_semidiameter,45 | 7,2707,arcsecond
+table of semidiameters,102,shadow variation,assertion-sbrahe-progymnasmata-erara-b9eb8f76b2a853278d34,brahe-progymnasmata-erara,135,calculation_angle,40,40,arcsecond
+table of semidiameters,108,Sun,assertion-sbrahe-progymnasmata-erara-edb36db52e8282389748,brahe-progymnasmata-erara,135,angular_semidiameter,15 | 38,938,arcsecond
+table of semidiameters,108,full Moon,assertion-sbrahe-progymnasmata-erara-74b6cfec4a386931e921,brahe-progymnasmata-erara,135,angular_semidiameter,17 | 17,1037,arcsecond
+table of semidiameters,108,shadow,assertion-sbrahe-progymnasmata-erara-551abe2f1fdb52531ea9,brahe-progymnasmata-erara,135,angular_semidiameter,45 | 19,2719,arcsecond
+table of semidiameters,108,shadow variation,assertion-sbrahe-progymnasmata-erara-89f9f5578dda54d9dbb3,brahe-progymnasmata-erara,135,calculation_angle,43,43,arcsecond
+table of semidiameters,114,Sun,assertion-sbrahe-progymnasmata-erara-7a3dfc7adf5f6cd0dd4e,brahe-progymnasmata-erara,135,angular_semidiameter,15 | 41,941,arcsecond
+table of semidiameters,114,full Moon,assertion-sbrahe-progymnasmata-erara-cf268de42e87e47ebb49,brahe-progymnasmata-erara,135,angular_semidiameter,17 | 22,1042,arcsecond
+table of semidiameters,114,shadow,assertion-sbrahe-progymnasmata-erara-15d3c0fb14ae2cf03ce9,brahe-progymnasmata-erara,135,angular_semidiameter,45 | 31,2731,arcsecond
+table of semidiameters,114,shadow variation,assertion-sbrahe-progymnasmata-erara-1c2aeca00c3169db0ba1,brahe-progymnasmata-erara,135,calculation_angle,46,46,arcsecond
+table of semidiameters,120,Sun,assertion-sbrahe-progymnasmata-erara-f4c1f4920f9ae8b7d3c7,brahe-progymnasmata-erara,135,angular_semidiameter,15 | 43,943,arcsecond
+table of semidiameters,120,full Moon,assertion-sbrahe-progymnasmata-erara-751182006f97fddaeb3e,brahe-progymnasmata-erara,135,angular_semidiameter,17 | 26,1046,arcsecond
+table of semidiameters,120,shadow,assertion-sbrahe-progymnasmata-erara-fbebeb39d12eefd5e534,brahe-progymnasmata-erara,135,angular_semidiameter,45 | 44,2744,arcsecond
+table of semidiameters,120,shadow variation,assertion-sbrahe-progymnasmata-erara-23f2cbca1226518d0453,brahe-progymnasmata-erara,135,calculation_angle,49,49,arcsecond
+table of semidiameters,126,Sun,assertion-sbrahe-progymnasmata-erara-a112f611b28d0d5ae76f,brahe-progymnasmata-erara,135,angular_semidiameter,15 | 46,946,arcsecond
+table of semidiameters,126,full Moon,assertion-sbrahe-progymnasmata-erara-77cbbaea12ca3232d39f,brahe-progymnasmata-erara,135,angular_semidiameter,17 | 31,1051,arcsecond
+table of semidiameters,126,shadow,assertion-sbrahe-progymnasmata-erara-a78d789cabda1f99af77,brahe-progymnasmata-erara,135,angular_semidiameter,45 | 56,2756,arcsecond
+table of semidiameters,126,shadow variation,assertion-sbrahe-progymnasmata-erara-d7b1ad29b97220e7520d,brahe-progymnasmata-erara,135,calculation_angle,51,51,arcsecond
+table of semidiameters,132,Sun,assertion-sbrahe-progymnasmata-erara-b17355f079df70dbc018,brahe-progymnasmata-erara,135,angular_semidiameter,15 | 49,949,arcsecond
+table of semidiameters,132,full Moon,assertion-sbrahe-progymnasmata-erara-35769d965d642a740d3e,brahe-progymnasmata-erara,135,angular_semidiameter,17 | 36,1056,arcsecond
+table of semidiameters,132,shadow,assertion-sbrahe-progymnasmata-erara-9ae038a4823c58670435,brahe-progymnasmata-erara,135,angular_semidiameter,46 | 7,2767,arcsecond
+table of semidiameters,132,shadow variation,assertion-sbrahe-progymnasmata-erara-2a26ccdc97beb8807872,brahe-progymnasmata-erara,135,calculation_angle,52,52,arcsecond
+table of semidiameters,138,Sun,assertion-sbrahe-progymnasmata-erara-a5f0f74f61cb86aac7c0,brahe-progymnasmata-erara,135,angular_semidiameter,15 | 51,951,arcsecond
+table of semidiameters,138,full Moon,assertion-sbrahe-progymnasmata-erara-36c3292b036d36419b17,brahe-progymnasmata-erara,135,angular_semidiameter,17 | 41,1061,arcsecond
+table of semidiameters,138,shadow,assertion-sbrahe-progymnasmata-erara-4b3551406ed6afc5e30b,brahe-progymnasmata-erara,135,angular_semidiameter,46 | 17,2777,arcsecond
+table of semidiameters,138,shadow variation,assertion-sbrahe-progymnasmata-erara-3804e7708b2d50ab597d,brahe-progymnasmata-erara,135,calculation_angle,53,53,arcsecond
+table of semidiameters,144,Sun,assertion-sbrahe-progymnasmata-erara-7a4f9394e328f57b6a12,brahe-progymnasmata-erara,135,angular_semidiameter,15 | 53,953,arcsecond
+table of semidiameters,144,full Moon,assertion-sbrahe-progymnasmata-erara-7f62e422fe5341a07698,brahe-progymnasmata-erara,135,angular_semidiameter,17 | 46,1066,arcsecond
+table of semidiameters,144,shadow,assertion-sbrahe-progymnasmata-erara-71af7760e8d170a242e8,brahe-progymnasmata-erara,135,angular_semidiameter,46 | 27,2787,arcsecond
+table of semidiameters,144,shadow variation,assertion-sbrahe-progymnasmata-erara-855f44bb8759c36329a5,brahe-progymnasmata-erara,135,calculation_angle,54,54,arcsecond
+table of semidiameters,150,Sun,assertion-sbrahe-progymnasmata-erara-2a5597ab55bee64acf66,brahe-progymnasmata-erara,135,angular_semidiameter,15 | 55,955,arcsecond
+table of semidiameters,150,full Moon,assertion-sbrahe-progymnasmata-erara-b09820bd60ff010615db,brahe-progymnasmata-erara,135,angular_semidiameter,17 | 50,1070,arcsecond
+table of semidiameters,150,shadow,assertion-sbrahe-progymnasmata-erara-40619ddc3f1805f77536,brahe-progymnasmata-erara,135,angular_semidiameter,46 | 36,2796,arcsecond
+table of semidiameters,150,shadow variation,assertion-sbrahe-progymnasmata-erara-7cc99fe6163bfe101af2,brahe-progymnasmata-erara,135,calculation_angle,55,55,arcsecond
+table of semidiameters,156,Sun,assertion-sbrahe-progymnasmata-erara-410b2ab8370ec05ead9d,brahe-progymnasmata-erara,135,angular_semidiameter,15 | 57,957,arcsecond
+table of semidiameters,156,full Moon,assertion-sbrahe-progymnasmata-erara-2197bb0e95dbb99b3e23,brahe-progymnasmata-erara,135,angular_semidiameter,17 | 54,1074,arcsecond
+table of semidiameters,156,shadow,assertion-sbrahe-progymnasmata-erara-07192711cea3db86ca11,brahe-progymnasmata-erara,135,angular_semidiameter,46 | 44,2804,arcsecond
+table of semidiameters,156,shadow variation,assertion-sbrahe-progymnasmata-erara-99ee1ccf6ff811da5e51,brahe-progymnasmata-erara,135,calculation_angle,55,55,arcsecond
+table of semidiameters,162,Sun,assertion-sbrahe-progymnasmata-erara-1365d42321e222f74e3c,brahe-progymnasmata-erara,135,angular_semidiameter,15 | 58,958,arcsecond
+table of semidiameters,162,full Moon,assertion-sbrahe-progymnasmata-erara-c3f8ac56d283db184143,brahe-progymnasmata-erara,135,angular_semidiameter,17 | 57,1077,arcsecond
+table of semidiameters,162,shadow,assertion-sbrahe-progymnasmata-erara-5014dc8a07c35fcc1dd1,brahe-progymnasmata-erara,135,angular_semidiameter,46 | 50,2810,arcsecond
+table of semidiameters,162,shadow variation,assertion-sbrahe-progymnasmata-erara-9e57e4b6051458b6bd01,brahe-progymnasmata-erara,135,calculation_angle,55,55,arcsecond
+table of semidiameters,168,Sun,assertion-sbrahe-progymnasmata-erara-7e9d66d4002210e0734f,brahe-progymnasmata-erara,135,angular_semidiameter,15 | 59,959,arcsecond
+table of semidiameters,168,full Moon,assertion-sbrahe-progymnasmata-erara-b6d3ca250a5756185503,brahe-progymnasmata-erara,135,angular_semidiameter,17 | 58,1078,arcsecond
+table of semidiameters,168,shadow,assertion-sbrahe-progymnasmata-erara-9d13af4740e2217b1079,brahe-progymnasmata-erara,135,angular_semidiameter,46 | 55,2815,arcsecond
+table of semidiameters,168,shadow variation,assertion-sbrahe-progymnasmata-erara-4c5bd683918448189250,brahe-progymnasmata-erara,135,calculation_angle,56,56,arcsecond
+table of semidiameters,174,Sun,assertion-sbrahe-progymnasmata-erara-70698f901c782b2132a3,brahe-progymnasmata-erara,135,angular_semidiameter,15 | 59,959,arcsecond
+table of semidiameters,174,full Moon,assertion-sbrahe-progymnasmata-erara-c6478195715dd5460e5f,brahe-progymnasmata-erara,135,angular_semidiameter,17 | 59,1079,arcsecond
+table of semidiameters,174,shadow,assertion-sbrahe-progymnasmata-erara-d949ddb7a7b641da5e11,brahe-progymnasmata-erara,135,angular_semidiameter,46 | 58,2818,arcsecond
+table of semidiameters,174,shadow variation,assertion-sbrahe-progymnasmata-erara-b5f735e77e54ac54da99,brahe-progymnasmata-erara,135,calculation_angle,56,56,arcsecond
+table of semidiameters,180,Sun,assertion-sbrahe-progymnasmata-erara-cb92bfb64885b47e3662,brahe-progymnasmata-erara,135,angular_semidiameter,16 | 0,960,arcsecond
+table of semidiameters,180,full Moon,assertion-sbrahe-progymnasmata-erara-33d4349f03237eb2af91,brahe-progymnasmata-erara,135,angular_semidiameter,18 | 0,1080,arcsecond
+table of semidiameters,180,shadow,assertion-sbrahe-progymnasmata-erara-241b4df62bcfdb5ead8c,brahe-progymnasmata-erara,135,angular_semidiameter,47 | 0,2820,arcsecond
+table of semidiameters,180,shadow variation,assertion-sbrahe-progymnasmata-erara-c547fba819cc6664d3cd,brahe-progymnasmata-erara,135,calculation_angle,56,56,arcsecond
+appendix,diameter of the Sun at perigee,Sun,assertion-sbrahe-progymnasmata-erara-1700747d1ab847dfc6e1,brahe-progymnasmata-erara,822,angular_diameter,31 minutes,1860,arcsecond
+appendix,variation of the diameter of the Sun,Sun,assertion-sbrahe-progymnasmata-erara-4840bc7ff4d76d899ef3,brahe-progymnasmata-erara,822,angular_diameter_variation,one minute,60,arcsecond
+distance of the Moon,mean,Copernicus,assertion-sbrahe-progymnasmata-erara-7bb1c6dd13b4b76e8c0a,brahe-progymnasmata-erara,119,distance_in_semidiameters,60 29,3629/60,source_semidiameter
+distance of the Moon,mean,Tycho,assertion-sbrahe-progymnasmata-erara-b85f0cf8f4e81a53ef64,brahe-progymnasmata-erara,119,distance_in_semidiameters,56 30,113/2,source_semidiameter
+distance of the Moon,most remote,Copernicus,assertion-sbrahe-progymnasmata-erara-1e62d56bc728158b98c7,brahe-progymnasmata-erara,119,distance_in_semidiameters,65 30,131/2,source_semidiameter
+distance of the Moon,most remote,Tycho,assertion-sbrahe-progymnasmata-erara-9087009280d93bdb216e,brahe-progymnasmata-erara,119,distance_in_semidiameters,58 8,872/15,source_semidiameter
+distance of the Moon,nearest,Copernicus,assertion-sbrahe-progymnasmata-erara-fcc26247aca89698a668,brahe-progymnasmata-erara,119,distance_in_semidiameters,55 8,827/15,source_semidiameter
+distance of the Moon,nearest,Tycho,assertion-sbrahe-progymnasmata-erara-0fe03afe429ae5500e3d,brahe-progymnasmata-erara,119,distance_in_semidiameters,54 52,823/15,source_semidiameter

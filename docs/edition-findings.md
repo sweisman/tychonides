@@ -465,6 +465,18 @@ from agreement with an ephemeris or with Kassel.
 | XII p.444 | Distance of Mars under “Vice versa, from Aldebaran,” 16° 29′ at 4h 37⅓m, 12 September 1595, morning | Kassel gives the distance of Mars from the eye of Taurus as 9° 29′ on the evening of 11 September. The two differ by 7°. |
 | XII p.446 | Clock “5h 35⅙m” beside a distance of Mars from the bright star of Aries, with the altitude of Mars 44° 44′, 16 October 1595, morning | The row stands between rows of 3h 31⅔m and 3h 37m. The altitudes of Mars beside the distances fall from 45° 15′ at 3h 27¾m to 43° 4′ at 3h 48m. |
 
+### Suspected readings met in the solar studies: XII p.270 and *Progymnasmata* p.119
+
+The [solstice study](solstice-altitudes.md) and the
+[semidiameter study](semidiameters.md) each met one place that the same book
+puts in doubt. The edition prints each as the catalog has it. No scan of
+these pages has been read yet. The catalog keeps each as printed.
+
+| Page | Printed | Doubt |
+| --- | --- | --- |
+| XII p.270 | Meridian altitudes of the Sun 10° 57¼′, 10° 57′, and 10° 56¾′ under 4 December 1593 | In 1589, the same year of the leap cycle, the log gives about 10° 57′ on 3 December and 10° 54′ on 4 December (XI p.324). The readings of 1593 fit the day before their heading. |
+| *Progymnasmata* p.119 | Horizontal parallax “61 39” for the Moon nearest the Earth at conjunction and opposition, beside a distance of 54 52 | The table of lunar parallaxes on p.121 gives 62′ 30″ at 55 radii and 63′ 39″ at 54. A distance of 54 52/60 radii gives 62′ 40″. |
+
 ### Places of Venus printed twice: XII pp.153 and 156
 
 The entry for 27 September 1591 on p.153 and the collected table on p.156

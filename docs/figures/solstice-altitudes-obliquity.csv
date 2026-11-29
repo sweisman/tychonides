@@ -1,0 +1,6 @@
+basis,refraction,parallax_arcsec,pole_altitude_degrees,summer_days,summer_degrees,summer_error_arcsec,winter_days,winter_degrees,winter_error_arcsec,both_degrees,pole_altitude_from_both_degrees
+As read,none,0.0,55.91250,51,23.50422,3.4,30,23.40526,11.3,23.45474,55.86331
+Tycho's corrections,his solar table,180.0,55.91250,51,23.53122,3.4,30,23.51671,11.4,23.52396,55.90529
+His stellar refraction and no parallax,his stellar table,0.0,55.91250,51,23.50422,3.4,30,23.49064,11.4,23.49743,55.90575
+Modern corrections,Bennett,8.8,55.91250,51,23.49491,3.4,30,23.48680,11.4,23.49086,55.90847
+DE441 on the same days,,,55.90786,51,23.49094,,30,23.49171,,23.49132,

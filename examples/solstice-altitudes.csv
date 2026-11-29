@@ -1,0 +1,213 @@
+id,source_id,printed_page,source_line,julian_date,season,label,instrument,role,expression,value_exact,unit
+assertion-v11-6b706e8cf09ba18ef821,tycho-oo-11,6,,1586-06-05,summer,"Meridian altitude of the Sun, by the Tychonic quadrant",Tychonic quadrant,repeated_reading,57° 27′ 0″,206820,arcsecond
+assertion-v11-7a1e70aa42de9d341d77,tycho-oo-11,6,,1586-06-05,summer,"Meridian altitude of the Sun, by the Tychonic quadrant",Tychonic quadrant,recorded_reading,57° 26′ 50″,206810,arcsecond
+assertion-v11-ad881c75c2f0797e6e76,tycho-oo-11,7,,1586-06-09,summer,"Meridian altitude of the Sun, by the revolving quadrant",revolving quadrant,recorded_reading,57° 34¼′,207255,arcsecond
+assertion-v11-1d724c53b366e7dae63d,tycho-oo-11,8,,1586-06-12,summer,"Meridian altitude of the Sun, by the Tychonic quadrant; by the revolving quadrant",revolving quadrant,repeated_reading,57° 35′ 30″,207330,arcsecond
+assertion-v11-ca99e160181a8365edbd,tycho-oo-11,8,,1586-06-12,summer,"Meridian altitude of the Sun, by the Tychonic quadrant",Tychonic quadrant,recorded_reading,57° 35′ 40″,207340,arcsecond
+assertion-v11-24dfab6e1a6e1ee726a0,tycho-oo-11,8,,1586-06-15,summer,"Meridian altitude of the Sun, by the Tychonic quadrant; by the revolving quadrant",revolving quadrant,repeated_reading,57° 33½′,207210,arcsecond
+assertion-v11-770ca4b2a31597164570,tycho-oo-11,8,,1586-06-15,summer,"Meridian altitude of the Sun, by the Tychonic quadrant",Tychonic quadrant,recorded_reading,57° 33′,207180,arcsecond
+assertion-v11-370b2f4578a8b2738b58,tycho-oo-11,8,,1586-06-20,summer,"Meridian altitude of the Sun, by the Tychonic quadrant",Tychonic quadrant,repeated_reading,57° 20′ 50″,206450,arcsecond
+assertion-v11-8fb4fc7273b38af6b3ec,tycho-oo-11,8,,1586-06-20,summer,"Meridian altitude of the Sun, by the Tychonic quadrant",Tychonic quadrant,recorded_reading,57° 21′ 10″,206470,arcsecond
+assertion-v11-cd5aaeddd99af6fec9e3,tycho-oo-11,8,,1586-06-20,summer,"Meridian altitude of the Sun, by the Tychonic quadrant; by the revolving quadrant",revolving quadrant,repeated_reading,57° 21′,206460,arcsecond
+assertion-v11-41c812afd17d7baf42c7,tycho-oo-11,14,,1586-12-02,winter,"Meridian altitude, by the revolving quadrant; by the Tychonic quadrant",Tychonic quadrant,repeated_reading,11° 1½′,39690,arcsecond
+assertion-v11-7fe3c9b148f7a36562f7,tycho-oo-11,14,,1586-12-02,winter,"Meridian altitude, by the revolving quadrant",revolving quadrant,recorded_reading,11° 1⅙′,39670,arcsecond
+assertion-v11-9fb555e6eb04f7299209,tycho-oo-11,14,,1586-12-02,winter,"Meridian altitude, by the revolving quadrant; by the sextant",sextant,repeated_reading,11° 2′,39720,arcsecond
+assertion-v11-dcd630c09c9f42ea043f,tycho-oo-11,14,,1586-12-14,winter,"Meridian altitude of the Sun, by the revolving azimuthal quadrant",revolving azimuthal quadrant,recorded_reading,10° 40¾′,38445,arcsecond
+assertion-v11-a44fdeff10c4c50efd32,tycho-oo-11,136,,1587-06-06,summer,Meridian altitude of ⊙,,recorded_reading,57° 28¾′,206925,arcsecond
+assertion-v11-8b96484854b7630ca11d,tycho-oo-11,136,,1587-06-07,summer,Meridian altitude of ⊙,,recorded_reading,57° 30⅚′,207050,arcsecond
+assertion-v11-1107f9be0c40026b7447,tycho-oo-11,136,,1587-06-08,summer,Meridian altitude of ⊙,,recorded_reading,57° 32½′,207150,arcsecond
+assertion-v11-7dea0d6121434735e87c,tycho-oo-11,136,,1587-06-08,summer,Meridian altitude of ⊙; by the revolving quadrant,revolving quadrant,repeated_reading,57° 32¼′,207135,arcsecond
+assertion-v11-3a58fa8739e96e789105,tycho-oo-11,136,,1587-06-14,summer,Meridian altitude of ⊙; with the old pinnule,,repeated_reading,57° 34⅔′,207280,arcsecond
+assertion-v11-580bddab14a8358c5675,tycho-oo-11,136,,1587-06-14,summer,Meridian altitude of ⊙,,recorded_reading,57° 34½′,207270,arcsecond
+assertion-v11-5f99f549f38fb0e2433a,tycho-oo-11,136,,1587-06-14,summer,Meridian altitude of ⊙; by the revolving quadrant,revolving quadrant,repeated_reading,57° 34½′,207270,arcsecond
+assertion-v11-3127707f9bc874318b93,tycho-oo-11,136,,1587-06-16,summer,Meridian altitude of ⊙,,recorded_reading,57° 32′,207120,arcsecond
+assertion-v11-066975d2630e59fcab20,tycho-oo-11,136,,1587-06-20,summer,Meridian altitude of ⊙; by the revolving quadrant,revolving quadrant,repeated_reading,57° 22¼′,206535,arcsecond
+assertion-v11-c37530a99794643eb69b,tycho-oo-11,136,,1587-06-20,summer,Meridian altitude of ⊙,,recorded_reading,57° 21⅚′,206510,arcsecond
+assertion-v11-ce01b2dd1dc4d89e943b,tycho-oo-11,137,,1587-06-21,summer,Meridian altitude of ⊙,,recorded_reading,57° 18⅓′,206300,arcsecond
+assertion-v11-f82efb722e09681e1437,tycho-oo-11,137,,1587-06-21,summer,Meridian altitude of ⊙; by the revolving quadrant,revolving quadrant,repeated_reading,57° 18½′,206310,arcsecond
+assertion-v11-3bacca52ae9f45eb9452,tycho-oo-11,249,,1588-06-03,summer,Meridian altitude of ⊙,,recorded_reading,57° 22′,206520,arcsecond
+assertion-v11-72c98a84d5ed36fa7eef,tycho-oo-11,249,,1588-06-03,summer,Meridian altitude of ⊙,,repeated_reading,57° 21¾′,206505,arcsecond
+assertion-v11-8e3183a7c8fa90793026,tycho-oo-11,249,,1588-06-03,summer,Meridian altitude of ⊙,,repeated_reading,57° 22′,206520,arcsecond
+assertion-v11-4846ca622f2d5f7c8fa2,tycho-oo-11,249,,1588-06-08,summer,Meridian altitude of ⊙,,repeated_reading,57° 33′,207180,arcsecond
+assertion-v11-e30e74e3a0f0d55608ee,tycho-oo-11,249,,1588-06-08,summer,Meridian altitude of ⊙,,recorded_reading,57° 32½′,207150,arcsecond
+assertion-v11-e705866d576a8e1900b0,tycho-oo-11,249,,1588-06-08,summer,Meridian altitude of ⊙,,repeated_reading,57° 32¾′,207165,arcsecond
+assertion-v11-0285459f7a4fe6d0944b,tycho-oo-11,249,,1588-06-09,summer,Meridian altitude of ⊙,,repeated_reading,57° 35′,207300,arcsecond
+assertion-v11-3e9eb0881c902786a29c,tycho-oo-11,249,,1588-06-09,summer,Meridian altitude of ⊙,,repeated_reading,57° 34′,207240,arcsecond
+assertion-v11-99915d5b1cddc93fbd8b,tycho-oo-11,249,,1588-06-09,summer,Meridian altitude of ⊙,,recorded_reading,57° 34′,207240,arcsecond
+assertion-v11-5d4c4beedf2ba390c761,tycho-oo-11,249,,1588-06-10,summer,Meridian altitude of ⊙,,repeated_reading,57° 34⅚′,207290,arcsecond
+assertion-v11-939734a822fd17a6f1e7,tycho-oo-11,249,,1588-06-10,summer,Meridian altitude of ⊙,,recorded_reading,57° 35′,207300,arcsecond
+assertion-v11-a02697e87ea92c6de491,tycho-oo-11,249,,1588-06-10,summer,Meridian altitude of ⊙,,repeated_reading,57° 35½′,207330,arcsecond
+assertion-v11-293c575922f97105ddc3,tycho-oo-11,249,,1588-06-11,summer,Meridian altitude of ⊙,,repeated_reading,57° 35′ 30″,207330,arcsecond
+assertion-v11-820ec868c447d3778d17,tycho-oo-11,249,,1588-06-11,summer,Meridian altitude of ⊙,,recorded_reading,57° 35′ 35″,207335,arcsecond
+assertion-v11-35f9e12daa9a65610fa4,tycho-oo-11,249,,1588-06-12,summer,Meridian altitude of ⊙,,recorded_reading,57° 35⅔′,207340,arcsecond
+assertion-v11-4c97f15a3b6683756e97,tycho-oo-11,249,,1588-06-12,summer,Meridian altitude of ⊙,,repeated_reading,57° 35¾′,207345,arcsecond
+assertion-v11-ca28acd49ac142754ed5,tycho-oo-11,249,,1588-06-12,summer,Meridian altitude of ⊙,,repeated_reading,57° 35′,207300,arcsecond
+assertion-v11-7c02c599f1c5bd081a1d,tycho-oo-11,250,,1588-06-13,summer,Meridian altitude of ⊙,,repeated_reading,57° 34⅓′,207260,arcsecond
+assertion-v11-7c3d7fad44b2a727e9ee,tycho-oo-11,250,,1588-06-13,summer,Meridian altitude of ⊙,,recorded_reading,57° 35′,207300,arcsecond
+assertion-v11-d44c9ed4cdd4f1860d09,tycho-oo-11,250,,1588-06-13,summer,Meridian altitude of ⊙,,repeated_reading,57° 34½′,207270,arcsecond
+assertion-v11-8be15ef163dda5bc05c9,tycho-oo-11,250,,1588-06-14,summer,Meridian altitude of ⊙,,repeated_reading,57° 33′,207180,arcsecond
+assertion-v11-b904a24ae47ce0eb3c2b,tycho-oo-11,250,,1588-06-14,summer,Meridian altitude of ⊙,,repeated_reading,57° 33′,207180,arcsecond
+assertion-v11-eb6221be956a85619e20,tycho-oo-11,250,,1588-06-14,summer,Meridian altitude of ⊙,,recorded_reading,57° 33⅔′,207220,arcsecond
+assertion-v11-791120d7cab6aa2fa175,tycho-oo-11,250,,1588-06-15,summer,Meridian altitude of ⊙,,repeated_reading,57° 32½′,207150,arcsecond
+assertion-v11-a4bdd7f2d61d3efde1df,tycho-oo-11,250,,1588-06-15,summer,Meridian altitude of ⊙,,recorded_reading,57° 32⅙′,207130,arcsecond
+assertion-v11-d63f87d4a789f31156d2,tycho-oo-11,250,,1588-06-15,summer,Meridian altitude of ⊙,,repeated_reading,57° 32′,207120,arcsecond
+assertion-v11-2320fb9383287ef3666d,tycho-oo-11,253,,1588-12-05,winter,Meridian altitude of ⊙,,repeated_reading,10° 49⅚′,38990,arcsecond
+assertion-v11-5fd516ac475250003298,tycho-oo-11,253,,1588-12-05,winter,Meridian altitude of ⊙,,repeated_reading,10° 56⅙′,39370,arcsecond
+assertion-v11-c4bb6261824a2337b6b7,tycho-oo-11,253,,1588-12-05,winter,Meridian altitude of ⊙,,recorded_reading,10° 49⅓′,38960,arcsecond
+assertion-v11-3edfe9b3d167ab676f16,tycho-oo-11,253,,1588-12-06,winter,Meridian altitude of ⊙,,recorded_reading,10° 46¼′,38775,arcsecond
+assertion-v11-e911802ad216a53f02f0,tycho-oo-11,253,,1588-12-06,winter,Meridian altitude of ⊙,,repeated_reading,10° 45½′,38730,arcsecond
+assertion-v11-10d0c9195e80e8c84a61,tycho-oo-11,253,,1588-12-14,winter,Meridian altitude of ⊙,,repeated_reading,10° 44′,38640,arcsecond
+assertion-v11-2a35a7b06203c7efc6c6,tycho-oo-11,253,,1588-12-14,winter,Meridian altitude of ⊙,,recorded_reading,10° 41½′,38490,arcsecond
+assertion-v11-f5ddee37e49482c7f1c3,tycho-oo-11,253,,1588-12-14,winter,Meridian altitude of ⊙,,repeated_reading,10° 42¼′,38535,arcsecond
+assertion-v11-08354e5d319bb90d7c7a,tycho-oo-11,253,,1588-12-15,winter,Meridian altitude of ⊙,,recorded_reading,10° 43⅔′,38620,arcsecond
+assertion-v11-957cc34f1c701435eaa0,tycho-oo-11,253,,1588-12-15,winter,Meridian altitude of ⊙,,repeated_reading,10° 45′,38700,arcsecond
+assertion-v11-19108da734f508bc8138,tycho-oo-11,253,,1588-12-16,winter,Meridian altitude of ⊙,,recorded_reading,10° 47½′,38850,arcsecond
+assertion-v11-3ca54f1926e13506c510,tycho-oo-11,253,,1588-12-16,winter,Meridian altitude of ⊙,,repeated_reading,10° 46¾′,38805,arcsecond
+assertion-v11-84c95c1fbdab5f13a128,tycho-oo-11,253,,1588-12-22,winter,Meridian altitude of ⊙,,repeated_reading,11° 8⅓′,40100,arcsecond
+assertion-v11-98ab5b5f51eb4344967c,tycho-oo-11,253,,1588-12-22,winter,Meridian altitude of ⊙,,repeated_reading,11° 8¾′,40125,arcsecond
+assertion-v11-9c1ee4b12eb9d80cb347,tycho-oo-11,253,,1588-12-22,winter,Meridian altitude of ⊙,,recorded_reading,11° 9½′,40170,arcsecond
+assertion-v11-48b298b784fadec0b469,tycho-oo-11,320,,1589-06-02,summer,Meridian altitude of ⊙,,recorded_reading,57° 18′,206280,arcsecond
+assertion-v11-4aaeab4d509122fb042a,tycho-oo-11,320,,1589-06-02,summer,Meridian altitude of ⊙,,repeated_reading,57° 18′,206280,arcsecond
+assertion-v11-50e6f92ca6e2abc98f14,tycho-oo-11,320,,1589-06-02,summer,Meridian altitude of ⊙,,repeated_reading,57° 18′,206280,arcsecond
+assertion-v11-d17acdc0048ee8a8b072,tycho-oo-11,320,,1589-06-02,summer,Meridian altitude of ⊙,,repeated_reading,57° 18¼′,206295,arcsecond
+assertion-v11-24d66813aae206b6ee07,tycho-oo-11,320,,1589-06-11,summer,Meridian altitude of ⊙,,repeated_reading,57° 35′ 45″,207345,arcsecond
+assertion-v11-4c6ed02567835b568ea3,tycho-oo-11,320,,1589-06-11,summer,Meridian altitude of ⊙,,repeated_reading,57° 35′ 45″,207345,arcsecond
+assertion-v11-94f1054626eaee86d18a,tycho-oo-11,320,,1589-06-11,summer,Meridian altitude of ⊙,,repeated_reading,57° 35′ 50″,207350,arcsecond
+assertion-v11-d1111b158bae3a44d417,tycho-oo-11,320,,1589-06-11,summer,Meridian altitude of ⊙,,repeated_reading,57° 35′ 30″,207330,arcsecond
+assertion-v11-14778a95370783d6eaf9,tycho-oo-11,321,,1589-06-12,summer,Meridian altitude of ⊙,,repeated_reading,57° 36 1/12′,207365,arcsecond
+assertion-v11-153e417589e2f60fcdea,tycho-oo-11,321,,1589-06-12,summer,Meridian altitude of ⊙,,recorded_reading,57° 35′ 30″,207330,arcsecond
+assertion-v11-42264768b90593a0774a,tycho-oo-11,321,,1589-06-12,summer,Meridian altitude of ⊙,,repeated_reading,57° 35⅚′,207350,arcsecond
+assertion-v11-fcdd5417bd2ebcdd130b,tycho-oo-11,321,,1589-06-12,summer,Meridian altitude of ⊙,,repeated_reading,57° 35′ 45″,207345,arcsecond
+assertion-v11-4327241cee8c17758493,tycho-oo-11,321,,1589-06-16,summer,Meridian altitude of ⊙,,repeated_reading,57° 31′,207060,arcsecond
+assertion-v11-9b81805bc1148d5b0047,tycho-oo-11,321,,1589-06-16,summer,Meridian altitude of ⊙,,recorded_reading,57° 31½′,207090,arcsecond
+assertion-v11-a0116b7df6be6e350996,tycho-oo-11,321,,1589-06-16,summer,Meridian altitude of ⊙,,repeated_reading,57° 31⅓′,207080,arcsecond
+assertion-v11-ac16ca1e964f654f6595,tycho-oo-11,321,,1589-06-16,summer,Meridian altitude of ⊙,,repeated_reading,57° 31′ 25″,207085,arcsecond
+assertion-v11-48d7b9249a678cca10ad,tycho-oo-11,321,,1589-06-17,summer,Meridian altitude of ⊙,,repeated_reading,57° 29½′,206970,arcsecond
+assertion-v11-50c23f103219559a89f0,tycho-oo-11,321,,1589-06-17,summer,Meridian altitude of ⊙,,recorded_reading,57° 29′,206940,arcsecond
+assertion-v11-abce84c82c6472e4459b,tycho-oo-11,321,,1589-06-17,summer,Meridian altitude of ⊙,,repeated_reading,57° 29½′,206970,arcsecond
+assertion-v11-c0376b7d852f628a5009,tycho-oo-11,321,,1589-06-17,summer,Meridian altitude of ⊙,,repeated_reading,57° 29′,206940,arcsecond
+assertion-v11-7fe9539974f4c168e4e4,tycho-oo-11,321,,1589-06-18,summer,Meridian altitude of ⊙,,recorded_reading,57° 26⅓′,206780,arcsecond
+assertion-v11-8e283f29ace547bc95af,tycho-oo-11,321,,1589-06-18,summer,Meridian altitude of ⊙,,repeated_reading,57° 26¼′,206775,arcsecond
+assertion-v11-b01bf9c1688ca8f8152a,tycho-oo-11,321,,1589-06-18,summer,Meridian altitude of ⊙,,repeated_reading,57° 26¾′,206805,arcsecond
+assertion-v11-1dfa2ccb2c48895934c1,tycho-oo-11,322,,1589-06-22,summer,Meridian altitude of ⊙,,recorded_reading,57° 12¼′,205935,arcsecond
+assertion-v11-37c3929224bbfe3e7720,tycho-oo-11,322,,1589-06-22,summer,Meridian altitude of ⊙,,repeated_reading,57° 12⅙′,205930,arcsecond
+assertion-v11-64d9dbb63ce93c240bd1,tycho-oo-11,322,,1589-06-22,summer,Meridian altitude of ⊙,,repeated_reading,57° 11¾′,205905,arcsecond
+assertion-v11-68db81b61a88e9785309,tycho-oo-11,322,,1589-06-22,summer,Meridian altitude of ⊙,,repeated_reading,57° 12′,205920,arcsecond
+assertion-v11-2e2e32e3a74ad3d8a8db,tycho-oo-11,324,,1589-12-03,winter,Meridian altitude of ⊙,,repeated_reading,10° 57¼′,39435,arcsecond
+assertion-v11-5d2555249d201c22d17e,tycho-oo-11,324,,1589-12-03,winter,Meridian altitude of ⊙,,repeated_reading,10° 55⅚′,39350,arcsecond
+assertion-v11-5fe7e9141f42e540c23e,tycho-oo-11,324,,1589-12-03,winter,Meridian altitude of ⊙,,repeated_reading,10° 57′ 25″,39445,arcsecond
+assertion-v11-7cda7ad884466ad1da13,tycho-oo-11,324,,1589-12-03,winter,Meridian altitude of ⊙,,recorded_reading,10° 57⅙′,39430,arcsecond
+assertion-v11-1d2e9d6c8acde644874a,tycho-oo-11,324,,1589-12-04,winter,Meridian altitude of ⊙,,recorded_reading,10° 52′,39120,arcsecond
+assertion-v11-5d3e136a89fec4f5d927,tycho-oo-11,324,,1589-12-04,winter,Meridian altitude of ⊙,,repeated_reading,10° 54′,39240,arcsecond
+assertion-v11-800f50763005e3bd3ed5,tycho-oo-11,324,,1589-12-04,winter,Meridian altitude of ⊙,,repeated_reading,10° 54′,39240,arcsecond
+assertion-v11-a70c3721926bcc087998,tycho-oo-11,324,,1589-12-04,winter,Meridian altitude of ⊙,,repeated_reading,10° 53⅔′,39220,arcsecond
+assertion-v11-cc7b52310fbbad6126ef,tycho-oo-11,324,,1589-12-15,winter,Meridian altitude of ⊙,,repeated_reading,10° 44¾′,38685,arcsecond
+assertion-v11-f8634a6e6611b2a088b3,tycho-oo-11,324,,1589-12-15,winter,Meridian altitude of ⊙,,recorded_reading,10° 44⅚′,38690,arcsecond
+assertion-v11-3bdc7dfe0ab28d627323,tycho-oo-11,325,,1589-12-16,winter,Meridian altitude of ⊙,,repeated_reading,10° 46⅙′,38770,arcsecond
+assertion-v11-8218c034ddfcbd9129fb,tycho-oo-11,325,,1589-12-16,winter,Meridian altitude of ⊙,,recorded_reading,10° 46′,38760,arcsecond
+assertion-v12-2fb89f0c5048b4aff30c,tycho-oo-12,6,,1590-06-02,summer,Meridian altitude of the Sun; by the mural quadrant,mural quadrant,repeated_reading,57° 16⅚′,206210,arcsecond
+assertion-v12-ac8ed401249358c3193a,tycho-oo-12,6,,1590-06-02,summer,Meridian altitude of the Sun,,repeated_reading,57° 16¾′,206205,arcsecond
+assertion-v12-b373e1333f1ad36b33a0,tycho-oo-12,6,,1590-06-02,summer,Meridian altitude of the Sun; by the revolving quadrant,revolving quadrant,repeated_reading,57° 16⅔′,206200,arcsecond
+assertion-v12-c8a363b00c1c58a5b4b8,tycho-oo-12,6,,1590-06-02,summer,Meridian altitude of the Sun; by the steel instrument,steel instrument,repeated_reading,57° 17′,206220,arcsecond
+assertion-v12-115dd6c6d47b77660542,tycho-oo-12,6,,1590-06-05,summer,Meridian altitude of the Sun; by the mural quadrant,mural quadrant,repeated_reading,57° 27′,206820,arcsecond
+assertion-v12-3e5b2fdef2d2ebafbc4a,tycho-oo-12,6,,1590-06-05,summer,Meridian altitude of the Sun,,repeated_reading,57° 26⅚′,206810,arcsecond
+assertion-v12-6cc6cb3364d74d7516f6,tycho-oo-12,6,,1590-06-05,summer,Meridian altitude of the Sun; by the steel instrument,steel instrument,repeated_reading,57° 26½′,206790,arcsecond
+assertion-v12-b8f76701bdf5ccb7245e,tycho-oo-12,6,,1590-06-05,summer,Meridian altitude of the Sun; by the revolving quadrant,revolving quadrant,repeated_reading,57° 26⅔′,206800,arcsecond
+assertion-v12-c6dad0d980f01eee68ab,tycho-oo-12,6,,1590-06-07,summer,Meridian altitude of the Sun; by the revolving quadrant,revolving quadrant,repeated_reading,57° 30⅙′,207010,arcsecond
+assertion-v12-c8c36a0c4e29694f3502,tycho-oo-12,6,,1590-06-07,summer,Meridian altitude of the Sun; by the steel instrument,steel instrument,repeated_reading,57° 30¾′,207045,arcsecond
+assertion-v12-14598e8df7ca46ca554d,tycho-oo-12,6,,1590-06-16,summer,Meridian altitude of the Sun; by the steel instrument,steel instrument,repeated_reading,57° 30⅔′,207040,arcsecond
+assertion-v12-89b58b49da0c330cadda,tycho-oo-12,6,,1590-06-16,summer,Meridian altitude of the Sun; by the mural quadrant,mural quadrant,repeated_reading,57° 31⅔′,207100,arcsecond
+assertion-v12-ba2d61e865e03b7be470,tycho-oo-12,6,,1590-06-16,summer,Meridian altitude of the Sun,,repeated_reading,57° 31½′,207090,arcsecond
+assertion-v12-fd0ccdd6e20bbe71308f,tycho-oo-12,6,,1590-06-16,summer,Meridian altitude of the Sun; by the revolving quadrant,revolving quadrant,repeated_reading,57° 31⅓′,207080,arcsecond
+assertion-v12-316ac25acf4be5fbcf0d,tycho-oo-12,6,,1590-06-18,summer,Meridian altitude of the Sun; by the revolving quadrant,revolving quadrant,repeated_reading,57° 26′,206760,arcsecond
+assertion-v12-3b26c501a74f09bc4889,tycho-oo-12,6,,1590-06-18,summer,Meridian altitude of the Sun; by the mural quadrant,mural quadrant,repeated_reading,57° 26½′,206790,arcsecond
+assertion-v12-8677f9b76f7eb618e12e,tycho-oo-12,6,,1590-06-18,summer,Meridian altitude of the Sun; by the steel instrument,steel instrument,repeated_reading,57° 26⅙′,206770,arcsecond
+assertion-v12-9d8c0c0326639b5490db,tycho-oo-12,6,,1590-06-19,summer,Meridian altitude of the Sun; by the mural quadrant,mural quadrant,repeated_reading,57° 24′,206640,arcsecond
+assertion-v12-bc42370add9815d58578,tycho-oo-12,6,,1590-06-19,summer,Meridian altitude of the Sun; by the revolving quadrant,revolving quadrant,repeated_reading,57° 21⅔′,206500,arcsecond
+assertion-v12-df54fe097894bbc9463c,tycho-oo-12,6,,1590-06-19,summer,Meridian altitude of the Sun; by the steel instrument,steel instrument,repeated_reading,57° 24⅓′,206660,arcsecond
+assertion-v12-8789367765f47911d2b1,tycho-oo-12,6,,1590-06-20,summer,Meridian altitude of the Sun; by the steel instrument,steel instrument,repeated_reading,57° 21¼′,206475,arcsecond
+assertion-v12-ecbe1583e01b50d8bfce,tycho-oo-12,6,,1590-06-20,summer,Meridian altitude of the Sun; by the revolving quadrant,revolving quadrant,repeated_reading,57° 20′,206400,arcsecond
+assertion-v12-d630a0f74ac3892189fc,tycho-oo-12,7,,1590-06-22,summer,Meridian altitude of the Sun; by the steel instrument,steel instrument,repeated_reading,57° 12⅓′,205940,arcsecond
+assertion-v12-ed6a3a1291cc1daa206f,tycho-oo-12,7,,1590-06-22,summer,Meridian altitude of the Sun; by the revolving quadrant,revolving quadrant,repeated_reading,57° 12⅔′,205960,arcsecond
+assertion-v12-a6c2a36b83145874a50b,tycho-oo-12,14,,1590-12-04,winter,Meridian altitude of the Sun by the steel instrument,steel instrument,recorded_reading,10° 54′,39240,arcsecond
+assertion-v12-df0454f6b688e232f819,tycho-oo-12,14,,1590-12-04,winter,Meridian altitude of the Sun by the steel instrument; by the revolving quadrant,revolving quadrant,repeated_reading,10° 54¼′,39255,arcsecond
+assertion-v12-247b7d3f92d7479f48b3,tycho-oo-12,15,,1590-12-06,winter,Meridian altitude of the Sun; by the revolving quadrant,revolving quadrant,repeated_reading,10° 48⅚′,38930,arcsecond
+assertion-v12-33e168b682857d5989e1,tycho-oo-12,15,,1590-12-06,winter,Meridian altitude,,recorded_reading,10° 48⅔′,38920,arcsecond
+assertion-v12-6f64de2cb804667c8d01,tycho-oo-12,15,,1590-12-06,winter,Meridian altitude of the Sun; by the steel instrument,steel instrument,repeated_reading,10° 48⅓′,38900,arcsecond
+assertion-v12-a9d5089140fb10a8b104,tycho-oo-12,15,,1590-12-06,winter,Meridian altitude of the Sun; by the new sextant,new sextant,repeated_reading,10° 48⅚′,38930,arcsecond
+assertion-v12-20d0b1802526f8dc2ba9,tycho-oo-12,15,,1590-12-10,winter,Meridian altitude of the Sun; by the revolving quadrant,revolving quadrant,repeated_reading,10° 42⅚′,38570,arcsecond
+assertion-v12-f6a36c6347e9349c70eb,tycho-oo-12,15,,1590-12-10,winter,Meridian altitude of the Sun; by the steel instrument,steel instrument,repeated_reading,10° 43⅚′,38630,arcsecond
+assertion-v12-11ddd12c5930883d405d,tycho-oo-12,15,,1590-12-18,winter,"Meridian altitude of the Sun; by the mural quadrant, old pinnules",mural quadrant,repeated_reading,10° 50′,39000,arcsecond
+assertion-v12-ab2f6db90612d2efa90d,tycho-oo-12,15,,1590-12-18,winter,Meridian altitude of the Sun; by the steel instrument,steel instrument,repeated_reading,10° 51½′,39090,arcsecond
+assertion-v12-d8264c70e072d4c0be86,tycho-oo-12,15,,1590-12-18,winter,Meridian altitude of the Sun; by the revolving quadrant,revolving quadrant,repeated_reading,10° 52⅓′,39140,arcsecond
+assertion-v12-6485b2ea59bdb0a8e7fc,tycho-oo-12,15,,1590-12-20,winter,Meridian altitude of the Sun; by the revolving quadrant,revolving quadrant,repeated_reading,10° 58⅓′,39500,arcsecond
+assertion-v12-9078890a646a9cc03cbc,tycho-oo-12,15,,1590-12-20,winter,Meridian altitude of the Sun; by the steel instrument,steel instrument,repeated_reading,10° 58′,39480,arcsecond
+assertion-v12-34df2ba18fe44664b76b,tycho-oo-12,111,,1591-06-12,summer,the meridian altitude of the Sun was; by the mural quadrant,mural quadrant,repeated_reading,57° 36′,207360,arcsecond
+assertion-v12-423608f1269a26c50f10,tycho-oo-12,111,,1591-06-12,summer,the meridian altitude of the Sun was; by the steel instrument,steel instrument,repeated_reading,57° 36′,207360,arcsecond
+assertion-v12-aa81a61ce9346a32bc50,tycho-oo-12,111,,1591-06-12,summer,the meridian altitude of the Sun was,,repeated_reading,57° 35½′,207330,arcsecond
+assertion-v12-4df7d80120b1192e6c79,tycho-oo-12,112,,1591-06-13,summer,Meridian altitude of the Sun,,repeated_reading,57° 36′,207360,arcsecond
+assertion-v12-6243883af72a528913d9,tycho-oo-12,112,,1591-06-13,summer,Meridian altitude of the Sun; by the revolving quadrant,revolving quadrant,repeated_reading,57° 35½′,207330,arcsecond
+assertion-v12-8eac07ae71358c47b4f3,tycho-oo-12,112,,1591-06-13,summer,Meridian altitude of the Sun; by the steel instrument,steel instrument,repeated_reading,57° 35⅙′,207310,arcsecond
+assertion-v12-c3dc7b81b44c1e43fca8,tycho-oo-12,112,,1591-06-13,summer,Meridian altitude of the Sun; by the mural quadrant,mural quadrant,repeated_reading,57° 36′,207360,arcsecond
+assertion-v12-10b118280688cd3b5fcd,tycho-oo-12,112,,1591-06-14,summer,Meridian altitude of the Sun; by the mural quadrant,mural quadrant,repeated_reading,57° 35′,207300,arcsecond
+assertion-v12-2975522de56acfbff458,tycho-oo-12,112,,1591-06-14,summer,Meridian altitude of the Sun,,repeated_reading,57° 35′,207300,arcsecond
+assertion-v12-2f0af6858a08d34ea10f,tycho-oo-12,112,,1591-06-14,summer,Meridian altitude of the Sun; by the steel instrument,steel instrument,repeated_reading,57° 35′,207300,arcsecond
+assertion-v12-59162dcca29a49957e5e,tycho-oo-12,112,,1591-06-14,summer,Meridian altitude of the Sun; by the revolving quadrant,revolving quadrant,repeated_reading,57° 34⅛′,414495/2,arcsecond
+assertion-v12-288ce65899c50a433d43,tycho-oo-12,113,,1591-06-15,summer,Meridian altitude of the Sun; by the steel instrument,steel instrument,repeated_reading,57° 33⅓′,207200,arcsecond
+assertion-v12-3f01c1bc167536436eaa,tycho-oo-12,113,,1591-06-15,summer,Meridian altitude of the Sun,,repeated_reading,57° 33¼′,207195,arcsecond
+assertion-v12-5b3b758fe2c524722645,tycho-oo-12,113,,1591-06-15,summer,Meridian altitude of the Sun; by the mural quadrant,mural quadrant,repeated_reading,57° 33⅙′,207190,arcsecond
+assertion-v12-81b4d1debfbedbb06768,tycho-oo-12,113,,1591-06-15,summer,Meridian altitude of the Sun; by the revolving quadrant,revolving quadrant,repeated_reading,57° 33⅓′,207200,arcsecond
+assertion-v12-076b3f08907df2eb7408,tycho-oo-12,113,,1591-06-17,summer,Meridian altitude of the Sun,,repeated_reading,57° 31′,207060,arcsecond
+assertion-v12-3bf4adaea476f0936c90,tycho-oo-12,113,,1591-06-17,summer,Meridian altitude of the Sun; by the revolving quadrant,revolving quadrant,repeated_reading,57° 30¼′,207015,arcsecond
+assertion-v12-5beda9659f40e1d10e57,tycho-oo-12,113,,1591-06-17,summer,Meridian altitude of the Sun; by the mural quadrant,mural quadrant,repeated_reading,57° 30½′,207030,arcsecond
+assertion-v12-daf1d9130b81bac2bc2b,tycho-oo-12,113,,1591-06-17,summer,Meridian altitude of the Sun; by the steel instrument,steel instrument,repeated_reading,57° 30⅓′,207020,arcsecond
+assertion-v12-cff93e125fcb51ac6b76,tycho-oo-12,113,,1591-06-21,summer,Meridian altitude of the Sun; by the steel instrument,steel instrument,repeated_reading,57° 18½′,206310,arcsecond
+assertion-v12-f15ac5a383093f440df5,tycho-oo-12,113,,1591-06-21,summer,Meridian altitude of the Sun; by the revolving quadrant,revolving quadrant,repeated_reading,57° 19′,206340,arcsecond
+assertion-v12-37af64c9a182daf4b8fa,tycho-oo-12,118,,1591-12-05,winter,Meridian altitude of the Sun; by the revolving quadrant,revolving quadrant,repeated_reading,10° 52⅓′,39140,arcsecond
+assertion-v12-a3b19743d77f42212eed,tycho-oo-12,118,,1591-12-05,winter,Meridian altitude of the Sun; by the steel instrument,steel instrument,repeated_reading,10° 52′,39120,arcsecond
+assertion-v12-50a6c94eeedb4cc8ba84,tycho-oo-12,118,,1591-12-07,winter,Meridian altitude of the Sun; by the steel instrument,steel instrument,repeated_reading,10° 46¾′,38805,arcsecond
+assertion-v12-a04ce5e0e9f2b3cadd8a,tycho-oo-12,118,,1591-12-07,winter,Meridian altitude of the Sun; by the revolving quadrant,revolving quadrant,repeated_reading,10° 47⅓′,38840,arcsecond
+assertion-v12-41b9c06f8e9ff3d2462d,tycho-oo-12,118,,1591-12-09,winter,Meridian altitude of the Sun; by the steel instrument,steel instrument,repeated_reading,10° 43¼′,38595,arcsecond
+assertion-v12-cce4622118eca2539508,tycho-oo-12,118,,1591-12-09,winter,Meridian altitude of the Sun; by the revolving quadrant,revolving quadrant,repeated_reading,10° 44′,38640,arcsecond
+assertion-v12-33f61b7db706062ac75b,tycho-oo-12,118,,1591-12-16,winter,Meridian altitude of the Sun; by the steel instrument,steel instrument,repeated_reading,10° 44′,38640,arcsecond
+assertion-v12-f9d3d00c97c21c4dc5ce,tycho-oo-12,118,,1591-12-16,winter,Meridian altitude of the Sun; by the revolving quadrant,revolving quadrant,repeated_reading,10° 44⅙′,38650,arcsecond
+assertion-v12-4f807def3f4eca6f5a01,tycho-oo-12,186,,1592-06-07,summer,Meridian altitude of the Sun by the steel instrument; by the revolving quadrant,revolving quadrant,repeated_reading,57° 31½′,207090,arcsecond
+assertion-v12-c126c0ad494979d527bd,tycho-oo-12,186,,1592-06-07,summer,Meridian altitude of the Sun by the steel instrument,steel instrument,recorded_reading,57° 31⅚′,207110,arcsecond
+assertion-v12-0f6c0da48fa621a32c44,tycho-oo-12,186,,1592-06-14,summer,Meridian altitude of the Sun by the steel instrument; by the revolving quadrant,revolving quadrant,repeated_reading,57° 32¾′,207165,arcsecond
+assertion-v12-ce2f877dc7d642dec889,tycho-oo-12,186,,1592-06-14,summer,Meridian altitude of the Sun by the steel instrument,steel instrument,recorded_reading,57° 33⅔′,207220,arcsecond
+assertion-v12-19e2208fcf822119e886,tycho-oo-12,186,,1592-06-15,summer,Meridian altitude of the Sun by the steel instrument,steel instrument,recorded_reading,57° 32′,207120,arcsecond
+assertion-v12-b1152036087859a47c68,tycho-oo-12,186,,1592-06-15,summer,Meridian altitude of the Sun by the steel instrument; by the revolving quadrant,revolving quadrant,repeated_reading,57° 31⅙′,207070,arcsecond
+assertion-v12-16350077d3f56792ed65,tycho-oo-12,269,,1593-06-11,summer,Meridian altitude of the Sun; by the revolving quadrant,revolving quadrant,repeated_reading,57° 34¾′,207285,arcsecond
+assertion-v12-e10473aeeca15553f25c,tycho-oo-12,269,,1593-06-11,summer,Meridian altitude of the Sun; by the steel instrument,steel instrument,repeated_reading,57° 35⅙′,207310,arcsecond
+assertion-v12-d32e4aa089059abd41ea,tycho-oo-12,269,,1593-06-13,summer,Meridian altitude of the Sun; by the steel instrument,steel instrument,repeated_reading,57° 34¾′,207285,arcsecond
+assertion-v12-fe7df07ff5365e7c9138,tycho-oo-12,269,,1593-06-13,summer,Meridian altitude of the Sun; by the revolving quadrant,revolving quadrant,repeated_reading,57° 34′,207240,arcsecond
+assertion-v12-546cc0f09c26b58a47ab,tycho-oo-12,269,,1593-06-14,summer,Meridian altitude of the Sun; by the revolving quadrant,revolving quadrant,repeated_reading,57° 34′,207240,arcsecond
+assertion-v12-d2583a4fbb613da9e4d4,tycho-oo-12,269,,1593-06-14,summer,Meridian altitude of the Sun; by the steel instrument,steel instrument,repeated_reading,57° 34⅙′,207250,arcsecond
+assertion-v12-4ad24ef778d0c2f55455,tycho-oo-12,269,,1593-06-18,summer,Meridian altitude of the Sun; by the steel instrument,steel instrument,repeated_reading,57° 26⅓′,206780,arcsecond
+assertion-v12-de3d895e88eb89e3d452,tycho-oo-12,269,,1593-06-18,summer,Meridian altitude of the Sun; by the revolving quadrant,revolving quadrant,repeated_reading,57° 26′,206760,arcsecond
+assertion-v12-5a5c114688195ef7fd55,tycho-oo-12,270,,1593-12-04,winter,Meridian altitude of the Sun by the mural quadrant,mural quadrant,recorded_reading,10° 57¼′,39435,arcsecond
+assertion-v12-9bd98dfc49d70e42d506,tycho-oo-12,270,,1593-12-04,winter,Meridian altitude of the Sun by the mural quadrant; by the steel instrument,steel instrument,repeated_reading,10° 57′,39420,arcsecond
+assertion-v12-b0877cef10467f5a7983,tycho-oo-12,270,,1593-12-04,winter,Meridian altitude of the Sun by the mural quadrant; by the revolving quadrant,revolving quadrant,repeated_reading,10° 56¾′,39405,arcsecond
+assertion-v12-59bb76b550535ef6a4a9,tycho-oo-12,311,,1594-06-07,summer,Meridian altitude of the Sun; by the steel instrument,steel instrument,repeated_reading,57° 32′,207120,arcsecond
+assertion-v12-b10308858bc37342dd9a,tycho-oo-12,311,,1594-06-07,summer,Meridian altitude of the Sun; by the revolving quadrant,revolving quadrant,repeated_reading,57° 31⅓′,207080,arcsecond
+assertion-v12-14e8b910e9e7238bfbb0,tycho-oo-12,311,,1594-06-09,summer,Meridian altitude of the Sun; by the revolving quadrant,revolving quadrant,repeated_reading,57° 33⅓′,207200,arcsecond
+assertion-v12-57ed917db7748a7936b8,tycho-oo-12,311,,1594-06-09,summer,Meridian altitude of the Sun; by the steel instrument,steel instrument,repeated_reading,57° 34′,207240,arcsecond
+assertion-v12-326ebe4813f72d323cac,tycho-oo-12,312,,1594-12-08,winter,Meridian altitude of the Sun; by the revolving quadrant,revolving quadrant,repeated_reading,10° 43⅙′,38590,arcsecond
+assertion-v12-4783c4b92402344efcd5,tycho-oo-12,312,,1594-12-08,winter,Meridian altitude of the Sun; by the steel instrument,steel instrument,repeated_reading,10° 42⅓′,38540,arcsecond
+assertion-v12-8607fbc2c21c54e8e75b,tycho-oo-12,313,,1594-12-11,winter,Altitude in the meridian; by the steel instrument,steel instrument,repeated_reading,10° 41′ 10″,38470,arcsecond
+assertion-v12-bcf4fcb1e5fea2ace289,tycho-oo-12,313,,1594-12-11,winter,Altitude in the meridian; by the mural quadrant,mural quadrant,repeated_reading,10° 41′ 0″,38460,arcsecond
+assertion-v12-eb539378e6bcaee35f51,tycho-oo-12,313,,1594-12-11,winter,Altitude in the meridian; by the revolving quadrant,revolving quadrant,repeated_reading,10° 41′ 20″,38480,arcsecond
+assertion-v12-018e59bceb68c429c0d2,tycho-oo-12,313,,1594-12-15,winter,Meridian altitude of the Sun; by the mural quadrant,mural quadrant,repeated_reading,10° 42⅔′,38560,arcsecond
+assertion-v12-9bb4ddeb2faa50afcb6b,tycho-oo-12,313,,1594-12-15,winter,Meridian altitude of the Sun; by the steel instrument,steel instrument,repeated_reading,10° 43′,38580,arcsecond
+assertion-v12-d65bbba90bc8de9c60ae,tycho-oo-12,313,,1594-12-15,winter,Meridian altitude of the Sun; by the revolving quadrant,revolving quadrant,repeated_reading,10° 42⅚′,38570,arcsecond
+assertion-v12-04da04581224d89f2c2e,tycho-oo-12,313,,1594-12-17,winter,Meridian altitude of the Sun; by the steel instrument,steel instrument,repeated_reading,10° 47¼′,38835,arcsecond
+assertion-v12-52cc77de347e4c3996da,tycho-oo-12,313,,1594-12-17,winter,Meridian altitude of the Sun; by the revolving quadrant,revolving quadrant,repeated_reading,10° 47½′,38850,arcsecond
+assertion-v12-69ed90a9a751a0268846,tycho-oo-12,373,,1595-12-04,winter,Meridian altitude of the Sun; by the steel instrument,steel instrument,repeated_reading,10° 54¾′,39285,arcsecond
+assertion-v12-9c3f914bb53dbe64c286,tycho-oo-12,373,,1595-12-04,winter,Meridian altitude of the Sun; by the revolving quadrant,revolving quadrant,repeated_reading,10° 54⅚′,39290,arcsecond
+assertion-v12-38daecf23134c2d8d01d,tycho-oo-12,374,,1595-12-05,winter,Meridian altitude of the Sun; by the steel instrument,steel instrument,repeated_reading,10° 51⅚′,39110,arcsecond
+assertion-v12-8ae8ed51f04168fbce33,tycho-oo-12,374,,1595-12-05,winter,Meridian altitude of the Sun; by the revolving quadrant,revolving quadrant,repeated_reading,10° 52′,39120,arcsecond
+assertion-v12-0c4f2dd754adc49da49d,tycho-oo-12,374,,1595-12-06,winter,Meridian altitude of the Sun; by the mural quadrant,mural quadrant,repeated_reading,10° 48⅙′,38890,arcsecond
+assertion-v12-3840b1a0ac6c78251d44,tycho-oo-12,374,,1595-12-06,winter,Meridian altitude of the Sun; by the revolving quadrant,revolving quadrant,repeated_reading,10° 48′,38880,arcsecond
+assertion-v12-bdddb89469e8067a0dde,tycho-oo-12,374,,1595-12-06,winter,Meridian altitude of the Sun; by the steel instrument,steel instrument,repeated_reading,10° 48⅓′,38900,arcsecond
+assertion-v12-1194e46131b2deb9c821,tycho-oo-12,374,,1595-12-18,winter,Meridian altitude of the Sun; by the steel instrument,steel instrument,repeated_reading,10° 49¼′,38955,arcsecond
+assertion-v12-28f5569dda86844d0e33,tycho-oo-12,374,,1595-12-18,winter,Meridian altitude of the Sun; by the revolving quadrant,revolving quadrant,repeated_reading,10° 48′,38880,arcsecond

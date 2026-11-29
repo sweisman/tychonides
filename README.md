@@ -44,6 +44,10 @@ longitudes. The [printed predictions study](docs/printed-predictions.md) does
 the same for every planet the logs compare with a table. The
 [solar theory study](docs/solar-theory.md) rebuilds Tycho’s apogee and
 eccentricity from his printed equinoxes. The
+[solstice study](docs/solstice-altitudes.md) finds the obliquity and the Sun’s
+parallax from his noon altitudes, and the
+[semidiameter study](docs/semidiameters.md) tests his printed sizes of the Sun
+and of the Earth’s shadow. The
 [refraction study](docs/refraction-tables.md) sets the printed tables of Tycho
 and Riccioli beside modern refraction. The
 [1587 parallax study](docs/mars-parallax-1587.md) tests his distances of Mars

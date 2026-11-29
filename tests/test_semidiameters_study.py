@@ -1,0 +1,84 @@
+"""The semidiameter tables regenerate from their committed inputs."""
+
+import csv
+import importlib.util
+import os
+import sqlite3
+import sys
+import tempfile
+import unittest
+from contextlib import closing
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+EXAMPLES = ROOT / "examples"
+FIGURES = ROOT / "docs/figures"
+CATALOG = os.environ.get("TYCHONIDES_CATALOG")
+sys.path.insert(0, str(EXAMPLES))
+
+
+def table(path):
+    with path.open(encoding="utf-8", newline="") as source:
+        return list(csv.reader(source))
+
+
+class SemidiameterSelectionTests(unittest.TestCase):
+    @unittest.skipUnless(CATALOG, "set TYCHONIDES_CATALOG to the unpacked catalog to run")
+    def test_input_file_matches_the_catalog(self):
+        import semidiameters_select
+
+        with closing(sqlite3.connect(f"file:{CATALOG}?mode=ro", uri=True)) as db:
+            rows = semidiameters_select.select(db)
+        with tempfile.TemporaryDirectory() as scratch:
+            name = "semidiameters-inputs.csv"
+            semidiameters_select.write(Path(scratch) / name, semidiameters_select.FIELDS, rows)
+            self.assertEqual(table(Path(scratch) / name), table(EXAMPLES / name))
+
+    def test_a_row_takes_its_anomaly_from_the_right_hand_argument(self):
+        import semidiameters_select
+
+        last = "| 6 | 0 | 16 | 0 | 18 | 0 | 14 | 24 | 47 | 0 | 56 | 6 | 0 |"
+        self.assertEqual(semidiameters_select.anomaly(last), 180)
+        first = "| 0 | 0 | 15 | 0 | 16 | 0 | 12 | 48 | 43 | 0 | 0 | 12 | 0 |"
+        self.assertEqual(semidiameters_select.anomaly(first), 0)
+        # The left-hand argument of this row is queried in the edition, and the right is not.
+        queried = "| 0 [?] | 6 | 15 | 0 | 16 | 0 | 12 | 48 | 43 | 1 | 0 | 11 | 24 |"
+        self.assertEqual(semidiameters_select.anomaly(queried), 6)
+
+
+@unittest.skipUnless(importlib.util.find_spec("numpy"), "the study scripts need NumPy")
+class SemidiameterStudyTests(unittest.TestCase):
+    def test_published_tables_regenerate_from_committed_inputs(self):
+        import semidiameters
+
+        with tempfile.TemporaryDirectory() as scratch:
+            semidiameters.write_tables(Path(scratch))
+            produced = sorted(path.name for path in Path(scratch).iterdir())
+            self.assertEqual(
+                produced, sorted(path.name for path in FIGURES.glob("semidiameters-*.csv"))
+            )
+            for name in produced:
+                self.assertEqual(table(Path(scratch) / name), table(FIGURES / name), name)
+
+    def test_a_distance_of_sixty_radii_gives_the_parallax_tycho_tabulates(self):
+        import semidiameters
+
+        # His table of lunar parallaxes prints 57′ 18″ at the horizon for 60 radii.
+        self.assertAlmostEqual(semidiameters.horizontal(60), 57 * 60 + 18, delta=0.5)
+
+    def test_the_cone_and_the_parallax_it_implies_are_inverse(self):
+        import semidiameters
+
+        shadow = semidiameters.cone(3549.0, 180.0, 900.0)
+        self.assertAlmostEqual(shadow, 2829.0)
+        self.assertAlmostEqual(semidiameters.implied_parallax(shadow, 3549.0, 900.0), 180.0)
+
+    def test_an_eccentric_circle_swells_the_sun_by_its_whole_eccentricity(self):
+        import semidiameters
+
+        # At an eccentricity of 0.03 the Sun stands at 1.03 and 0.97 of its mean distance.
+        self.assertAlmostEqual(semidiameters.swell(0.03), 1.03 / 0.97)
+
+
+if __name__ == "__main__":
+    unittest.main()

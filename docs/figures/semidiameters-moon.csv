@@ -1,0 +1,8 @@
+model,disposition,distance_radii,horizontal_parallax_arcsec
+Tycho,most remote,58.1333,3548.3
+Tycho,mean,56.5000,3650.9
+Tycho,nearest,54.8667,3759.6
+Copernicus,most remote,65.5000,3149.2
+Copernicus,mean,60.4833,3410.4
+Copernicus,nearest,55.1333,3741.4
+Modern,mean,60.2684,3422.6

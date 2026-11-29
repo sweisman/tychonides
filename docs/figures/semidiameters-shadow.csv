@@ -1,0 +1,6 @@
+case,moon_parallax_arcsec,sun_semidiameter_arcsec,sun_parallax_arcsec,shadow_arcsec,cone_arcsec,shadow_minus_cone_arcsec,implied_sun_parallax_arcsec
+"Tycho, Moon most remote",3548.3,900.0,180.0,2580.0,2828.3,-248.3,-68.3
+"Tycho, Moon mean",3650.9,900.0,180.0,2683.0,2930.9,-247.9,-67.9
+"Tycho, Moon nearest",3759.6,900.0,180.0,2820.0,3039.6,-219.6,-39.6
+"Modern mean Moon, shadow with atmosphere",3422.6,959.6,8.8,2521.2,2471.8,49.4,58.2
+"Tycho's mean shadow, modern Moon and Sun",3422.6,959.6,180.0,2683.0,2643.0,40.0,220.0

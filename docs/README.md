@@ -49,6 +49,8 @@ the extraction pipeline.
 | [Mars at the oppositions of 1580 to 1600](mars-oppositions.md) | A modern ephemeris, three historical constructions, and the table predictions printed in the logs, each measured from Tycho’s longitudes. |
 | [Printed predictions for the Moon and planets](printed-predictions.md) | Every table and ephemeris position printed in Tycho’s logs, measured from the log, with a modern ephemeris held to the same test. |
 | [Tycho’s solar theory](solar-theory.md) | His equinoxes, apogee, and eccentricity, rebuilt from the printed intervals and from his own altitude corrections. |
+| [The Sun at noon on the solstices](solstice-altitudes.md) | Tycho’s meridian altitudes of the Sun, the obliquity they give under his corrections and under modern ones, and the solar parallax at which both solstices agree. |
+| [The Sun’s size and the Earth’s shadow in Tycho’s tables](semidiameters.md) | His printed semidiameters against the Sun’s distance and against the cone of the Earth’s shadow. |
 | [Historical refraction tables against modern refraction](refraction-tables.md) | The printed tables of Tycho and Riccioli beside a modern formula, entry by entry. |
 | [Mars, Jupiter, and Saturn corrections](planetary-parallax-comparisons.md) | Recorded parallax and refraction corrections beside modern distances and refraction. |
 | [Mercury and Venus parallax](mercury-venus-parallax.md) | Historical reductions and the 1590 Venus experiment under historical and modern assumptions. |

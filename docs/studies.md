@@ -17,6 +17,8 @@ observation to measure from, its entry says so. The
 | [Mars at the oppositions of 1580 to 1600](#mars-at-the-oppositions-of-1580-to-1600) | A modern ephemeris, three constructions, and printed table predictions against Tycho’s longitudes | 1580 to 1600 |
 | [Printed predictions for the Moon and planets](#printed-predictions-for-the-moon-and-planets) | Table and ephemeris positions printed in the logs against Tycho’s own values, with a modern ephemeris held to the same test | 1563 to 1601 |
 | [Tycho’s solar theory](#tychos-solar-theory) | His equinoxes, apogee, and eccentricity against a modern ephemeris and his own altitude corrections | 1584 to 1588 |
+| [The Sun at noon on the solstices](#the-sun-at-noon-on-the-solstices) | The obliquity and the Sun’s parallax from Tycho’s meridian altitudes | 1586 to 1595 |
+| [The Sun’s size and the Earth’s shadow in Tycho’s tables](#the-suns-size-and-the-earths-shadow-in-tychos-tables) | His printed semidiameters against the Sun’s distance and the cone of the shadow | 1602 |
 | [Historical refraction tables](#historical-refraction-tables) | The printed tables of Tycho and Riccioli against a modern formula | 1602 and 1665 |
 | [Mars, Jupiter, and Saturn corrections](#mars-jupiter-and-saturn-corrections) | Recorded parallax and refraction against modern values | 1582 to 1599 |
 | [Mercury and Venus parallax](#mercury-and-venus-parallax) | Historical reductions and the 1590 Venus test | 1582 to 1610 |
@@ -150,6 +152,62 @@ Every study is computed from the current catalog,
   [intervals](figures/solar-theory-intervals.csv), the
   [elements](figures/solar-theory-elements.csv), and the figure. A test
   regenerates the tables.
+
+## The Sun at noon on the solstices
+
+[Read the study](solstice-altitudes.md)
+
+- **Question.** How good are Tycho’s noon altitudes of the Sun at the
+  solstices, what obliquity do they give, and what do they say about the Sun’s
+  parallax?
+- **Result.** On 81 days of 1586 to 1595 the altitudes lie 1″ from JPL DE441
+  on average, with a scatter of 25″ in summer and 62″ in winter. With Tycho’s
+  3′ parallax and his solar refraction they give an obliquity of 23° 31′ 26″,
+  beside his printed 23° 31½′. With modern refraction and parallax they give
+  23° 29′ 27″, beside DE441’s 23° 29′ 29″. With a refraction and a pole
+  altitude taken from the stars, the two solstices agree when the Sun’s
+  parallax is between −32″ and +31″.
+- **Inputs.** 212 meridian altitudes of the Sun from *Opera Omnia* XI and XII,
+  [selected from the catalog](../examples/solstice-altitudes.csv) by their
+  labels and dates, Tycho’s printed constants and refraction tables, and
+  cached JPL Horizons positions of the Sun.
+- **Limits.** The method resolves the parallax to about half an arcminute. It
+  separates 3′ from 8.8″ and cannot detect 8.8″. Standard air. The Sun’s
+  longitude on each day is DE441’s. One winter day lies 3.7′ from DE441 and is
+  kept as printed. Another 438 altitudes whose labels do not name the meridian
+  are left out.
+- **Rerun.** `python examples/solstice_altitudes.py --output docs/figures`
+  regenerates the [days](figures/solstice-altitudes-days.csv), the
+  [obliquities](figures/solstice-altitudes-obliquity.csv), the
+  [parallax table](figures/solstice-altitudes-parallax.csv), the other tables,
+  and the figure. A test regenerates the tables.
+
+## The Sun’s size and the Earth’s shadow in Tycho’s tables
+
+[Read the study](semidiameters.md)
+
+- **Question.** Does the Sun in Tycho’s table of semidiameters change size as
+  its distance requires, and is his printed shadow of the Earth the cone that
+  his Moon and his solar parallax give?
+- **Result.** His Sun swings 6.7% in size through the year, where the Sun of
+  1590 swung 3.4%. The appendix of the same book halves the eccentricity and
+  gives 3.3%. His printed shadow is about 4′ narrower than the cone from his
+  own lunar parallax and 3′ solar parallax, and read backward his numbers
+  imply a solar parallax near −1′. The modern Moon and the real shadow, which
+  the atmosphere widens, imply 58″ by the same relation.
+- **Inputs.** 132 printed values from the *Progymnasmata*,
+  [selected from the catalog](../examples/semidiameters-inputs.csv): the table
+  of semidiameters, six distances of the Moon, and two statements of the
+  appendix.
+- **Limits.** No observation enters the study. It covers printed values of one
+  author. The Moon’s parallaxes are computed from the printed distances. The
+  modern row is a mean with a fixed allowance for the atmosphere.
+- **Rerun.** `python examples/semidiameters.py --output docs/figures`
+  regenerates the [table](figures/semidiameters-table.csv), the
+  [Sun’s sizes](figures/semidiameters-sun.csv), the
+  [Moon table](figures/semidiameters-moon.csv), and the
+  [shadow table](figures/semidiameters-shadow.csv). A test regenerates the
+  tables.
 
 ## Historical refraction tables
 

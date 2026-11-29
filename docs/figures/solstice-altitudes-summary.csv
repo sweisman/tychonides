@@ -1,0 +1,7 @@
+model,season,days,mean_arcsec,median_arcsec,sd_arcsec,largest_arcsec
+DE441 through modern refraction and parallax,summer,51,2.5,-3.1,24.8,48.7
+DE441 through modern refraction and parallax,winter,30,-0.8,2.3,61.6,-220.1
+DE441 through modern refraction and parallax,both,81,1.3,-1.5,42.0,-220.1
+Tycho's printed constants,summer,51,-22.3,-28.4,24.3,-69.7
+Tycho's printed constants,winter,30,-29.4,-30.2,61.7,-243.2
+Tycho's printed constants,both,81,-24.9,-28.5,41.9,-243.2

@@ -1,0 +1,260 @@
+"""Test Tycho's printed sizes of the Sun and of the Earth's shadow against geometry.
+
+The printed values come from semidiameters-inputs.csv beside this script, which
+semidiameters_select.py builds from the catalog, and Tycho's solar eccentricity
+and parallax from solar-theory-inputs.csv.
+
+    python examples/semidiameters.py --output docs/figures
+
+The script does three things.
+
+1. It sets the printed table of semidiameters out by anomaly, with the ratio of
+   the shadow to the full Moon.
+2. It compares the swing of the Sun's printed size through the year with the
+   swing an eccentric circle of Tycho's eccentricity gives, with the appendix
+   of the same book, and with the modern Sun.
+3. It compares the printed shadow with the cone the Earth casts. Seen from the
+   Earth, the radius of the shadow at the Moon is the Moon's parallax plus the
+   Sun's parallax less the Sun's semidiameter. The same relation turns a
+   shadow, a lunar parallax, and a solar semidiameter into a solar parallax.
+
+No observation or ephemeris enters. The tables need NumPy.
+"""
+
+import argparse
+import csv
+from fractions import Fraction
+from pathlib import Path
+
+import numpy as np
+from refraction_tables import ARCSECONDS, MODERN_SOLAR_PARALLAX
+from solar_theory import inputs, number
+
+HERE = Path(__file__).parent
+YEAR = 1590
+SUN_SEMIDIAMETER = 959.63  # Arcseconds at the Sun's mean distance.
+MOON_PARALLAX = 3422.6  # Mean equatorial horizontal parallax of the Moon, in arcseconds.
+MOON_DISTANCE = 384400 / 6378.14  # Mean distance of the Moon in equatorial radii of the Earth.
+ENLARGEMENT = 1 / 50  # Chauvenet's allowance for the Earth's atmosphere.
+DISPOSITIONS = {"most remote": 0, "mean": 90, "nearest": 180}  # Anomaly of the Moon in degrees.
+TABLE_FIELDS = [
+    "anomaly_degrees",
+    "sun_arcsec",
+    "full_moon_arcsec",
+    "shadow_arcsec",
+    "shadow_variation_arcsec",
+    "shadow_to_full_moon",
+]
+SUN_FIELDS = ["basis", "apogee_arcsec", "perigee_arcsec", "perigee_to_apogee", "eccentricity"]
+MOON_FIELDS = ["model", "disposition", "distance_radii", "horizontal_parallax_arcsec"]
+SHADOW_FIELDS = [
+    "case",
+    "moon_parallax_arcsec",
+    "sun_semidiameter_arcsec",
+    "sun_parallax_arcsec",
+    "shadow_arcsec",
+    "cone_arcsec",
+    "shadow_minus_cone_arcsec",
+    "implied_sun_parallax_arcsec",
+]
+
+
+def read(name):
+    with (HERE / name).open(encoding="utf-8", newline="") as source:
+        return list(csv.DictReader(source))
+
+
+def horizontal(distance):
+    """Horizontal parallax in arcseconds at a distance in radii of the Earth."""
+    return float(np.arcsin(1 / distance) * ARCSECONDS)
+
+
+def cone(moon_parallax, sun_parallax, sun_semidiameter):
+    """Radius of the Earth's shadow at the Moon as seen from the Earth, in arcseconds."""
+    return moon_parallax + sun_parallax - sun_semidiameter
+
+
+def implied_parallax(shadow, moon_parallax, sun_semidiameter):
+    """The solar parallax for which the cone has a given radius at the Moon."""
+    return shadow + sun_semidiameter - moon_parallax
+
+
+def swell(eccentricity):
+    """Ratio of the Sun's size at perigee to its size at apogee for an eccentricity of distance."""
+    return (1 + eccentricity) / (1 - eccentricity)
+
+
+def earth_eccentricity(year):
+    """Eccentricity of the Earth's orbit (Meeus, Astronomical Algorithms, chapter 25)."""
+    centuries = (year - 2000) / 100
+    return 0.016708634 - 0.000042037 * centuries - 0.0000001267 * centuries**2
+
+
+def load():
+    """The printed table by anomaly, the Moon's distances, and the appendix statements."""
+    table, distances, appendix = {}, {}, {}
+    for row in read("semidiameters-inputs.csv"):
+        value = float(Fraction(row["value_exact"])) if row["value_exact"] else None
+        if row["group"] == "table of semidiameters":
+            table.setdefault(int(row["row"]), {})[row["panel"]] = value
+        elif row["group"] == "distance of the Moon":
+            distances[row["panel"], row["row"]] = value
+        else:
+            appendix[row["row"]] = value
+    return table, distances, appendix
+
+
+def study():
+    """Rows of the four output tables."""
+    table, distances, appendix = load()
+    _, items = inputs()
+    eccentricity = number(items["adopted eccentricity"]) / 100000
+    tycho_parallax = number(items["horizontal parallax of the Sun"])
+
+    printed = []
+    for anomaly, row in sorted(table.items()):
+        shadow = row["shadow"]
+        printed.append(
+            {
+                "anomaly_degrees": anomaly,
+                "sun_arcsec": f"{row['Sun']:.0f}",
+                "full_moon_arcsec": f"{row['full Moon']:.0f}",
+                "shadow_arcsec": "" if shadow is None else f"{shadow:.0f}",
+                "shadow_variation_arcsec": f"{row['shadow variation']:.0f}",
+                "shadow_to_full_moon": "" if shadow is None else f"{shadow / row['full Moon']:.4f}",
+            }
+        )
+
+    apogee, perigee = table[0]["Sun"], table[180]["Sun"]
+    stated = appendix["diameter of the Sun at perigee"] / 2
+    least = stated - appendix["variation of the diameter of the Sun"] / 2
+    modern = earth_eccentricity(YEAR)
+    sun = [
+        (
+            "Tycho's table of semidiameters",
+            apogee,
+            perigee,
+            (perigee - apogee) / (perigee + apogee),
+        ),
+        (
+            "Eccentric circle with his eccentricity",
+            apogee,
+            apogee * swell(eccentricity),
+            eccentricity,
+        ),
+        ("Appendix of the Progymnasmata", least, stated, (stated - least) / (stated + least)),
+        (
+            f"Modern Sun in {YEAR}",
+            SUN_SEMIDIAMETER / (1 + modern),
+            SUN_SEMIDIAMETER / (1 - modern),
+            modern,
+        ),
+    ]
+    sun = [
+        {
+            "basis": basis,
+            "apogee_arcsec": f"{far:.1f}",
+            "perigee_arcsec": f"{near:.1f}",
+            "perigee_to_apogee": f"{near / far:.4f}",
+            "eccentricity": f"{swing:.5f}",
+        }
+        for basis, far, near, swing in sun
+    ]
+
+    moon = [
+        {
+            "model": model,
+            "disposition": disposition,
+            "distance_radii": f"{distances[model, disposition]:.4f}",
+            "horizontal_parallax_arcsec": f"{horizontal(distances[model, disposition]):.1f}",
+        }
+        for model in ("Tycho", "Copernicus")
+        for disposition in DISPOSITIONS
+    ]
+    moon.append(
+        {
+            "model": "Modern",
+            "disposition": "mean",
+            "distance_radii": f"{MOON_DISTANCE:.4f}",
+            "horizontal_parallax_arcsec": f"{MOON_PARALLAX:.1f}",
+        }
+    )
+
+    cases = [
+        (
+            f"Tycho, Moon {disposition}",
+            horizontal(distances["Tycho", disposition]),
+            apogee,
+            tycho_parallax,
+            table[anomaly]["shadow"],
+        )
+        for disposition, anomaly in DISPOSITIONS.items()
+    ]
+    seen = cone(MOON_PARALLAX, MODERN_SOLAR_PARALLAX, SUN_SEMIDIAMETER) * (1 + ENLARGEMENT)
+    cases.append(
+        (
+            "Modern mean Moon, shadow with atmosphere",
+            MOON_PARALLAX,
+            SUN_SEMIDIAMETER,
+            MODERN_SOLAR_PARALLAX,
+            seen,
+        )
+    )
+    cases.append(
+        (
+            "Tycho's mean shadow, modern Moon and Sun",
+            MOON_PARALLAX,
+            SUN_SEMIDIAMETER,
+            tycho_parallax,
+            table[90]["shadow"],
+        )
+    )
+    shadow = []
+    for case, moon_parallax, semidiameter, sun_parallax, radius in cases:
+        expected = cone(moon_parallax, sun_parallax, semidiameter)
+        shadow.append(
+            {
+                "case": case,
+                "moon_parallax_arcsec": f"{moon_parallax:.1f}",
+                "sun_semidiameter_arcsec": f"{semidiameter:.1f}",
+                "sun_parallax_arcsec": f"{sun_parallax:.1f}",
+                "shadow_arcsec": f"{radius:.1f}",
+                "cone_arcsec": f"{expected:.1f}",
+                "shadow_minus_cone_arcsec": f"{radius - expected:.1f}",
+                "implied_sun_parallax_arcsec": (
+                    f"{implied_parallax(radius, moon_parallax, semidiameter):.1f}"
+                ),
+            }
+        )
+    return printed, sun, moon, shadow
+
+
+def write_csv(path, fields, rows):
+    with path.open("w", encoding="utf-8", newline="") as handle:
+        writer = csv.DictWriter(handle, fieldnames=fields, lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(rows)
+
+
+def write_tables(output):
+    """Write every numerical output. Needs NumPy only."""
+    printed, sun, moon, shadow = study()
+    write_csv(output / "semidiameters-table.csv", TABLE_FIELDS, printed)
+    write_csv(output / "semidiameters-sun.csv", SUN_FIELDS, sun)
+    write_csv(output / "semidiameters-moon.csv", MOON_FIELDS, moon)
+    write_csv(output / "semidiameters-shadow.csv", SHADOW_FIELDS, shadow)
+    return printed, sun, moon, shadow
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    parser.add_argument("--output", type=Path, required=True)
+    args = parser.parse_args()
+    args.output.mkdir(parents=True, exist_ok=True)
+    printed, _sun, _moon, shadow = write_tables(args.output)
+    implied = ", ".join(row["implied_sun_parallax_arcsec"] + "″" for row in shadow)
+    print(f"{len(printed)} rows of the table; the cone implies a solar parallax of {implied}")
+
+
+if __name__ == "__main__":
+    main()
