@@ -123,6 +123,325 @@ table of semidiameters,180,Sun,assertion-sbrahe-progymnasmata-erara-cb92bfb64885
 table of semidiameters,180,full Moon,assertion-sbrahe-progymnasmata-erara-33d4349f03237eb2af91,brahe-progymnasmata-erara,135,angular_semidiameter,18 | 0,1080,arcsecond
 table of semidiameters,180,shadow,assertion-sbrahe-progymnasmata-erara-241b4df62bcfdb5ead8c,brahe-progymnasmata-erara,135,angular_semidiameter,47 | 0,2820,arcsecond
 table of semidiameters,180,shadow variation,assertion-sbrahe-progymnasmata-erara-c547fba819cc6664d3cd,brahe-progymnasmata-erara,135,calculation_angle,56,56,arcsecond
+"Longomontanus, shadow by the cone",mean,shadow,assertion-slongomontanus-astronomia-danica-f5580df6164bd80d1707,longomontanus-astronomia-danica,297,calculation_angle,48 3/5 min.,2916,arcsecond
+"Longomontanus, shadow by the cone",most remote,shadow,assertion-slongomontanus-astronomia-danica-fa0cd12bfcaa86823dc9,longomontanus-astronomia-danica,297,calculation_angle,46 min. 49 sec.,2809,arcsecond
+"Longomontanus, shadow by the cone",nearest,shadow,assertion-slongomontanus-astronomia-danica-00ca4893dd128a1090ba,longomontanus-astronomia-danica,297,calculation_angle,50 min. 24 sec.,3024,arcsecond
+"Longomontanus, shadow observed in Denmark",diameter,shadow,assertion-slongomontanus-astronomia-danica-7bd77e9e281f69cbc46a,longomontanus-astronomia-danica,294,calculation_angle,1° 29 1/2′,5370,arcsecond
+"Longomontanus, table of semidiameters",0,Moon,assertion-slongomontanus-astronomia-danica-3a6d867093e403418079,longomontanus-astronomia-danica,298,angular_semidiameter,16 | 0,960,arcsecond
+"Longomontanus, table of semidiameters",0,Sun,assertion-slongomontanus-astronomia-danica-34a9de28b43fb3939f98,longomontanus-astronomia-danica,298,angular_semidiameter,15 | 0,900,arcsecond
+"Longomontanus, table of semidiameters",0,shadow,assertion-slongomontanus-astronomia-danica-3c368ad42a12384e9642,longomontanus-astronomia-danica,299,angular_semidiameter,43 | 0,2580,arcsecond
+"Longomontanus, table of semidiameters",6,Moon,assertion-slongomontanus-astronomia-danica-7ecc971ec7c0fd2b766f,longomontanus-astronomia-danica,298,angular_semidiameter,16 | 0,960,arcsecond
+"Longomontanus, table of semidiameters",6,Sun,assertion-slongomontanus-astronomia-danica-57944a3e4699ce0a9621,longomontanus-astronomia-danica,298,angular_semidiameter,15 | 0,900,arcsecond
+"Longomontanus, table of semidiameters",6,shadow,assertion-slongomontanus-astronomia-danica-caa11c78092808a22ad1,longomontanus-astronomia-danica,299,angular_semidiameter,43 | 1,2581,arcsecond
+"Longomontanus, table of semidiameters",12,Moon,assertion-slongomontanus-astronomia-danica-c17656802e1df9129dfd,longomontanus-astronomia-danica,298,angular_semidiameter,16 | 1,961,arcsecond
+"Longomontanus, table of semidiameters",12,Sun,assertion-slongomontanus-astronomia-danica-84d11e177cae413e2583,longomontanus-astronomia-danica,298,angular_semidiameter,15 | 1,901,arcsecond
+"Longomontanus, table of semidiameters",12,shadow,assertion-slongomontanus-astronomia-danica-1ff75928d6df0cb9fd24,longomontanus-astronomia-danica,299,angular_semidiameter,43 | 2,2582,arcsecond
+"Longomontanus, table of semidiameters",18,Moon,assertion-slongomontanus-astronomia-danica-2ed544b9df01246e88b7,longomontanus-astronomia-danica,298,angular_semidiameter,16 | 2,962,arcsecond
+"Longomontanus, table of semidiameters",18,Sun,assertion-slongomontanus-astronomia-danica-ff1b2530808097d8eee5,longomontanus-astronomia-danica,298,angular_semidiameter,15 | 2,902,arcsecond
+"Longomontanus, table of semidiameters",18,shadow,assertion-slongomontanus-astronomia-danica-a8818690a8df7d634b0b,longomontanus-astronomia-danica,299,angular_semidiameter,43 | 6,2586,arcsecond
+"Longomontanus, table of semidiameters",24,Moon,assertion-slongomontanus-astronomia-danica-6bc4ced9031c6cb1deda,longomontanus-astronomia-danica,298,angular_semidiameter,16 | 3,963,arcsecond
+"Longomontanus, table of semidiameters",24,Sun,assertion-slongomontanus-astronomia-danica-0c2c41e5f84bb1118aaf,longomontanus-astronomia-danica,298,angular_semidiameter,15 | 3,903,arcsecond
+"Longomontanus, table of semidiameters",24,shadow,assertion-slongomontanus-astronomia-danica-21e1b06f24b3f6aff879,longomontanus-astronomia-danica,299,angular_semidiameter,43 | 9,2589,arcsecond
+"Longomontanus, table of semidiameters",30,Moon,assertion-slongomontanus-astronomia-danica-ce598ed468cce40423bc,longomontanus-astronomia-danica,298,angular_semidiameter,16 | 4,964,arcsecond
+"Longomontanus, table of semidiameters",30,Sun,assertion-slongomontanus-astronomia-danica-7b682ec9d7d3174cfc23,longomontanus-astronomia-danica,298,angular_semidiameter,15 | 4,904,arcsecond
+"Longomontanus, table of semidiameters",30,shadow,assertion-slongomontanus-astronomia-danica-0080a9a06517d385fdc6,longomontanus-astronomia-danica,299,angular_semidiameter,43 | 14,2594,arcsecond
+"Longomontanus, table of semidiameters",36,Moon,assertion-slongomontanus-astronomia-danica-73b903334d0183d0bc92,longomontanus-astronomia-danica,298,angular_semidiameter,16 | 6,966,arcsecond
+"Longomontanus, table of semidiameters",36,Sun,assertion-slongomontanus-astronomia-danica-ae13efa69387454eb4ef,longomontanus-astronomia-danica,298,angular_semidiameter,15 | 6,906,arcsecond
+"Longomontanus, table of semidiameters",36,shadow,assertion-slongomontanus-astronomia-danica-df9130acde51cc46ab0a,longomontanus-astronomia-danica,299,angular_semidiameter,43 | 19,2599,arcsecond
+"Longomontanus, table of semidiameters",42,Moon,assertion-slongomontanus-astronomia-danica-53d956c37035e085e205,longomontanus-astronomia-danica,298,angular_semidiameter,16 | 8,968,arcsecond
+"Longomontanus, table of semidiameters",42,Sun,assertion-slongomontanus-astronomia-danica-6ea1bb721a8f8ccb19cf,longomontanus-astronomia-danica,298,angular_semidiameter,15 | 8,908,arcsecond
+"Longomontanus, table of semidiameters",42,shadow,assertion-slongomontanus-astronomia-danica-62cf2824c11796d69c2e,longomontanus-astronomia-danica,299,angular_semidiameter,43 | 25,2605,arcsecond
+"Longomontanus, table of semidiameters",48,Moon,assertion-slongomontanus-astronomia-danica-2cd5680a548665a27948,longomontanus-astronomia-danica,298,angular_semidiameter,16 | 10,970,arcsecond
+"Longomontanus, table of semidiameters",48,Sun,assertion-slongomontanus-astronomia-danica-0954761c5e40c50066b3,longomontanus-astronomia-danica,298,angular_semidiameter,15 | 10,910,arcsecond
+"Longomontanus, table of semidiameters",48,shadow,assertion-slongomontanus-astronomia-danica-2d1c4aaee5dc7240fd80,longomontanus-astronomia-danica,299,angular_semidiameter,43 | 33,2613,arcsecond
+"Longomontanus, table of semidiameters",54,Moon,assertion-slongomontanus-astronomia-danica-3a19f0e9e99af7b26cad,longomontanus-astronomia-danica,298,angular_semidiameter,16 | 12,972,arcsecond
+"Longomontanus, table of semidiameters",54,Sun,assertion-slongomontanus-astronomia-danica-2e0bf28544478a85d2b1,longomontanus-astronomia-danica,298,angular_semidiameter,15 | 12,912,arcsecond
+"Longomontanus, table of semidiameters",54,shadow,assertion-slongomontanus-astronomia-danica-febd987c72375ae70c27,longomontanus-astronomia-danica,299,angular_semidiameter,43 | 41,2621,arcsecond
+"Longomontanus, table of semidiameters",60,Moon,assertion-slongomontanus-astronomia-danica-2afe649a30a6f02dee4b,longomontanus-astronomia-danica,298,angular_semidiameter,16 | 15,975,arcsecond
+"Longomontanus, table of semidiameters",60,Sun,assertion-slongomontanus-astronomia-danica-ad32abddd5a1c9e47fda,longomontanus-astronomia-danica,298,angular_semidiameter,15 | 15,915,arcsecond
+"Longomontanus, table of semidiameters",60,shadow,assertion-slongomontanus-astronomia-danica-3c84563c4d13eb57597f,longomontanus-astronomia-danica,299,angular_semidiameter,43 | 49,2629,arcsecond
+"Longomontanus, table of semidiameters",66,Moon,assertion-slongomontanus-astronomia-danica-e3490a408b16576a2523,longomontanus-astronomia-danica,298,angular_semidiameter,16 | 18,978,arcsecond
+"Longomontanus, table of semidiameters",66,Sun,assertion-slongomontanus-astronomia-danica-80a79cf87e12b810dd9f,longomontanus-astronomia-danica,298,angular_semidiameter,15 | 18,918,arcsecond
+"Longomontanus, table of semidiameters",66,shadow,assertion-slongomontanus-astronomia-danica-6323e942f7e03c8ff6cf,longomontanus-astronomia-danica,299,angular_semidiameter,43 | 58,2638,arcsecond
+"Longomontanus, table of semidiameters",72,Moon,assertion-slongomontanus-astronomia-danica-5a263d580691daecd595,longomontanus-astronomia-danica,298,angular_semidiameter,16 | 21,981,arcsecond
+"Longomontanus, table of semidiameters",72,Sun,assertion-slongomontanus-astronomia-danica-42c3302ab45a203c621d,longomontanus-astronomia-danica,298,angular_semidiameter,15 | 21,921,arcsecond
+"Longomontanus, table of semidiameters",72,shadow,assertion-slongomontanus-astronomia-danica-3fd6cef1f2d9990bbd5d,longomontanus-astronomia-danica,299,angular_semidiameter,44 | 9,2649,arcsecond
+"Longomontanus, table of semidiameters",78,Moon,assertion-slongomontanus-astronomia-danica-55d1d04c6713269dfcde,longomontanus-astronomia-danica,298,angular_semidiameter,16 | 24,984,arcsecond
+"Longomontanus, table of semidiameters",78,Sun,assertion-slongomontanus-astronomia-danica-6bf6358cadb87830390f,longomontanus-astronomia-danica,298,angular_semidiameter,15 | 24,924,arcsecond
+"Longomontanus, table of semidiameters",78,shadow,assertion-slongomontanus-astronomia-danica-68f2248fe8c099cb44a4,longomontanus-astronomia-danica,299,angular_semidiameter,44 | 20,2660,arcsecond
+"Longomontanus, table of semidiameters",84,Moon,assertion-slongomontanus-astronomia-danica-e5d8f037eb322f2c6f03,longomontanus-astronomia-danica,298,angular_semidiameter,16 | 27,987,arcsecond
+"Longomontanus, table of semidiameters",84,Sun,assertion-slongomontanus-astronomia-danica-8314684cc14251d52d24,longomontanus-astronomia-danica,298,angular_semidiameter,15 | 26,926,arcsecond
+"Longomontanus, table of semidiameters",84,shadow,assertion-slongomontanus-astronomia-danica-c2c358dced9db8c7cd1a,longomontanus-astronomia-danica,299,angular_semidiameter,44 | 31,2671,arcsecond
+"Longomontanus, table of semidiameters",90,Moon,assertion-slongomontanus-astronomia-danica-f68df01d4a5ce9108923,longomontanus-astronomia-danica,298,angular_semidiameter,16 | 30,990,arcsecond
+"Longomontanus, table of semidiameters",90,Sun,assertion-slongomontanus-astronomia-danica-22267abba16115668ddc,longomontanus-astronomia-danica,298,angular_semidiameter,15 | 29,929,arcsecond
+"Longomontanus, table of semidiameters",90,shadow,assertion-slongomontanus-astronomia-danica-ff9b177950ca9d71da29,longomontanus-astronomia-danica,299,angular_semidiameter,44 | 43,2683,arcsecond
+"Longomontanus, table of semidiameters",96,Moon,assertion-slongomontanus-astronomia-danica-9e2f0457e71df4310b9a,longomontanus-astronomia-danica,298,angular_semidiameter,16 | 33,993,arcsecond
+"Longomontanus, table of semidiameters",96,Sun,assertion-slongomontanus-astronomia-danica-966df1e59a58f9b1a9fd,longomontanus-astronomia-danica,298,angular_semidiameter,15 | 32,932,arcsecond
+"Longomontanus, table of semidiameters",96,shadow,assertion-slongomontanus-astronomia-danica-dd6bf7270e984b8fc983,longomontanus-astronomia-danica,299,angular_semidiameter,44 | 55,2695,arcsecond
+"Longomontanus, table of semidiameters",102,Moon,assertion-slongomontanus-astronomia-danica-5b36bafc53cd6042d238,longomontanus-astronomia-danica,298,angular_semidiameter,16 | 36,996,arcsecond
+"Longomontanus, table of semidiameters",102,Sun,assertion-slongomontanus-astronomia-danica-d70e0ef4a948ba7f0329,longomontanus-astronomia-danica,298,angular_semidiameter,15 | 35,935,arcsecond
+"Longomontanus, table of semidiameters",102,shadow,assertion-slongomontanus-astronomia-danica-c155dba12990d9aff67e,longomontanus-astronomia-danica,299,angular_semidiameter,45 | 7,2707,arcsecond
+"Longomontanus, table of semidiameters",108,Moon,assertion-slongomontanus-astronomia-danica-cd971ed18f1587e6e2f7,longomontanus-astronomia-danica,298,angular_semidiameter,16 | 39,999,arcsecond
+"Longomontanus, table of semidiameters",108,Sun,assertion-slongomontanus-astronomia-danica-b0e747681df98ada3a48,longomontanus-astronomia-danica,298,angular_semidiameter,15 | 38,938,arcsecond
+"Longomontanus, table of semidiameters",108,shadow,assertion-slongomontanus-astronomia-danica-1fdbf8f5f23fab45ec5e,longomontanus-astronomia-danica,299,angular_semidiameter,45 | 19,2719,arcsecond
+"Longomontanus, table of semidiameters",114,Moon,assertion-slongomontanus-astronomia-danica-f73ca8aede07f23b8b00,longomontanus-astronomia-danica,298,angular_semidiameter,16 | 42,1002,arcsecond
+"Longomontanus, table of semidiameters",114,Sun,assertion-slongomontanus-astronomia-danica-f1e90a6141b8d75dc67a,longomontanus-astronomia-danica,298,angular_semidiameter,15 | 41,941,arcsecond
+"Longomontanus, table of semidiameters",114,shadow,assertion-slongomontanus-astronomia-danica-85ba43f034a9a6b31bc6,longomontanus-astronomia-danica,299,angular_semidiameter,45 | 31,2731,arcsecond
+"Longomontanus, table of semidiameters",120,Moon,assertion-slongomontanus-astronomia-danica-79bf2bc9b42e5172cfff,longomontanus-astronomia-danica,298,angular_semidiameter,16 | 44,1004,arcsecond
+"Longomontanus, table of semidiameters",120,Sun,assertion-slongomontanus-astronomia-danica-d7ce483f32db5b5f7711,longomontanus-astronomia-danica,298,angular_semidiameter,15 | 43,943,arcsecond
+"Longomontanus, table of semidiameters",120,shadow,assertion-slongomontanus-astronomia-danica-d57823770c0493f4d6c0,longomontanus-astronomia-danica,299,angular_semidiameter,45 | 44,2744,arcsecond
+"Longomontanus, table of semidiameters",126,Moon,assertion-slongomontanus-astronomia-danica-01553f268e486a9fb5a7,longomontanus-astronomia-danica,298,angular_semidiameter,16 | 46,1006,arcsecond
+"Longomontanus, table of semidiameters",126,Sun,assertion-slongomontanus-astronomia-danica-7f1864e87a19d7455a35,longomontanus-astronomia-danica,298,angular_semidiameter,15 | 46,946,arcsecond
+"Longomontanus, table of semidiameters",126,shadow,assertion-slongomontanus-astronomia-danica-c961ed9297d1ab41ae26,longomontanus-astronomia-danica,299,angular_semidiameter,45 | 56,2756,arcsecond
+"Longomontanus, table of semidiameters",132,Moon,assertion-slongomontanus-astronomia-danica-d19f3b02089faf2712db,longomontanus-astronomia-danica,298,angular_semidiameter,16 | 49,1009,arcsecond
+"Longomontanus, table of semidiameters",132,Sun,assertion-slongomontanus-astronomia-danica-35cc54c110a73f67a438,longomontanus-astronomia-danica,298,angular_semidiameter,15 | 49,949,arcsecond
+"Longomontanus, table of semidiameters",132,shadow,assertion-slongomontanus-astronomia-danica-b6bac698af9d22ae8e66,longomontanus-astronomia-danica,299,angular_semidiameter,46 | 7,2767,arcsecond
+"Longomontanus, table of semidiameters",138,Moon,assertion-slongomontanus-astronomia-danica-485ef7187b2ffd9acd1f,longomontanus-astronomia-danica,298,angular_semidiameter,16 | 51,1011,arcsecond
+"Longomontanus, table of semidiameters",138,Sun,assertion-slongomontanus-astronomia-danica-b6f825f17c5479906d5c,longomontanus-astronomia-danica,298,angular_semidiameter,15 | 51,951,arcsecond
+"Longomontanus, table of semidiameters",138,shadow,assertion-slongomontanus-astronomia-danica-626cef915c9b22dac706,longomontanus-astronomia-danica,299,angular_semidiameter,46 | 17,2777,arcsecond
+"Longomontanus, table of semidiameters",144,Moon,assertion-slongomontanus-astronomia-danica-0de349714168360da630,longomontanus-astronomia-danica,298,angular_semidiameter,16 | 53,1013,arcsecond
+"Longomontanus, table of semidiameters",144,Sun,assertion-slongomontanus-astronomia-danica-7e13851165ad95932c52,longomontanus-astronomia-danica,298,angular_semidiameter,15 | 53,953,arcsecond
+"Longomontanus, table of semidiameters",144,shadow,assertion-slongomontanus-astronomia-danica-60a1c3c358a18365f69f,longomontanus-astronomia-danica,299,angular_semidiameter,46 | 27,2787,arcsecond
+"Longomontanus, table of semidiameters",150,Moon,assertion-slongomontanus-astronomia-danica-e3770f2795deb1c8fce0,longomontanus-astronomia-danica,298,angular_semidiameter,16 | 55,1015,arcsecond
+"Longomontanus, table of semidiameters",150,Sun,assertion-slongomontanus-astronomia-danica-1f14a5cdafd1ff4f1a03,longomontanus-astronomia-danica,298,angular_semidiameter,15 | 55,955,arcsecond
+"Longomontanus, table of semidiameters",150,shadow,assertion-slongomontanus-astronomia-danica-6f408033e27039da2e4f,longomontanus-astronomia-danica,299,angular_semidiameter,46 | 36,2796,arcsecond
+"Longomontanus, table of semidiameters",156,Moon,assertion-slongomontanus-astronomia-danica-c4690b062d7c218ceb85,longomontanus-astronomia-danica,298,angular_semidiameter,16 | 57,1017,arcsecond
+"Longomontanus, table of semidiameters",156,Sun,assertion-slongomontanus-astronomia-danica-e6a4ba92cd1f786f5d87,longomontanus-astronomia-danica,298,angular_semidiameter,15 | 57,957,arcsecond
+"Longomontanus, table of semidiameters",156,shadow,assertion-slongomontanus-astronomia-danica-2dd50bce6796750cc5d7,longomontanus-astronomia-danica,299,angular_semidiameter,46 | 44,2804,arcsecond
+"Longomontanus, table of semidiameters",162,Moon,assertion-slongomontanus-astronomia-danica-8a74f3ed12362c4f4d7c,longomontanus-astronomia-danica,298,angular_semidiameter,16 | 58,1018,arcsecond
+"Longomontanus, table of semidiameters",162,Sun,assertion-slongomontanus-astronomia-danica-2cb47b68b5f47a8316c3,longomontanus-astronomia-danica,298,angular_semidiameter,15 | 58,958,arcsecond
+"Longomontanus, table of semidiameters",162,shadow,assertion-slongomontanus-astronomia-danica-9b46145e92b147e6f930,longomontanus-astronomia-danica,299,angular_semidiameter,46 | 50,2810,arcsecond
+"Longomontanus, table of semidiameters",168,Moon,assertion-slongomontanus-astronomia-danica-2b53697acb0a03ab8128,longomontanus-astronomia-danica,298,angular_semidiameter,16 | 59,1019,arcsecond
+"Longomontanus, table of semidiameters",168,Sun,assertion-slongomontanus-astronomia-danica-5b64bc358e0526604d04,longomontanus-astronomia-danica,298,angular_semidiameter,15 | 59,959,arcsecond
+"Longomontanus, table of semidiameters",168,shadow,assertion-slongomontanus-astronomia-danica-0b38b28cb15d762f59b6,longomontanus-astronomia-danica,299,angular_semidiameter,46 | 55,2815,arcsecond
+"Longomontanus, table of semidiameters",174,Moon,assertion-slongomontanus-astronomia-danica-5e2a8401ef328175cace,longomontanus-astronomia-danica,298,angular_semidiameter,16 | 59,1019,arcsecond
+"Longomontanus, table of semidiameters",174,Sun,assertion-slongomontanus-astronomia-danica-79a35cf030c6724137f6,longomontanus-astronomia-danica,298,angular_semidiameter,15 | 59,959,arcsecond
+"Longomontanus, table of semidiameters",174,shadow,assertion-slongomontanus-astronomia-danica-3bd34da87aabd8446b56,longomontanus-astronomia-danica,299,angular_semidiameter,46 | 58,2818,arcsecond
+"Longomontanus, table of semidiameters",180,Moon,assertion-slongomontanus-astronomia-danica-408bc4123c20d84b9ae7,longomontanus-astronomia-danica,298,angular_semidiameter,17 | 0,1020,arcsecond
+"Longomontanus, table of semidiameters",180,Sun,assertion-slongomontanus-astronomia-danica-f985b2d6bf78b80a2c35,longomontanus-astronomia-danica,298,angular_semidiameter,16 | 0,960,arcsecond
+"Longomontanus, table of semidiameters",180,shadow,assertion-slongomontanus-astronomia-danica-951c4e2d347df4eee198,longomontanus-astronomia-danica,299,angular_semidiameter,47 | 0,2820,arcsecond
+"Riccioli, table of semidiameters",0,Moon,assertion-sriccioli-astronomia-reformata-86045870b9b965414d26,riccioli-astronomia-reformata,47,angular_semidiameter,14 | 48,888,arcsecond
+"Riccioli, table of semidiameters",0,Moon's parallax,assertion-sriccioli-astronomia-reformata-c79cb36a9cc9bf1f79bd,riccioli-astronomia-reformata,47,parallax_angle,54 | 2,3242,arcsecond
+"Riccioli, table of semidiameters",0,Sun,assertion-sriccioli-astronomia-reformata-585288494bd95646d30a,riccioli-astronomia-reformata,47,angular_semidiameter,15 | 30,930,arcsecond
+"Riccioli, table of semidiameters",0,Sun's parallax,assertion-sriccioli-astronomia-reformata-b19f3f7ffcc26dd2672e,riccioli-astronomia-reformata,47,parallax_angle,27 | 8,407/15,arcsecond
+"Riccioli, table of semidiameters",0,shadow,assertion-sriccioli-astronomia-reformata-82231e61f047c0b0c555,riccioli-astronomia-reformata,47,angular_semidiameter,38 | 42,2322,arcsecond
+"Riccioli, table of semidiameters",0,shadow variation,assertion-sriccioli-astronomia-reformata-d4493071e9c656065a59,riccioli-astronomia-reformata,47,calculation_angle,0,0,arcsecond
+"Riccioli, table of semidiameters",5,Moon,assertion-sriccioli-astronomia-reformata-0ef29173aeb031126149,riccioli-astronomia-reformata,47,angular_semidiameter,| 48,888,arcsecond
+"Riccioli, table of semidiameters",5,Moon's parallax,assertion-sriccioli-astronomia-reformata-456b6c4931250a21ece7,riccioli-astronomia-reformata,47,parallax_angle,54 | 3,3243,arcsecond
+"Riccioli, table of semidiameters",5,Sun,assertion-sriccioli-astronomia-reformata-7449bc2a4e99acd68c52,riccioli-astronomia-reformata,47,angular_semidiameter,| 30,930,arcsecond
+"Riccioli, table of semidiameters",5,Sun's parallax,assertion-sriccioli-astronomia-reformata-2592f6fab080a09e1083,riccioli-astronomia-reformata,47,parallax_angle,| 10,163/6,arcsecond
+"Riccioli, table of semidiameters",5,shadow,assertion-sriccioli-astronomia-reformata-9ff83115f6329dfb2c94,riccioli-astronomia-reformata,47,angular_semidiameter,38 | 43,2323,arcsecond
+"Riccioli, table of semidiameters",5,shadow variation,assertion-sriccioli-astronomia-reformata-ab6a64bc172f59b2a242,riccioli-astronomia-reformata,47,calculation_angle,0,0,arcsecond
+"Riccioli, table of semidiameters",10,Moon,assertion-sriccioli-astronomia-reformata-e237372b753f48536014,riccioli-astronomia-reformata,47,angular_semidiameter,| 49,889,arcsecond
+"Riccioli, table of semidiameters",10,Moon's parallax,assertion-sriccioli-astronomia-reformata-119d71349ca06d34f833,riccioli-astronomia-reformata,47,parallax_angle,54 | 4,3244,arcsecond
+"Riccioli, table of semidiameters",10,Sun,assertion-sriccioli-astronomia-reformata-873d8280321b3bb203ae,riccioli-astronomia-reformata,47,angular_semidiameter,| 30,930,arcsecond
+"Riccioli, table of semidiameters",10,Sun's parallax,assertion-sriccioli-astronomia-reformata-fe234c64753c7956db7e,riccioli-astronomia-reformata,47,parallax_angle,| 12,136/5,arcsecond
+"Riccioli, table of semidiameters",10,shadow,assertion-sriccioli-astronomia-reformata-ea4afaeb74166ce1cb30,riccioli-astronomia-reformata,47,angular_semidiameter,38 | 44,2324,arcsecond
+"Riccioli, table of semidiameters",10,shadow variation,assertion-sriccioli-astronomia-reformata-4e72a1ee1bc71b1eb618,riccioli-astronomia-reformata,47,calculation_angle,1,1,arcsecond
+"Riccioli, table of semidiameters",15,Moon,assertion-sriccioli-astronomia-reformata-8b4682660904f7406952,riccioli-astronomia-reformata,47,angular_semidiameter,| 50,890,arcsecond
+"Riccioli, table of semidiameters",15,Moon's parallax,assertion-sriccioli-astronomia-reformata-4add3cafdd8053da77d5,riccioli-astronomia-reformata,47,parallax_angle,54 | 6,3246,arcsecond
+"Riccioli, table of semidiameters",15,Sun,assertion-sriccioli-astronomia-reformata-646de586f0bbcfddc6b3,riccioli-astronomia-reformata,47,angular_semidiameter,| 31,931,arcsecond
+"Riccioli, table of semidiameters",15,Sun's parallax,assertion-sriccioli-astronomia-reformata-304ac001a02c2b7e00f1,riccioli-astronomia-reformata,47,parallax_angle,| 14,817/30,arcsecond
+"Riccioli, table of semidiameters",15,shadow,assertion-sriccioli-astronomia-reformata-20f72bbc5d5bae9ca6dc,riccioli-astronomia-reformata,47,angular_semidiameter,38 | 50,2330,arcsecond
+"Riccioli, table of semidiameters",15,shadow variation,assertion-sriccioli-astronomia-reformata-d64c1a313f859d31bb3c,riccioli-astronomia-reformata,47,calculation_angle,2,2,arcsecond
+"Riccioli, table of semidiameters",20,Moon,assertion-sriccioli-astronomia-reformata-d9d182ab94b2fff4f728,riccioli-astronomia-reformata,47,angular_semidiameter,| 51,891,arcsecond
+"Riccioli, table of semidiameters",20,Moon's parallax,assertion-sriccioli-astronomia-reformata-33686eb61c5e09bf02ff,riccioli-astronomia-reformata,47,parallax_angle,54 | 8,3248,arcsecond
+"Riccioli, table of semidiameters",20,Sun,assertion-sriccioli-astronomia-reformata-aa2cfc7a89e9516fc210,riccioli-astronomia-reformata,47,angular_semidiameter,| 32,932,arcsecond
+"Riccioli, table of semidiameters",20,Sun's parallax,assertion-sriccioli-astronomia-reformata-d98d8d70ea7a289f0cd8,riccioli-astronomia-reformata,47,parallax_angle,| 16,409/15,arcsecond
+"Riccioli, table of semidiameters",20,shadow,assertion-sriccioli-astronomia-reformata-fd0ce2b898ac1c478b82,riccioli-astronomia-reformata,47,angular_semidiameter,38 | 56,2336,arcsecond
+"Riccioli, table of semidiameters",20,shadow variation,assertion-sriccioli-astronomia-reformata-1dd6babafbb093477afe,riccioli-astronomia-reformata,47,calculation_angle,3,3,arcsecond
+"Riccioli, table of semidiameters",25,Moon,assertion-sriccioli-astronomia-reformata-9dcfe46638fb6c615769,riccioli-astronomia-reformata,47,angular_semidiameter,| 52,892,arcsecond
+"Riccioli, table of semidiameters",25,Moon's parallax,assertion-sriccioli-astronomia-reformata-aee88c55173545a261cb,riccioli-astronomia-reformata,47,parallax_angle,54 | 10,3250,arcsecond
+"Riccioli, table of semidiameters",25,Sun,assertion-sriccioli-astronomia-reformata-0716619f840cec2cdd78,riccioli-astronomia-reformata,47,angular_semidiameter,| 33,933,arcsecond
+"Riccioli, table of semidiameters",25,Sun's parallax,assertion-sriccioli-astronomia-reformata-e46a1e71f061d5926a5e,riccioli-astronomia-reformata,47,parallax_angle,| 17,1637/60,arcsecond
+"Riccioli, table of semidiameters",25,shadow,assertion-sriccioli-astronomia-reformata-b2345790aa402a276cad,riccioli-astronomia-reformata,47,angular_semidiameter,39 | 8,2348,arcsecond
+"Riccioli, table of semidiameters",25,shadow variation,assertion-sriccioli-astronomia-reformata-34af893215aa3fbdbd7a,riccioli-astronomia-reformata,47,calculation_angle,4,4,arcsecond
+"Riccioli, table of semidiameters",30,Moon,assertion-sriccioli-astronomia-reformata-0bdf3f04c523c5638136,riccioli-astronomia-reformata,47,angular_semidiameter,| 53,893,arcsecond
+"Riccioli, table of semidiameters",30,Moon's parallax,assertion-sriccioli-astronomia-reformata-1b66541b242440b7948f,riccioli-astronomia-reformata,47,parallax_angle,54 | 13,3253,arcsecond
+"Riccioli, table of semidiameters",30,Sun,assertion-sriccioli-astronomia-reformata-21efc239d46cf8607f27,riccioli-astronomia-reformata,47,angular_semidiameter,| 34,934,arcsecond
+"Riccioli, table of semidiameters",30,Sun's parallax,assertion-sriccioli-astronomia-reformata-adfc23ded7d1d101c7f4,riccioli-astronomia-reformata,47,parallax_angle,| 19,1639/60,arcsecond
+"Riccioli, table of semidiameters",30,shadow,assertion-sriccioli-astronomia-reformata-5dd9a58d02bc8de4ac69,riccioli-astronomia-reformata,47,angular_semidiameter,39 | 20,2360,arcsecond
+"Riccioli, table of semidiameters",30,shadow variation,assertion-sriccioli-astronomia-reformata-cd8bd79c40a9be7202da,riccioli-astronomia-reformata,47,calculation_angle,5,5,arcsecond
+"Riccioli, table of semidiameters",35,Moon,assertion-sriccioli-astronomia-reformata-760e18581a634870643a,riccioli-astronomia-reformata,47,angular_semidiameter,14 | 55,895,arcsecond
+"Riccioli, table of semidiameters",35,Moon's parallax,assertion-sriccioli-astronomia-reformata-933b08755be5172e7ab7,riccioli-astronomia-reformata,47,parallax_angle,54 | 20,3260,arcsecond
+"Riccioli, table of semidiameters",35,Sun,assertion-sriccioli-astronomia-reformata-dfba37f9b0bc34475875,riccioli-astronomia-reformata,47,angular_semidiameter,15 | 35,935,arcsecond
+"Riccioli, table of semidiameters",35,Sun's parallax,assertion-sriccioli-astronomia-reformata-4e9412d739260b8d1748,riccioli-astronomia-reformata,47,parallax_angle,27 | 22,821/30,arcsecond
+"Riccioli, table of semidiameters",35,shadow,assertion-sriccioli-astronomia-reformata-6dd8f10a220cbd3f2f97,riccioli-astronomia-reformata,47,angular_semidiameter,39 | 33,2373,arcsecond
+"Riccioli, table of semidiameters",35,shadow variation,assertion-sriccioli-astronomia-reformata-c62036dd2d72952eb4e1,riccioli-astronomia-reformata,47,calculation_angle,6,6,arcsecond
+"Riccioli, table of semidiameters",40,Moon,assertion-sriccioli-astronomia-reformata-94e463740d7962836ad8,riccioli-astronomia-reformata,47,angular_semidiameter,| 57,897,arcsecond
+"Riccioli, table of semidiameters",40,Moon's parallax,assertion-sriccioli-astronomia-reformata-6084327600ecc6a6d9fb,riccioli-astronomia-reformata,47,parallax_angle,54 | 39,3279,arcsecond
+"Riccioli, table of semidiameters",40,Sun,assertion-sriccioli-astronomia-reformata-7af74b5cfe9f43ac03c3,riccioli-astronomia-reformata,47,angular_semidiameter,| 36,936,arcsecond
+"Riccioli, table of semidiameters",40,Sun's parallax,assertion-sriccioli-astronomia-reformata-ba4f8f624bf38093f127,riccioli-astronomia-reformata,47,parallax_angle,| 25,329/12,arcsecond
+"Riccioli, table of semidiameters",40,shadow,assertion-sriccioli-astronomia-reformata-0ea547a1d43aa1e11be3,riccioli-astronomia-reformata,47,angular_semidiameter,39 | 45,2385,arcsecond
+"Riccioli, table of semidiameters",40,shadow variation,assertion-sriccioli-astronomia-reformata-3c5591579a1824c84d18,riccioli-astronomia-reformata,47,calculation_angle,7,7,arcsecond
+"Riccioli, table of semidiameters",45,Moon,assertion-sriccioli-astronomia-reformata-6d14d074b0e0de5ac28a,riccioli-astronomia-reformata,47,angular_semidiameter,| 59,899,arcsecond
+"Riccioli, table of semidiameters",45,Moon's parallax,assertion-sriccioli-astronomia-reformata-5d74864389b982209cd6,riccioli-astronomia-reformata,47,parallax_angle,54 | 38,3278,arcsecond
+"Riccioli, table of semidiameters",45,Sun,assertion-sriccioli-astronomia-reformata-84071e60c4be65eab86a,riccioli-astronomia-reformata,47,angular_semidiameter,| 37,937,arcsecond
+"Riccioli, table of semidiameters",45,Sun's parallax,assertion-sriccioli-astronomia-reformata-6e96b23f043a48cf4c51,riccioli-astronomia-reformata,47,parallax_angle,| 28,412/15,arcsecond
+"Riccioli, table of semidiameters",45,shadow,assertion-sriccioli-astronomia-reformata-d99273dd85ba29869d06,riccioli-astronomia-reformata,47,angular_semidiameter,39 | 58,2398,arcsecond
+"Riccioli, table of semidiameters",45,shadow variation,assertion-sriccioli-astronomia-reformata-ba2ebab4abca92d3c8ea,riccioli-astronomia-reformata,47,calculation_angle,9,9,arcsecond
+"Riccioli, table of semidiameters",50,Moon,assertion-sriccioli-astronomia-reformata-eed9b61c2446a37090b6,riccioli-astronomia-reformata,47,angular_semidiameter,15 | 1,901,arcsecond
+"Riccioli, table of semidiameters",50,Moon's parallax,assertion-sriccioli-astronomia-reformata-7521027b41cdde73521c,riccioli-astronomia-reformata,47,parallax_angle,54 | 46,3286,arcsecond
+"Riccioli, table of semidiameters",50,Sun,assertion-sriccioli-astronomia-reformata-36ae279a126c1fae6453,riccioli-astronomia-reformata,47,angular_semidiameter,| 38,938,arcsecond
+"Riccioli, table of semidiameters",50,Sun's parallax,assertion-sriccioli-astronomia-reformata-909e6ba8de0c2b7f841b,riccioli-astronomia-reformata,47,parallax_angle,| 32,413/15,arcsecond
+"Riccioli, table of semidiameters",50,shadow,assertion-sriccioli-astronomia-reformata-baa384309967e1f1d190,riccioli-astronomia-reformata,47,angular_semidiameter,40 | 14,2414,arcsecond
+"Riccioli, table of semidiameters",50,shadow variation,assertion-sriccioli-astronomia-reformata-31ab71bcc7d627d0cd17,riccioli-astronomia-reformata,47,calculation_angle,11,11,arcsecond
+"Riccioli, table of semidiameters",55,Moon,assertion-sriccioli-astronomia-reformata-6c1a2cfc5cc9cd0bcce3,riccioli-astronomia-reformata,47,angular_semidiameter,| 3,903,arcsecond
+"Riccioli, table of semidiameters",55,Moon's parallax,assertion-sriccioli-astronomia-reformata-f84ab56b58bdadba7f6c,riccioli-astronomia-reformata,47,parallax_angle,54 | 55,3295,arcsecond
+"Riccioli, table of semidiameters",55,Sun,assertion-sriccioli-astronomia-reformata-23a9f76149f89204cc23,riccioli-astronomia-reformata,47,angular_semidiameter,| 39,939,arcsecond
+"Riccioli, table of semidiameters",55,Sun's parallax,assertion-sriccioli-astronomia-reformata-93a6aea74a96ec0cd012,riccioli-astronomia-reformata,47,parallax_angle,| 36,138/5,arcsecond
+"Riccioli, table of semidiameters",55,shadow,assertion-sriccioli-astronomia-reformata-1041be73d77bf68f122e,riccioli-astronomia-reformata,47,angular_semidiameter,40 | 32,2432,arcsecond
+"Riccioli, table of semidiameters",55,shadow variation,assertion-sriccioli-astronomia-reformata-4800fa21efe11ec012a9,riccioli-astronomia-reformata,47,calculation_angle,14,14,arcsecond
+"Riccioli, table of semidiameters",60,Moon,assertion-sriccioli-astronomia-reformata-51f38a251e7898ee2cbc,riccioli-astronomia-reformata,47,angular_semidiameter,| 6,906,arcsecond
+"Riccioli, table of semidiameters",60,Moon's parallax,assertion-sriccioli-astronomia-reformata-5b8076d311d7e8004c76,riccioli-astronomia-reformata,47,parallax_angle,55 | 4,3304,arcsecond
+"Riccioli, table of semidiameters",60,Sun,assertion-sriccioli-astronomia-reformata-f8bfaccbf50d4e4ba2ad,riccioli-astronomia-reformata,47,angular_semidiameter,| 40,940,arcsecond
+"Riccioli, table of semidiameters",60,Sun's parallax,assertion-sriccioli-astronomia-reformata-e20b073e1d6b30139ab2,riccioli-astronomia-reformata,47,parallax_angle,| 40,83/3,arcsecond
+"Riccioli, table of semidiameters",60,shadow,assertion-sriccioli-astronomia-reformata-c2b0f48766021e92ddb6,riccioli-astronomia-reformata,47,angular_semidiameter,40 | 50,2450,arcsecond
+"Riccioli, table of semidiameters",60,shadow variation,assertion-sriccioli-astronomia-reformata-49203ca61b355b9b6f81,riccioli-astronomia-reformata,47,calculation_angle,18,18,arcsecond
+"Riccioli, table of semidiameters",65,Moon,assertion-sriccioli-astronomia-reformata-49f9468af8a52aae874a,riccioli-astronomia-reformata,47,angular_semidiameter,15 | 9,909,arcsecond
+"Riccioli, table of semidiameters",65,Moon's parallax,assertion-sriccioli-astronomia-reformata-ed05b1183f45d4986973,riccioli-astronomia-reformata,47,parallax_angle,55 | 14,3314,arcsecond
+"Riccioli, table of semidiameters",65,Sun,assertion-sriccioli-astronomia-reformata-3eeced3c1d74019f499f,riccioli-astronomia-reformata,47,angular_semidiameter,15 | 41,941,arcsecond
+"Riccioli, table of semidiameters",65,Sun's parallax,assertion-sriccioli-astronomia-reformata-2f295958e4a563d628b1,riccioli-astronomia-reformata,47,parallax_angle,27 | 44,416/15,arcsecond
+"Riccioli, table of semidiameters",65,shadow,assertion-sriccioli-astronomia-reformata-23913a1523df217a8f6f,riccioli-astronomia-reformata,47,angular_semidiameter,41 | 10,2470,arcsecond
+"Riccioli, table of semidiameters",65,shadow variation,assertion-sriccioli-astronomia-reformata-23020d5395e4a9e937dd,riccioli-astronomia-reformata,47,calculation_angle,22,22,arcsecond
+"Riccioli, table of semidiameters",70,Moon,assertion-sriccioli-astronomia-reformata-11aab571565f5efccbfe,riccioli-astronomia-reformata,47,angular_semidiameter,| 12,912,arcsecond
+"Riccioli, table of semidiameters",70,Moon's parallax,assertion-sriccioli-astronomia-reformata-4d8baa7a0f705aa799c7,riccioli-astronomia-reformata,47,parallax_angle,55 | 25,3325,arcsecond
+"Riccioli, table of semidiameters",70,Sun,assertion-sriccioli-astronomia-reformata-4e6840092e42405b5893,riccioli-astronomia-reformata,47,angular_semidiameter,| 42,942,arcsecond
+"Riccioli, table of semidiameters",70,Sun's parallax,assertion-sriccioli-astronomia-reformata-af8bc8704e526f64c69e,riccioli-astronomia-reformata,47,parallax_angle,| 49,1669/60,arcsecond
+"Riccioli, table of semidiameters",70,shadow,assertion-sriccioli-astronomia-reformata-a308cbba3442644e1b0b,riccioli-astronomia-reformata,47,angular_semidiameter,41 | 33,2493,arcsecond
+"Riccioli, table of semidiameters",70,shadow variation,assertion-sriccioli-astronomia-reformata-007af4015fc1e82a8a8d,riccioli-astronomia-reformata,47,calculation_angle,26,26,arcsecond
+"Riccioli, table of semidiameters",75,Moon,assertion-sriccioli-astronomia-reformata-c3cbb35c886b3d5267e4,riccioli-astronomia-reformata,47,angular_semidiameter,| 15,915,arcsecond
+"Riccioli, table of semidiameters",75,Moon's parallax,assertion-sriccioli-astronomia-reformata-b85dd3ecbc9e25ceda1f,riccioli-astronomia-reformata,47,parallax_angle,55 | 36,3336,arcsecond
+"Riccioli, table of semidiameters",75,Sun,assertion-sriccioli-astronomia-reformata-cc3349f5123562c2aacc,riccioli-astronomia-reformata,47,angular_semidiameter,| 43,943,arcsecond
+"Riccioli, table of semidiameters",75,Sun's parallax,assertion-sriccioli-astronomia-reformata-bf23947a9ebb264c508a,riccioli-astronomia-reformata,47,parallax_angle,| 54,279/10,arcsecond
+"Riccioli, table of semidiameters",75,shadow,assertion-sriccioli-astronomia-reformata-f3fa925679f34b041188,riccioli-astronomia-reformata,47,angular_semidiameter,41 | 55,2515,arcsecond
+"Riccioli, table of semidiameters",75,shadow variation,assertion-sriccioli-astronomia-reformata-3269066592438649c949,riccioli-astronomia-reformata,47,calculation_angle,30,30,arcsecond
+"Riccioli, table of semidiameters",80,Moon,assertion-sriccioli-astronomia-reformata-e3e4f50cc4f1d123e55b,riccioli-astronomia-reformata,47,angular_semidiameter,| 18,918,arcsecond
+"Riccioli, table of semidiameters",80,Moon's parallax,assertion-sriccioli-astronomia-reformata-5053be49dca142ecc37d,riccioli-astronomia-reformata,47,parallax_angle,55 | 48,3348,arcsecond
+"Riccioli, table of semidiameters",80,Sun,assertion-sriccioli-astronomia-reformata-5c0de19ab4ca3dad251c,riccioli-astronomia-reformata,47,angular_semidiameter,| 44,944,arcsecond
+"Riccioli, table of semidiameters",80,Sun's parallax,assertion-sriccioli-astronomia-reformata-e9831712b2bf6974c4f1,riccioli-astronomia-reformata,47,parallax_angle,28 | 0,28,arcsecond
+"Riccioli, table of semidiameters",80,shadow,assertion-sriccioli-astronomia-reformata-aa9e0704a25d4fad7629,riccioli-astronomia-reformata,47,angular_semidiameter,42 | 18,2538,arcsecond
+"Riccioli, table of semidiameters",80,shadow variation,assertion-sriccioli-astronomia-reformata-269be10d3215ae12f6b3,riccioli-astronomia-reformata,47,calculation_angle,33,33,arcsecond
+"Riccioli, table of semidiameters",85,Moon,assertion-sriccioli-astronomia-reformata-840da5043f82a555a800,riccioli-astronomia-reformata,47,angular_semidiameter,| 21,921,arcsecond
+"Riccioli, table of semidiameters",85,Moon's parallax,assertion-sriccioli-astronomia-reformata-df56c440232633108db4,riccioli-astronomia-reformata,47,parallax_angle,56 | 1,3361,arcsecond
+"Riccioli, table of semidiameters",85,Sun,assertion-sriccioli-astronomia-reformata-342c24e0e72bea44170b,riccioli-astronomia-reformata,47,angular_semidiameter,| 45,945,arcsecond
+"Riccioli, table of semidiameters",85,Sun's parallax,assertion-sriccioli-astronomia-reformata-a00e9248413820a0c6b5,riccioli-astronomia-reformata,47,parallax_angle,| 8,422/15,arcsecond
+"Riccioli, table of semidiameters",85,shadow,assertion-sriccioli-astronomia-reformata-b21ce5783588ce756d2b,riccioli-astronomia-reformata,47,angular_semidiameter,42 | 45,2565,arcsecond
+"Riccioli, table of semidiameters",85,shadow variation,assertion-sriccioli-astronomia-reformata-7b4c914ea3253eaeb497,riccioli-astronomia-reformata,47,calculation_angle,36,36,arcsecond
+"Riccioli, table of semidiameters",90,Moon,assertion-sriccioli-astronomia-reformata-b0ee1d2f468611ca24f2,riccioli-astronomia-reformata,47,angular_semidiameter,| 24,924,arcsecond
+"Riccioli, table of semidiameters",90,Moon's parallax,assertion-sriccioli-astronomia-reformata-ad13a5e4b8c9989b119a,riccioli-astronomia-reformata,47,parallax_angle,56 | 14,3374,arcsecond
+"Riccioli, table of semidiameters",90,Sun,assertion-sriccioli-astronomia-reformata-4da794ead005405eaee7,riccioli-astronomia-reformata,47,angular_semidiameter,| 46,946,arcsecond
+"Riccioli, table of semidiameters",90,Sun's parallax,assertion-sriccioli-astronomia-reformata-4ad58830847c3413439a,riccioli-astronomia-reformata,47,parallax_angle,| 18,283/10,arcsecond
+"Riccioli, table of semidiameters",90,shadow,assertion-sriccioli-astronomia-reformata-2dbc8b5f9961499e14dc,riccioli-astronomia-reformata,47,angular_semidiameter,43 | 9,2589,arcsecond
+"Riccioli, table of semidiameters",90,shadow variation,assertion-sriccioli-astronomia-reformata-6c574ebb3a7ac3c863dc,riccioli-astronomia-reformata,47,calculation_angle,40,40,arcsecond
+"Riccioli, table of semidiameters",95,Moon,assertion-sriccioli-astronomia-reformata-24efff85fea47c6cc60d,riccioli-astronomia-reformata,47,angular_semidiameter,15 | 27,927,arcsecond
+"Riccioli, table of semidiameters",95,Moon's parallax,assertion-sriccioli-astronomia-reformata-66b601938d3d9e464062,riccioli-astronomia-reformata,47,parallax_angle,56 | 26,3386,arcsecond
+"Riccioli, table of semidiameters",95,Sun,assertion-sriccioli-astronomia-reformata-97f408a4ef0c7241de16,riccioli-astronomia-reformata,47,angular_semidiameter,15 | 47,947,arcsecond
+"Riccioli, table of semidiameters",95,Sun's parallax,assertion-sriccioli-astronomia-reformata-4ecab11ffa56cffccd39,riccioli-astronomia-reformata,47,parallax_angle,28 | 26,853/30,arcsecond
+"Riccioli, table of semidiameters",95,shadow,assertion-sriccioli-astronomia-reformata-089a5d97d7f11f6b4ac5,riccioli-astronomia-reformata,47,angular_semidiameter,43 | 36,2616,arcsecond
+"Riccioli, table of semidiameters",95,shadow variation,assertion-sriccioli-astronomia-reformata-69e96a2cbd4d0c380136,riccioli-astronomia-reformata,47,calculation_angle,43,43,arcsecond
+"Riccioli, table of semidiameters",100,Moon,assertion-sriccioli-astronomia-reformata-f5578bba6d3b5ea25abe,riccioli-astronomia-reformata,47,angular_semidiameter,| 30,930,arcsecond
+"Riccioli, table of semidiameters",100,Moon's parallax,assertion-sriccioli-astronomia-reformata-b3705be13750ff30badf,riccioli-astronomia-reformata,47,parallax_angle,56 | 39,3399,arcsecond
+"Riccioli, table of semidiameters",100,Sun,assertion-sriccioli-astronomia-reformata-4d153db4c036ce068cf5,riccioli-astronomia-reformata,47,angular_semidiameter,| 48,948,arcsecond
+"Riccioli, table of semidiameters",100,Sun's parallax,assertion-sriccioli-astronomia-reformata-6b73a3a250e90b8b719d,riccioli-astronomia-reformata,47,parallax_angle,| 31,1711/60,arcsecond
+"Riccioli, table of semidiameters",100,shadow,assertion-sriccioli-astronomia-reformata-f5002a84587bcc7a97d2,riccioli-astronomia-reformata,47,angular_semidiameter,44 | 2,2642,arcsecond
+"Riccioli, table of semidiameters",100,shadow variation,assertion-sriccioli-astronomia-reformata-318ed1de2e2099c7369b,riccioli-astronomia-reformata,47,calculation_angle,46,46,arcsecond
+"Riccioli, table of semidiameters",105,Moon,assertion-sriccioli-astronomia-reformata-0ed5b30b02a281b9c6a5,riccioli-astronomia-reformata,47,angular_semidiameter,| 33,933,arcsecond
+"Riccioli, table of semidiameters",105,Moon's parallax,assertion-sriccioli-astronomia-reformata-24f57ff2a03ebd1748db,riccioli-astronomia-reformata,47,parallax_angle,56 | 52,3412,arcsecond
+"Riccioli, table of semidiameters",105,Sun,assertion-sriccioli-astronomia-reformata-c9bc360b27843847c2cc,riccioli-astronomia-reformata,47,angular_semidiameter,| 49,949,arcsecond
+"Riccioli, table of semidiameters",105,Sun's parallax,assertion-sriccioli-astronomia-reformata-c84ad33756f5e5cb47cc,riccioli-astronomia-reformata,47,parallax_angle,| 35,343/12,arcsecond
+"Riccioli, table of semidiameters",105,shadow,assertion-sriccioli-astronomia-reformata-96b37de372b19a906ece,riccioli-astronomia-reformata,47,angular_semidiameter,44 | 28,2668,arcsecond
+"Riccioli, table of semidiameters",105,shadow variation,assertion-sriccioli-astronomia-reformata-a320ee6ece1d7723cf4b,riccioli-astronomia-reformata,47,calculation_angle,48,48,arcsecond
+"Riccioli, table of semidiameters",110,Moon,assertion-sriccioli-astronomia-reformata-7a85fb22b1f0be2f7f88,riccioli-astronomia-reformata,47,angular_semidiameter,| 36,936,arcsecond
+"Riccioli, table of semidiameters",110,Moon's parallax,assertion-sriccioli-astronomia-reformata-38d68a7268f8363e138b,riccioli-astronomia-reformata,47,parallax_angle,57 | 5,3425,arcsecond
+"Riccioli, table of semidiameters",110,Sun,assertion-sriccioli-astronomia-reformata-52f1b36b93cb2a55c8b9,riccioli-astronomia-reformata,47,angular_semidiameter,| 50,950,arcsecond
+"Riccioli, table of semidiameters",110,Sun's parallax,assertion-sriccioli-astronomia-reformata-4520349d80b3d19930b5,riccioli-astronomia-reformata,47,parallax_angle,| 39,573/20,arcsecond
+"Riccioli, table of semidiameters",110,shadow,assertion-sriccioli-astronomia-reformata-588587058eefe59d570b,riccioli-astronomia-reformata,47,angular_semidiameter,44 | 52,2692,arcsecond
+"Riccioli, table of semidiameters",110,shadow variation,assertion-sriccioli-astronomia-reformata-ea59e4728b298a9772ef,riccioli-astronomia-reformata,47,calculation_angle,51,51,arcsecond
+"Riccioli, table of semidiameters",115,Moon,assertion-sriccioli-astronomia-reformata-c7989ae3631bb9914fe0,riccioli-astronomia-reformata,47,angular_semidiameter,| 41,941,arcsecond
+"Riccioli, table of semidiameters",115,Moon's parallax,assertion-sriccioli-astronomia-reformata-500d64c650aaa72174b2,riccioli-astronomia-reformata,47,parallax_angle,57 | 17,3437,arcsecond
+"Riccioli, table of semidiameters",115,Sun,assertion-sriccioli-astronomia-reformata-d9552732cd0dc9f64fa3,riccioli-astronomia-reformata,47,angular_semidiameter,| 51,951,arcsecond
+"Riccioli, table of semidiameters",115,Sun's parallax,assertion-sriccioli-astronomia-reformata-4206c631a5d3a01bd6ca,riccioli-astronomia-reformata,47,parallax_angle,| 42,287/10,arcsecond
+"Riccioli, table of semidiameters",115,shadow,assertion-sriccioli-astronomia-reformata-8cebe77d9479219e92ba,riccioli-astronomia-reformata,47,angular_semidiameter,45 | 18,2718,arcsecond
+"Riccioli, table of semidiameters",115,shadow variation,assertion-sriccioli-astronomia-reformata-7959143f2dd7ffe91378,riccioli-astronomia-reformata,47,calculation_angle,54,54,arcsecond
+"Riccioli, table of semidiameters",120,Moon,assertion-sriccioli-astronomia-reformata-4617a19a0bf8821eaa03,riccioli-astronomia-reformata,47,angular_semidiameter,| 44,944,arcsecond
+"Riccioli, table of semidiameters",120,Moon's parallax,assertion-sriccioli-astronomia-reformata-0fd39146685f8456705b,riccioli-astronomia-reformata,47,parallax_angle,57 | 30,3450,arcsecond
+"Riccioli, table of semidiameters",120,Sun,assertion-sriccioli-astronomia-reformata-7a26e684ffe32cb498e1,riccioli-astronomia-reformata,47,angular_semidiameter,| 52,952,arcsecond
+"Riccioli, table of semidiameters",120,Sun's parallax,assertion-sriccioli-astronomia-reformata-ec5f4aa754355693f2c0,riccioli-astronomia-reformata,47,parallax_angle,| 45,115/4,arcsecond
+"Riccioli, table of semidiameters",120,shadow,assertion-sriccioli-astronomia-reformata-803934594c8b318b6356,riccioli-astronomia-reformata,47,angular_semidiameter,45 | 44,2744,arcsecond
+"Riccioli, table of semidiameters",120,shadow variation,assertion-sriccioli-astronomia-reformata-1e07459f8dedb9387756,riccioli-astronomia-reformata,47,calculation_angle,57,57,arcsecond
+"Riccioli, table of semidiameters",125,Moon,assertion-sriccioli-astronomia-reformata-20776b2e1c50133cf980,riccioli-astronomia-reformata,47,angular_semidiameter,15 | 47,947,arcsecond
+"Riccioli, table of semidiameters",125,Moon's parallax,assertion-sriccioli-astronomia-reformata-174efeb04cc50a178a13,riccioli-astronomia-reformata,47,parallax_angle,57 | 42,3462,arcsecond
+"Riccioli, table of semidiameters",125,Sun,assertion-sriccioli-astronomia-reformata-2112406c547fd3795c55,riccioli-astronomia-reformata,47,angular_semidiameter,15 | 53,953,arcsecond
+"Riccioli, table of semidiameters",125,Sun's parallax,assertion-sriccioli-astronomia-reformata-c5084181642918e1e56b,riccioli-astronomia-reformata,47,parallax_angle,28 | 48,144/5,arcsecond
+"Riccioli, table of semidiameters",125,shadow,assertion-sriccioli-astronomia-reformata-45f4eac788dc2fdbd1e4,riccioli-astronomia-reformata,47,angular_semidiameter,46 | 12,2772,arcsecond
+"Riccioli, table of semidiameters",125,shadow variation,assertion-sriccioli-astronomia-reformata-28e31ba4bf3c18d07a7f,riccioli-astronomia-reformata,47,calculation_angle,60,60,arcsecond
+"Riccioli, table of semidiameters",130,Moon,assertion-sriccioli-astronomia-reformata-b04e98aac0dd46935919,riccioli-astronomia-reformata,47,angular_semidiameter,| 50,950,arcsecond
+"Riccioli, table of semidiameters",130,Moon's parallax,assertion-sriccioli-astronomia-reformata-c6626f31a2208ca704dd,riccioli-astronomia-reformata,47,parallax_angle,57 | 54,3474,arcsecond
+"Riccioli, table of semidiameters",130,Sun,assertion-sriccioli-astronomia-reformata-6641b4cc1120524f2cc0,riccioli-astronomia-reformata,47,angular_semidiameter,| 54,954,arcsecond
+"Riccioli, table of semidiameters",130,Sun's parallax,assertion-sriccioli-astronomia-reformata-1d864761dbfd73662658,riccioli-astronomia-reformata,47,parallax_angle,| 51,577/20,arcsecond
+"Riccioli, table of semidiameters",130,shadow,assertion-sriccioli-astronomia-reformata-81575fa43cacacdbdf41,riccioli-astronomia-reformata,47,angular_semidiameter,46 | 36,2796,arcsecond
+"Riccioli, table of semidiameters",130,shadow variation,assertion-sriccioli-astronomia-reformata-7a0872fed64cecb2ce7d,riccioli-astronomia-reformata,47,calculation_angle,62,62,arcsecond
+"Riccioli, table of semidiameters",135,Moon,assertion-sriccioli-astronomia-reformata-eae28fc790b84d16c7f9,riccioli-astronomia-reformata,47,angular_semidiameter,| 53,953,arcsecond
+"Riccioli, table of semidiameters",135,Moon's parallax,assertion-sriccioli-astronomia-reformata-82b3518b0337d5c29021,riccioli-astronomia-reformata,47,parallax_angle,58 | 3,3483,arcsecond
+"Riccioli, table of semidiameters",135,Sun,assertion-sriccioli-astronomia-reformata-a96e7a4bc0455b132b7c,riccioli-astronomia-reformata,47,angular_semidiameter,15 | 55,955,arcsecond
+"Riccioli, table of semidiameters",135,Sun's parallax,assertion-sriccioli-astronomia-reformata-a1c1e17c6402fee904fd,riccioli-astronomia-reformata,47,parallax_angle,| 54,289/10,arcsecond
+"Riccioli, table of semidiameters",135,shadow,assertion-sriccioli-astronomia-reformata-f87e38dd7c39bbfd7bb6,riccioli-astronomia-reformata,47,angular_semidiameter,47 | 0,2820,arcsecond
+"Riccioli, table of semidiameters",135,shadow variation,assertion-sriccioli-astronomia-reformata-b448eafcdd7902bcb4b4,riccioli-astronomia-reformata,47,calculation_angle,65,65,arcsecond
+"Riccioli, table of semidiameters",140,Moon,assertion-sriccioli-astronomia-reformata-95b009362a588f61b3e7,riccioli-astronomia-reformata,47,angular_semidiameter,| 56,956,arcsecond
+"Riccioli, table of semidiameters",140,Moon's parallax,assertion-sriccioli-astronomia-reformata-af4fa1cb095f876da4bf,riccioli-astronomia-reformata,47,parallax_angle,58 | 15,3495,arcsecond
+"Riccioli, table of semidiameters",140,Sun,assertion-sriccioli-astronomia-reformata-c731e3e43aeeacd94acc,riccioli-astronomia-reformata,47,angular_semidiameter,| 56,956,arcsecond
+"Riccioli, table of semidiameters",140,Sun's parallax,assertion-sriccioli-astronomia-reformata-723698358fe2e3bc6510,riccioli-astronomia-reformata,47,parallax_angle,| 56,434/15,arcsecond
+"Riccioli, table of semidiameters",140,shadow,assertion-sriccioli-astronomia-reformata-ab3b74237b3502f9faec,riccioli-astronomia-reformata,47,angular_semidiameter,47 | 20,2840,arcsecond
+"Riccioli, table of semidiameters",140,shadow variation,assertion-sriccioli-astronomia-reformata-d275b196c335fe4a0a32,riccioli-astronomia-reformata,47,calculation_angle,68,68,arcsecond
+"Riccioli, table of semidiameters",145,Moon,assertion-sriccioli-astronomia-reformata-e0923f5534b7f25bd6ee,riccioli-astronomia-reformata,47,angular_semidiameter,16 | 0,960,arcsecond
+"Riccioli, table of semidiameters",145,Moon's parallax,assertion-sriccioli-astronomia-reformata-e2217df4ff6e0a792605,riccioli-astronomia-reformata,47,parallax_angle,58 | 23,3503,arcsecond
+"Riccioli, table of semidiameters",145,Sun,assertion-sriccioli-astronomia-reformata-92306fe91d6f649a4eb4,riccioli-astronomia-reformata,47,angular_semidiameter,| 57,957,arcsecond
+"Riccioli, table of semidiameters",145,Sun's parallax,assertion-sriccioli-astronomia-reformata-5852a6118421809e5e53,riccioli-astronomia-reformata,47,parallax_angle,| 58,869/30,arcsecond
+"Riccioli, table of semidiameters",145,shadow,assertion-sriccioli-astronomia-reformata-1848e668d0c971ae7b0e,riccioli-astronomia-reformata,47,angular_semidiameter,47 | 38,2858,arcsecond
+"Riccioli, table of semidiameters",145,shadow variation,assertion-sriccioli-astronomia-reformata-0efdc441c7f3e4ca4e57,riccioli-astronomia-reformata,47,calculation_angle,70,70,arcsecond
+"Riccioli, table of semidiameters",150,Moon,assertion-sriccioli-astronomia-reformata-fd413048edea98f45cbe,riccioli-astronomia-reformata,47,angular_semidiameter,| 4,964,arcsecond
+"Riccioli, table of semidiameters",150,Moon's parallax,assertion-sriccioli-astronomia-reformata-2c5eef49617ab61d9392,riccioli-astronomia-reformata,47,parallax_angle,58 | 32,3512,arcsecond
+"Riccioli, table of semidiameters",150,Sun,assertion-sriccioli-astronomia-reformata-49d5f33b2b4c9c4932f8,riccioli-astronomia-reformata,47,angular_semidiameter,| 58,958,arcsecond
+"Riccioli, table of semidiameters",150,Sun's parallax,assertion-sriccioli-astronomia-reformata-ae1e78566f3515e529cd,riccioli-astronomia-reformata,47,parallax_angle,29 | 0,29,arcsecond
+"Riccioli, table of semidiameters",150,shadow,assertion-sriccioli-astronomia-reformata-97bd0160b2419154c65e,riccioli-astronomia-reformata,47,angular_semidiameter,47 | 56,2876,arcsecond
+"Riccioli, table of semidiameters",150,shadow variation,assertion-sriccioli-astronomia-reformata-b2385820b486b40f1398,riccioli-astronomia-reformata,47,calculation_angle,72,72,arcsecond
+"Riccioli, table of semidiameters",155,Moon,assertion-sriccioli-astronomia-reformata-15233c6c20e191c5441c,riccioli-astronomia-reformata,47,angular_semidiameter,16 | 6,966,arcsecond
+"Riccioli, table of semidiameters",155,Moon's parallax,assertion-sriccioli-astronomia-reformata-1ba235011e8a185bb652,riccioli-astronomia-reformata,47,parallax_angle,58 | 39,3519,arcsecond
+"Riccioli, table of semidiameters",155,Sun,assertion-sriccioli-astronomia-reformata-eac4b7b80497d85b78ff,riccioli-astronomia-reformata,47,angular_semidiameter,15 | 58,958,arcsecond
+"Riccioli, table of semidiameters",155,Sun's parallax,assertion-sriccioli-astronomia-reformata-f395ed33a56fa1f7b4f7,riccioli-astronomia-reformata,47,parallax_angle,29 | 2,871/30,arcsecond
+"Riccioli, table of semidiameters",155,shadow,assertion-sriccioli-astronomia-reformata-6dc5b28eed28b40e283d,riccioli-astronomia-reformata,47,angular_semidiameter,48 | 13,2893,arcsecond
+"Riccioli, table of semidiameters",155,shadow variation,assertion-sriccioli-astronomia-reformata-10f1d7a1219e45422aa1,riccioli-astronomia-reformata,47,calculation_angle,73,73,arcsecond
+"Riccioli, table of semidiameters",160,Moon,assertion-sriccioli-astronomia-reformata-101686df9a9446ade5e4,riccioli-astronomia-reformata,47,angular_semidiameter,| 8,968,arcsecond
+"Riccioli, table of semidiameters",160,Moon's parallax,assertion-sriccioli-astronomia-reformata-7a71b6ddd70e1774cd53,riccioli-astronomia-reformata,47,parallax_angle,58 | 46,3526,arcsecond
+"Riccioli, table of semidiameters",160,Sun,assertion-sriccioli-astronomia-reformata-3e3c258caabbaf86e60b,riccioli-astronomia-reformata,47,angular_semidiameter,| 59,959,arcsecond
+"Riccioli, table of semidiameters",160,Sun's parallax,assertion-sriccioli-astronomia-reformata-9f39c1e8538e2928d2ec,riccioli-astronomia-reformata,47,parallax_angle,| 4,436/15,arcsecond
+"Riccioli, table of semidiameters",160,shadow,assertion-sriccioli-astronomia-reformata-ee8ba6ecc2756fad6339,riccioli-astronomia-reformata,47,angular_semidiameter,48 | 28,2908,arcsecond
+"Riccioli, table of semidiameters",160,shadow variation,assertion-sriccioli-astronomia-reformata-9ac362273f006fa9b6b5,riccioli-astronomia-reformata,47,calculation_angle,74,74,arcsecond
+"Riccioli, table of semidiameters",165,Moon,assertion-sriccioli-astronomia-reformata-82e31135b9cb1da60b1b,riccioli-astronomia-reformata,47,angular_semidiameter,| 9,969,arcsecond
+"Riccioli, table of semidiameters",165,Moon's parallax,assertion-sriccioli-astronomia-reformata-b2e4053afb0328348adf,riccioli-astronomia-reformata,47,parallax_angle,58 | 50,3530,arcsecond
+"Riccioli, table of semidiameters",165,Sun,assertion-sriccioli-astronomia-reformata-bcd73d28efc1f92b9eef,riccioli-astronomia-reformata,47,angular_semidiameter,16 | 0,960,arcsecond
+"Riccioli, table of semidiameters",165,Sun's parallax,assertion-sriccioli-astronomia-reformata-762f0ded3ce192808f95,riccioli-astronomia-reformata,47,parallax_angle,| 5,349/12,arcsecond
+"Riccioli, table of semidiameters",165,shadow,assertion-sriccioli-astronomia-reformata-2b6e4f4d20d1e0c928da,riccioli-astronomia-reformata,47,angular_semidiameter,48 | 38,2918,arcsecond
+"Riccioli, table of semidiameters",165,shadow variation,assertion-sriccioli-astronomia-reformata-99af2e2a85d3a63988c9,riccioli-astronomia-reformata,47,calculation_angle,75,75,arcsecond
+"Riccioli, table of semidiameters",170,Moon,assertion-sriccioli-astronomia-reformata-4b7ad6c3f75376af9c06,riccioli-astronomia-reformata,47,angular_semidiameter,| 10,970,arcsecond
+"Riccioli, table of semidiameters",170,Moon's parallax,assertion-sriccioli-astronomia-reformata-5a5b500633ae120ec610,riccioli-astronomia-reformata,47,parallax_angle,58 | 54,3534,arcsecond
+"Riccioli, table of semidiameters",170,Sun,assertion-sriccioli-astronomia-reformata-4c5d7bf9be9f779ecfbb,riccioli-astronomia-reformata,47,angular_semidiameter,| 1,961,arcsecond
+"Riccioli, table of semidiameters",170,Sun's parallax,assertion-sriccioli-astronomia-reformata-6d433d6bfa5f348006bc,riccioli-astronomia-reformata,47,parallax_angle,| 6,291/10,arcsecond
+"Riccioli, table of semidiameters",170,shadow,assertion-sriccioli-astronomia-reformata-8b21409ec66888ae213b,riccioli-astronomia-reformata,47,angular_semidiameter,48 | 46,2926,arcsecond
+"Riccioli, table of semidiameters",170,shadow variation,assertion-sriccioli-astronomia-reformata-87b1443a777b5a2bb241,riccioli-astronomia-reformata,47,calculation_angle,76,76,arcsecond
+"Riccioli, table of semidiameters",175,Moon,assertion-sriccioli-astronomia-reformata-3868f25848684b79e669,riccioli-astronomia-reformata,47,angular_semidiameter,| 11,971,arcsecond
+"Riccioli, table of semidiameters",175,Moon's parallax,assertion-sriccioli-astronomia-reformata-21d217daa30c4fb586f9,riccioli-astronomia-reformata,47,parallax_angle,58 | 56,3536,arcsecond
+"Riccioli, table of semidiameters",175,Sun,assertion-sriccioli-astronomia-reformata-d1d6ea83bb1355631a35,riccioli-astronomia-reformata,47,angular_semidiameter,| 2,962,arcsecond
+"Riccioli, table of semidiameters",175,Sun's parallax,assertion-sriccioli-astronomia-reformata-647d019b5d93fa100176,riccioli-astronomia-reformata,47,parallax_angle,| 7,1747/60,arcsecond
+"Riccioli, table of semidiameters",175,shadow,assertion-sriccioli-astronomia-reformata-10294265a0641804d5c4,riccioli-astronomia-reformata,47,angular_semidiameter,48 | 52,2932,arcsecond
+"Riccioli, table of semidiameters",175,shadow variation,assertion-sriccioli-astronomia-reformata-bcfa9c47c20364b3a7d8,riccioli-astronomia-reformata,47,calculation_angle,77,77,arcsecond
+"Riccioli, table of semidiameters",180,Moon,assertion-sriccioli-astronomia-reformata-900582384ad53b2486bf,riccioli-astronomia-reformata,47,angular_semidiameter,16 | 12,972,arcsecond
+"Riccioli, table of semidiameters",180,Moon's parallax,assertion-sriccioli-astronomia-reformata-232fc5d511ab9c039bbc,riccioli-astronomia-reformata,47,parallax_angle,58 | 58,3538,arcsecond
+"Riccioli, table of semidiameters",180,Sun,assertion-sriccioli-astronomia-reformata-ce9a3c68879d274b3baa,riccioli-astronomia-reformata,47,angular_semidiameter,| 2,962,arcsecond
+"Riccioli, table of semidiameters",180,Sun's parallax,assertion-sriccioli-astronomia-reformata-8f54b4d5cb21bcf3d06a,riccioli-astronomia-reformata,47,parallax_angle,29 | 8,437/15,arcsecond
+"Riccioli, table of semidiameters",180,shadow,assertion-sriccioli-astronomia-reformata-f306f990f6e755b27f41,riccioli-astronomia-reformata,47,angular_semidiameter,48 | 55,2935,arcsecond
+"Riccioli, table of semidiameters",180,shadow variation,assertion-sriccioli-astronomia-reformata-eaba4fe1030eff2e8858,riccioli-astronomia-reformata,47,calculation_angle,77,77,arcsecond
 appendix,diameter of the Sun at perigee,Sun,assertion-sbrahe-progymnasmata-erara-1700747d1ab847dfc6e1,brahe-progymnasmata-erara,822,angular_diameter,31 minutes,1860,arcsecond
 appendix,variation of the diameter of the Sun,Sun,assertion-sbrahe-progymnasmata-erara-4840bc7ff4d76d899ef3,brahe-progymnasmata-erara,822,angular_diameter_variation,one minute,60,arcsecond
 distance of the Moon,mean,Copernicus,assertion-sbrahe-progymnasmata-erara-7bb1c6dd13b4b76e8c0a,brahe-progymnasmata-erara,119,distance_in_semidiameters,60 29,3629/60,source_semidiameter
@@ -131,3 +450,8 @@ distance of the Moon,most remote,Copernicus,assertion-sbrahe-progymnasmata-erara
 distance of the Moon,most remote,Tycho,assertion-sbrahe-progymnasmata-erara-9087009280d93bdb216e,brahe-progymnasmata-erara,119,distance_in_semidiameters,58 8,872/15,source_semidiameter
 distance of the Moon,nearest,Copernicus,assertion-sbrahe-progymnasmata-erara-fcc26247aca89698a668,brahe-progymnasmata-erara,119,distance_in_semidiameters,55 8,827/15,source_semidiameter
 distance of the Moon,nearest,Tycho,assertion-sbrahe-progymnasmata-erara-0fe03afe429ae5500e3d,brahe-progymnasmata-erara,119,distance_in_semidiameters,54 52,823/15,source_semidiameter
+shadow at the mean distances,Copernicus,shadow,assertion-slongomontanus-astronomia-danica-3cdd1f9b4153d62b9fbb,longomontanus-astronomia-danica,297,calculation_angle,43 1/2,2610,arcsecond
+shadow at the mean distances,Ptolemy,shadow,assertion-slongomontanus-astronomia-danica-72c4b0d661242750e5f6,longomontanus-astronomia-danica,297,calculation_angle,44 5/6,2690,arcsecond
+shadow at the mean distances,Reinhold,shadow,assertion-slongomontanus-astronomia-danica-3cf79f20c598d5b8ff52,longomontanus-astronomia-danica,297,calculation_angle,43 3/4,2625,arcsecond
+shadow at the mean distances,Tycho,shadow,assertion-slongomontanus-astronomia-danica-070d4b7cb717020ab067,longomontanus-astronomia-danica,297,calculation_angle,44 1/6,2650,arcsecond
+shadow at the mean distances,the Alphonsines,shadow,assertion-slongomontanus-astronomia-danica-1ea390673147a3ab3934,longomontanus-astronomia-danica,297,calculation_angle,41,2460,arcsecond

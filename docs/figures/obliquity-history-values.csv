@@ -1,0 +1,42 @@
+order,author,label,series,year,year_basis,printed,printed_arcsec,modern_arcsec,printed_minus_modern_arcsec
+1,Pytheas,Pytheas Massiliensis,author,324 BC,printed,23° 52′ 41″,85961,85443.7,517.3
+2,Hipparchus,Hipparchus ex Strabonis,author,140 BC,printed,23° 33′ 57″,84837,85363.1,-526.1
+3,Hipparchus,Sed ex Ptolemæo,second,140 BC,row above,23° 51′ 20″,85880,85363.1,516.9
+4,"Geminus, Proclus, and Achilles Tatius",Tatius rotundo numero,author,,none,24° 0′ 00″,86400,,
+5,Ptolemy,Ptolemæus,author,140,printed,23° 51′ 20″,85880,85239.2,640.8
+6,Ptolemy,Ptolemæus aliunde,second,140,printed,23° 30′ 00″,84600,85239.2,-639.2
+7,Pappus,Pappus Alexandrinus,author,390,printed,23° 30′ 00″,84600,85126.7,-526.7
+8,Eratosthenes,Eratosthenes fallaciter,author,230 BC,row below,23° 46′ 00″,85560,85402.6,157.4
+9,Eratosthenes,vel,second,230 BC,printed,23° 51′ 20″,85880,85402.6,477.4
+10,Eratosthenes,Sed necessariò correctus,corrected,230 BC,row above,23° 31′ 05″,84665,85402.6,-737.6
+11,al-Battānī,Albatenius,author,880,printed,23° 35′ 00″,84900,84902.9,-2.9
+12,Arzachel,Arzachel Hispanus,author,1070,printed,23° 34′ 00″,84840,84815.2,24.8
+13,Almæon,Almæon Almansoris,author,1140,printed,23° 33′ 30″,84810,84782.7,27.3
+14,Thebit,Thebit Coræ filius,author,1210,printed,23° 33′ 30″,84810,84750.2,59.8
+15,Prophatius,Prophatius Iudæus,author,1300,printed,23° 32′ 00″,84720,84708.4,11.6
+16,Peurbach and Regiomontanus,"Purbachius, & Regiomontanus, sed elegit hic po-",author,1460,printed,23° 28′ 00″,84480,84633.9,-153.9
+17,Peurbach and Regiomontanus,stea,second,1460,row above,23° 30′ 00″,84600,84633.9,-33.9
+18,Walther,"Bernardus Vualtherus / non maiorem, nec",author,1476,printed,23° 30′ 00″,84600,84626.4,-26.4
+19,Walther,minorem,second,1498,printed,23° 29′ 31″,84571,84616.2,-45.2
+20,Domenico Maria,Dominicus Maria Ferrar.,author,1500,printed,23° 29′ 00″,84540,84615.2,-75.2
+21,Werner,Ioannes Vernerius,author,1500,printed,23° 28′ 30″,84510,84615.2,-105.2
+22,Copernicus,"Copernicus fallaciter,",author,1525,printed,23° 28′ 30″,84510,84603.6,-93.6
+23,Copernicus,sed correctus,corrected,1525,row above,23° 30′ 05″,84605,84603.6,1.4
+24,Apian and Fine,"Petrus Apianus, & Orōtius",author,1530,printed,23° 30′ 00″,84600,84601.2,-1.2
+25,Nunes,Petrus Nonius,author,1555,printed,23° 30′ 00″,84600,84589.6,10.4
+26,Danti,"Egnatius Dantes fallaciter,",author,1570,printed,23° 29′ 00″,84540,84582.6,-42.6
+27,Danti,sed correctus,corrected,1570,row above,23° 30′ 35″,84635,84582.6,52.4
+28,Rothmann and Bürgi,"Christophorus Rothmannus, / & Byrgius",author,1570,printed,23° 30′ 20″,84620,84582.6,37.4
+29,Homelius,Ioannes Homelius correct.,author,1570,printed,23° 30′ 00″,84600,84582.6,17.4
+30,Tycho,"Tycho, sed fallaciter",author,1587,printed,23° 31′ 30″,84690,84574.6,115.4
+31,Tycho,"sed correctus, vt summū",corrected,1587,row above,23° 30′ 27″,84627,84574.6,52.4
+32,Tycho,& bis,corrected,1587,row above,23° 30′ 22″,84622,84574.6,47.4
+33,Kepler,Keplerus,author,1627,printed,23° 30′ 30″,84630,84555.9,74.1
+34,Lansbergen,Lansbergius fallaciter,author,1589,printed,23° 30′ 10″,84610,84573.7,36.3
+35,Lansbergen,sed correctus,corrected,1589,row above,23° 30′ 40″,84640,84573.7,66.3
+36,"Clavius, Galileo, and Scheiner","Clauius, Galilæus, Scheiner.",author,1612,printed,23° 30′ 00″,84600,84562.9,37.1
+37,Gassendi,Petrus Gassendus nō maior,author,1636,printed,23° 31′ 00″,84660,84551.7,108.3
+38,Wendelin,Nos ex Vendelino,corrected,1650,row below,23° 30′ 06″,84606,84545.2,60.8
+39,Wendelin,Gottefridus Vuendelinus,author,1650,printed,23° 30′ 24″,84624,84545.2,78.8
+40,Riccioli and Grimaldi,Nos cum Patre Grimaldo,author,1646,printed,23° 30′ 20″,84620,84547.1,72.9
+41,Venceslaus,Vinceslaus de Noua Pilzna,author,1416,printed,23° 30′ 30″,84630,84654.4,-24.4

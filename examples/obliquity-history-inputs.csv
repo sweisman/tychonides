@@ -1,0 +1,42 @@
+order,marginal_number,label,printed_year,author,series,year,year_basis,id,source_id,printed_page,expression,value_exact,unit
+1,1,Pytheas Massiliensis,324,Pytheas,author,324 BC,printed,assertion-sriccioli-astronomia-reformata-42ab3804315b8ec71bb7,riccioli-astronomia-reformata,21,23 | 52 | 41,85961,arcsecond
+2,2,Hipparchus ex Strabonis,140,Hipparchus,author,140 BC,printed,assertion-sriccioli-astronomia-reformata-a4cd99b309ff0f72c152,riccioli-astronomia-reformata,21,23 | 33 | 57,84837,arcsecond
+3,3,Sed ex Ptolemæo,,Hipparchus,second,140 BC,row above,assertion-sriccioli-astronomia-reformata-ed5240d37b17b95712bf,riccioli-astronomia-reformata,21,23 | 51 | 20,85880,arcsecond
+4,,Tatius rotundo numero,*Christum*,"Geminus, Proclus, and Achilles Tatius",author,,none,assertion-sriccioli-astronomia-reformata-e50b32c7ad9db56ed6ac,riccioli-astronomia-reformata,21,24 | 0 | 0,86400,arcsecond
+5,3,Ptolemæus,140,Ptolemy,author,140,printed,assertion-sriccioli-astronomia-reformata-416feb28f750813a2b52,riccioli-astronomia-reformata,21,23 | 51 | 20,85880,arcsecond
+6,5,Ptolemæus aliunde,140,Ptolemy,second,140,printed,assertion-sriccioli-astronomia-reformata-59af2a71611e25272dd5,riccioli-astronomia-reformata,21,23 | 30 | 0,84600,arcsecond
+7,6,Pappus Alexandrinus,390,Pappus,author,390,printed,assertion-sriccioli-astronomia-reformata-662b847164f83aefc445,riccioli-astronomia-reformata,21,23 | 30 | 0,84600,arcsecond
+8,4,Eratosthenes fallaciter,*Ante Chr.*,Eratosthenes,author,230 BC,row below,assertion-sriccioli-astronomia-reformata-71ac1729c4e1f6cbde03,riccioli-astronomia-reformata,21,23 | 46 | 0,85560,arcsecond
+9,,vel,230,Eratosthenes,second,230 BC,printed,assertion-sriccioli-astronomia-reformata-d905a806149ce5159581,riccioli-astronomia-reformata,21,23 | 51 | 20,85880,arcsecond
+10,7,Sed necessariò correctus,*Anni Chr.*,Eratosthenes,corrected,230 BC,row above,assertion-sriccioli-astronomia-reformata-17e2fcf203d7a03d7214,riccioli-astronomia-reformata,21,23 | 31 | 5,84665,arcsecond
+11,7,Albatenius,880,al-Battānī,author,880,printed,assertion-sriccioli-astronomia-reformata-0b47795b6f46b148603c,riccioli-astronomia-reformata,21,23 | 35 | 0,84900,arcsecond
+12,8,Arzachel Hispanus,1070,Arzachel,author,1070,printed,assertion-sriccioli-astronomia-reformata-e0a5659d0368d1b41cc1,riccioli-astronomia-reformata,21,23 | 34 | 0,84840,arcsecond
+13,8,Almæon Almansoris,1140,Almæon,author,1140,printed,assertion-sriccioli-astronomia-reformata-45acc1ca2e1287b9a419,riccioli-astronomia-reformata,21,23 | 33 | 30,84810,arcsecond
+14,8,Thebit Coræ filius,1210,Thebit,author,1210,printed,assertion-sriccioli-astronomia-reformata-be13f842944e368d389a,riccioli-astronomia-reformata,21,23 | 33 | 30,84810,arcsecond
+15,8,Prophatius Iudæus,1300,Prophatius,author,1300,printed,assertion-sriccioli-astronomia-reformata-aa502f497a6413dd7015,riccioli-astronomia-reformata,21,23 | 32 | 0,84720,arcsecond
+16,9,"Purbachius, & Regiomontanus, sed elegit hic po-",1460,Peurbach and Regiomontanus,author,1460,printed,assertion-sriccioli-astronomia-reformata-00e6a8073f86a11fa4e1,riccioli-astronomia-reformata,21,23 | 28 | 0,84480,arcsecond
+17,,stea,,Peurbach and Regiomontanus,second,1460,row above,assertion-sriccioli-astronomia-reformata-6f2dd50ffde86ca1558c,riccioli-astronomia-reformata,21,23 | 30 | 0,84600,arcsecond
+18,10,"Bernardus Vualtherus / non maiorem, nec",1476,Walther,author,1476,printed,assertion-sriccioli-astronomia-reformata-ec8a4db26a2675184ab3,riccioli-astronomia-reformata,21,23 | 30 | 0,84600,arcsecond
+19,,minorem,1498,Walther,second,1498,printed,assertion-sriccioli-astronomia-reformata-86315bf6f64c604a309d,riccioli-astronomia-reformata,21,23 | 29 | 31,84571,arcsecond
+20,10,Dominicus Maria Ferrar.,1500,Domenico Maria,author,1500,printed,assertion-sriccioli-astronomia-reformata-e8fb8c482f3baf946661,riccioli-astronomia-reformata,21,23 | 29 | 0,84540,arcsecond
+21,10,Ioannes Vernerius,1500,Werner,author,1500,printed,assertion-sriccioli-astronomia-reformata-e36c0828ad98c48f0c45,riccioli-astronomia-reformata,21,23 | 28 | 30,84510,arcsecond
+22,10,"Copernicus fallaciter,",1525,Copernicus,author,1525,printed,assertion-sriccioli-astronomia-reformata-d0228434cc1b34d1460c,riccioli-astronomia-reformata,21,23 | 28 | 30,84510,arcsecond
+23,,sed correctus,,Copernicus,corrected,1525,row above,assertion-sriccioli-astronomia-reformata-0f0a1d50d2d7bda80e68,riccioli-astronomia-reformata,21,23 | 30 | 5,84605,arcsecond
+24,11,"Petrus Apianus, & Orōtius",1530,Apian and Fine,author,1530,printed,assertion-sriccioli-astronomia-reformata-61b9064e3748ccde93fe,riccioli-astronomia-reformata,21,23 | 30 | 0,84600,arcsecond
+25,11,Petrus Nonius,1555,Nunes,author,1555,printed,assertion-sriccioli-astronomia-reformata-801b05d348ccf3346ae8,riccioli-astronomia-reformata,21,23 | 30 | 0,84600,arcsecond
+26,11,"Egnatius Dantes fallaciter,",1570,Danti,author,1570,printed,assertion-sriccioli-astronomia-reformata-5ea6cb31f6d191791602,riccioli-astronomia-reformata,21,23 | 29 | 0,84540,arcsecond
+27,,sed correctus,,Danti,corrected,1570,row above,assertion-sriccioli-astronomia-reformata-cca2e8f7561b022abe0f,riccioli-astronomia-reformata,21,23 | 30 | 35,84635,arcsecond
+28,12,"Christophorus Rothmannus, / & Byrgius",1570,Rothmann and Bürgi,author,1570,printed,assertion-sriccioli-astronomia-reformata-31ce3243ba0c45afde3d,riccioli-astronomia-reformata,21,23 | 30 | 20,84620,arcsecond
+29,12,Ioannes Homelius correct.,1570,Homelius,author,1570,printed,assertion-sriccioli-astronomia-reformata-b372de7e1e7448f1dc6c,riccioli-astronomia-reformata,21,23 | 30 | 0,84600,arcsecond
+30,13,"Tycho, sed fallaciter",1587,Tycho,author,1587,printed,assertion-sriccioli-astronomia-reformata-90d680540362d03e0cef,riccioli-astronomia-reformata,21,23 | 31 | 30,84690,arcsecond
+31,,"sed correctus, vt summū",,Tycho,corrected,1587,row above,assertion-sriccioli-astronomia-reformata-a9e23136ce38194c33db,riccioli-astronomia-reformata,21,23 | 30 | 27,84627,arcsecond
+32,,& bis,,Tycho,corrected,1587,row above,assertion-sriccioli-astronomia-reformata-a9032f0bd715cb938037,riccioli-astronomia-reformata,21,23 | 30 | 22,84622,arcsecond
+33,13,Keplerus,1627,Kepler,author,1627,printed,assertion-sriccioli-astronomia-reformata-df12a51504bffec673c7,riccioli-astronomia-reformata,21,23 | 30 | 30,84630,arcsecond
+34,14,Lansbergius fallaciter,1589,Lansbergen,author,1589,printed,assertion-sriccioli-astronomia-reformata-e85c4b1ed45640e32589,riccioli-astronomia-reformata,21,23 | 30 | 10,84610,arcsecond
+35,,sed correctus,,Lansbergen,corrected,1589,row above,assertion-sriccioli-astronomia-reformata-a14ff2afebc9f5bf9298,riccioli-astronomia-reformata,21,23 | 30 | 40,84640,arcsecond
+36,11,"Clauius, Galilæus, Scheiner.",1612,"Clavius, Galileo, and Scheiner",author,1612,printed,assertion-sriccioli-astronomia-reformata-f72890f48e51551f0266,riccioli-astronomia-reformata,21,23 | 30 | 0,84600,arcsecond
+37,15,Petrus Gassendus nō maior,1636,Gassendi,author,1636,printed,assertion-sriccioli-astronomia-reformata-5e184376717146263502,riccioli-astronomia-reformata,21,23 | 31 | 0,84660,arcsecond
+38,,Nos ex Vendelino,,Wendelin,corrected,1650,row below,assertion-sriccioli-astronomia-reformata-ed01d18b9317830c5c6b,riccioli-astronomia-reformata,21,23 | 30 | 6,84606,arcsecond
+39,15,Gottefridus Vuendelinus,1650,Wendelin,author,1650,printed,assertion-sriccioli-astronomia-reformata-375ad26f54f2df8004c0,riccioli-astronomia-reformata,21,23 | 30 | 24,84624,arcsecond
+40,16,Nos cum Patre Grimaldo,1646,Riccioli and Grimaldi,author,1646,printed,assertion-sriccioli-astronomia-reformata-25ec4b7f18aef9c37f69,riccioli-astronomia-reformata,21,23 | 30 | 20,84620,arcsecond
+41,17,Vinceslaus de Noua Pilzna,1416,Venceslaus,author,1416,printed,assertion-sriccioli-astronomia-reformata-ca605d22e9db99302162,riccioli-astronomia-reformata,21,23 | 30 | 30,84630,arcsecond

@@ -1,8 +1,9 @@
 # Studies
 
 Finished analyses built on the [Tychonides catalog](../resources/catalog/README.md).
-Each entry gives the question, the result, the inputs, and how to rerun it. The
-[status page](status.md) shows how these fit the wider objectives.
+Each entry gives the question, the result, what the result means for Tycho’s
+observations and for the models of his day, the inputs, and how to rerun it.
+The [status page](status.md) shows how these fit the wider objectives.
 
 What Tycho recorded is the reference in these studies. Each account of a
 planet’s motion, whether a sixteenth-century table or the modern JPL DE441
@@ -18,7 +19,8 @@ observation to measure from, its entry says so. The
 | [Printed predictions for the Moon and planets](#printed-predictions-for-the-moon-and-planets) | Table and ephemeris positions printed in the logs against Tycho’s own values, with a modern ephemeris held to the same test | 1563 to 1601 |
 | [Tycho’s solar theory](#tychos-solar-theory) | His equinoxes, apogee, and eccentricity against a modern ephemeris and his own altitude corrections | 1584 to 1588 |
 | [The Sun at noon on the solstices](#the-sun-at-noon-on-the-solstices) | The obliquity and the Sun’s parallax from Tycho’s meridian altitudes | 1586 to 1595 |
-| [The Sun’s size and the Earth’s shadow in Tycho’s tables](#the-suns-size-and-the-earths-shadow-in-tychos-tables) | His printed semidiameters against the Sun’s distance and the cone of the shadow | 1602 |
+| [The Sun’s size and the Earth’s shadow in Tycho’s tables](#the-suns-size-and-the-earths-shadow-in-tychos-tables) | His printed semidiameters, and those of Longomontanus and Riccioli, against the Sun’s distance and the cone of the shadow | 1602 to 1665 |
+| [The obliquity of the ecliptic from Pytheas to Riccioli](#the-obliquity-of-the-ecliptic-from-pytheas-to-riccioli) | The values in Riccioli’s table against the modern obliquity | 324 BC to 1650 |
 | [Historical refraction tables](#historical-refraction-tables) | The printed tables of Tycho and Riccioli against a modern formula | 1602 and 1665 |
 | [Mars, Jupiter, and Saturn corrections](#mars-jupiter-and-saturn-corrections) | Recorded parallax and refraction against modern values | 1582 to 1599 |
 | [Mercury and Venus parallax](#mercury-and-venus-parallax) | Historical reductions and the 1590 Venus test | 1582 to 1610 |
@@ -42,6 +44,12 @@ Every study is computed from the current catalog,
   order changes with the assumed apsidal direction, so it does not rank the
   systems. From September 30 the printed Alphonsine predictions stay within 10′
   of the log, and the printed Copernican ones run 106′ to 119′ behind.
+- **What it means.** Where the hour is known, Tycho’s longitudes of Mars are
+  good to about an arcminute. A retrograde loop does not decide between a
+  moving Earth and a resting one, because every arrangement produces it. The
+  constructions differ through their constants and not through their
+  arrangement. The Copernican tables of his day ran nearly 2° behind the
+  planet, an error far larger than his observations could miss.
 - **Inputs.** Twenty-one longitude reductions on 16 dates from *Opera Omnia*
   XII, pp. 443–460, [selected from the catalog](../examples/mars-observations.csv)
   by a written rule. The opposition anchor and Tychonic parameters come from
@@ -73,6 +81,13 @@ Every study is computed from the current catalog,
   fourteen tabulated oppositions reproduce from DE441 within 4′ in longitude
   and three hours in time, and the timing differences follow the 7′ excess of
   his solar equation.
+- **What it means.** Over twenty years Tycho’s longitudes of Mars stay within
+  a few arcminutes of an ephemeris that owes nothing to them. The Alphonsine
+  and the Copernican tables both miss by degrees, with neither reliably
+  closer, so Mars could not settle the choice between them. The observations
+  were far better than any theory then available to explain them.
+  Longomontanus’s table of oppositions is sound to 4′, and its differences in
+  time trace to the solar theory and not to the observations of Mars.
 - **Inputs.** 149 longitude reductions and 125 printed predictions from
   *Opera Omnia* X–XIII, selected from the catalog by the rule written for 1595,
   with Longomontanus’s opposition table and cached JPL Horizons positions.
@@ -103,6 +118,12 @@ Every study is computed from the current catalog,
   1585 to 1594 stay within 12′ of it. The study has no log latitude for
   Saturn. Measured from DE441, the Copernican latitudes of 1591 lie about 1°
   south.
+- **What it means.** Tycho printed the tables’ predictions beside his own
+  places, and the comparison shows the tables failing by a quarter of a degree
+  to several degrees. Neither set is better for every planet. The Copernican
+  tables follow Saturn well where the Alphonsine do not, and near the
+  oppositions of Mars both fail. His observations were accurate enough to show
+  each failure plainly.
 - **Inputs.** 612 printed predictions from 1563 to 1601 and 458 values of the
   log on the same dates, [selected from the catalog](../examples/printed-predictions.csv),
   with cached JPL Horizons positions.
@@ -136,6 +157,13 @@ Every study is computed from the current catalog,
   large. His own corrections to a solar altitude, a 3′ parallax and a
   refraction of 44″ at the equinox altitude, displace the equinoxes by 3.4
   hours and give an eccentricity of 0.0362 from the DE441 Sun.
+- **What it means.** Tycho’s solar theory is sound as a construction: his
+  apogee and eccentricity follow from his equinoxes. Its error is in the
+  equinoxes, and the two corrections he applied to the Sun’s altitude account
+  for it. The study therefore points to his assumed solar parallax and
+  refraction, and not to his instruments, though no instrument reading enters
+  it. The excess reaches 7′ in his solar equation, and it shows again in the
+  times of the Mars oppositions that Longomontanus tabulated.
 - **Inputs.** Ten printed equinoxes and thirteen printed elements and
   constants from the *Progymnasmata*,
   [selected from the catalog](../examples/solar-theory-inputs.csv), Tycho’s
@@ -167,6 +195,13 @@ Every study is computed from the current catalog,
   23° 29′ 27″, beside DE441’s 23° 29′ 29″. With a refraction and a pole
   altitude taken from the stars, the two solstices agree when the Sun’s
   parallax is between −32″ and +31″.
+- **What it means.** Tycho’s readings of the Sun’s noon altitude are accurate
+  to a fraction of an arcminute. His obliquity is 2′ too large because of the
+  corrections he applied to them, the same parallax and refraction that
+  distort his solar theory, and not because of the readings. Reduced with
+  corrections that owe nothing to the Sun, his own altitudes rule out a solar
+  parallax of 3′. They do not confirm the modern 8.8″, which lies below what
+  the method can show.
 - **Inputs.** 212 meridian altitudes of the Sun from *Opera Omnia* XI and XII,
   [selected from the catalog](../examples/solstice-altitudes.csv) by their
   labels and dates, Tycho’s printed constants and refraction tables, and
@@ -194,20 +229,73 @@ Every study is computed from the current catalog,
   gives 3.3%. His printed shadow is about 4′ narrower than the cone from his
   own lunar parallax and 3′ solar parallax, and read backward his numbers
   imply a solar parallax near −1′. The modern Moon and the real shadow, which
-  the atmosphere widens, imply 58″ by the same relation.
-- **Inputs.** 132 printed values from the *Progymnasmata*,
-  [selected from the catalog](../examples/semidiameters-inputs.csv): the table
-  of semidiameters, six distances of the Moon, and two statements of the
-  appendix.
-- **Limits.** No observation enters the study. It covers printed values of one
-  author. The Moon’s parallaxes are computed from the printed distances. The
-  modern row is a mean with a fixed allowance for the atmosphere.
+  the atmosphere widens, imply 58″ by the same relation. Longomontanus
+  reprints Tycho’s Sun and shadow in 1622, computes the cone himself, and
+  finds his table 3½′ to 4′ narrower. Riccioli’s Sun of 1665 swings 3.4%, and
+  his shadow runs from 17″ under the cone of his own table to 5′ over it.
+- **What it means.** Tycho’s printed sizes do not all agree with his own
+  distances. His Sun changes size with the eccentricity of its motion, which
+  is twice the eccentricity of its distance. The appendix of his book corrects
+  this, Longomontanus does not, and Riccioli does. Tycho’s shadow comes from
+  eclipses and not from his distances. Longomontanus knew that it was 4′
+  narrower than the cone and blamed the air, where the cause is the parallaxes
+  of the Moon and the Sun, both too large. He concluded that eclipses cannot
+  give the distances of the Sun and the Moon. None of these tables can test a
+  solar parallax through a lunar eclipse. A real test needs the shadow, the
+  Moon’s parallax, and the Sun’s size measured together, with an allowance
+  for the Earth’s atmosphere.
+- **Inputs.** 456 printed values,
+  [selected from the catalog](../examples/semidiameters-inputs.csv): Tycho’s
+  table of semidiameters, six distances of the Moon, and two statements of
+  the appendix from the *Progymnasmata*, Longomontanus’s table, computed
+  shadows, and list of authorities from the *Astronomia Danica*, and six
+  columns of Riccioli’s table from the *Astronomia Reformata*.
+- **Limits.** No observation enters the study. It covers the printed values
+  of three authors. Tycho’s lunar parallaxes are computed from his printed
+  distances. Longomontanus’s cells take their rows from their order.
+  Riccioli’s shadow column is compared and not explained. The modern row is a
+  mean with a fixed allowance for the atmosphere.
 - **Rerun.** `python examples/semidiameters.py --output docs/figures`
   regenerates the [table](figures/semidiameters-table.csv), the
   [Sun’s sizes](figures/semidiameters-sun.csv), the
-  [Moon table](figures/semidiameters-moon.csv), and the
-  [shadow table](figures/semidiameters-shadow.csv). A test regenerates the
-  tables.
+  [Moon table](figures/semidiameters-moon.csv), the
+  [shadow table](figures/semidiameters-shadow.csv), and the tables for
+  Longomontanus. A test regenerates the tables.
+
+## The obliquity of the ecliptic from Pytheas to Riccioli
+
+[Read the study](obliquity-history.md)
+
+- **Question.** Do the obliquities that astronomers reported from antiquity to
+  1650, as Riccioli tabulates them, show the decline that modern theory gives,
+  and what do Riccioli’s corrections do to them?
+- **Result.** From 880 to 1650 the 23 values under an author’s name fall by
+  42″ ± 7″ a century, where the modern obliquity fell by 46.5″. The five
+  medieval values lie within 1′ of it. The ancient ones scatter by 8′. From
+  1416 to 1650 the values show no fall: the early ones lie up to 2½′ low and
+  the later ones up to 2′ high. Riccioli’s seven corrected values stay within
+  1′ of one another over nineteen centuries. Tycho’s 23° 31′ 30″ stands 115″
+  above the obliquity of 1587.
+- **What it means.** Riccioli assembled this record to show a fixed obliquity.
+  Taken as printed, it shows a changing one, at the modern rate, and his
+  corrections are what make it flat. By his account Tycho held that the
+  obliquity changes, and on that question the table sides with Tycho. Tycho’s
+  own value is the highest of its century in the table. The solstice study
+  shows that his altitudes give the modern value once his corrections are
+  replaced.
+- **Inputs.** 41 values of one table in the *Astronomia Reformata*,
+  [selected from the catalog](../examples/obliquity-history-inputs.csv) with
+  the author and year of each row, and the modern mean obliquity from a
+  published series.
+- **Limits.** No observation enters the study. The table is a compilation at
+  second hand, and several rows are adopted values. The years are Riccioli’s.
+  The fits are unweighted. About 330 other printed obliquities in the catalog
+  are not used.
+- **Rerun.** `python examples/obliquity_history.py --output docs/figures`
+  regenerates the [values](figures/obliquity-history-values.csv), the
+  [fits](figures/obliquity-history-fits.csv), the
+  [corrections](figures/obliquity-history-corrections.csv), and the figure. A
+  test regenerates the tables.
 
 ## Historical refraction tables
 
@@ -220,6 +308,11 @@ Every study is computed from the current catalog,
   His solar table runs 4½′ higher, which does not cancel his 3′ solar parallax.
   Riccioli’s equinoctial solar table equals Tycho’s solar table less that
   parallax, within about an arcsecond from 0° to 24°.
+- **What it means.** Tycho measured refraction near the horizon well. He ended
+  his star table at 20°, so altitudes of stars above that went uncorrected by
+  up to 2′ 42″. His larger table for the Sun goes with his 3′ solar parallax
+  and does not cancel it, so his solar altitudes carry a net error. Riccioli
+  took the solar table over and removed that parallax from it.
 - **Inputs.** 310 table entries from the *Progymnasmata* and the *Astronomia
   Reformata*, [selected from the catalog](../examples/refraction-tables.csv)
   with their altitude arguments.
@@ -243,6 +336,12 @@ Every study is computed from the current catalog,
   at 40° altitude. Those distances come from the planetary models. Modern
   distances make the same corrections roughly twenty times smaller. None of
   the cited records is a parallax measured across a terrestrial baseline.
+- **What it means.** The parallaxes in Tycho’s reductions of Mars, Jupiter,
+  and Saturn are computed and not observed. They come from distances that his
+  planetary models supplied, about twenty times too small. Where such a
+  correction is applied it moves a place by arcminutes, and the true parallax
+  is a matter of arcseconds. The corrections are no evidence for the scale of
+  his system.
 - **Inputs.** Reductions in *Opera Omnia* X–XIII and the *Progymnasmata*,
   Riccioli’s table of model parallaxes, and JPL Horizons distances for the
   recorded dates.
@@ -265,6 +364,11 @@ Every study is computed from the current catalog,
   open. Tycho judged Venus’s parallax imperceptible where the Ptolemaic
   hypothesis led him to expect about 4′. His solar distance of 1,146 Earth
   radii makes horizontal parallaxes about 20.5 times the modern values.
+- **What it means.** Tycho looked for the parallax of Venus and judged that he
+  saw none, where the Ptolemaic hypothesis led him to expect about 4′. His solar
+  distance was about twenty times too small, so every parallax he computed for
+  the inner planets is about twenty times too large. The true ones lay below
+  the scatter of his readings, so his test could not have found them.
 - **Inputs.** The *Progymnasmata*, *Opera Omnia* XII, and Longomontanus’s
   *Astronomia Danica*, with JPL Horizons distances for comparison.
 - **Limits.** Scenario calculations from recorded readings. They show the
@@ -291,6 +395,12 @@ Every study is computed from the current catalog,
   than about the log’s. Three whole sessions stand 1¼′ to 4¼′ from the computed
   distances, which hides a parallax of 13″ and is as large as the one Tycho
   sought.
+- **What it means.** Tycho’s distances of Mars from the stars could not detect
+  the planet’s parallax. Whole sessions stand 1¼′ to 4¼′ from the computed
+  distances, as much as the 5′ parallax he looked for and far more than the
+  true 13″. The campaign neither supports the parallax that his log applies
+  nor measures the real one. The distance of Mars stayed out of reach of his
+  method.
 - **Inputs.** 48 distances with their printed clocks and recorded altitudes,
   [selected from the catalog](../examples/mars-parallax-readings.csv), modern
   positions of six stars, and cached JPL Horizons positions of Mars.
@@ -317,6 +427,11 @@ Every study is computed from the current catalog,
   positions lie at most 1.4′ from Uraniborg’s readings and up to 5.5′ from
   Kassel’s. One further pair differs by 7° and is set aside: the log’s printed
   distance is in question.
+- **What it means.** Two observatories working independently measured the
+  same distances within about 2′. That bounds the error of the sextant work of
+  the time from the observations alone, with no modern theory. On these seven
+  nights Uraniborg’s readings lie closer to a modern computation than Kassel’s
+  do, so Tycho’s were the better of the two.
 - **Inputs.** 22 distances from Snellius’s *Observationes Hassiacae* and 65
   from *Opera Omnia* XII with their printed clocks,
   [selected from the catalog](../examples/mars-kassel-readings.csv), modern

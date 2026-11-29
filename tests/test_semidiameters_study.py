@@ -45,6 +45,18 @@ class SemidiameterSelectionTests(unittest.TestCase):
         queried = "| 0 [?] | 6 | 15 | 0 | 16 | 0 | 12 | 48 | 43 | 1 | 0 | 11 | 24 |"
         self.assertEqual(semidiameters_select.anomaly(queried), 6)
 
+    def test_cells_without_a_row_take_their_rows_in_increasing_order(self):
+        import semidiameters_select
+
+        cells = [("b", "900"), ("c", "5419/6"), ("a", "900")]
+        self.assertEqual(semidiameters_select.ranked(cells, 6), [(0, "a"), (6, "b"), (12, "c")])
+
+    def test_the_inputs_hold_the_shadow_longomontanus_reports_as_observed(self):
+        rows = table(EXAMPLES / "semidiameters-inputs.csv")
+        observed = [row for row in rows if row[0] == "Longomontanus, shadow observed in Denmark"]
+        # Printed page and exact value in arcseconds of his 1° 29 1/2′.
+        self.assertEqual([(row[5], row[8]) for row in observed], [("294", "5370")])
+
 
 @unittest.skipUnless(importlib.util.find_spec("numpy"), "the study scripts need NumPy")
 class SemidiameterStudyTests(unittest.TestCase):
@@ -78,6 +90,15 @@ class SemidiameterStudyTests(unittest.TestCase):
 
         # At an eccentricity of 0.03 the Sun stands at 1.03 and 0.97 of its mean distance.
         self.assertAlmostEqual(semidiameters.swell(0.03), 1.03 / 0.97)
+
+    def test_two_columns_are_compared_only_where_both_have_a_value(self):
+        import semidiameters
+
+        first = {0: 900.0, 6: 900.0, 12: None}
+        second = {0: 900.0, 6: 901.0, 12: 903.0}
+        self.assertEqual(
+            semidiameters.compare(first, second), {"compared": 2, "equal": 1, "largest": 1.0}
+        )
 
 
 if __name__ == "__main__":

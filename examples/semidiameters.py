@@ -1,12 +1,13 @@
-"""Test Tycho's printed sizes of the Sun and of the Earth's shadow against geometry.
+"""Test printed sizes of the Sun and of the Earth's shadow against geometry.
 
 The printed values come from semidiameters-inputs.csv beside this script, which
 semidiameters_select.py builds from the catalog, and Tycho's solar eccentricity
-and parallax from solar-theory-inputs.csv.
+and parallax from solar-theory-inputs.csv. Tycho's tables come first. The
+tables of Longomontanus and Riccioli are held to the same tests.
 
     python examples/semidiameters.py --output docs/figures
 
-The script does three things.
+The script does five things.
 
 1. It sets the printed table of semidiameters out by anomaly, with the ratio of
    the shadow to the full Moon.
@@ -17,6 +18,10 @@ The script does three things.
    Earth, the radius of the shadow at the Moon is the Moon's parallax plus the
    Sun's parallax less the Sun's semidiameter. The same relation turns a
    shadow, a lunar parallax, and a solar semidiameter into a solar parallax.
+4. It sets the shadow that Longomontanus computes from the cone beside the
+   shadow of his table, and the shadow he gives for five authorities beside
+   the modern one.
+5. It compares the columns of Longomontanus's table with Tycho's, row by row.
 
 No observation or ephemeris enters. The tables need NumPy.
 """
@@ -37,6 +42,7 @@ MOON_PARALLAX = 3422.6  # Mean equatorial horizontal parallax of the Moon, in ar
 MOON_DISTANCE = 384400 / 6378.14  # Mean distance of the Moon in equatorial radii of the Earth.
 ENLARGEMENT = 1 / 50  # Chauvenet's allowance for the Earth's atmosphere.
 DISPOSITIONS = {"most remote": 0, "mean": 90, "nearest": 180}  # Anomaly of the Moon in degrees.
+AUTHORITIES = ["Ptolemy", "the Alphonsines", "Copernicus", "Reinhold", "Tycho"]  # As printed.
 TABLE_FIELDS = [
     "anomaly_degrees",
     "sun_arcsec",
@@ -91,22 +97,41 @@ def earth_eccentricity(year):
 
 
 def load():
-    """The printed table by anomaly, the Moon's distances, and the appendix statements."""
-    table, distances, appendix = {}, {}, {}
+    """Printed values by group, row, and panel. A row of a table is its anomaly in degrees."""
+    groups = {}
     for row in read("semidiameters-inputs.csv"):
         value = float(Fraction(row["value_exact"])) if row["value_exact"] else None
-        if row["group"] == "table of semidiameters":
-            table.setdefault(int(row["row"]), {})[row["panel"]] = value
-        elif row["group"] == "distance of the Moon":
-            distances[row["panel"], row["row"]] = value
-        else:
-            appendix[row["row"]] = value
-    return table, distances, appendix
+        key = int(row["row"]) if row["row"].isdigit() else row["row"]
+        groups.setdefault(row["group"], {}).setdefault(key, {})[row["panel"]] = value
+    return groups
+
+
+def compare(first, second):
+    """How many rows two columns share with a value, how many agree, and the largest gap."""
+    gaps = [
+        abs(first[row] - second[row])
+        for row in first
+        if first[row] is not None and second.get(row) is not None
+    ]
+    return {
+        "compared": len(gaps),
+        "equal": sum(gap == 0 for gap in gaps),
+        "largest": max(gaps, default=0.0),
+    }
 
 
 def study():
-    """Rows of the four output tables."""
-    table, distances, appendix = load()
+    """Rows of the seven output tables."""
+    groups = load()
+    table = groups["table of semidiameters"]
+    danish = groups["Longomontanus, table of semidiameters"]
+    bolognese = groups["Riccioli, table of semidiameters"]
+    distances = {
+        (model, disposition): value
+        for disposition, models in groups["distance of the Moon"].items()
+        for model, value in models.items()
+    }
+    appendix = {item: panels["Sun"] for item, panels in groups["appendix"].items()}
     _, items = inputs()
     eccentricity = number(items["adopted eccentricity"]) / 100000
     tycho_parallax = number(items["horizontal parallax of the Sun"])
@@ -143,6 +168,18 @@ def study():
             eccentricity,
         ),
         ("Appendix of the Progymnasmata", least, stated, (stated - least) / (stated + least)),
+        *(
+            (
+                name,
+                rows[0]["Sun"],
+                rows[180]["Sun"],
+                (rows[180]["Sun"] - rows[0]["Sun"]) / (rows[180]["Sun"] + rows[0]["Sun"]),
+            )
+            for name, rows in (
+                ("Longomontanus's table of semidiameters", danish),
+                ("Riccioli's table of semidiameters", bolognese),
+            )
+        ),
         (
             f"Modern Sun in {YEAR}",
             SUN_SEMIDIAMETER / (1 + modern),
@@ -190,6 +227,16 @@ def study():
         )
         for disposition, anomaly in DISPOSITIONS.items()
     ]
+    cases += [
+        (
+            f"Riccioli, Moon {disposition}",
+            bolognese[anomaly]["Moon's parallax"],
+            bolognese[0]["Sun"],
+            bolognese[0]["Sun's parallax"],
+            bolognese[anomaly]["shadow"],
+        )
+        for disposition, anomaly in DISPOSITIONS.items()
+    ]
     seen = cone(MOON_PARALLAX, MODERN_SOLAR_PARALLAX, SUN_SEMIDIAMETER) * (1 + ENLARGEMENT)
     cases.append(
         (
@@ -226,7 +273,47 @@ def study():
                 ),
             }
         )
-    return printed, sun, moon, shadow
+
+    computed = groups["Longomontanus, shadow by the cone"]
+    longomontanus = [
+        {
+            "moon": disposition,
+            "computed_shadow_arcsec": f"{computed[disposition]['shadow']:.0f}",
+            "table_shadow_arcsec": f"{danish[anomaly]['shadow']:.0f}",
+            "table_minus_computed_arcsec": (
+                f"{danish[anomaly]['shadow'] - computed[disposition]['shadow']:.0f}"
+            ),
+        }
+        for disposition, anomaly in DISPOSITIONS.items()
+    ]
+
+    bare = cone(MOON_PARALLAX, MODERN_SOLAR_PARALLAX, SUN_SEMIDIAMETER)
+    listed = groups["shadow at the mean distances"]
+    authorities = [
+        {
+            "authority": name,
+            "shadow_arcsec": f"{listed[name]['shadow']:.0f}",
+            "minus_modern_cone_arcsec": f"{listed[name]['shadow'] - bare:.0f}",
+            "minus_modern_shadow_arcsec": f"{listed[name]['shadow'] - seen:.0f}",
+        }
+        for name in AUTHORITIES
+    ]
+
+    columns = []
+    for name, first, second in (("Sun", "Sun", "Sun"), ("Shadow", "shadow", "shadow")):
+        found = compare(
+            {row: panels[first] for row, panels in table.items()},
+            {row: panels[second] for row, panels in danish.items()},
+        )
+        columns.append(
+            {
+                "column": name,
+                "rows_compared": found["compared"],
+                "rows_equal": found["equal"],
+                "largest_difference_arcsec": f"{found['largest']:.0f}",
+            }
+        )
+    return printed, sun, moon, shadow, longomontanus, authorities, columns
 
 
 def write_csv(path, fields, rows):
@@ -238,12 +325,15 @@ def write_csv(path, fields, rows):
 
 def write_tables(output):
     """Write every numerical output. Needs NumPy only."""
-    printed, sun, moon, shadow = study()
+    printed, sun, moon, shadow, longomontanus, authorities, columns = study()
     write_csv(output / "semidiameters-table.csv", TABLE_FIELDS, printed)
     write_csv(output / "semidiameters-sun.csv", SUN_FIELDS, sun)
     write_csv(output / "semidiameters-moon.csv", MOON_FIELDS, moon)
     write_csv(output / "semidiameters-shadow.csv", SHADOW_FIELDS, shadow)
-    return printed, sun, moon, shadow
+    write_csv(output / "semidiameters-longomontanus.csv", list(longomontanus[0]), longomontanus)
+    write_csv(output / "semidiameters-authorities.csv", list(authorities[0]), authorities)
+    write_csv(output / "semidiameters-columns.csv", list(columns[0]), columns)
+    return printed, shadow
 
 
 def main():
@@ -251,7 +341,7 @@ def main():
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
     args.output.mkdir(parents=True, exist_ok=True)
-    printed, _sun, _moon, shadow = write_tables(args.output)
+    printed, shadow = write_tables(args.output)
     implied = ", ".join(row["implied_sun_parallax_arcsec"] + "″" for row in shadow)
     print(f"{len(printed)} rows of the table; the cone implies a solar parallax of {implied}")
 

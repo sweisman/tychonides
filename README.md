@@ -47,7 +47,9 @@ eccentricity from his printed equinoxes. The
 [solstice study](docs/solstice-altitudes.md) finds the obliquity and the Sun’s
 parallax from his noon altitudes, and the
 [semidiameter study](docs/semidiameters.md) tests his printed sizes of the Sun
-and of the Earth’s shadow. The
+and of the Earth’s shadow. The [obliquity study](docs/obliquity-history.md)
+sets the values reported from antiquity to 1650 beside the modern obliquity.
+The
 [refraction study](docs/refraction-tables.md) sets the printed tables of Tycho
 and Riccioli beside modern refraction. The
 [1587 parallax study](docs/mars-parallax-1587.md) tests his distances of Mars

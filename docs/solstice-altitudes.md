@@ -110,6 +110,10 @@ The two sets of corrections differ most where the result is most sensitive.
 Tycho raises the summer Sun 2.2′ more than the modern values do and lowers
 the winter Sun 1.8′ more. Both changes widen the obliquity, by 2′.
 
+The [obliquity study](obliquity-history.md) sets Tycho’s printed value and
+the modern reduction beside the values that other astronomers reported from
+antiquity to 1650.
+
 ## The Sun’s parallax from the two solstices
 
 The Sun’s own altitudes cannot separate parallax from refraction: a larger

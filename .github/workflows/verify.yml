@@ -36,6 +36,7 @@ jobs:
           python examples/printed_predictions.py --output "$RUNNER_TEMP/printed-predictions"
           python examples/solstice_altitudes.py --output "$RUNNER_TEMP/solstice-altitudes"
           python examples/semidiameters.py --output "$RUNNER_TEMP/semidiameters"
+          python examples/obliquity_history.py --output "$RUNNER_TEMP/obliquity-history"
       - name: Download versioned catalog assets
         env:
           GH_TOKEN: ${{ github.token }}
@@ -55,4 +56,4 @@ jobs:
       - run: tychonides-verify resources/catalog --assets-dir /tmp/tychonides-assets --docs-root . --keep-database "$RUNNER_TEMP/tychonides.sqlite"
       - name: Check the study selections against the catalog
         run: |
-          TYCHONIDES_CATALOG="$RUNNER_TEMP/tychonides.sqlite" python -m unittest tests.test_mars_study tests.test_refraction_study tests.test_parallax_study tests.test_predictions_study tests.test_solar_study tests.test_mars_parallax_study tests.test_solstice_study tests.test_semidiameters_study
+          TYCHONIDES_CATALOG="$RUNNER_TEMP/tychonides.sqlite" python -m unittest tests.test_mars_study tests.test_refraction_study tests.test_parallax_study tests.test_predictions_study tests.test_solar_study tests.test_mars_parallax_study tests.test_solstice_study tests.test_semidiameters_study tests.test_obliquity_study
