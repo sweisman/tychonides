@@ -48,6 +48,9 @@ LINES = [
     "the Moon then stands 11 semidiameters and 22½ sixtieths [recte: 10 /22½] from the Earth.",
     "| III | 1585 | ♌ 21 35⅙ | ♌ 21 37 |",
     "| Northern Pan of Libra | 13° 35¼′ ♍ [recte: ♏] | the Sun in 15° 21½′ ♐ [recte: ♑?] |",
+    "| 9 | 25[?]′ [recte: 53′, per the book's errata] | 6′ 56″ | 25 [recte: 52]′ 3[?]″ |",
+    "On the same day, at 8⅔ h, the mean motion of the Sun was 5° 7′ 26″.",
+    "- Equated anomaly of the eccentric — 5 58 38 [recte: 5 57 38 — Corrigenda, p. 430]",
 ]
 TEXT = "\n".join(LINES)
 EDITIONS = {SOURCE: {"sha256": hashlib.sha256(TEXT.encode()).hexdigest(), "lines": LINES}}
@@ -1081,6 +1084,219 @@ class EditionReadingTests(DatabaseCase):
             self.unresolved(db, "doubt", "4[?]′")
         with self.assertRaises(ValueError):
             apply_edition_readings(db, [doubtful], EDITIONS)
+
+    def printed(self, name, expression, components, line, **changes):
+        """A decision that reads the expression from one line."""
+        return completing(
+            name,
+            source_expression=changes.pop("first", expression),
+            expression=expression,
+            components=components,
+            basis=dict(
+                kind="printed_expression",
+                label=expression,
+                lines=[line],
+                statement="The line prints this expression.",
+            ),
+            **changes,
+        )
+
+    def review(self, db, name):
+        return json.loads(exported(db, name)["scientific_metadata_json"])["interpretation_review"]
+
+    def test_a_reading_that_already_shows_the_correction_takes_its_value(self):
+        marked, corrected = "3 59 [recte: 2 59]", dict(degree="2", arcminute="59")
+        db = self.database()
+        with db:
+            self.unresolved(db, "shown", marked)
+            apply_edition_readings(db, [self.printed("shown", marked, corrected, 20)], EDITIONS)
+        self.assertEqual(self.current(db, "shown"), (marked, 1, "10740", "exact", "arcsecond"))
+        self.assertTrue(self.review(db, "shown")["editor_correction"])
+        flags = db.execute(
+            "SELECT flags_json FROM interpretations WHERE quantity_id=? AND version=1",
+            (reading("shown"),),
+        ).fetchone()[0]
+        self.assertEqual(json.loads(flags), ["not_an_additional_raw_reading"])
+        # A queried correction gives no value, and a reading with a value keeps it.
+        queried, printed = "2° 33 [recte: 38?]′ 3″", dict(degree="2", arcminute="33", arcsecond="3")
+        db = self.database()
+        with db:
+            self.unresolved(db, "asked", queried)
+            from_text(db, "held", marked, "14340", dict(degree="3", arcminute="59"))
+        for decision in (
+            self.printed("asked", queried, printed, 19),
+            self.printed("asked", queried, dict(printed, arcminute="38"), 19),
+            self.printed("held", marked, corrected, 20),
+        ):
+            with self.subTest(decision=decision["quantity_id"]), self.assertRaises(ValueError):
+                apply_edition_readings(db, [decision], EDITIONS)
+
+    def test_a_correction_reaches_an_angle_counted_in_sixties_of_degrees(self):
+        printed, marked = "5 58 38", "5 58 38 [recte: 5 57 38 — Corrigenda, p. 430]"
+        db = self.database()
+        with db:
+            from_text(
+                db, "anomaly", printed, "1291080", dict(sexagena="5", degree="58", arcminute="38")
+            )
+            decision = self.printed(
+                "anomaly",
+                marked,
+                dict(sexagena="5", degree="57", arcminute="38"),
+                27,
+                first=printed,
+            )
+            apply_edition_readings(db, [decision], EDITIONS)
+        self.assertEqual(self.current(db, "anomaly"), (marked, 1, "1287480", "exact", "arcsecond"))
+        self.assertTrue(self.review(db, "anomaly")["editor_correction"])
+
+    def test_a_correction_of_the_whole_figure_settles_one_that_cannot_be_read(self):
+        whole = "25[?]′ [recte: 53′, per the book's errata]"
+        db = self.database()
+        with db:
+            self.unresolved(db, "blot", "25[?]′")
+            decision = self.printed("blot", whole, dict(arcminute="53"), 25, first="25[?]′")
+            apply_edition_readings(db, [decision], EDITIONS)
+        self.assertEqual(self.current(db, "blot"), (whole, 1, "3180", "exact", "arcsecond"))
+        flags = db.execute(
+            "SELECT flags_json FROM interpretations WHERE quantity_id=? AND version=1",
+            (reading("blot"),),
+        ).fetchone()[0]
+        self.assertEqual(json.loads(flags), ["not_an_additional_raw_reading"])
+        # A figure that stays queried beside the corrected one keeps the reading open.
+        part = "25 [recte: 52]′ 3[?]″"
+        db = self.database()
+        with db:
+            self.unresolved(db, "part", "25′ 3[?]″")
+        decision = self.printed(
+            "part", part, dict(arcminute="52", arcsecond="3"), 25, first="25′ 3[?]″"
+        )
+        with self.assertRaises(ValueError):
+            apply_edition_readings(db, [decision], EDITIONS)
+
+    def test_an_alternative_that_the_edition_no_longer_gives_is_withdrawn(self):
+        alternative = dict(CALCULATION, role="source_alternative")
+        clock = dict(ELAPSED)
+        seconds, motion = (
+            dict(arcminute="6", arcsecond="56"),
+            dict(degree="5", arcminute="7", arcsecond="26"),
+        )
+        emended = dict(sign_count="5", degree="7", arcminute="26", arcsecond="7")
+        db = self.database()
+        with db:
+            # The first alternative stands in the event of its reading.
+            from_text(db, "kept", "6′ 56″", "416", seconds, "event-a")
+            from_text(db, "asked", "6′ 56″?", "416", seconds, "event-a", alternative)
+            from_text(db, "motion", "5° 7′ 26″", "18446", motion)
+            from_text(db, "emended", "5s 7° 26′ 7″", "566767", emended, typing=alternative)
+            from_text(
+                db, "evening", "8 h 40m", "31200", dict(hour="8", minute="40"), None, clock,
+                "second_of_time",
+            )  # fmt: skip
+            from_text(
+                db,
+                "twin",
+                "8⅔ h",
+                "31200",
+                dict(hour="8 2/3"),
+                None,
+                dict(clock, role="source_alternative"),
+                "second_of_time",
+            )
+            for variant, of in (("asked", "kept"), ("emended", "motion"), ("twin", "evening")):
+                db.execute(
+                    "INSERT INTO quantity_links VALUES (?,?,'variant_of_id')",
+                    (reading(variant), reading(of)),
+                )
+            decisions = [
+                # The line no longer queries the figure.
+                self.printed("kept", "6′ 56″", seconds, 25, withdrawn=[reading("asked")]),
+                # The edition took its emendation back.
+                self.printed("motion", "5° 7′ 26″", motion, 26, withdrawn=[reading("emended")]),
+                # The reading now prints what the alternative gave.
+                self.printed(
+                    "evening",
+                    "8⅔ h",
+                    dict(hour="8 2/3"),
+                    26,
+                    first="8 h 40m",
+                    previous=clock,
+                    revised=clock,
+                    withdrawn=[reading("twin")],
+                ),
+            ]
+            # A connection that names its columns, as a caller may use.
+            db.row_factory = sqlite3.Row
+            revised, gone = apply_edition_readings(db, decisions, EDITIONS)
+            db.row_factory = None
+        self.assertEqual(revised, [reading(name) for name in ("kept", "motion", "evening")])
+        self.assertEqual(gone, [reading(name) for name in ("asked", "emended", "twin")])
+        self.assertEqual(self.current(db, "kept"), ("6′ 56″", 1, "416", "exact", "arcsecond"))
+        self.assertEqual(
+            self.current(db, "evening"), ("8⅔ h", 1, "31200", "exact", "second_of_time")
+        )
+        for name in ("asked", "emended", "twin"):
+            for table, column in (("quantities", "id"), ("interpretations", "quantity_id")):
+                left = db.execute(
+                    f"SELECT count(*) FROM {table} WHERE {column}=?", (reading(name),)
+                ).fetchone()[0]
+                self.assertEqual(left, 0)
+        self.assertEqual(
+            [
+                (record["id"], record["source_expression"], record["value_exact"])
+                for record in self.review(db, "motion")["withdrawn_readings"]
+            ],
+            [(reading("emended"), "5s 7° 26′ 7″", "566767")],
+        )
+        self.assertEqual(db.execute("SELECT count(*) FROM quantity_links").fetchone()[0], 0)
+        event = db.execute("SELECT event_id FROM quantities WHERE id=?", (reading("kept"),))
+        self.assertEqual(event.fetchone()[0], "event-a")
+        self.assertEqual(db.execute("PRAGMA foreign_key_check").fetchall(), [])
+
+    def test_only_an_alternative_that_the_line_no_longer_gives_is_withdrawn(self):
+        alternative = dict(CALCULATION, role="source_alternative")
+        seconds = dict(arcminute="6", arcsecond="56")
+
+        def database():
+            db = self.database()
+            with db:
+                from_text(db, "kept", "6′ 56″", "416", seconds)
+                from_text(db, "reading", "6′ 56″?", "416", seconds)
+                from_text(db, "printed", "53′", "3180", dict(arcminute="53"), typing=alternative)
+                from_text(
+                    db,
+                    "loose",
+                    "7′ 1″?",
+                    "421",
+                    dict(arcminute="7", arcsecond="1"),
+                    typing=alternative,
+                )
+                # One in an event that the reading is not in.
+                from_text(
+                    db,
+                    "apart",
+                    "6′ 57″?",
+                    "417",
+                    dict(arcminute="6", arcsecond="57"),
+                    "event-a",
+                    alternative,
+                )
+                # Each is an alternative of the reading by its link, but for one, of another.
+                for variant, of in (
+                    ("reading", "kept"),
+                    ("printed", "kept"),
+                    ("loose", "sum"),
+                    ("apart", "kept"),
+                ):
+                    db.execute(
+                        "INSERT INTO quantity_links VALUES (?,?,'variant_of_id')",
+                        (reading(variant), reading(of)),
+                    )
+            return db
+
+        for name in ("reading", "printed", "loose", "apart", "kept"):
+            decision = self.printed("kept", "6′ 56″", seconds, 25, withdrawn=[reading(name)])
+            with self.subTest(name=name), self.assertRaisesRegex(ValueError, "no longer gives"):
+                apply_edition_readings(database(), [decision], EDITIONS)
 
     def test_a_record_that_holds_the_rest_of_the_expression_is_merged(self):
         db = self.database()

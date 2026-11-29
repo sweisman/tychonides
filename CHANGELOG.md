@@ -1,5 +1,40 @@
 # Catalog releases
 
+## 1.4.2
+
+This release follows the editor’s corrections in the remaining editions and
+in Tycho’s logs, and reads the two rebuilt editions again where the scans
+have since settled a figure. An edition sets its editor’s correction after
+the printed figure, as in “44 40 40 [recte: 54 40 40]”, and release 1.4.1
+followed these marks in the *Astronomia Danica* and the *Progymnasmata*.
+Now 449 readings take the expression that their line prints: 205 in
+Origanus, 66 in Riccioli’s *Almagestum Novum*, 62 in his *Astronomia
+Reformata*, 4 in Snellius, 51 in the two rebuilt editions, and 61 in the
+logs. 350 of them change their value, 45 gain one, and 6 keep theirs. 48
+take the mark into their expression and stay without a value, and 47 of
+those are values of the logs that have no type yet. For 372 readings the
+value now follows an editor’s correction, and the expression keeps both
+figures. A queried correction is not applied. In the logs the corrections
+are the Corrigenda that volume X prints for its own pages, on pp. 429–431.
+14 typed readings follow them, among them the meridian altitude of Mars on
+p. 395, printed as 44 40 40 and corrected to 54 40 40. The editions of the
+*Astronomia Danica* and the *Progymnasmata* were rebuilt again on November
+29, after the places that release 1.4.1 left open and the queried
+corrections were read on the scans. Of their 51 readings, 22 change their
+value, 23 gain one, and 6 keep theirs. Ten records leave the catalog, six of
+the *Progymnasmata* and four of the *Astronomia Danica*. Each held a second
+figure for a reading, such as a correction that the editor has withdrawn,
+and the edition no longer gives it beside the reading. The reading keeps the
+record in its review. 13 records that hold an editor’s own figure had been
+typed as inputs of a calculation. Ten are now editorial variants and three
+are editorial additions. The release check recomputes a value that follows
+an editor’s correction from the corrected figure, 123,452 marked values in
+all. No study uses a reading that changed, and all seven selections write
+the same inputs. Every revised reading keeps its earlier interpretation and
+its identity. The release contains
+**710,203 quantities and 115,972 source groups**.
+[Status and limits](docs/status.md)
+
 ## 1.4.1
 
 This release reads two books again from their rebuilt editions, types 1,292

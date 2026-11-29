@@ -46,6 +46,7 @@ BASIS_KINDS = (
 # The places of a printed expression, from the greatest to the least, for each kind of unit.
 COMPONENT_ORDER = (
     "sign_count",
+    "sexagena",
     "degree",
     "arcminute",
     "arcsecond",
@@ -76,6 +77,10 @@ PARTS_BETWEEN = " … "  # stands for the printed text between two parts of one 
 # means the correction is probable and not certain.
 EDITOR_MARK = re.compile(r"\[recte(\??):([^\]]*)\]")
 UNRESOLVED = "source_notation_unresolved"
+# Roles of a record that holds another figure for a reading: the editor's or another source's.
+ALTERNATIVE_ROLES = ("editorial_variant", "source_alternative")
+# The link from such a record to the reading it is another figure for.
+VARIANT_LINK = "variant_of_id"
 # The longitudes that a reading may count from the start of a named sign.
 SIGNED_LONGITUDES = ("ecliptic_longitude", "orbital_longitude")
 # A record that anything else points to is never merged into another reading.
@@ -431,6 +436,14 @@ def corrected_readings(text):
     return [reading + rest for reading in readings], corrected
 
 
+def whole_correction(text, values):
+    """Does an unqueried mark of the expression give every number of the value, from its first?"""
+    return bool(values) and any(
+        "?" not in mark.group() and printed_numbers(mark.group(2))[: len(values)] == values
+        for mark in EDITOR_MARK.finditer(text)
+    )
+
+
 def run_within(part, whole):
     """Does the sequence stand unbroken inside the other?"""
     return bool(part) and any(
@@ -577,6 +590,13 @@ def apply_edition_readings(db, decisions: Iterable[dict], editions: Mapping):
     only by absorbing such a record: a part of that expression kept as a record of its own, or
     a second record of the same expression.
 
+    A record named as withdrawn holds an alternative figure for the reading, the editor's or
+    another source's, that the edition no longer gives. It is linked to the reading as its
+    variant and to nothing else, and the cited lines no longer print its expression, or print
+    it only as the reading's own value. It leaves the catalogue with its links, and the record
+    of the revision keeps its identifier, expression and value. Both kinds are returned as the
+    records that left.
+
     A value that the page prints in parts, with other text between them or on neighboring
     lines, is decided with its parts. The expression is then the parts in printed order with
     an ellipsis for what stands between, and the cited lines must print them in that order.
@@ -586,7 +606,10 @@ def apply_edition_readings(db, decisions: Iterable[dict], editions: Mapping):
     numbers of the mark in place of a run of printed numbers that ends at the mark. The record
     of the revision says so. A queried correction is not taken, and the components are then the
     printed numbers. A reading that intake left as unresolved notation loses that flag when it
-    takes components from a line that no longer queries the figure.
+    takes components from a line that no longer queries the figure, or from an unqueried mark
+    that gives the whole value where the printed figure cannot be read. A reading without a
+    value that already holds the figure with its unqueried mark takes its value the same way
+    and keeps its expression.
 
     A longitude counted from the start of a named sign keeps that sign. Where the editor's
     unqueried mark corrects the sign itself, a decision on the sign moves the longitude to the
@@ -606,6 +629,12 @@ def apply_edition_readings(db, decisions: Iterable[dict], editions: Mapping):
         old, new = flat(current["expression"]), flat(decision["expression"])
         components = {key: str(value) for key, value in decision["components"].items()}
         held = json.loads(current["components_json"])
+        values = [
+            number(fraction_text(components[key])) for key in COMPONENT_ORDER if key in components
+        ]
+        # A reading without a value that already holds the figure with its mark.
+        taking = new == old and not held and bool(components)
+        leaving = decision.get("absorbed") or decision.get("withdrawn")
         if (
             identifier in revised_ids
             or identifier in absorbed_ids
@@ -620,10 +649,10 @@ def apply_edition_readings(db, decisions: Iterable[dict], editions: Mapping):
             or revised["role"] not in vocabulary["role"]
             or not flat(revised["subject"] or "")
             or not new
-            or (new == old and not decision.get("absorbed"))
+            or (new == old and not leaving and not taking)
         ):
             raise ValueError("Edition reading differs from its frozen reading: " + identifier)
-        if new == old and (components != held or revised != previous):
+        if new == old and not taking and (components != held or revised != previous):
             raise ValueError(
                 "A reading that keeps its expression keeps its components: " + identifier
             )
@@ -653,24 +682,24 @@ def apply_edition_readings(db, decisions: Iterable[dict], editions: Mapping):
             raise ValueError("The cited lines still print the earlier reading: " + identifier)
         readings, corrected = corrected_readings(new)
         if any(key not in COMPONENT_ORDER for key in components) or (
-            components
-            and [
-                number(fraction_text(components[key]))
-                for key in COMPONENT_ORDER
-                if key in components
-            ]
-            not in readings
+            components and values not in readings
         ):
             raise ValueError("Components differ from the printed numerals: " + identifier)
+        if taking and not corrected:
+            raise ValueError(
+                "Only an editor's correction gives a value to a reading that keeps its expression: "
+                + identifier
+            )
         original = json.loads(current["original_json"])
         kept = carried(current)
         flags = json.loads(current["flags_json"])
-        # A figure that intake left unresolved is settled once the line prints it without a query.
+        # A figure that intake left unresolved is settled once the line prints it without a query,
+        # or once an unqueried mark gives the whole value in place of a figure that cannot be read.
         settled = (
             bool(components)
             and not held
             and UNRESOLVED in flags
-            and "[?]" not in EDITOR_MARK.sub("", new)
+            and ("[?]" not in EDITOR_MARK.sub("", new) or whole_correction(new, values))
         )
         # A longitude counted from a named sign keeps that sign. The editor's correction of the
         # sign moves it only where the decision says so and the mark prints the corrected sign.
@@ -791,6 +820,53 @@ def apply_edition_readings(db, decisions: Iterable[dict], editions: Mapping):
                     value_exact=other["value_exact"],
                 )
             )
+        withdrawn = []
+        for other_id in decision.get("withdrawn", ()):
+            other = current_reading(db, other_id)
+            figure = flat(other["expression"])
+            pieces = [piece for piece in figure.split(PARTS_BETWEEN) if piece]
+            given = (
+                printed_in_order(pieces, cited) if len(pieces) > 1 else standing(figure, cited) > 0
+            )
+            links = [
+                tuple(link)
+                for link in db.execute(
+                    "SELECT from_id,to_id,kind FROM quantity_links WHERE from_id=? OR to_id=?",
+                    (other_id, other_id),
+                )
+            ]
+            if (
+                other_id in [identifier, *revised_ids, *absorbed_ids]
+                or other_id in [record["id"] for record in [*absorbed, *withdrawn]]
+                or other["source_id"] != current["source_id"]
+                or other["role"] not in ALTERNATIVE_ROLES
+                # It stands in no event but the reading's own, which keeps the reading.
+                or other["event_id"] not in (None, current["event_id"])
+                # The record is linked to this reading as its variant, and to nothing else.
+                or (other_id, identifier, VARIANT_LINK) not in links
+                or any((source, target) != (other_id, identifier) for source, target, _ in links)
+                # What the lines still print is withdrawn only as a second record of the reading.
+                or (given and printed_numbers(figure) != values)
+                or any(
+                    db.execute(f"SELECT 1 FROM {table} WHERE {column}=?", (other_id,)).fetchone()
+                    for table, column in REFERENCES
+                    if table != "quantity_links"
+                )
+            ):
+                raise ValueError(
+                    "Only an alternative that the edition no longer gives is withdrawn: " + other_id
+                )
+            withdrawn.append(
+                dict(
+                    id=other_id,
+                    source_expression=other["expression"],
+                    quantity=other["quantity"],
+                    subject=other["subject"],
+                    role=other["role"],
+                    unit=other["unit"],
+                    value_exact=other["value_exact"],
+                )
+            )
         revision = dict(
             kept,
             kind=EDITION_READING,
@@ -813,6 +889,8 @@ def apply_edition_readings(db, decisions: Iterable[dict], editions: Mapping):
             )
         if absorbed:
             revision["absorbed_readings"] = absorbed
+        if withdrawn:
+            revision["withdrawn_readings"] = withdrawn
         db.execute(
             INSERT,
             (
@@ -833,7 +911,9 @@ def apply_edition_readings(db, decisions: Iterable[dict], editions: Mapping):
                 encoded(revision),
             ),
         )
-        for record in absorbed:
+        for record in withdrawn:
+            db.execute("DELETE FROM quantity_links WHERE from_id=?", (record["id"],))
+        for record in [*absorbed, *withdrawn]:
             for table, column in OWNED:
                 db.execute(f"DELETE FROM {table} WHERE {column}=?", (record["id"],))
             absorbed_ids.append(record["id"])

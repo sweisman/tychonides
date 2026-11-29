@@ -45,18 +45,48 @@ class MarkedValueTests(unittest.TestCase):
         db = sqlite3.connect(":memory:")
         db.execute("CREATE TABLE catalogue(id, version, expression, unit, value_exact, status)")
         db.execute("CREATE TABLE quantities(id, source_payload_json)")
-        db.execute("CREATE TABLE interpretations(quantity_id, version, normalized_json)")
-        for identifier, expression, unit, value, least in rows:
+        db.execute(
+            "CREATE TABLE interpretations(quantity_id, version, normalized_json, revision_json)"
+        )
+        for identifier, expression, unit, value, least, *corrected in rows:
             db.execute(
                 "INSERT INTO catalogue VALUES (?, 1, ?, ?, ?, 'exact')",
                 (identifier, expression, unit, value),
             )
             db.execute("INSERT INTO quantities VALUES (?, NULL)", (identifier,))
+            revision = json.dumps({"editor_correction": True}) if corrected else None
             db.execute(
-                "INSERT INTO interpretations VALUES (?, 1, ?)",
-                (identifier, json.dumps({"least_component_unit": least})),
+                "INSERT INTO interpretations VALUES (?, 1, ?, ?)",
+                (identifier, json.dumps({"least_component_unit": least}), revision),
             )
         return closing(db)
+
+    def test_a_value_that_follows_the_editor_is_recomputed_from_the_mark(self):
+        rows = [
+            # The mark replaces the bare figure before it, which keeps its unit mark.
+            ("figure", "4° 5 [recte: 15]′ 34″", "arcsecond", "15334", "arcsecond", True),
+            # The mark repeats the figure with its unit mark.
+            ("place", "9° 15′ [recte: 5° 15′]", "arcsecond", "18900", "arcminute", True),
+            ("tail", "21° 2′ 15″ [recte: 35″]", "arcsecond", "75755", "arcsecond", True),
+            ("fraction", "23° 51½ [recte: 51⅓]′", "arcsecond", "85880", "arcminute", True),
+            ("clock", "15^h^ 13 [recte: 18]^m^", "second_of_time", "55080", "minute", True),
+            # A mark the catalog does not follow, such as a queried one, leaves the printed value.
+            ("queried", "4° 4′ 38 [recte: 48?]″", "arcsecond", "14678", "arcsecond"),
+        ]
+        with self.database(rows) as db:
+            self.assertEqual(validate_marked_values(db), 6)
+
+    def test_a_value_that_does_not_follow_the_mark_it_claims_is_rejected(self):
+        rows = [("figure", "4° 5 [recte: 15]′ 34″", "arcsecond", "14734", "arcsecond", True)]
+        with self.database(rows) as db:
+            with self.assertRaisesRegex(ValueError, "differs from its marked expression: figure"):
+                validate_marked_values(db)
+
+    def test_a_printed_value_under_an_unfollowed_mark_is_checked_against_the_print(self):
+        rows = [("printed", "4° 4′ 38 [recte: 48?]″", "arcsecond", "14688", "arcsecond")]
+        with self.database(rows) as db:
+            with self.assertRaisesRegex(ValueError, "differs from its marked expression: printed"):
+                validate_marked_values(db)
 
     def test_marked_expressions_are_recomputed(self):
         rows = [

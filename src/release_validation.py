@@ -98,12 +98,58 @@ PUBLISHED_MANIFEST_FIELDS = (
 )
 
 
+# The editor's correction of a printed figure, set after it, as in "4° 5 [recte: 15]′ 34″".
+EDITOR_MARK = re.compile(r"\[recte(\??):([^\]]*)\]")
+FIGURE = re.compile(r"\d+[/⁄]\d+|\d+(?:\s+\d+[/⁄]\d+|[¼-¾⅐-⅞])?|[¼-¾⅐-⅞]")
+
+
+def editor_texts(expression):
+    """The expression as printed and as the editor's marks correct it, without the marks.
+
+    An unqueried mark replaces as many figures before it as it gives. A mark that ends in a
+    unit mark replaces them with their unit marks. Otherwise the printed unit marks stay. The
+    corrected text is None when a mark cannot be placed in this way, as when it holds prose.
+    """
+
+    def join(before, after):
+        before, after = before.rstrip(), after.lstrip()
+        return before + (" " if before and after[:1].isalnum() else "") + after
+
+    printed, corrected, at = "", "", 0
+    for mark in EDITOR_MARK.finditer(expression):
+        between = expression[at : mark.start()]
+        printed, at = join(printed, between), mark.end()
+        if corrected is None:
+            continue
+        corrected = join(corrected, between)
+        content = mark.group(2).strip()
+        figures = FIGURE.findall(content)
+        if "?" in mark.group() or not figures:
+            continue
+        if any(ch.isalpha() for ch in re.sub(r"\^\w+\^", "", content)):
+            corrected = None
+            continue
+        places = list(FIGURE.finditer(corrected))
+        if len(places) < len(figures):
+            corrected = None
+            continue
+        start = places[-len(figures)].start()
+        if FIGURE.fullmatch(content.split()[-1]):
+            corrected = corrected[:start] + content + corrected[places[-1].end() :]
+        else:
+            corrected = corrected[:start] + content
+    rest = expression[at:]
+    return join(printed, rest), None if corrected is None else join(corrected, rest)
+
+
 def validate_marked_values(db):
     """Recompute exact historical values whose printed expression carries every unit mark.
 
     An expression qualifies when it binds completely and its finest marked unit is the
     interpretation's least component unit, so no other table cell contributes to the value.
-    Returns the number of values recomputed.
+    An editor's mark is read as the interpretation says: a value that follows the editor is
+    recomputed from the corrected text, and any other from the printed text. Returns the
+    number of values recomputed.
     """
     from .core import number
     from .numeric_integrity import explicit_angular_components, explicit_postfix_clock_components
@@ -121,15 +167,26 @@ def validate_marked_values(db):
         "second_of_time": explicit_postfix_clock_components,
     }
     checked = 0
-    for identifier, expression, unit, value, least in db.execute(
+    for identifier, expression, unit, value, least, follows in db.execute(
         """SELECT c.id, c.expression, c.unit, c.value_exact,
-                  json_extract(i.normalized_json, '$.least_component_unit')
+                  json_extract(i.normalized_json, '$.least_component_unit'),
+                  json_extract(i.revision_json, '$.editor_correction')
            FROM catalogue c JOIN quantities q ON q.id=c.id
            JOIN interpretations i ON i.quantity_id=c.id AND i.version=c.version
            WHERE q.source_payload_json IS NULL AND c.status='exact'
              AND c.unit IN ('arcsecond','second_of_time') AND c.value_exact IS NOT NULL"""
     ):
-        parts = parsers[unit](expression or "")
+        text = expression or ""
+        if EDITOR_MARK.search(text):
+            printed, corrected = editor_texts(text)
+            text = corrected if follows else printed
+            if text is None:
+                continue
+            # The two readings must name the same units, so a misplaced mark is not checked.
+            other = parsers[unit](printed if follows else corrected or "")
+            if follows and (other is None or list(other) != list(parsers[unit](text) or [])):
+                continue
+        parts = parsers[unit](text)
         if parts is None or list(parts)[-1] != least:
             continue
         if Fraction(value) != sum(number(text) * scale[name] for name, text in parts.items()):

@@ -338,6 +338,19 @@ the reading keeps the figure that the work published, and the editor’s figure
 stays a separate record. A reading that intake left as `source_notation_unresolved` loses that flag when
 it takes components from a line that no longer queries the figure.
 
+A reading that already shows an unqueried mark and holds no value takes the
+value of the corrected figure and keeps its expression. An unqueried mark
+that gives every number of the value settles a figure that the line itself
+queries. A record that held a second figure for a reading, with the role
+`editorial_variant` or `source_alternative`, leaves the catalog when the
+cited lines no longer print that figure, or print it only as the reading’s
+own. Such a record must be linked to the reading as its variant and to
+nothing else, and it may stand in no event but the reading’s own. The
+reading lists it under `withdrawn_readings` with its identifier, expression,
+and value. In Tycho’s logs the marks cite the Corrigenda of the volume, and
+a reading follows them in the same way. A reading that has its type from a
+reviewed interpretation of the log is not yet revised this way.
+
 A longitude counted from the start of a named sign keeps that sign through an
 edition reading. Where the editor's unqueried mark corrects the sign itself, a
 decision on the sign moves the longitude to the sign that the mark prints. The

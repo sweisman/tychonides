@@ -142,6 +142,18 @@ quantities to dates, series, reductions, alternatives and contextual evidence.
 Context identities include their source scope, so different qualifications
 attached to the same passage remain distinct.
 
+A context with `record_type` `source_table_row` quotes the cells of a printed
+table row, in `native_field_1`, `native_field_2`, and so on, as the edition
+printed them when the row was taken in. A context is not revised. When a later
+edition reading corrects a cell, the reading of that cell carries the new
+expression, and its revision names the earlier one in
+`previous_source_expression`. The row context keeps the earlier text. Read a
+cell’s value and expression from its own reading, and use the row context to
+find which readings stand in the row and for cells that have no reading of
+their own, such as a date or a row number. Release 1.4.1 had eight such cells
+in the *Astronomia Danica*, on pp. 334, 342, and 345, and each later edition
+reading of a table cell can add one.
+
 `source_loci` provide public location references linked to quantities and
 contexts. A `reviewed_quantity_citation` has an accepted printed-page citation;
 an `automatic_page_index` is provisional. Conflicting automatic claims remain

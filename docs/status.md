@@ -11,7 +11,7 @@ Last updated November 28, 2026.
 
 | Objective | Status | Done so far | Next step |
 | --- | --- | --- | --- |
-| Observation catalog | Available, [audited](#audit-of-the-tycho-log-records) | [Release 1.4.1](../resources/catalog/README.md#download) holds 710,213 quantities from Tycho’s four logs, seven supplementary books, and modern optical collections. The records of the four logs are audited and corrected. The [other works](#audit-of-the-other-works) have had three audit passes. The open lists of both audits are closed. Printed predictions and comparisons carry the name of their table or ephemeris. | The [planned acquisitions](data-sources.md#planned-ingestions) |
+| Observation catalog | Available, [audited](#audit-of-the-tycho-log-records) | [Release 1.4.2](../resources/catalog/README.md#download) holds 710,203 quantities from Tycho’s four logs, seven supplementary books, and modern optical collections. The records of the four logs are audited and corrected. The [other works](#audit-of-the-other-works) have had three audit passes. The open lists of both audits are closed. Printed predictions and comparisons carry the name of their table or ephemeris. | The [planned acquisitions](data-sources.md#planned-ingestions) |
 | Mars apparent motion and geometry | Nine oppositions compared | [The 1595 retrograde passage](mars-apparent-motion.md) and [the oppositions of 1580 to 1600](mars-oppositions.md) compare Tycho’s reductions with four constructions and the JPL DE441 ephemeris. | The 1600 opposition, once the calendar of its entries is recorded |
 | Historical model comparison | Printed predictions compared | The [printed predictions study](printed-predictions.md) compares every table and ephemeris position the logs print for the five planets with the log and DE441. The opposition study covers Mars near opposition. | The Moon, once the hours of its entries are recorded, then independently reconstructed tables and Ursus’s formulation where the sources permit |
 | Mars, Jupiter, and Saturn parallax | One campaign tested | [Recorded and modern corrections](planetary-parallax-comparisons.md) are compared. [The Mars-to-star distances of 1587](mars-parallax-1587.md) are tested for a parallax. | The campaign of 1582 and 1583, then parallax feasibility |
@@ -24,7 +24,7 @@ Last updated November 28, 2026.
 
 ## State of the catalog rows
 
-Of the 150,268 quantities from Tycho’s four logs in release 1.4.1:
+Of the 150,268 quantities from Tycho’s four logs in release 1.4.2:
 
 | State | Quantities | Share |
 | --- | ---: | ---: |
@@ -604,8 +604,40 @@ published. The edition findings give the counts and the open places for the
 [*Progymnasmata*](edition-findings.md#progymnasmata-the-edition-rebuilt-on-november-27-2026)
 and the
 [*Astronomia Danica*](edition-findings.md#astronomia-danica-the-edition-rebuilt-on-november-27-2026).
-The other five books and the logs mark such corrections too, and their
-values still follow the printed figure.
+
+Release 1.4.2 follows the same marks in the other editions. 337 readings of
+Origanus, of Riccioli’s two books, and of Snellius take the expression that
+their line prints with its mark. 314 change their value, 22 gain one, and
+one stays without a value because the corrected cell gives no unit. In
+Tycho’s logs the marks are the Corrigenda that volume X prints for its own
+pages, on pp. 429–431. 61 readings take them: 14 are typed and change their
+value, and 47 have no type yet and keep no value. The marks in Ursus’s book,
+and the other marks of the logs, correct words or stand on figures that the
+catalog does not hold as a reading. The two rebuilt editions were rebuilt
+again on November 29, 2026, after their open places and queried corrections
+were read on the scans. 51 of their readings take the line as it now stands,
+and ten records of a figure that the edition no longer gives beside its
+reading left the catalog. 13 records of an editor’s own figure that were
+typed as inputs of a calculation are now editorial variants or additions.
+
+**Corrections not yet followed.** Thirteen readings keep the printed figure
+beside a correction that the catalog cannot yet apply.
+
+- Eight readings of Origanus and Riccioli where the correction cannot be set
+  against the figure number for number: it changes part of a number that
+  carries a fraction, the reading spans two cells or holds two numbers, or
+  the printed figure cannot be read.
+- Two places where one correction does not answer to one reading. In
+  Origanus (p. 221) the mark gives 311° 29′ without the seconds of the
+  printed 311° 25′ 55″, as the
+  [edition findings](edition-findings.md#origanus-a-correction-without-its-seconds-p221)
+  describe. In the *Almagestum Novum* (p. 82) one mark corrects two figures
+  at once, “20 or 25” to “40 or 50”.
+- The Sun’s longitude on X p. 363, printed as 15 43 33 ♉ and corrected to
+  15 43 13. The reading has its type from a review of the log, and an
+  edition reading cannot yet carry that review.
+- Two values on X p. 218 that have no type yet, where the Corrigenda change
+  the sign of the zodiac from ♉ to ♈.
 
 **The modern collections.** A sample of observations of each body in each
 collection was compared with the apparent place from JPL Horizons. The median
@@ -644,16 +676,17 @@ The second pass tested what the first had skipped and found no further fault.
 
 **Waiting on the edition.**
 
-- Five readings of the *Progymnasmata* whose line prints a letter for a
-  figure, a queried figure, or an unresolved alternative. Each keeps its
-  expression and no value. The
+- Three readings of the *Progymnasmata* whose line prints a letter for a
+  figure or an unresolved alternative. Each keeps its expression and no
+  value. The
   [edition findings](edition-findings.md#progymnasmata-the-edition-rebuilt-on-november-27-2026)
   list them.
-- 46 corrections that the two rebuilt editions mark as queried. The readings
-  keep the printed figure.
+- 25 corrections that the editions still mark as queried after the scans
+  were read: 15 in the *Astronomia Danica*, 7 in the *Progymnasmata*, and 3
+  in the *Almagestum Novum*. The readings keep the printed figure.
 - The interval in Longomontanus that the edition gave as “45 days 3 minutes
-  42 [seconds]” is corrected in the rebuilt edition, and release 1.4.1 holds
-  it as 45 days 3 hours 42 minutes.
+  42 [seconds]” is corrected in the rebuilt edition, and the catalog holds
+  both statements of it as 45 days 3 hours 42 minutes.
 
 **Suspected problems of the sources.** The audit met 29 places where a
 printed value is in doubt, listed in the
@@ -727,6 +760,8 @@ Alphonsine ones of 1586 to 1595 run 2.2° to 3.2° ahead of it and the
 Copernican ones stay within 12′. For September 27, 1591 the log now has two
 longitudes of Venus 3° apart. The study counts both, which moves the two
 predictions of that day from about 31′ behind the log to about 121′ behind.
+On release 1.4.2 all seven selections write the same inputs. No study cites
+a reading that the release changed or withdrew.
 
 ## Milestones
 
@@ -745,6 +780,7 @@ The research program gives each milestone’s
 
 | Date | Result |
 | --- | --- |
+| November 29, 2026 | Catalog 1.4.2: the editor’s corrections in Origanus, Riccioli, Snellius, and Tycho’s logs, and the two rebuilt editions read again after their open places were checked on the scans. 449 readings take the expression that their line prints, 350 change their value, and 45 gain one. Ten records of a figure that the rebuilt editions no longer give beside its reading leave the catalog. The release check recomputes corrected values from the corrected figure. No study input changes. 710,203 quantities and 115,972 source groups. |
 | November 28, 2026 | Catalog 1.4.1: the *Astronomia Danica* and the *Progymnasmata* read again from their rebuilt editions. 281 readings take the expression that their line now prints, and 143 figures and 6 signs follow the editor’s correction printed beside them. 20 readings are added. In Tycho’s logs 1,292 values that print a sign of the zodiac become longitudes within that sign. 17 longitudes get back the sign that release 1.4.0 had dropped from `normalized_json`. 710,213 quantities and 115,972 source groups. |
 | November 28, 2026 | [Printed predictions](printed-predictions.md) on release 1.4.1: 84 more predictions, 612 in all, and 108 more values of the log. Saturn’s longitudes are measured from the log. [Mars oppositions](mars-oppositions.md): the 1585 curves follow the rebuilt edition’s reading of their anchor. |
 | November 27, 2026 | Catalog 1.4.0: the table or ephemeris behind the printed predictions and comparisons. 5,017 take the name that their page prints, in the new `model_name` column, and 482 are recorded with the wording of a page that names none. Of 7,277 predictions and 2,188 comparisons, 6,851 and 1,883 carry a name. The CSV is downloaded compressed. No printed expression, exact value, date, or identity changed. 710,195 quantities and 115,972 source groups. |
@@ -780,13 +816,12 @@ The [catalog release notes](../CHANGELOG.md) describe each release.
 
 ## Next up
 
-1. **Editor’s corrections in the other editions.** Release 1.4.1 follows the
-   corrections that the rebuilt editions of the *Astronomia Danica* and the
-   *Progymnasmata* set beside a printed figure. The other five books and the
-   logs mark about 530 corrected figures, and their values still follow the
-   print. Read the scan for the
-   [open places of the two rebuilt editions](edition-findings.md#astronomia-danica-the-edition-rebuilt-on-november-27-2026),
-   beginning with row III of the table of oppositions.
+1. **Corrections not yet followed.** Release 1.4.2 follows the editor’s
+   corrections in every edition and in the logs.
+   [Thirteen readings](#audit-of-the-other-works) still keep the printed
+   figure beside a correction. Let an edition reading carry the review of a
+   log value, beginning with the Sun’s longitude on X p. 363, and settle the
+   correction of Origanus p. 221 with the edition.
 2. **Three places in the Mars entries of 1595.** Read the printed pages for
    the distances from Aldebaran on XII pp. 443 and 444 and for the clock on
    p. 446, which the [Kassel study](mars-kassel.md#values-set-aside) sets

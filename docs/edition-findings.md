@@ -52,6 +52,15 @@ and ♏. The catalog preserves both printed headers and their qualifications;
 it does not replace the numerical entries or infer their argument signs from
 the size of the values. See the [published source directory](sources.md).
 
+### Origanus: a correction without its seconds, p.221
+
+In a table on printed p.221 the edition gives one cell as “311° 25′ 55″
+[recte: 311° 29′]”. The mark states the corrected degrees and minutes and
+leaves out the seconds. The corrected difference in the row above and the
+difference beside the cell both lead to 311° 29′ 55″. The catalog does not
+take a figure that the mark does not state. The reading keeps 311° 25′ 55″
+until the edition gives the corrected figure in full.
+
 ## Progymnasmata
 
 ### Progymnasmata: minute panel described as hours
@@ -164,14 +173,30 @@ The catalog does not apply every mark.
   as a separate record beside it.
 - On p.517 the mark corrects “two degrees” to “twenty-two degrees” in words.
   The reading keeps 2° and a separate record holds 22°.
-- On p.123 the mark gives the Sun’s place in another form, a count of signs
-  for degrees within Aries. The reading keeps the printed place.
+- On p.123 a mark gave the Sun’s place in another form, a count of signs for
+  degrees within Aries. The scan prints ♈ 5° 7′ 26″. The edition rebuilt on
+  November 29 withdraws the mark, and the record of its figure left the
+  catalog.
 
-Five places need a decision of the edition before the catalog can read them:
-the letters that stand for figures in “34 / 1S [recte: 18] //” (p.23) and
-“106° c [recte: 0]′” (p.546), the queried figures of “172° 39′ 1[?]25 [recte:
-25]″” (p.88) and “25 [recte: 52]′ 35 [?]″” in the table of lunar parallaxes,
-and the alternative “⟦⅘/⁴⁄₃⟧” on p.632. Each keeps its expression and no value.
+Release 1.4.1 left five places open: the letters that stand for figures in
+“34 / 1S [recte: 18] //” (p.23) and “106° c [recte: 0]′” (p.546), the queried
+figures of “172° 39′ 1[?]25 [recte: 25]″” (p.88) and “25 [recte: 52]′ 35 [?]″”
+in the table of lunar parallaxes, and the alternative “⟦⅘/⁴⁄₃⟧” on p.632.
+
+The edition was rebuilt again on November 29, 2026, after its queried
+corrections and these places were read on the scan. Release 1.4.2 gives 32
+readings the line as it now stands. 11 change their value, 16 gain one, and
+5 keep theirs. Twelve follow a correction that the edition no longer
+queries, as in “8 | 72 [recte: 22] | 46 | 36”. Two of the five places are
+read. The cell on p.88 is 172° 39′ 25″, where a stray stroke stood before
+the 25, and the cell of the table of lunar parallaxes is “25 [recte: 52]′
+35″.” Six records of a figure that the edition no longer gives beside its
+reading left the catalog. Seven corrections stay queried.
+
+Three places stay open. The type prints letters for the figures on p.23 and
+p.546. Their marks stand, and the catalog cannot yet set a correction
+against a letter. The scan does not settle the alternative on p.632. Each
+keeps its expression and no value.
 
 ### Progymnasmata: unit marks in the hourly table of the Sun’s mean motion, p.59
 
@@ -545,19 +570,34 @@ the longitude and latitude found from them. Nine are worked times and arcs of
 an eclipse (p.311). The others are single values on pp.175, 188, 228,
 297, and 309, and on p.40 of the appended tract on comets.
 
-Four places are open.
+The edition was rebuilt again on November 29, 2026, after its queried
+corrections and the places that release 1.4.1 left open were read on the
+scan. Release 1.4.2 gives 19 readings the line as it now stands. 11 change
+their value, 7 gain one, and one keeps its value. Nine follow a correction
+that the edition no longer queries, as in “353 69 [recte: 353 59]” (p.72).
+On p.263 the page prints three cells with slipped spacing. They are now 2 42
+21, 2 37 51, and 2 33 18, where the catalog held 24 2 21, 23 7 51, and 23 3
+18. The interval that p.180 prints as *178 hor. 10 min. ⅖* is now “178 hours
+10 minutes ⅖ [recte: 178 days 10⅖ hours]”, with its value unchanged. Four
+records of a figure that the edition no longer gives beside its reading left
+the catalog, and 15 corrections stay queried.
+
+Three places are open.
 
 - Row III of the table of oppositions (p.342, January 30, 1585) gives the
   observed longitude as ♌ 21 35⅙, the computed one as ♌ 21 37, and their
-  difference as “0⅚ +”. The two longitudes differ by 1⅚. Rows IV, VIII, and
-  XII agree with their own figures. The row has not been read on a scan.
-- On p.185 the edition gives a time as “4⅔ hours” and quotes the Latin as
-  “H. 4¼”.
+  difference as “0⅚ +”. The two longitudes differ by 1⅚. The scan prints all
+  three cells as the edition has them, and every other row of the table
+  subtracts correctly. The page does not show which cell is wrong, and the
+  catalog keeps all three as printed.
 - On p.297 the attenuation of the shadow’s diameter is given as “about 8⅚
-  gr. of the Earth’s semidiameter”. The unit is not established, and the reading keeps
-  no value.
+  gr. of the Earth’s semidiameter”. The scan reads *8⅚ gr. semid. terræ*.
+  The unit is not established, and the reading keeps no value.
 - On p.254 the Sun’s place “3° ⅗ of Pisces” is held as two records, 3° and
   ⅗.
+
+On p.185 the scan prints *H. 4⅔*, as the edition translates it. The Latin
+that the edition quoted, “H. 4¼”, was wrong and is corrected.
 
 ### Astronomia Danica: an interval stated twice, p.179
 
@@ -570,7 +610,9 @@ The scan settles it. At the head of printed p.180 the first statement reads
 statement of the edition had lost the hours. This was an error of the edition,
 not of the print. The edition rebuilt on November 27, 2026 restores them, and
 release 1.4.1 holds the second statement as 45 days 3 hours 42 minutes. The
-first keeps the edition’s wording, with its note, and no value.
+first kept the edition’s wording, with its note, and no value. The edition
+rebuilt on November 29 gives it in full as well, and release 1.4.2 holds
+both statements.
 
 ### Astronomia Danica: suspected unit of a lunar motion, p.317
 
