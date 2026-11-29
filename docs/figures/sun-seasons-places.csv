@@ -1,0 +1,17 @@
+place,reduction,years,days,mean_hours,standard_error_hours
+vernal equinox,Tycho's corrections,7,43,-2.97,0.12
+vernal equinox,His refraction without his parallax,7,43,-0.45,0.12
+vernal equinox,Modern corrections with his pole altitude,7,43,0.14,0.13
+vernal equinox,Modern corrections and latitude,7,43,0.42,0.13
+15 Taurus,Tycho's corrections,6,44,-1.79,0.18
+15 Taurus,His refraction without his parallax,6,44,0.86,0.20
+15 Taurus,Modern corrections with his pole altitude,6,44,0.02,0.17
+15 Taurus,Modern corrections and latitude,6,44,0.41,0.18
+15 Leo,Tycho's corrections,8,34,1.93,0.17
+15 Leo,His refraction without his parallax,8,34,-0.83,0.20
+15 Leo,Modern corrections with his pole altitude,8,34,0.05,0.18
+15 Leo,Modern corrections and latitude,8,34,-0.34,0.19
+autumnal equinox,Tycho's corrections,9,46,2.78,0.14
+autumnal equinox,His refraction without his parallax,9,46,0.25,0.13
+autumnal equinox,Modern corrections with his pole altitude,9,46,-0.33,0.14
+autumnal equinox,Modern corrections and latitude,9,46,-0.62,0.14

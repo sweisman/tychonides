@@ -1,0 +1,7 @@
+sample,measurements,mean_arcsec,median_arcsec,standard_error_arcsec,mean_minus_cone_arcsec,mean_minus_modern_shadow_arcsec,median_minus_modern_shadow_arcsec,mean_minus_tycho_table_arcsec,mean_minus_riccioli_table_arcsec,solar_parallax_from_mean_arcsec,solar_parallax_from_median_arcsec
+Tycho's digits,4,2383,2357,39,39,-8,-21,-199,14,48,34
+"1642, length of the partial eclipse",14,2623,2627,74,89,38,42,-60,-1,98,102
+"1642, length of the partial eclipse, without Pisa",13,2689,2642,36,155,104,58,6,65,163,117
+"1642, length of the total phase",12,2528,2554,32,-6,-57,-30,-154,-96,3,29
+"1642, both lengths",26,2579,2590,43,45,-5,5,-103,-45,54,65
+"1642, both lengths, without Pisa",25,2612,2595,29,78,27,11,-71,-13,86,70

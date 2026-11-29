@@ -1,0 +1,19 @@
+interval,basis,years,mean_days,standard_error_hours,minus_de441_hours,minus_printed_hours
+vernal to autumnal equinox,Printed,,186.7708,,5.91,0.00
+vernal to autumnal equinox,"DE441, same years",6,186.5244,0.05,0.00,-5.91
+vernal to autumnal equinox,"Log, tycho's corrections",6,186.7553,0.15,5.54,-0.37
+vernal to autumnal equinox,"Log, his refraction without his parallax",6,186.5454,0.13,0.50,-5.41
+vernal to autumnal equinox,"Log, modern corrections with his pole altitude",6,186.4969,0.15,-0.66,-6.57
+vernal to autumnal equinox,"Log, modern corrections and latitude",6,186.4732,0.15,-1.23,-7.14
+vernal equinox to 15 Taurus,Printed,,46.1215,,1.18,0.00
+vernal equinox to 15 Taurus,"DE441, same years",5,46.0725,0.03,0.00,-1.18
+vernal equinox to 15 Taurus,"Log, tycho's corrections",5,46.1153,0.11,1.03,-0.15
+vernal equinox to 15 Taurus,"Log, his refraction without his parallax",5,46.1191,0.15,1.12,-0.06
+vernal equinox to 15 Taurus,"Log, modern corrections with his pole altitude",5,46.0616,0.09,-0.26,-1.44
+vernal equinox to 15 Taurus,"Log, modern corrections and latitude",5,46.0658,0.10,-0.16,-1.34
+15 Leo to autumnal equinox,Printed,,46.4028,,1.04,0.00
+15 Leo to autumnal equinox,"DE441, same years",8,46.3596,0.03,0.00,-1.04
+15 Leo to autumnal equinox,"Log, tycho's corrections",8,46.3919,0.19,0.77,-0.26
+15 Leo to autumnal equinox,"Log, his refraction without his parallax",8,46.4018,0.19,1.01,-0.02
+15 Leo to autumnal equinox,"Log, modern corrections with his pole altitude",8,46.3407,0.19,-0.45,-1.49
+15 Leo to autumnal equinox,"Log, modern corrections and latitude",8,46.3449,0.20,-0.35,-1.39

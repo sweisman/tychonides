@@ -1,0 +1,6 @@
+eclipse,calendar,middle_jd_ut,least_separation_arcsec,moon_semidiameter_arcsec,moon_parallax_arcsec,sun_semidiameter_arcsec,sun_parallax_arcsec,cone_arcsec,modern_shadow_arcsec,partial_minutes,total_minutes,moon_anomaly_from_apogee,sun_anomaly_from_apogee,tycho_table_arcsec,riccioli_table_arcsec
+1578-09-15,Julian,2297680.5132,2923,895.3,3285.5,959.0,8.8,2335,2382,105.7,0.0,317,89,2574,2355
+1587-09-06,Julian,2300958.3492,1947,905.9,3324.3,956.4,8.8,2377,2424,187.8,0.0,302,79,2599,2412
+1592-06-14,Julian,2302701.4015,2006,891.1,3270.1,943.7,8.6,2335,2382,185.9,0.0,35,357,2598,2372
+1598-02-09,Julian,2304768.7316,1492,895.9,3287.8,968.9,8.9,2328,2374,207.7,0.0,44,235,2557,2336
+1642-04-14,Gregorian,2320892.5774,509,948.3,3480.0,954.9,8.8,2534,2585,220.3,98.0,102,286,2682,2624

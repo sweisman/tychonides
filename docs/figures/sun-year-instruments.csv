@@ -1,0 +1,9 @@
+instrument,readings,median_arcsec,low_readings,low_median_arcsec,middle_readings,middle_median_arcsec,high_readings,high_median_arcsec
+Tychonic quadrant,158,-26.1,47,-64.7,43,-34.3,68,2.2
+mural quadrant,98,-13.4,16,-39.3,35,-16.7,47,1.4
+new sextant,30,-34.5,15,-54.3,9,-13.5,6,-28.2
+not named,812,-22.5,262,-46.2,252,-32.2,298,0.2
+revolving azimuthal quadrant,3,-86.5,3,-86.5,0,,0,
+revolving quadrant,414,-28.9,117,-14.6,127,-41.0,170,-25.7
+sextant,10,-25.3,5,-23.3,2,-14.9,3,-27.3
+steel instrument,313,-24.1,95,-14.0,99,-32.6,119,-25.7

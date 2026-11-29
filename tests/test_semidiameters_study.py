@@ -91,6 +91,35 @@ class SemidiameterStudyTests(unittest.TestCase):
         # At an eccentricity of 0.03 the Sun stands at 1.03 and 0.97 of its mean distance.
         self.assertAlmostEqual(semidiameters.swell(0.03), 1.03 / 0.97)
 
+    def test_tychos_column_for_copernicus_holds_the_distances_of_his_book(self):
+        import semidiameters
+
+        moon = {
+            (row["model"], row["disposition"]): float(row["distance_radii"])
+            for row in semidiameters.study()[2]
+        }
+        book = semidiameters.COPERNICUS
+        self.assertAlmostEqual(moon["Copernicus", "most remote"], book["moon most remote"], 4)
+        self.assertAlmostEqual(moon["Copernicus", "nearest"], book["moon nearest"], 4)
+
+    def test_copernicus_shadows_follow_his_ratio_to_the_moon(self):
+        import semidiameters
+
+        book = semidiameters.COPERNICUS
+        # The shadow is to the Moon as 403 to 150, and the Moon is 30′ and 35′ 38″ across.
+        self.assertAlmostEqual(book["shadow ratio"] * 1800 / 2, book["shadow most remote"])
+        self.assertAlmostEqual(book["shadow ratio"] * 2138 / 2, book["shadow nearest"], delta=0.1)
+
+    def test_the_shadow_of_copernicus_demonstration_is_the_cone(self):
+        import semidiameters
+
+        shadow = {row["case"]: row for row in semidiameters.study()[3]}
+        self.assertEqual(shadow["Copernicus, Moon most remote"]["shadow_arcsec"], "2418.0")
+        self.assertEqual(shadow["Copernicus, Moon nearest"]["shadow_arcsec"], "2872.0")
+        row = shadow["Copernicus, Moon at 62 radii"]
+        self.assertEqual(row["sun_parallax_arcsec"], "175.0")
+        self.assertLess(abs(float(row["shadow_minus_cone_arcsec"])), 5)
+
     def test_two_columns_are_compared_only_where_both_have_a_value(self):
         import semidiameters
 

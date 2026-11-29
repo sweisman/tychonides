@@ -43,12 +43,19 @@ measures the tables of his day and a modern ephemeris from Tycho’s Mars
 longitudes. The [printed predictions study](docs/printed-predictions.md) does
 the same for every planet the logs compare with a table. The
 [solar theory study](docs/solar-theory.md) rebuilds Tycho’s apogee and
-eccentricity from his printed equinoxes. The
+eccentricity from his printed equinoxes, and the
+[seasons study](docs/sun-seasons.md) rebuilds them from the noon altitudes in
+his logs. The [whole-year study](docs/sun-year.md) measures the modern Sun and
+his corrections from every noon altitude of the Sun in the logs. The
 [solstice study](docs/solstice-altitudes.md) finds the obliquity and the Sun’s
 parallax from his noon altitudes, and the
 [semidiameter study](docs/semidiameters.md) tests his printed sizes of the Sun
-and of the Earth’s shadow. The [obliquity study](docs/obliquity-history.md)
-sets the values reported from antiquity to 1650 beside the modern obliquity.
+and of the Earth’s shadow. The [diameter study](docs/sun-diameter.md) sets the
+Sun’s size by author and by measurement beside the modern Sun. The
+[eclipse study](docs/eclipse-shadow.md) measures the Earth’s shadow from
+eclipses that Tycho lists and from the timed eclipse of 1642. The
+[obliquity study](docs/obliquity-history.md) sets the values reported from
+antiquity to 1650 beside the modern obliquity.
 The
 [refraction study](docs/refraction-tables.md) sets the printed tables of Tycho
 and Riccioli beside modern refraction. The

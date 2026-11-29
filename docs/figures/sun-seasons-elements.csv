@@ -1,0 +1,13 @@
+basis,place,apogee_degrees,eccentricity,greatest_equation_arcmin
+Printed intervals,15 Taurus,95.51,0.03585,123.3
+Printed intervals,15 Leo,95.44,0.03585,123.3
+"DE441, same years",15 Taurus,96.39,0.03378,116.1
+"DE441, same years",15 Leo,95.49,0.03372,115.9
+"Log, tycho's corrections",15 Taurus,95.69,0.03573,122.8
+"Log, tycho's corrections",15 Leo,95.12,0.03569,122.7
+"Log, his refraction without his parallax",15 Taurus,94.58,0.03386,116.4
+"Log, his refraction without his parallax",15 Leo,97.05,0.03400,116.9
+"Log, modern corrections with his pole altitude",15 Taurus,96.72,0.03356,115.4
+"Log, modern corrections with his pole altitude",15 Leo,94.91,0.03345,115.0
+"Log, modern corrections and latitude",15 Taurus,96.44,0.03334,114.6
+"Log, modern corrections and latitude",15 Leo,95.26,0.03327,114.4

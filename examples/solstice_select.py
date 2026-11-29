@@ -88,8 +88,11 @@ def instrument(label):
     return next(name for position, name in found if position <= place < position + len(name))
 
 
-def select(db):
-    """Selected readings, and the other dated altitudes of the windows grouped by reason."""
+def select(db, season=season):
+    """Selected readings, and the other dated altitudes of the windows grouped by reason.
+
+    Another study passes its own rule for the window that holds a date.
+    """
     rows, excluded = [], collections.Counter()
     for identifier, source, page, line, role, expression, exact, unit in db.execute(QUERY):
         when, _daypart, _calendar, reason = date_claim(db, identifier)

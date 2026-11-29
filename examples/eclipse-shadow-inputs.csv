@@ -1,0 +1,63 @@
+group,row,panel,id,source_id,printed_page,quantity,expression,value_exact,unit
+Tycho's list,1578-09-15,clock,assertion-sbrahe-progymnasmata-erara-3737b79a00b4d35a0bd9,brahe-progymnasmata-erara,2,recorded_clock,13^h^ 17^m^,47820,second_of_time
+Tycho's list,1578-09-15,digits,assertion-sbrahe-progymnasmata-erara-e445b6dd63ae45c4e6f5,brahe-progymnasmata-erara,2,eclipse_extent,2½,5/2,source_eclipse_point
+Tycho's list,1587-09-06,clock,assertion-sbrahe-progymnasmata-erara-c14999ca08a596f2f473,brahe-progymnasmata-erara,2,recorded_clock,9^h^ 16^m^,33360,second_of_time
+Tycho's list,1587-09-06,digits,assertion-sbrahe-progymnasmata-erara-647848dbd03c2cdfdbee,brahe-progymnasmata-erara,2,eclipse_extent,9 45,39/4,source_eclipse_point
+Tycho's list,1592-06-14,clock,assertion-sbrahe-progymnasmata-erara-c1abe16aaf587822c8d6,brahe-progymnasmata-erara,2,recorded_clock,10^h^ 16^m^,36960,second_of_time
+Tycho's list,1592-06-14,digits,assertion-sbrahe-progymnasmata-erara-04909fd76bd0ed4d9572,brahe-progymnasmata-erara,2,eclipse_extent,8 0,8,source_eclipse_point
+Tycho's list,1598-02-09,clock,assertion-sbrahe-progymnasmata-erara-018762b0588b9a734c53,brahe-progymnasmata-erara,2,recorded_clock,18^h^ 7^m^,65220,second_of_time
+Tycho's list,1598-02-09,digits,assertion-sbrahe-progymnasmata-erara-d140668dff3c314f1077,brahe-progymnasmata-erara,2,eclipse_extent,11 30,23/2,source_eclipse_point
+eclipse of 1642,"Bullialdus, Parisijs",beginning,assertion-sriccioli-astronomia-reformata-3ee268368aa1b731478d,riccioli-astronomia-reformata,103,recorded_clock,12 10,43800,second_of_time
+eclipse of 1642,"Bullialdus, Parisijs",emersion,assertion-sriccioli-astronomia-reformata-d6042937d21f11b3e7e6,riccioli-astronomia-reformata,103,recorded_clock,14 47,53220,second_of_time
+eclipse of 1642,"Bullialdus, Parisijs",end,assertion-sriccioli-astronomia-reformata-5bb8cba50abbb237a0a1,riccioli-astronomia-reformata,103,recorded_clock,15 51,57060,second_of_time
+eclipse of 1642,"Bullialdus, Parisijs",immersion,assertion-sriccioli-astronomia-reformata-ce945da118482a2c2ab6,riccioli-astronomia-reformata,103,recorded_clock,13 11,47460,second_of_time
+eclipse of 1642,"D. Vincentius Reiner., Pisis",beginning,assertion-sriccioli-astronomia-reformata-9ad657237cde07216ba8,riccioli-astronomia-reformata,103,recorded_clock,12 33¹⁄₁₀,45186,second_of_time
+eclipse of 1642,"D. Vincentius Reiner., Pisis",end,assertion-sriccioli-astronomia-reformata-5482c23124ccbf2895a2,riccioli-astronomia-reformata,103,recorded_clock,15 21⅓,55280,second_of_time
+eclipse of 1642,"D. Vincentius Reiner., Pisis",immersion,assertion-sriccioli-astronomia-reformata-03b936c9b6c4950540c0,riccioli-astronomia-reformata,103,recorded_clock,13 49⅓,49760,second_of_time
+eclipse of 1642,"Ego, & P. Grimaldus, Bononiæ",beginning,assertion-sriccioli-astronomia-reformata-ff3fcc1d4484cfdb759b,riccioli-astronomia-reformata,103,recorded_clock,12 48,46080,second_of_time
+eclipse of 1642,"Ego, & P. Grimaldus, Bononiæ",emersion,assertion-sriccioli-astronomia-reformata-ea458308b5e963378cbd,riccioli-astronomia-reformata,103,recorded_clock,15 36⅓,56180,second_of_time
+eclipse of 1642,"Ego, & P. Grimaldus, Bononiæ",end,assertion-sriccioli-astronomia-reformata-755d11b3f35d9b01f7e4,riccioli-astronomia-reformata,103,recorded_clock,16 40½,60030,second_of_time
+eclipse of 1642,"Ego, & P. Grimaldus, Bononiæ",immersion,assertion-sriccioli-astronomia-reformata-77b8cf57b1a06bd7c780,riccioli-astronomia-reformata,103,recorded_clock,13 52,49920,second_of_time
+eclipse of 1642,"Eychstadius, Stetini",beginning,assertion-sriccioli-astronomia-reformata-1faf47e74e529ae8f8ec,riccioli-astronomia-reformata,103,recorded_clock,12 58,46680,second_of_time
+eclipse of 1642,"Eychstadius, Stetini",emersion,assertion-sriccioli-astronomia-reformata-05bb24c68deac1aeb036,riccioli-astronomia-reformata,103,recorded_clock,15 40,56400,second_of_time
+eclipse of 1642,"Eychstadius, Stetini",end,assertion-sriccioli-astronomia-reformata-007e0dc6307ad299671e,riccioli-astronomia-reformata,103,recorded_clock,16 38,59880,second_of_time
+eclipse of 1642,"Eychstadius, Stetini",immersion,assertion-sriccioli-astronomia-reformata-c441828a0cd2766fb0a9,riccioli-astronomia-reformata,103,recorded_clock,13 56,50160,second_of_time
+eclipse of 1642,"Gassendi, Parisijs",beginning,assertion-sriccioli-astronomia-reformata-1c5085e3cbf7e2f4d9ae,riccioli-astronomia-reformata,103,recorded_clock,12 10,43800,second_of_time
+eclipse of 1642,"Gassendi, Parisijs",emersion,assertion-sriccioli-astronomia-reformata-185ecf7a4bea98983ee1,riccioli-astronomia-reformata,103,recorded_clock,14 47,53220,second_of_time
+eclipse of 1642,"Gassendi, Parisijs",end,assertion-sriccioli-astronomia-reformata-4f6a84d3a15e5e40d1b9,riccioli-astronomia-reformata,103,recorded_clock,15 48,56880,second_of_time
+eclipse of 1642,"Gassendi, Parisijs",immersion,assertion-sriccioli-astronomia-reformata-060930073ed596a58510,riccioli-astronomia-reformata,103,recorded_clock,13 11,47460,second_of_time
+eclipse of 1642,"Heuelius, Dantisci",beginning,assertion-sriccioli-astronomia-reformata-bf005a6bb32e1b3e2d9d,riccioli-astronomia-reformata,103,recorded_clock,13 13 ⅔,47620,second_of_time
+eclipse of 1642,"Heuelius, Dantisci",emersion,assertion-sriccioli-astronomia-reformata-4a8b83636d620e0dfdee,riccioli-astronomia-reformata,103,recorded_clock,15 53⅓,57200,second_of_time
+eclipse of 1642,"Heuelius, Dantisci",end,assertion-sriccioli-astronomia-reformata-5074199bab76043cf351,riccioli-astronomia-reformata,103,recorded_clock,16 55½,60930,second_of_time
+eclipse of 1642,"Heuelius, Dantisci",immersion,assertion-sriccioli-astronomia-reformata-ceed576d70e4b2753636,riccioli-astronomia-reformata,103,recorded_clock,14 22,51720,second_of_time
+eclipse of 1642,"Innominatus, Leydæ",beginning,assertion-sriccioli-astronomia-reformata-27cf2fcea690f43b8a45,riccioli-astronomia-reformata,103,recorded_clock,12 0 ⅕,43212,second_of_time
+eclipse of 1642,"Innominatus, Leydæ",end,assertion-sriccioli-astronomia-reformata-b348f04437020c9c326e,riccioli-astronomia-reformata,103,recorded_clock,16 2½,57750,second_of_time
+eclipse of 1642,"Innominatus, Leydæ",immersion,assertion-sriccioli-astronomia-reformata-7159ba5608e1c75e8c20,riccioli-astronomia-reformata,103,recorded_clock,13 14⅗,47676,second_of_time
+eclipse of 1642,"P. Georg. Furnier, Parisijs",beginning,assertion-sriccioli-astronomia-reformata-a785b73578d7997c04e0,riccioli-astronomia-reformata,103,recorded_clock,12 9,43740,second_of_time
+eclipse of 1642,"P. Georg. Furnier, Parisijs",emersion,assertion-sriccioli-astronomia-reformata-713e51a91b2c38238faf,riccioli-astronomia-reformata,103,recorded_clock,14 47,53220,second_of_time
+eclipse of 1642,"P. Georg. Furnier, Parisijs",end,assertion-sriccioli-astronomia-reformata-e7ae5f6e9eb6b589c1e9,riccioli-astronomia-reformata,103,recorded_clock,15 51,57060,second_of_time
+eclipse of 1642,"P. Georg. Furnier, Parisijs",immersion,assertion-sriccioli-astronomia-reformata-39ba355a5e7de06ad85c,riccioli-astronomia-reformata,103,recorded_clock,13 11,47460,second_of_time
+eclipse of 1642,"P. Iacob. Viua Soc. Iesu, Ingolstadij",beginning,assertion-sriccioli-astronomia-reformata-6c694cbd43b0fc15d062,riccioli-astronomia-reformata,103,recorded_clock,12 46,45960,second_of_time
+eclipse of 1642,"P. Iacob. Viua Soc. Iesu, Ingolstadij",emersion,assertion-sriccioli-astronomia-reformata-c903372ced0eeaacc76d,riccioli-astronomia-reformata,103,recorded_clock,15 28,55680,second_of_time
+eclipse of 1642,"P. Iacob. Viua Soc. Iesu, Ingolstadij",end,assertion-sriccioli-astronomia-reformata-349beee595e5c359165e,riccioli-astronomia-reformata,103,recorded_clock,16 30,59400,second_of_time
+eclipse of 1642,"P. Iacob. Viua Soc. Iesu, Ingolstadij",immersion,assertion-sriccioli-astronomia-reformata-cf64679eb0e017205c13,riccioli-astronomia-reformata,103,recorded_clock,13 50,49800,second_of_time
+eclipse of 1642,"P. Marcell. Soc. Iesu, Herbipoli",beginning,assertion-sriccioli-astronomia-reformata-7ec77e4f10955ee9f1c8,riccioli-astronomia-reformata,103,recorded_clock,12 33,45180,second_of_time
+eclipse of 1642,"P. Marcell. Soc. Iesu, Herbipoli",emersion,assertion-sriccioli-astronomia-reformata-ee6b0d86a1415cd52d19,riccioli-astronomia-reformata,103,recorded_clock,15 18,55080,second_of_time
+eclipse of 1642,"P. Marcell. Soc. Iesu, Herbipoli",end,assertion-sriccioli-astronomia-reformata-3d818a8c86d70a2ebf99,riccioli-astronomia-reformata,103,recorded_clock,16 32,59520,second_of_time
+eclipse of 1642,"P. Marcell. Soc. Iesu, Herbipoli",immersion,assertion-sriccioli-astronomia-reformata-7a5a19477a7aa5b17309,riccioli-astronomia-reformata,103,recorded_clock,13 58,50280,second_of_time
+eclipse of 1642,"P. Vinc. Maria Grim., Mantuæ",beginning,assertion-sriccioli-astronomia-reformata-791f4f58296858d1550d,riccioli-astronomia-reformata,103,recorded_clock,12 38 ½,45510,second_of_time
+eclipse of 1642,"P. Vinc. Maria Grim., Mantuæ",emersion,assertion-sriccioli-astronomia-reformata-c5dcb3c1939160710bee,riccioli-astronomia-reformata,103,recorded_clock,15 15,54900,second_of_time
+eclipse of 1642,"P. Vinc. Maria Grim., Mantuæ",end,assertion-sriccioli-astronomia-reformata-75e9cb23f51a5415ce1d,riccioli-astronomia-reformata,103,recorded_clock,16 25,59100,second_of_time
+eclipse of 1642,"P. Vinc. Maria Grim., Mantuæ",immersion,assertion-sriccioli-astronomia-reformata-1721ff884ece073b1219,riccioli-astronomia-reformata,103,recorded_clock,13 45⅛,99015/2,second_of_time
+eclipse of 1642,"PP. Curt. & Arzet S.I., Eychstadij",beginning,assertion-sriccioli-astronomia-reformata-665573ff64ed925ebe85,riccioli-astronomia-reformata,103,recorded_clock,12 44,45840,second_of_time
+eclipse of 1642,"PP. Curt. & Arzet S.I., Eychstadij",emersion,assertion-sriccioli-astronomia-reformata-3c0257e23cb410f13c28,riccioli-astronomia-reformata,103,recorded_clock,15 24,55440,second_of_time
+eclipse of 1642,"PP. Curt. & Arzet S.I., Eychstadij",end,assertion-sriccioli-astronomia-reformata-97b31d40892325bdb3df,riccioli-astronomia-reformata,103,recorded_clock,16 32,59520,second_of_time
+eclipse of 1642,"PP. Curt. & Arzet S.I., Eychstadij",immersion,assertion-sriccioli-astronomia-reformata-9563323fbc8ffc03d8f0,riccioli-astronomia-reformata,103,recorded_clock,13 53,49980,second_of_time
+eclipse of 1642,"PP. Soc. Iesu, Paderbonæ",beginning,assertion-sriccioli-astronomia-reformata-b0d0ffc9afa63635bf7a,riccioli-astronomia-reformata,103,recorded_clock,12 15,44100,second_of_time
+eclipse of 1642,"PP. Soc. Iesu, Paderbonæ",emersion,assertion-sriccioli-astronomia-reformata-a9c1a852ba6ba1e80a40,riccioli-astronomia-reformata,103,recorded_clock,15 21,55260,second_of_time
+eclipse of 1642,"PP. Soc. Iesu, Paderbonæ",end,assertion-sriccioli-astronomia-reformata-e5cd6b9089e489862b40,riccioli-astronomia-reformata,103,recorded_clock,16 12,58320,second_of_time
+eclipse of 1642,"PP. Soc. Iesu, Paderbonæ",immersion,assertion-sriccioli-astronomia-reformata-cfd53c5645bee874ce84,riccioli-astronomia-reformata,103,recorded_clock,13 41,49260,second_of_time
+eclipse of 1642,"Vuendelin., Hercij",beginning,assertion-sriccioli-astronomia-reformata-abd7adb378ca74ea3bcf,riccioli-astronomia-reformata,103,recorded_clock,12 3,43380,second_of_time
+eclipse of 1642,"Vuendelin., Hercij",emersion,assertion-sriccioli-astronomia-reformata-9d4c2e035199be2285cb,riccioli-astronomia-reformata,103,recorded_clock,14 43,52980,second_of_time
+eclipse of 1642,"Vuendelin., Hercij",end,assertion-sriccioli-astronomia-reformata-57b086d49f4b8cc8b9d0,riccioli-astronomia-reformata,103,recorded_clock,15 41,56460,second_of_time
+eclipse of 1642,"Vuendelin., Hercij",immersion,assertion-sriccioli-astronomia-reformata-039313683a11cbf25604,riccioli-astronomia-reformata,103,recorded_clock,13 19,47940,second_of_time

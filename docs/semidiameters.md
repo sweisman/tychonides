@@ -41,6 +41,10 @@ parallaxes, and semidiameters.
 - **Read backward, his numbers give a negative solar parallax.** His shadow,
   his solar semidiameter, and his lunar parallax give −1′ 08″ with the Moon
   most remote and −40″ with it nearest.
+- **Copernicus’s shadow stays within 1½′ of his own cone.** In *De
+  revolutionibus* the shadow of his demonstration is 4″ from the cone of his
+  distances, and his shadows for the most remote and the nearest Moon are 48″
+  over it and 1′ 30″ under it. Tycho’s gap of 4′ is not in Copernicus.
 - **The modern Moon and the real shadow give about 1′.** The shadow the Moon
   crosses is about 2% wider than the cone, because the Earth’s atmosphere
   widens it. Read through the same relation, that is a solar parallax of 58″.
@@ -95,7 +99,9 @@ third takes the appendix’s 31′ at perigee and its one minute of variation.
 
 Longomontanus kept Tycho’s column unchanged, twenty years after the appendix.
 Riccioli’s column has the modern swing, and each of its values is about 14″
-smaller than the modern one.
+smaller than the modern one. The [study of the Sun’s diameter](sun-diameter.md)
+follows the Sun’s size through the 28 authors of Riccioli’s table and through
+his own measurements.
 
 Tycho found his eccentricity from the Sun’s unequal motion through the
 seasons, as the [solar-theory study](solar-theory.md) repeats. On a simple
@@ -124,12 +130,16 @@ the table’s variation is zero.
 | Riccioli, Moon most remote | 54′ 02″ | 15′ 30″ | 38′ 42″ | 38′ 59″ | −0′ 17″ | +0′ 10″ |
 | Riccioli, Moon at the mean | 56′ 14″ | 15′ 30″ | 43′ 09″ | 41′ 11″ | +1′ 58″ | +2′ 25″ |
 | Riccioli, Moon nearest | 58′ 58″ | 15′ 30″ | 48′ 55″ | 43′ 55″ | +5′ 00″ | +5′ 27″ |
+| Copernicus, Moon most remote | 52′ 29″ | 15′ 54″ | 40′ 18″ | 39′ 30″ | +0′ 48″ | +3′ 43″ |
+| Copernicus, Moon at 62 radii | 55′ 27″ | 15′ 54″ | 42′ 32″ | 42′ 28″ | +0′ 04″ | +2′ 59″ |
+| Copernicus, Moon nearest | 62′ 21″ | 15′ 54″ | 47′ 52″ | 49′ 22″ | −1′ 30″ | +1′ 25″ |
 | Modern mean Moon, shadow with atmosphere | 57′ 03″ | 16′ 0″ | 42′ 01″ | 41′ 12″ | +0′ 49″ | +0′ 58″ |
 | Tycho’s mean shadow, modern Moon and Sun | 57′ 03″ | 16′ 0″ | 44′ 43″ | 44′ 03″ | +0′ 40″ | +3′ 40″ |
 
 The cone in each of Tycho’s rows uses his 3′ solar parallax, and so does the
 last row. Riccioli’s rows use the parallaxes of the Moon and the Sun that his
-own table prints, the Sun’s at 27″. The modern row uses 8.8″.
+own table prints, the Sun’s at 27″. Copernicus’s rows use the 2′ 55″ that he
+gives for the Sun at apogee. The modern row uses 8.8″.
 
 The last two rows show how the relation behaves. Tycho’s mean shadow is 2′ 42″
 wider than the shadow the Moon really crosses. Set against the modern Moon it
@@ -138,8 +148,27 @@ at the mean is 3′ 48″ larger than the modern one, it implies −1′ 08″. 
 result follows the Moon’s parallax arcminute for arcminute.
 
 The table of the Moon’s distances also carries a column for Copernicus. His
-distances give lunar parallaxes of 52′ 29″, 56′ 50″, and 62′ 21″. The
+distances give lunar parallaxes of 52′ 29″, 56′ 50″, and 62′ 21″. The first
+and the last are the 65½ and 55 8/60 radii of his own book. The
 [Moon table](figures/semidiameters-moon.csv) has all seven values.
+
+### Copernicus’s own shadow
+
+Copernicus’s rows come from *De revolutionibus*, Book IV, chapters 21 to 23.
+He builds the shadow from the same cone. With the Sun at 1,179 radii and the
+Moon at 62, his demonstration gives a shadow of 42′ 32″, and the relation
+above gives 42′ 28″. For the Moon’s other distances he takes the shadow in a
+fixed ratio to the Moon’s diameter, 403 to 150. That gives 40′ 18″ when the
+Moon is most remote and 47′ 52″ when it is nearest. The cone does not keep a
+fixed ratio to the Moon, so those two depart from it by +48″ and −1′ 30″.
+
+His shadow therefore stays within 1½′ of the cone of his own distances, and
+read backward it gives solar parallaxes from 1′ 25″ to 3′ 43″ around his own
+2′ 55″. Tycho’s shadow lies about 4′ inside the cone of his distances at
+every position of the Moon. Tycho kept nearly the same solar parallax and
+placed the most remote Moon at 58 8/60 radii, where Copernicus has 65½. That
+widens the cone by 7′ 38″, and his printed shadow is 2′ 42″ wider than that
+of Copernicus.
 
 ## Longomontanus on the same shadow
 
@@ -200,7 +229,9 @@ in parallax, a sixth of Tycho’s 3′.
 With the Moon most remote his shadow is the cone of his own row within 17″.
 From there it grows about twice as fast as the cone does, and with the Moon
 nearest it is 5′ wider. Read backward, the three rows imply a solar parallax
-of 10″, 2′ 25″, and 5′ 27″. The study does not trace how he built the column.
+of 10″, 2′ 25″, and 5′ 27″. His precepts for the table call the column the
+apparent semidiameter of the shadow where the Moon crosses it, on the
+assumption that the Sun is at apogee. The study does not trace how he built it.
 It records that his shadow, like Tycho’s, is not the cone that his own
 distances give.
 
@@ -219,14 +250,16 @@ about 49″ at the Moon’s mean distance, which the relation would otherwise re
 as solar parallax. An eclipse in which the Moon misses the dark shadow shows
 no edge and cannot serve.
 
-Tycho’s logs record lunar eclipses. The catalog does not yet type their
-phases, so they are not used here.
+The [study of the shadow in observed eclipses](eclipse-shadow.md) measures
+the radius from the digits that Tycho lists for four eclipses and from the
+timings of the eclipse of 1642. Tycho’s logs also record lunar eclipses. The
+catalog does not yet type their phases, so they are not used.
 
 ## Limits
 
-- **Printed values only.** The study does not show how wide the shadow was in
-  any eclipse that Tycho, Longomontanus, or Riccioli saw. It shows what their
-  tables assume.
+- **Printed values only.** This study shows what the tables assume. The
+  [study of observed eclipses](eclipse-shadow.md) measures the shadow in four
+  eclipses that Tycho lists and in one that Riccioli reports.
 - **The Moon’s parallaxes are computed from the printed distances.** The same
   table prints parallaxes, which the catalog holds without a unit. They agree
   with the computed ones at the most remote and mean distances. At the nearest
@@ -247,7 +280,12 @@ phases, so they are not used here.
   of the shadow by one fiftieth. The enlargement varies from one eclipse to
   another by a few tenths of a percent.
 - **Earlier authors enter only through Longomontanus’s list.** The tables of
-  Ptolemy, the Alphonsines, Copernicus, and Reinhold are not in the catalog.
+  Ptolemy, the Alphonsines, and Reinhold are not in the catalog.
+- **Copernicus’s numbers are not in the catalog.** They are constants of the
+  script, read from the first edition of 1543 and checked against a scan of
+  leaves 122 verso to 123 verso. He prints the parallax of the new and full
+  Moon when most remote as 51′ 24″, where his distance of 65½ radii gives
+  52′ 29″. The study uses the distance.
 
 ## Inputs and reproduction
 
@@ -262,7 +300,10 @@ computed shadows, the observed diameter of the shadow, and the five rows of
 the list of authorities. From the
 *Astronomia Reformata* it takes six columns of the table by the anomaly of
 each row. Tycho’s eccentricity and solar parallax come from the
-[solar-theory inputs](../examples/solar-theory-inputs.csv). The
+[solar-theory inputs](../examples/solar-theory-inputs.csv). Copernicus’s
+distances, sizes, and shadows are constants of the analysis script, from
+[*De revolutionibus* (Nuremberg, 1543)](https://commons.wikimedia.org/wiki/File:Nicolai_Copernici_torinensis_De_revolutionibus_orbium_coelestium.djvu),
+Book IV, chapters 21 to 23. The
 [analysis script](../examples/semidiameters.py) runs offline and writes the
 table file, the [Sun’s sizes](figures/semidiameters-sun.csv), the Moon table,
 the [shadow table](figures/semidiameters-shadow.csv),

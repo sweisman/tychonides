@@ -1,0 +1,35 @@
+instrument,year,readings,median_arcsec
+Tychonic quadrant,1586,135,-16.7
+Tychonic quadrant,1587,12,-31.8
+Tychonic quadrant,1590,11,-39.0
+mural quadrant,1590,63,-20.0
+mural quadrant,1591,13,26.5
+mural quadrant,1593,2,106.2
+mural quadrant,1594,5,-13.4
+mural quadrant,1595,15,6.7
+new sextant,1586,22,-43.4
+new sextant,1587,7,-13.5
+new sextant,1590,1,35.4
+not named,1586,7,-77.8
+not named,1587,96,-13.4
+not named,1588,300,-38.4
+not named,1589,332,-6.0
+not named,1590,66,-28.6
+not named,1591,11,26.5
+revolving azimuthal quadrant,1586,3,-86.5
+revolving quadrant,1586,55,-38.0
+revolving quadrant,1587,45,-3.4
+revolving quadrant,1590,104,-42.7
+revolving quadrant,1591,62,-1.1
+revolving quadrant,1592,43,-36.2
+revolving quadrant,1593,17,-27.4
+revolving quadrant,1594,28,-19.7
+revolving quadrant,1595,60,-36.5
+sextant,1586,9,-27.3
+sextant,1587,1,4.4
+steel instrument,1590,102,-35.4
+steel instrument,1591,62,-10.3
+steel instrument,1592,42,-31.1
+steel instrument,1593,18,-9.6
+steel instrument,1594,29,-7.5
+steel instrument,1595,60,-34.4

@@ -19,7 +19,11 @@ observation to measure from, its entry says so. The
 | [Printed predictions for the Moon and planets](#printed-predictions-for-the-moon-and-planets) | Table and ephemeris positions printed in the logs against Tycho’s own values, with a modern ephemeris held to the same test | 1563 to 1601 |
 | [Tycho’s solar theory](#tychos-solar-theory) | His equinoxes, apogee, and eccentricity against a modern ephemeris and his own altitude corrections | 1584 to 1588 |
 | [The Sun at noon on the solstices](#the-sun-at-noon-on-the-solstices) | The obliquity and the Sun’s parallax from Tycho’s meridian altitudes | 1586 to 1595 |
+| [Tycho’s solar theory from his noon altitudes](#tychos-solar-theory-from-his-noon-altitudes) | His equinoxes, intervals, apogee, and eccentricity rebuilt from the Sun’s logged noon altitudes under his corrections and under modern ones | 1586 to 1595 |
+| [The Sun’s noon altitude through the year](#the-suns-noon-altitude-through-the-year) | Every meridian altitude of the Sun in Tycho’s logs against a modern ephemeris, and the correction the readings need beside his and the modern one | 1586 to 1595 |
 | [The Sun’s size and the Earth’s shadow in Tycho’s tables](#the-suns-size-and-the-earths-shadow-in-tychos-tables) | His printed semidiameters, and those of Longomontanus and Riccioli, against the Sun’s distance and the cone of the shadow | 1602 to 1665 |
+| [The Sun’s apparent diameter from Aristarchus to Cassini](#the-suns-apparent-diameter-from-aristarchus-to-cassini) | The Sun’s size by author in Riccioli’s tables, and three measurements at Bologna, against the modern Sun | Antiquity to 1656 |
+| [The Earth’s shadow measured in lunar eclipses](#the-earths-shadow-measured-in-lunar-eclipses) | The shadow from Tycho’s listed eclipse magnitudes and from the timings of the eclipse of 1642, against his table and the modern shadow | 1578–1642 |
 | [The obliquity of the ecliptic from Pytheas to Riccioli](#the-obliquity-of-the-ecliptic-from-pytheas-to-riccioli) | The values in Riccioli’s table against the modern obliquity | 324 BC to 1650 |
 | [Historical refraction tables](#historical-refraction-tables) | The printed tables of Tycho and Riccioli against a modern formula | 1602 and 1665 |
 | [Mars, Jupiter, and Saturn corrections](#mars-jupiter-and-saturn-corrections) | Recorded parallax and refraction against modern values | 1582 to 1599 |
@@ -217,6 +221,84 @@ Every study is computed from the current catalog,
   [parallax table](figures/solstice-altitudes-parallax.csv), the other tables,
   and the figure. A test regenerates the tables.
 
+## Tycho’s solar theory from his noon altitudes
+
+[Read the study](sun-seasons.md)
+
+- **Question.** Do the Sun’s noon altitudes in Tycho’s logs give his printed
+  equinoxes and his eccentricity, and what do the same altitudes give under
+  modern corrections?
+- **Result.** On 175 days of 1586 to 1595 the altitudes, reduced with his 3′
+  parallax and his solar refraction, give the six printed equinoxes of 1586 to
+  1588 within 4 minutes on average and 25 minutes at most. They put the vernal
+  equinox 2.97 hours before JPL DE441 and the autumnal equinox 2.78 hours
+  after it, and his construction then gives an eccentricity of 0.0357 beside
+  his 0.03585. With modern refraction and parallax the same altitudes reach
+  his four places within 0.33 hours of DE441 and give 0.0335, where DE441
+  through the same construction gives 0.0338. His parallax accounts for 5.0 of
+  the 5.5 hours by which his summer half-year is too long.
+- **What it means.** Tycho’s solar theory is 6% too eccentric because of one
+  assumed number, the Sun’s parallax of 3′, and not because of his instruments
+  or his method. Without that parallax his own altitudes and his own
+  construction give the Sun’s seasons to a fraction of an hour and the
+  eccentricity within 1%. Near the equinoxes the altitudes stand about 12″
+  lower than his pole altitude and the modern Sun allow, and the study does
+  not explain that.
+- **Inputs.** 503 meridian altitudes of the Sun from *Opera Omnia* XI and XII,
+  [selected from the catalog](../examples/sun-seasons-altitudes.csv) by their
+  labels and dates, Tycho’s printed constants, equinoxes, intervals, and solar
+  refraction table, and cached JPL Horizons positions of the Sun.
+- **Limits.** DE441 serves as the clock: each arrival is stated against it.
+  The three intervals rest on five to eight years of the log, not on the years
+  of the printed ones. Standard air. Three days stand 5′ to 60′ from the
+  others and are kept as printed; each window gives the median of its days.
+  Which observations Tycho himself used is not known. Another 516 altitudes
+  are left out by their labels.
+- **Rerun.** `python examples/sun_seasons.py --output docs/figures`
+  regenerates the [days](figures/sun-seasons-days.csv), the
+  [arrivals by year](figures/sun-seasons-crossings.csv), the
+  [intervals](figures/sun-seasons-intervals.csv), the
+  [elements](figures/sun-seasons-elements.csv), the other tables, and the
+  figure. A test regenerates the tables.
+
+## The Sun’s noon altitude through the year
+
+[Read the study](sun-year.md)
+
+- **Question.** Through the whole year, how far do Tycho’s noon altitudes of
+  the Sun stand from a modern ephemeris, and what correction for refraction
+  and parallax do they need?
+- **Result.** On 674 days of 1586 to 1595 the median reading is 23.5″ below
+  the JPL DE441 Sun seen through modern refraction and parallax, with a
+  scatter of 35″, and 581 days are within 1′. Above 50° the readings agree
+  within 10″. From 12° to 42° they stand 24″ to 39″ low. The correction they
+  need is within 47″ of the modern one at every altitude and 1′ to 2¾′ from
+  Tycho’s, which raises the Sun above 25° where the readings need it lowered.
+  The departures change with the instrument and the year: the revolving
+  quadrant reads 43″ low in 1590 and 1″ low in 1591.
+- **What it means.** Tycho’s noon altitudes of the Sun are good to about half
+  an arcminute in every season. They agree with the modern Sun and modern
+  refraction far better than with the corrections he printed, so his parallax
+  of 3′ and his solar refraction are not what his own readings need. What
+  remains, about ½′ below 45°, shifts with the instrument and the year, which
+  an error in the modern place of the Sun would not do.
+- **Inputs.** 1,838 meridian altitudes of the Sun from *Opera Omnia* XI and
+  XII, [selected from the catalog](../examples/sun-year-altitudes.csv) by
+  their labels, Tycho’s printed parallax, pole altitude, and solar refraction
+  table, and cached JPL Horizons positions of the Sun.
+- **Limits.** The latitude is the modern one, and Tycho’s pole altitude raises
+  every figure by 17″. Standard air. Each reading is placed at apparent noon.
+  The cause of the departures is not identified. Sixteen days stand more than
+  3′ from DE441 and are kept as cataloged; on ten of them the gap is the Sun’s
+  motion in one or two whole days. Another 1,495 altitudes are left out by
+  their labels.
+- **Rerun.** `python examples/sun_year.py --output docs/figures` regenerates
+  the [days](figures/sun-year-days.csv), the
+  [bands of altitude](figures/sun-year-bands.csv), the
+  [instruments](figures/sun-year-instruments.csv), the
+  [days for a check](figures/sun-year-candidates.csv), the other tables, and
+  the figure. A test regenerates the tables.
+
 ## The Sun’s size and the Earth’s shadow in Tycho’s tables
 
 [Read the study](semidiameters.md)
@@ -228,7 +310,9 @@ Every study is computed from the current catalog,
   1590 swung 3.4%. The appendix of the same book halves the eccentricity and
   gives 3.3%. His printed shadow is about 4′ narrower than the cone from his
   own lunar parallax and 3′ solar parallax, and read backward his numbers
-  imply a solar parallax near −1′. The modern Moon and the real shadow, which
+  imply a solar parallax near −1′. Copernicus’s shadow in *De revolutionibus*
+  stays within 1½′ of the cone of his own distances. The modern Moon and the
+  real shadow, which
   the atmosphere widens, imply 58″ by the same relation. Longomontanus
   reprints Tycho’s Sun and shadow in 1622, computes the cone himself, and
   finds his table 3½′ to 4′ narrower. Riccioli’s Sun of 1665 swings 3.4%, and
@@ -249,9 +333,11 @@ Every study is computed from the current catalog,
   table of semidiameters, six distances of the Moon, and two statements of
   the appendix from the *Progymnasmata*, Longomontanus’s table, computed
   shadows, and list of authorities from the *Astronomia Danica*, and six
-  columns of Riccioli’s table from the *Astronomia Reformata*.
+  columns of Riccioli’s table from the *Astronomia Reformata*. Copernicus’s
+  distances, sizes, and shadows are constants from *De revolutionibus*, Book
+  IV, checked against a scan of the first edition.
 - **Limits.** No observation enters the study. It covers the printed values
-  of three authors. Tycho’s lunar parallaxes are computed from his printed
+  of four authors. Tycho’s lunar parallaxes are computed from his printed
   distances. Longomontanus’s cells take their rows from their order.
   Riccioli’s shadow column is compared and not explained. The modern row is a
   mean with a fixed allowance for the atmosphere.
@@ -261,6 +347,80 @@ Every study is computed from the current catalog,
   [Moon table](figures/semidiameters-moon.csv), the
   [shadow table](figures/semidiameters-shadow.csv), and the tables for
   Longomontanus. A test regenerates the tables.
+
+## The Sun’s apparent diameter from Aristarchus to Cassini
+
+[Read the study](sun-diameter.md)
+
+- **Question.** Does the Sun’s apparent size change through the year by the
+  amount that the eccentricity of its motion gives, or by half of that, and
+  what did the first careful measurements show?
+- **Result.** In Riccioli’s tables of 1665 eleven rows of authors imply an
+  eccentricity of the Sun’s distance between 0.015 and 0.018, and fourteen
+  imply one between 0.031 and 0.046. The modern value is 0.0169. The table
+  gives Tycho 0.032 and Longomontanus 0.034. Three measurements that Riccioli
+  and Grimaldi made in 1654 and 1656 show a winter Sun 3.2% to 3.3% larger
+  than the summer Sun, where the modern Sun was 3.4% larger on the same days
+  and the whole eccentricity requires 7.1%. Each measured diameter is 22″ to
+  26″ smaller than the modern Sun.
+- **What it means.** The Sun’s size is direct evidence of its distance. Every
+  author from Ptolemy to Longomontanus let the distance change by the whole
+  eccentricity of the Sun’s motion, and Tycho’s Sun belongs with theirs. From
+  Kepler on, the tables give half of it, which is the modern amount. The
+  measurements at Bologna decide between the two by more than ten times their
+  own disagreement, and Riccioli concluded from them that the eccentricity
+  must be bisected. The test needs only the Sun’s diameter in summer and in
+  winter, each good to a few arcseconds, so it can be repeated with a camera.
+- **Inputs.** 101 printed values of two tables, three measurements, and two
+  eccentricities in the *Astronomia Reformata*,
+  [selected from the catalog](../examples/sun-diameter-inputs.csv), and the
+  modern Sun’s distance from a published series.
+- **Limits.** The table is Riccioli’s compilation and gives no years. The
+  three measurements are the ones he chose. Their deficit against the modern
+  Sun is not explained. Tycho’s own measurements of the Sun’s diameter are
+  not in the study.
+- **Rerun.** `python examples/sun_diameter.py --output docs/figures`
+  regenerates the [authors table](figures/sun-diameter-authors.csv), the
+  [measurements](figures/sun-diameter-measured.csv), the
+  [ratios](figures/sun-diameter-swing.csv), and the figure. A test
+  regenerates the tables.
+
+## The Earth’s shadow measured in lunar eclipses
+
+[Read the study](eclipse-shadow.md)
+
+- **Question.** How wide is the Earth’s shadow in eclipses that were actually
+  observed, and does it match Tycho’s printed table or the modern shadow?
+- **Result.** The digits that Tycho lists for four partial eclipses from 1578
+  to 1598 give a shadow of 39′ 43″ on average. The modern shadow on those
+  nights averages 39′ 51″, and his own table gives 43′ 02″. With the table’s
+  shadow the eclipse of 1598 would have been total, and his list records
+  11½ digits. Riccioli’s timings of the eclipse of April 14, 1642 by fourteen
+  observers give 43′ 32″ with a standard error of 29″, where the modern shadow
+  was 43′ 05″, Riccioli’s table gives 43′ 44″, and Tycho’s gives 44′ 42″. The
+  length of the partial eclipse and the length of the total phase disagree by
+  2′ 41″.
+- **What it means.** Tycho’s own listed eclipses contradict his table of the
+  shadow by more than 3′ and agree with the modern shadow within their
+  scatter. An eclipse seen by eye fixes the shadow to about 1′ at best. The
+  Sun’s parallax enters the shadow arcsecond for arcsecond, and the
+  atmosphere widens the shadow by about 50″, so no eclipse of that age can
+  show a parallax of 8.8″. Tycho’s 3′ would need a shadow more than 2′ wider
+  than his four eclipses show.
+- **Inputs.** Four magnitudes from Tycho’s list of eclipses in the
+  *Progymnasmata* and 54 contact times in the *Astronomia Reformata*,
+  [selected from the catalog](../examples/eclipse-shadow-inputs.csv), with
+  [cached positions](../examples/eclipse-shadow-ephemeris.csv) of the Moon and
+  the Sun from JPL Horizons.
+- **Limits.** Four eclipses carry the result for Tycho’s table, and one night
+  carries the timings. The list does not say how the digits were found. The
+  Moon’s path and size are modern. Tycho’s logs are not used, because the
+  catalog does not yet type the phases of their eclipses.
+- **Rerun.** `python examples/eclipse_shadow.py --output docs/figures`
+  regenerates the [table of digits](figures/eclipse-shadow-digits.csv), the
+  [table of observers](figures/eclipse-shadow-1642.csv), the
+  [summary](figures/eclipse-shadow-summary.csv), and the figure. A test
+  regenerates the tables.
 
 ## The obliquity of the ecliptic from Pytheas to Riccioli
 

@@ -43,6 +43,17 @@ MOON_DISTANCE = 384400 / 6378.14  # Mean distance of the Moon in equatorial radi
 ENLARGEMENT = 1 / 50  # Chauvenet's allowance for the Earth's atmosphere.
 DISPOSITIONS = {"most remote": 0, "mean": 90, "nearest": 180}  # Anomaly of the Moon in degrees.
 AUTHORITIES = ["Ptolemy", "the Alphonsines", "Copernicus", "Reinhold", "Tycho"]  # As printed.
+COPERNICUS = {  # De revolutionibus (Nuremberg, 1543), Book IV, chapters 21 to 23, leaves 122v-123v.
+    "moon most remote": 65 + 1 / 2,  # Radii of the Earth, at new and full Moon.
+    "moon nearest": 55 + 8 / 60,
+    "moon at 62 radii": 62,  # The distance of his demonstration in chapter 23.
+    "sun": (31 * 60 + 48) / 2,  # Semidiameter at apogee, in arcseconds.
+    "sun parallax": 2 * 60 + 55,  # At apogee.
+    "shadow ratio": 403 / 150,  # Diameter of the shadow to the diameter of the Moon.
+    "shadow most remote": (80 * 60 + 36) / 2,  # Semidiameters with the Sun at apogee.
+    "shadow nearest": (95 * 60 + 44) / 2,
+    "shadow at 62 radii": 42 * 60 + 32,
+}
 TABLE_FIELDS = [
     "anomaly_degrees",
     "sun_arcsec",
@@ -236,6 +247,16 @@ def study():
             bolognese[anomaly]["shadow"],
         )
         for disposition, anomaly in DISPOSITIONS.items()
+    ]
+    cases += [
+        (
+            f"Copernicus, Moon {disposition}",
+            horizontal(COPERNICUS[f"moon {disposition}"]),
+            COPERNICUS["sun"],
+            COPERNICUS["sun parallax"],
+            COPERNICUS[f"shadow {disposition}"],
+        )
+        for disposition in ("most remote", "at 62 radii", "nearest")
     ]
     seen = cone(MOON_PARALLAX, MODERN_SOLAR_PARALLAX, SUN_SEMIDIAMETER) * (1 + ENLARGEMENT)
     cases.append(

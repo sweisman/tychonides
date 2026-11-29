@@ -1,0 +1,4 @@
+date,aperture,bright_base,distance,printed_arcsec,recomputed_arcsec,printed_minus_recomputed_arcsec,sun_distance_au,modern_arcsec,printed_minus_modern_arcsec,recomputed_minus_modern_arcsec,julian_calendar_shift_arcsec
+1654-06-21,32,174,15700,1866,1865.6,0.4,1.01672,1887.7,-21.7,-22.1,-0.2
+1654-12-17,32,440,43700,1926,1925.8,0.2,0.98346,1951.5,-25.5,-25.8,0.6
+1656-01-05,74,298,24000,1928,1925.1,2.9,0.98330,1951.8,-23.8,-26.7,-1.3

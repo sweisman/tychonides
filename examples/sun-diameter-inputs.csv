@@ -1,0 +1,102 @@
+group,row,panel,id,source_id,printed_page,quantity,expression,value_exact,unit
+authorities,"Albatenius, & Maurolycus",apogee,assertion-sriccioli-astronomia-reformata-f123939561c6d4a20c57,riccioli-astronomia-reformata,38,angular_diameter,31 | 20,1880,arcsecond
+authorities,"Albatenius, & Maurolycus",mean,assertion-sriccioli-astronomia-reformata-cb37118611bf4e098b21,riccioli-astronomia-reformata,38,angular_diameter,32 | 28,1948,arcsecond
+authorities,"Albatenius, & Maurolycus",perigee,assertion-sriccioli-astronomia-reformata-0c2c6235e26b28c2abd3,riccioli-astronomia-reformata,38,angular_diameter,33 | 40,2020,arcsecond
+authorities,"Alphonsini, ac ferè Tebith",apogee,assertion-sriccioli-astronomia-reformata-413778ae07a7471cd83d,riccioli-astronomia-reformata,38,angular_diameter,31 | 20,1880,arcsecond
+authorities,"Alphonsini, ac ferè Tebith",mean,assertion-sriccioli-astronomia-reformata-d7edeaabe8d20e20ab12,riccioli-astronomia-reformata,38,angular_diameter,32 | 30,1950,arcsecond
+authorities,"Alphonsini, ac ferè Tebith",perigee,assertion-sriccioli-astronomia-reformata-3b2c4151662fac2d2608,riccioli-astronomia-reformata,38,angular_diameter,33 | 50,2030,arcsecond
+authorities,"Aristarchus, Archimedes Sosigenes",apogee,assertion-sriccioli-astronomia-reformata-15585aa4750a4b0fccb8,riccioli-astronomia-reformata,38,angular_diameter,30 | 0,1800,arcsecond
+authorities,"Aristarchus, Archimedes Sosigenes",mean,assertion-sriccioli-astronomia-reformata-248929828ffb1b394323,riccioli-astronomia-reformata,38,angular_diameter,30 | 0,1800,arcsecond
+authorities,"Aristarchus, Archimedes Sosigenes",perigee,assertion-sriccioli-astronomia-reformata-79dd9a205034dac32463,riccioli-astronomia-reformata,38,angular_diameter,30 | 0,1800,arcsecond
+authorities,Athanasius Kircherus,apogee,assertion-sriccioli-astronomia-reformata-5849cf4fe00a9b35c649,riccioli-astronomia-reformata,38,angular_diameter,30 | 20,1820,arcsecond
+authorities,Athanasius Kircherus,mean,assertion-sriccioli-astronomia-reformata-781294644e0d1e12d2b5,riccioli-astronomia-reformata,38,angular_diameter,30 | 54,1854,arcsecond
+authorities,Athanasius Kircherus,perigee,assertion-sriccioli-astronomia-reformata-055a1104a0b7f0419619,riccioli-astronomia-reformata,38,angular_diameter,31 | 28,1888,arcsecond
+authorities,Bullialdus,apogee,assertion-sriccioli-astronomia-reformata-5443d005522120a8169b,riccioli-astronomia-reformata,38,angular_diameter,32 | 18,1938,arcsecond
+authorities,Bullialdus,mean,assertion-sriccioli-astronomia-reformata-11f21d73a9128fff5434,riccioli-astronomia-reformata,38,angular_diameter,32 | 52,1972,arcsecond
+authorities,Bullialdus,perigee,assertion-sriccioli-astronomia-reformata-b650abd7ee761aa5f26b,riccioli-astronomia-reformata,38,angular_diameter,33 | 30,2010,arcsecond
+authorities,Copernicus,apogee,assertion-sriccioli-astronomia-reformata-d1c03a184378a12a7116,riccioli-astronomia-reformata,38,angular_diameter,31 | 40,1900,arcsecond
+authorities,Copernicus,mean,assertion-sriccioli-astronomia-reformata-8c43708e344296087e33,riccioli-astronomia-reformata,38,angular_diameter,32 | 44,1964,arcsecond
+authorities,Copernicus,perigee,assertion-sriccioli-astronomia-reformata-81fd7e6ea263ae5ac825,riccioli-astronomia-reformata,38,angular_diameter,33 | 54,2034,arcsecond
+authorities,D. Vincentius Mutus,apogee,assertion-sriccioli-astronomia-reformata-3b45dbb4a2457dacd58a,riccioli-astronomia-reformata,38,angular_diameter,31 | 18,1878,arcsecond
+authorities,D. Vincentius Mutus,perigee,assertion-sriccioli-astronomia-reformata-bdc1458dec39759e6494,riccioli-astronomia-reformata,38,angular_diameter,32 | 46,1966,arcsecond
+authorities,Daniel Santbechius,apogee,assertion-sriccioli-astronomia-reformata-21baf369a5c9d0904f63,riccioli-astronomia-reformata,38,angular_diameter,31 | 0,1860,arcsecond
+authorities,Daniel Santbechius,mean,assertion-sriccioli-astronomia-reformata-9fe2d475d1db2595049f,riccioli-astronomia-reformata,38,angular_diameter,32 | 0,1920,arcsecond
+authorities,Daniel Santbechius,perigee,assertion-sriccioli-astronomia-reformata-806e91601afecf046387,riccioli-astronomia-reformata,38,angular_diameter,33 | 0,1980,arcsecond
+authorities,"Gassendus, & P. Furnerius S. I.",apogee,assertion-sriccioli-astronomia-reformata-dcb90fc50aa7191b8b33,riccioli-astronomia-reformata,38,angular_diameter,30 | 12,1812,arcsecond
+authorities,"Gassendus, & P. Furnerius S. I.",mean,assertion-sriccioli-astronomia-reformata-8c1b3dc9e18af5a7665f,riccioli-astronomia-reformata,38,angular_diameter,30 | 38,1838,arcsecond
+authorities,"Gassendus, & P. Furnerius S. I.",perigee,assertion-sriccioli-astronomia-reformata-a679b5f4efd0f1d1469b,riccioli-astronomia-reformata,38,angular_diameter,31 | 6,1866,arcsecond
+authorities,Gottefridus Vuendelinus,apogee,assertion-sriccioli-astronomia-reformata-22e101dd28d55d845647,riccioli-astronomia-reformata,38,angular_diameter,29 | 30,1770,arcsecond
+authorities,Gottefridus Vuendelinus,mean,assertion-sriccioli-astronomia-reformata-dafae888ae5b3ff385fc,riccioli-astronomia-reformata,38,angular_diameter,30 | 0,1800,arcsecond
+authorities,Gottefridus Vuendelinus,perigee,assertion-sriccioli-astronomia-reformata-5fefe6510ddd2e238b1e,riccioli-astronomia-reformata,38,angular_diameter,30 | 33,1833,arcsecond
+authorities,Io. Baptista Cyssatus,apogee,assertion-sriccioli-astronomia-reformata-01e30923a308113987e0,riccioli-astronomia-reformata,38,angular_diameter,36 | 0,2160,arcsecond
+authorities,Io. Baptista Cyssatus,mean,assertion-sriccioli-astronomia-reformata-415a6fa547350236af85,riccioli-astronomia-reformata,38,angular_diameter,37 | 0,2220,arcsecond
+authorities,Io. Baptista Cyssatus,perigee,assertion-sriccioli-astronomia-reformata-0b61ccae27b1298e05f9,riccioli-astronomia-reformata,38,angular_diameter,40 | 0,2400,arcsecond
+authorities,Io. Dominicus Cassinus,apogee,assertion-sriccioli-astronomia-reformata-33e3c366bdef5cf1dbbc,riccioli-astronomia-reformata,38,angular_diameter,31 | 8,1868,arcsecond
+authorities,Io. Dominicus Cassinus,mean,assertion-sriccioli-astronomia-reformata-d99ed7ed16ad86c2c025,riccioli-astronomia-reformata,38,angular_diameter,31 | 40,1900,arcsecond
+authorities,Io. Dominicus Cassinus,perigee,assertion-sriccioli-astronomia-reformata-1b57a8d31e6a64fbf1d8,riccioli-astronomia-reformata,38,angular_diameter,32 | 10,1930,arcsecond
+authorities,"Keplerus, & Herigonius",apogee,assertion-sriccioli-astronomia-reformata-adb0562ab2e8e812d76b,riccioli-astronomia-reformata,38,angular_diameter,30 | 0,1800,arcsecond
+authorities,"Keplerus, & Herigonius",mean,assertion-sriccioli-astronomia-reformata-b590056e1e2d6733e7a5,riccioli-astronomia-reformata,38,angular_diameter,30 | 30,1830,arcsecond
+authorities,"Keplerus, & Herigonius",perigee,assertion-sriccioli-astronomia-reformata-137e257f6b28b4f311e8,riccioli-astronomia-reformata,38,angular_diameter,31 | 4,1864,arcsecond
+authorities,Lansbergius,apogee,assertion-sriccioli-astronomia-reformata-9120e0469084e6c46eaa,riccioli-astronomia-reformata,38,angular_diameter,33 | 34,2014,arcsecond
+authorities,Lansbergius,mean,assertion-sriccioli-astronomia-reformata-f6b43aa4a2b1d64232d3,riccioli-astronomia-reformata,38,angular_diameter,34 | 42,2082,arcsecond
+authorities,Lansbergius,perigee,assertion-sriccioli-astronomia-reformata-04146ae7524bbcd308c0,riccioli-astronomia-reformata,38,angular_diameter,35 | 58,2158,arcsecond
+authorities,Longomontanus,apogee,assertion-sriccioli-astronomia-reformata-55d3909ad6ec38d0610e,riccioli-astronomia-reformata,38,angular_diameter,30 | 0,1800,arcsecond
+authorities,Longomontanus,mean,assertion-sriccioli-astronomia-reformata-3c180c7bcccdea47aaee,riccioli-astronomia-reformata,38,angular_diameter,31 | 4,1864,arcsecond
+authorities,Longomontanus,perigee,assertion-sriccioli-astronomia-reformata-d7c05427519949c78b8e,riccioli-astronomia-reformata,38,angular_diameter,32 | 8,1928,arcsecond
+authorities,Magin. in suppl. Ephem.,apogee,assertion-sriccioli-astronomia-reformata-d4c8ee163cef4dd46851,riccioli-astronomia-reformata,38,angular_diameter,30 | 0,1800,arcsecond
+authorities,Magin. in suppl. Ephem.,mean,assertion-sriccioli-astronomia-reformata-9ce8608e052b57d833c0,riccioli-astronomia-reformata,38,angular_diameter,30 | 30,1830,arcsecond
+authorities,Magin. in suppl. Ephem.,perigee,assertion-sriccioli-astronomia-reformata-905bd227f77e1559e667,riccioli-astronomia-reformata,38,angular_diameter,31 | 0,1860,arcsecond
+authorities,Michael Florentius Langrenus,apogee,assertion-sriccioli-astronomia-reformata-c4c0d5f9bc6a705314b1,riccioli-astronomia-reformata,38,angular_diameter,29 | 20,1760,arcsecond
+authorities,Michael Florentius Langrenus,mean,assertion-sriccioli-astronomia-reformata-9e42a2115a617787208d,riccioli-astronomia-reformata,38,angular_diameter,30 | 0,1800,arcsecond
+authorities,Michael Florentius Langrenus,perigee,assertion-sriccioli-astronomia-reformata-c05b30e4a44bcacf7b62,riccioli-astronomia-reformata,38,angular_diameter,30 | 24,1824,arcsecond
+authorities,Michaël Mæstlinus,apogee,assertion-sriccioli-astronomia-reformata-13cccfae2024f4d7fd19,riccioli-astronomia-reformata,38,angular_diameter,29 | 36,1776,arcsecond
+authorities,Michaël Mæstlinus,mean,assertion-sriccioli-astronomia-reformata-94dfeb1e75ff299f06c6,riccioli-astronomia-reformata,38,angular_diameter,31 | 11,1871,arcsecond
+authorities,Michaël Mæstlinus,perigee,assertion-sriccioli-astronomia-reformata-183ac0ab4e94926a8357,riccioli-astronomia-reformata,38,angular_diameter,31 | 45,1905,arcsecond
+authorities,Nos alias,apogee,assertion-sriccioli-astronomia-reformata-a20485e93ed0302e2f20,riccioli-astronomia-reformata,38,angular_diameter,30 | 50,1850,arcsecond
+authorities,Nos alias,mean,assertion-sriccioli-astronomia-reformata-fdc8b9611c845638c465,riccioli-astronomia-reformata,38,angular_diameter,31 | 56,1916,arcsecond
+authorities,Nos alias,perigee,assertion-sriccioli-astronomia-reformata-f965e356539c703107b8,riccioli-astronomia-reformata,38,angular_diameter,33 | 8,1988,arcsecond
+authorities,Nunc certissimè,apogee,assertion-sriccioli-astronomia-reformata-bb97b488d4becdb3598e,riccioli-astronomia-reformata,38,angular_diameter,31 | 0,1860,arcsecond
+authorities,Nunc certissimè,mean,assertion-sriccioli-astronomia-reformata-d3fe88cf451f8738581c,riccioli-astronomia-reformata,38,angular_diameter,31 | 40,1900,arcsecond
+authorities,Nunc certissimè,perigee,assertion-sriccioli-astronomia-reformata-8047a2f3e48d869259d5,riccioli-astronomia-reformata,38,angular_diameter,32 | 8,1928,arcsecond
+authorities,P. Michael Staudacher S. I.,mean,assertion-sriccioli-astronomia-reformata-41bb1c26469412764c91,riccioli-astronomia-reformata,38,angular_diameter,38 | 0,2280,arcsecond
+authorities,"Ptolemæus, & Alfraganus",apogee,assertion-sriccioli-astronomia-reformata-e2a836dda32fcea6e9f9,riccioli-astronomia-reformata,38,angular_diameter,31 | 20,1880,arcsecond
+authorities,"Ptolemæus, & Alfraganus",mean,assertion-sriccioli-astronomia-reformata-235c4821a84c9a263f99,riccioli-astronomia-reformata,38,angular_diameter,32 | 18,1938,arcsecond
+authorities,"Ptolemæus, & Alfraganus",perigee,assertion-sriccioli-astronomia-reformata-2a71bd37620ad7f56010,riccioli-astronomia-reformata,38,angular_diameter,33 | 20,2000,arcsecond
+authorities,"Purbachius, Regiomontanus, & Clauius",apogee,assertion-sriccioli-astronomia-reformata-18ad19a99795ae9a2245,riccioli-astronomia-reformata,38,angular_diameter,31 | 0,1860,arcsecond
+authorities,"Purbachius, Regiomontanus, & Clauius",mean,assertion-sriccioli-astronomia-reformata-485e078e24922f171a09,riccioli-astronomia-reformata,38,angular_diameter,32 | 27,1947,arcsecond
+authorities,"Purbachius, Regiomontanus, & Clauius",perigee,assertion-sriccioli-astronomia-reformata-91943dfad1306f1be74e,riccioli-astronomia-reformata,38,angular_diameter,34 | 0,2040,arcsecond
+authorities,"Reinholdus olimq; Maginus, in Excentricitate — minima",apogee,assertion-sriccioli-astronomia-reformata-a5f60e7d5259d4c7131a,riccioli-astronomia-reformata,38,angular_diameter,31 | 28,1888,arcsecond
+authorities,"Reinholdus olimq; Maginus, in Excentricitate — minima",mean,assertion-sriccioli-astronomia-reformata-2662a05d58631fca8d33,riccioli-astronomia-reformata,38,angular_diameter,32 | 36,1956,arcsecond
+authorities,"Reinholdus olimq; Maginus, in Excentricitate — minima",perigee,assertion-sriccioli-astronomia-reformata-9b754c4f37be51ce4c60,riccioli-astronomia-reformata,38,angular_diameter,33 | 44,2024,arcsecond
+authorities,Scheinerus in Rosa Vrsina,apogee,assertion-sriccioli-astronomia-reformata-943666e57099165ad1c7,riccioli-astronomia-reformata,38,angular_diameter,46 | 0,2760,arcsecond
+authorities,Scheinerus in Rosa Vrsina,mean,assertion-sriccioli-astronomia-reformata-2662f99a81286ee4a237,riccioli-astronomia-reformata,38,angular_diameter,50 | 0,3000,arcsecond
+authorities,Scheinerus in Rosa Vrsina,perigee,assertion-sriccioli-astronomia-reformata-9c305e090c9b57d7c6dc,riccioli-astronomia-reformata,38,angular_diameter,56 | 0,3360,arcsecond
+authorities,"Tycho, Mulerius, Blancanus",apogee,assertion-sriccioli-astronomia-reformata-7032ff705ecd01df0d0e,riccioli-astronomia-reformata,38,angular_diameter,30 | 0,1800,arcsecond
+authorities,"Tycho, Mulerius, Blancanus",mean,assertion-sriccioli-astronomia-reformata-a6177d70c3803e40fa68,riccioli-astronomia-reformata,38,angular_diameter,31 | 0,1860,arcsecond
+authorities,"Tycho, Mulerius, Blancanus",perigee,assertion-sriccioli-astronomia-reformata-5e2e3da161695a74cab2,riccioli-astronomia-reformata,38,angular_diameter,32 | 0,1920,arcsecond
+authorities,— maxima,apogee,assertion-sriccioli-astronomia-reformata-08f2cc24e9a7d2def46c,riccioli-astronomia-reformata,38,angular_diameter,31 | 20,1880,arcsecond
+authorities,— maxima,mean,assertion-sriccioli-astronomia-reformata-51b6476ba548a235f62a,riccioli-astronomia-reformata,38,angular_diameter,32 | 36,1956,arcsecond
+authorities,— maxima,perigee,assertion-sriccioli-astronomia-reformata-c5843891dce69eb3739b,riccioli-astronomia-reformata,38,angular_diameter,34 | 4,2044,arcsecond
+authorities,— media,apogee,assertion-sriccioli-astronomia-reformata-003fd3f1c3a946c2a371,riccioli-astronomia-reformata,38,angular_diameter,31 | 24,1884,arcsecond
+authorities,— media,mean,assertion-sriccioli-astronomia-reformata-da11f41ff4057f5eaa12,riccioli-astronomia-reformata,38,angular_diameter,32 | 36,1956,arcsecond
+authorities,— media,perigee,assertion-sriccioli-astronomia-reformata-c7369344bef5e44ba89f,riccioli-astronomia-reformata,38,angular_diameter,33 | 54,2034,arcsecond
+eccentricity,half,"parts of 100,000",assertion-sriccioli-astronomia-reformata-59eddb241fda66a4a122,riccioli-astronomia-reformata,37,source_scalar,1740,1740,source_scalar
+eccentricity,whole,"parts of 100,000",assertion-sriccioli-astronomia-reformata-d3eaffd650ddeb060fbc,riccioli-astronomia-reformata,37,source_scalar,3480,3480,source_scalar
+gnomon,D. Io. Dom. Cassino,apogee,assertion-sriccioli-astronomia-reformata-10506cec996c74835fd6,riccioli-astronomia-reformata,37,angular_diameter,31 | 8,1868,arcsecond
+gnomon,D. Io. Dom. Cassino,mean,assertion-sriccioli-astronomia-reformata-a851082d8d2f40041896,riccioli-astronomia-reformata,37,angular_diameter,31 | 40,1900,arcsecond
+gnomon,D. Io. Dom. Cassino,perigee,assertion-sriccioli-astronomia-reformata-4b795d9d9e4e76af5e21,riccioli-astronomia-reformata,37,angular_diameter,32 | 10,1930,arcsecond
+gnomon,Nobis,apogee,assertion-sriccioli-astronomia-reformata-92ae3453e82861c88447,riccioli-astronomia-reformata,37,angular_diameter,31 | 0,1860,arcsecond
+gnomon,Nobis,mean,assertion-sriccioli-astronomia-reformata-6875e1f747563731fa02,riccioli-astronomia-reformata,37,angular_diameter,31 | 32,1892,arcsecond
+gnomon,Nobis,perigee,assertion-sriccioli-astronomia-reformata-081f93423e7cd2d1ed1a,riccioli-astronomia-reformata,37,angular_diameter,32 | 4,1924,arcsecond
+pinhole,1654-06-21,aperture,assertion-sriccioli-astronomia-reformata-cc11b72d091afbfb06b9,riccioli-astronomia-reformata,37,source_scalar,32,32,source_scalar
+pinhole,1654-06-21,bright base,assertion-sriccioli-astronomia-reformata-3dba79a4f842a57701bb,riccioli-astronomia-reformata,37,source_scalar,174,174,source_scalar
+pinhole,1654-06-21,diameter,assertion-sriccioli-astronomia-reformata-bd5f9f39eb44c147b641,riccioli-astronomia-reformata,37,angular_diameter,31′ 6″,1866,arcsecond
+pinhole,1654-06-21,distance,assertion-sriccioli-astronomia-reformata-1035f63f8632b29a6569,riccioli-astronomia-reformata,37,source_sexagesimal_length,15700,15700,source_length_part
+pinhole,1654-12-17,aperture,assertion-sriccioli-astronomia-reformata-5855d06013fd737ad785,riccioli-astronomia-reformata,37,source_scalar,32,32,source_scalar
+pinhole,1654-12-17,bright base,assertion-sriccioli-astronomia-reformata-f81b7e6efe35b7226f09,riccioli-astronomia-reformata,37,source_scalar,440,440,source_scalar
+pinhole,1654-12-17,diameter,assertion-sriccioli-astronomia-reformata-9939c302f3d529e769c7,riccioli-astronomia-reformata,37,angular_diameter,32′ 6″,1926,arcsecond
+pinhole,1654-12-17,distance,assertion-sriccioli-astronomia-reformata-3acc5adf8480bc8d25c7,riccioli-astronomia-reformata,37,source_sexagesimal_length,43700,43700,source_length_part
+pinhole,1656-01-05,aperture,assertion-sriccioli-astronomia-reformata-2a2121cb040240f5e0cc,riccioli-astronomia-reformata,37,source_scalar,74,74,source_scalar
+pinhole,1656-01-05,bright base,assertion-sriccioli-astronomia-reformata-4c35a13ec142c4d24bea,riccioli-astronomia-reformata,37,source_scalar,298,298,source_scalar
+pinhole,1656-01-05,diameter,assertion-sriccioli-astronomia-reformata-aade352ed4475acdcce8,riccioli-astronomia-reformata,38,angular_diameter,32′ 8″,1928,arcsecond
+pinhole,1656-01-05,distance,assertion-sriccioli-astronomia-reformata-af8d24349282a61252fe,riccioli-astronomia-reformata,37,source_sexagesimal_length,24000,24000,source_length_part
