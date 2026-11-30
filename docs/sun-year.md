@@ -50,6 +50,11 @@ center as it stands from the center of the Earth.
 - **Sixteen days stand more than 3′ from DE441.** On ten of them the gap
   equals the Sun’s motion in one or two whole days, within 10%. They are
   listed below for a check of the scan.
+- **The altitudes cannot tell a circle from an ellipse.** Tycho’s circle and
+  the modern ellipse differ by 15″ in noon altitude at most. All but 3.6″ of
+  that is the same in spring and in autumn at one altitude, so it cannot be
+  told from an error of refraction or of an instrument. The fit gives no
+  steady answer.
 
 ## By altitude
 
@@ -183,6 +188,49 @@ in every year. It would also vanish at the solstices, where the Sun’s noon
 altitude does not depend on its place along the ecliptic, and the shift from
 1590 to 1591 is as large above 45° as below.
 
+## Circle or ellipse
+
+Tycho’s Sun moves evenly on a circle whose center lies off the Earth. The
+modern Sun moves on an ellipse. A circle with twice the eccentricity of the
+ellipse gives the same main inequality. The two paths then differ by 45″ in
+longitude at most, and by 15″ in noon altitude at most on these days.
+
+The altitudes cannot show which path the Sun took. In 1590 the Sun’s apogee
+stood 6° from the summer solstice. Because of that, nearly all of the 15″ is
+the same in spring and in autumn when the Sun stands at one altitude. An
+error of refraction, of parallax, or of an instrument’s divisions has the same
+property, so the two cannot be told apart. The part that changes sign between
+spring and autumn is 3.6″ at most and 1.9″ in the root mean square. One day’s
+altitude scatters by 29″, and the departures change with the instrument and
+the year.
+
+A fit bears this out. It takes the 657 days within 2′ of the median and asks
+what share of the circle’s pattern they show. A share of 0 is the ellipse, and
+a share of 1 is the circle. The error that depends on altitude is given a
+curve in the Sun’s declination.
+
+| Error in altitude taken as | Days | Share of the circle |
+| --- | ---: | ---: |
+| The same at every altitude | 657 | −0.57 ± 0.13 |
+| A curve of the second degree | 657 | −0.02 ± 0.17 |
+| A curve of the fourth degree | 657 | +1.23 ± 0.61 |
+| The same curve, 1586 to 1590 | 450 | −0.15 ± 0.64 |
+| The same curve, 1591 to 1595 | 207 | +3.64 ± 1.19 |
+
+The answer changes with the form given to the error in altitude, and the two
+halves of the decade disagree by nearly three times their combined error. The
+altitudes decide nothing here.
+
+Two other measures bear on the question. In the
+[equation of time](equation-of-time.md) the two paths differ by 3 seconds at
+most, and an eclipse timed by eye is good to six minutes. The Sun’s size does
+tell them apart. A circle that gives the right longitudes sets its center
+twice as far from the Earth as the ellipse’s eccentricity, so the Sun’s
+apparent size changes by 6.7% through the year instead of 3.4%.
+[Tycho’s table of semidiameters](semidiameters.md) has the larger change, and
+[three measurements at Bologna](sun-diameter.md) in 1654 and 1656 show the
+smaller one.
+
 ## Days for a check of the scan
 
 Sixteen days stand more than 3′ from DE441. The study keeps each as cataloged,
@@ -244,7 +292,7 @@ a date or a figure is at fault.
 ## Inputs and reproduction
 
 The [selection script](../examples/sun_year_select.py) reads
-[Tychonides 1.4.3](https://github.com/sweisman/tychonides/releases/tag/tychonides-1.4.3)
+[Tychonides 1.4.4](https://github.com/sweisman/tychonides/releases/tag/tychonides-1.4.4)
 and writes the 1,838 [readings](../examples/sun-year-altitudes.csv) by a rule
 that consults no value: an exact altitude of the Sun in the logs, dated no
 later than 1596, whose label names the meridian. The
@@ -273,3 +321,12 @@ Bennett’s formula at 10 °C and 1010 hPa, with −10 °C and 1030 hPa for cold
 air. The equation of time follows Meeus, *Astronomical Algorithms* (1998),
 chapter 28. Tests regenerate the seven tables from the committed inputs and
 check the selection against the catalog.
+
+The comparison of the circle with the ellipse reads the published days and
+writes its [summary](figures/sun-path-shape.csv). The ellipse’s eccentricity,
+apogee, and obliquity follow Meeus, chapters 22 and 25. A test regenerates the
+summary and checks the pattern against the two constructions.
+
+```sh
+python examples/sun_path_shape.py --output docs/figures
+```

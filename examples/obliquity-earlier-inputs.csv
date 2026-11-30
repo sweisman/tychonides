@@ -1,0 +1,37 @@
+order,marginal_number,label,printed_year,author,series,year,year_basis,id,source_id,printed_page,expression,value_exact,unit
+1,,"*Aristarchus of Samos*, in year 50 of the Calippic [Anno 50. Calippico]",280,Aristarchus,author,280 BC,printed,assertion-sriccioli-almagestum-novum-t1-896a480c2e1999aff565,riccioli-almagestum-novum-t1,,24° 0′ 0″,86400,arcsecond
+2,,"The *Indians* of old, as reported by Māshāʾallāh [Meſſalam]",☩,The Indians,author,,none,assertion-sriccioli-almagestum-novum-t1-57c3254ad762bbc95424,riccioli-almagestum-novum-t1,,24° 0′ 0″,86400,arcsecond
+3,,*Eratosthenes of Cyrene*,230,Eratosthenes,author,230 BC,printed,assertion-sriccioli-almagestum-novum-t1-fd96d90f5a82b0170670,riccioli-almagestum-novum-t1,,23° 51′ 20″,85880,arcsecond
+4,,*Hipparchus of Rhodes*,140,Hipparchus,author,140 BC,printed,assertion-sriccioli-almagestum-novum-t1-4e33eab3187421666280,riccioli-almagestum-novum-t1,,23° 51′ 20″,85880,arcsecond
+5,,"*Ptolemy* [Ptolemæus Pheluldenſis], Book 1, ch. 11",140,Ptolemy,author,140,printed,assertion-sriccioli-almagestum-novum-t1-9d07b376e714f7b79a82,riccioli-almagestum-novum-t1,,23° 51′ 20″,85880,arcsecond
+6,,"*al-Battānī* [Albategnius Aracēſis], ch. 4",880,al-Battānī,author,880,printed,assertion-sriccioli-almagestum-novum-t1-dba0566ad510c2a35f9f,riccioli-almagestum-novum-t1,,23° 35′ 0″,84900,arcsecond
+7,,*al-Zarqālī* the Spaniard,1070,Arzachel,author,1070,printed,assertion-sriccioli-almagestum-novum-t1-b12304cd2629029adb60,riccioli-almagestum-novum-t1,,23° 34′ 0″,84840,arcsecond
+8,,"*Almeon* [?] [Almeon Almāſoris Arabs], the Arab",1140,Almæon,author,1140,printed,assertion-sriccioli-almagestum-novum-t1-2409611e04fa17b729e9,riccioli-almagestum-novum-t1,,23° 33′ 30″,84810,arcsecond
+9,,*Thābit ibn Qurra* [Tebith Choræ filius],1210,Thebit,author,1210,printed,assertion-sriccioli-almagestum-novum-t1-da40d8f72ef994f13486,riccioli-almagestum-novum-t1,,23° 33′ 30″,84810,arcsecond
+10,,*Jacob ben Machir ibn Tibbon* the Jew [Prophatius Iudæus],1300,Prophatius,author,1300,printed,assertion-sriccioli-almagestum-novum-t1-12598f7ebf69c8d66752,riccioli-almagestum-novum-t1,,23° 32′ 0″,84720,arcsecond
+11,,*Peuerbach* and *Regiomontanus*,1460,Peurbach and Regiomontanus,author,1460,printed,assertion-sriccioli-almagestum-novum-t1-3a274dec1b2f843f6648,riccioli-almagestum-novum-t1,,23° 28′ 0″,84480,arcsecond
+12,,But in the table and in corrected observations,☩,Peurbach and Regiomontanus,second,1460,row above,assertion-sriccioli-almagestum-novum-t1-658c5321a5a87fa6640a,riccioli-almagestum-novum-t1,,23° 30′ 0″,84600,arcsecond
+13,,*Pedro Nunes* [Petrus Nonius],1500,Nunes,author,1500,printed,assertion-sriccioli-almagestum-novum-t1-b4c1634478d390b2e743,riccioli-almagestum-novum-t1,,23° 30′ 0″,84600,arcsecond
+14,,*Domenico Maria Novara* [Dominicus Maria],1500,Domenico Maria,author,1500,printed,assertion-sriccioli-almagestum-novum-t1-87e874a59d8e82b8e465,riccioli-almagestum-novum-t1,,23° 29′ 0″,84540,arcsecond
+15,,*Johannes Werner*,1510,Werner,author,1510,printed,assertion-sriccioli-almagestum-novum-t1-d03b1fc8bd5ec17a5d1b,riccioli-almagestum-novum-t1,,23° 28′ 30″,84510,arcsecond
+16,,*Nicolaus Copernicus*,1525,Copernicus,author,1525,printed,assertion-sriccioli-almagestum-novum-t1-8083b6c8ec2a975ed7eb,riccioli-almagestum-novum-t1,,23° 28′ 24″,84504,arcsecond
+17,,But as corrected by us,☩,Copernicus,corrected,1525,row above,assertion-sriccioli-almagestum-novum-t1-e82cff9d8644744c6b9f,riccioli-almagestum-novum-t1,,23° 30′ 47″,84647,arcsecond
+18,,*Peter Apian* in the *Primum Mobile*,1530,Apian,author,1530,printed,assertion-sriccioli-almagestum-novum-t1-3761c84efc3bf363a87a,riccioli-almagestum-novum-t1,,23° 30′ 0″,84600,arcsecond
+19,,*Oronce Finé*,1555,Fine,author,1555,printed,assertion-sriccioli-almagestum-novum-t1-b84c58f41308fdda236c,riccioli-almagestum-novum-t1,,23° 30′ 0″,84600,arcsecond
+20,,*Egnazio Danti*,1570,Danti,author,1570,printed,assertion-sriccioli-almagestum-novum-t1-f6ae132bf59f921c0a6d,riccioli-almagestum-novum-t1,,23° 29′ 0″,84540,arcsecond
+21,,But as corrected,☩,Danti,corrected,1570,row above,assertion-sriccioli-almagestum-novum-t1-bc1fa1d5c739d70fdcc7,riccioli-almagestum-novum-t1,,23° 30′ 30″,84630,arcsecond
+22,,The *Landgrave's astronomers* [Lantgrauiani] in Hesse,1570,The Landgrave's astronomers,author,1570,printed,assertion-sriccioli-almagestum-novum-t1-7571abfb2ba62f6f367d,riccioli-almagestum-novum-t1,,23° 31′ 0″,84660,arcsecond
+23,,*Johannes Homelius* [Io. Homelius] at Leipzig,1570,Homelius,author,1570,printed,assertion-sriccioli-almagestum-novum-t1-4f0a5f56c6deb37c150c,riccioli-almagestum-novum-t1,,23° 29′ 30″,84570,arcsecond
+24,,*Tycho Brahe*,1586,Tycho,author,1586,printed,assertion-sriccioli-almagestum-novum-t1-91767855aa709f9fd9ff,riccioli-almagestum-novum-t1,,23° 31′ 30″,84690,arcsecond
+25,,"But from his selected observations, and with our parallax, variously; namely",1586,Tycho,second,1586,printed,assertion-sriccioli-almagestum-novum-t1-65c800fbebf8887bbfad,riccioli-almagestum-novum-t1,,23° 30′ 36″,84636,arcsecond
+26,,,1587,Tycho,second,1587,printed,assertion-sriccioli-almagestum-novum-t1-c473f5b9d52bb5915555,riccioli-almagestum-novum-t1,,23° 29′ 30″,84570,arcsecond
+27,,,1589,Tycho,second,1589,printed,assertion-sriccioli-almagestum-novum-t1-dc8a4ed966dd61c15338,riccioli-almagestum-novum-t1,,23° 30′ 45″,84645,arcsecond
+28,,,1593,Tycho,second,1593,printed,assertion-sriccioli-almagestum-novum-t1-9df8557f46a96ce71b86,riccioli-almagestum-novum-t1,,23° 30′ 0″,84600,arcsecond
+29,,*Philips van Lansbergen*,1589,Lansbergen,author,1589,printed,assertion-sriccioli-almagestum-novum-t1-a226bfa6e58b8b33b0ed,riccioli-almagestum-novum-t1,,23° 30′ 10″,84610,arcsecond
+30,,But as corrected,☩,Lansbergen,corrected,1589,row above,assertion-sriccioli-almagestum-novum-t1-fb9e3f2723764743cb14,riccioli-almagestum-novum-t1,,23° 29′ 30″,84570,arcsecond
+31,,"*Govaert Wendelen*, with our parallax",1620,Wendelin,author,1620,printed,assertion-sriccioli-almagestum-novum-t1-60754e9679a01f858d2b,riccioli-almagestum-novum-t1,,23° 30′ 30″,84630,arcsecond
+32,,But with his own parallax,1620,Wendelin,second,1620,printed,assertion-sriccioli-almagestum-novum-t1-915309c7be093049edbf,riccioli-almagestum-novum-t1,,23° 30′ 15″,84615,arcsecond
+33,,*Pierre Gassendi*,1630,Gassendi,author,1630,printed,assertion-sriccioli-almagestum-novum-t1-49975b8f9561d1b9e1e5,riccioli-almagestum-novum-t1,,23° 31′ 0″,84660,arcsecond
+34,,"*Clavius*, *Scheiner*, *Galileo*",1600,"Clavius, Galileo, and Scheiner",author,1600,printed,assertion-sriccioli-almagestum-novum-t1-5c661f5789e9af057b9e,riccioli-almagestum-novum-t1,,23° 30′ 0″,84600,arcsecond
+35,,"*We*, from selected observations",1643,Riccioli,author,1643,printed,assertion-sriccioli-almagestum-novum-t1-8d04990d663ebf434797,riccioli-almagestum-novum-t1,,23° 30′ 0″,84600,arcsecond
+36,,,1646,Riccioli,second,1646,printed,assertion-sriccioli-almagestum-novum-t1-45e2c761ac866917c9a2,riccioli-almagestum-novum-t1,,23° 30′ 0″,84600,arcsecond

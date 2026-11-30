@@ -1,0 +1,37 @@
+order,author,label,series,year,year_basis,printed,printed_arcsec,modern_arcsec,printed_minus_modern_arcsec
+1,Aristarchus,"*Aristarchus of Samos*, in year 50 of the Calippic [Anno 50. Calippico]",author,280 BC,printed,24° 0′ 00″,86400,85424.5,975.5
+2,The Indians,"The *Indians* of old, as reported by Māshāʾallāh [Meſſalam]",author,,none,24° 0′ 00″,86400,,
+3,Eratosthenes,*Eratosthenes of Cyrene*,author,230 BC,printed,23° 51′ 20″,85880,85402.6,477.4
+4,Hipparchus,*Hipparchus of Rhodes*,author,140 BC,printed,23° 51′ 20″,85880,85363.1,516.9
+5,Ptolemy,"*Ptolemy* [Ptolemæus Pheluldenſis], Book 1, ch. 11",author,140,printed,23° 51′ 20″,85880,85239.2,640.8
+6,al-Battānī,"*al-Battānī* [Albategnius Aracēſis], ch. 4",author,880,printed,23° 35′ 00″,84900,84902.9,-2.9
+7,Arzachel,*al-Zarqālī* the Spaniard,author,1070,printed,23° 34′ 00″,84840,84815.2,24.8
+8,Almæon,"*Almeon* [?] [Almeon Almāſoris Arabs], the Arab",author,1140,printed,23° 33′ 30″,84810,84782.7,27.3
+9,Thebit,*Thābit ibn Qurra* [Tebith Choræ filius],author,1210,printed,23° 33′ 30″,84810,84750.2,59.8
+10,Prophatius,*Jacob ben Machir ibn Tibbon* the Jew [Prophatius Iudæus],author,1300,printed,23° 32′ 00″,84720,84708.4,11.6
+11,Peurbach and Regiomontanus,*Peuerbach* and *Regiomontanus*,author,1460,printed,23° 28′ 00″,84480,84633.9,-153.9
+12,Peurbach and Regiomontanus,But in the table and in corrected observations,second,1460,row above,23° 30′ 00″,84600,84633.9,-33.9
+13,Nunes,*Pedro Nunes* [Petrus Nonius],author,1500,printed,23° 30′ 00″,84600,84615.2,-15.2
+14,Domenico Maria,*Domenico Maria Novara* [Dominicus Maria],author,1500,printed,23° 29′ 00″,84540,84615.2,-75.2
+15,Werner,*Johannes Werner*,author,1510,printed,23° 28′ 30″,84510,84610.6,-100.6
+16,Copernicus,*Nicolaus Copernicus*,author,1525,printed,23° 28′ 24″,84504,84603.6,-99.6
+17,Copernicus,But as corrected by us,corrected,1525,row above,23° 30′ 47″,84647,84603.6,43.4
+18,Apian,*Peter Apian* in the *Primum Mobile*,author,1530,printed,23° 30′ 00″,84600,84601.2,-1.2
+19,Fine,*Oronce Finé*,author,1555,printed,23° 30′ 00″,84600,84589.6,10.4
+20,Danti,*Egnazio Danti*,author,1570,printed,23° 29′ 00″,84540,84582.6,-42.6
+21,Danti,But as corrected,corrected,1570,row above,23° 30′ 30″,84630,84582.6,47.4
+22,The Landgrave's astronomers,The *Landgrave's astronomers* [Lantgrauiani] in Hesse,author,1570,printed,23° 31′ 00″,84660,84582.6,77.4
+23,Homelius,*Johannes Homelius* [Io. Homelius] at Leipzig,author,1570,printed,23° 29′ 30″,84570,84582.6,-12.6
+24,Tycho,*Tycho Brahe*,author,1586,printed,23° 31′ 30″,84690,84575.1,114.9
+25,Tycho,"But from his selected observations, and with our parallax, variously; namely",second,1586,printed,23° 30′ 36″,84636,84575.1,60.9
+26,Tycho,,second,1587,printed,23° 29′ 30″,84570,84574.6,-4.6
+27,Tycho,,second,1589,printed,23° 30′ 45″,84645,84573.7,71.3
+28,Tycho,,second,1593,printed,23° 30′ 00″,84600,84571.8,28.2
+29,Lansbergen,*Philips van Lansbergen*,author,1589,printed,23° 30′ 10″,84610,84573.7,36.3
+30,Lansbergen,But as corrected,corrected,1589,row above,23° 29′ 30″,84570,84573.7,-3.7
+31,Wendelin,"*Govaert Wendelen*, with our parallax",author,1620,printed,23° 30′ 30″,84630,84559.2,70.8
+32,Wendelin,But with his own parallax,second,1620,printed,23° 30′ 15″,84615,84559.2,55.8
+33,Gassendi,*Pierre Gassendi*,author,1630,printed,23° 31′ 00″,84660,84554.5,105.5
+34,"Clavius, Galileo, and Scheiner","*Clavius*, *Scheiner*, *Galileo*",author,1600,printed,23° 30′ 00″,84600,84568.6,31.4
+35,Riccioli,"*We*, from selected observations",author,1643,printed,23° 30′ 00″,84600,84548.5,51.5
+36,Riccioli,,second,1646,printed,23° 30′ 00″,84600,84547.1,52.9

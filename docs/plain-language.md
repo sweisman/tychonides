@@ -120,6 +120,16 @@ stars. The [refraction study](refraction-tables.md) takes the two apart. The
 [1587 Mars study](mars-parallax-1587.md) asks whether his own measurements
 show the parallax his log applies.
 
+## The Sun’s time and even time
+
+A sundial, or a clock set by the Sun each noon, keeps **apparent time**. The
+Sun moves unevenly along a tilted path, so its days are not all the same
+length. **Even time**, also called equal or mean time, runs at one steady
+rate. The difference between the two is the **equation of time**. It reaches
+about a quarter of an hour in November and in February. Tycho printed a table
+of it, and the [equation-of-time study](equation-of-time.md) measures it from
+his eclipses.
+
 ## Earth-centered and Sun-centered
 
 The Mars studies compare three old constructions of the planet’s motion.

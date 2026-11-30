@@ -55,6 +55,7 @@ the extraction pipeline.
 | [The Sun’s size and the Earth’s shadow in Tycho’s tables](semidiameters.md) | His printed semidiameters, and those of Longomontanus and Riccioli, against the Sun’s distance and against the cone of the Earth’s shadow. |
 | [The Sun’s apparent diameter from Aristarchus to Cassini](sun-diameter.md) | The Sun’s size by author in Riccioli’s tables and three measurements at Bologna, beside the modern Sun of the same days. |
 | [The Earth’s shadow measured in lunar eclipses](eclipse-shadow.md) | The shadow from Tycho’s listed eclipse magnitudes and from the timings of the eclipse of 1642, beside his table and the modern shadow. |
+| [The equation of time in Tycho’s eclipses of the Moon](equation-of-time.md) | The hours Tycho printed for 21 eclipses of the Moon beside the modern moments, and his table of the equation of time beside the modern one. |
 | [The obliquity of the ecliptic from Pytheas to Riccioli](obliquity-history.md) | The obliquities in Riccioli’s table of authors beside the modern obliquity of each year, with his corrections. |
 | [Historical refraction tables against modern refraction](refraction-tables.md) | The printed tables of Tycho and Riccioli beside a modern formula, entry by entry. |
 | [Mars, Jupiter, and Saturn corrections](planetary-parallax-comparisons.md) | Recorded parallax and refraction corrections beside modern distances and refraction. |

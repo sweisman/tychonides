@@ -175,7 +175,7 @@ gives −144″ from its single winter day, which is discussed below. The
 ## Inputs and reproduction
 
 The [selection script](../examples/solstice_select.py) reads
-[Tychonides 1.4.3](https://github.com/sweisman/tychonides/releases/tag/tychonides-1.4.3)
+[Tychonides 1.4.4](https://github.com/sweisman/tychonides/releases/tag/tychonides-1.4.4)
 and writes the readings by a rule that consults no value: an exact altitude of
 the Sun in the logs, dated within ten days of June 12 or December 12, whose
 label names the meridian. Tycho’s constants come from the

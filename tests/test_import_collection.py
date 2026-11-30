@@ -239,6 +239,83 @@ class WorkingCatalogueMergeTests(unittest.TestCase):
                 self.assertEqual(revision["kind"], "log_reading_interpretation")
                 self.assertEqual(revision["date_claim_ids"], ["date-printed"])
 
+    def test_bare_clock_places_take_their_units_from_a_marked_time_printed_with_them(self):
+        from test_catalog_release import CatalogueReleaseTests
+
+        from src.catalog_release import source_value_hash
+        from src.log_interpretations import apply_log_interpretations
+        from src.normalization import normalize_quantity
+        from src.public_assertions import public_assertion
+
+        source, public, contexts = CatalogueReleaseTests().fixture()
+        reading = dict(
+            source[0],
+            source_expression="10 45",
+            components={},
+            role="unresolved",
+            quantity="unclassified_numeric_expression",
+            subject="unassigned narrative entry",
+            flags=["source_notation_unresolved"],
+        )
+        reading["normalized"] = normalize_quantity(reading)
+        projection = dict(
+            public[0],
+            **{k: reading[k] for k in ("role", "quantity", "subject", "flags", "normalized")},
+        )
+        interpretation = dict(
+            quantity="annotated_time",
+            role="reduction",
+            subject="Moon",
+            reference=None,
+            direction=None,
+            components={"hour": "10", "minute": "45"},
+            zodiac_sign=None,
+            flags=["not_an_additional_raw_reading"],
+        )
+        updated = dict(reading, **interpretation)
+        updated["normalized"] = normalize_quantity(updated)
+
+        def decision(witness):
+            return dict(
+                quantity_id=reading["id"],
+                volume=11,
+                column=None,
+                printed_page=334,
+                source_expression="10 45",
+                source_value_sha256=source_value_hash(reading),
+                interpretation=interpretation,
+                normalized=public_assertion(updated)["normalized"],
+                basis=dict(
+                    interpretation,
+                    designation="DIE 2 APRILIS",
+                    label="Last end of the eclipse",
+                    column=None,
+                    source_class_text="10 45",
+                    clock_unit_witness=dict(line=3, column=None, expression=witness),
+                ),
+            )
+
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            write_catalogue(root, [reading], [projection], contexts[:1], [], [], [], [], [], [], {})
+            with closing(sqlite3.connect(root / "tychonides.sqlite")) as db:
+                for witness in ("7^m^ 5^s^", "M. 5", "7 5"):
+                    # Marks that begin below the hour do not say that the first number is hours.
+                    with self.subTest(witness), self.assertRaisesRegex(ValueError, "clock places"):
+                        with db:
+                            apply_log_interpretations(db, [decision(witness)])
+                with db:
+                    # The sentence before the list prints its time with the marks before the numbers.
+                    apply_log_interpretations(db, [decision("H. 7 M. 5")])
+                quantity, value, revision = db.execute(
+                    "SELECT quantity,value_exact,revision_json FROM interpretations "
+                    "ORDER BY version DESC"
+                ).fetchone()
+                self.assertEqual((quantity, value), ("annotated_time", "38700"))
+                self.assertEqual(
+                    json.loads(revision)["source_clock_unit_witness"]["expression"], "H. 7 M. 5"
+                )
+
     def test_log_interpretation_of_a_place_from_tables_states_its_source(self):
         from test_catalog_release import CatalogueReleaseTests
 

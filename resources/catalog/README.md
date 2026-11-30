@@ -14,19 +14,27 @@ along with the calculations and instrument records that give them context.
 
 ## Download
 
-Release **tychonides-1.4.3** provides the verified catalog as GitHub Release
+Release **tychonides-1.4.4** provides the verified catalog as GitHub Release
 assets. Data files are retained by release version, with their checksums in Git.
 No separate storage service is required.
 
-- **[Complete SQLite database](https://github.com/sweisman/tychonides/releases/download/tychonides-1.4.3/tychonides.sqlite.gz)** — decompress once to obtain
+- **[Complete SQLite database](https://github.com/sweisman/tychonides/releases/download/tychonides-1.4.4/tychonides.sqlite.gz)** — decompress once to obtain
   `tychonides.sqlite`. All numerical records, source identities, contextual relationships
   and interpretation versions are in this one database.
-- **[CSV](https://github.com/sweisman/tychonides/releases/download/tychonides-1.4.3/tychonides.csv.gz)** — one row per quantity, with exact values, decimal
+- **[CSV](https://github.com/sweisman/tychonides/releases/download/tychonides-1.4.4/tychonides.csv.gz)** — one row per quantity, with exact values, decimal
   conveniences and scientific qualifications. It is compressed with gzip.
 
 The repository keeps the [manifest](manifest.json) with the checksums of each
 download and of its uncompressed content. Compression reduces download size
 without changing the contents.
+
+Release 1.4.4 records the phases of the eclipses timed in Tycho’s logs. 70
+times in eighteen eclipses of 1573 to 1598 carry a reviewed record of the
+beginning, immersion, middle, emersion, or end that their page names, and 49
+of them, which held only a printed expression, now hold an exact time. The
+[data dictionary](../../docs/catalog-data-dictionary.md#phases-of-an-eclipse-beside-a-time)
+describes the record, and the [release notes](../../CHANGELOG.md) give the
+counts.
 
 Release 1.4.3 follows the thirteen corrections that release 1.4.2 listed as
 not yet followed, and the editor’s corrections of a sign of the zodiac.

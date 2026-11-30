@@ -14,6 +14,9 @@ The script does three things.
    values about the modern obliquity with their scatter about the constant
    that Riccioli adopted.
 3. It sets each of Riccioli's corrections beside the value it corrects.
+4. It does the same for the table that Riccioli printed fourteen years earlier,
+   in the Almagestum Novum, from obliquity-earlier-inputs.csv, and sets the
+   values that both tables print for one author side by side.
 
 The modern obliquity is Laskar's series as Meeus gives it (Astronomical
 Algorithms, 1998, chapter 22). No observation or ephemeris enters. The tables
@@ -43,6 +46,8 @@ LASKAR = [
     2.45,
 ]
 ADOPTED = "Riccioli and Grimaldi"  # The row that carries the value Riccioli adopts.
+LATER = ("obliquity-history-inputs.csv", ADOPTED)  # The table of 1665 and its adopted row.
+EARLIER = ("obliquity-earlier-inputs.csv", "Riccioli")  # The table of 1651 and its adopted row.
 SAMPLES = [  # Name, series, first and last astronomical year, and an author left out.
     ("Every dated value under an author's name", "author", -400, 1700, ""),
     ("Before 400", "author", -400, 400, ""),
@@ -86,10 +91,19 @@ CORRECTION_FIELDS = [
     "given_minus_modern_arcsec",
     "corrected_minus_modern_arcsec",
 ]
+BOTH_FIELDS = [
+    "author",
+    "series",
+    "earlier_year",
+    "earlier",
+    "later_year",
+    "later",
+    "later_minus_earlier_arcsec",
+]
 
 
-def read():
-    with (HERE / "obliquity-history-inputs.csv").open(encoding="utf-8", newline="") as source:
+def read(name=LATER[0]):
+    with (HERE / name).open(encoding="utf-8", newline="") as source:
         return list(csv.DictReader(source))
 
 
@@ -132,10 +146,10 @@ def angle(arcsec):
     return f"{whole // 3600}° {whole % 3600 // 60}′ {whole % 60:02d}″"
 
 
-def load():
+def load(name=LATER[0]):
     """The table's rows with numerical values and astronomical years."""
     rows = []
-    for row in read():
+    for row in read(name):
         printed = float(Fraction(row["value_exact"]))
         epoch = astronomical(row["year"]) if row["year"] else None
         modern = mean_obliquity(epoch) if epoch is not None else None
@@ -143,10 +157,36 @@ def load():
     return rows
 
 
-def study():
-    """Rows of the three output tables."""
-    rows = load()
-    constant = next(row["printed"] for row in rows if row["author"] == ADOPTED)
+def both(earlier, later):
+    """The first value that each table prints for one author in one series, side by side."""
+    first = {}
+    for row in later:
+        first.setdefault((row["author"], row["series"]), row)
+    pairs, seen = [], set()
+    for row in earlier:
+        key = (row["author"], row["series"])
+        if key in seen or key not in first:
+            continue
+        seen.add(key)
+        other = first[key]
+        pairs.append(
+            {
+                "author": row["author"],
+                "series": row["series"],
+                "earlier_year": row["year"],
+                "earlier": angle(row["printed"]),
+                "later_year": other["year"],
+                "later": angle(other["printed"]),
+                "later_minus_earlier_arcsec": f"{other['printed'] - row['printed']:.0f}",
+            }
+        )
+    return pairs
+
+
+def study(name=LATER[0], adopted=ADOPTED):
+    """Rows of the three output tables of one printed table."""
+    rows = load(name)
+    constant = next(row["printed"] for row in rows if row["author"] == adopted)
 
     values = [
         {
@@ -227,6 +267,12 @@ def write_tables(output):
     write_csv(output / "obliquity-history-values.csv", VALUE_FIELDS, values)
     write_csv(output / "obliquity-history-fits.csv", FIT_FIELDS, fits)
     write_csv(output / "obliquity-history-corrections.csv", CORRECTION_FIELDS, corrections)
+    earlier = study(*EARLIER)
+    write_csv(output / "obliquity-history-earlier-values.csv", VALUE_FIELDS, earlier[0])
+    write_csv(output / "obliquity-history-earlier-fits.csv", FIT_FIELDS, earlier[1])
+    write_csv(output / "obliquity-history-earlier-corrections.csv", CORRECTION_FIELDS, earlier[2])
+    pairs = both(load(EARLIER[0]), load())
+    write_csv(output / "obliquity-history-both.csv", BOTH_FIELDS, pairs)
     return values, fits, corrections
 
 

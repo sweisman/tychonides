@@ -212,6 +212,7 @@ def merge_catalogue_set(
     reading_revisions=(),
     edition_readings=(),
     date_revisions=(),
+    event_phases=(),
     editions=None,
     verified_manifests=None,
 ):
@@ -224,6 +225,7 @@ def merge_catalogue_set(
         apply_reading_revisions,
     )
     from .csv_projection import project_csv
+    from .event_phases import apply_event_phases
     from .log_interpretations import apply_log_interpretations, apply_log_page_reviews
 
     inputs = tuple(dict.fromkeys(Path(p).resolve() for p in inputs))
@@ -242,6 +244,7 @@ def merge_catalogue_set(
     reading_revisions = tuple(reading_revisions)
     edition_readings = tuple(edition_readings)
     date_revisions = tuple(date_revisions)
+    event_phases = tuple(event_phases)
     editions = editions or {}
     verified_manifests = verified_manifests or {}
     for directory in inputs:
@@ -291,6 +294,7 @@ def merge_catalogue_set(
                 apply_reading_revisions(db, reading_revisions, editions)
                 apply_edition_readings(db, edition_readings, editions)
                 apply_date_revisions(db, date_revisions, editions)
+                apply_event_phases(db, event_phases, editions)
                 metadata.update(
                     schema_version=encoded(3),
                     release_id=encoded("combined-catalogue-draft"),

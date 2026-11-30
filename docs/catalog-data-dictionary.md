@@ -1446,6 +1446,40 @@ increment, an observed transit or an absolute timestamp.
 hour-valued calculation epoch. Its literal hour component is normalized without
 choosing a modern hour origin, moving a date or accepting an observing timestamp.
 
+### Phases of an eclipse beside a time
+
+A time that a page gives for a phase of an eclipse carries a context of kind
+`source_observation_context` with `record_type` `Printed eclipse contact phase`.
+Its `phase` is `beginning`, `immersion`, `emersion`, `end` or `middle`. The
+first four are the contacts of the body with the shadow, or of the Moon with
+the Sun, and the two edges of totality. The middle is whatever the page calls
+the middle.
+
+In Riccioli’s tables the context belongs to a column of a printed table. In
+Tycho’s logs, from release 1.4.4, it is a reviewed record of one time and has
+`review` `reviewed_event_phase`. It adds these fields.
+
+| Field | Meaning |
+| --- | --- |
+| `eclipsed_body` | `Moon` or `Sun`. |
+| `eclipse_heading` | The printed heading that names the eclipse and its day. |
+| `eclipse_year_heading` | The printed heading that gives the year, where the eclipse’s own heading does not. |
+| `eclipse_date` | Year, month and day as those headings print them. It is the day the heading names, with no change of calendar and no choice of day boundary. An eclipse after midnight keeps the day of its heading. |
+| `stated_place` | The page’s words for the place whose time this is, where the page gives one. Without it the time belongs to the log’s own station at that date. |
+| `basis` | The printed words that name the phase beside the time, and a statement of what the page says. A hedge or a doubt on the page is kept in the statement. |
+
+The record changes no reading. The time keeps its own quantity and role, which
+say whether it is a reading of a clock or a time that the page states or
+derives. A phase is recorded only where the page names it beside the time, and
+only for times that the page gives from observation. Times of the same phases
+from tables keep `source_eclipse_phase`. Nine times of the eclipse of
+September 15, 1578 keep the quantity `calculation_epoch` that the first intake
+gave every time on their page. Their roles, `historical_input` and
+`calculation_epoch`, set them apart from the predictions beside them, which
+have the role `historical_prediction`. The record does not say that two
+times of one eclipse were kept by the same clock, and it does not turn a time
+into an instant on a modern scale.
+
 ## Derivations
 
 `input_ids` and `output_id` identify the participating quantities. `operation`

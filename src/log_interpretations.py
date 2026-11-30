@@ -17,7 +17,6 @@ from .numeric_integrity import (
     completed_log_components,
     declared_component_units,
     explicit_angular_components,
-    explicit_postfix_clock_components,
     explicit_time_components,
     log_point_form_components,
     log_zodiac_column_sign,
@@ -295,8 +294,14 @@ def apply_log_interpretations(db, decisions: Iterable[dict]):
                     "Bare numbers are read as places within the printed sign only before its glyph"
                 )
         if clock_witness := basis.get("clock_unit_witness"):
-            witnessed = explicit_postfix_clock_components(clock_witness["expression"])
-            if not witnessed or unmarked_components(value, tuple(witnessed)) != parts:
+            # The marks stand after the numbers (7H 5M) or before them (H. 7 M. 5); either way the
+            # witness begins at the hour, so that it says which place the first bare number holds.
+            witnessed = explicit_time_components(clock_witness["expression"])
+            if (
+                not witnessed
+                or "hour" not in witnessed
+                or unmarked_components(value, tuple(witnessed)) != parts
+            ):
                 raise ValueError("Inherited clock places differ from the marked column witness")
         if (
             not parts

@@ -1,5 +1,36 @@
 # Catalog releases
 
+## 1.4.4
+
+This release records the phases of the eclipses timed in Tycho’s logs. Where
+a page names the beginning, the immersion, the emersion, the end, or the
+middle of an eclipse beside a time that it gives from observation, the time
+now carries a reviewed record of that phase. The record holds the phase, the
+eclipsed body, the date of the eclipse as its heading prints it, and the
+place where the page states one that is not the log’s own. 70 times carry
+it, in eighteen eclipses of 1573 to 1598, sixteen of the Moon and two of the
+Sun: 21 beginnings, 7 immersions, 19 middles, 8 emersions, and 15 ends. The
+[data dictionary](docs/catalog-data-dictionary.md#phases-of-an-eclipse-beside-a-time)
+describes the record.
+
+49 of the 70 times held a printed expression with no numerical
+interpretation, and each now holds an exact time: 45 as a time that the page
+states or derives for the Moon or the Sun, and 4 as readings of the clock.
+The other 21 already held a time and keep it unchanged. No other reading
+changes. A review can now read a time printed as bare figures by the places
+of a marked time that it cites from the same page, whether the marks stand
+after the figures or before them. A time that a page computes from tables
+takes no phase record. Eighteen printed times of a phase are not yet
+recorded: the catalog does not hold eleven of them, it holds two only in
+part, and five are in a notation that the engine does not read. The release
+check recomputes 123,475 marked values, 28 more than before: the newly typed
+times whose expression carries every unit mark. No study uses a reading
+that changed, and every selection writes the same inputs.
+Every revised reading keeps its earlier interpretation and its identity.
+The release contains
+**710,203 quantities and 115,972 source groups**.
+[Status and limits](docs/status.md)
+
 ## 1.4.3
 
 This release follows the corrections that release 1.4.2 listed as not yet

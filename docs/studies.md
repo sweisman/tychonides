@@ -32,7 +32,7 @@ observation to measure from, its entry says so. The
 | [Mars from Kassel and from Uraniborg](#mars-from-kassel-and-from-uraniborg) | Distances of Mars from the same stars on the same nights at two observatories | 1593 and 1595 |
 
 Every study is computed from the current catalog,
-[release 1.4.3](../resources/catalog/README.md#download).
+[release 1.4.4](../resources/catalog/README.md#download).
 
 ## Mars reverses direction in 1595
 
@@ -275,13 +275,20 @@ Every study is computed from the current catalog,
   need is within 47″ of the modern one at every altitude and 1′ to 2¾′ from
   Tycho’s, which raises the Sun above 25° where the readings need it lowered.
   The departures change with the instrument and the year: the revolving
-  quadrant reads 43″ low in 1590 and 1″ low in 1591.
+  quadrant reads 43″ low in 1590 and 1″ low in 1591. Tycho’s eccentric circle
+  and the modern ellipse differ by 15″ in noon altitude at most, and all but
+  3.6″ of that is the same in spring and in autumn at one altitude. The share
+  of the circle that the days show runs from −0.57 ± 0.13 to +1.23 ± 0.61
+  with the form given to the error in altitude.
 - **What it means.** Tycho’s noon altitudes of the Sun are good to about half
   an arcminute in every season. They agree with the modern Sun and modern
   refraction far better than with the corrections he printed, so his parallax
   of 3′ and his solar refraction are not what his own readings need. What
   remains, about ½′ below 45°, shifts with the instrument and the year, which
-  an error in the modern place of the Sun would not do.
+  an error in the modern place of the Sun would not do. The altitudes cannot
+  tell his circle from an ellipse, because the Sun’s apogee lies near the
+  solstice and the difference looks like an error of refraction. The Sun’s
+  size can tell them apart, and the two studies of it do.
 - **Inputs.** 1,838 meridian altitudes of the Sun from *Opera Omnia* XI and
   XII, [selected from the catalog](../examples/sun-year-altitudes.csv) by
   their labels, Tycho’s printed parallax, pole altitude, and solar refraction
@@ -297,7 +304,10 @@ Every study is computed from the current catalog,
   [bands of altitude](figures/sun-year-bands.csv), the
   [instruments](figures/sun-year-instruments.csv), the
   [days for a check](figures/sun-year-candidates.csv), the other tables, and
-  the figure. A test regenerates the tables.
+  the figure. `python examples/sun_path_shape.py --output docs/figures`
+  regenerates the
+  [comparison of the circle with the ellipse](figures/sun-path-shape.csv).
+  Tests regenerate the tables.
 
 ## The Sun’s size and the Earth’s shadow in Tycho’s tables
 
@@ -422,6 +432,45 @@ Every study is computed from the current catalog,
   [summary](figures/eclipse-shadow-summary.csv), and the figure. A test
   regenerates the tables.
 
+## The equation of time in Tycho’s eclipses of the Moon
+
+[Read the study](equation-of-time.md)
+
+- **Question.** Do the hours that Tycho printed for his eclipses of the Moon
+  show the Sun’s uneven time, and does his table of the equation of time match
+  the modern one?
+- **Result.** For 15 eclipses timed on Hven from 1576 to 1596, the printed
+  hour of the middle less the modern middle rises by 0.92 ± 0.18 minutes for
+  each minute of the modern equation of time. Taking the equation of time off
+  reduces the scatter from 11.1 minutes to 6.4. The printed middles then stand
+  46.2 ± 1.7 minutes ahead of Universal Time, where the longitude of Uraniborg
+  is worth 50.8. The 179 legible cells of his table stand a constant 7.6
+  minutes above the modern equation of time and differ from it otherwise by
+  0.44 minutes in the root mean square. Three of the 21 rows of his list match
+  no eclipse as printed and are left out.
+- **What it means.** Tycho’s clocks kept the Sun’s time, and his own eclipses
+  show the equation of time that his table gives. The table has the modern
+  shape to within a minute, and its constant is a choice of starting point,
+  not an error. One eclipse timed by eye is good to about six minutes, so 15
+  of them fix a longitude to about half a degree and cannot tell his table
+  from the modern one. The equation of time is the same for a Sun that
+  circles the Earth and an Earth that circles the Sun, so the test bears on
+  his solar theory and his clocks, not on his arrangement of the planets.
+- **Inputs.** 180 cells of the table and 21 hours of the list of eclipses in
+  the *Progymnasmata*,
+  [selected from the catalog](../examples/equation-of-time-inputs.csv), with
+  [cached positions](../examples/equation-of-time-ephemeris.csv) of the Moon
+  and the Sun from JPL Horizons.
+- **Limits.** The hours are those of the printed list, not the beginnings and
+  ends in the logs. The list does not name the place of each hour. The printed
+  middles come 4.6 minutes early, and the study does not explain it. The
+  tables of Origanus, Longomontanus, and Riccioli are not compared.
+- **Rerun.** `python examples/equation_of_time.py --output docs/figures`
+  regenerates the [eclipses](figures/equation-of-time-eclipses.csv), the
+  [cells of the table](figures/equation-of-time-table.csv), the
+  [summary](figures/equation-of-time-summary.csv), and the figure. A test
+  regenerates the tables.
+
 ## The obliquity of the ecliptic from Pytheas to Riccioli
 
 [Read the study](obliquity-history.md)
@@ -435,27 +484,38 @@ Every study is computed from the current catalog,
   1416 to 1650 the values show no fall: the early ones lie up to 2½′ low and
   the later ones up to 2′ high. Riccioli’s seven corrected values stay within
   1′ of one another over nineteen centuries. Tycho’s 23° 31′ 30″ stands 115″
-  above the obliquity of 1587.
+  above the obliquity of 1587. The shorter table that Riccioli printed in
+  1651 gives 44.5″ ± 7.6″ a century from 880 to 1643. Sixteen of the 24
+  values that the two tables share are the same. Between the books he raised
+  his own value from 23° 30′ 00″ to 23° 30′ 20″ and changed three of his
+  corrections by 5″ to 70″.
 - **What it means.** Riccioli assembled this record to show a fixed obliquity.
   Taken as printed, it shows a changing one, at the modern rate, and his
   corrections are what make it flat. By his account Tycho held that the
   obliquity changes, and on that question the table sides with Tycho. Tycho’s
   own value is the highest of its century in the table. The solstice study
   shows that his altitudes give the modern value once his corrections are
-  replaced.
-- **Inputs.** 41 values of one table in the *Astronomia Reformata*,
-  [selected from the catalog](../examples/obliquity-history-inputs.csv) with
-  the author and year of each row, and the modern mean obliquity from a
-  published series.
-- **Limits.** No observation enters the study. The table is a compilation at
-  second hand, and several rows are adopted values. The years are Riccioli’s.
-  The fits are unweighted. About 330 other printed obliquities in the catalog
-  are not used.
+  replaced. The table of 1651 repeats the medieval values and so cannot
+  confirm the fall. It does show that Riccioli’s corrections were not fixed:
+  his correction of Lansbergen stood 4″ below the modern obliquity in 1651
+  and 66″ above it in 1665.
+- **Inputs.** 41 values of one table in the *Astronomia Reformata* and 36 of
+  one in the *Almagestum Novum*, selected from the catalog
+  ([1665](../examples/obliquity-history-inputs.csv),
+  [1651](../examples/obliquity-earlier-inputs.csv)) with the author and year
+  of each row, and the modern mean obliquity from a published series.
+- **Limits.** No observation enters the study. The tables are compilations at
+  second hand by one author, and several rows are adopted values. The years
+  are Riccioli’s. The fits are unweighted. 301 other printed obliquities in
+  the catalog are not used, because their records give author and year in no
+  single form.
 - **Rerun.** `python examples/obliquity_history.py --output docs/figures`
   regenerates the [values](figures/obliquity-history-values.csv), the
   [fits](figures/obliquity-history-fits.csv), the
-  [corrections](figures/obliquity-history-corrections.csv), and the figure. A
-  test regenerates the tables.
+  [corrections](figures/obliquity-history-corrections.csv), the same three
+  for the table of 1651, the
+  [values that both tables give](figures/obliquity-history-both.csv), and the
+  figure. A test regenerates the tables.
 
 ## Historical refraction tables
 

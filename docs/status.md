@@ -11,7 +11,7 @@ Last updated November 28, 2026.
 
 | Objective | Status | Done so far | Next step |
 | --- | --- | --- | --- |
-| Observation catalog | Available, [audited](#audit-of-the-tycho-log-records) | [Release 1.4.3](../resources/catalog/README.md#download) holds 710,203 quantities from Tycho’s four logs, seven supplementary books, and modern optical collections. The records of the four logs are audited and corrected. The [other works](#audit-of-the-other-works) have had three audit passes. The open lists of both audits are closed. Printed predictions and comparisons carry the name of their table or ephemeris. | The [planned acquisitions](data-sources.md#planned-ingestions) |
+| Observation catalog | Available, [audited](#audit-of-the-tycho-log-records) | [Release 1.4.4](../resources/catalog/README.md#download) holds 710,203 quantities from Tycho’s four logs, seven supplementary books, and modern optical collections. The records of the four logs are audited and corrected. The [other works](#audit-of-the-other-works) have had three audit passes. The open lists of both audits are closed. Printed predictions and comparisons carry the name of their table or ephemeris. | The [planned acquisitions](data-sources.md#planned-ingestions) |
 | Mars apparent motion and geometry | Nine oppositions compared | [The 1595 retrograde passage](mars-apparent-motion.md) and [the oppositions of 1580 to 1600](mars-oppositions.md) compare Tycho’s reductions with four constructions and the JPL DE441 ephemeris. | The 1600 opposition, once the calendar of its entries is recorded |
 | Historical model comparison | Printed predictions compared | The [printed predictions study](printed-predictions.md) compares every table and ephemeris position the logs print for the five planets with the log and DE441. The opposition study covers Mars near opposition. | The Moon, once the hours of its entries are recorded, then independently reconstructed tables and Ursus’s formulation where the sources permit |
 | Mars, Jupiter, and Saturn parallax | One campaign tested | [Recorded and modern corrections](planetary-parallax-comparisons.md) are compared. [The Mars-to-star distances of 1587](mars-parallax-1587.md) are tested for a parallax. | The campaign of 1582 and 1583, then parallax feasibility |
@@ -24,17 +24,18 @@ Last updated November 28, 2026.
 
 ## State of the catalog rows
 
-Of the 150,268 quantities from Tycho’s four logs in release 1.4.3:
+Of the 150,268 quantities from Tycho’s four logs in release 1.4.4:
 
 | State | Quantities | Share |
 | --- | ---: | ---: |
-| Exact value with an assigned type, subject, and role | 58,845 | 39% |
+| Exact value with an assigned type, subject, and role | 58,894 | 39% |
 | Exact value with a type, no subject | 113 | under 1% |
 | Exact value, type not yet assigned | 24,604 | 16% |
-| Printed expression kept, no numerical interpretation yet | 66,695 | 44% |
+| Printed expression kept, no numerical interpretation yet | 66,646 | 44% |
 | Incomplete value | 11 | under 1% |
 
-Release 1.4.1 moved 1,292 values from the fourth row to the first. Each prints
+Release 1.4.4 moved 49 times of eclipse phases from the fourth row to the
+first. Release 1.4.1 moved 1,292 values from the fourth row to the first. Each prints
 a sign of the zodiac and is now a longitude within that sign. Another 536
 values that print a sign stay in the fourth row.
 
@@ -783,7 +784,9 @@ Copernican ones stay within 12′. For September 27, 1591 the log now has two
 longitudes of Venus 3° apart. The study counts both, which moves the two
 predictions of that day from about 31′ behind the log to about 121′ behind.
 On releases 1.4.2 and 1.4.3 all seven selections write the same inputs. No
-study cites a reading that either release changed or withdrew.
+study cites a reading that either release changed or withdrew. Release 1.4.4
+changes no reading that a study uses, and every selection writes the same
+inputs on it.
 
 ## Milestones
 
@@ -802,6 +805,10 @@ The research program gives each milestone’s
 
 | Date | Result |
 | --- | --- |
+| November 30, 2026 | Catalog 1.4.4: the phases of the eclipses timed in Tycho’s logs. 70 times in eighteen eclipses of 1573 to 1598 carry a reviewed record of the beginning, immersion, middle, emersion, or end that their page names. 49 of them held only a printed expression and now hold an exact time. Eighteen printed times of a phase are not yet recorded. No study input changes. 710,203 quantities and 115,972 source groups. |
+| November 30, 2026 | Study: [The equation of time in Tycho’s eclipses of the Moon](equation-of-time.md). For 15 eclipses timed on Hven from 1576 to 1596, the printed hour of the middle follows the modern equation of time with a slope of 0.92 ± 0.18, and taking it off reduces the scatter from 11.1 minutes to 6.4. His printed table matches the modern equation of time to 0.44 minutes once its constant of 7.6 minutes is removed. Three rows of his list match no eclipse as printed and are listed for a check of the scan. |
+| November 30, 2026 | [The obliquity of the ecliptic from Pytheas to Riccioli](obliquity-history.md) now covers the table that Riccioli printed in 1651. Its 21 values from 880 to 1643 fall by 44.5″ ± 7.6″ a century, where the modern obliquity fell by 46.5″. Sixteen of the 24 values that the two tables share are the same. Between the books Riccioli raised his own value by 20″ and changed three of his corrections by 5″ to 70″. |
+| November 30, 2026 | [The Sun’s noon altitude through the year](sun-year.md) now asks whether the altitudes can tell Tycho’s eccentric circle from an ellipse. They cannot. The two differ by 15″ in noon altitude at most, and all but 3.6″ of that is the same in spring and in autumn at one altitude, as an error of refraction is. The share of the circle that 657 days show runs from −0.57 ± 0.13 to +1.23 ± 0.61 with the form given to that error. |
 | November 29, 2026 | Study: [The Sun’s noon altitude through the year](sun-year.md). 1,838 meridian altitudes of the Sun on 674 days of 1586 to 1595 stand 23.5″ below DE441 by the median, with 581 days within 1′. The correction the readings need is within 47″ of modern refraction and parallax at every altitude and 1′ to 2¾′ from Tycho’s. The departures change with the instrument and the year. Sixteen days are listed for a check of the scan. |
 | November 29, 2026 | Study: [Tycho’s solar theory from his noon altitudes](sun-seasons.md). 503 meridian altitudes of the Sun on 175 days of 1586 to 1595, reduced with Tycho’s corrections, give his six printed equinoxes of 1586 to 1588 within 4 minutes on average and an eccentricity of 0.0357 beside his 0.03585. With modern corrections the same altitudes reach his four places within 0.33 hours of DE441 and give 0.0335, where DE441 gives 0.0338. His 3′ parallax accounts for 5.0 of the 5.5 hours by which his summer half-year is too long. Three days are listed for a check of the scan. |
 | November 29, 2026 | [The Sun’s size and the Earth’s shadow](semidiameters.md) now sets Copernicus’s shadow beside his own cone. It stays within 1½′ of the cone, where Tycho’s table is 4′ narrower than his. |

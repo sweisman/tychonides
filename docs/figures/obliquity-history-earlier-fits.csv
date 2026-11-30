@@ -1,0 +1,8 @@
+sample,values,first_year,last_year,slope_arcsec_per_century,slope_error,modern_slope_arcsec_per_century,mean_minus_modern_arcsec,scatter_about_modern_arcsec,scatter_about_constant_arcsec,scatter_about_line_arcsec
+Every dated value under an author's name,25,280 BC,1643,-82.4,4.2,-45.7,109.1,279.6,581.8,123.3
+Before 400,4,280 BC,140,-75.4,82.6,-44.3,652.7,681.4,1427.9,189.1
+880 to 1300,5,880,1300,-38.9,7.3,-46.3,24.1,31.9,223.7,18.0
+1416 to 1650,16,1460,1643,78.1,22.4,-46.7,-0.2,75.8,59.2,42.3
+880 to 1650,21,880,1643,-44.5,7.6,-46.5,5.6,68.0,120.8,67.6
+880 to 1650 without Thebit,20,880,1643,-42.6,7.9,-46.5,2.9,68.4,114.5,67.8
+Riccioli's corrected values,3,1525,1589,-105.4,63.5,-46.7,29.1,37.2,36.6,17.0

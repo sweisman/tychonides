@@ -54,6 +54,8 @@ and of the Earth’s shadow. The [diameter study](docs/sun-diameter.md) sets the
 Sun’s size by author and by measurement beside the modern Sun. The
 [eclipse study](docs/eclipse-shadow.md) measures the Earth’s shadow from
 eclipses that Tycho lists and from the timed eclipse of 1642. The
+[equation-of-time study](docs/equation-of-time.md) finds the Sun’s uneven time
+in the hours he printed for his eclipses. The
 [obliquity study](docs/obliquity-history.md) sets the values reported from
 antiquity to 1650 beside the modern obliquity.
 The

@@ -390,6 +390,17 @@ with the reason. A revision that states a model gives `model_name`,
 in `previous_model`. The decisions and edition fingerprints stay in working
 storage.
 
+A reviewed phase of an eclipse adds a context to an existing exact time. It
+adds no interpretation version and changes no reading. The decision freezes
+the reading’s source, printed page, expression, and version. It names the
+phase and the eclipsed body, and it cites the lines that print the label
+beside the time, the heading of the eclipse with its day and month, and the
+year. A place is recorded only where a cited line names it. One reading takes
+one phase. A time that the page gives from a table is a prediction and takes
+no such record. The
+[data dictionary](catalog-data-dictionary.md#phases-of-an-eclipse-beside-a-time)
+describes the record.
+
 `append --review` accepts either one reviewed JSON record or a nonempty list.
 Every packet and supplementary decision is validated before the ledger changes.
 Separate packets retain their own volumes and source intervals; unread gaps are

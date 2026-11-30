@@ -140,6 +140,120 @@ ROWS = [
     ("16", "Nos cum Patre Grimaldo", "23 | 30 | 20", "1646", "Riccioli and Grimaldi", "author", ""),
     ("17", "Vinceslaus de Noua Pilzna", "23 | 30 | 30", "1416", "Venceslaus", "author", ""),
 ]
+# The table of the Almagestum Novum (1651), Book 3, chapter 27, in printed order: label,
+# expression, year cell, author, series, and era. A row that names no author stands under the
+# author above it. It is "corrected" where its label says so and "second" otherwise.
+EARLIER_SOURCE = "riccioli-almagestum-novum-t1"
+LANDGRAVE = "The *Landgrave's astronomers* [Lantgrauiani] in Hesse"
+SELECTED = "But from his selected observations, and with our parallax, variously; namely"
+EARLIER_ROWS = [
+    (
+        "*Aristarchus of Samos*, in year 50 of the Calippic [Anno 50. Calippico]",
+        "24° 0′ 0″",
+        "280",
+        "Aristarchus",
+        "author",
+        "BC",
+    ),
+    (
+        "The *Indians* of old, as reported by Māshāʾallāh [Meſſalam]",  # noqa: RUF001
+        "24° 0′ 0″",
+        "☩",
+        "The Indians",
+        "author",
+        "BC",
+    ),
+    ("*Eratosthenes of Cyrene*", "23° 51′ 20″", "230", "Eratosthenes", "author", "BC"),
+    ("*Hipparchus of Rhodes*", "23° 51′ 20″", "140", "Hipparchus", "author", "BC"),
+    (
+        "*Ptolemy* [Ptolemæus Pheluldenſis], Book 1, ch. 11",
+        "23° 51′ 20″",
+        "140",
+        "Ptolemy",
+        "author",
+        "",
+    ),
+    ("*al-Battānī* [Albategnius Aracēſis], ch. 4", "23° 35′ 0″", "880", "al-Battānī", "author", ""),
+    ("*al-Zarqālī* the Spaniard", "23° 34′ 0″", "1070", "Arzachel", "author", ""),
+    (
+        "*Almeon* [?] [Almeon Almāſoris Arabs], the Arab",
+        "23° 33′ 30″",
+        "1140",
+        "Almæon",
+        "author",
+        "",
+    ),
+    ("*Thābit ibn Qurra* [Tebith Choræ filius]", "23° 33′ 30″", "1210", "Thebit", "author", ""),
+    (
+        "*Jacob ben Machir ibn Tibbon* the Jew [Prophatius Iudæus]",
+        "23° 32′ 0″",
+        "1300",
+        "Prophatius",
+        "author",
+        "",
+    ),
+    (
+        "*Peuerbach* and *Regiomontanus*",
+        "23° 28′ 0″",
+        "1460",
+        "Peurbach and Regiomontanus",
+        "author",
+        "",
+    ),
+    (
+        "But in the table and in corrected observations",
+        "23° 30′ 0″",
+        "☩",
+        "Peurbach and Regiomontanus",
+        "second",
+        "",
+    ),
+    ("*Pedro Nunes* [Petrus Nonius]", "23° 30′ 0″", "1500", "Nunes", "author", ""),
+    (
+        "*Domenico Maria Novara* [Dominicus Maria]",
+        "23° 29′ 0″",
+        "1500",
+        "Domenico Maria",
+        "author",
+        "",
+    ),
+    ("*Johannes Werner*", "23° 28′ 30″", "1510", "Werner", "author", ""),
+    ("*Nicolaus Copernicus*", "23° 28′ 24″", "1525", "Copernicus", "author", ""),
+    ("But as corrected by us", "23° 30′ 47″", "☩", "Copernicus", "corrected", ""),
+    ("*Peter Apian* in the *Primum Mobile*", "23° 30′ 0″", "1530", "Apian", "author", ""),
+    ("*Oronce Finé*", "23° 30′ 0″", "1555", "Fine", "author", ""),
+    ("*Egnazio Danti*", "23° 29′ 0″", "1570", "Danti", "author", ""),
+    ("But as corrected", "23° 30′ 30″", "☩", "Danti", "corrected", ""),
+    (LANDGRAVE, "23° 31′ 0″", "1570", "The Landgrave's astronomers", "author", ""),
+    (
+        "*Johannes Homelius* [Io. Homelius] at Leipzig",
+        "23° 29′ 30″",
+        "1570",
+        "Homelius",
+        "author",
+        "",
+    ),
+    ("*Tycho Brahe*", "23° 31′ 30″", "1586", "Tycho", "author", ""),
+    (SELECTED, "23° 30′ 36″", "1586", "Tycho", "second", ""),
+    ("", "23° 29′ 30″", "1587", "Tycho", "second", ""),
+    ("", "23° 30′ 45″", "1589", "Tycho", "second", ""),
+    ("", "23° 30′ 0″", "1593", "Tycho", "second", ""),
+    ("*Philips van Lansbergen*", "23° 30′ 10″", "1589", "Lansbergen", "author", ""),
+    ("But as corrected", "23° 29′ 30″", "☩", "Lansbergen", "corrected", ""),
+    ("*Govaert Wendelen*, with our parallax", "23° 30′ 30″", "1620", "Wendelin", "author", ""),
+    ("But with his own parallax", "23° 30′ 15″", "1620", "Wendelin", "second", ""),
+    ("*Pierre Gassendi*", "23° 31′ 0″", "1630", "Gassendi", "author", ""),
+    (
+        "*Clavius*, *Scheiner*, *Galileo*",
+        "23° 30′ 0″",
+        "1600",
+        "Clavius, Galileo, and Scheiner",
+        "author",
+        "",
+    ),
+    ("*We*, from selected observations", "23° 30′ 0″", "1643", "Riccioli", "author", ""),
+    ("", "23° 30′ 0″", "1646", "Riccioli", "second", ""),
+]
 
 
 def years(rows):
@@ -228,15 +342,74 @@ def select(db):
     return [{key: row[key] for key in FIELDS} for row in years(rows)]
 
 
+def earlier_rows(db):
+    """The catalog's rows of the earlier table, keyed by label, year cell, and expression."""
+    found = {}
+    for ident, source, page, expression, value, unit in db.execute(
+        "SELECT id, source_id, printed_page, expression, value_exact, unit FROM catalogue "
+        "WHERE source_id = ? AND quantity = 'obliquity' AND status = 'exact'",
+        (EARLIER_SOURCE,),
+    ):
+        for (text,) in db.execute(
+            "SELECT c.value_json FROM quantity_contexts q JOIN contexts c USING (context_id) "
+            "WHERE q.id = ?",
+            (ident,),
+        ):
+            record = json.loads(text)
+            if (
+                not isinstance(record, dict)
+                or record.get("record_type") != "source_table_row"
+                or "native_author_and_state" not in record
+            ):
+                continue
+            # The table heads its year column "before Christ" and then "of Christ".
+            era = "BC" if "native_year_before_christ" in record else ""
+            cell = record["native_year_before_christ" if era else "native_year_of_christ"]
+            # The catalog keeps the edition's no-break spaces between the places of a value.
+            key = (record["native_author_and_state"], cell, expression.replace(chr(0xA0), " "))
+            if key in found and found[key]["id"] != ident:
+                raise ValueError(f"two rows of the table read {key}")
+            found[key] = {
+                "marginal_number": "",
+                "printed_year": cell,
+                "era": era,
+                "id": ident,
+                "source_id": source,
+                "printed_page": page or "",
+                "expression": expression,
+                "value_exact": value,
+                "unit": unit,
+            }
+    return found
+
+
+def select_earlier(db):
+    found = earlier_rows(db)
+    declared = {(label, cell, expression) for label, expression, cell, *_ in EARLIER_ROWS}
+    if declared != set(found):
+        raise ValueError(f"rows differ from the catalog: {sorted(declared ^ set(found))[:6]}")
+    rows = []
+    for order, (label, expression, cell, author, series, era) in enumerate(EARLIER_ROWS, 1):
+        record = found[label, cell, expression]
+        if record["era"] != era:
+            raise ValueError(f"the catalog heads the year of {label or cell} otherwise: {record}")
+        rows.append({**record, "order": order, "label": label, "author": author, "series": series})
+    return [{key: row[key] for key in FIELDS} for row in years(rows)]
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     parser.add_argument("catalog", type=Path)
     args = parser.parse_args()
     with closing(sqlite3.connect(f"file:{args.catalog}?mode=ro", uri=True)) as db:
         rows = select(db)
+        earlier = select_earlier(db)
     write(HERE / "obliquity-history-inputs.csv", FIELDS, rows)
+    write(HERE / "obliquity-earlier-inputs.csv", FIELDS, earlier)
     dated = sum(1 for row in rows if row["year"])
     print(f"{len(rows)} values of the table, {dated} with a year")
+    dated = sum(1 for row in earlier if row["year"])
+    print(f"{len(earlier)} values of the earlier table, {dated} with a year")
 
 
 if __name__ == "__main__":

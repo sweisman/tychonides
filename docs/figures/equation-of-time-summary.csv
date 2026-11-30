@@ -1,0 +1,12 @@
+measure,value,uncertainty,unit,count
+Slope of the printed times against the modern equation of time,0.92,0.18,minutes per minute,15
+"Printed time less modern middle, where the equation of time is zero",46.4,,minutes,15
+Scatter about that line,6.6,,minutes,15
+"Printed time less modern middle and modern equation of time, mean",46.2,1.7,minutes,15
+"The same, scatter of one eclipse",6.4,,minutes,15
+"Printed time less modern middle, scatter with no equation of time taken off",11.1,,minutes,15
+"Printed time less modern middle and Tycho's table, scatter",6.5,,minutes,15
+Longitude of Uraniborg as time,50.8,,minutes,
+"Tycho's table less the modern equation of time, mean",7.58,,minutes,179
+"The same less its mean, root mean square",0.44,,minutes,179
+"The same, largest, at Libra 30",1.00,,minutes,

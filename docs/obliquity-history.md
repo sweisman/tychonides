@@ -7,7 +7,8 @@ have measured it since antiquity. It is now known to shrink by about 47″ a
 century. In 1665 Riccioli collected the values reported from Pytheas to his
 own day and concluded that the angle never changes. This study sets his table
 beside the modern obliquity. From 880 onward the values in his table fall at
-the modern rate. His own corrections of them remove the fall. The
+the modern rate. His own corrections of them remove the fall. A shorter table
+that he printed in 1651 shows the same fall. The
 [plain-language guide](plain-language.md) explains the terms.
 
 No observation enters this study. It compares printed values with a modern
@@ -46,6 +47,12 @@ The table closes Riccioli’s chapter on the obliquity.
 - **Tycho’s value is the highest of its century in the table.** His
   23° 31′ 30″ stands 115″ above the obliquity of 1587. His own noon altitudes
   give 23° 29′ 27″ with modern corrections, 6″ from the modern value.
+- **The table of 1651 shows the same fall.** Riccioli’s earlier table, in the
+  *Almagestum Novum*, has 21 values under an author’s name from 880 to 1643.
+  They fall by 44.5″ ± 7.6″ a century. Sixteen of the 24 values that the two
+  tables share are the same, so the earlier table is not a second witness.
+  Between the two books Riccioli raised his own value from 23° 30′ 00″ to
+  23° 30′ 20″ and changed three of his corrections by 5″ to 70″.
 
 ## The values under an author’s name
 
@@ -160,6 +167,64 @@ Riccioli’s account Tycho held that the obliquity had changed since antiquity
 and that the latitudes of the fixed stars show it. The medieval values of the table support a change of
 the size the modern theory gives.
 
+## The table of 1651
+
+Fourteen years earlier Riccioli had printed a shorter table of the same kind.
+[*Almagestum Novum*, Book 3, ch. 27](https://arsastronomica.com/works/giovanni-battista-riccioli-almagestum-novum-tomus-primus-pars-prior/)
+
+It has 36 values. Twenty-five stand under an author’s name with a year, from
+Aristarchus in 280 BC to Riccioli’s own of 1643. The same fits give these
+results.
+
+| Values under an author’s name | Number | Change a century | Modern change | Scatter about modern | Scatter about his constant |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 880 to 1300 | 5 | −39″ ± 7″ | −46″ | 32″ | 224″ |
+| 1460 to 1643 | 16 | +78″ ± 22″ | −47″ | 76″ | 59″ |
+| 880 to 1643 | 21 | −44.5″ ± 7.6″ | −46.5″ | 68″ | 121″ |
+| 880 to 1643 without Thebit | 20 | −43″ ± 8″ | −46″ | 68″ | 115″ |
+
+The constant is the 23° 30′ 00″ that the table gives as Riccioli’s own for
+1643 and 1646. The pattern is that of the later table. The five medieval
+values are the same in both. From 1460 on the values rise, and over those
+years alone the constant fits them better than the modern obliquity does.
+
+Twenty-four values stand under the same author in both tables. Sixteen are
+the same. These eight differ.
+
+| Author | Value | 1651 | 1665 | Change |
+| --- | --- | ---: | ---: | ---: |
+| Eratosthenes | As given | 23° 51′ 20″ | 23° 46′ 00″ | −320″ |
+| Hipparchus | As given | 23° 51′ 20″ | 23° 33′ 57″ | −1,043″ |
+| Copernicus | As given | 23° 28′ 24″ | 23° 28′ 30″ | +6″ |
+| Copernicus | Corrected | 23° 30′ 47″ | 23° 30′ 05″ | −42″ |
+| Danti | Corrected | 23° 30′ 30″ | 23° 30′ 35″ | +5″ |
+| Homelius | As given | 23° 29′ 30″ | 23° 30′ 00″ | +30″ |
+| Lansbergen | Corrected | 23° 29′ 30″ | 23° 30′ 40″ | +70″ |
+| Wendelin | As given | 23° 30′ 30″ | 23° 30′ 24″ | −6″ |
+
+The later table keeps 23° 51′ 20″ for Eratosthenes and for Hipparchus as a
+second value. Its row for Homelius is marked as corrected. The earlier table
+gives Wendelin’s value for 1620 as reduced with Riccioli’s parallax, and the
+later one gives a value for 1650.
+
+Some years differ as well. Nunes stands at 1500 in the earlier table and at
+1555 in the later one, Werner at 1510 and 1500, Tycho at 1586 and 1587, the
+row of Clavius, Scheiner, and Galileo at 1600 and 1612, Gassendi at 1630 and
+1636.
+
+Riccioli’s own value is not among the 24, because the later table gives it
+with Grimaldi’s name. It is 23° 30′ 00″ in 1651 and 23° 30′ 20″ in 1665. The
+modern obliquity of 1646 is 23° 29′ 07″, so the change took his value from
+53″ above it to 73″ above it. His correction of Lansbergen moved from 4″
+below the modern obliquity to 66″ above it, and his correction of Copernicus
+from 43″ above it to 1″ above it.
+
+The earlier table also gives four values from Tycho’s observations as
+Riccioli reduces them with his own parallax of the Sun: 23° 30′ 36″ for 1586,
+23° 29′ 30″ for 1587, 23° 30′ 45″ for 1589, and 23° 30′ 00″ for 1593. They
+lie from 5″ below the modern obliquity to 71″ above it. The later table gives
+23° 30′ 27″ and 23° 30′ 22″ in their place.
+
 ## Limits
 
 - **A compilation, not a set of independent observations.** Riccioli reports
@@ -178,13 +243,19 @@ the size the modern theory gives.
 - **Some rows are bounds or carry a note.** Walther’s two rows are an upper
   and a lower bound, Gassendi’s is an upper bound, and the row for Homelius is
   marked as corrected. Each is taken as printed.
-- **One table of one book.** The catalog holds about 330 more printed
-  obliquities, in this book and six others. None of them is used here.
+- **Two tables by one compiler.** The table of 1651 repeats most of the
+  values of the table of 1665 and cannot confirm them. The 880 to 1650 fit
+  of either table rests on the same five medieval values.
+- **The rest of the catalog’s obliquities are not used.** The catalog holds
+  301 more printed obliquities, in these two books and five others. Their
+  records give author and year in no single form. Some name a quoted author,
+  some an epoch, and many neither. Using them needs a reading of each
+  passage, and that is not done here.
 
 ## Inputs and reproduction
 
 The [selection script](../examples/obliquity_select.py) reads
-[Tychonides 1.4.3](https://github.com/sweisman/tychonides/releases/tag/tychonides-1.4.3)
+[Tychonides 1.4.4](https://github.com/sweisman/tychonides/releases/tag/tychonides-1.4.4)
 and writes the [table’s values](../examples/obliquity-history-inputs.csv) with
 their catalog identities. The catalog holds each value with its row’s label,
 marginal number, and year. The script sets the rows out in printed order,
@@ -194,6 +265,18 @@ and the basis is written beside it. The years before Christ follow the table’s
 column heads. The [analysis script](../examples/obliquity_history.py) runs
 offline and writes the values, the [fits](figures/obliquity-history-fits.csv),
 the [corrections](figures/obliquity-history-corrections.csv), and the figure.
+
+The same script selects the
+[table of 1651](../examples/obliquity-earlier-inputs.csv). The catalog holds
+each of its values with the label and the year of its row, under a column
+head that says whether the year is before Christ. Two rows print no label and
+the same value, and their years tell them apart. The catalog gives no printed
+page for this table. The analysis writes its
+[values](figures/obliquity-history-earlier-values.csv),
+[fits](figures/obliquity-history-earlier-fits.csv), and
+[corrections](figures/obliquity-history-earlier-corrections.csv), and the
+[values that both tables give](figures/obliquity-history-both.csv). The figure
+shows the table of 1665 only.
 
 ```sh
 python examples/obliquity_select.py downloads/tychonides.sqlite

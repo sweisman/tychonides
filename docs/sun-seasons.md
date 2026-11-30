@@ -209,7 +209,7 @@ these departures by altitude, instrument, and year.
 ## Inputs and reproduction
 
 The [selection script](../examples/sun_seasons_select.py) reads
-[Tychonides 1.4.3](https://github.com/sweisman/tychonides/releases/tag/tychonides-1.4.3)
+[Tychonides 1.4.4](https://github.com/sweisman/tychonides/releases/tag/tychonides-1.4.4)
 and writes the 503 [readings](../examples/sun-seasons-altitudes.csv) by a rule
 that consults no value: an exact altitude of the Sun in the logs, dated within
 ten days of March 10, April 25, July 28, or September 13 in the Julian

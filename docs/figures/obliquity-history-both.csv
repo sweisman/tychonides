@@ -1,0 +1,25 @@
+author,series,earlier_year,earlier,later_year,later,later_minus_earlier_arcsec
+Eratosthenes,author,230 BC,23° 51′ 20″,230 BC,23° 46′ 00″,-320
+Hipparchus,author,140 BC,23° 51′ 20″,140 BC,23° 33′ 57″,-1043
+Ptolemy,author,140,23° 51′ 20″,140,23° 51′ 20″,0
+al-Battānī,author,880,23° 35′ 00″,880,23° 35′ 00″,0
+Arzachel,author,1070,23° 34′ 00″,1070,23° 34′ 00″,0
+Almæon,author,1140,23° 33′ 30″,1140,23° 33′ 30″,0
+Thebit,author,1210,23° 33′ 30″,1210,23° 33′ 30″,0
+Prophatius,author,1300,23° 32′ 00″,1300,23° 32′ 00″,0
+Peurbach and Regiomontanus,author,1460,23° 28′ 00″,1460,23° 28′ 00″,0
+Peurbach and Regiomontanus,second,1460,23° 30′ 00″,1460,23° 30′ 00″,0
+Nunes,author,1500,23° 30′ 00″,1555,23° 30′ 00″,0
+Domenico Maria,author,1500,23° 29′ 00″,1500,23° 29′ 00″,0
+Werner,author,1510,23° 28′ 30″,1500,23° 28′ 30″,0
+Copernicus,author,1525,23° 28′ 24″,1525,23° 28′ 30″,6
+Copernicus,corrected,1525,23° 30′ 47″,1525,23° 30′ 05″,-42
+Danti,author,1570,23° 29′ 00″,1570,23° 29′ 00″,0
+Danti,corrected,1570,23° 30′ 30″,1570,23° 30′ 35″,5
+Homelius,author,1570,23° 29′ 30″,1570,23° 30′ 00″,30
+Tycho,author,1586,23° 31′ 30″,1587,23° 31′ 30″,0
+Lansbergen,author,1589,23° 30′ 10″,1589,23° 30′ 10″,0
+Lansbergen,corrected,1589,23° 29′ 30″,1589,23° 30′ 40″,70
+Wendelin,author,1620,23° 30′ 30″,1650,23° 30′ 24″,-6
+Gassendi,author,1630,23° 31′ 00″,1636,23° 31′ 00″,0
+"Clavius, Galileo, and Scheiner",author,1600,23° 30′ 00″,1612,23° 30′ 00″,0
