@@ -51,8 +51,9 @@ center as it stands from the center of the Earth.
   below 25°. The revolving quadrant and the steel instrument read 26″ below
   DE441 above 45° and 14″ to 15″ below it below 25°.
 - **Sixteen days stand more than 3′ from DE441.** On ten of them the gap
-  equals the Sun’s motion in one or two whole days, within 10%. They are
-  listed below for a check of the scan.
+  equals the Sun’s motion in one or two whole days, within 10%. The scan of
+  each page reads as the edition does, so the gaps lie in the print or in the
+  log. They are listed below.
 - **The altitudes cannot tell a circle from an ellipse.** Tycho’s circle and
   the modern ellipse differ by 15″ in noon altitude at most. All but 3.6″ of
   that is the same in spring and in autumn at one altitude, so it cannot be
@@ -235,7 +236,7 @@ apparent size changes by 6.7% through the year instead of 3.4%.
 [three measurements at Bologna](sun-diameter.md) in 1654 and 1656 show the
 smaller one.
 
-## Days for a check of the scan
+## Days that stand apart
 
 Sixteen days stand more than 3′ from DE441. The study keeps each as cataloged,
 and the medians above are not moved by them. The last column divides the gap
@@ -261,9 +262,18 @@ value means the reading fits the Sun of an earlier day.
 | September 20, 1595 | 2 | −5.2′ | −23.5′ | +0.22 |
 | October 29, 1595 | 2 | −3.1′ | −17.6′ | +0.17 |
 
-Ten of the gaps are within 10% of one or two whole days. The study has not
-compared any of these days with the printed page, and it does not say whether
-a date or a figure is at fault.
+Ten of the gaps are within 10% of one or two whole days. The scan of each of
+the sixteen days reads as the edition does, in the date of the heading and in
+the figures. So no gap arose in the edition or in the catalog. Each lies in
+the print or in the log.
+
+The log speaks for three of them. A note added later to October 1, 1593, says
+that its declination requires a place of the Sun “such as it was on the third
+day of October.” September 20, 1595, is marked “among clouds.” On October 29,
+1595, the two instruments read 3⅚′ apart. For the others the study does not
+say whether a date or a figure is at fault. The
+[edition findings](edition-findings.md#noon-altitudes-of-the-sun-met-in-the-study-of-the-year-xi-and-xii)
+give each entry as printed, with what its own page has beside it.
 
 ## Limits
 
@@ -296,7 +306,7 @@ a date or a figure is at fault.
 ## Inputs and reproduction
 
 The [selection script](../examples/sun_year_select.py) reads
-[Tychonides 1.4.5](https://github.com/sweisman/tychonides/releases/tag/tychonides-1.4.5)
+[Tychonides 1.4.6](https://github.com/sweisman/tychonides/releases/tag/tychonides-1.4.6)
 and writes the 1,838 [readings](../examples/sun-year-altitudes.csv) by a rule
 that consults no value: an exact altitude of the Sun in the logs, dated no
 later than 1596, whose label names the meridian. The

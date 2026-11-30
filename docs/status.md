@@ -5,13 +5,13 @@ comes next. The [research program](research-plan.md) defines the objectives and
 milestones. The [source directory](data-sources.md) defines catalog coverage.
 Finished analyses are collected on the [studies page](studies.md).
 
-Last updated November 28, 2026.
+Last updated November 30, 2026.
 
 ## Objectives
 
 | Objective | Status | Done so far | Next step |
 | --- | --- | --- | --- |
-| Observation catalog | Available, [audited](#audit-of-the-tycho-log-records) | [Release 1.4.5](../resources/catalog/README.md#download) holds 710,214 quantities from Tycho’s four logs, seven supplementary books, and modern optical collections. The records of the four logs are audited and corrected. The [other works](#audit-of-the-other-works) have had three audit passes. The open lists of both audits are closed. Printed predictions and comparisons carry the name of their table or ephemeris. | The [planned acquisitions](data-sources.md#planned-ingestions) |
+| Observation catalog | Available, [audited](#audit-of-the-tycho-log-records) | [Release 1.4.6](../resources/catalog/README.md#download) holds 711,477 quantities from Tycho’s four logs, seven supplementary books, and modern optical collections. The records of the four logs are audited and corrected. The [other works](#audit-of-the-other-works) have had three audit passes. The open lists of both audits are closed. Printed predictions and comparisons carry the name of their table or ephemeris. | Types and values for the [log entries that have none](#state-of-the-catalog-rows), then the [planned acquisitions](data-sources.md#planned-ingestions) |
 | Mars apparent motion and geometry | Nine oppositions compared | [The 1595 retrograde passage](mars-apparent-motion.md) and [the oppositions of 1580 to 1600](mars-oppositions.md) compare Tycho’s reductions with four constructions and the JPL DE441 ephemeris. | The 1600 opposition, once the calendar of its entries is recorded |
 | Historical model comparison | Printed predictions compared | The [printed predictions study](printed-predictions.md) compares every table and ephemeris position the logs print for the five planets with the log and DE441. The opposition study covers Mars near opposition. | The Moon, once the hours of its entries are recorded, then independently reconstructed tables and Ursus’s formulation where the sources permit |
 | Mars, Jupiter, and Saturn parallax | One campaign tested | [Recorded and modern corrections](planetary-parallax-comparisons.md) are compared. [The Mars-to-star distances of 1587](mars-parallax-1587.md) are tested for a parallax. | The campaign of 1582 and 1583, then parallax feasibility |
@@ -24,16 +24,23 @@ Last updated November 28, 2026.
 
 ## State of the catalog rows
 
-Of the 150,279 quantities from Tycho’s four logs in release 1.4.5:
+Of the 151,542 quantities from Tycho’s four logs in release 1.4.6:
 
 | State | Quantities | Share |
 | --- | ---: | ---: |
 | Exact value with an assigned type, subject, and role | 58,901 | 39% |
 | Exact value with a type, no subject | 113 | under 1% |
-| Exact value, type not yet assigned | 24,604 | 16% |
-| Printed expression kept, no numerical interpretation yet | 66,650 | 44% |
+| Exact value, type not yet assigned | 36,309 | 24% |
+| Printed expression kept, no numerical interpretation yet | 56,208 | 37% |
 | Incomplete value | 11 | under 1% |
 
+Release 1.4.6 added 1,263 values that the pages print and the catalog did
+not hold, 170 to the third row and 1,093 to the fourth. It moved 11,535
+readings from the fourth row to the third. Each of those prints its own
+marks of hours and minutes or of degrees and minutes, so its value follows
+from the expression. What it times or measures is not yet assigned. Of the
+values still in the fourth row, about 55,000 are numbers with no unit mark,
+which need the units of their table or passage established first.
 Release 1.4.5 added eleven times of eclipse phases that the catalog did not
 hold, seven to the first row and four to the fourth.
 Release 1.4.4 moved 49 times of eclipse phases from the fourth row to the
@@ -789,7 +796,13 @@ On releases 1.4.2 and 1.4.3 all seven selections write the same inputs. No
 study cites a reading that either release changed or withdrew. Release 1.4.4
 changes no reading that a study uses, and every selection writes the same
 inputs on it. Release 1.4.5 adds eleven readings and changes none, and every
-selection writes the same inputs on it.
+selection writes the same inputs on it. Release 1.4.6 adds 1,263 readings
+and gives 11,535 others an exact value with no type. Two of those values, an
+altitude of Jupiter of 1593 and a clock time of Venus of 1590, are among the
+printed inputs of the
+[planetary parallax comparisons](planetary-parallax-comparisons.md). Each
+equals the value that the study had declared for its expression, and no
+result moves. Every other selection writes the same inputs on it.
 
 ## Milestones
 
@@ -808,6 +821,7 @@ The research program gives each milestone’s
 
 | Date | Result |
 | --- | --- |
+| November 30, 2026 | Catalog 1.4.6: 1,263 values that pages of Tycho’s logs print and the catalog did not hold, 1,119 of them in volume X, found by setting each printed value against the readings held on its line. 358 take the date of a reading under the same heading and 905 are undated. 11,705 readings whose expression marks its own units now hold an exact value, 5,199 times and 6,506 angles, with what they time or measure not yet assigned. About 300 values that the catalog holds in part are not completed, and the seven other books have not been searched in this way. Two inputs of the planetary parallax comparisons gain the value that the study had declared for them, and no study result moves. 711,477 quantities and 115,972 source groups. |
 | November 30, 2026 | Catalog 1.4.5: eleven times of eclipse phases that pages of volume X print and the catalog did not hold, for the eclipses of 1577, 1580, 1581, and 1584. Seven are read as exact times and carry the record of their phase, so 77 times in nineteen eclipses carry one. Four are kept as printed expressions. Nine of the eleven are undated, like the readings under the same headings. Eleven printed times of a phase are still not recorded as such. No study input changes. 710,214 quantities and 115,972 source groups. |
 | November 30, 2026 | Catalog 1.4.4: the phases of the eclipses timed in Tycho’s logs. 70 times in eighteen eclipses of 1573 to 1598 carry a reviewed record of the beginning, immersion, middle, emersion, or end that their page names. 49 of them held only a printed expression and now hold an exact time. Eighteen printed times of a phase are not yet recorded. No study input changes. 710,203 quantities and 115,972 source groups. |
 | November 30, 2026 | Study: [The equation of time in Tycho’s eclipses of the Moon](equation-of-time.md). For 15 eclipses timed on Hven from 1576 to 1596, the printed hour of the middle follows the modern equation of time with a slope of 0.92 ± 0.18, and taking it off reduces the scatter from 11.1 minutes to 6.4. His printed table matches the modern equation of time to 0.44 minutes once its constant of 7.6 minutes is removed. Three rows of his list match no eclipse as printed and are listed for a check of the scan. |
@@ -880,3 +894,7 @@ The [catalog release notes](../CHANGELOG.md) describe each release.
 6. **Parallax feasibility.** Test what diurnal parallax the observations could
    recover at their actual cadence under declared error assumptions.
 7. **Catalog explorer.** Build the first interactive view of the catalog.
+
+The research plan lists [further planned studies](research-plan.md#planned-studies)
+that follow from statements of Tycho and Longomontanus. They are not yet
+placed in this order.

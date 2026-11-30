@@ -453,9 +453,8 @@ an ephemeris.
 ### Suspected readings met in the Kassel study: XII pp.443–446
 
 The [comparison with Kassel](mars-kassel.md) met three places in the Mars
-entries of 1595 that the same pages or the Kassel book put in doubt. The
-edition prints each as the catalog has it. No scan of these pages has been
-read yet, so it is open whether the doubt lies in the edition, the print, or
+entries of 1595 that the same pages or the Kassel book put in doubt. The scan
+of each page reads as the edition does, so the doubt lies in the print or in
 the observation. The catalog keeps each as printed, and no reading is chosen
 from agreement with an ephemeris or with Kassel.
 
@@ -465,25 +464,59 @@ from agreement with an ephemeris or with Kassel.
 | XII p.444 | Distance of Mars under “Vice versa, from Aldebaran,” 16° 29′ at 4h 37⅓m, 12 September 1595, morning | Kassel gives the distance of Mars from the eye of Taurus as 9° 29′ on the evening of 11 September. The two differ by 7°. |
 | XII p.446 | Clock “5h 35⅙m” beside a distance of Mars from the bright star of Aries, with the altitude of Mars 44° 44′, 16 October 1595, morning | The row stands between rows of 3h 31⅔m and 3h 37m. The altitudes of Mars beside the distances fall from 45° 15′ at 3h 27¾m to 43° 4′ at 3h 48m. |
 
-### Suspected readings met in the solar studies: XII p.270 and *Progymnasmata* p.119
+### Suspected readings met in the solar studies: XII p.270 and *Progymnasmata* pp.114 and 119
 
-The [solstice study](solstice-altitudes.md) and the
-[semidiameter study](semidiameters.md) each met one place that the same book
-puts in doubt. The edition prints each as the catalog has it. No scan of
-these pages has been read yet. The catalog keeps each as printed.
+The [solstice study](solstice-altitudes.md), the
+[semidiameter study](semidiameters.md), and the
+[study of the equation of time](equation-of-time.md) met places that the same
+book or the log puts in doubt. The scan of each page reads as the edition does
+in these places. The catalog keeps each as printed.
 
 | Page | Printed | Doubt |
 | --- | --- | --- |
 | XII p.270 | Meridian altitudes of the Sun 10° 57¼′, 10° 57′, and 10° 56¾′ under 4 December 1593 | In 1589, the same year of the leap cycle, the log gives about 10° 57′ on 3 December and 10° 54′ on 4 December (XI p.324). The readings of 1593 fit the day before their heading. |
 | *Progymnasmata* p.119 | Horizontal parallax “61 39” for the Moon nearest the Earth at conjunction and opposition, beside a distance of 54 52 | The table of lunar parallaxes on p.121 gives 62′ 30″ at 55 radii and 63′ 39″ at 54. A distance of 54 52/60 radii gives 62′ 40″. |
+| *Progymnasmata* p.114 | Three rows of the list of eclipses of the Moon: 1585, March 2, 15h 2m, total; 1594, October 19, 19h 26m; 1598, February 9, 18h 7m | A modern ephemeris has no full Moon within four days of the first and puts the other two about a day from an eclipse. The row of 1585 stands between the rows of 1587 and 1590, and the log describes an eclipse on March 2, 1588. |
+
+One cell of the table on p.119 reads differently in the edition and on the
+scan. For Ptolemy’s most remote Moon the edition gives an apparent diameter of
+29 8. On the scan the last figure is round and filled with ink, without the
+waist of the 8 in the row beneath it, and reads 29 0. The row of differences
+gives 26 0, and the row of the nearest Moon gives 55 0. The catalog follows
+the edition. No study uses the cell.
+
+### Noon altitudes of the Sun met in the study of the year: XI and XII
+
+The [study of the Sun’s noon altitude](sun-year.md#days-that-stand-apart)
+met sixteen days whose readings stand more than 3′ from a modern ephemeris.
+One is 4 December 1593, in the table above. The scan of each page reads as
+the edition does, in the date of the heading and in the figures. The catalog
+keeps each as printed, and no date is chosen from agreement with an
+ephemeris. The last column gives what the same page has beside the entry.
+
+| Page | Printed | On the same page |
+| --- | --- | --- |
+| XI p.134 | 24 March 1587: five altitudes from 38° 52⅚′ to 38° 53½′, declination 4° 46½′ and 4° 46¾′ | 22 March has 38° 30′ to 38° 31′, and 25 March has 39° 38¾′ to 39° 39¼′. The entry stands 22′ from the first and 46′ from the second. |
+| XI p.140 | 29 September 1587: five altitudes from 27° 36½′ to 27° 37¹⁄₁₂′ | 1 October has 27° 13½′ to 27° 14¼′, and 2 October has 26° 50⅔′ to 26° 51½′. Each step is 23′. |
+| XI p.244 | 13 January 1588: 14° 31′, 14° 31⅙′, 14° 32¾′, and 14° 31′ | 10 January has 13° 52′ to 13° 54′, and 19 January has 16° 2′ to 16° 4½′. |
+| XI p.322 | 15 August 1589: 45° 14⅚′ to 45° 15¼′. 16 August 1589: 44° 54⅙′ to 44° 55′ | 2 August has 49° 7½′ and 49° 8′, and 23 August has 42° 3′ to 42° 3⅔′. |
+| XI p.323 | 8 September 1589: 35° 34½′, 35° 35′, and 35° 35⅓′, declination 1° 29½′ and 1° 28⅓′ | 5 September has 37° 7⅚′ to 37° 8⅓′, and 6 September has 36° 44⅓′ to 36° 45′. The altitude falls 23′ from the 5th to the 6th and 70′ from the 6th to the entry. |
+| XI p.323 | 6 November 1589: 14° 48½′, 14° 48′, and 14° 45½′, declination 19° 16¼′ and 19° 17′ | 28 October has 17° 44¾′ to 17° 46⅓′, and 11 November has 14° 7½′ to 14° 8⅙′. |
+| XII p.6 | 19 May 1590: 55° 51½′, 55° 50⅔′, 55° 51⅓′, and 55° 51½′ | 26 May has 56° 38⅓′ to 56° 38⅚′. |
+| XII p.11 | 16 August 1590: 44° 17⅙′, 44° 17⅚′, 44° 17′ 35″, and 44° 17′ 25″, declination 10° 12′ and 10° 12½′ | 15 August has 44° 59′, 44° 59⅙′, 45° 0′, and 45° 4′, the last two marked uncertain, with a declination of 10° 54′ and 10° 53⅔′. The two days stand 42′ apart. |
+| XII p.116 | 17 July 1591: 54° 20½′ and 54° 21⅓′, declination 20° 15¾′ and 20° 16′ | 12 July has 54° 32¼′ and 54° 32⅙′, with a declination of 20° 27½′ and 20° 27′. The two entries stand 12′ apart over five days. |
+| XII p.188 | 29 October 1592: 20° 30½′ and 20° 30⅔′, declination 13° 36⅓′ and 13° 36½′ | 8 November has 14° 45⅚′ and 14° 47′, with a declination of 19° 21⅙′ and 19° 21⅓′. The two entries stand 5° 44′ apart over ten days. |
+| XII p.266 | 17 March 1593: 37° 47⅓′ and 37° 46⅙′, declination 2° 42¼′ and 2° 42½′ | 16 March has 36° 23′ and 36° 22¾′, with a declination of 2° 18′ and 2° 18½′. The altitude rises 84′ between the two days and the declination 24′. |
+| XII p.269 | 1 October 1593: 26° 17′ and 26° 16⅔′, declination 7° 50′ and 7° 49⅓′ | A note “written in afterwards” says that this declination requires a place of the Sun of about 19° 52′ ♎, “such as it was on the third day of October.” |
+| XII p.368 | 20 September 1595: 31° 22¼′ and 31° 22⅔′, declination 2° 42½′ and 2° 43′, “among clouds” | 21 September has a declination of 3° 3½′ and 3° 4′ at 11h 54⅔m. |
+| XII p.373 | 29 October 1595: 17° 31⅙′ by the steel instrument and 17° 35′ by the revolving quadrant, declination 16° 30½′ and 16° 31′ | The two instruments stand 3⅚′ apart. 27 October has 18° 11⅔′ and 18° 10⅚′, and 30 October has 17° 18¼′ and 17° 20′, marked doubtful. |
 
 ### Places of Venus printed twice: XII pp.153 and 156
 
 The entry for 27 September 1591 on p.153 and the collected table on p.156
 give the same places of Venus, and two of them differ between the pages. The
-edition prints each as the catalog has it. No scan of these pages has been
-read yet, so it is open whether the doubt lies in the edition, the print, or
-the log. The catalog keeps each as printed, and the
+scan of each page reads as the edition does, so the two pages differ in the
+print or in the log. The catalog keeps each as printed, and the
 [printed predictions study](printed-predictions.md) counts both of each pair.
 
 | Page | Printed | Doubt |

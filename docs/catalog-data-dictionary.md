@@ -1492,6 +1492,13 @@ context of kind `source_observation_context` with `record_type`
 | `heading` | The printed heading that the value stands under. |
 | `year_heading` | The printed heading that gives the year, where the value’s own heading does not. |
 | `basis` | The printed words beside the value, and a statement of what the page says. |
+| `page_reading` | In an edition that prints no page marks, the identifier of a reading that the catalog holds and the value’s own line prints. The value takes the printed page of that reading. From release 1.4.6. |
+| `page_between` | In such an edition, the identifiers of two readings of one printed page, one printed above the value’s line and one below it. The value takes their page. From release 1.4.6. |
+
+The words in `basis` stand beside the value on its line, or head its column
+or its row in a table. A value in a row of numbers alone has the heading it
+stands under in their place. The record does not say what the value
+measures.
 
 The value enters as a printed expression with no numerical interpretation,
 like a value that the first intake did not read. A later interpretation

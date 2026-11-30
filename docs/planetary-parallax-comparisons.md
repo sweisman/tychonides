@@ -186,12 +186,14 @@ page and on the [Mercury and Venus page](mercury-venus-parallax.md). It runs
 offline and needs NumPy.
 
 - **Printed values.** A [selection script](../examples/parallax_select.py) reads
-  [Tychonides 1.4.5](https://github.com/sweisman/tychonides/releases/tag/tychonides-1.4.5)
+  [Tychonides 1.4.6](https://github.com/sweisman/tychonides/releases/tag/tychonides-1.4.6)
   and writes the [printed inputs](../examples/parallax-inputs.csv), the
   [Venus pairs](../examples/parallax-venus-pairs.csv), and
   [Riccioli’s table](../examples/parallax-riccioli.csv). Of the 58 printed
-  inputs, 29 resolve to one catalog entry with an exact value and 12 to one
-  entry the catalog has not yet classified. The other 17 share their digits
+  inputs, 31 resolve to one catalog entry with an exact value and 10 to one
+  entry that the catalog keeps as printed. Two of the 31, an altitude of
+  Jupiter and a clock time of Venus, gained their value in release 1.4.6 and
+  have no type yet. The other 17 share their digits
   with other entries on the cited pages, so the file gives the count and names
   none. A declared value that disagrees with its catalog entry stops the script.
 - **Refraction tables.** Tycho’s solar and fixed-star tables come from the

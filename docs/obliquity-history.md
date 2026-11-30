@@ -258,7 +258,7 @@ lie from 5″ below the modern obliquity to 71″ above it. The later table give
 ## Inputs and reproduction
 
 The [selection script](../examples/obliquity_select.py) reads
-[Tychonides 1.4.5](https://github.com/sweisman/tychonides/releases/tag/tychonides-1.4.5)
+[Tychonides 1.4.6](https://github.com/sweisman/tychonides/releases/tag/tychonides-1.4.6)
 and writes the [table’s values](../examples/obliquity-history-inputs.csv) with
 their catalog identities. The catalog holds each value with its row’s label,
 marginal number, and year. The script sets the rows out in printed order,

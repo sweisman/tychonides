@@ -193,6 +193,143 @@ def database():
     return db
 
 
+# An edition that prints no page marks, as those of volumes XI to XIII do.
+BARE_SOURCE = "tycho-oo-11"
+BARE_HEADING = "OBSERUATIONES LUNÆ"
+BARE_LINES = [
+    "### " + BARE_HEADING + ".",
+    "| 8^h^ 10^m^ [H.8 M.10] | the upper limb of the Moon | 21° 15′ |",
+    "| 9^h^ 40^m^ [H.9 M.40] | the lower limb of the Moon | 20° 3′ |",
+    "| 8^h^ 10^m^ [H.8 M.10] | the bright star of the Eagle | 31° 2′ |",
+]
+BARE_SHA = hashlib.sha256("\n".join(BARE_LINES).encode()).hexdigest()
+BARE = {BARE_SOURCE: {"sha256": BARE_SHA, "lines": BARE_LINES}}
+# Readings that the catalogue holds on the rows, each with the printed page that it gives the row.
+ROWS = {
+    "assertion-v11-upper": ("21° 15′", 120),
+    "assertion-v11-lower": ("20° 3′", 121),
+    "assertion-v11-eagle": ("31° 2′", 120),
+}
+UPPER, LOWER, EAGLE = ROWS
+BARE_NOTE = "context-v11-" + "3" * 20
+
+# Why each addition to an edition without page marks is turned away.
+BARE_REASONS = {
+    "no_reading_for_the_page": "printed page",
+    "reading_of_another_page": "printed page",
+    "reading_not_printed_on_the_line": "printed page",
+    "reading_of_another_source": "printed page",
+    "page_reading_in_an_edition_with_page_marks": "printed page",
+    "held_already_on_the_page": "already holds this expression",
+    "readings_about_the_line_of_two_pages": "printed page",
+    "both_readings_above_the_line": "printed page",
+    "reading_about_the_line_not_printed_where_stated": "printed page",
+    "a_reading_of_the_line_and_readings_about_it": "printed page",
+    "readings_about_a_line_in_an_edition_with_page_marks": "printed page",
+}
+
+
+def bare_database(held=None):
+    """A catalogue that also holds three undated readings of the edition without page marks."""
+    db = database()
+    db.execute(
+        "INSERT INTO sources VALUES (?,?,?,?,?,?,?)", (BARE_SOURCE, "", "", "", "", 11, "{}")
+    )
+    db.execute(
+        "INSERT INTO contexts VALUES (?,?,?,?,?,?)",
+        (
+            BARE_NOTE,
+            "scope-bare",
+            "source_observation_context",
+            '{"scope_subject":"Moon"}',
+            BARE_SOURCE,
+            "{}",
+        ),
+    )
+    for identifier, (expression, page) in dict(ROWS, **(held or {})).items():
+        db.execute(
+            "INSERT INTO quantities VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+            (
+                identifier,
+                11,
+                page,
+                expression,
+                "unresolved",
+                None,
+                None,
+                "{}",
+                "{}",
+                "null",
+                BARE_SOURCE,
+                None,
+                identifier,
+                None,
+                "{}",
+                None,
+            ),
+        )
+        db.execute(
+            "INSERT INTO interpretations VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)",
+            (
+                identifier,
+                0,
+                "unclassified_numeric_expression",
+                "Moon",
+                None,
+                "unsupported",
+                None,
+                None,
+                None,
+                "{}",
+                "{}",
+                "[]",
+                None,
+            ),
+        )
+        db.execute(
+            "INSERT INTO quantity_contexts VALUES (?,?,?)", (identifier, BARE_NOTE, "scope-bare")
+        )
+    db.commit()
+    return db
+
+
+def bare(
+    line=2, expression="H.8 M.10", reading=UPPER, label="the upper limb of the Moon", **changes
+):
+    """An addition to the edition without page marks: a held reading of its line gives the page."""
+    start = BARE_LINES[line - 1].index(expression)
+    decision = dict(
+        volume=11,
+        source_id=BARE_SOURCE,
+        edition_sha256=BARE_SHA,
+        line=line,
+        occurrence=[start, start + len(expression)],
+        source_expression=expression,
+        printed_page=ROWS[reading][1],
+        page_reading=reading,
+        heading=dict(quantity_id=reading, heading=BARE_HEADING),
+        basis=dict(
+            kind="printed_label",
+            label=label,
+            lines=[1, line],
+            statement="The row gives a time that the catalogue did not hold.",
+        ),
+    )
+    decision.update(changes)
+    return decision
+
+
+def between(above=(UPPER, 2), below=(EAGLE, 4), **changes):
+    """An addition to a line without a held reading: held readings above and below it give the page."""
+    decision = bare(line=3, expression="H.9 M.40", label="the lower limb of the Moon")
+    del decision["page_reading"]
+    decision["page_between"] = [
+        dict(quantity_id=identifier, line=line) for identifier, line in (above, below)
+    ]
+    decision.update(changes)
+    return decision
+
+
 def dated(**changes):
     return dict(dict(claim_id=DATE, year=1577, month=4, day=2), **changes)
 
@@ -560,6 +697,105 @@ class LogAdditionTests(unittest.TestCase):
         for expression in ("horam 6", "hora", "horizon 7", "hor 7", "thora 8 M. 10", "H.3.16"):
             with self.subTest(expression):
                 self.assertIsNone(explicit_time_components(expression))
+
+    def bare_database(self, held=None):
+        db = bare_database(held)
+        self.addCleanup(db.close)
+        return db
+
+    def test_an_edition_without_page_marks_takes_the_page_of_a_reading_on_the_line(self):
+        db = self.bare_database()
+        (identifier,) = apply_log_additions(db, [bare()], BARE)
+        self.assertRegex(identifier, r"^assertion-v11-[0-9a-f]{20}$")
+        current = self.current(db, identifier)
+        self.assertEqual(
+            (current["volume"], current["printed_page"], current["expression"]),
+            (11, 120, "H.8 M.10"),
+        )
+        ((value,),) = db.execute(
+            "SELECT c.value_json FROM quantity_contexts q JOIN contexts c "
+            "ON c.context_id=q.context_id AND c.scope_id=q.scope_id WHERE q.id=? AND c.context_id!=?",
+            (identifier, BARE_NOTE),
+        ).fetchall()
+        self.assertEqual(
+            json.loads(value),
+            dict(
+                record_type=RECORD_TYPE,
+                review=ADDITION,
+                heading=BARE_HEADING,
+                page_reading=UPPER,
+                basis=dict(
+                    kind="printed_label",
+                    source_label="the upper limb of the Moon",
+                    statement="The row gives a time that the catalogue did not hold.",
+                ),
+            ),
+        )
+        ((page, status),) = db.execute(
+            "SELECT l.printed_page, l.status FROM locus_quantities q "
+            "JOIN source_loci l ON l.id=q.locus_id WHERE q.quantity_id=?",
+            (identifier,),
+        ).fetchall()
+        self.assertEqual((page, status), (120, "mapped_source_page"))
+
+    def test_two_rows_of_a_page_without_marks_each_add_the_time_that_both_print(self):
+        db = self.bare_database()
+        added = apply_log_additions(
+            db,
+            [bare(), bare(line=4, reading=EAGLE, label="the bright star of the Eagle")],
+            BARE,
+        )
+        self.assertEqual(len(set(added)), 2)
+        self.assertEqual(
+            [self.current(db, identifier)["printed_page"] for identifier in added], [120, 120]
+        )
+
+    def test_a_line_between_two_readings_of_one_page_takes_their_page(self):
+        db = self.bare_database()
+        (identifier,) = apply_log_additions(db, [between()], BARE)
+        current = self.current(db, identifier)
+        self.assertEqual((current["printed_page"], current["expression"]), (120, "H.9 M.40"))
+        ((value,),) = db.execute(
+            "SELECT c.value_json FROM quantity_contexts q JOIN contexts c "
+            "ON c.context_id=q.context_id AND c.scope_id=q.scope_id WHERE q.id=? AND c.context_id!=?",
+            (identifier, BARE_NOTE),
+        ).fetchall()
+        self.assertEqual(json.loads(value)["page_between"], [UPPER, EAGLE])
+        self.assertNotIn("page_reading", json.loads(value))
+
+    def test_a_page_without_marks_is_refused_where_no_reading_of_the_line_bears_it_out(self):
+        without = bare()
+        del without["page_reading"]
+        refused = dict(
+            no_reading_for_the_page=(without, None),
+            reading_of_another_page=(bare(printed_page=121), None),
+            reading_not_printed_on_the_line=(
+                bare(line=3, expression="H.9 M.40", label="the lower limb of the Moon"),
+                None,
+            ),
+            reading_of_another_source=(bare(page_reading=ANCHOR, printed_page=47), None),
+            page_reading_in_an_edition_with_page_marks=(addition(page_reading=ANCHOR), None),
+            held_already_on_the_page=(bare(), {"assertion-v11-held": ("H.8 M.10", 120)}),
+            readings_about_the_line_of_two_pages=(
+                between(below=("assertion-v11-next", 4)),
+                {"assertion-v11-next": ("31° 2′", 121)},
+            ),
+            both_readings_above_the_line=(between(below=(UPPER, 2)), None),
+            reading_about_the_line_not_printed_where_stated=(between(above=(EAGLE, 2)), None),
+            a_reading_of_the_line_and_readings_about_it=(between(page_reading=UPPER), None),
+            readings_about_a_line_in_an_edition_with_page_marks=(
+                addition(page_between=between()["page_between"]),
+                None,
+            ),
+        )
+        self.assertEqual(set(refused), set(BARE_REASONS))
+        for name, (decision, held) in refused.items():
+            with self.subTest(name):
+                db = self.bare_database(held)
+                count = db.execute("SELECT count(*) FROM quantities").fetchone()[0]
+                with self.assertRaisesRegex(ValueError, BARE_REASONS[name]):
+                    apply_log_additions(db, [decision], dict(EDITIONS, **BARE))
+                self.assertEqual(db.execute("SELECT count(*) FROM quantities").fetchone()[0], count)
 
     def test_an_addition_is_not_made_twice(self):
         db = self.database()

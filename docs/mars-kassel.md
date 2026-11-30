@@ -137,7 +137,7 @@ against the computed altitude.
   9° 43½′ on the morning of September 10. Under the heading “Vice versa, from
   the eye of Taurus” they are 16° 32½′ to 16° 33′ on the morning of
   September 11 (p. 443). The computed distance for the log’s reading of 16° 29′
-  is 9° 26′. The edition prints these values as the catalog has them. The pair
+  is 9° 26′. The scan of each page reads as the edition and the catalog do. The pair
   exceeds the study’s limit of 30′ and enters no summary.
 - **One Uraniborg clock on the morning of October 16, 1595.** A distance from
   the bright star of Aries is printed at 5h 35⅙m with Mars at an altitude of
@@ -147,8 +147,9 @@ against the computed altitude.
   reading is left out because its printed altitude contradicts its printed
   hour by more than 5°.
 
-Neither value is corrected. Both are
-[listed for a check against the printed pages](edition-findings.md#suspected-readings-met-in-the-kassel-study-xii-pp443446).
+Neither value is corrected. The scan of p. 446 also reads as the edition
+does. Both are
+[listed among the edition findings](edition-findings.md#suspected-readings-met-in-the-kassel-study-xii-pp443446).
 
 ## Limits
 
@@ -181,7 +182,7 @@ Neither value is corrected. Both are
 ## Inputs and reproduction
 
 The [selection script](../examples/mars_kassel_select.py) reads
-[Tychonides 1.4.5](https://github.com/sweisman/tychonides/releases/tag/tychonides-1.4.5)
+[Tychonides 1.4.6](https://github.com/sweisman/tychonides/releases/tag/tychonides-1.4.6)
 and writes the [selected distances](../examples/mars-kassel-readings.csv)
 with their clocks, recorded altitudes, and catalog identities: 22 readings
 from *Observationes Hassiacae* pp. 34 to 54 and 65 from *Opera Omnia* XII

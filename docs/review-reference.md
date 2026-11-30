@@ -414,7 +414,17 @@ then give it a type. An addition is refused where the page prints the
 expression no more often than the catalog already holds it. The engine does
 not see that the catalog holds a part of the expression, or that the named
 reading stands under another heading. The reviewer checks both. Such records
-appear from release 1.4.5. The
+appear from release 1.4.5.
+
+The editions of volumes XI to XIII print no page marks. There the decision
+names a reading that the catalog holds and the value’s own line prints
+(`page_reading`), or two such readings of one printed page, one printed above
+the line and one below it (`page_between`). The value takes their page, and
+the engine then counts the value’s line alone against what the page holds.
+The engine refuses either field in an edition that prints page marks. For a
+short value, such as the minutes of a clock time, the count of prints on a
+page is a weak check: the reviewer also confirms that no reading placed on
+the value’s own line holds it. The
 [data dictionary](catalog-data-dictionary.md#values-added-by-review)
 describes them.
 

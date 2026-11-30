@@ -89,12 +89,14 @@ Three rows are set aside by rules that use no expected hour.
 - **March 2, 1585.** The modern ephemeris has no full Moon within four days of
   this date. The row stands between 1587 and 1590 in the list, and Tycho’s log
   describes an eclipse on March 2, 1588. The year is a candidate misprint. The
-  edition and the catalog give 1585, and the study leaves the row out.
+  scan, the edition, and the catalog give 1585, and the study leaves the row
+  out.
 - **October 19, 1594** and **February 9, 1598.** Each printed day and hour
   falls about a day from the modern eclipse, one after it and one before it. A
   row is set aside when it falls more than an hour from the modern middle. The
   equation of time and the longitude together move a row by less than a
-  quarter of an hour either way from the rest.
+  quarter of an hour either way from the rest. The scan reads both rows as the
+  edition does.
 
 ## The table
 

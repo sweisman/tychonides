@@ -151,8 +151,9 @@ gives −144″ from its single winter day, which is discussed below. The
 - **One winter day stands 3.7′ from DE441.** The log dates three readings near
   10° 57′ to December 4, 1593. Three instruments agree within 30″, so no
   single reading has slipped. The noon Sun of the day before stood 3.7′ higher
-  than that of December 4, as these readings do. The day is kept as printed
-  and is a candidate for a check of the scan. Without it the winter mean is
+  than that of December 4, as these readings do. The scan of the page reads
+  as the edition does, and the day is kept as printed. Without it the winter
+  mean is
   +7″ and the winter scatter 46″.
 - **The air is standard.** Refraction at the winter altitude is 5′ 00″ in
   standard air and 5′ 29″ in cold, dense air, which moves the parallax by 19″.
@@ -175,7 +176,7 @@ gives −144″ from its single winter day, which is discussed below. The
 ## Inputs and reproduction
 
 The [selection script](../examples/solstice_select.py) reads
-[Tychonides 1.4.5](https://github.com/sweisman/tychonides/releases/tag/tychonides-1.4.5)
+[Tychonides 1.4.6](https://github.com/sweisman/tychonides/releases/tag/tychonides-1.4.6)
 and writes the readings by a rule that consults no value: an exact altitude of
 the Sun in the logs, dated within ten days of June 12 or December 12, whose
 label names the meridian. Tycho’s constants come from the

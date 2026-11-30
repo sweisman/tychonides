@@ -9,6 +9,11 @@ a type afterwards.
 
 Each decision names lines of the bound edition. The text is read at apply time and only the
 reviewed label, the heading and the statement are stored with the catalogue.
+
+The printed page comes from the page marks of the edition. An edition that prints none takes
+the page of a reading that the catalogue holds and the addition's own line prints, or of two
+such readings with one page, printed above the line and below it. Those readings are stored
+with the addition, and the line alone is then set against what the page holds.
 """
 
 from collections import Counter
@@ -77,6 +82,48 @@ def page_of(lines, line):
     return int(PAGE.search(lines[first - 1])[1]), lines[first - 1 : last - 1]
 
 
+def page_witnesses(decision, line):
+    """The held readings that give the page of a line without page marks, each with its line.
+
+    Either one reading that the line itself prints (page_reading), or one printed above the line
+    and one below it (page_between): lines between two readings of one page are on that page.
+    """
+    own, about = decision.get("page_reading"), decision.get("page_between")
+    if (own is None) == (about is None):
+        return []
+    if about is None:
+        return [(own, line)]
+    if (
+        type(about) is not list
+        or len(about) != 2
+        or any(
+            type(item) is not dict
+            or set(item) != {"quantity_id", "line"}
+            or type(item["line"]) is not int
+            for item in about
+        )
+        or not about[0]["line"] < line < about[1]["line"]
+    ):
+        return []
+    return [(item["quantity_id"], item["line"]) for item in about]
+
+
+def witnessed_page(db, source, lines, identifier, number):
+    """The printed page of a reading that the catalogue holds and the stated line prints."""
+    held = db.execute(
+        "SELECT expression, printed_page FROM quantities WHERE id=? AND source_id=?",
+        (identifier if type(identifier) is str else None, source),
+    ).fetchone()
+    if (
+        held is None
+        or not 1 <= number <= len(lines)
+        or not flat(held[0])
+        or flat(held[0]) not in flat(lines[number - 1])
+    ):
+        return None
+    return held[1]
+
+
 def checked(db, decision, editions):
     """Check one addition against its edition and the catalogue, and return what it will write."""
     volume, source, line = decision["volume"], decision["source_id"], decision["line"]
@@ -107,6 +154,15 @@ def checked(db, decision, editions):
     ):
         raise ValueError("The line does not print the added expression at the stated place")
     printed, leaf = page_of(lines, line)
+    witnesses = page_witnesses(decision, line)
+    if "page_reading" in decision or "page_between" in decision:
+        # An edition that prints no page marks takes the page of readings that the catalogue
+        # holds, and the line alone then stands for the page.
+        marked = printed is not None or any(PAGE.search(other) for other in lines)
+        pages = {witnessed_page(db, source, lines, *witness) for witness in witnesses}
+        printed = None
+        if not marked and len(pages) == 1 and None not in pages:
+            (printed,), leaf = pages, [text]
     if type(page) is not int or printed != page:
         raise ValueError("The added reading is not on the stated printed page")
     wanted = flat(expression)
@@ -186,12 +242,17 @@ def checked(db, decision, editions):
     value = dict(record_type=RECORD_TYPE, review=ADDITION, heading=heading, basis=basis)
     if above:
         value["year_heading"] = above
+    if "page_reading" in decision:
+        value["page_reading"] = witnesses[0][0]
+    elif witnesses:
+        value["page_between"] = [identifier for identifier, _ in witnesses]
     return dict(
         row=row,
         expression=expression,
         source=source,
         page=page,
-        key=(source, page, wanted),
+        # Where a line stands for its page, each line is counted by itself.
+        key=(source, page, wanted, line) if witnesses else (source, page, wanted),
         held=held,
         on_page=sum(flat(other).count(wanted) for other in leaf),
         scope=dated[0] if dated else scopes[0],

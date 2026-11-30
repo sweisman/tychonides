@@ -1,5 +1,65 @@
 # Catalog releases
 
+## 1.4.6
+
+This release adds 1,263 values that the pages of Tycho’s logs print and the
+catalog did not hold: 1,119 in volume X, 23 in volume XI, 5 in volume XII,
+and 116 in volume XIII. A search of the four editions set each printed time,
+each value with a degree mark, each table cell of numbers alone and, in
+volume X, each value that the edition sets apart from its words, against the
+readings that the catalog holds on the same line. 860 of the additions are
+on pp. 140–199 of volume X, the observations of 1582.
+
+Each entered as a printed expression with no numerical interpretation, as in
+release 1.4.5, and carries the reviewed record of its addition. The record
+names the heading that the value stands under and the printed words beside
+it, or the words that head its column or its row in a table. It does not say
+what the value measures. 358 of the added values take the date of a reading
+that the catalog holds under the same heading. The other 905, 879 of them in
+volume X, stand under headings whose readings the catalog holds without a
+date, and they are undated too.
+
+The editions of volumes XI to XIII print no page marks. An added value there
+takes its printed page from a reading that the catalog holds on the same
+line, or from two readings of one page that are printed above and below it.
+The [data dictionary](docs/catalog-data-dictionary.md#values-added-by-review)
+describes the two fields that record this.
+
+11,705 readings now hold an exact value where they held only a printed
+expression: 5,199 times and 6,506 angles. Each prints its own marks of hours
+and minutes, or of degrees and minutes, so the value follows from the
+expression alone. 11,535 of them are readings that the catalog held, and 170
+are among the added values. No review has yet assigned what each one times
+or measures. They have the type `unclassified_time` or `unclassified_angle`
+and no subject or role, like the 24,604 exact values of the logs that had no
+type before this release. The other 1,093 added values are numbers without
+unit marks and are kept as printed.
+
+Every addition passed the engine’s checks of its line, its printed page, and
+its heading, and of the count of prints on the page against the readings
+held. The 144 additions of volumes XI to XIII and eleven of volume X were
+each read against the edition. The other 1,108 of volume X were decided by
+rule, and more than a hundred of them were read as a check.
+
+The search does not complete the logs. About 300 printed values are longer
+than the reading that the catalog holds on their line, and the catalog still
+holds them in part. 84 figures of volume X that the edition sets apart as
+the hour and the minute of one time, and about 20 values inscribed in
+figures, are not added. More than 500 whole numbers that stand alone in the
+first cell of a table row are taken as the number of a row or a day and are
+not added. The seven other books have not been searched in this way.
+
+The release check recomputes 134,219 marked values, 10,741 more than before.
+A reading that the catalog held changes only by gaining one of the 11,535
+values. Two of those values are among the printed inputs of the
+[planetary parallax comparisons](docs/planetary-parallax-comparisons.md): an
+altitude of Jupiter of 1593 and a clock time of Venus of 1590. Each equals
+the value that the study had declared for its printed expression, and no
+result moves. No study uses an added reading, and every other selection
+writes the same inputs. The release contains
+**711,477 quantities and 115,972 source groups**.
+[Status and limits](docs/status.md)
+
 ## 1.4.5
 
 This release adds eleven times of eclipse phases that the pages of Tycho’s

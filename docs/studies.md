@@ -32,7 +32,7 @@ observation to measure from, its entry says so. The
 | [Mars from Kassel and from Uraniborg](#mars-from-kassel-and-from-uraniborg) | Distances of Mars from the same stars on the same nights at two observatories | 1593 and 1595 |
 
 Every study is computed from the current catalog,
-[release 1.4.5](../resources/catalog/README.md#download).
+[release 1.4.6](../resources/catalog/README.md#download).
 
 ## Mars reverses direction in 1595
 

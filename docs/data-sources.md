@@ -130,17 +130,19 @@ bodies also captured comparison readings, clock and instrument entries,
 correction and reduction material, and separate notes about observing
 circumstances. [Editions and printed witnesses](sources.md)
 
-| Opera Omnia volume | Added in the 1.3.0 intake | Quantities in 1.4.5 |
+| Opera Omnia volume | Added in the 1.3.0 intake | Quantities in 1.4.6 |
 | --- | ---: | ---: |
-| X | 11,737 | 31,777 |
-| XI | 14,807 | 40,125 |
-| XII | 12,417 | 49,760 |
-| XIII | 11,661 | 28,617 |
-| **Total** | **50,622** | **150,279** |
+| X | 11,737 | 32,896 |
+| XI | 14,807 | 40,148 |
+| XII | 12,417 | 49,765 |
+| XIII | 11,661 | 28,733 |
+| **Total** | **50,622** | **151,542** |
 
 Releases 1.3.1 to 1.3.3 held 150,443 quantities from the four volumes. Release
 1.3.4 merges 175 records that repeated a printed value or held a part of one
-into their readings.
+into their readings. Release 1.4.5 adds eleven values that pages of volume X
+print and the catalog did not hold. Release 1.4.6 adds 1,263 more: 1,119 in
+volume X, 23 in XI, 5 in XII, and 116 in XIII.
 
 The 1.3.0 additions span 2,397 source groups and include 1,698 separate observing
 context records. The release reuses existing records for matched source
@@ -151,7 +153,7 @@ printed page citations.
 
 #### Interpretation review
 
-[Release 1.4.5](../resources/catalog/README.md#download) contains **710,214 quantities**. The review
+[Release 1.4.6](../resources/catalog/README.md#download) contains **711,477 quantities**. The review
 made for release 1.3.1 classifies 8,341 of the initially unresolved entries and establishes exact
 values for another 14,234 whose uses remain open. It also recovers the complete
 expressions for three earlier readings while preserving their original

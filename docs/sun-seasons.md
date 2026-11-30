@@ -189,9 +189,9 @@ these departures by altitude, instrument, and year.
   DE441, March 17, 1593 is 59.8′ above it, and September 20, 1595 is 5.2′
   below it. The first
   is what the Sun moves in one day at that season, and the second is 12″ short
-  of a whole degree. They are in the table of days, and each is a candidate
-  for a check of the scan. The median of a window is not moved by one such
-  day.
+  of a whole degree. They are in the table of days. The scan of each page
+  reads as the edition does, and the log marks the third “among clouds.” The
+  median of a window is not moved by one such day.
 - **The air is standard.** Refraction at the equinox altitude is 1′ 26″ in
   standard air and 1′ 35″ in cold, dense air, which moves an equinox by 0.14
   hours. No weather is recorded with the readings.
@@ -212,7 +212,7 @@ these departures by altitude, instrument, and year.
 ## Inputs and reproduction
 
 The [selection script](../examples/sun_seasons_select.py) reads
-[Tychonides 1.4.5](https://github.com/sweisman/tychonides/releases/tag/tychonides-1.4.5)
+[Tychonides 1.4.6](https://github.com/sweisman/tychonides/releases/tag/tychonides-1.4.6)
 and writes the 503 [readings](../examples/sun-seasons-altitudes.csv) by a rule
 that consults no value: an exact altitude of the Sun in the logs, dated within
 ten days of March 10, April 25, July 28, or September 13 in the Julian

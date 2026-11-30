@@ -13,7 +13,7 @@ jupiter_1593_distance,3415,earth_radius,tycho-oo-12,280,3415,1,280,3415,distance
 jupiter_1593_altitude,11,degree,tycho-oo-12,280,11,1,280,11°,altitude,historical_input,exact,assertion-v12-105f24117986a41d3051
 jupiter_1593_parallax,59,arcsecond,tycho-oo-12,280,59,1,280,59″,parallax_angle,reduction,exact,assertion-v12-32c44f2e3595182d32f2
 jupiter_1593_september_distance,3042,earth_radius,tycho-oo-12,433,3042,1,433,3042,unclassified_numeric_expression,unresolved,unsupported,assertion-v12-2dbe52acff682ba544ea
-jupiter_1593_september_altitude,97/3,degree,tycho-oo-12,433,32 1/3,1,433,32⅓°,unclassified_numeric_expression,unresolved,unsupported,assertion-v12-9ec295d4d02a69586407
+jupiter_1593_september_altitude,97/3,degree,tycho-oo-12,433,32 1/3,1,433,32⅓°,unclassified_angle,unresolved,exact,assertion-v12-9ec295d4d02a69586407
 jupiter_1593_september_parallax,56,arcsecond,tycho-oo-12,433,0 56,1,433,0′ 56″,unclassified_numeric_expression,unresolved,unsupported,assertion-v12-2435805337c953051673
 saturn_1599_distance,9400,earth_radius,tycho-oo-13,168 169,9400,1,169,9400,unclassified_numeric_expression,unresolved,unsupported,assertion-v13-308596a3e26729be0b24
 saturn_1599_meridian_altitude,8543/240,degree,tycho-oo-13,168 169,35 35 45,1,168,35 35 45,altitude,recorded_reading,exact,assertion-v13-79f4dd49c26d68fe9001
@@ -53,7 +53,7 @@ venus_1582_march_evening_clock,491/60,hour,brahe-progymnasmata-erara,161 162,8 1
 mercury_1592_refraction,495,arcsecond,tycho-oo-12,225,8 15,1,225,8′ 15″,refraction_angle,historical_input,exact,assertion-v12-a06397a2d4dcd2106cf2
 mercury_1592_parallax,195,arcsecond,tycho-oo-12,225,3 15,1,225,3 15,parallax_angle,historical_input,exact,assertion-v12-48fbab6290bdd97322ad
 venus_1590_march3_meridian_altitude,6191/120,degree,tycho-oo-12,51 52,51 35 1/2,1,51,51° 35½′,altitude,recorded_reading,exact,assertion-v12-b478427edd32622a9499
-venus_1590_march3_meridian_clock,167/60,hour,tycho-oo-12,51,2 47,1,51,2^h^ 47^m^,unclassified_numeric_expression,unresolved,unsupported,assertion-v12-e5d1f0d118ae8e2772cd
+venus_1590_march3_meridian_clock,167/60,hour,tycho-oo-12,51,2 47,1,51,2^h^ 47^m^,unclassified_time,unresolved,exact,assertion-v12-e5d1f0d118ae8e2772cd
 venus_1590_march3_sun_separation,46,degree,tycho-oo-12,51,46 0,3,,,,,,
 origanus_venus_latitude,757/720,degree,origanus-ephemerides-brandenburgicae,143,1 3 5,1,143,1° 3′ 5″,ecliptic_latitude,reduction,exact,assertion-soriganus-ephemerides-brandenburgicae-89b2aed3493f479d3804
 origanus_mercury_latitude,1039/3600,degree,origanus-ephemerides-brandenburgicae,143,0 17 19,1,143,0° 17′ 19″,ecliptic_latitude,reduction,exact,assertion-soriganus-ephemerides-brandenburgicae-33e79935f91b8f51581d
