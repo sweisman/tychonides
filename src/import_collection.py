@@ -207,6 +207,7 @@ def merge_catalogue_set(
     repeat=False,
     reviewed_dates=(),
     reviewed_loci=(),
+    log_additions=(),
     reviewed_readings=(),
     reviewed_log_pages=(),
     reading_revisions=(),
@@ -226,6 +227,7 @@ def merge_catalogue_set(
     )
     from .csv_projection import project_csv
     from .event_phases import apply_event_phases
+    from .log_additions import apply_log_additions
     from .log_interpretations import apply_log_interpretations, apply_log_page_reviews
 
     inputs = tuple(dict.fromkeys(Path(p).resolve() for p in inputs))
@@ -239,6 +241,7 @@ def merge_catalogue_set(
     snapshots, fingerprints = [], {}
     reviewed_dates = tuple(reviewed_dates)
     reviewed_loci = tuple(reviewed_loci)
+    log_additions = tuple(log_additions)
     reviewed_readings = tuple(reviewed_readings)
     reviewed_log_pages = tuple(reviewed_log_pages)
     reading_revisions = tuple(reading_revisions)
@@ -289,6 +292,8 @@ def merge_catalogue_set(
                         metadata[key] = value
                 db.execute("DETACH DATABASE incoming")
             with db:
+                # A reading must be in the catalogue before a review can interpret it.
+                apply_log_additions(db, log_additions, editions)
                 apply_log_interpretations(db, reviewed_readings)
                 apply_log_page_reviews(db, reviewed_log_pages)
                 apply_reading_revisions(db, reading_revisions, editions)

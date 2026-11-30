@@ -292,7 +292,7 @@ a date or a figure is at fault.
 ## Inputs and reproduction
 
 The [selection script](../examples/sun_year_select.py) reads
-[Tychonides 1.4.4](https://github.com/sweisman/tychonides/releases/tag/tychonides-1.4.4)
+[Tychonides 1.4.5](https://github.com/sweisman/tychonides/releases/tag/tychonides-1.4.5)
 and writes the 1,838 [readings](../examples/sun-year-altitudes.csv) by a rule
 that consults no value: an exact altitude of the Sun in the logs, dated no
 later than 1596, whose label names the meridian. The

@@ -290,7 +290,7 @@ catalog does not yet type their phases, so they are not used.
 ## Inputs and reproduction
 
 The [selection script](../examples/semidiameters_select.py) reads
-[Tychonides 1.4.4](https://github.com/sweisman/tychonides/releases/tag/tychonides-1.4.4)
+[Tychonides 1.4.5](https://github.com/sweisman/tychonides/releases/tag/tychonides-1.4.5)
 and writes the 456 [printed values](../examples/semidiameters-inputs.csv) with
 their catalog identities. From the *Progymnasmata* it takes each cell of the
 table by the meaning the catalog records for it, the six distances of the

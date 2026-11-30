@@ -1480,6 +1480,26 @@ have the role `historical_prediction`. The record does not say that two
 times of one eclipse were kept by the same clock, and it does not turn a time
 into an instant on a modern scale.
 
+### Values added by review
+
+A value of Tycho’s logs that a review added after the first intake carries a
+context of kind `source_observation_context` with `record_type`
+`Reviewed addition of a printed log value` and `review`
+`reviewed_log_addition`. The record appears from release 1.4.5.
+
+| Field | Meaning |
+| --- | --- |
+| `heading` | The printed heading that the value stands under. |
+| `year_heading` | The printed heading that gives the year, where the value’s own heading does not. |
+| `basis` | The printed words beside the value, and a statement of what the page says. |
+
+The value enters as a printed expression with no numerical interpretation,
+like a value that the first intake did not read. A later interpretation
+version may give it a type and a value. It has a date only where the catalog
+holds a dated reading under the same heading, and it then shares the date of
+that reading. The headings in the record are the ones that the page prints
+above the value. They do not date it.
+
 ## Derivations
 
 `input_ids` and `output_id` identify the participating quantities. `operation`

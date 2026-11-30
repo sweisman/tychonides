@@ -1,6 +1,6 @@
 # Tychonides catalog
 
-**710,203 quantities and 115,972 source groups** from Tycho Brahe’s four
+**710,214 quantities and 115,972 source groups** from Tycho Brahe’s four
 observing volumes, seven further historical books, JJMO experiments, and JPL,
 USNO, Carlsberg, and Tokyo optical observations.
 The catalog also includes source references, historical calculations and
@@ -14,19 +14,26 @@ along with the calculations and instrument records that give them context.
 
 ## Download
 
-Release **tychonides-1.4.4** provides the verified catalog as GitHub Release
+Release **tychonides-1.4.5** provides the verified catalog as GitHub Release
 assets. Data files are retained by release version, with their checksums in Git.
 No separate storage service is required.
 
-- **[Complete SQLite database](https://github.com/sweisman/tychonides/releases/download/tychonides-1.4.4/tychonides.sqlite.gz)** — decompress once to obtain
+- **[Complete SQLite database](https://github.com/sweisman/tychonides/releases/download/tychonides-1.4.5/tychonides.sqlite.gz)** — decompress once to obtain
   `tychonides.sqlite`. All numerical records, source identities, contextual relationships
   and interpretation versions are in this one database.
-- **[CSV](https://github.com/sweisman/tychonides/releases/download/tychonides-1.4.4/tychonides.csv.gz)** — one row per quantity, with exact values, decimal
+- **[CSV](https://github.com/sweisman/tychonides/releases/download/tychonides-1.4.5/tychonides.csv.gz)** — one row per quantity, with exact values, decimal
   conveniences and scientific qualifications. It is compressed with gzip.
 
 The repository keeps the [manifest](manifest.json) with the checksums of each
 download and of its uncompressed content. Compression reduces download size
 without changing the contents.
+
+Release 1.4.5 adds eleven times of eclipse phases that pages of Tycho’s logs
+print and the catalog did not hold, all in volume X. Seven of them are read
+as exact times and carry the record of their phase, so 77 times in nineteen
+eclipses now carry one. The other four are kept as printed expressions. The
+[data dictionary](../../docs/catalog-data-dictionary.md#values-added-by-review)
+describes the record of an added value.
 
 Release 1.4.4 records the phases of the eclipses timed in Tycho’s logs. 70
 times in eighteen eclipses of 1573 to 1598 carry a reviewed record of the
@@ -91,7 +98,7 @@ For a guide to the coverage pages, field definitions and processing methods,
 see the [documentation index](../../docs/README.md).
 
 The [data sources directory](../../docs/data-sources.md) lists the books and
-observing programs. Tycho’s four observing volumes contribute 150,268 quantities.
+observing programs. Tycho’s four observing volumes contribute 150,279 quantities.
 The [Jupiter and Moon selections](../../docs/data-sources.md#jupiter-and-moon-coverage)
 add 36,453 quantities to the original Mars selection. The
 [Sun, Saturn, and Venus selections](../../docs/data-sources.md#sun-saturn-and-venus-coverage)

@@ -401,6 +401,23 @@ no such record. The
 [data dictionary](catalog-data-dictionary.md#phases-of-an-eclipse-beside-a-time)
 describes the record.
 
+A reviewed addition enters a value that a page of the logs prints and the
+catalog does not hold. The decision names the line of the bound edition, the
+place of the expression in that line, and the printed page. It names a
+reading that the catalog holds under the same printed heading, and it cites
+the lines that print that heading. The added value takes the date of that
+reading, or stays undated with it. It enters without a numerical
+interpretation, as the first intake leaves a value that it does not read,
+and carries a `source_observation_context` whose `record_type` is
+`Reviewed addition of a printed log value`. A review of the same pass may
+then give it a type. An addition is refused where the page prints the
+expression no more often than the catalog already holds it. The engine does
+not see that the catalog holds a part of the expression, or that the named
+reading stands under another heading. The reviewer checks both. Such records
+appear from release 1.4.5. The
+[data dictionary](catalog-data-dictionary.md#values-added-by-review)
+describes them.
+
 `append --review` accepts either one reviewed JSON record or a nonempty list.
 Every packet and supplementary decision is validated before the ledger changes.
 Separate packets retain their own volumes and source intervals; unread gaps are

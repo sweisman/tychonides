@@ -1,5 +1,41 @@
 # Catalog releases
 
+## 1.4.5
+
+This release adds eleven times of eclipse phases that the pages of Tycho’s
+logs print and the catalog did not hold. All are in volume X: two of the
+lunar eclipse of April 2, 1577 (p. 47), two reported from southern Iceland
+for the eclipse of January 31, 1580 (p. 83), one of July 15, 1581 (p. 99),
+and six of November 7, 1584 (pp. 311 and 313). Each entered as a printed
+expression with no numerical interpretation, as the first intake leaves a
+value that it does not read. Each carries a reviewed record of its addition,
+which names the printed heading that it stands under. The
+[data dictionary](docs/catalog-data-dictionary.md#values-added-by-review)
+describes the record.
+
+Seven of the eleven were then read as exact times and carry the record of
+their phase: two beginnings, one immersion, one emersion, and three ends.
+The engine now reads the word *hora*, or *hor.*, as the mark of the hour, as
+it reads “H.”. 77 times now carry a phase, in nineteen eclipses of 1573 to
+1598, seventeen of the Moon and two of the Sun: 23 beginnings, 8 immersions,
+19 middles, 9 emersions, and 18 ends.
+
+Two of the added times take the date of the reading above them. The other
+nine stand under headings whose readings the catalog holds without a date,
+and they are undated too. Their record of addition names the heading and the
+year heading above them. The five of them that carry a phase give the date
+of the eclipse in the record of the phase.
+
+Eleven printed times of a phase are still not recorded as such. Nine are in
+a notation that the engine does not read, four of them added by this
+release, and the catalog holds two only in part. The release check
+recomputes 123,478 marked values, three more than before: the three added
+times of 1584 whose expression carries every unit mark. No reading that the
+catalog held changes. No study uses an added reading, and every selection writes the
+same inputs. The release contains
+**710,214 quantities and 115,972 source groups**.
+[Status and limits](docs/status.md)
+
 ## 1.4.4
 
 This release records the phases of the eclipses timed in Tycho’s logs. Where

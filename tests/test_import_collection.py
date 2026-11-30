@@ -622,6 +622,35 @@ class WorkingCatalogueMergeTests(unittest.TestCase):
             manifest = self.merge(root, root / "base", root / "base", root / "merged")
             self.assertEqual(manifest["quantities"], 1)
 
+    def test_merge_set_adds_reviewed_log_readings_before_it_interprets_them(self):
+        module = importlib.import_module("src.import_collection")
+        calls = []
+        added, typed, editions = [{"line": 1}], [{"quantity_id": "x"}], {"tycho-oo-10": {}}
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            self.inputs(root)
+            with (
+                patch.object(module, "WORK_ROOT", root, create=True),
+                patch(
+                    "src.log_additions.apply_log_additions",
+                    side_effect=lambda db, decisions, bound: calls.append(
+                        ("add", list(decisions), bound)
+                    ),
+                ),
+                patch(
+                    "src.log_interpretations.apply_log_interpretations",
+                    side_effect=lambda db, decisions: calls.append(("type", list(decisions))),
+                ),
+            ):
+                module.merge_catalogue_set(
+                    [root / "base"],
+                    root / "merged",
+                    log_additions=added,
+                    reviewed_readings=typed,
+                    editions=editions,
+                )
+        self.assertEqual(calls, [("add", added, editions), ("type", typed)])
+
     def test_merge_refreshes_the_native_quantity_count(self):
         from src.core import digest
 

@@ -110,7 +110,8 @@ def explicit_time_components(expression):
         return parts
     text = fraction_text(expression).strip()
     if match := re.fullmatch(
-        rf"H\.\s*({NUMBER})(?:\s*M\.\s*({NUMBER}))?(?:\s*S\.\s*({NUMBER}))?",
+        # The hour is marked by H. or by the word itself: hora, or hor. cut short.
+        rf"(?:H\.|hor(?:a\b|\.))\s*({NUMBER})(?:\s*M\.\s*({NUMBER}))?(?:\s*S\.\s*({NUMBER}))?",
         text,
         re.I,
     ):
