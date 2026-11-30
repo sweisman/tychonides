@@ -114,7 +114,7 @@ equality for the coded Tychonic curve.
 
 The log prints table predictions beside its own reductions. This is a different
 test from the curves above. A printed prediction carries its table’s own epoch
-and mean-motion errors. An anchored curve removes them. Differences are
+and mean motions. An anchored curve removes their effect. Differences are
 prediction minus log, with the log averaged over the rows of the date.
 [*Opera Omnia* XII, pp. 443–447](https://arsastronomica.com/works/tycho-brahe-thesaurus-observationum-tomus-tertius/)
 
@@ -140,8 +140,8 @@ apply:
 
 The anchored curves tell a different story: there the Ptolemaic and Copernican
 curves stay within about a quarter of a degree of each other. The printed
-Copernican error is mostly
-an error of the tables’ mean motions and epochs, which anchoring removes. The
+Copernican difference lies mostly
+in the tables’ mean motions and epochs, whose effect anchoring removes. The
 [prediction file](figures/mars-1595-predictions.csv) lists every row.
 
 ## Checks against printed values

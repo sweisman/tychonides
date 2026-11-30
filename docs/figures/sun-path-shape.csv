@@ -6,9 +6,9 @@ Days within 120″ of the median of all days,657,
 "Largest part that changes sign across the solstice, arcseconds",3.6,
 "Root mean square of that part, arcseconds",1.9,
 "Largest difference in the equation of time, seconds",3.1,
-"Share of the circle, error in altitude the same at every altitude",-0.57,0.13
-"Share of the circle, error in altitude a curve of the second degree",-0.02,0.17
-"Share of the circle, error in altitude a curve of the fourth degree",1.23,0.61
+"Share of the circle, offset in altitude the same at every altitude",-0.57,0.13
+"Share of the circle, offset in altitude a curve of the second degree",-0.02,0.17
+"Share of the circle, offset in altitude a curve of the fourth degree",1.23,0.61
 The same from the 450 days of 1586 to 1590,-0.15,0.64
 The same from the 207 days of 1591 to 1595,3.64,1.19
 "Scatter of one day about that fit, arcseconds",29.3,

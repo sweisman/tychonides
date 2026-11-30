@@ -33,10 +33,11 @@ The list of eclipses and the table stand in the first part of the
   scatter by 11.1 minutes as they stand. With the modern equation of time
   taken off they scatter by 6.4 minutes, and with Tycho’s own table taken off
   by 6.5 minutes.
-- **One timed eclipse is good to about six minutes.** That is the scatter of a
-  single eclipse about the line.
-- **The printed middles come 4.6 minutes early.** With the equation of time
-  taken off, the printed hour is 46.2 ± 1.7 minutes ahead of Universal Time.
+- **One timed eclipse scatters by about six minutes.** That is the scatter of
+  a single eclipse about the line.
+- **The printed middles stand 4.6 minutes before the modern ones.** With the
+  equation of time taken off, the printed hour is 46.2 ± 1.7 minutes ahead of
+  Universal Time.
   The longitude of Uraniborg is worth 50.8 minutes. Read as a longitude, the
   eclipses put Uraniborg at 11.6° ± 0.4° east, where it stands at 12.7°.
 - **The table has the modern shape.** Its 179 legible cells stand a constant

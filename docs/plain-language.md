@@ -101,8 +101,8 @@ of the Earth at a given moment.
 
 ## Refraction and parallax
 
-Two effects move a body from its true direction to the place where an observer
-sees it. Both act straight up and down.
+Two effects shift the place where an observer sees a body. Both act straight
+up and down.
 
 - **Refraction.** Air bends light, so everything looks a little higher than it
   is. The effect is about half a degree at the horizon and about 1′ halfway up
@@ -113,7 +113,7 @@ sees it. Both act straight up and down.
   The Moon’s parallax can reach a degree. For Mars in 1587 a modern ephemeris
   gives 13″ at the horizon, where Tycho’s log applies 302″.
 
-Because both act along the same line, a table of one can carry an error in the
+Because both act along the same line, a table of one can carry a part of the
 other. Tycho took the Sun’s parallax as 3′, about twenty times the modern
 value, and his refraction table for the Sun runs 4½′ above his table for the
 stars. The [refraction study](refraction-tables.md) takes the two apart. The

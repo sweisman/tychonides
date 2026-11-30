@@ -12,9 +12,10 @@ The median of a day's readings is its noon altitude. The script sets each
 beside the altitude at which the DE441 Sun would be seen at the modern
 latitude of Uraniborg, through modern refraction and parallax. It groups the
 differences by altitude, by month, by year, and by the instrument a label
-names. It also finds the correction each reading needs, which is the altitude
-of the Sun's center from the center of the Earth less the observed altitude,
-and sets it beside the modern correction and beside the one Tycho applied.
+names. It also finds the correction that carries each reading to the DE441
+Sun, which is the altitude of that Sun's center from the center of the Earth
+less the observed altitude, and sets it beside the modern correction and
+beside the one Tycho applied.
 
 The tables need NumPy. The figure needs Matplotlib.
 """
@@ -418,10 +419,10 @@ def plot(plt, output, day_rows, bands):
     )
     right.set_xlabel("Noon altitude of the Sun (degrees)")
     right.set_ylabel("Added to the observed altitude (arcminutes)")
-    right.set_title("The correction the readings need", loc="left")
+    right.set_title("The correction to the DE441 Sun", loc="left")
     right.plot([], [], color="#c8553d", lw=2.2, label="Correction Tycho applied")
     right.plot([], [], color="#00699a", lw=2.2, label="Modern correction")
-    right.plot([], [], "s", ms=6.5, color="#263445", label="Needed by his readings")
+    right.plot([], [], "s", ms=6.5, color="#263445", label="From his readings to the DE441 Sun")
     for ax in (left, right):
         ax.legend(
             loc="upper center", bbox_to_anchor=(0.5, -0.13), ncol=2, frameon=False, fontsize=9.5

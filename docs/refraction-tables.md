@@ -35,7 +35,7 @@ air (−10 °C, 1030 hPa). The black line is standard air (10 °C, 1010 hPa).
 
 - **Tycho’s fixed-star table is close to modern refraction from 4° to 16°.** It
   stays within 1′ of standard air there, and within 7″ at 5° and 10°. It is
-  4½′ low at the horizon. It then falls to zero at 20°, where modern refraction
+  4½′ below it at the horizon. It then falls to zero at 20°, where modern refraction
   is 2′42″.
 - **Tycho’s solar table is 4½′ larger than his stellar table.** The two differ
   by exactly 4′30″ at 5°, 10°, 15°, and 20°. The catalog’s record of Riccioli’s
@@ -47,8 +47,8 @@ air (−10 °C, 1030 hPa). The black line is standard air (10 °C, 1010 hPa).
   horizontal parallax as 3′, about twenty times the modern value. His
   refraction minus his parallax differs from the modern pair by +1.8′ at 5° and
   10°, −0.9′ at 20°, −2.8′ at 30°, and −2.9′ at 45°.
-- **Above 20° his star altitudes carry no refraction correction.** The omitted
-  amount falls from 2′42″ at 20° to 1′00″ at 45°.
+- **Above 20° his star altitudes carry no refraction correction.** Modern
+  refraction there falls from 2′42″ at 20° to 1′00″ at 45°.
 
 ## Riccioli’s tables follow Tycho’s
 

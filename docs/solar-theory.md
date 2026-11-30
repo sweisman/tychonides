@@ -43,15 +43,16 @@ his construction uses.
   middle of Leo, with eccentricity 0.03585 from both. He prints Cancer 5° 30′
   and 5° 27′, and 0.03584.
 - **The ephemeris intervals give a smaller eccentricity.** The same construction on
-  the DE441 intervals gives 0.03377 and 0.03371. Twice the eccentricity of the
-  Earth’s orbit in 1586 is 0.03376. Tycho’s value is 6% larger, which makes his
-  greatest solar equation 2° 03′ where the DE441 intervals give 1° 56′.
-- **His corrections to a solar altitude account for the excess.** With his 3′
-  solar parallax, his solar refraction table, and his pole altitude, an exact
-  meridian altitude at the equinox yields a declination 3.4′ too far north.
-  That puts his vernal equinox 3.4 hours early and his autumnal equinox 3.4
-  hours late. The DE441 Sun reduced this way gives a half-year of 186 days
-  19.4 hours and an eccentricity of 0.0362.
+  the DE441 intervals gives 0.03377 and 0.03371. Twice the modern eccentricity
+  of the Earth’s orbit for 1586 is 0.03376. Tycho’s value is 6% larger, which
+  makes his greatest solar equation 2° 03′ where the DE441 intervals give
+  1° 56′.
+- **His corrections to a solar altitude account for the difference.** With his
+  3′ solar parallax, his solar refraction table, and his pole altitude, a
+  meridian altitude of the DE441 Sun at the equinox yields a declination 3.4′
+  north of DE441’s. That puts his vernal equinox 3.4 hours before DE441’s and
+  his autumnal equinox 3.4 hours after it. The DE441 Sun reduced this way
+  gives a half-year of 186 days 19.4 hours and an eccentricity of 0.0362.
 - **The difference in his solar longitude runs with the seasons.** The eccentric set
   on his equinoxes is 8′ ahead of DE441 around the vernal equinox and 7′ behind
   just after the autumnal one. It crosses DE441 near both solstices.
@@ -98,12 +99,12 @@ two shorter intervals within six minutes and the half-year within 54 minutes.
 
 The eccentricity is in units of the radius of the eccentric. Tycho prints it as
 2° 9′ 2″ and 2° 9′ 1″ of a radius of 60, and adopts 3,584 of 100,000 with the
-apogee at the middle of the sixth degree of Cancer. In 1586 the apogee of the
-Earth’s orbit lay at 95.84°.
+apogee at the middle of the sixth degree of Cancer. The modern heliocentric
+theory puts the Sun’s apogee of 1586 at 95.84°.
 
 On the DE441 intervals the two constructions give apogees 58′ apart. An exact
 eccentric would give the same apogee from both, so the spread shows how far the
-Sun’s motion departs from the uniform circle the construction assumes. Tycho’s
+DE441 Sun’s motion departs from the uniform circle the construction assumes. Tycho’s
 two results differ by 3′.
 
 ## The reduction
@@ -123,12 +124,14 @@ and parallax as seen from Uraniborg.
 
 At the equinox Tycho adds 105″ to the observed altitude: 149″ of parallax less
 44″ of refraction. The modern correction takes 81″ away. His reduced altitude
-is 186″ too high, and his pole altitude adds 17″ to the declination. A
-declination 3.4′ too far north is 8.5′ of longitude at an equinox.
+stands 186″ above the modern one, and his pole altitude adds 17″ to the
+declination. A declination 3.4′ farther north is 8.5′ of longitude at an
+equinox.
 
-At 15° Taurus and 15° Leo the same steps leave the declination 2.9′ too far
-north. His larger obliquity takes back 1.3′, and the rest is 5.5′ of longitude.
-Both spring places come early and both autumn places late. The two shorter
+At 15° Taurus and 15° Leo the same steps leave the declination 2.9′ north of
+DE441’s. His larger obliquity takes back 1.3′, and the rest is 5.5′ of
+longitude. Both spring places come before DE441’s and both autumn places
+after. The two shorter
 intervals therefore grow by about an hour and the half-year by nearly seven.
 
 The printed equinoxes lie 0.7′ to 1.9′ closer to DE441 than this reduction
@@ -152,7 +155,7 @@ of it.
   reports the earlier value beside it.
 - **The entries into 15° Taurus and 15° Leo are printed only as intervals.**
   They cannot be compared with DE441 as instants.
-- **The true declination uses the mean obliquity of date.** Nutation, up to 9″,
+- **The DE441 declination uses the mean obliquity of date.** Nutation, up to 9″,
   is left out. It does not affect the equinoxes and moves the other two places
   by less than 0.4′.
 - **One parameter is fitted for the figure.** The mean longitude of the

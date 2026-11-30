@@ -100,7 +100,7 @@ def reproduce():
                 f"{(item.longitude - mars[middle]) * 60:.1f}"
             ),
             "implied_sun_minus_de441_sun_arcmin": f"{implied_sun * 60:.1f}",
-            # What a solar equation of center too large by the excess would give.
+            # What a solar equation of center larger than DE441's by the excess would give.
             "solar_equation_excess_arcmin": (
                 f"{-EQUATION_EXCESS * np.sin(np.deg2rad(sun[middle]) - mm.SUN_APOGEE) * 60:.1f}"
             ),

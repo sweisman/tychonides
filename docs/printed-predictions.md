@@ -2,7 +2,7 @@
 
 **In plain terms.** Beside his own observations, Tycho wrote down where the
 astronomical tables of his day said each planet should be. This study measures
-how far each table missed the place Tycho recorded, and holds a modern
+how far each table stood from the place Tycho recorded, and holds a modern
 ephemeris to the same test. The [plain-language guide](plain-language.md)
 explains the terms.
 
@@ -66,7 +66,7 @@ dates, and within 3′ on 15 of them.
   14′ for Mercury, and 17′ for Mars away from opposition (both Copernican).
   The largest is 3.6°. The dates of the two sets differ, so this compares
   sizes and is not a matched test.
-- **For Mars, the Copernican error depends on where Mars is.** More than 60
+- **For Mars, the Copernican difference depends on where Mars is.** More than 60
   days from an opposition, the 13 Copernican longitudes have a median
   difference of 17′ from the log, and the largest is 58′. Near opposition the
   median is 1.9°. The Alphonsine medians are 1.4° and 3.6°. Measured from
@@ -306,7 +306,7 @@ are compared within the sign.
   three pages of volume XI, and the Venus longitudes and latitudes of
   September 27, 1591 on two of volume XII.
 - **These are the values as printed.** A slip in the arithmetic of a printed
-  calculation counts here as an error of its table.
+  calculation counts here as a difference of its table.
 - **One observing site is assumed.** Local time is converted with the
   longitude of Uraniborg for every year. Tycho worked elsewhere before 1576
   and after 1597. The difference is at most about ten minutes of time, under

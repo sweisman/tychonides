@@ -13,9 +13,9 @@ altitude beside a modern ephemeris, which follows the ellipse. This script
 reads those published days. It works out the height by which a Sun on the
 circle would stand above the Sun on the ellipse at each noon, and asks what
 share of that pattern the days show: none for the ellipse, all of it for the
-circle. An error that depends on the altitude alone, as refraction and
+circle. An offset that depends on the altitude alone, as refraction and
 parallax do, is the same in spring and in autumn at one declination. The fit
-gives such an error a polynomial in the declination.
+gives such an offset a polynomial in the declination.
 
 The elements of the ellipse are those of Meeus, Astronomical Algorithms
 (1998), chapters 22 and 25, for each day. The tables need NumPy.
@@ -92,7 +92,7 @@ def parts(longitude, declination, apogee, e, tilt):
     """The lift in two parts: one the same on both sides of the solstice, one that changes sign.
 
     The Sun has one declination at a longitude and at the longitude as far on the other side
-    of the solstice. An error that depends on the altitude cannot be told from the first part.
+    of the solstice. An offset that depends on the altitude cannot be told from the first part.
     """
     here = lift(longitude, declination, apogee, e, tilt)
     there = lift(180.0 - longitude, declination, apogee, e, tilt)
@@ -183,12 +183,12 @@ def study():
     for name, degree in (("the same at every altitude", 0), ("a curve of the second degree", 2)):
         share, error, _scatter = fit(used, degree)
         rows.append(
-            (f"Share of the circle, error in altitude {name}", f"{share:.2f}", f"{error:.2f}")
+            (f"Share of the circle, offset in altitude {name}", f"{share:.2f}", f"{error:.2f}")
         )
     share, error, scatter = fit(used, 4)
     rows.append(
         (
-            "Share of the circle, error in altitude a curve of the fourth degree",
+            "Share of the circle, offset in altitude a curve of the fourth degree",
             f"{share:.2f}",
             f"{error:.2f}",
         )

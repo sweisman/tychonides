@@ -1,10 +1,10 @@
 # The Sun’s apparent diameter from Aristarchus to Cassini
 
 **In plain terms.** The Sun looks a little larger in January than in July,
-because the Earth is nearer to it then. How much larger shows how much the
-Sun’s distance changes through the year. Astronomers from Ptolemy to Tycho
-took the change from the Sun’s uneven motion, which gave twice the true
-amount. In 1665 Riccioli printed the Sun’s size according to 28 authors, with
+because the Sun and the Earth are nearer to each other then. How much larger
+shows how much the Sun’s distance changes through the year. Astronomers from
+Ptolemy to Tycho took the change from the Sun’s uneven motion, which gives
+twice the change of the modern heliocentric account. In 1665 Riccioli printed the Sun’s size according to 28 authors, with
 three measurements that he and Grimaldi made in a dark room at Bologna. This
 study sets all of them beside the modern Sun. The authors fall into two
 groups, one near the modern change and one near twice that. Tycho and

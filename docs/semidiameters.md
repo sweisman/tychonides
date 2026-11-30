@@ -2,14 +2,15 @@
 
 **In plain terms.** Tycho printed a table of how large the Sun, the full Moon,
 and the Earth’s shadow appear. Two pieces of geometry can be checked against
-it. The Sun should look larger when it is nearer, by an amount its orbit fixes.
-The Earth’s shadow should be as wide as the Moon’s and the Sun’s distances
-require. This study makes both checks. The Sun in his table swells twice as
-much through the year as the real Sun does, and the appendix of the same book
-says so. His shadow is 4′ narrower than his own Moon and his own 3′ solar
-parallax require. Longomontanus reprinted both columns twenty years later,
-worked out the wider shadow himself, and blamed the difference on the air.
-By 1665 the Sun in Riccioli’s table changes size as the real Sun does. The
+it. The Sun looks larger when it is nearer, by an amount its distance fixes.
+The Earth’s shadow is as wide as the Moon’s and the Sun’s distances require.
+This study makes both checks. The Sun in his table swells twice as much
+through the year as the modern Sun does, and the appendix of the same book
+gives half of his swing. His shadow is 4′ narrower than his own Moon and his
+own 3′ solar parallax require. Longomontanus reprinted both columns twenty
+years later, worked out the wider shadow himself, and ascribed the difference
+to the air. By 1665 the Sun in Riccioli’s table changes size as the modern
+Sun does. The
 [plain-language guide](plain-language.md) explains the terms.
 
 No observation enters this study. It compares printed values with one another
@@ -26,11 +27,12 @@ parallaxes, and semidiameters.
 ## Main results
 
 - **The Sun’s printed size swings 6.7% through the year.** The table gives a
-  semidiameter of 15′ 0″ at apogee and 16′ 0″ at perigee. The Sun in 1590
-  ranged from 15′ 44″ to 16′ 16″, which is 3.4%.
-- **The swing follows his eccentricity, which is twice that of the Sun’s
-  distance.** An eccentric circle with his eccentricity of 0.03584 gives 7.4%.
-  The eccentricity of the Earth’s orbit in 1590 was 0.01688.
+  semidiameter of 15′ 0″ at apogee and 16′ 0″ at perigee. The modern Sun of
+  1590 ranges from 15′ 44″ to 16′ 16″, which is 3.4%.
+- **The swing follows his eccentricity, which is twice the modern one of the
+  Sun’s distance.** An eccentric circle with his eccentricity of 0.03584 gives
+  7.4%. The modern heliocentric theory gives the orbit an eccentricity of
+  0.01688 for 1590.
 - **The appendix of the same book halves it.** Tycho’s heirs report that the
   old eccentricity is exactly double the eccentricity of the eccentric, and
   that the Sun’s diameter varies by no more than one minute and is no greater
@@ -45,11 +47,11 @@ parallaxes, and semidiameters.
   revolutionibus* the shadow of his demonstration is 4″ from the cone of his
   distances, and his shadows for the most remote and the nearest Moon are 48″
   over it and 1′ 30″ under it. Tycho’s gap of 4′ is not in Copernicus.
-- **The modern Moon and the real shadow give about 1′.** The shadow the Moon
-  crosses is about 2% wider than the cone, because the Earth’s atmosphere
-  widens it. Read through the same relation, that is a solar parallax of 58″.
-  The true 8.8″ lies below what the method can show without an allowance for
-  the air.
+- **The modern Moon and the modern shadow give about 1′.** In the modern
+  account the shadow the Moon crosses is about 2% wider than the cone, because
+  the Earth’s atmosphere widens it. Read through the same relation, that is a
+  solar parallax of 58″. The modern 8.8″ lies below what the method can show
+  without an allowance for the air.
 - **Longomontanus reprints Tycho’s Sun and shadow.** In his table of 1622 the
   Sun’s column agrees with Tycho’s in all 31 rows, and the shadow’s in the 30
   rows that have a value in both.
@@ -105,10 +107,10 @@ his own measurements.
 
 Tycho found his eccentricity from the Sun’s unequal motion through the
 seasons, as the [solar-theory study](solar-theory.md) repeats. On a simple
-eccentric circle that motion needs twice the eccentricity that the distance
-has. The appendix states the consequence: the solar equations change by less
-than ⅙ of a minute, while the Sun’s distances and its diameter are to be taken
-from the halved value.
+eccentric circle the motion and the distance share one eccentricity. The
+appendix separates them: the solar equations change by less than ⅙ of a
+minute, while the Sun’s distances and its diameter are to be taken from the
+halved value.
 
 ## The Earth’s shadow
 
@@ -142,7 +144,7 @@ own table prints, the Sun’s at 27″. Copernicus’s rows use the 2′ 55″ t
 gives for the Sun at apogee. The modern row uses 8.8″.
 
 The last two rows show how the relation behaves. Tycho’s mean shadow is 2′ 42″
-wider than the shadow the Moon really crosses. Set against the modern Moon it
+wider than the modern shadow with the atmosphere. Set against the modern Moon it
 implies a solar parallax of 3′ 40″. Set against his own Moon, whose parallax
 at the mean is 3′ 48″ larger than the modern one, it implies −1′ 08″. The
 result follows the Moon’s parallax arcminute for arcminute.
@@ -197,13 +199,14 @@ of the Sun, the Moon, and the Earth, because the thinning of the shadow
 disturbs the reckoning.
 
 So the printed shadow comes from eclipses and not from the distances, and the
-gap of about 4′ was known to the author of the table. His explanation does
-not hold. The atmosphere widens the shadow, by about 49″ at the mean. The gap
-comes from the distances. Between the cone from Tycho’s numbers at the mean,
-48′ 51″, and the shadow the Moon really crosses, 42′ 01″, lie 6′ 50″. The
-Moon’s parallax is too large by 3′ 48″ and the Sun’s by 2′ 51″, and each
-widens the cone by its own amount. The Sun’s semidiameter is too small by 1′,
-which widens it by 1′ more. The atmosphere takes 49″ back.
+gap of about 4′ was known to the author of the table. The modern account
+differs from his explanation. In it the atmosphere widens the shadow, by
+about 49″ at the mean, and the gap lies in the distances. Between the cone
+from Tycho’s numbers at the mean, 48′ 51″, and the modern shadow with the
+atmosphere, 42′ 01″, lie 6′ 50″. His parallax of the Moon is larger than the
+modern one by 3′ 48″ and his parallax of the Sun by 2′ 51″, and each widens
+the cone by its own amount. His semidiameter of the Sun is smaller than the
+modern one by 1′, which widens it by 1′ more. The atmosphere takes 49″ back.
 
 The same chapter lists the semidiameter of the shadow at the mean distances
 for five authorities.
@@ -245,15 +248,16 @@ the same occasion, each to a small part of 3′:
 - the Moon’s horizontal parallax, from two stations or from its distance;
 - the Sun’s semidiameter.
 
-The Earth’s atmosphere must then be allowed for. It widens the shadow by
-about 49″ at the Moon’s mean distance, which the relation would otherwise read
-as solar parallax. An eclipse in which the Moon misses the dark shadow shows
+The Earth’s atmosphere must then be allowed for. In the modern account it
+widens the shadow by about 49″ at the Moon’s mean distance, which the relation
+would otherwise read as solar parallax. An eclipse in which the Moon misses the dark shadow shows
 no edge and cannot serve.
 
 The [study of the shadow in observed eclipses](eclipse-shadow.md) measures
 the radius from the digits that Tycho lists for four eclipses and from the
-timings of the eclipse of 1642. Tycho’s logs also record lunar eclipses. The
-catalog does not yet type their phases, so they are not used.
+timings of the eclipse of 1642. Tycho’s logs also record lunar eclipses, and
+the catalog holds the phases of those he timed. That study does not yet use
+them.
 
 ## Limits
 

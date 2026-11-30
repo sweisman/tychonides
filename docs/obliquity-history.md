@@ -3,8 +3,8 @@
 **In plain terms.** The Sun’s yearly path is tilted against the celestial
 equator by about 23½°. That angle, the obliquity of the ecliptic, sets how
 high the Sun stands at noon in summer and how low in winter, and astronomers
-have measured it since antiquity. It is now known to shrink by about 47″ a
-century. In 1665 Riccioli collected the values reported from Pytheas to his
+have measured it since antiquity. In the modern account it shrinks by about
+47″ a century. In 1665 Riccioli collected the values reported from Pytheas to his
 own day and concluded that the angle never changes. This study sets his table
 beside the modern obliquity. From 880 onward the values in his table fall at
 the modern rate. His own corrections of them remove the fall. A shorter table
@@ -32,20 +32,21 @@ The table closes Riccioli’s chapter on the obliquity.
   evidence of a change.
 - **The ancient values scatter by 8′.** Pytheas, Eratosthenes, and Ptolemy
   stand 2½′ to 11′ above the modern obliquity of their years. The values that
-  Riccioli gives for Hipparchus and Pappus stand 9′ below it. The obliquity
-  changed by 5′ between Pytheas and Pappus, so these five cannot show whether
-  it changed.
+  Riccioli gives for Hipparchus and Pappus stand 9′ below it. The modern
+  obliquity changes by 5′ between Pytheas and Pappus, so these five cannot
+  show whether it changed.
 - **From 1416 to 1650 the table shows no fall.** The 18 values rise by
-  42″ ± 18″ a century while the obliquity fell by 47″. The four of 1460 to
-  1525 that are not the round 23° 30′ lie 1¼′ to 2½′ low, and all seven from
-  1587 on lie ½′ to 2′ high. Over these years alone Riccioli’s constant fits the
-  values better than the modern obliquity does, 60″ against 74″.
+  42″ ± 18″ a century while the modern obliquity falls by 47″. The four of
+  1460 to 1525 that are not the round 23° 30′ lie 1¼′ to 2½′ below it, and all
+  seven from 1587 on lie ½′ to 2′ above it. Over these years alone the values
+  scatter less about Riccioli’s constant than about the modern obliquity, 60″
+  against 74″.
 - **Riccioli’s corrections make the record flat.** His seven corrected values
   run from 23° 30′ 05″ to 23° 31′ 05″ over nineteen centuries. His correction
   of Eratosthenes moves a value 2½′ above the modern obliquity to one 12′
   below it. His correction of Copernicus lands 1″ from it.
 - **Tycho’s value is the highest of its century in the table.** His
-  23° 31′ 30″ stands 115″ above the obliquity of 1587. His own noon altitudes
+  23° 31′ 30″ stands 115″ above the modern obliquity of 1587. His own noon altitudes
   give 23° 29′ 27″ with modern corrections, 6″ from the modern value.
 - **The table of 1651 shows the same fall.** Riccioli’s earlier table, in the
   *Almagestum Novum*, has 21 values under an author’s name from 880 to 1643.
@@ -120,12 +121,13 @@ Riccioli adopted for every age.
 The decline shows only across the centuries. Between 880 and 1650 the modern
 obliquity fell by 6′, several times the scatter of the values, and the table
 follows it. Between 1416 and 1650 it fell by 1.8′, which is about the size of
-the errors of the values themselves, and those errors changed sign. The early
-observers of that period come out low. Riccioli traces the low value of
-Copernicus to neglected refraction and too large a solar parallax. The later
-ones come out high, Riccioli among them at 73″ above the obliquity of 1646.
+the differences of the values from it, and those differences changed sign.
+The early observers of that period stand below it. Riccioli traces the low
+value of Copernicus to neglected refraction and too large a solar parallax.
+The later ones stand above it, Riccioli among them at 73″ above the modern
+obliquity of 1646.
 
-The five medieval values decide the matter. Riccioli judged that their
+The fall rests on the five medieval values. Riccioli judged that their
 observers could not be trusted to 3′ or 4′, and that the obliquity need never
 have exceeded 23° 30′ or 31′. At the years he prints for them the modern
 obliquity was 23° 32′ to 23° 35′, and the values are within 1′ of it.
@@ -157,8 +159,8 @@ Alexandria, and it carries the same constant back to 230 BC.
 Riccioli marks Tycho’s 23° 31′ 30″ as mistaken and gives the cause: too large
 a parallax of the Sun. Working from Tycho’s observations with a smaller
 parallax he finds 23° 30′ 27″ at most and 23° 30′ 22″ as a mean. The
-[solstice study](solstice-altitudes.md) agrees about the cause and goes
-further. With modern refraction and a parallax of 8.8″, 212 of Tycho’s noon
+[solstice study](solstice-altitudes.md) finds the same dependence on the
+parallax. With modern refraction and a parallax of 8.8″, 212 of Tycho’s noon
 altitudes give 23° 29′ 27″. The modern mean obliquity of those years is
 23° 29′ 33″. The figure marks that value with a square.
 
@@ -186,7 +188,8 @@ results.
 The constant is the 23° 30′ 00″ that the table gives as Riccioli’s own for
 1643 and 1646. The pattern is that of the later table. The five medieval
 values are the same in both. From 1460 on the values rise, and over those
-years alone the constant fits them better than the modern obliquity does.
+years alone they scatter less about the constant than about the modern
+obliquity.
 
 Twenty-four values stand under the same author in both tables. Sixteen are
 the same. These eight differ.

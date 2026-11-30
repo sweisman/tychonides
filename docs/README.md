@@ -51,7 +51,7 @@ the extraction pipeline.
 | [Tycho’s solar theory](solar-theory.md) | His equinoxes, apogee, and eccentricity, rebuilt from the printed intervals and from his own altitude corrections. |
 | [The Sun at noon on the solstices](solstice-altitudes.md) | Tycho’s meridian altitudes of the Sun, the obliquity they give under his corrections and under modern ones, and the solar parallax at which both solstices agree. |
 | [Tycho’s solar theory from his noon altitudes](sun-seasons.md) | His equinoxes, intervals, apogee, and eccentricity rebuilt from the Sun’s noon altitudes in his logs, under his corrections and under modern ones. |
-| [The Sun’s noon altitude through the year](sun-year.md) | Every meridian altitude of the Sun in Tycho’s logs beside a modern ephemeris, by altitude, month, year, and instrument, and the correction the readings need. |
+| [The Sun’s noon altitude through the year](sun-year.md) | Every meridian altitude of the Sun in Tycho’s logs beside a modern ephemeris, by altitude, month, year, and instrument, and the correction that carries the readings to it. |
 | [The Sun’s size and the Earth’s shadow in Tycho’s tables](semidiameters.md) | His printed semidiameters, and those of Longomontanus and Riccioli, against the Sun’s distance and against the cone of the Earth’s shadow. |
 | [The Sun’s apparent diameter from Aristarchus to Cassini](sun-diameter.md) | The Sun’s size by author in Riccioli’s tables and three measurements at Bologna, beside the modern Sun of the same days. |
 | [The Earth’s shadow measured in lunar eclipses](eclipse-shadow.md) | The shadow from Tycho’s listed eclipse magnitudes and from the timings of the eclipse of 1642, beside his table and the modern shadow. |

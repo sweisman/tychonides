@@ -4,13 +4,14 @@
 high the Sun stood at noon for days around it. He did the same halfway between
 each equinox and midsummer. From those four moments he worked out how far the
 Sun’s path is off center, a number called the eccentricity. His value is 6%
-too large. This study takes 503 noon readings from his logs for those four
-seasons and repeats his calculation twice. With the corrections he applied,
-the readings give his printed equinoxes and his eccentricity. With modern
-corrections, the same readings give the Sun’s true seasons within 20 minutes
-and an eccentricity within 1% of the true one. His measurements were good. His
-value is too large because he raised every altitude for a parallax of the Sun
-that is twenty times too large. The
+larger than the modern heliocentric one. This study takes 503 noon readings
+from his logs for those four seasons and repeats his calculation twice. With
+the corrections he applied, the readings give his printed equinoxes and his
+eccentricity. With modern corrections, the same readings give the seasons of
+the modern Sun within 20 minutes and an eccentricity within 1% of the modern
+one. So the difference does not lie in his measurements. It lies in one
+correction: he raised every altitude for a parallax of the Sun that is twenty
+times the modern value. The
 [plain-language guide](plain-language.md) explains the terms.
 
 The noon altitudes are the reference here. Tycho’s printed equinoxes, his
@@ -33,18 +34,18 @@ pole altitude.
   six equinoxes of 1586 to 1588 the altitudes, reduced with his 3′ parallax
   and his table of solar refraction, fall 4 minutes from the printed times on
   average and 25 minutes at most.
-- **Those equinoxes are 3 hours from the true ones.** Over seven to nine years
+- **Those equinoxes are 3 hours from the modern ones.** Over seven to nine years
   his corrections put the vernal equinox 2.97 hours before DE441 and the
   autumnal equinox 2.78 hours after it. His summer half-year comes out 5.5
   hours longer than DE441 gives. He prints one 5.9 hours longer.
-- **His parallax is nearly all of it.** With his refraction and no parallax
+- **His parallax is nearly all of the difference.** With his refraction and no parallax
   the same altitudes make the half-year 0.5 hours longer than DE441 gives. The
   parallax accounts for 5.0 of the 5.5 hours.
-- **With modern corrections the altitudes give the true seasons.** With modern
+- **With modern corrections the altitudes give the modern seasons.** With modern
   refraction, a parallax of 8.8″, and his pole altitude, the four places are
   reached +0.14, +0.02, +0.05, and −0.33 hours from DE441. The half-year is
   0.7 hours shorter than DE441 gives.
-- **His construction then gives the true eccentricity within 1%.** Put through
+- **His construction then gives the modern eccentricity within 1%.** Put through
   his own construction, his intervals give 0.03585 and the log with his
   corrections gives 0.0357. The log with modern corrections gives 0.0335, and
   DE441 through the same construction gives 0.0338.
@@ -52,7 +53,7 @@ pole altitude.
   An hour in the half-year changes the eccentricity by 1%. An hour in the
   interval between an equinox and a mid-season place moves the apogee by
   1.6°. The apogee comes out between 94.6° and 97.1° under every reduction.
-- **The altitudes stand a little low.** At the modern latitude of the site the
+- **The altitudes stand a little below the DE441 Sun.** At the modern latitude of the site the
   noon Sun of the log is 29″ below the DE441 Sun near the equinoxes and 18″
   below it at the mid-seasons, by the median of the days. Tycho’s pole
   altitude is 17″ above the modern latitude and takes up most of that.
@@ -86,7 +87,7 @@ three days.
 Tycho’s reductions use his obliquity of 23° 31½′ and his pole altitude of
 55° 54′ 45″. His table of solar refraction ends at 45°, so it adds nothing at
 the mid-seasons, where the noon Sun stood near 50°. The modern reductions use
-Bennett’s refraction in standard air and the true obliquity of date.
+Bennett’s refraction in standard air and the modern obliquity of date.
 
 Near an equinox the Sun’s declination changes by 1′ in an hour. Tycho’s 3′
 parallax raises a noon altitude of 34° by 2′ 29″, and that moves each equinox
@@ -126,7 +127,7 @@ at least three days.
 The DE441 column is the mean length in the same years. The other columns are
 hours more than DE441 gives.
 
-The half-year of the log is longer than the true one by 5.54 hours with his
+The half-year of the log is longer than DE441’s by 5.54 hours with his
 corrections. His parallax contributes 5.04 hours of that, and his refraction
 table, set against modern refraction with a parallax of 8.8″, contributes
 1.16 hours. The altitudes themselves fall 0.66 hours short. With the modern
@@ -169,9 +170,9 @@ below DE441 at midsummer and 0.8″ above it at midwinter, as means of the days.
 | Sextant | 5 | −27″ | −15″ | −27″ |
 | Not named | 207 | −24″ | −33″ | −1″ |
 
-Every instrument reads low near the equinoxes. A deficit of 17″ is what
-Tycho’s pole altitude gives when it stands for the latitude, since his value
-is 17″ above the modern one. The rest is 12″ near the equinoxes. The study
+Every instrument reads below the DE441 Sun near the equinoxes. A difference
+of 17″ is what Tycho’s pole altitude gives when it stands for the latitude,
+since his value is 17″ above the modern one. The rest is 12″ near the equinoxes. The study
 does not explain it. It shortens the half-year by 0.7 hours and lowers the
 eccentricity by 0.7%. The [study of the whole year](sun-year.md) follows
 these departures by altitude, instrument, and year.
@@ -184,8 +185,9 @@ these departures by altitude, instrument, and year.
 - **The intervals use different years.** The half-year rests on six years, the
   interval to 15° of Taurus on five, and the interval from 15° of Leo on
   eight. Tycho’s printed intervals rest on 1584 to 1588.
-- **Three days stand far from the others.** September 8, 1589 is 23.6′ low,
-  March 17, 1593 is 59.8′ high, and September 20, 1595 is 5.2′ low. The first
+- **Three days stand far from the others.** September 8, 1589 is 23.6′ below
+  DE441, March 17, 1593 is 59.8′ above it, and September 20, 1595 is 5.2′
+  below it. The first
   is what the Sun moves in one day at that season, and the second is 12″ short
   of a whole degree. They are in the table of days, and each is a candidate
   for a check of the scan. The median of a window is not moved by one such
@@ -203,8 +205,9 @@ these departures by altitude, instrument, and year.
   instrument readings, and 14 have no single label.
 - **The day’s value mixes instruments.** A label names the instrument for 296
   of the 503 readings.
-- **The scatter of the years understates the uncertainty.** An error shared by
-  every year, such as the deficit of the altitudes, does not appear in it.
+- **The scatter of the years understates the uncertainty.** An offset shared
+  by every year, such as that of the altitudes from DE441, does not appear in
+  it.
 
 ## Inputs and reproduction
 

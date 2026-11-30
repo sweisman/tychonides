@@ -4,11 +4,12 @@
 as it crossed the meridian. This study takes all 1,838 such readings in his
 logs, on 674 days of ten years, and compares each day with the place a modern
 ephemeris gives the Sun. On 86% of the days the reading is within one
-arcminute of the modern Sun, and the typical day reads 24″ low. The study also
-asks what correction the readings need for the bending of light in the air and
-for the Sun’s distance. They need the modern correction, within 50″ at every
-height of the Sun. The correction Tycho applied is 1′ to 2¾′ from the one his
-own readings need, and above 25° it raises the Sun where they need it lowered.
+arcminute of the modern Sun, and the typical day reads 24″ below it. The study
+also asks what correction, for the bending of light in the air and for the
+Sun’s distance, carries the readings to the modern Sun. It is the modern
+correction, within 50″ at every height of the Sun. The correction Tycho
+applied stands 1′ to 2¾′ from it, and above 25° his raises the Sun where it
+lowers the Sun.
 The [plain-language guide](plain-language.md) explains the terms.
 
 The noon altitudes are the reference here. The modern JPL DE441 ephemeris,
@@ -17,7 +18,7 @@ them. The [solstice study](solstice-altitudes.md) and the
 [seasons study](sun-seasons.md) take the same kind of reading in six windows
 of the year. This one takes every day.
 
-![Each day’s noon altitude of the Sun against the DE441 Sun by altitude, and the correction the readings need beside Tycho’s and the modern one](figures/sun-year.png)
+![Each day’s noon altitude of the Sun against the DE441 Sun by altitude, and the correction that carries the readings to it, beside Tycho’s and the modern one](figures/sun-year.png)
 
 On the left each point is one day, and a square is the median of a band 5°
 wide. Sixteen days lie off the scale and are marked at its edge. On the right
@@ -30,30 +31,32 @@ center as it stands from the center of the Earth.
   23.5″ below the DE441 Sun seen through modern refraction and parallax at the
   modern latitude of the site. The days scatter by 35″ about it. 581 days are
   within 1′ and 658 are within 2′.
-- **Above 50° they agree within 10″, and below 45° they stand about ½′ low.**
+- **Above 50° they agree within 10″, and below 45° they stand about ½′ below it.**
   By bands of 5° the median is −3″ at 57°, −10″ at 53°, and −16″ at 48°. In
   the seven bands from 12° to 42° it is between −24″ and −39″.
-- **They need the modern correction.** In every band the correction the
-  readings need is within 47″ of modern refraction and parallax. It is
-  negative at every altitude: the Sun’s center is lower than the reading.
-- **Tycho’s correction is 1′ to 2¾′ from the one they need.** At 12° his solar
+- **The correction that carries them to the DE441 Sun is the modern one.** In
+  every band it is within 47″ of modern refraction and parallax. It is
+  negative at every altitude: the DE441 Sun’s center is lower than the
+  reading.
+- **Tycho’s correction stands 1′ to 2¾′ from it.** At 12° his solar
   refraction and his 3′ parallax lower the Sun by 6′ 06″, where the readings
-  need 3′ 56″. Above 25° his correction raises the Sun. From 27° to 57° it
-  stands 1′ 48″ to 2′ 43″ above the one the readings need.
+  stand 3′ 56″ above the DE441 Sun. Above 25° his correction raises the Sun.
+  From 27° to 57° it stands 1′ 48″ to 2′ 43″ above the correction to the
+  DE441 Sun.
 - **The departures change with the instrument and the year.** From 1586 to
-  1589 the days below 25° read 25″ to 68″ low, and the days above 45° read
-  between 21″ low and 10″ high. From 1590 the yearly medians run from −6″ to
-  −36″ with no steady fall toward low altitudes. The Tychonic and mural
-  quadrants read within 3″ of DE441 above 45° and 39″ to 65″ low below 25°.
-  The revolving quadrant and the steel instrument read 26″ low above 45° and
-  14″ to 15″ low below 25°.
+  1589 the days below 25° read 25″ to 68″ below DE441, and the days above 45°
+  read between 21″ below it and 10″ above it. From 1590 the yearly medians run
+  from −6″ to −36″ with no steady fall toward low altitudes. The Tychonic and
+  mural quadrants read within 3″ of DE441 above 45° and 39″ to 65″ below it
+  below 25°. The revolving quadrant and the steel instrument read 26″ below
+  DE441 above 45° and 14″ to 15″ below it below 25°.
 - **Sixteen days stand more than 3′ from DE441.** On ten of them the gap
   equals the Sun’s motion in one or two whole days, within 10%. They are
   listed below for a check of the scan.
 - **The altitudes cannot tell a circle from an ellipse.** Tycho’s circle and
   the modern ellipse differ by 15″ in noon altitude at most. All but 3.6″ of
   that is the same in spring and in autumn at one altitude, so it cannot be
-  told from an error of refraction or of an instrument. The fit gives no
+  told from an offset of refraction or of an instrument. The fit gives no
   steady answer.
 
 ## By altitude
@@ -89,15 +92,15 @@ Tycho’s pole altitude, 55° 54′ 45″, is 17″ above the modern latitude. W
 in place of the modern latitude every figure in this table rises by 17″, and
 the median of all days is 7″ below DE441.
 
-## The correction the readings need
+## The correction to the DE441 Sun
 
 For each day the study finds what must be added to the observed altitude to
-reach the Sun’s center as it stands from the center of the Earth, with no air.
-That center comes from the DE441 declination and the latitude. The table sets
-the median of each band beside the modern correction and beside the one Tycho
-applied, both at the band’s median altitude.
+reach the center of the DE441 Sun as it stands from the center of the Earth,
+with no air. That center comes from the DE441 declination and the latitude.
+The table sets the median of each band beside the modern correction and
+beside the one Tycho applied, both at the band’s median altitude.
 
-| Median altitude | Needed | Needed, at his pole altitude | Modern | Tycho’s |
+| Median altitude | To the DE441 Sun | To the DE441 Sun, at his pole altitude | Modern | Tycho’s |
 | ---: | ---: | ---: | ---: | ---: |
 | 11.92° | −236.4″ | −253.1″ | −265.1″ | −366.4″ |
 | 17.51° | −131.5″ | −148.2″ | −178.0″ | −195.3″ |
@@ -116,7 +119,7 @@ Tycho’s is his parallax of 3′ less his table of solar refraction, which has
 near 24°. Below that his refraction outweighs his parallax, and above it his
 parallax outweighs his refraction.
 
-At the modern latitude the correction the readings need stands 2″ to 47″ from
+At the modern latitude the correction to the DE441 Sun stands 2″ to 47″ from
 the modern one and 64″ to 163″ from Tycho’s. At his own pole altitude it
 stands within 30″ of the modern one and 47″ to 179″ from his.
 
@@ -160,8 +163,9 @@ the Gregorian.
 
 The yearly medians differ by more than 30″, which is several times their
 standard errors. The shift from one year to the next is shared by instruments.
-In 1590 the revolving quadrant and the steel instrument read 43″ and 35″ low.
-In 1591 they read 1″ and 10″ low, and in 1592 they read 36″ and 31″ low. The
+In 1590 the revolving quadrant and the steel instrument read 43″ and 35″ below
+DE441. In 1591 they read 1″ and 10″ below it, and in 1592 they read 36″ and
+31″ below it. The
 [table of instruments by year](figures/sun-year-instrument-years.csv) has
 every pair.
 
@@ -183,8 +187,8 @@ set beside the DE441 Sun of its own day.
 
 The departures from DE441 are not one pattern. They differ between
 instruments at the same altitude and between years on the same instrument. A
-fault in the modern place of the Sun would show alike on every instrument and
-in every year. It would also vanish at the solstices, where the Sun’s noon
+difference that lay in the modern place of the Sun would show alike on every
+instrument and in every year. It would also vanish at the solstices, where the Sun’s noon
 altitude does not depend on its place along the ecliptic, and the shift from
 1590 to 1591 is as large above 45° as below.
 
@@ -198,18 +202,18 @@ longitude at most, and by 15″ in noon altitude at most on these days.
 The altitudes cannot show which path the Sun took. In 1590 the Sun’s apogee
 stood 6° from the summer solstice. Because of that, nearly all of the 15″ is
 the same in spring and in autumn when the Sun stands at one altitude. An
-error of refraction, of parallax, or of an instrument’s divisions has the same
-property, so the two cannot be told apart. The part that changes sign between
+offset of refraction, of parallax, or of an instrument’s divisions has the
+same property, so the two cannot be told apart. The part that changes sign between
 spring and autumn is 3.6″ at most and 1.9″ in the root mean square. One day’s
 altitude scatters by 29″, and the departures change with the instrument and
 the year.
 
 A fit bears this out. It takes the 657 days within 2′ of the median and asks
 what share of the circle’s pattern they show. A share of 0 is the ellipse, and
-a share of 1 is the circle. The error that depends on altitude is given a
+a share of 1 is the circle. The offset that depends on altitude is given a
 curve in the Sun’s declination.
 
-| Error in altitude taken as | Days | Share of the circle |
+| Offset in altitude taken as | Days | Share of the circle |
 | --- | ---: | ---: |
 | The same at every altitude | 657 | −0.57 ± 0.13 |
 | A curve of the second degree | 657 | −0.02 ± 0.17 |
@@ -217,14 +221,14 @@ curve in the Sun’s declination.
 | The same curve, 1586 to 1590 | 450 | −0.15 ± 0.64 |
 | The same curve, 1591 to 1595 | 207 | +3.64 ± 1.19 |
 
-The answer changes with the form given to the error in altitude, and the two
+The answer changes with the form given to the offset in altitude, and the two
 halves of the decade disagree by nearly three times their combined error. The
 altitudes decide nothing here.
 
 Two other measures bear on the question. In the
 [equation of time](equation-of-time.md) the two paths differ by 3 seconds at
-most, and an eclipse timed by eye is good to six minutes. The Sun’s size does
-tell them apart. A circle that gives the right longitudes sets its center
+most, and an eclipse timed by eye scatters by six minutes. The Sun’s size does
+tell them apart. A circle that gives the same longitudes sets its center
 twice as far from the Earth as the ellipse’s eccentricity, so the Sun’s
 apparent size changes by 6.7% through the year instead of 3.4%.
 [Tycho’s table of semidiameters](semidiameters.md) has the larger change, and

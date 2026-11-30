@@ -45,12 +45,13 @@ which a later hand numbers 114. Riccioli’s table is his eclipse 104.
   gives 42′ 08″ from twelve. A wider shadow lengthens both, so the difference
   of 2′ 41″ is an error of the timings. It is larger than the difference
   between the shadows being compared.
-- **Eclipses seen by eye cannot find the Sun’s parallax.** The shadow gives
-  the parallax only after the Moon’s parallax and the Sun’s size are taken
-  away. Read that way, Tycho’s digits give 48″ and the timings of 1642 give
-  86″. The modern shadow reads as 55″ to 60″, because the Earth’s atmosphere
-  widens it by about 50″. The true parallax of 8.8″ is smaller than that
-  widening and smaller than the scatter. Tycho’s 3′ requires a shadow 2′ 12″
+- **Eclipses seen by eye do not resolve a parallax as small as the modern
+  one.** The shadow gives the parallax only after the Moon’s parallax and the
+  Sun’s size are taken away. Read that way, Tycho’s digits give 48″ and the
+  timings of 1642 give 86″. The modern shadow reads as 55″ to 60″, because
+  the modern account widens it by about 50″ for the Earth’s atmosphere. The
+  modern parallax of 8.8″ is smaller than that widening and smaller than the
+  scatter. Tycho’s 3′ requires a shadow 2′ 12″
   wider than his four eclipses show.
 
 ## Tycho’s four partial eclipses
@@ -163,10 +164,11 @@ directly.
 | 1642, total phase alone | 3″ |
 | The modern shadow, read the same way | 55″ to 60″ |
 
-The last row is not the Sun’s parallax. The atmosphere widens the shadow by a
-fiftieth, which is 47″ to 51″ on these nights, and the relation reads that
-widening as parallax. A measurement must be good to a few arcseconds, and the
-widening must be known as well, before the true 8.8″ can appear. The standard
+The last row is not the modern parallax of the Sun. The modern shadow is
+widened by a fiftieth for the atmosphere, which is 47″ to 51″ on these nights,
+and the relation reads that widening as parallax. A measurement must be good
+to a few arcseconds, and the widening must be known as well, before it can
+show a parallax as small as the modern 8.8″. The standard
 errors here are 39″ and 29″, and the two kinds of timing in 1642 differ by
 161″.
 
@@ -196,7 +198,7 @@ atmosphere. The digits give 39′ 43″.
 - **The printed day of 1598.** The list’s day for that eclipse is one day
   before the eclipse. The study has not compared the printed page.
 - **Tycho’s logs are not used.** They record lunar eclipses, and the catalog
-  does not yet type their phases.
+  holds the phases of those he timed. This study does not yet use them.
 
 ## Inputs and reproduction
 

@@ -146,7 +146,7 @@ gives −144″ from its single winter day, which is discussed below. The
 ## Limits
 
 - **The Sun’s longitude on each day is DE441’s.** Tycho’s solar tables are not
-  used. Within ten days of a solstice an error of 1′ in longitude moves the
+  used. Within ten days of a solstice a difference of 1′ in longitude moves the
   obliquity by less than 5″.
 - **One winter day stands 3.7′ from DE441.** The log dates three readings near
   10° 57′ to December 4, 1593. Three instruments agree within 30″, so no

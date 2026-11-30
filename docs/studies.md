@@ -20,7 +20,7 @@ observation to measure from, its entry says so. The
 | [Tycho’s solar theory](#tychos-solar-theory) | His equinoxes, apogee, and eccentricity against a modern ephemeris and his own altitude corrections | 1584 to 1588 |
 | [The Sun at noon on the solstices](#the-sun-at-noon-on-the-solstices) | The obliquity and the Sun’s parallax from Tycho’s meridian altitudes | 1586 to 1595 |
 | [Tycho’s solar theory from his noon altitudes](#tychos-solar-theory-from-his-noon-altitudes) | His equinoxes, intervals, apogee, and eccentricity rebuilt from the Sun’s logged noon altitudes under his corrections and under modern ones | 1586 to 1595 |
-| [The Sun’s noon altitude through the year](#the-suns-noon-altitude-through-the-year) | Every meridian altitude of the Sun in Tycho’s logs against a modern ephemeris, and the correction the readings need beside his and the modern one | 1586 to 1595 |
+| [The Sun’s noon altitude through the year](#the-suns-noon-altitude-through-the-year) | Every meridian altitude of the Sun in Tycho’s logs against a modern ephemeris, and the correction that carries the readings to it, beside his and the modern one | 1586 to 1595 |
 | [The Sun’s size and the Earth’s shadow in Tycho’s tables](#the-suns-size-and-the-earths-shadow-in-tychos-tables) | His printed semidiameters, and those of Longomontanus and Riccioli, against the Sun’s distance and the cone of the shadow | 1602 to 1665 |
 | [The Sun’s apparent diameter from Aristarchus to Cassini](#the-suns-apparent-diameter-from-aristarchus-to-cassini) | The Sun’s size by author in Riccioli’s tables, and three measurements at Bologna, against the modern Sun | Antiquity to 1656 |
 | [The Earth’s shadow measured in lunar eclipses](#the-earths-shadow-measured-in-lunar-eclipses) | The shadow from Tycho’s listed eclipse magnitudes and from the timings of the eclipse of 1642, against his table and the modern shadow | 1578–1642 |
@@ -48,12 +48,13 @@ Every study is computed from the current catalog,
   order changes with the assumed apsidal direction, so it does not rank the
   systems. From September 30 the printed Alphonsine predictions stay within 10′
   of the log, and the printed Copernican ones run 106′ to 119′ behind.
-- **What it means.** Where the hour is known, Tycho’s longitudes of Mars are
-  good to about an arcminute. A retrograde loop does not decide between a
-  moving Earth and a resting one, because every arrangement produces it. The
-  constructions differ through their constants and not through their
-  arrangement. The Copernican tables of his day ran nearly 2° behind the
-  planet, an error far larger than his observations could miss.
+- **What it means.** Where the hour is known, Tycho’s longitudes of Mars and
+  the modern ephemeris stand about an arcminute apart. A retrograde loop does
+  not decide between a moving Earth and a resting one, because every
+  arrangement produces it. The constructions differ through their constants
+  and not through their arrangement. The Copernican tables of his day ran
+  nearly 2° behind his places of the planet, far more than the scatter of his
+  observations.
 - **Inputs.** Twenty-one longitude reductions on 16 dates from *Opera Omnia*
   XII, pp. 443–460, [selected from the catalog](../examples/mars-observations.csv)
   by a written rule. The opposition anchor and Tychonic parameters come from
@@ -78,20 +79,21 @@ Every study is computed from the current catalog,
   he printed?
 - **Result.** At nine oppositions, where the log prints a usable hour, the JPL
   DE441 ephemeris lies 0.5′ to 4.6′ from Tycho’s longitudes. The printed
-  Alphonsine and Copernican predictions miss them by up to 4.7° and 4.2°, with
-  neither reliably closer. Curves tied to each opposition depart from the log
+  Alphonsine and Copernican predictions stand up to 4.7° and 4.2° from them,
+  with neither reliably closer. Curves tied to each opposition depart from the log
   by up to 0.6° for the Ptolemaic and Copernican constructions and up to 0.2°
   for the Tychonic one, which was fitted to these oppositions. Longomontanus’s
   fourteen tabulated oppositions reproduce from DE441 within 4′ in longitude
-  and three hours in time, and the timing differences follow the 7′ excess of
-  his solar equation.
-- **What it means.** Over twenty years Tycho’s longitudes of Mars stay within
-  a few arcminutes of an ephemeris that owes nothing to them. The Alphonsine
-  and the Copernican tables both miss by degrees, with neither reliably
-  closer, so Mars could not settle the choice between them. The observations
-  were far better than any theory then available to explain them.
-  Longomontanus’s table of oppositions is sound to 4′, and its differences in
-  time trace to the solar theory and not to the observations of Mars.
+  and three hours in time, and the timing differences follow the 7′ by which
+  his solar equation exceeds the modern heliocentric one.
+- **What it means.** Over twenty years Tycho’s longitudes of Mars and an
+  ephemeris that owes nothing to them stay within a few arcminutes of each
+  other. The Alphonsine and the Copernican tables both stand degrees from his
+  places, with neither reliably closer, so Mars could not settle the choice
+  between them. The observations were far finer than the tables then
+  available. Longomontanus’s table of oppositions and DE441 agree within 4′,
+  and their differences in time follow the difference between the two solar
+  theories and not the observations of Mars.
 - **Inputs.** 149 longitude reductions and 125 printed predictions from
   *Opera Omnia* X–XIII, selected from the catalog by the rule written for 1595,
   with Longomontanus’s opposition table and cached JPL Horizons positions.
@@ -123,11 +125,11 @@ Every study is computed from the current catalog,
   Saturn. Measured from DE441, the Copernican latitudes of 1591 lie about 1°
   south.
 - **What it means.** Tycho printed the tables’ predictions beside his own
-  places, and the comparison shows the tables failing by a quarter of a degree
-  to several degrees. Neither set is better for every planet. The Copernican
-  tables follow Saturn well where the Alphonsine do not, and near the
-  oppositions of Mars both fail. His observations were accurate enough to show
-  each failure plainly.
+  places, and the comparison shows the tables standing a quarter of a degree
+  to several degrees from them. Neither set is closer for every planet. The
+  Copernican tables follow Saturn closely where the Alphonsine do not, and
+  near the oppositions of Mars both stand degrees away. Each difference is far
+  larger than the scatter of his observations.
 - **Inputs.** 612 printed predictions from 1563 to 1601 and 458 values of the
   log on the same dates, [selected from the catalog](../examples/printed-predictions.csv),
   with cached JPL Horizons positions.
@@ -157,17 +159,20 @@ Every study is computed from the current catalog,
 - **Result.** His construction reproduces: the printed intervals give an apogee
   of 95.5° and an eccentricity of 0.03585, as he prints. His equinoxes fall
   about three hours from JPL DE441, early in spring and late in autumn, which
-  makes his summer half-year six hours too long and his eccentricity 6% too
-  large. His own corrections to a solar altitude, a 3′ parallax and a
-  refraction of 44″ at the equinox altitude, displace the equinoxes by 3.4
-  hours and give an eccentricity of 0.0362 from the DE441 Sun.
-- **What it means.** Tycho’s solar theory is sound as a construction: his
-  apogee and eccentricity follow from his equinoxes. Its error is in the
-  equinoxes, and the two corrections he applied to the Sun’s altitude account
-  for it. The study therefore points to his assumed solar parallax and
-  refraction, and not to his instruments, though no instrument reading enters
-  it. The excess reaches 7′ in his solar equation, and it shows again in the
-  times of the Mars oppositions that Longomontanus tabulated.
+  makes his summer half-year six hours longer than DE441’s and his
+  eccentricity 6% larger. His own corrections to a solar altitude, a 3′
+  parallax and a refraction of 44″ at the equinox altitude, displace the
+  equinoxes by 3.4 hours and give an eccentricity of 0.0362 from the DE441
+  Sun.
+- **What it means.** Tycho’s solar theory holds together as a construction:
+  his apogee and eccentricity follow from his equinoxes. Its difference from
+  the modern heliocentric theory lies in the equinoxes, and the two
+  corrections he applied to the Sun’s altitude are of the size that accounts
+  for it. The study therefore points to his solar parallax and refraction,
+  where they differ from the modern ones, and not to his instruments, though
+  no instrument reading enters it. The difference reaches 7′ in his solar
+  equation, and it shows again in the times of the Mars oppositions that
+  Longomontanus tabulated.
 - **Inputs.** Ten printed equinoxes and thirteen printed elements and
   constants from the *Progymnasmata*,
   [selected from the catalog](../examples/solar-theory-inputs.csv), Tycho’s
@@ -199,13 +204,15 @@ Every study is computed from the current catalog,
   23° 29′ 27″, beside DE441’s 23° 29′ 29″. With a refraction and a pole
   altitude taken from the stars, the two solstices agree when the Sun’s
   parallax is between −32″ and +31″.
-- **What it means.** Tycho’s readings of the Sun’s noon altitude are accurate
-  to a fraction of an arcminute. His obliquity is 2′ too large because of the
-  corrections he applied to them, the same parallax and refraction that
-  distort his solar theory, and not because of the readings. Reduced with
-  corrections that owe nothing to the Sun, his own altitudes rule out a solar
-  parallax of 3′. They do not confirm the modern 8.8″, which lies below what
-  the method can show.
+- **What it means.** Tycho’s readings of the Sun’s noon altitude and the
+  modern Sun agree to a fraction of an arcminute. His obliquity stands 2′
+  above the modern one through the corrections he applied to the readings,
+  the same parallax and refraction that separate his solar theory from the
+  modern heliocentric one, and not through the readings. Reduced with
+  corrections that owe nothing to the Sun, his own altitudes agree at the two
+  solstices only for a solar parallax between −32″ and +31″. His 3′ lies
+  outside that range. The modern 8.8″ lies inside it, and the method cannot
+  tell 8.8″ from none.
 - **Inputs.** 212 meridian altitudes of the Sun from *Opera Omnia* XI and XII,
   [selected from the catalog](../examples/solstice-altitudes.csv) by their
   labels and dates, Tycho’s printed constants and refraction tables, and
@@ -236,11 +243,12 @@ Every study is computed from the current catalog,
   his 0.03585. With modern refraction and parallax the same altitudes reach
   his four places within 0.33 hours of DE441 and give 0.0335, where DE441
   through the same construction gives 0.0338. His parallax accounts for 5.0 of
-  the 5.5 hours by which his summer half-year is too long.
-- **What it means.** Tycho’s solar theory is 6% too eccentric because of one
-  assumed number, the Sun’s parallax of 3′, and not because of his instruments
-  or his method. Without that parallax his own altitudes and his own
-  construction give the Sun’s seasons to a fraction of an hour and the
+  the 5.5 hours by which his summer half-year exceeds DE441’s.
+- **What it means.** Tycho’s solar theory is 6% more eccentric than the modern
+  heliocentric one through one number, the Sun’s parallax of 3′, and not
+  through his instruments or his method. With the modern parallax and
+  refraction in its place, his own altitudes and his own construction give
+  the Sun’s seasons within a fraction of an hour of DE441 and its
   eccentricity within 1%. Near the equinoxes the altitudes stand about 12″
   lower than his pole altitude and the modern Sun allow, and the study does
   not explain that.
@@ -267,28 +275,30 @@ Every study is computed from the current catalog,
 
 - **Question.** Through the whole year, how far do Tycho’s noon altitudes of
   the Sun stand from a modern ephemeris, and what correction for refraction
-  and parallax do they need?
+  and parallax carries them to it?
 - **Result.** On 674 days of 1586 to 1595 the median reading is 23.5″ below
   the JPL DE441 Sun seen through modern refraction and parallax, with a
   scatter of 35″, and 581 days are within 1′. Above 50° the readings agree
-  within 10″. From 12° to 42° they stand 24″ to 39″ low. The correction they
-  need is within 47″ of the modern one at every altitude and 1′ to 2¾′ from
-  Tycho’s, which raises the Sun above 25° where the readings need it lowered.
+  within 10″. From 12° to 42° they stand 24″ to 39″ below it. The correction that
+  carries them to the DE441 Sun is within 47″ of the modern one at every
+  altitude and 1′ to 2¾′ from Tycho’s, which raises the Sun above 25° where
+  that correction lowers it.
   The departures change with the instrument and the year: the revolving
-  quadrant reads 43″ low in 1590 and 1″ low in 1591. Tycho’s eccentric circle
+  quadrant reads 43″ below DE441 in 1590 and 1″ below it in 1591. Tycho’s eccentric circle
   and the modern ellipse differ by 15″ in noon altitude at most, and all but
   3.6″ of that is the same in spring and in autumn at one altitude. The share
   of the circle that the days show runs from −0.57 ± 0.13 to +1.23 ± 0.61
-  with the form given to the error in altitude.
-- **What it means.** Tycho’s noon altitudes of the Sun are good to about half
-  an arcminute in every season. They agree with the modern Sun and modern
-  refraction far better than with the corrections he printed, so his parallax
-  of 3′ and his solar refraction are not what his own readings need. What
-  remains, about ½′ below 45°, shifts with the instrument and the year, which
-  an error in the modern place of the Sun would not do. The altitudes cannot
-  tell his circle from an ellipse, because the Sun’s apogee lies near the
-  solstice and the difference looks like an error of refraction. The Sun’s
-  size can tell them apart, and the two studies of it do.
+  with the form given to the offset in altitude.
+- **What it means.** Tycho’s noon altitudes of the Sun and the modern Sun,
+  seen through modern refraction and parallax, agree to about half an
+  arcminute in every season. His readings stand much closer to the modern
+  corrections than to the ones he printed: his parallax of 3′ and his solar
+  refraction lie 1′ to 2¾′ from what his own readings show. What remains,
+  about ½′ below 45°, shifts with the instrument and the year, which a
+  difference in the modern place of the Sun would not do. The altitudes
+  cannot tell his circle from an ellipse, because the Sun’s apogee lies near
+  the solstice and the difference has the form of a difference in refraction.
+  The Sun’s size can tell them apart, and the two studies of it do.
 - **Inputs.** 1,838 meridian altitudes of the Sun from *Opera Omnia* XI and
   XII, [selected from the catalog](../examples/sun-year-altitudes.csv) by
   their labels, Tycho’s printed parallax, pole altitude, and solar refraction
@@ -316,28 +326,29 @@ Every study is computed from the current catalog,
 - **Question.** Does the Sun in Tycho’s table of semidiameters change size as
   its distance requires, and is his printed shadow of the Earth the cone that
   his Moon and his solar parallax give?
-- **Result.** His Sun swings 6.7% in size through the year, where the Sun of
-  1590 swung 3.4%. The appendix of the same book halves the eccentricity and
+- **Result.** His Sun swings 6.7% in size through the year, where the modern
+  Sun of 1590 swings 3.4%. The appendix of the same book halves the eccentricity and
   gives 3.3%. His printed shadow is about 4′ narrower than the cone from his
   own lunar parallax and 3′ solar parallax, and read backward his numbers
   imply a solar parallax near −1′. Copernicus’s shadow in *De revolutionibus*
   stays within 1½′ of the cone of his own distances. The modern Moon and the
-  real shadow, which
-  the atmosphere widens, imply 58″ by the same relation. Longomontanus
+  modern shadow, widened for the atmosphere, imply 58″ by the same relation. Longomontanus
   reprints Tycho’s Sun and shadow in 1622, computes the cone himself, and
   finds his table 3½′ to 4′ narrower. Riccioli’s Sun of 1665 swings 3.4%, and
   his shadow runs from 17″ under the cone of his own table to 5′ over it.
 - **What it means.** Tycho’s printed sizes do not all agree with his own
   distances. His Sun changes size with the eccentricity of its motion, which
-  is twice the eccentricity of its distance. The appendix of his book corrects
-  this, Longomontanus does not, and Riccioli does. Tycho’s shadow comes from
-  eclipses and not from his distances. Longomontanus knew that it was 4′
-  narrower than the cone and blamed the air, where the cause is the parallaxes
-  of the Moon and the Sun, both too large. He concluded that eclipses cannot
-  give the distances of the Sun and the Moon. None of these tables can test a
-  solar parallax through a lunar eclipse. A real test needs the shadow, the
-  Moon’s parallax, and the Sun’s size measured together, with an allowance
-  for the Earth’s atmosphere.
+  is twice the eccentricity that the modern heliocentric theory gives its
+  distance. The appendix of his book halves it, Longomontanus does not, and
+  Riccioli does. Tycho’s shadow comes from eclipses and not from his
+  distances. Longomontanus knew that it was 4′ narrower than the cone and
+  ascribed the difference to the air. Tycho’s parallaxes of the Moon and the
+  Sun are both larger than the modern ones, which makes his cone wider than
+  the modern one. Longomontanus concluded that eclipses cannot give the
+  distances of the Sun and the Moon. None of these tables can test a solar
+  parallax through a lunar eclipse. Such a test needs the shadow, the Moon’s
+  parallax, and the Sun’s size measured together, with an allowance for the
+  Earth’s atmosphere.
 - **Inputs.** 456 printed values,
   [selected from the catalog](../examples/semidiameters-inputs.csv): Tycho’s
   table of semidiameters, six distances of the Moon, and two statements of
@@ -376,7 +387,8 @@ Every study is computed from the current catalog,
 - **What it means.** The Sun’s size is direct evidence of its distance. Every
   author from Ptolemy to Longomontanus let the distance change by the whole
   eccentricity of the Sun’s motion, and Tycho’s Sun belongs with theirs. From
-  Kepler on, the tables give half of it, which is the modern amount. The
+  Kepler on, the tables give half of it, which is the modern heliocentric
+  amount. The
   measurements at Bologna decide between the two by more than ten times their
   own disagreement, and Riccioli concluded from them that the eccentricity
   must be bisected. The test needs only the Sun’s diameter in summer and in
@@ -413,10 +425,10 @@ Every study is computed from the current catalog,
 - **What it means.** Tycho’s own listed eclipses contradict his table of the
   shadow by more than 3′ and agree with the modern shadow within their
   scatter. An eclipse seen by eye fixes the shadow to about 1′ at best. The
-  Sun’s parallax enters the shadow arcsecond for arcsecond, and the
-  atmosphere widens the shadow by about 50″, so no eclipse of that age can
-  show a parallax of 8.8″. Tycho’s 3′ would need a shadow more than 2′ wider
-  than his four eclipses show.
+  Sun’s parallax enters the shadow arcsecond for arcsecond, and the modern
+  account widens the shadow by about 50″ for the atmosphere, so no eclipse of
+  that age can show a parallax as small as the modern 8.8″. Tycho’s 3′ would
+  need a shadow more than 2′ wider than his four eclipses show.
 - **Inputs.** Four magnitudes from Tycho’s list of eclipses in the
   *Progymnasmata* and 54 contact times in the *Astronomia Reformata*,
   [selected from the catalog](../examples/eclipse-shadow-inputs.csv), with
@@ -424,8 +436,9 @@ Every study is computed from the current catalog,
   the Sun from JPL Horizons.
 - **Limits.** Four eclipses carry the result for Tycho’s table, and one night
   carries the timings. The list does not say how the digits were found. The
-  Moon’s path and size are modern. Tycho’s logs are not used, because the
-  catalog does not yet type the phases of their eclipses.
+  Moon’s path and size are modern. Tycho’s logs are not used. The catalog
+  holds the phases of the eclipses he timed, and this study does not yet use
+  them.
 - **Rerun.** `python examples/eclipse_shadow.py --output docs/figures`
   regenerates the [table of digits](figures/eclipse-shadow-digits.csv), the
   [table of observers](figures/eclipse-shadow-1642.csv), the
@@ -450,10 +463,10 @@ Every study is computed from the current catalog,
   no eclipse as printed and are left out.
 - **What it means.** Tycho’s clocks kept the Sun’s time, and his own eclipses
   show the equation of time that his table gives. The table has the modern
-  shape to within a minute, and its constant is a choice of starting point,
-  not an error. One eclipse timed by eye is good to about six minutes, so 15
-  of them fix a longitude to about half a degree and cannot tell his table
-  from the modern one. The equation of time is the same for a Sun that
+  shape to within a minute, and its constant is a choice of starting point.
+  One eclipse timed by eye scatters by about six minutes, so 15 of them fix a
+  longitude to about half a degree and cannot tell his table from the modern
+  one. The equation of time is the same for a Sun that
   circles the Earth and an Earth that circles the Sun, so the test bears on
   his solar theory and his clocks, not on his arrangement of the planets.
 - **Inputs.** 180 cells of the table and 21 hours of the list of eclipses in
@@ -463,7 +476,8 @@ Every study is computed from the current catalog,
   and the Sun from JPL Horizons.
 - **Limits.** The hours are those of the printed list, not the beginnings and
   ends in the logs. The list does not name the place of each hour. The printed
-  middles come 4.6 minutes early, and the study does not explain it. The
+  middles stand 4.6 minutes before the modern ones, and the study does not
+  explain it. The
   tables of Origanus, Longomontanus, and Riccioli are not compared.
 - **Rerun.** `python examples/equation_of_time.py --output docs/figures`
   regenerates the [eclipses](figures/equation-of-time-eclipses.csv), the
@@ -481,10 +495,10 @@ Every study is computed from the current catalog,
 - **Result.** From 880 to 1650 the 23 values under an author’s name fall by
   42″ ± 7″ a century, where the modern obliquity fell by 46.5″. The five
   medieval values lie within 1′ of it. The ancient ones scatter by 8′. From
-  1416 to 1650 the values show no fall: the early ones lie up to 2½′ low and
-  the later ones up to 2′ high. Riccioli’s seven corrected values stay within
-  1′ of one another over nineteen centuries. Tycho’s 23° 31′ 30″ stands 115″
-  above the obliquity of 1587. The shorter table that Riccioli printed in
+  1416 to 1650 the values show no fall: the early ones lie up to 2½′ below
+  the modern obliquity and the later ones up to 2′ above it. Riccioli’s seven
+  corrected values stay within 1′ of one another over nineteen centuries.
+  Tycho’s 23° 31′ 30″ stands 115″ above the modern obliquity of 1587. The shorter table that Riccioli printed in
   1651 gives 44.5″ ± 7.6″ a century from 880 to 1643. Sixteen of the 24
   values that the two tables share are the same. Between the books he raised
   his own value from 23° 30′ 00″ to 23° 30′ 20″ and changed three of his
@@ -494,8 +508,8 @@ Every study is computed from the current catalog,
   corrections are what make it flat. By his account Tycho held that the
   obliquity changes, and on that question the table sides with Tycho. Tycho’s
   own value is the highest of its century in the table. The solstice study
-  shows that his altitudes give the modern value once his corrections are
-  replaced. The table of 1651 repeats the medieval values and so cannot
+  shows that his altitudes give the modern value when modern corrections
+  take the place of his. The table of 1651 repeats the medieval values and so cannot
   confirm the fall. It does show that Riccioli’s corrections were not fixed:
   his correction of Lansbergen stood 4″ below the modern obliquity in 1651
   and 66″ above it in 1665.
@@ -528,11 +542,13 @@ Every study is computed from the current catalog,
   His solar table runs 4½′ higher, which does not cancel his 3′ solar parallax.
   Riccioli’s equinoctial solar table equals Tycho’s solar table less that
   parallax, within about an arcsecond from 0° to 24°.
-- **What it means.** Tycho measured refraction near the horizon well. He ended
-  his star table at 20°, so altitudes of stars above that went uncorrected by
-  up to 2′ 42″. His larger table for the Sun goes with his 3′ solar parallax
-  and does not cancel it, so his solar altitudes carry a net error. Riccioli
-  took the solar table over and removed that parallax from it.
+- **What it means.** Near the horizon Tycho’s refractions for the stars and
+  the modern ones agree within 1′. He ended his star table at 20°, where
+  modern refraction is still 2′ 42″, so above that his star altitudes carry
+  no correction where the modern account applies one. His larger table for
+  the Sun goes with his 3′ solar parallax and does not cancel it, so his
+  corrected solar altitudes differ from modern ones by the net of the two.
+  Riccioli took the solar table over and removed that parallax from it.
 - **Inputs.** 310 table entries from the *Progymnasmata* and the *Astronomia
   Reformata*, [selected from the catalog](../examples/refraction-tables.csv)
   with their altitude arguments.
@@ -558,10 +574,10 @@ Every study is computed from the current catalog,
   the cited records is a parallax measured across a terrestrial baseline.
 - **What it means.** The parallaxes in Tycho’s reductions of Mars, Jupiter,
   and Saturn are computed and not observed. They come from distances that his
-  planetary models supplied, about twenty times too small. Where such a
-  correction is applied it moves a place by arcminutes, and the true parallax
-  is a matter of arcseconds. The corrections are no evidence for the scale of
-  his system.
+  planetary models supplied, about one twentieth of the modern heliocentric
+  distances. Where such a correction is applied it moves a place by
+  arcminutes, where the modern parallax is a matter of arcseconds. The
+  corrections follow from the scale of his system and do not measure it.
 - **Inputs.** Reductions in *Opera Omnia* X–XIII and the *Progymnasmata*,
   Riccioli’s table of model parallaxes, and JPL Horizons distances for the
   recorded dates.
@@ -586,9 +602,10 @@ Every study is computed from the current catalog,
   radii makes horizontal parallaxes about 20.5 times the modern values.
 - **What it means.** Tycho looked for the parallax of Venus and judged that he
   saw none, where the Ptolemaic hypothesis led him to expect about 4′. His solar
-  distance was about twenty times too small, so every parallax he computed for
-  the inner planets is about twenty times too large. The true ones lay below
-  the scatter of his readings, so his test could not have found them.
+  distance is about one twentieth of the modern one, so every parallax he
+  computed for the inner planets is about twenty times the modern value. The
+  modern values lie below the scatter of his readings, so his test could not
+  show them.
 - **Inputs.** The *Progymnasmata*, *Opera Omnia* XII, and Longomontanus’s
   *Astronomia Danica*, with JPL Horizons distances for comparison.
 - **Limits.** Scenario calculations from recorded readings. They show the
@@ -613,14 +630,14 @@ Every study is computed from the current catalog,
   −312″, 289″, 259″, 47″, and 28″, with a mean of 62″ ± 108″. All distances
   fitted together give −13″ ± 33″ and scatter less about the modern parallax
   than about the log’s. Three whole sessions stand 1¼′ to 4¼′ from the computed
-  distances, which hides a parallax of 13″ and is as large as the one Tycho
-  sought.
-- **What it means.** Tycho’s distances of Mars from the stars could not detect
-  the planet’s parallax. Whole sessions stand 1¼′ to 4¼′ from the computed
+  distances, which is far more than a parallax of 13″ and as large as the one
+  Tycho sought.
+- **What it means.** Tycho’s distances of Mars from the stars do not fix the
+  planet’s parallax. Whole sessions stand 1¼′ to 4¼′ from the computed
   distances, as much as the 5′ parallax he looked for and far more than the
-  true 13″. The campaign neither supports the parallax that his log applies
-  nor measures the real one. The distance of Mars stayed out of reach of his
-  method.
+  modern 13″. The campaign neither supports the parallax that his log applies
+  nor shows the modern one. These two nights leave the distance of Mars
+  open.
 - **Inputs.** 48 distances with their printed clocks and recorded altitudes,
   [selected from the catalog](../examples/mars-parallax-readings.csv), modern
   positions of six stars, and cached JPL Horizons positions of Mars.
@@ -648,10 +665,10 @@ Every study is computed from the current catalog,
   Kassel’s. One further pair differs by 7° and is set aside: the log’s printed
   distance is in question.
 - **What it means.** Two observatories working independently measured the
-  same distances within about 2′. That bounds the error of the sextant work of
-  the time from the observations alone, with no modern theory. On these seven
-  nights Uraniborg’s readings lie closer to a modern computation than Kassel’s
-  do, so Tycho’s were the better of the two.
+  same distances within about 2′. That bounds the disagreement of the sextant
+  work of the time from the observations alone, with no modern theory. On
+  these seven nights Uraniborg’s readings lie closer to a modern computation
+  than Kassel’s do.
 - **Inputs.** 22 distances from Snellius’s *Observationes Hassiacae* and 65
   from *Opera Omnia* XII with their printed clocks,
   [selected from the catalog](../examples/mars-kassel-readings.csv), modern

@@ -34,7 +34,7 @@ parallax.
 - **Two pairs match the log and two match DE441.** The heart and the tail of
   Leo on March 10 give 289″ and 259″, close to the 302″ in the log. Spica and
   Arcturus on the same night give 47″ and 28″, close to the 13″ of DE441. The
-  third star in the wing of Virgo on February 23 gives a parallax of the wrong
+  third star in the wing of Virgo on February 23 gives a parallax of the opposite
   sign.
 - **All distances together favor the small parallax.** Fitted with one free
   offset for each star on each night, the 48 distances give −13″ ± 33″. The

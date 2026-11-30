@@ -126,14 +126,14 @@ gives the differences from DE441 and the medians.
   behind in 1585 and 4.7° ahead in 1593. The Copernican ones run 1.7° ahead in
   1585 and 4.2° behind in 1593. In 1595 the Alphonsine values happen to fall
   within 10′ on four of five dates.
-- **The errors belong to the tables.** Measured from the log or from DE441, the
+- **The differences belong to the tables.** Measured from the log or from DE441, the
   means agree within 4′ at the seven oppositions that have no flagged row. At
   the other two the log itself has a row far from the ephemeris. Measured from
   DE441, the 1580 means are −42′ and −4′, and the 1585 means are −205′, +112′,
   and +57′.
-- **These errors are far larger than those of the anchored curves.** A printed
-  prediction carries its table’s epoch and mean-motion errors. An anchored
-  curve removes them.
+- **These differences are far larger than those of the anchored curves.** A
+  printed prediction carries the epoch and the mean motions of its table. An
+  anchored curve removes their effect.
 
 Limits: the log does not state the hour of a prediction. Predictions printed
 without a zodiac sign are compared within the sign. Four predictions in 1591
@@ -179,13 +179,13 @@ recomputed from DE441: the instant at which the apparent longitude of Mars is
   ahead of DE441 in February and March and up to 8.9′ behind in late August.
   It agrees within 0.3′ at the oppositions of June 1591 and December 1597. The
   eccentric solar circle of the *Astronomia Danica*, with eccentricity 1/28,
-  has a largest equation of 2° 03′. The Earth’s orbit in 1600 gives 1° 56′. A
-  solar equation too large by that 7′ accounts for the implied Sun within 2.7′
-  in every row.
+  has a largest equation of 2° 03′. The modern heliocentric theory gives 1° 56′ for
+  1600. A solar equation 7′ larger than the modern one accounts for the
+  implied Sun within 2.7′ in every row.
 
 The [refraction study](refraction-tables.md) found Tycho’s corrections to a
 solar altitude 2.8′ to 2.9′ from the modern ones between 30° and 45°. At an
-equinox an altitude error of that size moves a longitude taken from the Sun’s
+equinox a difference in altitude of that size moves a longitude taken from the Sun’s
 declination by about 7′. The two results are consistent. The
 [solar theory study](solar-theory.md) tests the link.
 
