@@ -1,0 +1,119 @@
+id,planet,quantity,julian_date,reason
+assertion-v10-04e2bbf2d758804842af,Mercury,ecliptic_longitude,,no single complete date claim
+assertion-v10-078c5b38493aca3d0c5d,Venus,ecliptic_longitude,,no single complete date claim
+assertion-v10-210f2ee06080b45360a1,Venus,ecliptic_longitude,,no single complete date claim
+assertion-v10-38a3fac4bd6aa8fc462b,Venus,ecliptic_longitude,,no single complete date claim
+assertion-v10-430dc56c6b054927195d,Jupiter,ecliptic_longitude,,no single complete date claim
+assertion-v10-48a9319857ddece04fc4,Saturn,ecliptic_longitude,,no single complete date claim
+assertion-v10-4c064f247d14698425c8,Saturn,ecliptic_longitude,,no single complete date claim
+assertion-v10-4d56474300f27ee32e94,Saturn,ecliptic_longitude,,no single complete date claim
+assertion-v10-4eaa0e9b03a06f4b64e7,Saturn,ecliptic_longitude,,no single complete date claim
+assertion-v10-5fedb1b341e09b95f87f,Saturn,ecliptic_longitude,,no single complete date claim
+assertion-v10-64d53be058769d9e16d8,Saturn,ecliptic_longitude,,no single complete date claim
+assertion-v10-70fa06d4b76a92a1f79a,Saturn,ecliptic_longitude,,no single complete date claim
+assertion-v10-7901e1b33644b8c2b6c7,Mercury,ecliptic_longitude,,no single complete date claim
+assertion-v10-85860fba3d275a754175,Jupiter,ecliptic_longitude,,no single complete date claim
+assertion-v10-8b29315939629f03fd61,Saturn,ecliptic_longitude,,no single complete date claim
+assertion-v10-8efde7218097ae79e550,Saturn,ecliptic_longitude,,no single complete date claim
+assertion-v10-9b11552ca930c9f1bd17,Venus,ecliptic_longitude,,no single complete date claim
+assertion-v10-ab408c8c037c1f71d6ce,Venus,ecliptic_longitude,,no single complete date claim
+assertion-v10-ad170325ccad45a70520,Saturn,ecliptic_longitude,,no single complete date claim
+assertion-v10-e317f5399824d0566416,Venus,ecliptic_longitude,,no single complete date claim
+assertion-v11-03e4c645e9365444f5fb,Jupiter,ecliptic_longitude,,no single complete date claim
+assertion-v11-0794c0a6129c78a12bd7,Jupiter,ecliptic_latitude,,no single complete date claim
+assertion-v11-175a4fb2f1f0ed74449f,Jupiter,ecliptic_longitude,,no single complete date claim
+assertion-v11-1e9f43d6f50b1bfefc53,Jupiter,ecliptic_latitude,,no single complete date claim
+assertion-v11-22d4d8874f724508b342,Jupiter,ecliptic_latitude,,no single complete date claim
+assertion-v11-2c1522d48e6f7fea1068,Jupiter,ecliptic_longitude,,no single complete date claim
+assertion-v11-3b6026390319b7a80267,Jupiter,ecliptic_longitude,,no single complete date claim
+assertion-v11-3c8d437f7bd86f0170fd,Jupiter,ecliptic_latitude,,no single complete date claim
+assertion-v11-40fedb6ce9c2746f19c0,Jupiter,ecliptic_latitude,,no single complete date claim
+assertion-v11-56413138ed55ee9c380a,Jupiter,ecliptic_longitude,,no single complete date claim
+assertion-v11-59431a65b15774af2055,Jupiter,ecliptic_longitude,,no single complete date claim
+assertion-v11-635f5aa84debc87798d0,Jupiter,ecliptic_longitude,,no single complete date claim
+assertion-v11-6df4ae11b25cadc47a9f,Jupiter,ecliptic_latitude,,no single complete date claim
+assertion-v11-760fcf0857d4f76d0f95,Jupiter,ecliptic_longitude,,no single complete date claim
+assertion-v11-761be606473982837313,Jupiter,ecliptic_latitude,,no single complete date claim
+assertion-v11-7929fa9d3f6830fd4430,Jupiter,ecliptic_latitude,,no single complete date claim
+assertion-v11-8da185f42d64c403ea7e,Venus,ecliptic_longitude,,no single complete date claim
+assertion-v11-8e100c21a6115159704c,Jupiter,ecliptic_longitude,,no single complete date claim
+assertion-v11-955df75a398a9a19e8ad,Jupiter,ecliptic_latitude,,no single complete date claim
+assertion-v11-af5ce64feb9a2c59c9ab,Jupiter,ecliptic_latitude,,no single complete date claim
+assertion-v11-bc2a971bef3c54fd3c72,Jupiter,ecliptic_longitude,,no single complete date claim
+assertion-v11-ca2bdcee2f9731246626,Jupiter,ecliptic_longitude,,no single complete date claim
+assertion-v11-ec255c1bce04f520db62,Jupiter,ecliptic_longitude,,no single complete date claim
+assertion-v11-fdc9b37e7bb11e9d54c5,Jupiter,ecliptic_latitude,,no single complete date claim
+assertion-v12-02be1b7788fc340e3936,Jupiter,ecliptic_latitude,1593-06-29,no printed latitude direction
+assertion-v12-06496ee87817f80fd41f,Saturn,ecliptic_longitude,,no single complete date claim
+assertion-v12-0c6ead409e6bcaf39afb,Venus,ecliptic_latitude,1591-10-09,no printed latitude direction
+assertion-v12-0dc025aa4bf2705bfb3e,Jupiter,ecliptic_latitude,1593-06-29,no printed latitude direction
+assertion-v12-0e59dcf7679d9bacd5d3,Jupiter,ecliptic_latitude,1593-06-25,no printed latitude direction
+assertion-v12-1976aeefcc3c76910436,Jupiter,ecliptic_latitude,1593-07-02,no printed latitude direction
+assertion-v12-1c3c6f1bd6ed9575ac84,Venus,ecliptic_latitude,1595-02-08,no printed latitude direction
+assertion-v12-1df38e5d4bb643a28e2f,Jupiter,ecliptic_longitude,1593-06-25,no printed zodiac sign
+assertion-v12-235000eb935deed08096,Jupiter,ecliptic_longitude,,no single complete date claim
+assertion-v12-281da9659f6adeac4e5d,Venus,ecliptic_latitude,1591-10-10,no printed latitude direction
+assertion-v12-28447e9061845850d6f1,Jupiter,ecliptic_longitude,1593-06-29,adopted value on same date
+assertion-v12-299db8e016ec1c9c6209,Saturn,ecliptic_longitude,,no single complete date claim
+assertion-v12-3260595d6a03099470cb,Jupiter,ecliptic_latitude,1593-06-29,no printed latitude direction
+assertion-v12-3d8c805381bc16c0e8f3,Venus,ecliptic_longitude,1591-09-27,no printed zodiac sign
+assertion-v12-433210591726cc7173ee,Jupiter,ecliptic_longitude,,no single complete date claim
+assertion-v12-4604271b572e8d832473,Jupiter,ecliptic_latitude,1593-06-29,no printed latitude direction
+assertion-v12-47fe284f53d5d2352115,Mercury,ecliptic_latitude,1591-02-20,no printed latitude direction
+assertion-v12-497f37dffa618f8e5d3c,Mercury,ecliptic_latitude,1595-04-02,no printed latitude direction
+assertion-v12-4c5709ea68adac69663b,Jupiter,ecliptic_longitude,1593-06-29,adopted value on same date
+assertion-v12-588847700af5b03c0742,Jupiter,ecliptic_longitude,1593-06-29,adopted value on same date
+assertion-v12-594e715f6e9f279afddc,Jupiter,ecliptic_latitude,1593-06-29,no printed latitude direction
+assertion-v12-59dc9bcfa4c2489b6b92,Jupiter,ecliptic_longitude,,no single complete date claim
+assertion-v12-5c9d54335e7bdbade0ed,Mercury,ecliptic_latitude,1591-02-17,no printed latitude direction
+assertion-v12-619e930f946ad4b1b8b2,Jupiter,ecliptic_longitude,,no single complete date claim
+assertion-v12-653124f01ff22ec6b085,Jupiter,ecliptic_longitude,1593-06-29,adopted value on same date
+assertion-v12-66705b5aa6c3544a427d,Jupiter,ecliptic_latitude,1593-06-29,no printed latitude direction
+assertion-v12-6b97d378a02488f49377,Venus,ecliptic_latitude,1595-02-08,no printed latitude direction
+assertion-v12-6e3795e271d7f561ab0e,Venus,ecliptic_longitude,,no single complete date claim
+assertion-v12-73abfc72e7c37be781bb,Mercury,ecliptic_latitude,1591-02-22,no printed latitude direction
+assertion-v12-82021792646895014546,Jupiter,ecliptic_latitude,1593-07-02,no printed latitude direction
+assertion-v12-8759a30589bde4856534,Jupiter,ecliptic_longitude,,no single complete date claim
+assertion-v12-882ceb1ca2d916082d50,Saturn,ecliptic_longitude,,no single complete date claim
+assertion-v12-8e5d562920a3fdae9f69,Saturn,ecliptic_longitude,,no single complete date claim
+assertion-v12-8faafe227ea46c4800b6,Mercury,ecliptic_latitude,1591-02-19,no printed latitude direction
+assertion-v12-903db7e5c86d79f9f454,Jupiter,ecliptic_latitude,1593-06-29,no printed latitude direction
+assertion-v12-90d42879a4ad3f90e105,Jupiter,ecliptic_longitude,1593-07-02,no printed zodiac sign
+assertion-v12-93808d6424bdc4b6f4fe,Venus,ecliptic_latitude,1591-11-11,no printed latitude direction
+assertion-v12-9921f14814de4c3f886c,Jupiter,ecliptic_longitude,1593-06-29,no printed zodiac sign
+assertion-v12-999439ca5658e1e8ba45,Jupiter,ecliptic_longitude,,no single complete date claim
+assertion-v12-9a3b18ea426c76c73633,Venus,ecliptic_longitude,1591-09-27,no printed zodiac sign
+assertion-v12-a1fdf16f543c173c5f7e,Jupiter,ecliptic_longitude,1593-06-29,no printed zodiac sign
+assertion-v12-a90b676729bc8135d679,Mercury,ecliptic_latitude,1591-02-21,no printed latitude direction
+assertion-v12-ad8e95c62cb3cebee14c,Jupiter,ecliptic_longitude,1593-06-29,no printed zodiac sign
+assertion-v12-b11049ef40978fa78917,Saturn,ecliptic_longitude,,no single complete date claim
+assertion-v12-b24db59742691ceff876,Jupiter,ecliptic_longitude,1593-06-29,no printed zodiac sign
+assertion-v12-b2ba0779d24f11bf7b4e,Jupiter,ecliptic_latitude,1593-06-29,no printed latitude direction
+assertion-v12-b56bd558785beece82b7,Mercury,ecliptic_latitude,1595-04-02,no printed latitude direction
+assertion-v12-b64f6254b583f925268a,Jupiter,ecliptic_latitude,1593-07-02,no printed latitude direction
+assertion-v12-b8050f55e94a894f13fe,Saturn,ecliptic_longitude,,no single complete date claim
+assertion-v12-b8d411c632d865f34fa4,Jupiter,ecliptic_longitude,1593-06-29,adopted value on same date
+assertion-v12-c29f3107a6de8e103d10,Jupiter,ecliptic_longitude,1593-07-02,no printed zodiac sign
+assertion-v12-c2e8cef834f9becca59d,Venus,ecliptic_latitude,1591-10-16,no printed latitude direction
+assertion-v12-c92ec21459780e3b23e5,Venus,ecliptic_latitude,1591-11-10,no printed latitude direction
+assertion-v12-c9bd764e69d6c912b590,Jupiter,ecliptic_latitude,1593-06-25,no printed latitude direction
+assertion-v12-d7a30372beb7ab726a80,Venus,ecliptic_latitude,1591-09-30,no printed latitude direction
+assertion-v12-dad89ae9f08b9c7be0dd,Venus,ecliptic_latitude,1591-10-02,no printed latitude direction
+assertion-v12-dd17ddb8486e56992ede,Mercury,ecliptic_latitude,1591-02-18,no printed latitude direction
+assertion-v12-e7502b756837ef865772,Jupiter,ecliptic_longitude,1593-06-29,adopted value on same date
+assertion-v12-e7cfb926ae64d61a5e78,Jupiter,ecliptic_longitude,,no single complete date claim
+assertion-v12-e7e27411dddef7392f23,Jupiter,ecliptic_longitude,1593-06-29,no printed zodiac sign
+assertion-v12-e8989fe93381e9beb3a6,Jupiter,ecliptic_longitude,1593-06-29,adopted value on same date
+assertion-v12-ef0fb82570fcbfbfec59,Jupiter,ecliptic_longitude,1593-06-25,no printed zodiac sign
+assertion-v12-f1d2ced54184e815b744,Jupiter,ecliptic_latitude,1593-06-29,no printed latitude direction
+assertion-v12-fd41501f15069833d93c,Mercury,ecliptic_latitude,1595-04-11,no printed latitude direction
+assertion-v12-fe7c0bad314c141a2a15,Jupiter,ecliptic_longitude,1593-06-29,no printed zodiac sign
+assertion-v13-04125708ecf04d3165f7,Saturn,ecliptic_latitude,,no single complete date claim
+assertion-v13-0f9bedfdeca63c6188d3,Jupiter,ecliptic_longitude,,no single complete date claim
+assertion-v13-3e0c1099db59ba0ad60c,Saturn,ecliptic_longitude,,no single complete date claim
+assertion-v13-47dfe8b3b6d2f38c24cd,Saturn,ecliptic_longitude,,no single complete date claim
+assertion-v13-4aceddac8d6f7ee06506,Jupiter,ecliptic_longitude,,no single complete date claim
+assertion-v13-594e142edb318e6cb414,Jupiter,ecliptic_longitude,,no single complete date claim
+assertion-v13-71c1a7d8446b980b7d8b,Saturn,ecliptic_latitude,,no single complete date claim
+assertion-v13-7e155f48014ebc478988,Jupiter,ecliptic_longitude,,no single complete date claim
+assertion-v13-ed2af37414a653110e42,Jupiter,ecliptic_longitude,,no single complete date claim

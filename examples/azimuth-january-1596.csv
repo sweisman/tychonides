@@ -1,0 +1,57 @@
+id,day,page,body,group,quantity,part,instrument,reference,expression,value_exact
+assertion-v13-54067259a07b46ffcce7,1596-01-02,5,Moon,1,altitude,lower limb,revolving quadrant,east of meridian,60 24⅓,217460
+assertion-v13-92e074c637f3e95be430,1596-01-02,5,Moon,1,azimuth,western,revolving quadrant,east of meridian,14,50400
+assertion-v13-bd5a7566d48282de4980,1596-01-02,5,Moon,1,clock,,,east of meridian,9 8,32880
+assertion-v13-fb9a3b43f52879fe7739,1596-01-02,5,Moon,1,declination,first row,,east of meridian,27 24,98640
+assertion-v13-7d1e3fd7acb4dfaff1df,1596-01-02,5,Moon,1,altitude,upper limb,revolving quadrant,east of meridian,60 57,219420
+assertion-v13-a8ae9fb1e5007b62f0f4,1596-01-02,5,Moon,1,declination,second row,,east of meridian,26 53,96780
+assertion-v13-3a0fc5840e9cc455406d,1596-01-02,5,Moon,2,declination,first row,,east of meridian,27 24¼,98655
+assertion-v13-6a84113b77ed652789e5,1596-01-02,5,Moon,2,altitude,lower limb,revolving quadrant,east of meridian,60 34,218040
+assertion-v13-8f1d45ba1e7e858847b9,1596-01-02,5,Moon,2,azimuth,western,revolving quadrant,east of meridian,12,43200
+assertion-v13-cf11c62844d3fbc0ba76,1596-01-02,5,Moon,2,clock,,,east of meridian,9 12,33120
+assertion-v13-367fb5f441b057356f82,1596-01-02,5,Moon,2,declination,second row,,east of meridian,26 54,96840
+assertion-v13-ee9f96c95f33cee54ea0,1596-01-02,5,Moon,2,altitude,upper limb,revolving quadrant,east of meridian,61 3,219780
+assertion-v13-2bc52fc39eb94dd471e2,1596-01-02,5,Moon,3,altitude,lower limb,revolving quadrant,east of meridian,60 42½,218550
+assertion-v13-4b935985d6645e17e9c2,1596-01-02,5,Moon,3,clock,,,east of meridian,9 17,33420
+assertion-v13-579ca5f1602e83d63327,1596-01-02,5,Moon,3,declination,first row,,east of meridian,27 24½,98670
+assertion-v13-bc432b6448d8c3ae6d0a,1596-01-02,5,Moon,3,azimuth,western,revolving quadrant,east of meridian,10,36000
+assertion-v13-1cce31ce69a881d26390,1596-01-02,5,Moon,3,declination,second row,,east of meridian,26 53⅔,96820
+assertion-v13-f88955dd5dcb74d2aa3a,1596-01-02,5,Moon,3,altitude,upper limb,revolving quadrant,east of meridian,61 11½,220290
+assertion-v13-0c640e75e6770301a2d9,1596-01-02,5,Moon,4,altitude,lower limb,revolving quadrant,east of meridian,60 48,218880
+assertion-v13-211b8532e7261d1b9e40,1596-01-02,5,Moon,4,declination,first row,,east of meridian,27 24¼,98655
+assertion-v13-5ed44017dd7b88727ecc,1596-01-02,5,Moon,4,clock,,,east of meridian,9 21⅔,33700
+assertion-v13-5f9511751607005788d0,1596-01-02,5,Moon,4,azimuth,western,revolving quadrant,east of meridian,8,28800
+assertion-v13-85c129474ab2f2a44431,1596-01-02,5,Moon,4,altitude,upper limb,revolving quadrant,east of meridian,61 17⅔,220660
+assertion-v13-d543361b9064a5d353f9,1596-01-02,5,Moon,4,declination,second row,,east of meridian,26 54⅙,96850
+assertion-v13-334b11613a8febb1a842,1596-01-02,5,Moon,5,clock,,,east of meridian,9 26⅓,33980
+assertion-v13-47f3423a862264035b14,1596-01-02,5,Moon,5,altitude,lower limb,revolving quadrant,east of meridian,60 52⅔,219160
+assertion-v13-7e1e07170010ada727b3,1596-01-02,5,Moon,5,azimuth,western,revolving quadrant,east of meridian,6,21600
+assertion-v13-fd757d9e753a219fc6fd,1596-01-02,5,Moon,5,declination,first row,,east of meridian,27 24½,98670
+assertion-v13-3b7dadbc825b1db65195,1596-01-02,5,Moon,5,declination,second row,,east of meridian,26 54⅓,96860
+assertion-v13-49c9d5151db9b86a5b24,1596-01-02,5,Moon,5,altitude,upper limb,revolving quadrant,east of meridian,61 22½,220950
+assertion-v13-564dd7cab2791fe7686a,1596-01-02,5,Moon,6,clock,,,east of meridian,9 30⅔,34240
+assertion-v13-88ac0c6e80ac825bcb15,1596-01-02,5,Moon,6,altitude,lower limb,revolving quadrant,east of meridian,60 57 0,219420
+assertion-v13-91b1e66f2b8e834e6397,1596-01-02,5,Moon,6,azimuth,western,revolving quadrant,east of meridian,4,14400
+assertion-v13-f91a541f48dbf0fb5b5f,1596-01-02,5,Moon,6,declination,first row,,east of meridian,27 24⅔,98680
+assertion-v13-7d3ec69e48827c518ada,1596-01-02,5,Moon,6,declination,second row,,east of meridian,26 54,96840
+assertion-v13-dc8b3654da4b310a2719,1596-01-02,5,Moon,6,altitude,upper limb,revolving quadrant,east of meridian,61 27 0,221220
+assertion-v13-4e9c4366f8d9bc6ac104,1596-01-02,5,Moon,7,altitude,lower limb,steel instrument,western limb at meridian,60 59½,219570
+assertion-v13-642cbd1cdcf30d000fa1,1596-01-02,5,Moon,8,altitude,upper limb,steel instrument,western limb at meridian,61 31 0,221460
+assertion-v13-2ad066172193e8b07a30,1596-01-02,5,Moon,9,altitude,lower limb,revolving quadrant,western limb at meridian,60 59 0,219540
+assertion-v13-e365ef17aef0efb487dd,1596-01-02,5,Moon,10,altitude,upper limb,revolving quadrant,western limb at meridian,61 30½,221430
+assertion-v13-66c1183b9e3397eebe25,1596-01-03,5,Aldebaran,11,clock,,,east of meridian,8 3⅓,29000
+assertion-v13-944f14ac7ea14688d128,1596-01-03,5,Aldebaran,11,azimuth,,revolving quadrant,east of meridian,12 0,43200
+assertion-v13-fc5e46bcd11fe4b90645,1596-01-03,5,Aldebaran,11,altitude,,revolving quadrant,east of meridian,49 13¼,177195
+assertion-v13-a1b57afd48adf391e1da,1596-01-03,5,Aldebaran,12,altitude,,revolving quadrant,east of meridian,49 21½,177690
+assertion-v13-be56a4fac341ff4dc5b0,1596-01-03,5,Aldebaran,12,clock,,,east of meridian,8 8¼,29295
+assertion-v13-e4bebb5beb1f9c9da133,1596-01-03,5,Aldebaran,12,azimuth,,revolving quadrant,east of meridian,10,36000
+assertion-v13-8f664b568cc2d3aab693,1596-01-03,5,Aldebaran,13,clock,,,east of meridian,8 14,29640
+assertion-v13-b87b96aad095654f2eff,1596-01-03,5,Aldebaran,13,azimuth,,revolving quadrant,east of meridian,8,28800
+assertion-v13-d2d97757a7974eed3004,1596-01-03,5,Aldebaran,13,altitude,,revolving quadrant,east of meridian,49 29½,178170
+assertion-v13-0e8d74a6e6538d7650f3,1596-01-03,5,Aldebaran,14,azimuth,,revolving quadrant,east of meridian,6,21600
+assertion-v13-55feb16dd9aaad1c2928,1596-01-03,5,Aldebaran,14,clock,,,east of meridian,8 19½,29970
+assertion-v13-aa6c6a429074a34a6207,1596-01-03,5,Aldebaran,14,altitude,,revolving quadrant,east of meridian,49 35¼,178515
+assertion-v13-2bac2923154d7e06a7b0,1596-01-03,5,Aldebaran,15,clock,,,east of meridian,8 25 0,30300
+assertion-v13-5058c0a50a7c6897e911,1596-01-03,5,Aldebaran,15,altitude,,revolving quadrant,east of meridian,49 39⅔,178780
+assertion-v13-a3d43914bf833aa47134,1596-01-03,5,Aldebaran,15,azimuth,,revolving quadrant,east of meridian,4,14400
+assertion-v13-c08ab051da03648d9c9f,1596-01-03,5,Aldebaran,16,clock,,,star at meridian,8 35¾,30945

@@ -1,0 +1,30 @@
+id,source_id,page,day,instrument,part,altitude_arcseconds,clock_id,clock_seconds
+assertion-v11-3add93323401a9f5c5f8,tycho-oo-11,42,1586-11-24,,upper horn,117240,assertion-v11-53de0448918fc28a541c,29150
+assertion-v11-7ee211a22a7191ff6d9c,tycho-oo-11,42,1586-11-24,,upper horn,115800,assertion-v11-87d92b6a611a0f7063ea,29590
+assertion-v11-8375563e4260ccab8a4d,tycho-oo-11,42,1586-11-24,,unspecified,118200,assertion-v11-4eaa1387d28944d97a8d,28860
+assertion-v11-846aa30cbb54edd84951,tycho-oo-11,42,1586-11-24,,upper horn,112200,assertion-v11-038c903d64069a31caec,30260
+assertion-v11-badbcd0b6344c4d4e358,tycho-oo-11,42,1586-11-24,,upper horn,116490,assertion-v11-aef3ec9c913c0540265e,29360
+assertion-v11-bbdfe3ffb911076e0170,tycho-oo-11,42,1586-11-24,,upper horn,113460,assertion-v11-8e3ae9d50bca2eb21d57,30010
+assertion-v11-cef06999e165917055d4,tycho-oo-11,42,1586-11-24,,upper horn,112620,assertion-v11-6945b916a7b1ef0e1a71,30180
+assertion-v11-d17c84dc65d1147b944e,tycho-oo-11,42,1586-11-24,,unspecified,120000,assertion-v11-a1aa8b3aa7cf3c305225,28620
+assertion-v11-170faff6865ef72e4f34,tycho-oo-11,43,1586-11-24,revolving quadrant,lower limb,44400,assertion-v11-5a4f9c36b58cf6b2eb8d,40764
+assertion-v11-1dc890ea9bc32c755db2,tycho-oo-11,43,1586-11-24,,lower limb,26400,assertion-v11-8c8bc2e3edb7f5c4f3bc,43180
+assertion-v11-2a70f31f31353a26cd4f,tycho-oo-11,43,1586-11-24,revolving quadrant,upper horn,71940,assertion-v11-3d31b4ea513b2d1a3cf5,37160
+assertion-v11-2d82fd3c2979ad1b1eaf,tycho-oo-11,43,1586-11-24,revolving quadrant,lower limb,45180,assertion-v11-c9222b344d9aad782a66,40665
+assertion-v11-2e42bc0b001c748a4452,tycho-oo-11,43,1586-11-24,,lower limb,41370,assertion-v11-ad0d1ceffdb3d525eadd,41190
+assertion-v11-3dc181215157b7ad7a75,tycho-oo-11,43,1586-11-24,revolving quadrant,upper horn,69000,assertion-v11-5bba4ced4d61688220d3,37600
+assertion-v11-401997c36d05f6702d39,tycho-oo-11,43,1586-11-24,,lower limb,37350,assertion-v11-7403e5f2c5595228262f,41690
+assertion-v11-4efd7677e5ee8c7a0939,tycho-oo-11,43,1586-11-24,,lower limb,35640,assertion-v11-dd340b855091bc73665a,41914
+assertion-v11-64b2b8e913c694ac80a7,tycho-oo-11,43,1586-11-24,revolving quadrant,lower limb,46290,assertion-v11-ba7d728b18f741c3c120,40505
+assertion-v11-6e22414713b44516599d,tycho-oo-11,43,1586-11-24,,lower limb,53220,assertion-v11-587ea942fdd85114d663,39630
+assertion-v11-74d5230f437b93f8c726,tycho-oo-11,43,1586-11-24,revolving quadrant,upper horn,66420,assertion-v11-d22a8cd59627462dfb66,37980
+assertion-v11-76e894b909779a739282,tycho-oo-11,43,1586-11-24,,lower limb,27600,assertion-v11-f41d1fdf8ea54555a4e8,42825
+assertion-v11-8b3585771dbfdeb6744f,tycho-oo-11,43,1586-11-24,,lower limb,34200,assertion-v11-baa5ec9062d543abf036,42090
+assertion-v11-95ae6a8189255d2f0944,tycho-oo-11,43,1586-11-24,,lower limb,51345,assertion-v11-aff6bdea329b6364fe4f,39880
+assertion-v11-ab28cc6388de38e93d6c,tycho-oo-11,43,1586-11-24,,lower limb,54000,assertion-v11-37e3233ecbd01fe1c319,39360
+assertion-v11-c5bff13ad61f1e826468,tycho-oo-11,43,1586-11-24,,lower limb,39810,assertion-v11-c7217f21f9a546df8042,41390
+assertion-v11-dcf04e8fee24ced2cefc,tycho-oo-11,43,1586-11-24,,lower limb,38460,assertion-v11-39ed3567f29661efbba0,41560
+assertion-v11-e6df588e5b5e7def8b83,tycho-oo-11,43,1586-11-24,revolving quadrant,lower limb,49020,assertion-v11-395604a5963af6a813eb,40165
+assertion-v11-e85823c14f3419b2cbdd,tycho-oo-11,43,1586-11-24,revolving quadrant,upper horn,67920,assertion-v11-2abed08f7349a0893cc0,37770
+assertion-v11-f134a496369b875a5adc,tycho-oo-11,43,1586-11-24,revolving quadrant,upper horn,71010,assertion-v11-929fce6603dbf77cf3cf,37310
+assertion-v11-fda3adf1e4aa9f604b42,tycho-oo-11,43,1586-11-24,revolving quadrant,lower limb,47835,assertion-v11-8ca011153756425bd7c2,40330

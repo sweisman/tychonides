@@ -12,16 +12,17 @@ lifts both stars and draws them together. The
 [plain-language guide](plain-language.md) explains the terms.
 
 The study uses two bodies of numbers in
-[Tychonides 1.4.7](https://github.com/sweisman/tychonides/releases/tag/tychonides-1.4.7).
+[Tychonides 1.4.8](https://github.com/sweisman/tychonides/releases/tag/tychonides-1.4.8).
 The logs, volumes
 [X](https://arsastronomica.com/works/tycho-brahe-thesaurus-observationum-tomus-primus/),
 [XI](https://arsastronomica.com/works/tycho-brahe-thesaurus-observationum-tomus-secundus/),
 [XII](https://arsastronomica.com/works/tycho-brahe-thesaurus-observationum-tomus-tertius/),
 and
 [XIII](https://arsastronomica.com/works/tycho-brahe-thesaurus-observationum-tomus-quartus/)
-of the *Opera Omnia*, hold 268 distances between two fixed stars. Sixty-five
-of them are readings with a date whose two stars both carry a name that
-identifies them: 18 pairs on 35 nights from 1570 to 1600. The
+of the *Opera Omnia*, supply 274 catalog entries for distances between fixed
+stars. Sixty-seven dated readings have both stars on the list of directly
+named stars. They cover 18 pairs on 29 dates from 1570 to 1600. When two
+pairs are measured on one date, each counts separately, giving 36 comparisons. The
 [*Progymnasmata*](https://arsastronomica.com/works/tycho-brahe-astronomiae-instauratae-progymnasmata/),
 pp. 195–230, prints the distances of Tycho’s reference stars. Its 47 entries
 between named stars give 29 different values for 21 pairs. Modern places come
@@ -48,19 +49,20 @@ for that distance.
   at least 137″ at 98°. All 15 pairs stand above that limit, by 52″ in the
   mean. Each printed distance differs from the modern one by less than its
   own least refraction.
-- **The standard distance in the book agrees with the logs within 7″.** The
+- **The two printed standards differ from the nightly log mean by 5″ and 8″.** The
   book prints 35° 32⅙′ and 35° 32⅛′ for Aldebaran and the bright star of Aries.
-  Twenty-nine log readings on 11 nights from 1587 to 1595 have a mean, by
-  night, of 35° 32′ 15″. The modern distance is 35° 32′ 20″. The nights stand
-  9″ ± 7″ below it, with a scatter of 24″, and ten of the eleven stand above
+  Thirty-one log entries on 12 nights from 1587 to 1595 have a mean, by
+  night, of 35° 32′ 15″. The apparent distances for those dates average
+  35° 32′ 24″. The nights stand 9″ ± 7″ below their date-specific distances,
+  with a scatter of 23″, and eleven of the twelve stand above
   the modern distance reduced by the least refraction of 38″.
 - **Tycho’s judgment of a sextant by this distance can be sized.** On February
   3, 1592 he read 35° 33′ three times and wrote that the sextant “gives an
   excess in such a distance of about one minute” (XII, p. 219). That reading is
   28″ longer than the modern distance and 50″ longer than the book’s.
 - **Tests of an instrument and readings taken with other work differ.** On
-  Hven, 25 nights of 13 pairs that the logs take to test an instrument have a
-  median of −13″. Five nights of four pairs read in the course of other work
+  Hven, 26 comparisons of 13 pairs on 20 nights to test an instrument have a
+  median of −13″. Five comparisons of four pairs on four nights in other work
   have a median of −109″, and none of them stands above the refraction limit.
 - **Three distances of June 10 and 11, 1591 are about 4′ short.** They reach
   Antares and the northern scale-pan of Libra, which stand low at Hven, and
@@ -75,18 +77,18 @@ stars fall into three kinds, and the catalog’s roles follow them.
 
 | Kind in the logs | Entries | Used here |
 | --- | ---: | --- |
-| Reading taken to test an instrument | 54 with both stars named | Yes |
+| Reading taken to test an instrument | 56 with both stars named | Yes |
 | Reading taken in the course of other work | 11 with both stars named | Yes |
-| Quoted, reduced, or expected value | 155 | No |
-| Reading with a star whose name is not on the list | 47 | No |
+| Quoted, adopted, reduced, or expected value | 30 | No |
+| Reading with a star whose name is not on the list | 173 | No |
 | Reading without one complete date, or without an exact value | 4 | No |
 
-The 155 values left out as quoted include 126 on pp. 341–365 of volume XI,
-dated 1589, where one end is a named reference star and the catalog gives the
-other only as “fixed star”. The 47 readings left out for a name include observations
-of Procyon and Sirius, whose modern proper motions carry orbital motion,
-and stars named by a number within a figure, such as the second star of
-Aries.
+Of the 173 readings outside the name list, 126 belong to the 1589 campaign
+on pp. 341–365 of volume XI. There the log identifies targets by their
+position or number in a drawing. The campaign comparison below follows these
+descriptions separately. The other 47 include Procyon and Sirius, whose
+modern proper motions carry orbital motion, and stars named by their order
+within a figure, such as the second star of Aries.
 
 The test of an instrument is Tycho’s own description. An entry of volume XI
 reads “to make a test of the sextant, [the distance] between the bright star
@@ -96,6 +98,7 @@ sextant, the distance of Aldebaran and the bright star of ♈ was observed” (p
 
 | Date | Readings | Mean reading | Less the modern distance |
 | --- | ---: | ---: | ---: |
+| January 14, 1587 | 2 | 35° 32′ 20″ | −13″ |
 | January 30, 1587 | 1 | 35° 32′ 0″ | −33″ |
 | August 18, 1587 | 6 | 35° 31′ 50″ | −18″ |
 | February 18, 1591 | 3 | 35° 32′ 20″ | −12″ |
@@ -108,6 +111,9 @@ sextant, the distance of Aldebaran and the bright star of ♈ was observed” (p
 | December 18, 1595 | 7 | 35° 31′ 31″ | −58″ |
 | December 23, 1595 | 2 | 35° 32′ 30″ | 0″ |
 
+On January 14, the sextant gave 35° 32½′ once and 35° 32⅙′ three times.
+The table weights each of the two catalog readings once. Weighting all four
+individual measurements gives 35° 32′ 15″, or 18″ below the apparent distance.
 The six readings of August 18, 1587 are three values that the catalog holds on
 two pages of volume XI, pp. 160 and 169. A night counts once, so the repeat
 changes no figure by night. On February 6, 1592 the two readings are 35° 33′
@@ -170,13 +176,14 @@ value.
    printed distance has no date. It is set beside the distance at the start of
    1589, and the [table](figures/star-distances-printed.csv) gives the range
    through which aberration moves that distance in a year, from ±7″ to ±29″.
-3. A value more than 10′ from the modern distance is set aside. None of the 65
+3. A value more than 10′ from the modern distance is set aside. None of the 67
    log readings is; two printed values are.
 4. A pair on one night counts once, as the mean of its readings. A pair in the
    book counts once, as the mean of its printed values.
 
-Refraction is treated without a clock. A sextant distance in the logs carries
-no hour, so the altitudes of the two stars are not known. Under the tangent
+The comparison uses the recorded dates. Calculating the refraction for an
+individual observation would also require the hour or the altitudes of both stars.
+Under the tangent
 law, in which refraction is a constant divided by the tangent of the altitude,
 two stars at one altitude are drawn together by twice that constant times the
 tangent of half their distance, whatever the altitude is. At unequal altitudes
@@ -186,35 +193,78 @@ constant is the refraction at 45° from Bennett’s formula, 59.7″ at 1010 hPa
 
 ## The logs by period and kind
 
-| Set | Readings | Nights | Pairs | Median | Mean | Scatter | Median above the limit | Nights above the limit |
+| Set | Readings | Pair/date groups | Pairs | Median | Mean | Scatter | Median above the limit | Groups above the limit |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Every reading | 65 | 35 | 18 | −19″ | −53″ ± 27″ | 162″ | +17″ | 20 |
+| Every reading | 67 | 36 | 18 | −19″ | −52″ ± 27″ | 159″ | +18″ | 21 |
 | Before Hven, 1570 | 2 | 1 | 1 | +511″ | +511″ | | +529″ | 1 |
-| Hven, 1581 to 1596 | 55 | 29 | 15 | −18″ | −58″ ± 25″ | 132″ | +20″ | 18 |
+| Hven, 1581 to 1596 | 57 | 30 | 15 | −18″ | −56″ ± 24″ | 130″ | +22″ | 19 |
 | After Hven, 1597 to 1600 | 8 | 5 | 3 | −145″ | −137″ ± 46″ | 103″ | −105″ | 1 |
-| Hven: tests of an instrument | 44 | 25 | 13 | −13″ | −27″ ± 19″ | 95″ | +27″ | 19 |
+| Hven: tests of an instrument | 46 | 26 | 13 | −13″ | −27″ ± 18″ | 93″ | +26″ | 20 |
 | Hven: readings with other work | 11 | 5 | 4 | −109″ | −205″ ± 85″ | 189″ | −48″ | 0 |
-| Hven: Aldebaran and the bright star of Aries | 29 | 11 | 1 | −12″ | −9″ ± 7″ | 24″ | +27″ | 10 |
+| Hven: Aldebaran and the bright star of Aries | 31 | 12 | 1 | −12″ | −9″ ± 7″ | 23″ | +26″ | 11 |
 | Hven: other pairs | 26 | 18 | 14 | −42″ | −87″ ± 38″ | 161″ | −6″ | 8 |
 
 “Above the limit” is the difference from the modern distance reduced by the
-least refraction. The two readings of 1570, of Aldebaran and the northern horn
+least refraction. The summary CSV calls the number of pair/date groups
+`nights`. The two readings of 1570, of Aldebaran and the northern horn
 of Taurus, are 16° 55′ and 16° 53′ beside a modern 16° 45′ 29″. The readings
 after Hven include three of the shoulders of Orion in 1597, 3½′ to 5′ short of
 the modern 7° 31½′. Two readings of the horns of Taurus in 1581, both 7° 48′
 beside a modern 7° 54′ 50″, fall among the readings with other work on Hven.
 
-## Limits
+## The 1589 catalog observations
 
-- The study covers 24 stars with names that identify them. The 126 distances
-  of 1589 in volume XI whose second star the catalog does not name are the
-  largest body left out.
-- The catalog does not hold the instrument for these readings. The marks I,
-  II, and III beside some of them number repeated readings.
-- The logs hold further tests of the standard distance that the catalog does
-  not carry as exact readings: an entry of volume XI with 35° 32½′ and, three
-  times, 35° 32⅙′, and two readings of 1598 in volume XIII (p. 144) whose
-  degrees are not printed.
+Tycho explains on January 30 that he measured stars in Aries from the head
+of Andromeda to carry the right ascensions back from the other side. The
+tables give 126 entries under this and related headings in *Opera Omnia* XI,
+pp. 341–365. They name their targets by position in a constellation, often
+with a number referring to a drawing in the log. These numbers can differ
+from those in the published catalog. A blank on a repeated line continues
+the preceding target. An internal heading can change the other endpoint.
+On p. 354 the reference changes from Pollux to Canis Minor and then to
+Regulus. On p. 365 the left shoulder of Aquarius replaces the lower horn
+of Capricorn. [Reviewed log rows](../examples/star-distances-campaign.csv)
+
+All 126 entries have been traced to their drawing numbers and reference
+headings. Seventy-four have a proposed modern target from its description.
+Fifty-three readings of 29 pairs have two secure counterparts and a suitable
+modern proper motion. Their median difference from the apparent distance at
+noon on the recorded date is −0.49′. Noon supplies a common time for annual
+aberration. No physical reading time or refraction is inferred.
+
+| Figure of the target | Readings compared | Median observed less modern |
+| --- | ---: | ---: |
+| Aries | 15 | −0.49′ |
+| Leo | 13 | −1.49′ |
+| Virgo | 21 | +0.41′ |
+| Aquarius | 4 | +0.20′ |
+
+The 13 compared readings in Leo come under the heading for the new trigonal
+sextant. Some descriptions in Virgo yield differences of several degrees
+when identified with their apparent counterparts in the later catalog. All
+such differences remain in the table and in the summary. The large
+differences and the unmatched drawing numbers limit conclusions about the
+instrument. Riccioli’s published distances form a separate comparison.
+[Riccioli’s star distances](riccioli-star-distances.md)
+
+On January 14, 1587, the log gives 35° 32½′ once and 35° 32⅙′ three times
+as tests of the Aldebaran–Aries distance. They are 3″ and 23″ shorter than
+the apparent distance for that date. The concluding quotation repeats the
+adopted value. On March 9, 1598 the new brass sextant gives two further
+entries, printed as `0 32¼` and `0 32⅙`. The passage gives no full degree
+for either reading. [Standard-distance tests](../examples/star-distances-standard.csv)
+
+```sh
+python examples/star_log_extensions.py --catalog downloads/tychonides.sqlite --output results
+```
+
+## Limits of the directly named sample
+
+- The original selection uses 24 directly named stars. The 1589 figures and
+  their repetitions are treated in the extension above.
+- Several instrument tests name a sextant. The log sometimes distinguishes a
+  new sextant from the one already in use. The marks I, II, and III beside
+  some entries number repeated readings.
 - Without a clock the study gives a limit on refraction, not its amount. The
   three distances of June 1591 to low stars show how far above the limit the
   amount can be.
@@ -236,7 +286,7 @@ beside a modern 7° 54′ 50″, fall among the readings with other work on Hven
 ## Inputs and reproduction
 
 The [selection script](../examples/star_distances_select.py) reads the catalog
-and writes the [65 log readings](../examples/star-distances-readings.csv), the
+and writes the [67 log readings](../examples/star-distances-readings.csv), the
 [47 printed entries](../examples/star-distances-printed.csv), and the
 [distances left out](../examples/star-distances-excluded.csv) with the reason
 for each. The [catalog script](../examples/star_distances_catalog.py) caches

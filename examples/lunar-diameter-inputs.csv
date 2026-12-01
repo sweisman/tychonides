@@ -1,0 +1,12 @@
+id,page,expression,role,arcseconds,julian_date,first_minute,last_minute,method
+assertion-v10-f350084815018a68ab39,25,30′,historical_input,1800,1570-01-16,,,occultation calculation input
+assertion-v10-89085d576976dd4002a4,61,25′,recorded_reading,1500,1578-09-16,40,70,sextant during eclipse
+assertion-v10-aad690e5bff9067d490e,61,29′,recorded_reading,1740,1578-09-16,40,70,radius during eclipse
+assertion-v10-c399043427f2b88e32a9,61,32 M.,recorded_reading,1920,1578-09-16,172,172,sextant and radius after eclipse
+assertion-v11-e8138bae1c80cf3b3fa6,27,0° 30½′,recorded_reading,1830,1586-10-24,413,415,upper and lower horn declinations
+assertion-v11-8514fc68db212f5ea758,27,0° 30¼′,recorded_reading,1815,1586-10-24,416,835/2,upper and lower horn declinations
+assertion-v11-aefebe690eab827d065d,160,0° 29¾′,reduction,1785,1587-08-18,414,414,lower and upper horn declinations
+assertion-v11-7d3170bac7355334756b,160,0° 29½′,reduction,1770,1587-08-18,433,433,upper and lower horn declinations
+assertion-v11-8112e625a31303620353,160,0° 29¾′,reduction,1785,1587-08-18,1306/3,1306/3,upper and lower horn declinations
+assertion-sbrahe-progymnasmata-erara-9894894a1e99da66a421,462,33 minutes,recorded_reading,1980,1586-10-24,372,372,published diameter at the ninetieth degree
+assertion-sbrahe-progymnasmata-erara-a8902eeb38aed5041d45,461,0° 30½′,reduction,1830,1587-08-18,446,446,published difference of meridian altitudes

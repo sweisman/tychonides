@@ -1,13 +1,13 @@
 set,readings,nights,pairs,median_arcsec,mean_arcsec,scatter_arcsec,error_arcsec,median_after_least_arcsec,mean_after_least_arcsec,longer_than_least
-logs: every kept reading,65,35,18,-18.8,-52.7,161.6,27.3,16.5,-15.9,20
+logs: every kept reading,67,36,18,-18.6,-51.6,159.4,26.6,17.9,-14.8,21
 logs: before Hven,2,1,1,511.2,511.2,,,528.7,528.7,1
-logs: Hven,55,29,15,-18.4,-57.6,132.4,24.6,19.8,-17.8,18
+logs: Hven,57,30,15,-17.6,-56.1,130.3,23.8,22.4,-16.4,19
 logs: after Hven,8,5,3,-145.3,-137.3,103.2,46.1,-105.4,-113.7,1
 logs on Hven: readings,11,5,4,-109.2,-205.0,188.9,84.5,-48.2,-173.9,0
-logs on Hven: tests of an instrument,44,25,13,-13.4,-27.4,95.1,19.0,26.6,14.1,19
-"logs on Hven: alf Ari, alf Tau",29,11,1,-11.7,-8.8,24.3,7.3,26.6,29.4,10
+logs on Hven: tests of an instrument,46,26,13,-13.0,-26.8,93.2,18.3,26.2,14.6,20
+"logs on Hven: alf Ari, alf Tau",31,12,1,-12.2,-9.1,23.2,6.7,26.2,29.1,11
 logs on Hven: other pairs,26,18,14,-41.5,-87.4,161.4,38.0,-6.4,-46.7,8
-"logs on Hven: alf Ari, alf Tau, 1587",7,2,1,-25.6,-25.6,10.3,7.2,12.6,12.6,2
+"logs on Hven: alf Ari, alf Tau, 1587",9,3,1,-18.4,-21.3,10.5,6.0,19.8,16.9,3
 "logs on Hven: alf Ari, alf Tau, 1591",3,1,1,-11.7,-11.7,,,26.6,26.6,1
 "logs on Hven: alf Ari, alf Tau, 1592",5,2,1,15.2,15.2,17.6,12.5,53.4,53.4,2
 "logs on Hven: alf Ari, alf Tau, 1593",1,1,1,22.4,22.4,,,60.7,60.7,1

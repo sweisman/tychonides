@@ -1,0 +1,28 @@
+id,clock_id,clock_expression,local_hour,julian_date,basis
+assertion-v10-36e7bdb449f28e0b3218,assertion-v10-7bdbb00de1e2538cc46e,H. 10 M. 43,1363/60,1584-09-13,from noon
+assertion-v10-b3174518ef91463ca073,assertion-v10-7bdbb00de1e2538cc46e,H. 10 M. 43,1363/60,1584-09-13,from noon
+assertion-v11-1f4c3e7f08fb2874e492,assertion-v11-c32f9f4fa1d8c912b203,8^h^ 48^m^ 14^s^,37447/1800,1588-04-11,"evening Mercury apparition, setting altitudes"
+assertion-v11-3a28427f939c01649def,assertion-v11-5b21276781bf7ffd4fd9,0^h^ 36^m^,3/5,1589-02-21,same day before noon
+assertion-v11-fde7656859d527734cab,assertion-v11-e8505d0253738da86e7c,4⅔^h^,14/3,1586-09-23,a.m. heading
+assertion-v12-021403913e2fbe32ef12,assertion-v12-54deee2950ca9232f6bf,6^h^ 27^m^,369/20,1591-02-16,evening apparition
+assertion-v12-22ccdc8cf6fe2c4b48eb,assertion-v12-42f3eb72cbc0eeda128a,11^h^ 0^m^,23,1591-04-14,"1591 April 14 at the eleventh hour of the night, Astronomia Danica II.13"
+assertion-v12-3195a43d1dd6410ddd7c,assertion-v12-77a03562885727e3b409,10^h^ 3^m^,441/20,1591-12-04,December acronychal series
+assertion-v12-3780d59790a6c8fd4afb,assertion-v12-b615afe693b47e739779,6^h^ 30^m^,37/2,1591-02-18,evening apparition
+assertion-v12-3eb784dd30302d76718c,assertion-v12-b90aec68df4eab522546,6^h^ 35^m^,223/12,1591-02-26,evening apparition
+assertion-v12-4710359297a4b153d90d,assertion-v12-ac583cbe56e9919df124,6^h^ 11^m^,1091/60,1591-09-27,Venus as Hesperus
+assertion-v12-56c68a43707808a161f4,assertion-v12-2edeac81f9c3ad2d8904,4^h^ 45^m^,67/4,1594-12-17,evening apparition
+assertion-v12-6d417af0789a858f202f,assertion-v12-46bbded582a350de5c95,6^h^ 10^m^,109/6,1591-02-20,evening apparition
+assertion-v12-71036f221227358b2542,assertion-v12-18be89a88d91b55fc540,6^h^ 31^m^,1111/60,1591-02-17,evening apparition
+assertion-v12-73a0eba06541f057058b,assertion-v12-b90aec68df4eab522546,6^h^ 35^m^,223/12,1591-02-26,evening apparition
+assertion-v12-821fa3e0f32a1741d5b8,assertion-v12-ac583cbe56e9919df124,6^h^ 11^m^,1091/60,1591-09-27,Venus as Hesperus
+assertion-v12-84f5ffcf3f476cec513e,assertion-v12-b0d7e5d8d52382d581de,5^h^ 20^m^,52/3,1591-11-10,Venus as Hesperus
+assertion-v12-8ef09bc7405e74ab996a,assertion-v12-d476a2409a6369795779,1^h^ 0^m^,1,1593-06-25,the reduction identifies June 25 after midnight
+assertion-v12-a55681d3d9cc60ab29be,assertion-v12-54deee2950ca9232f6bf,6^h^ 27^m^,369/20,1591-02-16,evening apparition
+assertion-v12-baaeb67ffb6fa3222802,assertion-v12-ad42580b7fce66460305,6^h^ 30^m^,37/2,1591-02-19,evening apparition
+assertion-v12-bc56a86f112f74e66c77,assertion-v12-e8a0ea711ef19ce5d8f1,12^h^ 45^m^,3/4,1595-09-07,September 6 at 12h45 after noon is September 7 at 0h45 a.m.
+assertion-v12-d9dfc5f2a7d6e2ece4cf,assertion-v12-57a291d3e8e40387cbec,6^h^ 10^m^,109/6,1591-02-21,evening apparition
+assertion-v12-dddbd3b68f9f2cbcd39e,assertion-v12-509dce0bb65da43b8306,6^h^ 17^m^,1097/60,1591-02-22,evening apparition
+assertion-v12-f3274b362caf8c354a5e,assertion-v12-1960cf0acc5a53c1c445,4½^h^,33/2,1594-12-11,evening heading
+assertion-v13-4109612066383342d05d,assertion-v13-ca62959805491635550a,H. 14⅙,13/6,1597-02-28,February 27 at 14h10 after noon is February 28 at 2h10 a.m.
+assertion-v13-71f327b2ea162ccf0dfc,assertion-v13-ee902aa211de311a0323,H. 8⅓,25/3,1600-02-22,source reduces the Sun back from noon to the observation
+assertion-v13-de36369cbd0ceb528bb0,assertion-v13-7c5fa97a8bd2a4e063ad,H. 9,21,1601-07-13,evening heading

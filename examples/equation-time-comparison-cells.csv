@@ -1,0 +1,931 @@
+table,quantity,page,id,argument_degrees,operation,latitude_deg,obliquity_deg,expression,unit,value,status
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-3a1590bf44385e3b1693,0,S,,,0^m^ 16^s^,second_of_time,16,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-8a3f885254b6fdaa300a,30,A,,,8^m^ 24^s^,second_of_time,504,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-24ffdf1e71ee09d6a53e,60,A,,,10^m^ 58^s^,second_of_time,658,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-82fdcca5d80359309fb4,90,A,,,5^m^ 41^s^,second_of_time,341,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-6cd68f67597372f477a7,120,A,,,0^m^ 45^s^,second_of_time,45,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-5743bf358d34c245f8a3,150,A,,,4^m^ 16^s^,second_of_time,256,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-723105cc4733f4e05823,180,A,,,14^m^ 17^s^,second_of_time,857,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-7d9a99797433d9a1db17,210,A,,,22^m^ 18^s^,second_of_time,1338,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-d9ef2cfdb39d5395ae5b,240,A,,,20^m^ 30^s^,second_of_time,1230,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-4f19421cc8ea3d8efb97,270,A,,,8^m^ 18^s^,second_of_time,498,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-a5f1059e68d80b826341,300,S,,,4^m^ 17^s^,second_of_time,257,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-b047a512a7d9baf8bcb5,330,S,,,7^m^ 3^s^,second_of_time,423,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-e4be27aef3de30529882,1,A,,,0^m^ 2^s^,second_of_time,2,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-aa659bf3d8b65112eb77,31,A,,,8^m^ 37^s^,second_of_time,517,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-4e64a185c0c3fbeeebe9,61,A,,,10^m^ 54^s^,second_of_time,654,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-85369d26a837a0c1161c,91,A,,,5^m^ 27^s^,second_of_time,327,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-4921fc21fa2ddb3adee8,121,A,,,0^m^ 43^s^,second_of_time,43,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-a414dd8d686283373720,151,A,,,4^m^ 32^s^,second_of_time,272,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-edb51d6db0a7f1bc0239,181,A,,,14^m^ 38^s^,second_of_time,878,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-7a43b2f12f15bf23cdaa,211,A,,,22^m^ 26^s^,second_of_time,1346,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-b55fb8e032d67372fbe9,241,A,,,20^m^ 14^s^,second_of_time,1214,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-6d929c82ef08db7775fb,271,A,,,7^m^ 49^s^,second_of_time,469,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-84df8545825b37306092,301,S,,,4^m^ 34^s^,second_of_time,274,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-11917ecce9800331ad03,331,S,,,6^m^ 57^s^,second_of_time,417,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-037163e8c847c06d8c97,2,A,,,0^m^ 19^s^,second_of_time,19,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-3ce11660a92abdc26e22,32,A,,,8^m^ 50^s^,second_of_time,530,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-3f82bbad1d1eaa1ae6f5,62,A,,,10^m^ 49^s^,second_of_time,649,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-d4d92500967a4f9c2129,92,A,,,5^m^ 13^s^,second_of_time,313,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-3c95a5f016872c954be1,122,A,,,0^m^ 41^s^,second_of_time,41,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-8c9c1ab6b0e3ad37d883,152,A,,,4^m^ 48^s^,second_of_time,288,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-69448420c963542d3879,182,A,,,14^m^ 59^s^,second_of_time,899,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-db9fcd979ff915b1da2a,212,A,,,22^m^ 33^s^,second_of_time,1353,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-a65782cfe61fc9b4c1c4,242,A,,,19^m^ 57^s^,second_of_time,1197,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-4d34d1576394159f9582,272,A,,,7^m^ 19^s^,second_of_time,439,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-c3b94ec01d5f6ade5acd,302,S,,,4^m^ 50^s^,second_of_time,290,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-e30a4291da5c6ef6c53a,332,S,,,6^m^ 50^s^,second_of_time,410,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-8d9839fba96d638c87b7,3,A,,,0^m^ 37^s^,second_of_time,37,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-1a89c784731048805877,33,A,,,9^m^ 3^s^,second_of_time,543,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-8d3d9f144bb1a3d19ece,63,A,,,10^m^ 44^s^,second_of_time,644,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-e63a7eaac934aede3b68,93,A,,,4^m^ 59^s^,second_of_time,299,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-d2764c1886e9f4a54c35,123,A,,,0^m^ 40^s^,second_of_time,40,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-4055ac36b0320b21bfbc,153,A,,,5^m^ 5^s^,second_of_time,305,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-9693ed9e95a103a713ea,183,A,,,15^m^ 19^s^,second_of_time,919,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-2669dedb35be228894b9,213,A,,,22^m^ 39^s^,second_of_time,1359,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-8faa2a47a1257914917c,243,A,,,19^m^ 39^s^,second_of_time,1179,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-4f480704fe96da25cca9,273,A,,,6^m^ 50^s^,second_of_time,410,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-64d3d3ce6f0683f04c3f,303,S,,,5^m^ 5^s^,second_of_time,305,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-e258a21045bb381d7786,333,S,,,6^m^ 43^s^,second_of_time,403,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-d982c4a09bee1e33c116,4,A,,,0^m^ 55^s^,second_of_time,55,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-c5a2e8f8a0661f175f03,34,A,,,9^m^ 15^s^,second_of_time,555,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-ac81ba6d4de021aa201c,64,A,,,10^m^ 38^s^,second_of_time,638,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-a5000b1d86d7b85e5e32,94,A,,,4^m^ 45^s^,second_of_time,285,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-4744f7246e4713fecf7d,124,A,,,0^m^ 39^s^,second_of_time,39,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-d52356a4ffcff7c09c1c,154,A,,,5^m^ 22^s^,second_of_time,322,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-613ec231d35282cba5c0,184,A,,,15^m^ 39^s^,second_of_time,939,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-bac59414af07ff85b37d,214,A,,,22^m^ 45^s^,second_of_time,1365,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-59ef447c2d7d64e96635,244,A,,,19^m^ 21^s^,second_of_time,1161,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-ddbd551bf3a72ad69cfd,274,A,,,6^m^ 21^s^,second_of_time,381,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-6e1a54d9e1e7f4fe3c7d,304,S,,,5^m^ 20^s^,second_of_time,320,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-e663b7189e8d31bcceda,334,S,,,6^m^ 35^s^,second_of_time,395,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-b5f9603365e4dbe92f40,5,A,,,1^m^ 13^s^,second_of_time,73,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-b007957d0b8e7fd0508e,35,A,,,9^m^ 27^s^,second_of_time,567,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-5ae192e67e086c394eea,65,A,,,10^m^ 32^s^,second_of_time,632,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-ed735a8f605d4e96872a,95,A,,,4^m^ 32^s^,second_of_time,272,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-186adc24763bab3b961b,125,A,,,0^m^ 39^s^,second_of_time,39,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-a2162fbbb984b56ece0f,155,A,,,5^m^ 39^s^,second_of_time,339,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-63daaf33b16e077a3c88,185,A,,,15^m^ 59^s^,second_of_time,959,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-aa58fcb0fb760d2b0997,215,A,,,22^m^ 50^s^,second_of_time,1370,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-ce39a9b07290bbdab665,245,A,,,19^m^ 2^s^,second_of_time,1142,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-8c38d4508ba181e3a37d,275,A,,,5^m^ 52^s^,second_of_time,352,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-734cc18da96d1e314679,305,S,,,5^m^ 34^s^,second_of_time,334,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-42ad339792b13c81adf3,335,S,,,6^m^ 26^s^,second_of_time,386,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-4bfcf6b445f10bf844ef,6,A,,,1^m^ 32^s^,second_of_time,92,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-23a6f5ea2485bcaf7c96,36,A,,,9^m^ 38^s^,second_of_time,578,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-683a37c7665a755b5eed,66,A,,,10^m^ 25^s^,second_of_time,625,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-64530f943fe35b6be520,96,A,,,4^m^ 18^s^,second_of_time,258,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-0ff36610be9500084e5f,126,A,,,0^m^ 39^s^,second_of_time,39,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-6f9567459dd0bb8624e4,156,A,,,5^m^ 57^s^,second_of_time,357,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-d79d9bfcd8f1ea75448d,186,A,,,16^m^ 19^s^,second_of_time,979,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-de77400bb6839e49fa1d,216,A,,,22^m^ 54^s^,second_of_time,1374,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-c9a3beae11dc1990d13b,246,A,,,18^m^ 42^s^,second_of_time,1122,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-3512de3fc18b30d0df28,276,A,,,5^m^ 23^s^,second_of_time,323,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-8af001df13b7f265249b,306,S,,,5^m^ 47^s^,second_of_time,347,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-4a2613c91fe47423eb61,336,S,,,6^m^ 17^s^,second_of_time,377,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-33e033fc04c5ba202e31,7,A,,,1^m^ 51^s^,second_of_time,111,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-f50513077321edbc4bd2,37,A,,,9^m^ 48^s^,second_of_time,588,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-31b8d679fc03530284b9,67,A,,,10^m^ 18^s^,second_of_time,618,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-5a5c42eab4216fac8145,97,A,,,4^m^ 5^s^,second_of_time,245,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-3df886f17c24b9ab2be7,127,A,,,0^m^ 40^s^,second_of_time,40,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-a477350bbc49b1d31f8e,157,A,,,6^m^ 15^s^,second_of_time,375,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-f95f6348e3f66a5a1986,187,A,,,16^m^ 39^s^,second_of_time,999,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-b251b3739ef9cc22fe2c,217,A,,,22^m^ 57^s^,second_of_time,1377,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-a41b26a35108534f9334,247,A,,,18^m^ 21^s^,second_of_time,1101,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-874bead4edfb7a0f6f23,277,A,,,4^m^ 54^s^,second_of_time,294,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-b9f2db71536747f61d2c,307,S,,,5^m^ 59^s^,second_of_time,359,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-5f2e42d0dd7f711d3481,337,S,,,6^m^ 7^s^,second_of_time,367,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-9ddb3317f9d6d4269b9e,8,A,,,2^m^ 11^s^,second_of_time,131,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-136a0fdfe55ecb5e9e25,38,A,,,9^m^ 58^s^,second_of_time,598,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-e98d05f7912c0a64c2d4,68,A,,,10^m^ 10^s^,second_of_time,610,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-e615674e57eccdc82076,98,A,,,3^m^ 52^s^,second_of_time,232,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-46c17109eaface6bd191,128,A,,,0^m^ 42^s^,second_of_time,42,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-ee2c9d650a32b86054d1,158,A,,,6^m^ 34^s^,second_of_time,394,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-a102d7cee6efc749b2ae,188,A,,,16^m^ 59^s^,second_of_time,1019,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-931c419d7265209230c0,218,A,,,23^m^ 0^s^,second_of_time,1380,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-6942b76c1c2b61d17c58,248,A,,,18^m^ 0^s^,second_of_time,1080,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-7e03e610e2fc5c186ee6,278,A,,,4^m^ 26^s^,second_of_time,266,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-b0abc1ab359f4de4e5c0,308,S,,,6^m^ 10^s^,second_of_time,370,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-b71a5ca08ed7c804d97c,338,S,,,5^m^ 56^s^,second_of_time,356,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-f9af125ded4c9b717120,9,A,,,2^m^ 31^s^,second_of_time,151,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-c15e637f7f7fd9b04207,39,A,,,10^m^ 7^s^,second_of_time,607,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-e3ef787b19a847cf9ab1,69,A,,,10^m^ 2^s^,second_of_time,602,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-fbd807db0c32986654e3,99,A,,,3^m^ 39^s^,second_of_time,219,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-a502c1a453c2cd355652,129,A,,,0^m^ 45^s^,second_of_time,45,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-2f80d6cd0a6d55e205ac,159,A,,,6^m^ 53^s^,second_of_time,413,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-b9805c52b245219ef46b,189,A,,,17^m^ 18^s^,second_of_time,1038,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-007f324e6a238733ca14,219,A,,,23^m^ 2^s^,second_of_time,1382,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-9bf3f1305670ebd322cd,249,A,,,17^m^ 38^s^,second_of_time,1058,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-f2fa14c53f11b75ac75c,279,A,,,3^m^ 58^s^,second_of_time,238,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-449a1445ffb30132a485,309,S,,,6^m^ 21^s^,second_of_time,381,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-8f784ca85a95973c0569,339,S,,,5^m^ 45^s^,second_of_time,345,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-e91051da11d7647439db,10,A,,,2^m^ 51^s^,second_of_time,171,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-d672471e78b10867f768,40,A,,,10^m^ 15^s^,second_of_time,615,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-239e5a7bc52091529281,70,A,,,9^m^ 53^s^,second_of_time,593,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-44f6f8ac5fedfb22db6d,100,A,,,3^m^ 26^s^,second_of_time,206,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-c51b3c864c7fcd1760a4,130,A,,,0^m^ 49^s^,second_of_time,49,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-930fb53802fe76fad5ac,160,A,,,7^m^ 13^s^,second_of_time,433,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-2909a3dfca9da95c62b1,190,A,,,17^m^ 37^s^,second_of_time,1057,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-52db4cd28af8cc4b6a5f,220,A,,,23^m^ 3^s^,second_of_time,1383,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-386965bedbc4c80bf4ae,250,A,,,17^m^ 16^s^,second_of_time,1036,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-cea2ad0655faefed2ad2,280,A,,,3^m^ 30^s^,second_of_time,210,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-8f9b95a6a67d8275e6e7,310,S,,,6^m^ 31^s^,second_of_time,391,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-44f759fec58951e90f54,340,S,,,5^m^ 33^s^,second_of_time,333,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-445b298e7b15ec1641da,11,A,,,3^m^ 10^s^,second_of_time,190,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-c927dd6111ac8c787704,41,A,,,10^m^ 23^s^,second_of_time,623,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-e825f50114ccf953c902,71,A,,,9^m^ 43^s^,second_of_time,583,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-924726950ec983014a47,101,A,,,3^m^ 14^s^,second_of_time,194,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-859c8a90f1112211851e,131,A,,,0^m^ 54^s^,second_of_time,54,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-b61209ef48ce77996e83,161,A,,,7^m^ 33^s^,second_of_time,453,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-e3953821b3c2ed25adbc,191,A,,,17^m^ 56^s^,second_of_time,1076,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-3cd300fa4c4297d86f56,221,A,,,23^m^ 3^s^,second_of_time,1383,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-3f17faf2af3a868962fd,251,A,,,16^m^ 53^s^,second_of_time,1013,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-c498a22cb11f3fe733fa,281,A,,,3^m^ 2^s^,second_of_time,182,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-60f036d9c12eb670ab44,311,S,,,6^m^ 40^s^,second_of_time,400,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-3904637f0d467246b4cd,341,S,,,5^m^ 21^s^,second_of_time,321,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-90ed6bbcab057eedd54a,12,A,,,3^m^ 29^s^,second_of_time,209,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-bd4cf5b9c9dfbe0d2aea,42,A,,,10^m^ 30^s^,second_of_time,630,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-0f403da6dc86c975fb73,72,A,,,9^m^ 33^s^,second_of_time,573,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-a74176c8616bce415c0e,102,A,,,3^m^ 2^s^,second_of_time,182,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-05509c14df948583c884,132,A,,,1^m^ 0^s^,second_of_time,60,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-874cc5cd83f74b6a7c31,162,A,,,7^m^ 54^s^,second_of_time,474,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-404a2bd55c8e167a5064,192,A,,,18^m^ 14^s^,second_of_time,1094,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-9fd4925129b3c449e8bc,222,A,,,23^m^ 3^s^,second_of_time,1383,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-526535fff359c35553fb,252,A,,,16^m^ 29^s^,second_of_time,989,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-188b9c9ea09848f6f5ac,282,A,,,2^m^ 35^s^,second_of_time,155,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-93501867c4b3781c3916,312,S,,,6^m^ 48^s^,second_of_time,408,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-8243c7040404b3a67cd3,342,S,,,5^m^ 9^s^,second_of_time,309,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-261de4c966cc8c8e66af,13,A,,,3^m^ 48^s^,second_of_time,228,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-c8470a2aaf89d771a982,43,A,,,10^m^ 37^s^,second_of_time,637,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-d1494d6f9725b18b305e,73,A,,,9^m^ 22^s^,second_of_time,562,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-07c01b7b392ff5323bad,103,A,,,2^m^ 51^s^,second_of_time,171,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-5c727c6bc2d82299c7e3,133,A,,,1^m^ 6^s^,second_of_time,66,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-b913cb22f7c917333a35,163,A,,,8^m^ 14^s^,second_of_time,494,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-a335de54f8e8d392ca71,193,A,,,18^m^ 32^s^,second_of_time,1112,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-024915b71271ba1d159e,223,A,,,23^m^ 2^s^,second_of_time,1382,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-c117acbbc1caea3ebc57,253,A,,,16^m^ 5^s^,second_of_time,965,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-7ba0d9fb4fc78a1b7552,283,A,,,2^m^ 8^s^,second_of_time,128,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-ad766e0ff57aabfb879a,313,S,,,6^m^ 55^s^,second_of_time,415,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-52bfc1bebe51627973b6,343,S,,,4^m^ 56^s^,second_of_time,296,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-e53219d345d5163b177d,14,A,,,4^m^ 6^s^,second_of_time,246,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-a5c562b09a0eb3febfc6,44,A,,,10^m^ 43^s^,second_of_time,643,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-facf013a479248a7d4c1,74,A,,,9^m^ 11^s^,second_of_time,551,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-74a28c7df8f5cfc17104,104,A,,,2^m^ 40^s^,second_of_time,160,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-0ae035c716fdaae42454,134,A,,,1^m^ 13^s^,second_of_time,73,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-5aa903b1518ebda22731,164,A,,,8^m^ 34^s^,second_of_time,514,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-51a541fa9d23f2fb0363,194,A,,,18^m^ 49^s^,second_of_time,1129,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-fae69295a7c24a609518,224,A,,,23^m^ 0^s^,second_of_time,1380,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-11951ee2cfcf6f3cd244,254,A,,,15^m^ 40^s^,second_of_time,940,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-b92fdc05676ee224ee7d,284,A,,,1^m^ 41^s^,second_of_time,101,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-7b6825221910f6af52e3,314,S,,,7^m^ 1^s^,second_of_time,421,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-74ff7b62b3715aa0ae0f,344,S,,,4^m^ 43^s^,second_of_time,283,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-6c9dd1ba2fce0ea3da8d,15,A,,,4^m^ 24^s^,second_of_time,264,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-db2e4561f585b8a1593e,45,A,,,10^m^ 49^s^,second_of_time,649,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-259c335d44686f3c8cd8,75,A,,,8^m^ 59^s^,second_of_time,539,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-dc780cc41195f844997b,105,A,,,2^m^ 29^s^,second_of_time,149,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-94655e36262dd067b7c3,135,A,,,1^m^ 21^s^,second_of_time,81,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-c33c33b42335701f45ef,165,A,,,8^m^ 55^s^,second_of_time,535,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-c10d92320702eec5ff45,195,A,,,19^m^ 6^s^,second_of_time,1146,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-f24c77d21a1a2373fb7a,225,A,,,22^m^ 57^s^,second_of_time,1377,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-c4c271f65b284a56dd78,255,A,,,15^m^ 15^s^,second_of_time,915,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-79d17689be0f6f1bdb67,285,A,,,1^m^ 15^s^,second_of_time,75,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-0cfb358ea4acbcbacd80,315,S,,,7^m^ 7^s^,second_of_time,427,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-04f517fa5b25ad7a2165,345,S,,,4^m^ 29^s^,second_of_time,269,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-428024a290508398b9c0,16,A,,,4^m^ 42^s^,second_of_time,282,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-00c21e6c7387c983a75a,46,A,,,10^m^ 54^s^,second_of_time,654,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-c3298f491a2f6d38d3c2,76,A,,,8^m^ 47^s^,second_of_time,527,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-40147cfd598d83005f0b,106,A,,,2^m^ 18^s^,second_of_time,138,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-41cadc7efc8795fc69e2,136,A,,,1^m^ 28^s^,second_of_time,88,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-f9feba85a372038a40b2,166,A,,,9^m^ 15^s^,second_of_time,555,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-35535be6f8c63d879c63,196,A,,,19^m^ 22^s^,second_of_time,1162,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-c018bbc535e99b9075e2,226,A,,,22^m^ 52^s^,second_of_time,1372,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-36d503d558b21ba1b26f,256,A,,,14^m^ 50^s^,second_of_time,890,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-be91ed55603311afa6dc,286,A,,,0^m^ 49^s^,second_of_time,49,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-515cc9a24faf0a30b32e,316,S,,,7^m^ 12^s^,second_of_time,432,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-3101ac97430be1ad0a33,346,S,,,4^m^ 15^s^,second_of_time,255,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-b517d295c6559d2438c9,17,A,,,5^m^ 0^s^,second_of_time,300,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-1a33a717f187c107dbd2,47,A,,,10^m^ 58^s^,second_of_time,658,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-b3fddb0a6d2f8aedfa7d,77,A,,,8^m^ 35^s^,second_of_time,515,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-271bfdb17c8ab9e5572c,107,A,,,2^m^ 8^s^,second_of_time,128,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-f6b72bac5d976b574b65,137,A,,,1^m^ 36^s^,second_of_time,96,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-d1e81020ab2674766dd9,167,A,,,9^m^ 36^s^,second_of_time,576,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-a154ee41c001b5a3f5f0,197,A,,,19^m^ 39^s^,second_of_time,1179,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-66bd98900986c559f99d,227,A,,,22^m^ 47^s^,second_of_time,1367,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-8aa8ceadf4d1df137584,257,A,,,14^m^ 24^s^,second_of_time,864,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-5754944d83727cc55b70,287,A,,,0^m^ 23^s^,second_of_time,23,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-52a609f42c0cfcdcf282,317,S,,,7^m^ 16^s^,second_of_time,436,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-018be35296ef700b731a,347,S,,,4^m^ 0^s^,second_of_time,240,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-a19aae8eb94847ac9a8c,18,A,,,5^m^ 18^s^,second_of_time,318,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-fa318ee612f2b0d5e3a8,48,A,,,11^m^ 2^s^,second_of_time,662,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-a9e1c29abcba9c7bc525,78,A,,,8^m^ 23^s^,second_of_time,503,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-dd3304bcb4840f900922,108,A,,,1^m^ 58^s^,second_of_time,118,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-f975f2ae735e3d6b7cdf,138,A,,,1^m^ 44^s^,second_of_time,104,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-aded64a9671aa3ed2807,168,A,,,9^m^ 57^s^,second_of_time,597,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-0a88258311e1e9a960d4,198,A,,,19^m^ 55^s^,second_of_time,1195,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-25141cc413eb3c5db05c,228,A,,,22^m^ 41^s^,second_of_time,1361,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-2ae94c9fe6e4bb5fe4cd,258,A,,,13^m^ 58^s^,second_of_time,838,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-4e74d756dab0e39402b2,288,S,,,0^m^ 2^s^,second_of_time,2,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-23ba165f9e17d86621e3,318,S,,,7^m^ 19^s^,second_of_time,439,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-9dceff5a91022b070150,348,S,,,3^m^ 45^s^,second_of_time,225,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-58d22e80c12e3ced6e61,19,A,,,5^m^ 35^s^,second_of_time,335,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-2ccca8d7c158b1e80d1c,49,A,,,11^m^ 5^s^,second_of_time,665,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-3e2cf2e85b48af5cabc9,79,A,,,8^m^ 11^s^,second_of_time,491,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-db5fc122fa20e08a4581,109,A,,,1^m^ 49^s^,second_of_time,109,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-cf6cb007e6023aab017c,139,A,,,1^m^ 53^s^,second_of_time,113,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-5db83941c95db2c506ba,169,A,,,10^m^ 18^s^,second_of_time,618,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-416e71e736aad2bbbddc,199,A,,,20^m^ 10^s^,second_of_time,1210,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-acda58fedacd2a3effb4,229,A,,,22^m^ 34^s^,second_of_time,1354,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-4598a24117c0f6e9865f,259,A,,,13^m^ 31^s^,second_of_time,811,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-75841a6a54263188070d,289,S,,,0^m^ 27^s^,second_of_time,27,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-cd8117e25d6c3decba40,319,S,,,7^m^ 22^s^,second_of_time,442,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-3a75e40958d085f071da,349,S,,,3^m^ 29^s^,second_of_time,209,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-fa36eb91c44e2e7c685c,20,A,,,5^m^ 52^s^,second_of_time,352,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-ffaa79448ae9284f6fd1,50,A,,,11^m^ 7^s^,second_of_time,667,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-c86aa5d7d28bf65a0846,80,A,,,7^m^ 58^s^,second_of_time,478,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-2eb1daa4d09c49003e9e,110,A,,,1^m^ 40^s^,second_of_time,100,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-1b8806169c6e8cf4bd94,140,A,,,2^m^ 3^s^,second_of_time,123,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-16a911b8b4daf7d206df,170,A,,,10^m^ 40^s^,second_of_time,640,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-f568a7c0758edd9c9104,200,A,,,20^m^ 25^s^,second_of_time,1225,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-b99a2cbd3741a0c353cc,230,A,,,22^m^ 27^s^,second_of_time,1347,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-29650d98439ab9016928,260,A,,,13^m^ 4^s^,second_of_time,784,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-9bd990d03db28754791a,290,S,,,0^m^ 52^s^,second_of_time,52,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-965d9a2acd91764e21d3,320,S,,,7^m^ 24^s^,second_of_time,444,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-5038af2b5327f1354dae,350,S,,,3^m^ 13^s^,second_of_time,193,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-2e93c6f11a8f959ab905,21,A,,,6^m^ 9^s^,second_of_time,369,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-07bfa1f687982a0a2b9e,51,A,,,11^m^ 9^s^,second_of_time,669,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-cbba706dc946030eceed,81,A,,,7^m^ 45^s^,second_of_time,465,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-dd0f68a6df2046978fe8,111,A,,,1^m^ 32^s^,second_of_time,92,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-484c07eb0ba0cc7d9895,141,A,,,2^m^ 14^s^,second_of_time,134,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-17c42f3ac0004931622a,171,A,,,11^m^ 1^s^,second_of_time,661,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-0b6ef17cb35f74700cb7,201,A,,,20^m^ 39^s^,second_of_time,1239,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-1cbbe1e2037bb00e49a5,231,A,,,22^m^ 19^s^,second_of_time,1339,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-c697d10d0c635af1b6ca,261,A,,,12^m^ 36^s^,second_of_time,756,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-cd9a6e57b190571818e4,291,S,,,1^m^ 15^s^,second_of_time,75,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-1f3344ee1dd25a5fad03,321,S,,,7^m^ 25^s^,second_of_time,445,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-8cc7a604bbb39359db99,351,S,,,2^m^ 57^s^,second_of_time,177,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-0d80e1a8038c886ceb41,22,A,,,6^m^ 25^s^,second_of_time,385,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-6611e69d786cd3f31c8e,52,A,,,11^m^ 10^s^,second_of_time,670,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-5e247cf1f05346385c80,82,A,,,7^m^ 32^s^,second_of_time,452,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-5c437ed4f2c84f53d6a2,112,A,,,1^m^ 25^s^,second_of_time,85,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-0d80c4f49779ac870ddd,142,A,,,2^m^ 25^s^,second_of_time,145,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-73ee5a69cdaac743b910,172,A,,,11^m^ 23^s^,second_of_time,683,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-5d6974107cdd10e0a826,202,A,,,20^m^ 52^s^,second_of_time,1252,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-3972021b85260456cfac,232,A,,,22^m^ 10^s^,second_of_time,1330,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-019408d966b9ae36e06b,262,A,,,12^m^ 8^s^,second_of_time,728,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-480244842f0816f1d071,292,S,,,1^m^ 38^s^,second_of_time,98,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-2c0dba41570c71e066f2,322,S,,,7^m^ 25^s^,second_of_time,445,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-ca65b1c9491d2145cc1a,352,S,,,2^m^ 40^s^,second_of_time,160,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-8ac3f24599743a15b689,23,A,,,6^m^ 41^s^,second_of_time,401,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-3362c28b98c7965c1f47,53,A,,,11^m^ 11^s^,second_of_time,671,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-607eeae325a75a5b24ed,83,A,,,7^m^ 19^s^,second_of_time,439,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-f6d28d65fecfd40ae633,113,A,,,1^m^ 18^s^,second_of_time,78,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-f9cc8e69f6612b07ba14,143,A,,,2^m^ 37^s^,second_of_time,157,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-bde9bb6a99cd6dd01d9e,173,A,,,11^m^ 44^s^,second_of_time,704,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-514057be81ca97dc2e6b,203,A,,,21^m^ 5^s^,second_of_time,1265,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-afd06a01014d08676304,233,A,,,22^m^ 1^s^,second_of_time,1321,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-bc0c008234a21101d2ed,263,A,,,11^m^ 40^s^,second_of_time,700,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-0c3e5b316f85ec8a9180,293,S,,,2^m^ 0^s^,second_of_time,120,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-235e005e264aeac4e242,323,S,,,7^m^ 25^s^,second_of_time,445,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-361ab8ec991598261840,353,S,,,2^m^ 23^s^,second_of_time,143,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-924d7b1d54c1b63f6e1d,24,A,,,6^m^ 57^s^,second_of_time,417,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-12b8c9880e50debad967,54,A,,,11^m^ 11^s^,second_of_time,671,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-bc592a679911b8a5f355,84,A,,,7^m^ 5^s^,second_of_time,425,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-ac3d2bd412414d08db5e,114,A,,,1^m^ 12^s^,second_of_time,72,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-d0b7b617fe95cb6c6fff,144,A,,,2^m^ 49^s^,second_of_time,169,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-7d49c6687d5b616a2449,174,A,,,12^m^ 6^s^,second_of_time,726,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-4ab46390bba30c3b60c6,204,A,,,21^m^ 17^s^,second_of_time,1277,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-32a679b9a4b3a8ba9d9a,234,A,,,21^m^ 50^s^,second_of_time,1310,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-06cdafd35bf1b959e0ae,264,A,,,11^m^ 12^s^,second_of_time,672,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-5ccee27530a24de2cc85,294,S,,,2^m^ 22^s^,second_of_time,142,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-8bfaa03e86dd5bcf1c12,324,S,,,7^m^ 24^s^,second_of_time,444,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-eb035540ef52d65967ec,354,S,,,2^m^ 5^s^,second_of_time,125,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-06291b3460885e1d8137,25,A,,,7^m^ 13^s^,second_of_time,433,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-332abda8592c1f261da5,55,A,,,11^m^ 10^s^,second_of_time,670,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-9e2562df94ac88236f53,85,A,,,6^m^ 51^s^,second_of_time,411,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-a07cb7bf885ff0cd9b25,115,A,,,1^m^ 6^s^,second_of_time,66,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-3f2df128e964e1c12817,145,A,,,3^m^ 2^s^,second_of_time,182,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-0a5405da330a44e3aa6b,175,A,,,12^m^ 28^s^,second_of_time,748,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-12bdfede31b54aaf2b33,205,A,,,21^m^ 29^s^,second_of_time,1289,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-a9ac5511b7071ad0538e,235,A,,,21^m^ 38^s^,second_of_time,1298,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-5d4e6a2e908ca1011009,265,A,,,10^m^ 43^s^,second_of_time,643,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-d25f5d3b355dcb8c3114,295,S,,,2^m^ 43^s^,second_of_time,163,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-746526f2c9f52f7b4ba5,325,S,,,7^m^ 23^s^,second_of_time,443,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-20758b7b6aba95939170,355,S,,,1^m^ 47^s^,second_of_time,107,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-4fdd1ab1d55bad32ee73,26,A,,,7^m^ 28^s^,second_of_time,448,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-67f09ef83d362d213d6d,56,A,,,11^m^ 9^s^,second_of_time,669,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-42bfdaeabdc442161cd5,86,A,,,6^m^ 37^s^,second_of_time,397,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-8956def694f0e9a9c3da,116,A,,,1^m^ 1^s^,second_of_time,61,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-dc314e61cb0a8d38264e,146,A,,,3^m^ 16^s^,second_of_time,196,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-4ec013e8e0ee2ae31d0e,176,A,,,12^m^ 50^s^,second_of_time,770,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-44a262448148c984113b,206,A,,,21^m^ 40^s^,second_of_time,1300,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-c0c322f7601b85593e6b,236,A,,,21^m^ 26^s^,second_of_time,1286,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-fefea1f3f4143f484afd,266,A,,,10^m^ 14^s^,second_of_time,614,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-c1ffc40fc44c07733d5c,296,S,,,3^m^ 3^s^,second_of_time,183,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-359b3db2de779bb207ff,326,S,,,7^m^ 21^s^,second_of_time,441,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-5f426eff92deecf65656,356,S,,,1^m^ 29^s^,second_of_time,89,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-482e1c730c2ecbed9138,27,A,,,7^m^ 43^s^,second_of_time,463,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-f38dc2bb81c0b4c53c9a,57,A,,,11^m^ 7^s^,second_of_time,667,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-348d99ef844f3010da4d,87,A,,,6^m^ 23^s^,second_of_time,383,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-361182634f1dddde28b5,117,A,,,0^m^ 56^s^,second_of_time,56,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-3f58250b810eaafcd652,147,A,,,3^m^ 30^s^,second_of_time,210,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-80e42a5da37f894b00b8,177,A,,,13^m^ 12^s^,second_of_time,792,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-bd627ba5db3a8b641db8,207,A,,,21^m^ 50^s^,second_of_time,1310,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-3648139e00b67155c693,237,A,,,21^m^ 13^s^,second_of_time,1273,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-a790b0801f594e8c3ba8,267,A,,,9^m^ 45^s^,second_of_time,585,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-28d0ece8c24790253f0b,297,S,,,3^m^ 22^s^,second_of_time,202,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-6ce632dc7ce897758230,327,S,,,7^m^ 18^s^,second_of_time,438,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-2d41dfdc08b6646fff21,357,S,,,1^m^ 11^s^,second_of_time,71,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-a09e6e9dfdf34fbdce4b,28,A,,,7^m^ 57^s^,second_of_time,477,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-3bfa32fd523088f18ada,58,A,,,11^m^ 5^s^,second_of_time,665,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-d8073918929564613b0c,88,A,,,6^m^ 9^s^,second_of_time,369,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-7c29f334d2b9fbed8a70,118,A,,,0^m^ 52^s^,second_of_time,52,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-9d38e8bc33fb21b16989,148,A,,,3^m^ 45^s^,second_of_time,225,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-0ac6633139b362a47eb5,178,A,,,13^m^ 34^s^,second_of_time,814,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-a81a6b5a74078b600081,208,A,,,22^m^ 0^s^,second_of_time,1320,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-21081708848e8cffdeee,238,A,,,20^m^ 59^s^,second_of_time,1259,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-ce3914945e9b51ac5b17,268,A,,,9^m^ 16^s^,second_of_time,556,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-f67961ef5a96dadd8348,298,S,,,3^m^ 41^s^,second_of_time,221,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-f693ed7f3a1a42d195c7,328,S,,,7^m^ 14^s^,second_of_time,434,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-e0f986129541b2374841,358,S,,,0^m^ 52^s^,second_of_time,52,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-58bd2c3a62dfd70f1b02,29,A,,,8^m^ 11^s^,second_of_time,491,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-91d3746e050135690346,59,A,,,11^m^ 2^s^,second_of_time,662,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-7a87aee4070d46c53962,89,A,,,5^m^ 55^s^,second_of_time,355,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-5e7d124f83144a902ec0,119,A,,,0^m^ 48^s^,second_of_time,48,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-2cceb4b2a837e704f562,149,A,,,4^m^ 0^s^,second_of_time,240,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-c6f1da936dcaa76dd04f,179,A,,,13^m^ 56^s^,second_of_time,836,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-8415c230f20ed85e8e12,209,A,,,22^m^ 9^s^,second_of_time,1329,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-ab607fe7294798d51275,239,A,,,20^m^ 45^s^,second_of_time,1245,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-bca7e3d33c0e45074ae9,269,A,,,8^m^ 47^s^,second_of_time,527,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-c92bc37a0b485fc63102,299,S,,,3^m^ 59^s^,second_of_time,239,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-48235f37899e2ace309d,329,S,,,7^m^ 9^s^,second_of_time,429,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-a77a2d21c0a30bc300a2,359,S,,,0^m^ 34^s^,second_of_time,34,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-9cbb637575c7a4c1717e,30,A,,,8^m^ 24^s^,second_of_time,504,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-8b1f818b86cb011f560e,60,A,,,10^m^ 58^s^,second_of_time,658,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-03f9a4b5c7b299c243a0,90,A,,,5^m^ 41^s^,second_of_time,341,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-5abd6021b75e2d8a7b2f,120,A,,,0^m^ 45^s^,second_of_time,45,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-d8163bb93e2447b92eb5,150,A,,,4^m^ 16^s^,second_of_time,256,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-b4d1e63c65cb9b447c14,180,A,,,14^m^ 17^s^,second_of_time,857,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-3923ed586be2ef151266,210,A,,,22^m^ 18^s^,second_of_time,1338,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-5823fe9997899d9d0314,240,A,,,20^m^ 30^s^,second_of_time,1230,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-9ef0f46f26d258efff95,270,A,,,8^m^ 18^s^,second_of_time,498,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-609c103aad1bca1b454c,300,S,,,4^m^ 17^s^,second_of_time,257,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-aa3fbd4dbedce4b23169,330,S,,,7^m^ 3^s^,second_of_time,423,exact
+Origanus Prutenic,clock_correction,98,assertion-soriganus-ephemerides-brandenburgicae-11d3b3d4d60e92e3cf56,360,S,,,0^m^ 16^s^,second_of_time,16,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-f9cb46d578a2bbb1fe74,0,S,,,0^m^ 40^s^,second_of_time,40,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-3c899b45cecfcf738d42,30,A,,,8^m^ 30^s^,second_of_time,510,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-6a4a07758cc1d68efe72,60,A,,,11^m^ 45^s^,second_of_time,705,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-0485fb9db7a461cc6436,90,A,,,7^m^ 0^s^,second_of_time,420,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-f09ab59daa579efcc9f3,120,A,,,2^m^ 0^s^,second_of_time,120,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-75f1d6ccd278e1ee2348,150,A,,,5^m^ 40^s^,second_of_time,340,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-84c9fb3f39029330c5f5,180,A,,,15^m^ 40^s^,second_of_time,940,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-a1dd7b17bc2886be5050,210,A,,,23^m^ 40^s^,second_of_time,1420,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-aac70a6a971a846c1191,240,A,,,21^m^ 20^s^,second_of_time,1280,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-29cd00a1d049773428e1,270,A,,,8^m^ 35^s^,second_of_time,515,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-f4bb1b890d129018f543,300,S,,,4^m^ 35^s^,second_of_time,275,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-05b86ef0683282ed6764,330,S,,,7^m^ 35^s^,second_of_time,455,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-c25b7ffa0fd6f2acd71c,1,S,,,0^m^ 20^s^,second_of_time,20,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-971e81e321142238c213,31,A,,,8^m^ 45^s^,second_of_time,525,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-6e45712bfad343e3d568,61,A,,,11^m^ 40^s^,second_of_time,700,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-b4afe9493d394a0eb17f,91,A,,,6^m^ 45^s^,second_of_time,405,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-62407df0b43ba6ef3f6f,121,A,,,2^m^ 0^s^,second_of_time,120,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-e2a2185e0db841ac0331,151,A,,,6^m^ 0^s^,second_of_time,360,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-8e4b8249c6697744e8bc,181,A,,,16^m^ 0^s^,second_of_time,960,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-8dd3fc9adbb777aac4b7,211,A,,,23^m^ 45^s^,second_of_time,1425,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-86c0d0c58c780f81c59d,241,A,,,21^m^ 0^s^,second_of_time,1260,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-3ce8053e9a27c627aef8,271,A,,,8^m^ 5^s^,second_of_time,485,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-3a4d9742f0c8af9a68d4,301,S,,,4^m^ 55^s^,second_of_time,295,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-6658ac10f8b4d9d7026e,331,S,,,7^m^ 30^s^,second_of_time,450,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-c527b67fc207ff609117,2,S,,,0^m^ 0^s^,second_of_time,0,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-d43a3953117326f1052e,32,A,,,9^m^ 0^s^,second_of_time,540,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-f9e1a7bd5b0644047d69,62,A,,,11^m^ 35^s^,second_of_time,695,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-0d29608ac4598154ac6a,92,A,,,6^m^ 30^s^,second_of_time,390,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-055c0db1f9ab8c39e795,122,A,,,2^m^ 0^s^,second_of_time,120,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-f41c85886a39fe725e57,152,A,,,6^m^ 20^s^,second_of_time,380,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-f4a87485fd842c4363d1,182,A,,,16^m^ 20^s^,second_of_time,980,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-2769f72551f89000018d,212,A,,,23^m^ 50^s^,second_of_time,1430,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-978e12b084c66a5256f4,242,A,,,20^m^ 40^s^,second_of_time,1240,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-24d55857cea4405ade93,272,A,,,7^m^ 35^s^,second_of_time,455,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-aed01820b85daad6fd1e,302,S,,,5^m^ 15^s^,second_of_time,315,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-6e7e1cc3877ff40de943,332,S,,,7^m^ 25^s^,second_of_time,445,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-e2b03b0d612727c6c8d6,3,uncertain after zero,,,0^m^ 20^s^,second_of_time,20,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-0ca32c86d43024c4b2c5,33,A,,,9^m^ 15^s^,second_of_time,555,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-7d6e7044d64ec9e80614,63,A,,,11^m^ 30^s^,second_of_time,690,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-70ba5c1413a394a48b99,93,A,,,6^m^ 15^s^,second_of_time,375,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-5e7dae91a48be6f59e2a,123,A,,,2^m^ 0^s^,second_of_time,120,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-66858c82c9421da32218,153,A,,,6^m^ 40^s^,second_of_time,400,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-c57196b42685b4a227db,183,A,,,16^m^ 40^s^,second_of_time,1000,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-185450b4ee475be5b18a,213,A,,,23^m^ 55^s^,second_of_time,1435,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-ba623f48315885fa59e7,243,A,,,20^m^ 20^s^,second_of_time,1220,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-66720b895300d5fd7464,273,A,,,7^m^ 5^s^,second_of_time,425,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-9a949295610b0481a0d1,303,S,,,5^m^ 35^s^,second_of_time,335,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-590d2ebf586399831204,333,S,,,7^m^ 20^s^,second_of_time,440,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-9dd33830ed622d4ae5df,4,uncertain after zero,,,0^m^ 40^s^,second_of_time,40,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-481726b0a013f9c2125d,34,A,,,9^m^ 30^s^,second_of_time,570,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-765b9c386ac1066143ba,64,A,,,11^m^ 25^s^,second_of_time,685,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-15226c141b0759a924a3,94,A,,,6^m^ 0^s^,second_of_time,360,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-2b0ecb2b2562edd70780,124,A,,,2^m^ 0^s^,second_of_time,120,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-28278b08b7b0b4b4782c,154,A,,,7^m^ 0^s^,second_of_time,420,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-aab20da5da8579b923a2,184,A,,,17^m^ 0^s^,second_of_time,1020,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-d89ac379fae9939d1a6c,214,A,,,24^m^ 0^s^,second_of_time,1440,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-0741165b8053541cd5c8,244,A,,,20^m^ 0^s^,second_of_time,1200,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-bac2c1e0c974407eb348,274,A,,,6^m^ 35^s^,second_of_time,395,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-e24b70ebf91b4d592fb0,304,S,,,5^m^ 50^s^,second_of_time,350,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-add15cabfec70d28932d,334,S,,,7^m^ 10^s^,second_of_time,430,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-e213e63825481f792967,5,uncertain after zero,,,1^m^ 0^s^,second_of_time,60,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-ad41f91e9a486e6a8d27,35,A,,,9^m^ 45^s^,second_of_time,585,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-38f118022979565722fd,65,A,,,11^m^ 20^s^,second_of_time,680,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-895cb3b4bdd44cfa5a24,95,A,,,5^m^ 45^s^,second_of_time,345,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-608e3be233c6f34e8c54,125,A,,,2^m^ 0^s^,second_of_time,120,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-54d8ec3a9c5daa1c5d2a,155,A,,,7^m^ 20^s^,second_of_time,440,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-2621b308c1f8c8d0c73c,185,A,,,17^m^ 20^s^,second_of_time,1040,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-e60b9e88764d44e8b4f1,215,A,,,24^m^ 5^s^,second_of_time,1445,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-b10a738574e333ddc2de,245,A,,,19^m^ 40^s^,second_of_time,1180,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-70f68d3666f05d20ff8a,275,A,,,6^m^ 5^s^,second_of_time,365,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-66ae3dd0a1979824fe95,305,S,,,6^m^ 5^s^,second_of_time,365,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-f771a9df5e8ac5c60fcb,335,S,,,7^m^ 0^s^,second_of_time,420,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-ecbb49c212678d0b4198,6,uncertain after zero,,,1^m^ 20^s^,second_of_time,80,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-64b0586c259121f232c4,36,A,,,10^m^ 0^s^,second_of_time,600,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-ddf60494926416f35796,66,A,,,11^m^ 15^s^,second_of_time,675,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-d0b932151386fdce247b,96,A,,,5^m^ 30^s^,second_of_time,330,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-5f031c42d2073eda72b8,126,A,,,2^m^ 0^s^,second_of_time,120,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-96e43a507dcb0e87a730,156,A,,,7^m^ 40^s^,second_of_time,460,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-33e76811553975761444,186,A,,,17^m^ 40^s^,second_of_time,1060,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-7e199e8a2b87ab761411,216,A,,,24^m^ 10^s^,second_of_time,1450,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-4591e6d45c79f58ca263,246,A,,,19^m^ 20^s^,second_of_time,1160,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-12faba06af706860121e,276,A,,,5^m^ 35^s^,second_of_time,335,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-b530062b9c5308993baa,306,S,,,6^m^ 20^s^,second_of_time,380,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-d801fd1f023e004d364d,336,S,,,6^m^ 50^s^,second_of_time,410,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-5b4cb7507f940afce5b8,7,uncertain after zero,,,1^m^ 40^s^,second_of_time,100,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-ae45fb71cfa2b4414c5b,37,A,,,10^m^ 15^s^,second_of_time,615,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-616a59120352630e7530,67,A,,,11^m^ 10^s^,second_of_time,670,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-24bd75e96f36e730b4fc,97,A,,,5^m^ 15^s^,second_of_time,315,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-03a991836c073e3b3865,127,A,,,2^m^ 5^s^,second_of_time,125,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-53e1c25e234183b6da37,157,A,,,8^m^ 0^s^,second_of_time,480,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-4812e42901895c92494e,187,A,,,18^m^ 0^s^,second_of_time,1080,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-77fbbc93306ea44bb0de,217,A,,,24^m^ 15^s^,second_of_time,1455,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-4a6940e84a32312d9968,247,A,,,19^m^ 0^s^,second_of_time,1140,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-dbba6702d2999ea51f47,277,A,,,5^m^ 5^s^,second_of_time,305,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-b6619d0a59f7844ef419,307,S,,,6^m^ 35^s^,second_of_time,395,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-ed913aa28052dd63dc08,337,S,,,6^m^ 40^s^,second_of_time,400,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-367a581455cbe5b9bf3b,8,uncertain after zero,,,2^m^ 0^s^,second_of_time,120,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-992ec9dcd6ceef3fc8c4,38,A,,,10^m^ 25^s^,second_of_time,625,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-1775ab41b89745f59028,68,A,,,11^m^ 5^s^,second_of_time,665,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-f87a6ec7f0acad058747,98,A,,,5^m^ 0^s^,second_of_time,300,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-c06b783a00e34fec3fe1,128,A,,,2^m^ 10^s^,second_of_time,130,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-ff167d0ff900e42121af,158,A,,,8^m^ 20^s^,second_of_time,500,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-f7fc9789e28516d1ce83,188,A,,,18^m^ 20^s^,second_of_time,1100,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-4b21343f6252a5637baa,218,A,,,24^m^ 20^s^,second_of_time,1460,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-2d191dea36f4870fdde9,248,A,,,18^m^ 40^s^,second_of_time,1120,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-29e5b73bfad2284e505f,278,A,,,4^m^ 35^s^,second_of_time,275,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-c9db23cd88fee36cffbb,308,S,,,6^m^ 50^s^,second_of_time,410,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-7aae8183386c5817c335,338,S,,,6^m^ 30^s^,second_of_time,390,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-ddf5aabf034d549a7997,9,uncertain after zero,,,2^m^ 20^s^,second_of_time,140,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-2d8a2fa9e32cca96b0af,39,A,,,10^m^ 35^s^,second_of_time,635,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-737426618542a7a75dd1,69,A,,,11^m^ 0^s^,second_of_time,660,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-24f730c59886fe17a672,99,A,,,4^m^ 50^s^,second_of_time,290,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-7e2d78c188fa818423db,129,A,,,2^m^ 15^s^,second_of_time,135,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-f8b8fbe289e9128d15c4,159,A,,,8^m^ 40^s^,second_of_time,520,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-f79c37d251172de2978d,189,A,,,18^m^ 40^s^,second_of_time,1120,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-0e2d6a5cc68511903f17,219,A,,,24^m^ 20^s^,second_of_time,1460,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-8c2a521e835baba54a51,249,A,,,18^m^ 20^s^,second_of_time,1100,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-cdf86239ec008b49eec3,279,A,,,4^m^ 5^s^,second_of_time,245,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-abe7cd42f57b23f15723,309,S,,,7^m^ 0^s^,second_of_time,420,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-6b899a223714501f649f,339,S,,,6^m^ 20^s^,second_of_time,380,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-9f45a6d1a32c1c741520,10,uncertain after zero,,,2^m^ 40^s^,second_of_time,160,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-e6cf32682cd223e5eb8b,40,A,,,10^m^ 45^s^,second_of_time,645,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-32e5f75b679a2421da24,70,A,,,10^m^ 50^s^,second_of_time,650,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-1fa865377f2f6a20d250,100,A,,,4^m^ 40^s^,second_of_time,280,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-ca2d1c46e5d9d4ded7d5,130,A,,,2^m^ 20^s^,second_of_time,140,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-6dc8559dd8d4501861e7,160,A,,,9^m^ 0^s^,second_of_time,540,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-46c2ad1beee45a396d05,190,A,,,19^m^ 0^s^,second_of_time,1140,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-10743813a9537b6b2a8f,220,A,,,24^m^ 20^s^,second_of_time,1460,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-138f5e3bcff68381e344,250,A,,,18^m^ 0^s^,second_of_time,1080,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-fc980d46e08b077de4bb,280,A,,,3^m^ 35^s^,second_of_time,215,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-c7c2dfb615813bc06459,310,S,,,7^m^ 10^s^,second_of_time,430,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-aa98492cb3f04e3bb561,340,S,,,6^m^ 10^s^,second_of_time,370,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-065246639d96b39f334f,11,uncertain after zero,,,3^m^ 0^s^,second_of_time,180,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-8f4977fa8703e9b64a9c,41,A,,,10^m^ 55^s^,second_of_time,655,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-480b381751903fc7d338,71,A,,,10^m^ 40^s^,second_of_time,640,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-671c3599f13503b9bc67,101,A,,,4^m^ 30^s^,second_of_time,270,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-4011f07996242491da4d,131,A,,,2^m^ 25^s^,second_of_time,145,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-c3935a99bc0071721545,161,A,,,9^m^ 20^s^,second_of_time,560,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-44ab06aedad74231f7a4,191,A,,,19^m^ 20^s^,second_of_time,1160,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-addb5032c1154e0b82f4,221,A,,,24^m^ 15^s^,second_of_time,1455,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-94ea62e02f2cee165ac6,251,A,,,17^m^ 35^s^,second_of_time,1055,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-35445b8e8edd5a99e009,281,A,,,3^m^ 5^s^,second_of_time,185,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-46d4abfc967f11fcadcd,311,S,,,7^m^ 20^s^,second_of_time,440,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-b9e13a8b37de53451d35,341,S,,,6^m^ 0^s^,second_of_time,360,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-14f55cfaf774c2d90b2d,12,uncertain after zero,,,3^m^ 20^s^,second_of_time,200,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-97f165e74eb8dc10df05,42,A,,,11^m^ 5^s^,second_of_time,665,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-1d51ede2a627f000950f,72,A,,,10^m^ 30^s^,second_of_time,630,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-a5c322eb27c5ec7b58ed,102,A,,,4^m^ 20^s^,second_of_time,260,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-8735ab81c1fbf56b2aa9,132,A,,,2^m^ 30^s^,second_of_time,150,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-9237ca726bff1b1b2be1,162,A,,,9^m^ 40^s^,second_of_time,580,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-41f6f9f8fb121517d614,192,A,,,19^m^ 40^s^,second_of_time,1180,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-8c728eac947eeb9cb686,222,A,,,24^m^ 10^s^,second_of_time,1450,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-ad3ceeb7ec9796679975,252,A,,,17^m^ 10^s^,second_of_time,1030,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-791fcf7ae041300dcdb9,282,A,,,2^m^ 35^s^,second_of_time,155,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-70fa32e65252c209afeb,312,S,,,7^m^ 30^s^,second_of_time,450,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-165559ac6b821d101d81,342,S,,,4^m^ 50^s^ [recte: 5^m^ 50^s^],second_of_time,350,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-dc277facf243ea4bce8a,13,uncertain after zero,,,3^m^ 40^s^,second_of_time,220,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-6e6d1eb60f7028efbb7a,43,A,,,11^m^ 10^s^,second_of_time,670,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-d187383c83b56db3d831,73,A,,,10^m^ 20^s^,second_of_time,620,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-c072f44e6a56fc62d37e,103,A,,,4^m^ 10^s^,second_of_time,250,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-5d18c0b54f17c03f8bca,133,A,,,2^m^ 35^s^,second_of_time,155,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-27ae8023204cfccfd0ee,163,A,,,10^m^ 0^s^,second_of_time,600,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-45ab85b1280856a8a2ff,193,A,,,20^m^ 0^s^,second_of_time,1200,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-94a1f5ec2088520f645a,223,A,,,24^m^ 5^s^,second_of_time,1445,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-54a3955707ef7f57f62c,253,A,,,16^m^ 45^s^,second_of_time,1005,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-bee08c7d25cf4209ff3e,283,A,,,2^m^ 5^s^,second_of_time,125,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-3a23eda540dd21c55273,313,S,,,7^m^ 40^s^,second_of_time,460,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-4d548d996e7aa9d25dd7,343,S,,,5^m^ 40^s^,second_of_time,340,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-15119616e0ccee8fb946,14,uncertain after zero,,,4^m^ 0^s^,second_of_time,240,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-2102c3fbeff25d4b65a7,44,A,,,11^m^ 15^s^,second_of_time,675,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-46b4684b434554e892db,74,A,,,10^m^ 10^s^,second_of_time,610,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-d930f7fc56d35b23b57b,104,A,,,4^m^ 0^s^,second_of_time,240,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-31c2159f346bd72c42d2,134,A,,,2^m^ 40^s^,second_of_time,160,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-63f8944db8ed0c240dee,164,A,,,10^m^ 20^s^,second_of_time,620,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-87aa98db06bf00d4d61e,194,A,,,20^m^ 20^s^,second_of_time,1220,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-f147b1ca9fbbf0b26183,224,A,,,24^m^ 0^s^,second_of_time,1440,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-33904317edba0b8d63ee,254,A,,,16^m^ 20^s^,second_of_time,980,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-5c372ebd1356ea0753af,284,A,,,1^m^ 40^s^,second_of_time,100,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-d99a338eb4d46e5c04b3,314,S,,,7^m^ 45^s^,second_of_time,465,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-beefaf4ceee84810e745,344,S,,,5^m^ 30^s^,second_of_time,330,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-895651f568930bba882f,15,uncertain after zero,,,4^m^ 20^s^,second_of_time,260,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-179164992f42de2585fc,45,A,,,11^m^ 20^s^,second_of_time,680,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-c1691b95df2577090c4c,75,A,,,10^m^ 0^s^,second_of_time,600,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-a78fe148be844f43b26e,105,A,,,3^m^ 50^s^,second_of_time,230,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-1cf9f074d8191acaf183,135,A,,,2^m^ 45^s^,second_of_time,165,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-e393a3dcbe6046b6b2f7,165,A,,,10^m^ 40^s^,second_of_time,640,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-eed59e6b2589aafd7deb,195,A,,,20^m^ 40^s^,second_of_time,1240,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-28e6db71b1ee3d8781bb,225,A,,,23^m^ 55^s^,second_of_time,1435,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-8b35fda3f9ff1781eaa4,255,A,,,15^m^ 55^s^,second_of_time,955,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-4db942bbb5ff3ccfe04f,285,A,,,1^m^ 15^s^,second_of_time,75,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-b8760f011c23a96044cd,315,S,,,7^m^ 50^s^,second_of_time,470,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-419e86e8f7eb9e5fd0d7,345,S,,,5^m^ 15^s^,second_of_time,315,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-d548238814cf73169ef1,16,uncertain after zero,,,4^m^ 40^s^,second_of_time,280,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-65e3184ba29671a90617,46,A,,,11^m^ 25^s^,second_of_time,685,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-d31e605fe89f7e18ed82,76,A,,,9^m^ 50^s^,second_of_time,590,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-d9393ef8f7461d4afffb,106,A,,,3^m^ 40^s^,second_of_time,220,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-54e238de989ff191897d,136,A,,,2^m^ 50^s^,second_of_time,170,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-fbb376dc294d1a35f4e8,166,A,,,11^m^ 0^s^,second_of_time,660,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-605e1593c443b4f35370,196,A,,,21^m^ 0^s^,second_of_time,1260,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-ad6dd5b88c9d627f7a20,226,A,,,23^m^ 50^s^,second_of_time,1430,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-2979a876994b56d27eff,256,A,,,15^m^ 30^s^,second_of_time,930,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-cefd50016c1d99b3b41f,286,A,,,0^m^ 50^s^,second_of_time,50,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-58ff70f4267112906c4f,316,S,,,5^m^ 55^s^ [recte: 7^m^ 55^s^],second_of_time,475,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-1266cbf3b5fa8ac65af3,346,S,,,5^m^ 0^s^,second_of_time,300,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-3addeb7e1c253ac9c47e,17,uncertain after zero,,,5^m^ 0^s^,second_of_time,300,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-9a38797ca5de7ba03839,47,A,,,11^m^ 30^s^,second_of_time,690,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-f54a7a472efac482a67b,77,A,,,9^m^ 40^s^,second_of_time,580,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-e4aa4eecfac189b09fbb,107,A,,,3^m^ 30^s^,second_of_time,210,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-dee620acee0592a55628,137,A,,,2^m^ 55^s^,second_of_time,175,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-c8dbfd30010f0e96cc8a,167,A,,,11^m^ 20^s^,second_of_time,680,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-96a8806c04519d72e102,197,A,,,21^m^ 20^s^,second_of_time,1280,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-a81d133fa20c8042486d,227,A,,,23^m^ 45^s^,second_of_time,1425,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-0348646b391b3e99f466,257,A,,,15^m^ 5^s^,second_of_time,905,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-512411ed6ee5db16e857,287,A,,,0^m^ 25^s^,second_of_time,25,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-e9c91c1c5ed7c430aedc,317,S,,,8^m^ 0^s^,second_of_time,480,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-2d08d59c2e9e9769f248,347,S,,,4^m^ 45^s^,second_of_time,285,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-85c646b68ed8b283fa5c,18,uncertain after zero,,,5^m^ 20^s^,second_of_time,320,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-a07680e08de78ecf8a69,48,A,,,11^m^ 35^s^,second_of_time,695,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-dd50b495eb2cd3314d1a,78,A,,,9^m^ 30^s^,second_of_time,570,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-f14838c658a174373c7c,108,A,,,3^m^ 20^s^,second_of_time,200,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-483152c8b13d39ad7561,138,A,,,3^m^ 0^s^,second_of_time,180,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-099563e995d06e7965c8,168,A,,,11^m^ 40^s^,second_of_time,700,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-0fc5631e63415125de5d,198,A,,,21^m^ 35^s^,second_of_time,1295,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-5ce0149805748c7193d1,228,A,,,23^m^ 40^s^,second_of_time,1420,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-089bea20750c879aa044,258,A,,,14^m^ 35^s^,second_of_time,875,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-bc967a6f468174c0f934,288,A,,,0^m^ 0^s^,second_of_time,0,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-ae3abd7b44f372b34d7b,318,S,,,8^m^ 5^s^,second_of_time,485,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-38cebaa4386a6b27eea1,348,S,,,4^m^ 30^s^,second_of_time,270,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-57c8c4c28fed49865396,19,uncertain after zero,,,5^m^ 40^s^,second_of_time,340,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-359d1f46ff1276c987bd,49,A,,,11^m^ 40^s^,second_of_time,700,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-75f8ccc31a65a1df627f,79,A,,,9^m^ 20^s^,second_of_time,560,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-df0c69c040d7d2718dad,109,A,,,3^m^ 10^s^,second_of_time,190,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-e4361cff5d6f7d9a35e7,139,A,,,3^m^ 10^s^,second_of_time,190,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-959fe540e5df493299ef,169,A,,,12^m^ 0^s^,second_of_time,720,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-0d529b570aa60bec1747,199,A,,,21^m^ 50^s^,second_of_time,1310,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-836e5b7e092b141d920b,229,A,,,23^m^ 35^s^,second_of_time,1415,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-ed39f0d48c3e4c3b676c,259,A,,,14^m^ 5^s^,second_of_time,845,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-10903ce064bb5110be4d,289,uncertain after zero,,,0^m^ 25^s^,second_of_time,25,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-888e2ce05849b11ceb24,319,S,,,8^m^ 10^s^,second_of_time,490,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-8abeb712f670059b00dc,349,S,,,4^m^ 15^s^,second_of_time,255,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-bd0a4c6bb5058e869ea7,20,uncertain after zero,,,6^m^ 0^s^,second_of_time,360,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-13af43de9ab87f866526,50,A,,,11^m^ 45^s^,second_of_time,705,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-37634591d1e224db27e2,80,A,,,9^m^ 10^s^,second_of_time,550,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-3e30b491ca4298334a87,110,A,,,3^m^ 0^s^,second_of_time,180,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-695d0d66b9f109817aa3,140,A,,,3^m^ 20^s^,second_of_time,200,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-68e1c88ca00e77584f03,170,A,,,12^m^ 20^s^,second_of_time,740,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-0caa30e65152bf84562f,200,A,,,22^m^ 5^s^,second_of_time,1325,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-da97ef96a3e93ba3a9ae,230,A,,,22^m^ 30^s^ [recte: 23^m^ 30^s^],second_of_time,1410,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-7a66574b8d687a0c81c4,260,A,,,13^m^ 35^s^,second_of_time,815,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-7336a0026a4924f44d94,290,uncertain after zero,,,0^m^ 50^s^,second_of_time,50,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-4943e5a9533fd51ae24d,320,S,,,8^m^ 10^s^,second_of_time,490,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-95f39baf20c611b3b022,350,S,,,4^m^ 0^s^,second_of_time,240,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-e8b364155b8569707456,21,uncertain after zero,,,6^m^ 15^s^,second_of_time,375,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-1b014e6650cd13dff05e,51,A,,,11^m^ 50^s^,second_of_time,710,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-a7e465fd01faa7870b8d,81,A,,,9^m^ 0^s^,second_of_time,540,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-65fd41c9512372305f3e,111,A,,,2^m^ 50^s^,second_of_time,170,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-4e9606470103d73836f7,141,A,,,3^m^ 30^s^,second_of_time,210,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-ae478b0b02fa600c2c54,171,A,,,12^m^ 40^s^,second_of_time,760,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-69dfd7e0c79a44386395,201,A,,,22^m^ 20^s^,second_of_time,1340,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-7ae84a02fe50e7f6441e,231,A,,,23^m^ 25^s^,second_of_time,1405,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-bbf31c82f45c97aca051,261,A,,,13^m^ 5^s^,second_of_time,785,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-e10bb50b7ec45422cd22,291,uncertain after zero,,,1^m^ 15^s^,second_of_time,75,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-53c1c5d2f7e3e792d448,321,S,,,8^m^ 10^s^,second_of_time,490,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-33b48215c9c39fd29768,351,S,,,3^m^ 40^s^,second_of_time,220,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-b81acd897b37de6d39c5,22,uncertain after zero,,,6^m^ 30^s^,second_of_time,390,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-2de2f5fc03b833751ac5,52,A,,,11^m^ 55^s^,second_of_time,715,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-aafa1d0d48369d41dac6,82,A,,,8^m^ 50^s^,second_of_time,530,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-050fd58cce764b0ee6f9,112,A,,,2^m^ 40^s^,second_of_time,160,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-58873af573eb58f62644,142,A,,,3^m^ 40^s^,second_of_time,220,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-6557e76d4109e485043b,172,A,,,13^m^ 0^s^,second_of_time,780,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-4125bb5409e123fea5d5,202,A,,,22^m^ 35^s^,second_of_time,1355,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-60b6f0ca992f488cb814,232,A,,,23^m^ 15^s^,second_of_time,1395,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-e35448752d31ff08bf84,262,A,,,12^m^ 35^s^,second_of_time,755,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-16802cfd02cdb78010f2,292,uncertain after zero,,,1^m^ 40^s^,second_of_time,100,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-39aa458468dd3fcd1648,322,S,,,8^m^ 10^s^,second_of_time,490,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-dece5c930d7336f91105,352,S,,,3^m^ 20^s^,second_of_time,200,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-86b1c8587d2c6d12da0f,23,uncertain after zero,,,6^m^ 4,second_of_time,364,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-fe05f4b9fd074cc81504,53,A,,,12^m^ 0^s^,second_of_time,720,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-a736489e6b87e097561f,83,A,,,8^m^ 40^s^,second_of_time,520,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-b36331d4c8a4ab8a49a0,113,A,,,2^m^ 35^s^,second_of_time,155,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-989af54de858b86aed70,143,A,,,3^m^ 50^s^,second_of_time,230,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-1113be9150ecb91bf2b4,173,A,,,13^m^ 20^s^,second_of_time,800,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-e1c5fae265ec480652a5,203,A,,,22^m^ 45^s^,second_of_time,1365,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-4c7f222fc675fd72f818,233,A,,,23^m^ 5^s^,second_of_time,1385,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-11de645dc188f83824f4,263,A,,,12^m^ 5^s^,second_of_time,725,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-5e82232f7f1911f8e974,293,uncertain after zero,,,2^m^ 5^s^,second_of_time,125,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-16ca98057a6529546402,323,S,,,8^m^ 10^s^,second_of_time,490,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-71424782a47538f99c4c,353,S,,,3^m^ 0^s^,second_of_time,180,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-6570572e7880242737ac,24,uncertain after zero,,,7^m^ 0^s^,second_of_time,420,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-71880b8abc9732469b40,54,A,,,12^m^ 0^s^,second_of_time,720,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-2fcc0b43b743f02d7ee2,84,A,,,8^m^ 30^s^,second_of_time,510,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-a2899f9d17c3b074f2e1,114,A,,,2^m^ 30^s^,second_of_time,150,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-cd3f64c352023bc4f924,144,A,,,4^m^ 0^s^,second_of_time,240,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-f5f6d98623f7b1eb2123,174,A,,,13^m^ 40^s^,second_of_time,820,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-373fd17babaed14fafbf,204,A,,,22^m^ 55^s^,second_of_time,1375,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-04386d596a3793df6933,234,A,,,22^m^ 55^s^,second_of_time,1375,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-ac0e55b4bab8daba4e44,264,A,,,11^m^ 35^s^,second_of_time,695,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-9ecb9de20d891d117e17,294,uncertain after zero,,,2^m^ 30^s^,second_of_time,150,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-2359570ad042a6e27ad1,324,S,,,8^m^ 5^s^,second_of_time,485,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-8249cff7dfc7e1c3320c,354,S,,,2^m^ 40^s^,second_of_time,160,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-5d029e2f23db3c67f0e8,25,uncertain after zero,,,7^m^ 15^s^,second_of_time,435,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-dc419cc33c4ed6c08789,55,A,,,12^m^ 0^s^,second_of_time,720,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-dc613aa82bb429226b77,85,A,,,8^m^ 15^s^,second_of_time,495,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-adde5f243051fa4f23c6,115,A,,,2^m^ 25^s^,second_of_time,145,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-989efe27a2b9eb2db81c,145,A,,,4^m^ 15^s^,second_of_time,255,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-0a5ebbbfba3fbebc129c,175,A,,,14^m^ 0^s^,second_of_time,840,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-5a509a5bd5df7cb1f140,205,A,,,23^m^ 5^s^,second_of_time,1385,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-45aba3eb5f5f343abc92,235,A,,,22^m^ 45^s^,second_of_time,1365,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-e25553571b57535e9816,265,A,,,11^m^ 5^s^,second_of_time,665,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-3f45573cd2b49cdf7e8b,295,uncertain after zero,,,2^m^ 55^s^,second_of_time,175,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-9ce471531ce18ca64e5e,325,S,,,8^m^ 0^s^,second_of_time,480,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-5924b2f9f5b0ecd15ed3,355,S,,,2^m^ 20^s^,second_of_time,140,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-a2b06a2ad101afccc504,26,uncertain after zero,,,7^m^ 30^s^,second_of_time,450,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-751029681b9527711000,56,A,,,12^m^ 0^s^,second_of_time,720,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-f0d9f308aa78c9176b1d,86,A,,,8^m^ 0^s^,second_of_time,480,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-015391a5f4cefb72080d,116,A,,,2^m^ 20^s^,second_of_time,140,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-baf03e16ac534a22904a,146,A,,,4^m^ 30^s^,second_of_time,270,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-ed63a858a7852c9e654f,176,A,,,14^m^ 20^s^,second_of_time,860,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-3c7376bed6abd0075e99,206,A,,,23^m^ 15^s^,second_of_time,1395,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-f1c337ac8e1e503d22e0,236,A,,,22^m^ 30^s^,second_of_time,1350,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-8a256f2a39b1a2571a43,266,A,,,10^m^ 35^s^,second_of_time,635,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-8a467dbbc07d5076a239,296,uncertain after zero,,,3^m^ 15^s^,second_of_time,195,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-a082fde3a56a78a31494,326,S,,,7^m^ 55^s^,second_of_time,475,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-ac7524eee30c967592de,356,S,,,2^m^ 0^s^,second_of_time,120,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-269649a25376b2065f4f,27,uncertain after zero,,,7^m^ 45^s^,second_of_time,465,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-ae83d41220f1a6ce5045,57,A,,,12^m^ 0^s^,second_of_time,720,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-626e6d84ab19b8f2775a,87,A,,,7^m^ 45^s^,second_of_time,465,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-550ab5718e3fa61bc7cf,117,A,,,2^m^ 15^s^,second_of_time,135,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-d7db1ddb3cccd28e8855,147,A,,,4^m^ 45^s^,second_of_time,285,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-2fa790741996113ee753,177,A,,,14^m^ 40^s^,second_of_time,880,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-e224f8a1ca026e6ccd8f,207,A,,,23^m^ 25^s^,second_of_time,1405,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-f4db755ac7d339e7b881,237,A,,,22^m^ 15^s^,second_of_time,1335,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-997fb356c11a497c1dc3,267,A,,,10^m^ 5^s^,second_of_time,605,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-fd80078493af747de296,297,uncertain after zero,,,3^m^ 35^s^,second_of_time,215,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-0089c5c50865adedfe29,327,S,,,7^m^ 50^s^,second_of_time,470,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-25dd1b62e7a4e800bc7d,357,S,,,1^m^ 40^s^,second_of_time,100,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-eb254de7fc19c8ed25eb,28,uncertain after zero,,,8^m^ 0^s^,second_of_time,480,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-5d17eca8b51e50c074a9,58,A,,,11^m^ 55^s^,second_of_time,715,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-4049da9485e03b1eee0c,88,A,,,7^m^ 30^s^,second_of_time,450,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-7d7b091fb002036d6caf,118,A,,,2^m^ 10^s^,second_of_time,130,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-e63d061083dacad81d09,148,A,,,5^m^ 0^s^,second_of_time,300,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-85f120fbcc08a3070a97,178,A,,,15^m^ 0^s^,second_of_time,900,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-7df804efadca2a4daf22,208,A,,,23^m^ 30^s^,second_of_time,1410,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-84c49d9917a990cb02a2,238,A,,,22^m^ 0^s^,second_of_time,1320,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-6cc59fe4f665dd74cd49,268,A,,,9^m^ 35^s^,second_of_time,575,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-5fa0ab72bf62ce646e41,298,uncertain after zero,,,3^m^ 55^s^,second_of_time,235,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-419dfc85c4d147aaed09,328,S,,,7^m^ 45^s^,second_of_time,465,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-6133d10fbcb308005f0f,358,S,,,1^m^ 20^s^,second_of_time,80,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-c130b6d774b47110620d,29,uncertain after zero,,,8^m^ 15^s^,second_of_time,495,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-a5879ac7e324dd51e698,59,A,,,11^m^ 50^s^,second_of_time,710,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-aa105ae2381b542961c7,89,A,,,7^m^ 15^s^,second_of_time,435,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-329f50515c8c539afcd2,119,A,,,2^m^ 5^s^,second_of_time,125,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-9cc1998f504724b7995a,149,A,,,5^m^ 20^s^,second_of_time,320,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-f1fc88d3039d831e7e69,179,A,,,15^m^ 20^s^,second_of_time,920,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-219fb145b6f90435deb2,209,A,,,23^m^ 35^s^,second_of_time,1415,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-1277f4ee34d0d77903a8,239,A,,,21^m^ 40^s^,second_of_time,1300,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-df7b9bb7d4a658fe221c,269,A,,,9^m^ 5^s^,second_of_time,545,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-467531f2cd18df3e3748,299,uncertain after zero,,,4^m^ 15^s^,second_of_time,255,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-6c251c1881b508674e8a,329,S,,,7^m^ 40^s^,second_of_time,460,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-6758a27ecc02d07824eb,359,S,,,1^m^ 0^s^,second_of_time,60,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-b9c96578735209801b89,30,uncertain after zero,,,8^m^ 30^s^,second_of_time,510,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-7b952d835df6c9a4cbe5,60,A,,,11^m^ 45^s^,second_of_time,705,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-1f242804b78a894a737e,90,A,,,7^m^ 0^s^,second_of_time,420,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-3c89ab7e19dc57c7b120,120,A,,,2^m^ 0^s^,second_of_time,120,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-72620ab8b1e0d6668fb1,150,A,,,5^m^ 40^s^,second_of_time,340,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-04466783a5e10df9b390,180,A,,,15^m^ 40^s^,second_of_time,940,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-b4c72244e2ac240606ac,210,A,,,23^m^ 40^s^,second_of_time,1420,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-6988bdb6706aee579c39,240,A,,,21^m^ 20^s^,second_of_time,1280,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-04be50fb80c6b78fe0c9,270,A,,,8^m^ 35^s^,second_of_time,515,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-ac1624232d05504759f7,300,uncertain after zero,,,4^m^ 35^s^,second_of_time,275,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-506992f2c9ed3d49bb54,330,S,,,7^m^ 35^s^,second_of_time,455,exact
+Origanus Tychonic,clock_correction,100,assertion-soriganus-ephemerides-brandenburgicae-2a96dee1a3ce68f5cd9e,360,S,,,0^m^ 40^s^,second_of_time,40,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-fd47c377c6cb90971572,0,S,,23.505555555555556,0 | 0 | 0,second_of_time,0,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-c95295ff4705e18319d5,30,S,,23.505555555555556,8 | 23 | 8,second_of_time,7547/15,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-eaef7495c3b7935643aa,60,S,,23.505555555555556,8 | 45 | 29,second_of_time,31529/60,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-02623990807ef215c7ed,1,S,,23.505555555555556,0 | 19 | 52,second_of_time,298/15,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-32e385ffcc1986539a31,31,S,,23.505555555555556,8 | 33 | 31,second_of_time,30811/60,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-979a0f53e28b37177e7d,61,S,,23.505555555555556,8 | 45 | 10,second_of_time,3151/6,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-63ca14feccce4180d305,2,S,,23.505555555555556,0 | 39 | 41,second_of_time,2381/60,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-fd3f527c54f647d2f923,32,S,,23.505555555555556,8 | 39 | 29,second_of_time,31169/60,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-8798dc384c5ad9613f0d,62,S,,23.505555555555556,8 | 24 | 24,second_of_time,2522/5,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-6df9ab79934acebc6bb4,3,S,,23.505555555555556,0 | 59 | 30,second_of_time,119/2,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-70c40b9adac02b7582a9,33,S,,23.505555555555556,8 | 52 | 44,second_of_time,7991/15,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-bc37416fe67b80f075bc,63,S,,23.505555555555556,8 | 12 | 50,second_of_time,2957/6,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-89ad52011b3c3a9eae86,4,S,,23.505555555555556,1 | 19 | 11,second_of_time,4751/60,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-bb21270af360ca9e2809,34,S,,23.505555555555556,9 | 1 | 30,second_of_time,1083/2,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-226d3fec03d281237145,64,S,,23.505555555555556,8 | 0 | 24,second_of_time,2402/5,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-cad447f31e45cc2851df,5,S,,23.505555555555556,1 | 38 | 51,second_of_time,1977/20,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-5dd8a39c37730ff23779,35,S,,23.505555555555556,9 | 9 | 29,second_of_time,32969/60,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-f4becf08ea667f1ebe63,65,S,,23.505555555555556,7 | 47 | 7,second_of_time,28027/60,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-b112af70d0c78f4560da,6,S,,23.505555555555556,1 | 58 | 24,second_of_time,592/5,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-95a2b292fe238e63eed4,36,S,,23.505555555555556,9 | 16 | 48,second_of_time,2784/5,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-da55fcf9e82cbb1606ae,66,S,,23.505555555555556,7 | 33 | 37,second_of_time,27217/60,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-abf923d987dae2b04761,7,S,,23.505555555555556,2 | 17 | 50,second_of_time,827/6,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-486a7b46e5d5fe8177b1,37,S,,23.505555555555556,9 | 23 | 34,second_of_time,16907/30,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-1c408cd6b13455ed80d0,67,S,,23.505555555555556,7 | 19 | 36,second_of_time,2198/5,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-9e53e408121ea3631898,8,S,,23.505555555555556,2 | 37 | 7,second_of_time,9427/60,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-3e46864b910a90436626,38,S,,23.505555555555556,9 | 29 | 46,second_of_time,17093/30,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-84c4978b8c9ee8e00b2b,68,S,,23.505555555555556,7 | 4 | 54,second_of_time,4249/10,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-8d050f72c73a529b7ec3,9,S,,23.505555555555556,2 | 56 | 12,second_of_time,881/5,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-2410aa86df00a282a9ef,39,S,,23.505555555555556,9 | 34 | 20,second_of_time,1723/3,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-1707c78550f65cd2bf77,69,S,,23.505555555555556,6 | 49 | 41,second_of_time,24581/60,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-252c5416c84c9484c364,40,S,,23.505555555555556,9 | 39 | 40,second_of_time,1739/3,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-e7a8579c0d80bd5b0010,70,S,,23.505555555555556,6 | 33 | 58,second_of_time,11819/30,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-806c10a9b2a0095a4525,10,S,,23.505555555555556,2 [recte: 3] | 15 | 4,second_of_time,2926/15,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-d946df3a8e055a9967dd,11,S,,23.505555555555556,3 | 33 | 42,second_of_time,2137/10,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-8fc5a33dc2e57a2984ef,41,S,,23.505555555555556,9 | 44 | 3,second_of_time,11681/20,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-f9b926a9e7c36294b4ae,71,S,,23.505555555555556,6 | 17 | 34,second_of_time,11327/30,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-38aa63928bac45ad1992,12,S,,23.505555555555556,3 | 52 | 10,second_of_time,1393/6,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-c7ec854e3e649891d529,42,S,,23.505555555555556,9 | 47 | 22,second_of_time,17621/30,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-b4451466bf3b885a37b2,72,S,,23.505555555555556,6 | 0 | 56,second_of_time,5414/15,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-747e019f2212992da6e2,13,S,,23.505555555555556,4 | 10 | 2,second_of_time,7501/30,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-8b34e76c1cadd7f946b2,43,S,,23.505555555555556,9 | 51 | 22,second_of_time,17741/30,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-e6c59688996dab2ef76d,73,S,,23.505555555555556,5 | 43 | 51,second_of_time,6877/20,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-d0a9dea17c767cd2f29f,14,S,,23.505555555555556,4 | 27 | 55,second_of_time,3215/12,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-0493b359fc0d27de281f,44,S,,23.505555555555556,9 | 52 | 54,second_of_time,5929/10,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-44164984264d6a72731a,74,S,,23.505555555555556,5 | 25 | 30,second_of_time,651/2,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-576013f7abe922734b91,15,S,,23.505555555555556,4 | 46 | 44,second_of_time,4301/15,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-a4de5a21d5a15414df01,45,S,,23.505555555555556,9 | 53 | 10,second_of_time,3559/6,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-71a3527c1ca3babceee2,75,S,,23.505555555555556,5 | 7 | 53,second_of_time,18473/60,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-3310fbfcbca7d5e33432,16,S,,23.505555555555556,5 | 2 | 53,second_of_time,18173/60,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-bfccb889ff8cab89dbe4,46,S,,23.505555555555556,9 | 55 | 45,second_of_time,2383/4,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-fc3b17c2556381d8e599,76,S,,23.505555555555556,4 | 49 | 16,second_of_time,4339/15,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-b1ff03c8231523a9943a,17,S,,23.505555555555556,5 | 19 | 59,second_of_time,19199/60,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-70f601d72d485063ec51,47,S,,23.505555555555556,9 | 53 | 42,second_of_time,5937/10,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-c74a0f41aa51b52d4773,77,S,,23.505555555555556,4 | 30 | 18,second_of_time,2703/10,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-f9bc1a85955e802b3a7f,18,S,,23.505555555555556,5 | 36 | 40,second_of_time,1010/3,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-a726489f46b6436c869f,48,S,,23.505555555555556,9 | 52 | 50,second_of_time,3557/6,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-94fc28cc9ff113975bf5,78,S,,23.505555555555556,4 | 10 | 54,second_of_time,2509/10,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-84e09be474e77edcb032,19,S,,23.505555555555556,5 | 53 | 2,second_of_time,10591/30,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-6d77a3c517fe50dd7355,49,S,,23.505555555555556,9 | 50 | 29,second_of_time,35429/60,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-550beba1d3b14230bb42,79,S,,23.505555555555556,3 | 51 | 18,second_of_time,2313/10,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-b01434bea47e1c3311d3,20,S,,23.505555555555556,6 | 8 | 43,second_of_time,22123/60,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-1aa5756e86dcf9432d77,50,S,,23.505555555555556,9 | 48 | 46,second_of_time,17663/30,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-ac74bd48ac33186abdca,80,S,,23.505555555555556,3 | 31 | 17,second_of_time,12677/60,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-82cea622d5b71da15a66,21,S,,23.505555555555556,6 | 23 | 37,second_of_time,23017/60,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-0f3743ab4cbcaf45e11e,51,S,,23.505555555555556,9 | 45 | 27,second_of_time,11709/20,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-755eff48415ff4cd0c3d,81,S,,23.505555555555556,3 | 11 | 9,second_of_time,3823/20,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-50f696c5561812970311,22,S,,23.505555555555556,6 | 39 | 22,second_of_time,11981/30,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-9051d04154a1e81e9c21,52,S,,23.505555555555556,9 | 41 | 59,second_of_time,34919/60,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-56843eb6cbe02ae97cea,82,S,,23.505555555555556,2 | 50 | 33,second_of_time,3411/20,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-6aa943813fef621d2168,23,S,,23.505555555555556,6 | 53 | 59,second_of_time,24839/60,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-7465cce376741db1291a,53,S,,23.505555555555556,9 | 37 | 20,second_of_time,1732/3,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-330890010ab88c1a24aa,83,S,,23.505555555555556,2 | 29 | 48,second_of_time,749/5,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-8ba57f55871b10ce8c5f,24,S,,23.505555555555556,7 | 8 | 2,second_of_time,12841/30,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-9dc0fd56afc2dd11763a,54,S,,23.505555555555556,9 | 32 | 9,second_of_time,11443/20,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-77e3d41ce0d8d4569e1e,84,S,,23.505555555555556,2 | 8 | 23,second_of_time,7703/60,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-f6ef877b813c7e172970,25,S,,23.505555555555556,7 | 21 | 43,second_of_time,26503/60,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-6ccb750f70b0dcf9f39d,55,S,,23.505555555555556,9 | 26 | 1,second_of_time,33961/60,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-9c2dd5c3a621477826b2,85,S,,23.505555555555556,1 | 47 | 14,second_of_time,3217/30,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-5adb9b294f927c6e3327,26,S,,23.505555555555556,7 | 29 | 6,second_of_time,4491/10,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-ef680acf1cc10ad496bf,56,S,,23.505555555555556,9 | 23 | 22,second_of_time,16901/30,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-eec09580ff3097e8e4c2,86,S,,23.505555555555556,1 | 26 | 18,second_of_time,863/10,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-8d0244a577c6d72cc96e,27,S,,23.505555555555556,7 | 51 | 38,second_of_time,14149/30,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-fd231e7e829d4fa90153,57,S,,23.505555555555556,9 | 11 | 52,second_of_time,8278/15,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-0824c832a678fb00a057,87,S,,23.505555555555556,1 | 4 | 54,second_of_time,649/10,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-1ad2ca3f99a37e61b5f0,28,S,,23.505555555555556,8 | 0 | 28,second_of_time,7207/15,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-a3f1a7e31bd3add26e49,58,S,,23.505555555555556,9 | 3 | 50,second_of_time,3263/6,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-4e11e074b07d09f518fd,88,S,,23.505555555555556,0 | 43 | 12,second_of_time,216/5,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-9c16d5d0b5a329bc19ee,29,S,,23.505555555555556,8 | 12 | 2,second_of_time,14761/30,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-b96014010ea177e18932,59,S,,23.505555555555556,8 | 54 | 51,second_of_time,10697/20,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-e007521758d6ec7acd4b,89,S,,23.505555555555556,0 | 21 | 41,second_of_time,1301/60,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-0e78b0c145bf2994a8d9,30,S,,23.505555555555556,8 | 23 | 8,second_of_time,7547/15,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-91d872936ffb20394e79,60,S,,23.505555555555556,8 | 45 | 29,second_of_time,31529/60,exact
+Riccioli obliquity,clock_correction,8,assertion-sriccioli-astronomia-reformata-24e0049d53ebb37f38c6,90,S,,23.505555555555556,0 | 0 | 0,second_of_time,0,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-afb36273eb5937b5ed96,0,S,,,0 | 0,second_of_time,0,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-3cebab62ed3a40b9f2f2,30,S,,,2 | 3,second_of_time,123,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-af9442a21fd95b574871,60,S,,,3 | 32,second_of_time,212,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-ec01e0a5dd258cd49bcd,1,S,,,0 | 4,second_of_time,4,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-ef37dcf778ce829f1750,31,S,,,2 | 7,second_of_time,127,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-542713da6b5050dc1c7e,61,S,,,3 | 34,second_of_time,214,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-9f3cd08e8bfe249353fe,2,S,,,0 | 8,second_of_time,8,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-cd3f51c87b7278af35f1,32,S,,,2 | 10,second_of_time,130,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-3cb71123a04544aa5a3e,62,S,,,3 | 36,second_of_time,216,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-5ae6a2e4467518fe6803,3,S,,,0 | 13,second_of_time,13,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-06dea30b9683213b430d,33,S,,,2 | 14,second_of_time,134,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-cafd7cd0b536b6f140a7,63,S,,,3 | 38,second_of_time,218,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-558cbfd3814d777d8d63,4,S,,,0 | 17,second_of_time,17,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-8647791d53d2b85c0480,34,S,,,2 | 17,second_of_time,137,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-7bb56a243ecc2df65dde,64,S,,,3 | 40,second_of_time,220,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-4e0fe423a746ba86e4ef,5,S,,,0 | 21,second_of_time,21,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-43381cde5d08c4d8c62d,35,S,,,2 | 21,second_of_time,141,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-0ec0575e2fd6ba79a339,65,S,,,3 | 42,second_of_time,222,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-280385b4c769511952cd,6,S,,,0 | 26,second_of_time,26,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-af02eae9f62abae90e9b,36,S,,,2 | 24,second_of_time,144,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-df987894677820d109a4,66,S,,,3 | 44,second_of_time,224,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-d7192e0de08b880c04d9,7,S,,,0 | 30,second_of_time,30,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-97dd1c23d73feb6fc675,37,S,,,2 | 28,second_of_time,148,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-d155320a7b6bf515b0b3,67,S,,,3 | 46,second_of_time,226,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-68799bdaf08acb608e2c,8,S,,,0 | 34,second_of_time,34,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-b14a9fe9cc32f0fe886f,38,S,,,2 | 31,second_of_time,151,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-27f1513a851ef00a07e7,68,S,,,3 | 47,second_of_time,227,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-98fb79829b61449c89ea,9,S,,,0 | 38,second_of_time,38,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-1a7221105387e604cff6,39,S,,,2 | 34,second_of_time,154,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-e2a1cff3c0b66346a06f,69,S,,,3 | 49,second_of_time,229,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-f63973ee70c17f4322eb,10,S,,,0 | 42,second_of_time,42,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-9df5c894c14b19f773a2,40,S,,,2 | 37,second_of_time,157,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-1cb96019633e2ee6a7d4,70,S,,,3 | 50,second_of_time,230,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-bf3e22bb0fe382436b99,11,S,,,0 | 46,second_of_time,46,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-4757f22281c2e03b6350,41,S,,,2 | 41,second_of_time,161,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-02aef63abee4d5c7ca0e,71,S,,,3 | 52,second_of_time,232,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-8b6a3153be20ccd550fb,12,S,,,0 | 50,second_of_time,50,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-27dd55be30bf0e82bbd3,42,S,,,2 | 44,second_of_time,164,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-94c8d87906be5bfe0f57,72,S,,,3 | 53,second_of_time,233,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-e7e1b627a0bf739a2ac3,13,S,,,0 | 55,second_of_time,55,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-1b7695c577f4d4888b44,43,S,,,2 | 47,second_of_time,167,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-4ecf1b1a102f565b07b8,73,S,,,3 | 54,second_of_time,234,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-3e943d9b462cce019c3d,14,S,,,0 | 59,second_of_time,59,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-4ee56108b4ab0a4b2623,44,S,,,2 | 50,second_of_time,170,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-dcaa72790dcb9bb4adda,74,S,,,3 | 56,second_of_time,236,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-3b269991ca97cdf9038d,15,S,,,1 | 3,second_of_time,63,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-c901eea4ac9f79efeeff,45,S,,,2 | 53,second_of_time,173,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-a7ded7cd6ce59374ab75,75,S,,,3 | 57,second_of_time,237,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-b14b4c954235e2b2887c,16,S,,,1 | 7,second_of_time,67,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-ad3db7cd6d6309acdc40,46,S,,,2 | 56,second_of_time,176,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-9e5a721c3c9f7fa5f310,76,S,,,3 | 58,second_of_time,238,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-ecae6a47618baf33e0e4,17,S,,,1 | 11,second_of_time,71,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-1c8a7fecf8c4ccef2611,47,S,,,2 | 59,second_of_time,179,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-c3ebc440d576ba055bb0,77,S,,,3 | 59,second_of_time,239,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-e3dbbf88718706baaa61,18,S,,,1 | 15,second_of_time,75,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-271254cd54aab4b1b1a4,48,S,,,3 | 2,second_of_time,182,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-616ed34f5beed88d3452,78,S,,,4 | 0,second_of_time,240,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-a4d85fb7be3ff5fed47f,19,S,,,1 | 19,second_of_time,79,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-1d72d702319798e89b68,49,S,,,3 | 5,second_of_time,185,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-355033ecf7e22cb4692d,79,S,,,4 | 1,second_of_time,241,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-f138ea44b592edfec299,20,S,,,1 | 24,second_of_time,84,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-80b5110f56decdbd96eb,50,S,,,3 | 8,second_of_time,188,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-b915207a649b908ce8ce,80,S,,,4 | 2,second_of_time,242,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-6ac626466b7a8321d231,21,S,,,1 | 28,second_of_time,88,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-41bc20aa4dbd9c02ff73,51,S,,,3 | 10,second_of_time,190,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-0cbbd1d9d9e7c1cbbc9e,81,S,,,4 | 2,second_of_time,242,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-926b611706528a61affd,22,S,,,1 | 32,second_of_time,92,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-117715ca8470fcd48ba4,52,S,,,3 | 13,second_of_time,193,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-e107ae351f842d1cb1ee,82,S,,,4 | 3,second_of_time,243,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-c649a5a141f60004760e,23,S,,,1 | 36,second_of_time,96,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-51c71bc245a65263a20e,53,S,,,3 | 16,second_of_time,196,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-2d6dbd4f35632fb71d1d,83,S,,,4 | 3,second_of_time,243,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-de6e5ff6e64519d3c9e8,24,S,,,1 | 40,second_of_time,100,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-a03c88803e103c4391b1,54,S,,,3 | 18,second_of_time,198,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-39b1749832568b67d644,84,S,,,4 | 4,second_of_time,244,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-3d328f7405ca0046fb47,25,S,,,1 | 44,second_of_time,104,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-d83305b8953e1778a6ac,55,S,,,3 | 21,second_of_time,201,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-014e21af19ec8d7854a3,85,S,,,4 | 4,second_of_time,244,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-3892db55571d8f052016,26,S,,,1 | 47,second_of_time,107,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-995b6fd0f69e808de763,56,S,,,3 | 23,second_of_time,203,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-509340589f2b369e81c2,86,S,,,4 | 4,second_of_time,244,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-334df63918bd341f9042,27,S,,,1 | 51,second_of_time,111,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-eb51ff5c0f965fd67105,57,S,,,3 | 26,second_of_time,206,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-035f8b8e8eb080497213,87,S,,,4 | 5,second_of_time,245,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-68c074b6408b7a32e5f1,28,S,,,1 | 55,second_of_time,115,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-6a091afeffce4dc2d4ed,58,S,,,3 | 28,second_of_time,208,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-c456a6faf2c76b80ecb4,88,S,,,4 | 5,second_of_time,245,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-b3b631b8feea0bc987b0,29,S,,,1 | 59,second_of_time,119,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-d0e6308ed40c482309ff,59,S,,,3 | 30,second_of_time,210,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-21bf17d1d15c6f606df3,89,S,,,4 | 5,second_of_time,245,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-6ec8d6f7b89b997c10de,30,S,,,2 | 3,second_of_time,123,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-490e850e7afa7fc2bfd0,60,S,,,3 | 32,second_of_time,212,exact
+Riccioli anomaly,clock_correction,8,assertion-sriccioli-astronomia-reformata-97c41155ae7cb84231dd,90,S,,,4 | 5,second_of_time,245,exact

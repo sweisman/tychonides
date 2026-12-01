@@ -1,0 +1,170 @@
+day,segment,role,part,side,instrument,printed_page,id,expression,arcseconds,clock_id,clock_seconds,clock_basis
+1586-11-06,after clock set,altitude,upper horn,,,36,assertion-v11-4169c165a1d5d7988d43,17° 40′,63600,assertion-v11-258f1b1058c3a417b61a,13555,from noon
+1586-11-06,after clock set,altitude,upper horn,,,36,assertion-v11-a247615537f3b728369b,17° 2½′,61350,assertion-v11-2f236138ad30b2db3567,12805,from noon
+1586-11-06,after clock set,azimuth,western,east,,36,assertion-v11-e6f7d6fa978f05a48842,28° 0′,100800,assertion-v11-38694eceff278461033a,11522,from noon
+1586-11-06,after clock set,altitude,upper horn,,,36,assertion-v11-4842caa7cb017e0a0293,17° 14¼′,62055,assertion-v11-8017792e71170df5fc13,13064,from noon
+1586-11-06,after clock set,azimuth,western,east,,36,assertion-v11-8838af42968c3a915575,26° 0′,93600,assertion-v11-9dca2e9f13e888f53f3b,12042,from noon
+1586-11-06,after clock set,altitude,upper horn,,,36,assertion-v11-b84d9af8afe3dffba52c,17° 22½′,62550,assertion-v11-b1ec7c941f6d89ca6717,13305,from noon
+1586-11-06,after clock set,azimuth,western,east,,36,assertion-v11-d2c51656bb5567bfda79,27° 0′,97200,assertion-v11-ca43f551ce33737d2319,11771,from noon
+1586-11-06,after clock set,azimuth,western,east,,36,assertion-v11-0d6e7b38b195aaf71c41,24° 0′,86400,assertion-v11-d1953c4008496e752ca8,12560,from noon
+1586-11-06,after clock set,azimuth,western,east,,36,assertion-v11-4204f3b58181f576aba9,25° 0′,90000,assertion-v11-fa88abb756b289e7eea2,12305,from noon
+1586-12-07,afternoon,azimuth,western,east,,46,assertion-v11-0ba0b2647619de337d63,40° 0′,144000,assertion-v11-39b0ee40fe07c0b51583,11977,from noon
+1586-12-07,afternoon,altitude,lower horn or lower limb,,,46,assertion-v11-d45005ec12be0f347cf8,27° 21½′,98490,assertion-v11-9f308962c4b6ffc79a7d,13870,from noon
+1586-12-07,afternoon,altitude,lower horn or lower limb,,,46,assertion-v11-f8e925a006d21aa4a0f3,28° 7¾′,101265,assertion-v11-bd5e73d35004c2fe39c0,14462,from noon
+1586-12-07,afternoon,altitude,lower horn or lower limb,,,46,assertion-v11-c1e54a86436f83c0fe7c,28° 23′,102180,assertion-v11-ead5d8380bb853d04589,14652,from noon
+1586-12-07,afternoon,azimuth,western,east,,46,assertion-v11-d57fb22cea5c66821d52,41° 0′,147600,assertion-v11-eeea1bf3073095bcf206,11740,from noon
+1586-12-07,afternoon,altitude,lower horn or lower limb,,,46,assertion-v11-af804a833d91ebde43f2,27° 49′,100140,assertion-v11-f044d83b460bba798c68,14185,from noon
+1586-12-07,afternoon,azimuth,western,east,,46,assertion-v11-c5f67342e3a3f5a4e201,39° 30′,142200,assertion-v11-fad2df27a324a1d83064,12093,from noon
+1587-08-18,morning,altitude,lower limb,,,160,assertion-v11-7a3d7d84f7f277915436,41° 25′,149100,assertion-v11-0057855b017ce1b44780,16970,from midnight
+1587-08-18,morning,altitude,lower limb,,,160,assertion-v11-42dea691e402011da790,41° 35′,149700,assertion-v11-0fddfd1a9c59f3a312d8,17100,from midnight
+1587-08-18,morning,altitude,lower limb,,,160,assertion-v11-e293a97418219dca1db2,41° 20′,148800,assertion-v11-5449856d571d4485fd90,16940,from midnight
+1587-08-18,morning,azimuth,eastern,east,,159,assertion-v11-040feefe19d5902e1698,90° 0′,324000,assertion-v11-6547853aa4dd2cf1b750,7395,from midnight
+1587-08-18,morning,altitude,lower limb,,,160,assertion-v11-3070df4e48603baf8e31,41° 30′,149400,assertion-v11-d05828caab413fd1bb1b,17030,from midnight
+1592-08-20,morning,altitude,lower,,revolving quadrant,200,assertion-v12-2d48c8ef4d9c3b362868,54 1⅚,194510,assertion-v12-1a9a0a84f066118f7441,21640,from midnight
+1592-08-20,morning,altitude,lower,,steel instrument,200,assertion-v12-2db764a1428f5f0b153e,54 2⅓,194540,assertion-v12-1a9a0a84f066118f7441,21640,from midnight
+1592-08-20,morning,altitude,upper,,steel instrument,200,assertion-v12-6f7058cf3126c57f1254,54° 34⅓′,196460,assertion-v12-1a9a0a84f066118f7441,21640,from midnight
+1592-08-20,morning,altitude,upper,,revolving quadrant,200,assertion-v12-fd941b92e050b1f11995,54° 32⅚′,196370,assertion-v12-1a9a0a84f066118f7441,21640,from midnight
+1592-08-20,morning,altitude,upper,,steel instrument,200,assertion-v12-04bea2bbbd3df046ce3a,54° 34′,196440,assertion-v12-ec0a9a6f0abb6f035521,21720,from midnight
+1592-08-20,morning,altitude,upper,,revolving quadrant,200,assertion-v12-073bcb6c22a708660f62,54° 33′,196380,assertion-v12-ec0a9a6f0abb6f035521,21720,from midnight
+1592-08-20,morning,altitude,lower,,revolving quadrant,200,assertion-v12-ad620a96c86ffdb0b969,54 2,194520,assertion-v12-ec0a9a6f0abb6f035521,21720,from midnight
+1592-08-20,morning,limb at meridian,eastern,,,200,assertion-v12-ec0a9a6f0abb6f035521,6 2 0,0,assertion-v12-ec0a9a6f0abb6f035521,21720,from midnight
+1595-02-06,evening,altitude,lower limb,,,376,assertion-v12-44fc06b1a7739e535dd4,42° 30′,153000,assertion-v12-2e024bb398a9a869ea31,28130,from noon
+1595-02-06,evening,altitude,upper,,revolving quadrant,375,assertion-v12-62cd3e143830d5ab26ec,52° 50′,190200,assertion-v12-396cc7638aa1dae9fcbe,18490,from noon
+1595-02-06,evening,altitude,lower,,steel instrument,375,assertion-v12-a92f1193c3faacb3786c,51° 36⅔′,185800,assertion-v12-396cc7638aa1dae9fcbe,18490,from noon
+1595-02-06,evening,altitude,upper,,steel instrument,375,assertion-v12-c10e4728097a4989651c,52° 6⅓′,187580,assertion-v12-396cc7638aa1dae9fcbe,18490,from noon
+1595-02-06,evening,altitude,lower,,revolving quadrant,375,assertion-v12-e47ef986f4010cc2517b,51° 38½′,185910,assertion-v12-396cc7638aa1dae9fcbe,18490,from noon
+1595-02-06,evening,limb at meridian,eastern,,,375,assertion-v12-396cc7638aa1dae9fcbe,5^h^ 8^m^ 10^s^,0,assertion-v12-396cc7638aa1dae9fcbe,18490,from noon
+1595-02-06,evening,altitude,lower limb,,,376,assertion-v12-4fa5fee0ecd43f234119,42° 0′,151200,assertion-v12-7a219930cfe6645f7091,28395,from noon
+1595-02-06,evening,altitude,lower limb,,,375,assertion-v12-dc899ef4b9be230b8b21,51° 32′,185520,assertion-v12-964960a6093624ad7f0e,19700,from noon
+1595-02-06,evening,altitude,lower limb,,,376,assertion-v12-70ad93b1f0ca109df41f,41° 30′,149400,assertion-v12-a921a9c39091d0ca1ecb,28710,from noon
+1595-02-06,evening,altitude,lower limb,,,376,assertion-v12-3419ff259101ac8eb0a8,42° 55′,154500,assertion-v12-b690fa03ef86e888ec44,27845,from noon
+1595-02-06,evening,altitude,lower limb,,,376,assertion-v12-cdb33663b77ff087b1bc,43° 30′,156600,assertion-v12-e54e4acf51ddd09cc30f,27520,from noon
+1595-02-12,after setback,azimuth,western,west,,380,assertion-v12-5af697cfee9521ac3ab1,20° 0′,72000,assertion-v12-1cd6122d1e350f294da9,41850,from noon
+1595-02-12,after setback,azimuth,western,west,,380,assertion-v12-b6d39008d5dfb2861167,25° 50′,93000,assertion-v12-31402518fb835b5e0abc,42630,from noon
+1595-02-12,after setback,azimuth,western,west,,380,assertion-v12-d99a666aabd577fc653d,23° 55′,86100,assertion-v12-48a06992347b77c77c71,42340,from noon
+1595-02-12,after setback,azimuth,western,west,,380,assertion-v12-5732187563ce3fc2bd79,22° 35′,81300,assertion-v12-48e41327eb7a2df409b8,42100,from noon
+1595-02-12,after setback,azimuth,western,west,,380,assertion-v12-0fc9210174d6b2345270,34° 0′,122400,assertion-v12-7a99bd8f383d794d80db,44080,from noon
+1595-02-12,after setback,azimuth,western,west,,380,assertion-v12-5c9e0e122823717fc122,35° 30′,127800,assertion-v12-899f17d600201dc73f00,44330,from noon
+1595-02-12,after setback,azimuth,western,west,,380,assertion-v12-10baeb002bc081128ed1,37° 0′,133200,assertion-v12-95c48807b6a9f6b00035,44625,from noon
+1595-02-12,after setback,azimuth,western,west,,380,assertion-v12-edfab459818760a11699,32° 45′,117900,assertion-v12-9fc0d1e21048c8cf66b6,43865,from noon
+1595-02-12,after setback,azimuth,western,west,,380,assertion-v12-7c4c6c1bef1a7c0866f5,38° 25′,138300,assertion-v12-a6a6b8d632f6a8987db4,44900,from noon
+1595-02-12,after setback,altitude,upper,,,380,assertion-v12-650d99f42c3d8d9a985e,50° 14′,180840,assertion-v12-a976bbddd103cfca5b03,45150,from noon
+1595-02-12,after setback,altitude,lower,,,380,assertion-v12-6bbcb4f4f0bd23d28f7f,49° 43′,178980,assertion-v12-a976bbddd103cfca5b03,45150,from noon
+1595-02-12,after setback,azimuth,western,west,,380,assertion-v12-8be8a78f677fb119a046,30° 45′,110700,assertion-v12-cad54f1d02ae8de2f3ec,43460,from noon
+1595-02-12,after setback,azimuth,western,west,,380,assertion-v12-f1456c5e4c798fa1a854,18° 55′,68100,assertion-v12-f87346333cb0d6dbb08f,41530,from noon
+1595-02-12,before setback,azimuth,western,east,,378,assertion-v12-38629c43c3132600420c,57° 12′,205920,assertion-v12-0155813c672e54a1c739,28780,from noon
+1595-02-12,before setback,azimuth,western,east,,379,assertion-v12-173f6e46aac363eb91ac,16° 44′,60240,assertion-v12-12c5d04855de3ee76147,36240,from noon
+1595-02-12,before setback,azimuth,western,east,,379,assertion-v12-b7a9468f8cf49034d778,4° 50′,17400,assertion-v12-180cff8156cf4bca3493,38080,from noon
+1595-02-12,before setback,azimuth,western,east,,378,assertion-v12-2bcb23de682dab825d98,52° 19′,188340,assertion-v12-1a7b7efda874465af946,29855,from noon
+1595-02-12,before setback,azimuth,western,east,,379,assertion-v12-c888e9643e089c0f2c60,7° 20′,26400,assertion-v12-1b0c9ad96421d9f48185,37690,from noon
+1595-02-12,before setback,azimuth,western,east,,379,assertion-v12-58c4fa5fe0e02cc453c0,3° 26′,12360,assertion-v12-1e33f6c6b33583f8f3ea,38300,from noon
+1595-02-12,before setback,altitude,upper,,revolving quadrant,379,assertion-v12-1abf6403789053bc31c6,55° 39′,200340,assertion-v12-21aed2861296539807a5,38810,from noon
+1595-02-12,before setback,altitude,upper,,steel instrument,379,assertion-v12-37eac0463f1a0f117ec5,55° 40′,200400,assertion-v12-21aed2861296539807a5,38810,from noon
+1595-02-12,before setback,altitude,lower,,revolving quadrant,379,assertion-v12-8dcd307ae4df8c4e6186,55° 7′,198420,assertion-v12-21aed2861296539807a5,38810,from noon
+1595-02-12,before setback,altitude,lower,,steel instrument,379,assertion-v12-f67438b678b2998e60ff,55° 5½′,198330,assertion-v12-21aed2861296539807a5,38810,from noon
+1595-02-12,before setback,limb at meridian,western,,,379,assertion-v12-21aed2861296539807a5,10^h^ 46^m^ 50^s^,0,assertion-v12-21aed2861296539807a5,38810,from noon
+1595-02-12,before setback,azimuth,western,east,,378,assertion-v12-47f89bfe22837fda811f,55° 52′,201120,assertion-v12-21e6bfa126b75f2b6c36,29070,from noon
+1595-02-12,before setback,azimuth,western,east,,378,assertion-v12-df0afd02f085183aecaa,53° 34′,192840,assertion-v12-293cf419ee45d7a22232,29580,from noon
+1595-02-12,before setback,azimuth,western,east,,379,assertion-v12-f14afc004ef0802fda51,12° 55′,46500,assertion-v12-338f43d40e3c0c3ff747,36850,from noon
+1595-02-12,before setback,azimuth,western,east,,378,assertion-v12-6ce7603fc5ebe85d962b,58° 41′,211260,assertion-v12-3a66e058ab82e1f456de,28440,from noon
+1595-02-12,before setback,azimuth,western,east,,378,assertion-v12-b347fdfad639adca8c97,49° 13′,177180,assertion-v12-3a736c793ff7912c1434,30500,from noon
+1595-02-12,before setback,azimuth,western,east,,378,assertion-v12-bb1de208406fb9bc14c8,63° 58′,230280,assertion-v12-3b63c2f7c3be7e692aae,27200,from noon
+1595-02-12,before setback,azimuth,western,east,,378,assertion-v12-d65092f5c80e1a4eba95,54° 40′,196800,assertion-v12-523b1675b5782bde9610,29345,from noon
+1595-02-12,before setback,altitude,upper,,,379,assertion-v12-84a481518ee92952806a,55° 34′,200040,assertion-v12-5c87dd9387ff70a71cd6,37860,from noon
+1595-02-12,before setback,altitude,lower,,,379,assertion-v12-d8381eb029df1e545b3b,55° 2′,198120,assertion-v12-5c87dd9387ff70a71cd6,37860,from noon
+1595-02-12,before setback,azimuth,western,east,,379,assertion-v12-56c36a016b84bf31ed56,10° 54′,39240,assertion-v12-70c9348a52840f82f59b,37120,from noon
+1595-02-12,before setback,azimuth,western,east,,378,assertion-v12-171753e98399e250932d,62° 57′,226620,assertion-v12-760359683381e6f26278,27445,from noon
+1595-02-12,before setback,azimuth,western,east,,378,assertion-v12-04c7a5cec7fb07d3a14d,61° 25′,221100,assertion-v12-80098376cfb73100016f,27810,from noon
+1595-02-12,before setback,azimuth,western,east,,378,assertion-v12-f5ab37c49896810c8a6e,51° 5′,183900,assertion-v12-9d1c597934cc9d80b965,30100,from noon
+1595-02-12,before setback,altitude,lower,,revolving quadrant,379,assertion-v12-2acc0e2f141459a9ce82,55° 7′,198420,assertion-v12-b707a3feb0a6aab6138a,39110,from noon
+1595-02-12,before setback,altitude,upper,,steel instrument,379,assertion-v12-7feb2e9147a13170760b,55° 38½′,200310,assertion-v12-b707a3feb0a6aab6138a,39110,from noon
+1595-02-12,before setback,altitude,upper,,revolving quadrant,379,assertion-v12-ae46f25faf77a39b8c7d,55° 39′,200340,assertion-v12-b707a3feb0a6aab6138a,39110,from noon
+1595-02-12,before setback,altitude,lower,,steel instrument,379,assertion-v12-b1edf885d6f68492e661,55° 4½′,198270,assertion-v12-b707a3feb0a6aab6138a,39110,from noon
+1595-02-12,before setback,azimuth,western,west,,379,assertion-v12-dd35dbf553e15dd704e1,2° 0′,7200,assertion-v12-b707a3feb0a6aab6138a,39110,from noon
+1595-02-12,before setback,azimuth,western,east,,378,assertion-v12-22db2e61f43020f44fbe,50° 16′,180960,assertion-v12-b812219fd603865479ec,30260,from noon
+1595-02-12,before setback,azimuth,western,east,,379,assertion-v12-da61d8f2f7f549b6d40f,2° 0′,7200,assertion-v12-db231f4f9c248213629a,38530,from noon
+1595-02-12,before setback,azimuth,western,east,,378,assertion-v12-cb7979e640e23ec59835,64° 52′,233520,assertion-v12-dce46d76dc4a286a23e4,27000,from noon
+1595-02-12,before setback,azimuth,western,east,,378,assertion-v12-1e56bea17c76106175b8,65° 57′,237420,assertion-v12-f4b25c276e01c853d24b,26730,from noon
+1595-02-12,before setback,azimuth,western,east,,378,assertion-v12-c303f63b58a4c3a954b3,60° 0′,216000,assertion-v12-f76035be7e9daf75800e,28150,from noon
+1595-02-12,before setback,azimuth,western,east,,379,assertion-v12-39d14e615560942c7b67,9° 10′,33000,assertion-v12-fbccc9efb43d40e792d1,37410,from noon
+1595-02-12,before setback,azimuth,western,east,,379,assertion-v12-ef52c5c5202f8ad05b48,14° 31′,52260,assertion-v12-fd0ae69e14767e7811da,36530,from noon
+1595-02-13,after setback,azimuth,western,west,,381,assertion-v12-9558c6453eb9fd7f453d,37° 42′,135720,assertion-v12-06c403d9332b0ecc4fde,5415,from midnight of the day after
+1595-02-13,after setback,azimuth,western,west,,381,assertion-v12-a33fc74de557203c90be,31° 33′,113580,assertion-v12-311c0b7102b8adcda482,4270,from midnight of the day after
+1595-02-13,after setback,azimuth,western,west,,381,assertion-v12-9e026846ef1308987c95,30° 13′,108780,assertion-v12-3edf2df09be947db0b6d,4020,from midnight of the day after
+1595-02-13,after setback,azimuth,western,west,,381,assertion-v12-b2f74eeff53466896143,33° 45′,121500,assertion-v12-44dc4e7d4c0db394b98f,4695,from midnight of the day after
+1595-02-13,after setback,azimuth,western,west,,382,assertion-v12-49a0ace3fa157439b269,39° 23′,141780,assertion-v12-46447eea9be7bdb9c126,5770,from midnight of the day after
+1595-02-13,after setback,azimuth,western,west,,381,assertion-v12-f91d1b6aac0746e336f0,34° 27′,124020,assertion-v12-5065abb6426b27d4776e,4825,from midnight of the day after
+1595-02-13,after setback,azimuth,western,west,,382,assertion-v12-33ab6b69b490b6780b4a,40° 7′,144420,assertion-v12-66ef7a2548f4cbc74221,5905,from midnight of the day after
+1595-02-13,after setback,azimuth,western,west,,381,assertion-v12-46183f636622e5fd8613,35° 38′,128280,assertion-v12-79944bfb98abeab110bc,5010,from midnight of the day after
+1595-02-13,after setback,azimuth,western,west,,381,assertion-v12-62614d915dbeeb1697cb,32° 45′,117900,assertion-v12-7cd87d40b6c9f4428207,4430,from midnight of the day after
+1595-02-13,after setback,azimuth,western,west,,382,assertion-v12-490c490a486abcda939b,40° 57′,147420,assertion-v12-7fb447427394f5d2c5c7,6070,from midnight of the day after
+1595-02-13,after setback,azimuth,western,west,,381,assertion-v12-924762e0fd2dfe5b4cad,38° 34′,138840,assertion-v12-b544f957e627669f8bb7,5625,from midnight of the day after
+1595-02-13,after setback,azimuth,western,west,,381,assertion-v12-ca3f8222d5c85b2fe4c7,29° 20′,105600,assertion-v12-c08d995d0e8549ee8654,3870,from midnight of the day after
+1595-02-13,after setback,azimuth,western,west,,381,assertion-v12-07e6b88b67dc1b2017a1,36° 15′,130500,assertion-v12-e2322bd9c15c39083271,5175,from midnight of the day after
+1595-02-13,after setback,altitude,upper,,,382,assertion-v12-453bf2305606a76614f7,42° 0′,151200,assertion-v12-ed700ee498acfce22dfc,7160,from midnight of the day after
+1595-02-13,after setback,azimuth,western,west,,381,assertion-v12-1d8ad15d9d59a2cae61d,37° 5′,133500,assertion-v12-f971250820cd43b817a9,5290,from midnight of the day after
+1595-02-13,before setback,azimuth,western,east,,381,assertion-v12-6919284c46d80e4aad50,41° 37′,149820,assertion-v12-12a636275fac2c9053f8,35255,from noon
+1595-02-13,before setback,altitude,upper,,revolving quadrant,381,assertion-v12-35c48cd59324fc144265,50° 3′,180180,assertion-v12-1f85db5333dcd9b588b2,42650,from noon
+1595-02-13,before setback,altitude,upper limb,,steel instrument,381,assertion-v12-4f31cfcd2301a7608e03,50° 5′,180300,assertion-v12-1f85db5333dcd9b588b2,42650,from noon
+1595-02-13,before setback,altitude,lower,,steel instrument,381,assertion-v12-b3886611825ae742fe57,49° 31⅔′,178300,assertion-v12-1f85db5333dcd9b588b2,42650,from noon
+1595-02-13,before setback,altitude,lower,,revolving quadrant,381,assertion-v12-d1b218563b8ecba7fef4,49° 32′,178320,assertion-v12-1f85db5333dcd9b588b2,42650,from noon
+1595-02-13,before setback,limb at meridian,western,,,381,assertion-v12-1f85db5333dcd9b588b2,11^h^ 50^m^ 50^s^,0,assertion-v12-1f85db5333dcd9b588b2,42650,from noon
+1595-02-13,before setback,azimuth,western,east,,380,assertion-v12-47fea927ba7d17186189,81° 40′,294000,assertion-v12-2c34de212d6941f7b407,25465,from noon
+1595-02-13,before setback,azimuth,western,east,,380,assertion-v12-68027e7ba06004b5d5a4,82° 17′,296220,assertion-v12-64bf4454e7529ad2895b,25270,from noon
+1595-02-13,before setback,azimuth,western,east,,380,assertion-v12-95a96b701b1721ca39c1,92° 40′,333600,assertion-v12-69dafd25e5819c60cbb7,22140,from noon
+1595-02-13,before setback,azimuth,western,east,,380,assertion-v12-13697f641a4074eb45cc,91° 0′,327600,assertion-v12-738a25e6673788efa957,22695,from noon
+1595-02-13,before setback,azimuth,western,east,,381,assertion-v12-38021e176625615e44fc,54° 0′,194400,assertion-v12-73bdb540d4c02f57cc5f,32465,from noon
+1595-02-13,before setback,azimuth,western,east,,381,assertion-v12-42c56bb699366e44b22b,43° 18′,155880,assertion-v12-a6181c5b58acf551fb53,34905,from noon
+1595-02-13,before setback,azimuth,western,east,,380,assertion-v12-9e6f7c7321e7a5f934ce,89° 45′,323100,assertion-v12-acd1a964076e2972f6bf,23085,from noon
+1595-02-13,before setback,azimuth,western,east,,381,assertion-v12-a4b61dd5ef5706f0d10f,17° 0′,61200,assertion-v12-b21622b104288aa60455,39795,from noon
+1595-02-13,before setback,azimuth,western,east,,381,assertion-v12-5700419283313b7d0d42,53° 10′,191400,assertion-v12-b219100fba897c1370f1,32760,from noon
+1595-02-13,before setback,azimuth,western,east,,381,assertion-v12-ec336ab2f97627565072,40° 38′,146280,assertion-v12-bbd1e9055f30f7c62759,35430,from noon
+1595-02-13,before setback,azimuth,western,east,,380,assertion-v12-1f33e399635ea9aea628,90° 15′,324900,assertion-v12-c37ff31b81a32d46b101,22910,from noon
+1595-02-13,before setback,azimuth,western,east,,380,assertion-v12-abaea14eb0e1f862bfb6,83° 20′,300000,assertion-v12-c92345a1350d8b954603,24945,from noon
+1595-02-13,before setback,azimuth,western,east,,380,assertion-v12-b65f61f401895ed5f07c,91° 30′,329400,assertion-v12-f2d20b53fa6c3df75c14,22505,from noon
+1595-02-13,before setback,azimuth,western,east,,381,assertion-v12-46849e4b685a27d4a604,15° 32′,55920,assertion-v12-f7c599738fb25a5869f7,40030,from noon
+1595-10-14,morning,altitude,lower limb,,,409,assertion-v12-185a4dd7a665c78b16ad,35° 32′,127920,assertion-v12-17c2efe1fe5604365605,32670,from midnight
+1595-10-14,morning,azimuth,unspecified,west,,409,assertion-v12-94d1630bf438ccea0526,94° 50′,341400,assertion-v12-31af48065d70dd635da4,34840,from midnight
+1595-10-14,morning,altitude,lower limb,,,409,assertion-v12-330a1721de17bf285f9f,38° 24′,138240,assertion-v12-54eb91e5d6a328bf3f70,32100,from midnight
+1595-10-14,morning,azimuth,unspecified,west,,409,assertion-v12-f65588fe36836d1688bd,92° 50′,334200,assertion-v12-6d54ff96cb3e76ebeab9,34230,from midnight
+1595-10-14,morning,altitude,upper,,,409,assertion-v12-85d9e03fbc748200216d,34° 47½′,125250,assertion-v12-7d12c92214a323bd27d3,33180,from midnight
+1595-10-14,morning,altitude,lower limb,,,409,assertion-v12-9517ab6063c0279555e8,36° 6½′,129990,assertion-v12-80972970327d60496168,32370,from midnight
+1595-10-14,morning,altitude,lower limb,,,409,assertion-v12-81dac294e5abb7a41e55,35° 0′,126000,assertion-v12-9f2bc2400e6fdcc6bf25,32900,from midnight
+1595-10-14,morning,azimuth,unspecified,west,,409,assertion-v12-cc20182243478492b01a,92° 0′,331200,assertion-v12-d52e3648586b7108140e,33984,from midnight
+1595-10-14,morning,altitude,upper,,,409,assertion-v12-db4229df78097efdbbb9,33° 20′,120000,assertion-v12-ec781544f9de22d08fb8,33760,from midnight
+1595-10-14,morning,altitude,upper,,,409,assertion-v12-b61fb4c7eb2a4d5f2457,34° 16′,123360,assertion-v12-f9a18999a7f799c6985b,33345,from midnight
+1595-10-15,morning,azimuth,eastern,west,,409,assertion-v12-0d9816e9a3c2bc37e7fd,8° 55′,32100,assertion-v12-1112dabacd49a9f8a0e0,21060,from midnight
+1595-10-15,morning,azimuth,eastern,west,,409,assertion-v12-735798e82f5fb4dfccb7,11° 10′,40200,assertion-v12-131dd4fb6008d81656e7,21280,from midnight
+1595-10-15,morning,altitude,unspecified,,"quadrant, unspecified",409,assertion-v12-e6891f6d113cc0c34a1d,59° 36′,214560,assertion-v12-2229e61d2dc0491e2e49,23160,from midnight
+1595-10-15,morning,altitude,unspecified,,"quadrant, unspecified",409,assertion-v12-b6842dc3217e0db563c3,60° 35′,218100,assertion-v12-27725a3c6081dd79fa14,22260,from midnight
+1595-10-15,morning,azimuth,eastern,west,,409,assertion-v12-098e6e1df708f9273154,22° 15′,80100,assertion-v12-397ef6b98b9779a8cf3a,22890,from midnight
+1595-10-15,morning,azimuth,eastern,west,,409,assertion-v12-e351815eb1e04549f3e3,21° 0′,75600,assertion-v12-ac9ae2077b1ea635aa1c,21900,from midnight
+1595-10-15,morning,azimuth,eastern,west,,409,assertion-v12-6fd12b8609e1183b76c4,14° 15′,51300,assertion-v12-ecbc65faa31e4fd26fef,21780,from midnight
+1595-10-16,morning,azimuth,eastern,west,,411,assertion-v12-ac53a182f1551f04b306,22° 30′,81000,assertion-v12-0f6c87d3305743b223be,26400,from midnight
+1595-10-16,morning,altitude,lower limb,,,410,assertion-v12-630b03be6b5b7714f7e0,50° 50′,183000,assertion-v12-1090c4477afad12c6317,15030,from midnight
+1595-10-16,morning,altitude,upper limb,,,412,assertion-v12-200d3b94ca419796945e,52° 5′,187500,assertion-v12-37ca54fdd57c0ba28150,30060,from midnight
+1595-10-16,morning,altitude,lower limb,,,410,assertion-v12-9d4cff2261862edf80ba,56° 12′,202320,assertion-v12-3a81b43b167b900cf35f,18840,from midnight
+1595-10-16,morning,altitude,lower limb,,,410,assertion-v12-671de5ea901b0cd08a9f,55° 51′,201060,assertion-v12-3b820cbdc90566c2275a,18690,from midnight
+1595-10-16,morning,altitude,upper limb,,,412,assertion-v12-5671872699c7afdae4bf,51° 43′,186180,assertion-v12-3bdcc20dca08e9076c14,30370,from midnight
+1595-10-16,morning,azimuth,eastern,west,,411,assertion-v12-cc0e6c941c27cfea3ff9,25° 30′,91800,assertion-v12-3c9b970d1c40a2b68afe,26860,from midnight
+1595-10-16,morning,altitude,lower limb,,,410,assertion-v12-5de7c25556628c950866,55° 1′,198060,assertion-v12-43046c86f8c8bf4ff27c,17985,from midnight
+1595-10-16,morning,altitude,lower horn,,,411,assertion-v12-9c24fb98bf6bdd348501,57° 45′,207900,assertion-v12-451652c102c4e1038c13,24630,from midnight
+1595-10-16,morning,azimuth,eastern,west,,411,assertion-v12-688daf3d0bd207854c0a,21° 0′,75600,assertion-v12-4a25d0864f39d5679cd8,26160,from midnight
+1595-10-16,morning,altitude,lower limb,,,410,assertion-v12-ac48afca3c19cd9c0e8c,53° 8′,191280,assertion-v12-4d33241e8e281935ac72,16545,from midnight
+1595-10-16,morning,altitude,upper limb,,,412,assertion-v12-7e00ea66cb56bf6c8534,49° 21′,177660,assertion-v12-653c4e6db7954102ba17,31620,from midnight
+1595-10-16,morning,altitude,lower limb,,,410,assertion-v12-27b68dabbbbbcfb5ea47,51° 32′,185520,assertion-v12-80127b0d73ccead77c93,15560,from midnight
+1595-10-16,morning,altitude,lower limb,,,410,assertion-v12-253353f16aec7f392b9a,54° 33′,196380,assertion-v12-8db32d2d6a57fd1a4561,17450,from midnight
+1595-10-16,morning,altitude,lower limb,,,410,assertion-v12-31bef0d2a081955103c8,53° 45′,193500,assertion-v12-94528996d5cc2a00be1e,16800,from midnight
+1595-10-16,morning,altitude,upper limb,,,412,assertion-v12-b2dd68f4bf2fd4e5ed40,51° 2′,183720,assertion-v12-95714dbfbdf30564c19b,30660,from midnight
+1595-10-16,morning,azimuth,eastern,west,,411,assertion-v12-8a9f12c6c02e63aa95d1,24° 0′,86400,assertion-v12-9e450df3fad663714ddf,26640,from midnight
+1595-10-16,morning,altitude,lower limb,,,410,assertion-v12-c52d8258f9787d9c14af,52° 6′,187560,assertion-v12-a105df4874df5c052523,15870,from midnight
+1595-10-16,morning,altitude,lower horn,,,411,assertion-v12-296f1844fa8bd58d727b,58° 20′,210000,assertion-v12-b8966815d03c1c0171f3,25140,from midnight
+1595-10-16,morning,altitude,lower limb,,,410,assertion-v12-4751040c69f93ed4f74d,52° 30′,189000,assertion-v12-bbeb8a71134204543016,16200,from midnight
+1595-10-16,morning,azimuth,eastern,west,,411,assertion-v12-5bd7eb61afeb854ca804,27° 0′,97200,assertion-v12-be2aea35c2c52c406eea,27060,from midnight
+1595-10-16,morning,altitude,upper limb,,,412,assertion-v12-0118d598d26b0b68cd9b,52° 40′,189600,assertion-v12-c7c4354cc9f1e9a5ef3d,29535,from midnight
+1595-10-16,morning,altitude,lower limb,,,410,assertion-v12-8568755d98554c42ad60,55° 40′,200400,assertion-v12-e15e2dfd7a922fa68503,18060,from midnight
+1595-10-16,morning,altitude,upper limb,,,412,assertion-v12-d9983ec6fcfda9c1b250,48° 0′,172800,assertion-v12-e2bf617a47dc0fcefb01,32220,from midnight
+1595-10-16,morning,altitude,lower limb,,,410,assertion-v12-97d0dd360689f616435f,51° 8½′,184110,assertion-v12-e6e71cc9b1bfe2d036c2,15290,from midnight
+1595-10-16,morning,altitude,lower limb,,,410,assertion-v12-b08e3ed219e20d981a0e,55° 31′,199860,assertion-v12-e830fec2b60f822e178a,18300,from midnight
+1595-10-16,morning,altitude,lower limb,,,410,assertion-v12-40e8788529546ce82327,54° 0′,194400,assertion-v12-f55b60d6601b73374482,17120,from midnight
+1595-10-16,morning,altitude,lower limb,,,410,assertion-v12-2ca3597d75f9a794c821,52° 48′,190080,assertion-v12-f5f095fe6ab0fe013008,16380,from midnight

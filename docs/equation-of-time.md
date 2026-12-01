@@ -304,6 +304,47 @@ shift has the sign of the annual equation. This is arithmetic from modern
 values. The study has not tested it against the places of the Moon in the
 logs.
 
+## Origanus and Riccioli
+
+Origanus asks how to turn mean time into apparent time for the Prutenic
+and Tychonic motions of the Sun. His two tables give an entry at every
+degree from 0 through 30 in each of twelve signs. The comparison uses the
+Sun at the same longitude in 1620, the year Origanus specifies for the
+Prutenic canon. Here a positive equation means that apparent time is ahead.
+[Origanus, *Ephemerides Brandenburgicae*, pp. 97–100](sources.md)
+
+| Table | Signed cells | Mean printed less modern | RMS difference after removing the mean | RMS difference from Tycho’s first table |
+| --- | ---: | ---: | ---: | ---: |
+| Prutenic solar motion | 372 / 372 | +6 min 59 s | 26 s | 58 s |
+| Tychonic solar motion | 332 / 372 | +7 min 41 s | 27 s | 15 s |
+
+The mean includes the choice of time zero. Each boundary between signs
+appears twice in print. In the Prutenic table two changes of operation
+appear within columns. In the Tychonic table the Aries and Capricorn
+columns reach zero with no following change of operation marked in the
+edition. The 40 entries beyond those zeros retain their magnitudes and are
+set aside for the signed comparison.
+
+Riccioli explains his two-part table with a worked example. At Taurus 16°
+the part from obliquity is 9 min 55¾ s, to subtract from apparent time.
+At 9 signs and 8° of solar anomaly the second part is 4 min 3 s, to add.
+Their combination gives his printed 5 min 52¾ s to subtract. For the
+93 upper entries, recomputation at his obliquity of 23° 30′ 20″ gives a
+median absolute difference of 1.3 s and a maximum of 8.8 s. The RMS
+difference from Tycho’s second table is 2.2 s. For the lower table a
+comparison that interprets the coequated anomaly as true anomaly from
+apogee gives a median absolute difference of 2 min 38 s against the modern
+eccentricity term for 1650. Each comparison uses the first quadrant printed
+at the head. The worked example also checks the reverse entry at the foot.
+[Riccioli, *Astronomia Reformata*, Table 12](sources.md)
+
+The [input cells](../examples/equation-time-comparison-cells.csv) retain each
+source ID and printed argument. The [calculation](../examples/recomputed_tables.py)
+prints the comparisons and accepts `--rows` for the cell-by-cell results.
+With `--catalog downloads/tychonides.sqlite` it checks the historical cells,
+including both tables of Tycho used as comparators. From release 1.4.8 it
+also checks Origanus’s and Riccioli’s recorded arguments and operations.
+
 ## What the eclipses can and cannot show
 
 The equation of time depends on the Sun’s apparent motion and on the tilt of
@@ -333,10 +374,8 @@ between the list and the logs.
 - The logs give 29 phases, and they come from 13 nights. The phases of one
   night share a clock. The list and the logs share their eclipses, so the
   two samples do not confirm each other as independent ones would.
-- The study decides which times of the logs enter, by the rules stated
-  above. The catalog records the phase and the printed words beside each
-  time. Further times of a phase in the logs are not yet recorded as such
-  in the catalog and are not used.
+- The eclipse fit uses the phase selections listed above. The catalog
+  links each selected time to its phase and the printed words that identify it.
 - The modern instant of a contact is taken at the edge of the modern shadow,
   which is the cone widened by a fiftieth. The mean difference of each kind
   of phase depends on that edge. The slopes do not.
@@ -346,10 +385,10 @@ between the list and the logs.
 - The modern middle depends on the slowing of the Earth’s rotation since
   1600. JPL Horizons applies its own value, which is uncertain by about 20
   seconds for these years.
-- The tables of the equation of time in Origanus and Riccioli are not
-  compared here. The catalog holds their cells. It does not yet record the
-  degree of each cell in Origanus’s tables, or the sign and the operation of
-  each column in Riccioli’s.
+- Origanus’s Tychonic table leaves the operation uncertain for 40 values
+  beyond printed zeroes. Riccioli’s anomaly comparison depends on the
+  interpretation of his argument as true anomaly measured from apogee.
+  [The comparison and its assumptions](#origanus-and-riccioli)
 - Longomontanus’s table prints no operation in the edition. Its cells are
   compared as sizes.
 - The nine eclipses of the Sun in the same list are not used. The hour of an

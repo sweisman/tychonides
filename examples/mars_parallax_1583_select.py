@@ -239,20 +239,20 @@ def order(row):
     )
 
 
-def select(db):
+def select(db, stars=STARS):
     kept, excluded = [], []
     for identifier, page, star, expression, value, event in candidates(db, "angular_separation"):
         row = {
             "id": identifier,
             "printed_page": page,
             "star": star or "",
-            "hip": STARS.get(star, ""),
+            "hip": stars.get(star, ""),
             "expression": clean(expression),
             "separation_arcseconds_exact": value,
             "event_id": event or "",
             **timed(db, identifier, event, page),
         }
-        if row["reason"] != "no single complete date" and star not in STARS:
+        if row["reason"] != "no single complete date" and star not in stars:
             row["reason"] = "not one of the four stars"
         (excluded if row["reason"] else kept).append(row)
     nights = defaultdict(list)

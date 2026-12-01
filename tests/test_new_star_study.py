@@ -77,6 +77,8 @@ class NewStarSelectionTests(unittest.TestCase):
         self.assertEqual(rows[0]["expression"], "10° 22′")
         self.assertEqual(rows[8]["distance_arcseconds_exact"], "19140")
         self.assertEqual(rows[9]["distance_arcseconds_exact"], "90840")
+        self.assertEqual(rows[9]["printed_page"], "344")
+        self.assertIn("416", rows[9]["repeat_pages"].split())
         # Each of the nine is printed again later in the book.
         self.assertTrue(all(int(row["repeats"]) >= 1 for row in rows[:9]))
 

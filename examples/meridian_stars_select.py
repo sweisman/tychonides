@@ -17,6 +17,8 @@ A reading is taken when all of these hold:
 5. Its heading does not give the star's altitude in the east or the west
    beside the meridian altitude of another star. Such a heading times one star
    by the other, and the meridian altitude belongs to the second.
+6. A reading explicitly attributed to another site belongs to that site.
+   The Hven log quotes Copernicus's 1525 altitude of Spica at Frombork.
 
 A heading that says "minimum" is read as the crossing below the pole. Every
 other meridian altitude of a fixed star is listed with the reason it was left
@@ -225,6 +227,8 @@ def star(subject, heading):
 
 def reason_for(when, problem, role, subject, hip, heading):
     """Why a meridian altitude of a star is left out, or nothing."""
+    if "at frombork" in heading.casefold():
+        return "quoted observation at Frombork"
     if problem:
         return problem
     if when.year > LAST_YEAR:
@@ -273,7 +277,10 @@ def select(db):
         hip = star(subject, heading)
         reason = reason_for(when, problem, role, subject, hip, heading)
         if reason:
-            excluded[source, page, when.isoformat() if when else "", subject, heading, reason] += 1
+            observed_day = (
+                when.isoformat() if when and reason != "quoted observation at Frombork" else ""
+            )
+            excluded[source, page, observed_day, subject, heading, reason] += 1
             continue
         rows.append(
             {

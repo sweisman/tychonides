@@ -45,6 +45,15 @@ the extraction pipeline.
 | Page | Purpose |
 | --- | --- |
 | [Research program](research-plan.md) | Questions, milestones, and model-comparison rules. |
+| [Tycho’s 51″ annual precession](precession.md) | Spica and Regulus from the ancient observations to 1585, with the printed years and both readings for Timocharis. |
+| [The Moon’s apparent diameter](lunar-diameter.md) | Nine entries in the logs and two published reports, with the observing methods, clocks and modern disk sizes. |
+| [Longomontanus’s table of places](geographical-places.md) | The longitude-to-time conversion for 184 places and their latitudes and meridians compared by region. |
+| [Declination and right ascension tables](ecliptic-coordinate-tables.md) | The ecliptic tables of Tycho and Longomontanus recomputed using their own obliquities. |
+| [The comets of 1580, 1585, and 1590](later-comets.md) | Compare the positions in the logs with one another and with the orbits derived from those apparitions. |
+| [Longomontanus’s comets](longomontanus-comets.md) | Repeat his distinct parallax tests of 1607 and 1618. |
+| [Longomontanus’s theories of four planets](longomontanus-planets.md) | The longitude and latitude canons for Saturn, Jupiter, Venus, and Mercury beside the observing logs. |
+| [Azimuth circles and clocks](azimuth-clocks.md) | Solar, lunar, stellar, and planetary measurements that constrain instrument zeros and observing times. |
+| [Longomontanus’s 778 stars](longomontanus-stars.md) | Match the entries in both historical catalogs and compare the directions and magnitude classes. |
 | [Mars reverses direction in 1595](mars-apparent-motion.md) | Four orbital geometries, Tycho’s Mars reductions, and reproducible figures and residuals. |
 | [Mars at the oppositions of 1580 to 1600](mars-oppositions.md) | A modern ephemeris, three historical constructions, and the table predictions printed in the logs, each measured from Tycho’s longitudes. |
 | [Longomontanus’s theory of Mars](longomontanus-mars.md) | His theory of Mars run from its own epochs, beside the dated longitudes and latitudes of Mars in Tycho’s logs and a modern ephemeris. |

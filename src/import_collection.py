@@ -215,6 +215,7 @@ def merge_catalogue_set(
     date_revisions=(),
     event_phases=(),
     timed_readings=(),
+    study_contexts=(),
     editions=None,
     verified_manifests=None,
 ):
@@ -230,6 +231,7 @@ def merge_catalogue_set(
     from .event_phases import apply_event_phases
     from .log_additions import apply_log_additions
     from .log_interpretations import apply_log_interpretations, apply_log_page_reviews
+    from .study_contexts import apply_study_contexts
     from .timed_readings import apply_timed_readings
 
     inputs = tuple(dict.fromkeys(Path(p).resolve() for p in inputs))
@@ -251,6 +253,7 @@ def merge_catalogue_set(
     date_revisions = tuple(date_revisions)
     event_phases = tuple(event_phases)
     timed_readings = tuple(timed_readings)
+    study_contexts = tuple(study_contexts)
     editions = editions or {}
     verified_manifests = verified_manifests or {}
     for directory in inputs:
@@ -304,6 +307,7 @@ def merge_catalogue_set(
                 apply_date_revisions(db, date_revisions, editions)
                 apply_event_phases(db, event_phases, editions)
                 apply_timed_readings(db, timed_readings, editions)
+                apply_study_contexts(db, study_contexts, editions)
                 metadata.update(
                     schema_version=encoded(3),
                     release_id=encoded("combined-catalogue-draft"),

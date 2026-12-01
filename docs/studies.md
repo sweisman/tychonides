@@ -7,13 +7,23 @@ The [status page](status.md) shows how these fit the wider objectives.
 
 What Tycho recorded is the reference in these studies. Each account of a
 planet’s motion, whether a sixteenth-century table or the modern JPL DE441
-ephemeris, is measured by how far it falls from the recorded place. DE441 uses
-none of Tycho’s observations, so his logs test it. Where a study has no
-observation to measure from, its entry says so. The
+ephemeris, is compared with the recorded place. For the comets, some later
+orbits use the same observations as the historical reductions. Each comet
+study identifies which observations contributed to its reference orbit.
+Where a study has no observation to measure from, its entry says so. The
 [plain-language guide](plain-language.md) explains the terms and this rule.
 
 | Study | Subject | Period |
 | --- | --- | --- |
+| [Tycho’s 51″ annual precession](precession.md) | The advance of Spica and Regulus between the observers Tycho cites | Antiquity to 1585 |
+| [The Moon’s apparent diameter](lunar-diameter.md) | Instrument readings, horn declinations, and published diameters | 1570–1587 |
+| [Longomontanus’s table of places](geographical-places.md) | Geographical latitude, longitude, and time relative to Copenhagen for 184 places | 1622 |
+| [Declination and right ascension tables](ecliptic-coordinate-tables.md) | Two historical obliquities and the tables of ascension and declination they produce | 1602–1622 |
+| [The comets of 1580, 1585, and 1590](later-comets.md) | Observed places, the printed daily path, and later orbits built from the same apparitions | 1580–1590 |
+| [Longomontanus’s comets](longomontanus-comets.md) | The Copenhagen and Prague directions in 1607 and the evening-to-morning parallax in 1618 | 1607–1618 |
+| [Longomontanus’s theories of four planets](longomontanus-planets.md) | Saturn, Jupiter, Venus, and Mercury computed from their own epochs and compared with the logs | Sixteenth and early seventeenth centuries |
+| [Tycho’s azimuth circles and clocks](azimuth-clocks.md) | Dated instrument zeros, observing-clock corrections, and seven heights of Venus | 1586–1596 |
+| [Longomontanus’s 778 stars](longomontanus-stars.md) | Changes to Tycho’s longitudes, modern positions, and historical magnitude classes | Catalog epoch 1600 |
 | [Mars reverses direction in 1595](#mars-reverses-direction-in-1595) | Four model geometries against Tycho’s reductions | September to December 1595 |
 | [Mars at the oppositions of 1580 to 1600](#mars-at-the-oppositions-of-1580-to-1600) | A modern ephemeris, three constructions, and printed table predictions against Tycho’s longitudes | 1580 to 1600 |
 | [Longomontanus’s theory of Mars](#longomontanuss-theory-of-mars) | His theory run from its own epochs against the dated longitudes and latitudes of Mars in Tycho’s logs and a modern ephemeris | 1563 to 1613 |
@@ -44,8 +54,8 @@ observation to measure from, its entry says so. The
 | [The new star of 1572](#the-new-star-of-1572) | Tycho’s distances from the new star to the stars of Cassiopeia against the center of its remnant, the place they give, the parallax that dated altitudes allow, and his table of parallaxes | 1572 to 1573 |
 | [Tycho’s sizes and distances of the heavenly bodies](#tychos-sizes-and-distances-of-the-heavenly-bodies) | His apparent diameters, distances, and true sizes of the Sun, the Moon, the planets, the fixed stars, and the new star against his own inputs and modern values | 1602 |
 
-Every study is computed from the current catalog,
-[release 1.4.6](../resources/catalog/README.md#download).
+Each study identifies its inputs and the release used to select them.
+The [catalog download](../resources/catalog/README.md#download) includes the release manifest.
 
 ## Mars reverses direction in 1595
 
@@ -370,7 +380,7 @@ Every study is computed from the current catalog,
   every figure by 17″. Standard air. Each reading is placed at apparent noon.
   The cause of the departures is not identified. Sixteen days stand more than
   3′ from DE441 and are kept as cataloged; on ten of them the gap is the Sun’s
-  motion in one or two whole days. Another 1,496 altitudes are left out by
+  motion in one or two whole days. Another 1,504 altitudes are left out by
   their labels.
 - **Rerun.** `python examples/sun_year.py --output docs/figures` regenerates
   the [days](figures/sun-year-days.csv), the
@@ -619,9 +629,9 @@ Every study is computed from the current catalog,
   middles of the list stand 4.6 minutes before the modern ones, the times of
   the logs do not, and the study does not explain the difference. The slope
   for the omitted part is nearly three standard errors from zero, on 15 and
-  13 eclipses that the two samples share. The tables of Origanus and
-  Riccioli are not compared, because the catalog does not yet record the
-  argument of each of their cells.
+  13 eclipses that the two samples share. The [Origanus and Riccioli
+  comparison](equation-of-time.md#origanus-and-riccioli) follows each
+  author’s two tables and examines the signs needed to combine Riccioli’s columns.
 - **Rerun.** `python examples/equation_of_time.py --output docs/figures`
   regenerates the [eclipses](figures/equation-of-time-eclipses.csv), the
   [cells of the table](figures/equation-of-time-table.csv), the
@@ -902,7 +912,10 @@ also leaves the shortfall from two degrees open.
 - **Inputs.** 101 distances with their printed clocks and 88 altitudes of Mars,
   [selected from the catalog](../examples/mars-parallax-1583-readings.csv),
   modern positions of four stars, and cached JPL Horizons positions of Mars.
-- **Limits.** Nine nights and four stars with traditional names. A star enters
+- **Extension.** Adding two identified Gemini stars gives 117 eligible
+  distances to six stars. The January 17 alignment gives 146″ with standard
+  refraction and about 24″ with airless directions. [January alignment](mars-parallax-1583.md#two-more-stars-and-the-january-alignment)
+- **Limits.** The first fit uses nine nights and four stars. A star enters
   on a night when it was measured in two sessions more than two hours apart.
   The catalog does not record the instrument for every distance, so sextant
   and radius are not separated. Distances from the lower head of Gemini taken
@@ -978,7 +991,11 @@ also leaves the shortfall from two degrees open.
   a row with an azimuth and a clock, and twelve cells of Tycho’s table of the
   Moon, [selected from the catalog](../examples/moon-parallax-altitudes.csv),
   with cached JPL Horizons positions of the Moon and the Sun.
-- **Limits.** The instrument and its zero are not recorded. Nine of the 17
+- **Extension.** Twenty-nine additional clocked lunar altitudes and nine
+  armillary midpoints can be compared on November 24, 1586. On January 2,
+  1596, the steel instrument reads half an arcminute above the revolving
+  instrument at both lunar limbs. [Clock and instrument comparison](moon-parallax.md#altitudes-on-the-clock-and-the-armillary-declinations)
+- **Limits.** The original fit assumes a common instrument zero. Nine of the 17
   dates fall in the autumn of 1586. A limb is read as the edge of the lit
   figure of the Moon. Refraction is modern, at standard conditions. Tycho’s
   lunar theory is not run, so his table is compared through its range. Three
@@ -1021,19 +1038,20 @@ also leaves the shortfall from two degrees open.
   stars south of the
   zenith give the pole altitude he states, 55° 54′ 45″, where the modern
   latitude is 55° 54′ 28″.
-- **Inputs.** 186 meridian altitudes of 25 named stars from *Opera Omnia* XI
-  and XII and Tycho’s three values for Spica and the pole,
+- **Inputs.** 178 Hven meridian altitudes of 25 named stars on 68 dates in
+  *Opera Omnia* XI and XII and Tycho’s three values for Spica and the pole,
   [selected from the catalog](../examples/meridian-stars-altitudes.csv), with
   places and proper motions from the Hipparcos new reduction and the noon
   altitudes of the study of the [Sun’s year](sun-year.md).
-- **Limits.** Two hundred meridian altitudes stand under shortened names and
-  are not used. The catalog does not yet hold the column of the logs’ tables
-  that names the instrument, so only 34 readings can be set to one. The stars
+- **Extension.** The [meridian study](meridian-stars.md) now follows the
+  shortened names through the log sections, identifies instruments where the
+  columns name them, and compares 271 altitudes and 30 armillary declinations.
+- **Limits.** The first selection assigned 34 readings to instruments. The stars
   are winter nights and the Sun above 45° is the summer Sun. Refraction is
   modern, at standard conditions. The latitude from the pole star rests on
-  three readings. Eight readings more than 10′ from the modern altitude are
-  set aside; seven are declinations that the catalog files as altitudes. Three
-  rules of selection were added after the first run, and none reads a value.
+  three readings. Nine circumpolar measurements leave the crossing uncertain.
+  If all nine are upper crossings, the mean for 95 star-nights is −17″ ± 3″.
+  Using only the unambiguous measurements gives −19″ ± 3″ for 88 star-nights.
 - **Rerun.** `python examples/meridian_stars.py --output docs/figures`
   regenerates the [rows](figures/meridian-stars-rows.csv), the
   [summary](figures/meridian-stars-summary.csv), the
@@ -1058,11 +1076,11 @@ also leaves the shortfall from two degrees open.
   a mean of −15″ ± 9″ and a scatter of 33″. Modern refraction shortens such
   distances by at least 20″ to 137″, and all 15 pairs stand above the modern
   distance so reduced, by 52″ in the mean. The book prints 35° 32⅙′ and
-  35° 32⅛′ for Aldebaran and the bright star of Aries; 29 log readings on 11
-  nights from 1587 to 1595 average 35° 32′ 15″, and the modern distance is
-  35° 32′ 20″. On Hven, 25 nights on which the logs test an instrument have a
-  median of −13″, and five nights of distances read with other work a median
-  of −109″.
+  35° 32⅛′ for Aldebaran and the bright star of Aries. The 31 entries on 12
+  dates give a nightly mean of 35° 32′ 15.1″. The mean modern apparent
+  distance on those dates is 35° 32′ 24.2″. The Hven instrument checks cover
+  26 pair-and-date combinations on 20 dates, with a median difference of −13″.
+  Five other combinations on four dates give a median of −109″.
 - **What it means.** Tycho’s printed distances between his reference stars are
   within about half a minute of arc of the modern angles between those stars
   with no air in the way. Read through the air, by modern refraction, each
@@ -1071,16 +1089,19 @@ also leaves the shortfall from two degrees open.
   refraction gives, by an amount close to that refraction, and the study does
   not say whether an instrument or a correction of his is the reason. The
   distance he used to test a sextant is the same in the book and in the logs
-  within 7″. When he judged a sextant about one minute in excess by it, its
+  within 8″. When he judged a sextant about one minute in excess by it, its
   reading was 28″ longer than the modern distance.
-- **Inputs.** 65 dated readings of 18 pairs of named stars from *Opera Omnia*
+- **Inputs.** 67 log entries for 18 named pairs on 29 dates from *Opera Omnia*
   X to XIII and 47 printed entries of 21 pairs from the *Progymnasmata*,
   [selected from the catalog](../examples/star-distances-readings.csv), with
   places and proper motions of 24 stars from the Hipparcos new reduction.
-- **Limits.** A sextant distance has no clock, so the study gives the least
-  refraction and not its amount. The catalog does not hold the instrument of
-  these readings. It names 24 stars; 126 distances of 1589 whose second star
-  the catalog does not name are not used. The printed distances have no date,
+- **Extension.** The [fixed-star distance study](star-distances.md) examines
+  the 126 readings from the 1589 catalog campaign. A number on a drawing
+  needs an independent link to its star in the printed catalog.
+  [Riccioli’s collections](riccioli-star-distances.md) give 1,635 occurrences,
+  of which 960 have a numerical distance and two identified endpoints.
+- **Limits.** A sextant distance without a clock gives a lower bound on the
+  refraction correction. The printed reference-star distances have no date,
   and aberration moves them by ±7″ to ±29″ through a year. Two printed values
   more than 10′ from the modern distance are set aside. Whether the circuits
   close around the sky is taken up in the
@@ -1133,6 +1154,9 @@ also leaves the shortfall from two degrees open.
   distances, and the table of nine reference stars,
   [selected from the catalog](../examples/zero-point-sun.csv); Hipparcos
   places of the nine stars; cached JPL Horizons positions of the Sun.
+- **Extension.** The means of the [27 individual results](zero-point.md#before-tycho-averaged-the-days)
+  reproduce all fifteen summaries within ½″. The extended study also compares
+  the measured distances, declinations of Venus, and Tycho’s catalog positions.
 - **Limits.** The remainder of an investigation is not resolved into
   refraction, parallax, the motion of Venus, and the clock. One investigation
   is not accounted for, because the date printed with one of its days does not
@@ -1199,9 +1223,9 @@ also leaves the shortfall from two degrees open.
   the nine stars lie on one side of the new star, so an amount common to all
   nine distances cannot be told from a shift of the place without the pole
   star. The parallax from the altitudes rests on nine readings of one
-  quadrant and on standard refraction. The columns of two printed tables are
-  taken from their layout, since the catalog does not mark them. The
-  altitudes taken at Kassel are not used.
+  quadrant and on standard refraction. The [Kassel extension](new-star.md#kassel-and-the-other-observers)
+  treats all 23 altitudes sent by Wilhelm IV, the positions and distances in
+  Cassiopeia, and six other observers’ sets of distances.
 - **Rerun.** `python examples/new_star.py --output docs/figures` regenerates
   [every distance beside the modern one](figures/new-star-distances.csv), the
   [summary of each set](figures/new-star-series.csv), the
@@ -1235,10 +1259,9 @@ also leaves the shortfall from two degrees open.
   the Sun against 109, 0.288 for the Moon against 0.272, 0.375 for Mercury
   against 0.383, 0.55 for Venus against 0.95, 0.42 for Mars against 0.53, 2.4
   for Jupiter against 11.0, and 2.8 for Saturn against 9.1.
-- **What it means.** Tycho’s arithmetic is sound: given how large a body
-  looks and how far he puts it, the size he prints is the size that follows,
-  except for Jupiter, where the printed distance and the printed size do not
-  belong together. His two inputs differ from modern ones in opposite
+- **What it means.** Tycho’s apparent diameters and distances reproduce
+  the sizes he prints except for Jupiter, whose adopted distance and
+  printed diameter give different results. His two inputs differ from modern ones in opposite
   directions. A planet seen by eye looks several times larger than its disk
   in a telescope, and his whole scale of distances is one-twentieth of the
   modern one. For the planets the two partly cancel, so his Mercury and Mars
@@ -1253,9 +1276,9 @@ also leaves the shortfall from two degrees open.
 - **Limits.** The modern apparent diameter of a planet is its disk at one
   mean distance; the study does not model what the eye sees of a bright
   point. Saturn’s rings are not counted. No modern value is set beside the
-  fixed stars or the new star. The catalog does not record the part each
-  figure plays in the computation, so the parts follow the text of the
-  chapter and each figure must be a catalog row of its page and subject.
+  fixed stars or the new star. The [extended comparison](body-sizes.md#ricciolis-comparisons-and-longomontanuss-two-triangles)
+  follows the parts played by the chapter’s figures and the authors,
+  bodies, and configurations in Riccioli’s and Longomontanus’s tables.
 - **Rerun.** `python examples/body_sizes.py --output docs/figures` regenerates
   the [table of bodies](figures/body-sizes-bodies.csv), the
   [summary](figures/body-sizes-summary.csv), and the figure. A test

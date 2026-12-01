@@ -23,7 +23,7 @@ YEARS_TO_J2000 = 8.75
 MAS_PER_DEGREE = 3.6e6
 
 
-def fetch(numbers):
+def fetch(numbers, *, allow_missing=False):
     """Right ascension, declination, and proper motions of each Hipparcos number, at 1991.25."""
     query = {
         "-source": "I/311/hip2",
@@ -44,7 +44,7 @@ def fetch(numbers):
             continue
         found[int(fields[0])] = tuple(float(field) for field in fields[1:])
     missing = sorted(set(numbers) - set(found))
-    if missing:
+    if missing and not allow_missing:
         raise RuntimeError(f"VizieR returned no row for {missing}:\n" + text[-600:])
     return found
 

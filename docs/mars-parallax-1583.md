@@ -237,8 +237,7 @@ keeps them.
   the four, 57 because the page does not fix the origin of the clock, and 14
   because the clock or its hour is not printed with the reading. The star in
   the knee of the northern Twin and the star in the armpit of the lower Twin
-  are among those not used. The log gives no coordinates that would settle
-  which stars they are.
+  were left out of the four-star fit. The [extension below](#two-more-stars-and-the-january-alignment) identifies them from Tycho’s star catalog and meridian observations.
 - **Rules.** The selection rules use no computed value. One was corrected
   after the first computation. On January 17 the clock shows hours between 5
   and 6 both in the evening and before dawn, and two distances from the heart
@@ -261,6 +260,61 @@ keeps them.
   and the IAU 1976 precession. Annual aberration is applied to Mars and the
   stars. Nutation and the flattening of the Earth are left out. Their effect on
   a distance is below 1″. Mars is interpolated between hourly positions.
+
+## Two more stars and the January alignment
+
+The November log names the star in the northern Twin’s knee. In the
+*Progymnasmata* the northern, uppermost knee is Gemini 10, ε Geminorum
+(HIP 32246). The January log uses both shoulder and armpit for the lower
+Twin. Gemini 7 in the star catalog is the left shoulder of the following
+Twin, κ Geminorum (HIP 37740). The log supplies two independent checks on
+the latter identification. Its mural altitudes put the armpit 3° 38′ south
+of Pollux, and both stars crossed the meridian together. The modern places
+carried to the night differ by 3° 38.1′ in declination and 31 seconds of
+transit time. These identifications use the stellar records independently
+of the distances to Mars. [Tycho’s catalog, Gemini 7 and 10](https://pbarbier.com/tycho/tycho_t.dat) · [Verbunt and van Gent’s Hipparcos identifications, K 554 and K 557](https://doi.org/10.1051/0004-6361/201014002)
+
+Of the 35 distance readings for these explicit star labels on the campaign
+pages, 16 meet the original timing and two-session rules. Eighteen further
+readings occur in only one session of their night and one lacks an exact
+catalog clock. Entries naming only a knee of Gemini or a small star in the
+shoulders retain those less specific names. With one offset per star and
+night, the fits give these horizontal parallaxes. The uncertainties are
+internal standard errors and include the scatter of the readings. The log
+specifically mentions wind shaking the instrument during the January 18
+series for the armpit.
+
+| Sample | Readings | Horizontal parallax |
+| --- | ---: | ---: |
+| Northern knee, November 23 | 6 | +9″ ± 19″ |
+| Lower armpit, January 17 and 18 | 10 | −326″ ± 229″ |
+| Both stars | 16 | −217″ ± 150″ |
+| These and the original four stars | 117 | −46″ ± 27″ |
+
+The alignment belongs to the **night beginning January 16**. At 7:30 after
+noon the log gives 23° 29′ from the foot of Erichthonius (β Tauri) to Mars.
+At 5:00 after midnight, on January 17, it gives 43° 58′ from Mars to the
+heart of Leo (Regulus). Tycho saw Mars on the straight line between these
+stars and proposed applying the daily motion. The two measured arcs sum
+to 67° 27′. DE441 gives a decrease of 6′ in the distance from the foot to
+Mars over the interval. The stars are 67° 20′ 37″ apart. At dawn the
+computed Mars is 8.5′ off their great circle; the calculation uses the
+individual spherical distances for each epoch.
+
+With standard refraction the expected sum decreases by 106″. The observed
+sum then exceeds the calculated sum at zero parallax by 127″. The joint
+parallax factor is 0.867, giving **146″** horizontal parallax from this
+pair, beside the log’s adopted 286″ for the opposition and approximately
+12″ from DE441. With no refraction the same pair gives about 24″.
+Moving both clocks five minutes either way gives 142″ to 151″ with
+standard refraction. One pair cannot estimate an instrument offset
+independently of the parallax.
+
+Run `python examples/mars_parallax_1583_extension.py` for the fits and
+alignment. Pass `--catalog PATH/TO/tychonides.sqlite` to regenerate the
+[newly selected readings](../examples/mars-parallax-1583-extension.csv).
+The analysis uses the original study’s rules, stellar propagation, and
+hourly ephemeris. [Extension script](../examples/mars_parallax_1583_extension.py)
 
 ## Inputs and reproduction
 

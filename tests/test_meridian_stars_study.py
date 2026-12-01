@@ -187,13 +187,28 @@ class MeridianStarsSelectionTests(unittest.TestCase):
 
     def test_every_row_has_a_date_a_star_and_a_crossing(self):
         rows = records(EXAMPLES / "meridian-stars-altitudes.csv")
-        self.assertGreater(len(rows), 150)
+        self.assertEqual(len(rows), 178)
         self.assertEqual(len({row["id"] for row in rows}), len(rows))
         for row in rows:
             self.assertLessEqual(date.fromisoformat(row["julian_date"]).year, 1596)
             self.assertIn(int(row["hip"]), PLACES)
             self.assertIn(row["culmination"], {"upper", "lower"})
             self.assertIn(row["role"], {"recorded_reading", "repeated_reading"})
+
+    def test_frombork_and_armillary_readings_have_their_own_source_roles(self):
+        chosen = {r["id"] for r in records(EXAMPLES / "meridian-stars-altitudes.csv")}
+        review = records(EXAMPLES / "meridian-stars-reviewed.csv")
+        (quoted,) = [r for r in review if r["site"] == "Frombork"]
+        self.assertEqual(
+            (quoted["quoted_year"], quoted["date"], quoted["log_date"], quoted["quoted_observer"]),
+            ("1525", "", "1586-11-08", "Nicolaus Copernicus"),
+        )
+        self.assertNotIn(quoted["id"], chosen)
+        armillary = [
+            r for r in review if r["previously_selected"] == "yes" and r["kind"] == "declination"
+        ]
+        self.assertEqual(len(armillary), 7)
+        self.assertTrue(chosen.isdisjoint(r["id"] for r in armillary))
 
     def test_modern_places_are_those_of_the_named_stars(self):
         import meridian_stars_select as chosen
@@ -307,13 +322,12 @@ class MeridianStarsStudyTests(unittest.TestCase):
         rows = records(EXAMPLES / "meridian-stars-altitudes.csv")
         lines = records(FIGURES / "meridian-stars-rows.csv")
         self.assertEqual([line["id"] for line in lines], [row["id"] for row in rows])
-        kept = [line for line in lines if line["status"] == "kept"]
-        self.assertGreater(len(kept), 100)
-        for line in kept:
-            self.assertLessEqual(abs(float(line["log_minus_modern_arcsec"])), study.GATE_ARCSEC)
-        for line in lines:
-            if line["status"] != "kept":
-                self.assertGreater(abs(float(line["log_minus_modern_arcsec"])), study.GATE_ARCSEC)
+        self.assertTrue(all(line["status"] == "kept" for line in lines))
+        # A changed altitude alters the difference without changing its source selection.
+        shifted = dict(rows[0], altitude_arcseconds_exact="180000")
+        (result,) = study.row_records([shifted])
+        self.assertGreater(abs(float(result["log_minus_modern_arcsec"])), 600)
+        self.assertEqual(result["status"], "kept")
 
     def test_summary_counts_rows_stars_and_dates(self):
         import meridian_stars as study

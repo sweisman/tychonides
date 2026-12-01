@@ -1,5 +1,26 @@
 # Catalog releases
 
+## 1.4.8
+
+This release supports [nine new studies and nine extensions](docs/research-plan.md#new-studies).
+The catalog adds the 25°14′ separation that Tycho adopts between the new star of
+1572 and the pole star. His later quotation of that distance keeps its own
+source reference. The precession quantities now identify the pages of chapter II
+where Tycho compares Spica and Regulus.
+
+The reviewed entries identify the rows of Longomontanus’s 778-star catalog
+and 184-place table, the arguments used in coordinate and planetary tables,
+and the dates and observing hours in the comet and planetary comparisons.
+Additional instrument and clock evidence distinguishes measurements taken
+before and after clock resets. In all, 10,927 study contexts link decisions
+to individual quantities. The horizontal-coordinate survey identifies 376
+solar and 549 Venus altitude–azimuth pairs. Four hundred revised readings
+retain their earlier interpretations. Where a coordinate, name, observed limb, or reading
+has more than one interpretation, the study reports how it affects the comparison.
+
+**711,480 quantities and 115,972 source groups**. The public catalog uses
+schema 7.
+
 ## 1.4.7
 
 The catalog adds Mästlin’s two reported altitudes at the eclipse of July 7,

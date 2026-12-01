@@ -1,0 +1,8 @@
+start,end,printed_years,advance_arcsec_exact,arcsec_per_year
+copernicus,tycho_spica,70,3570,51.0
+hipparchus,tycho_regulus,1713,87300,50.96322
+hipparchus,battani,1006,51300,50.99404
+battani,tycho_regulus,705,36000,51.06383
+timocharis_third,tycho_spica,1879,92580,49.27089
+timocharis_fifth,tycho_spica,1879,93060,49.52634
+ptolemy,tycho_spica,1446,76980,53.23651

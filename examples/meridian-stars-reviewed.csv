@@ -1,0 +1,433 @@
+id,volume,page,date,site,quoted_year,log_date,quoted_observer,kind,hip,instrument,culmination,previously_selected,arcseconds
+assertion-v11-aa01ee4c6843513e6a70,11,50,1586-11-16,Hven,,1586-11-16,,altitude,9884,,,yes,200070
+assertion-v11-8c4d394c27c5125d0559,11,88,1586-01-13,Hven,,1586-01-13,,altitude,9884,,,yes,199980
+assertion-v11-11efe7446f242e87a060,11,90,1586-01-15,Hven,,1586-01-15,,altitude,18724,revolving quadrant,,no,163260
+assertion-v11-9ab190e17a748a08a926,11,90,1586-01-15,Hven,,1586-01-15,,declination,18724,armillae,,no,40510
+assertion-v11-ca50074a4928021526fb,11,90,1586-01-15,Hven,,1586-01-15,,declination,18724,armillae,,no,40515
+assertion-v11-31d448ce4e1beb6cf3fb,11,90,1586-01-14,Hven,,1586-01-14,,altitude,21421,revolving quadrant,,yes,178835
+assertion-v11-5a58b9f0d7746b273bdf,11,90,1586-01-15,Hven,,1586-01-15,,altitude,18724,Tychonic quadrant,,no,163260
+assertion-v11-611852e1f9f6265b5402,11,90,1586-01-14,Hven,,1586-01-14,,altitude,21421,new sextant,,yes,178900
+assertion-v11-b736c55da3544d2acc87,11,90,1586-01-15,Hven,,1586-01-15,,altitude,18724,new sextant,,no,163275
+assertion-v11-ce99ebf586a0c675dead,11,90,1586-11-16,Hven,,1586-11-16,,altitude,8903,revolving quadrant,,no,190290
+assertion-v11-e8d3862b6ac0387469bb,11,90,1586-01-13,Hven,,1586-01-13,,altitude,21421,,,yes,178815
+assertion-v11-6f358508c7200ca1565d,11,91,1586-02-01,Hven,,1586-02-01,,altitude,21421,Tychonic quadrant,,yes,178900
+assertion-v11-1e9154c480e2fe74cb89,11,93,1586-11-08,Hven,,1586-11-08,,altitude,37826,,,yes,226920
+assertion-v11-7ae0f8e057084b9f718a,11,93,1586-11-08,Hven,,1586-11-08,,declination,37826,,,no,104190
+assertion-v11-372b8025fe24127156bb,11,93,1586-03-04,Hven,,1586-03-04,,altitude,37826,Tychonic quadrant,,yes,226950
+assertion-v11-659a0fe763c894a9e22a,11,93,1586-03-04,Hven,,1586-03-04,,altitude,37826,,,yes,226935
+assertion-v11-9e17f39c1f13d902fbff,11,93,1586-03-05,Hven,,1586-03-05,,altitude,37826,revolving quadrant,,yes,226900
+assertion-v11-74a92c7667f92de541cd,11,93,1586-03-05,Hven,,1586-03-05,,declination,37826,armillae,,no,104160
+assertion-v11-be3e98d2e78992c5084a,11,93,1586-03-05,Hven,,1586-03-05,,altitude,37826,,,yes,226950
+assertion-v11-05277e79d3bacc291ec4,11,94,1586-01-15,Hven,,1586-01-15,,altitude,57632,sextant,,yes,183600
+assertion-v11-1a4b560f8df87cbf8025,11,94,1586-03-05,Hven,,1586-03-05,,altitude,,revolving quadrant,,no,171000
+assertion-v11-5a42d4e4fa4d282a2cdb,11,94,1586-01-15,Hven,,1586-01-15,,altitude,49669,sextant,,yes,173040
+assertion-v11-b5e32b2e1cec49a533e7,11,94,1586-01-15,Hven,,1586-01-15,,declination,49669,armillae,,no,50260
+assertion-v11-5ee50324514393220c3f,11,94,1586-01-15,Hven,,1586-01-15,,declination,49669,armillae,,no,50250
+assertion-v11-70714c99b9f509da0036,11,94,1586-01-15,Hven,,1586-01-15,,altitude,57632,revolving quadrant,,yes,183540
+assertion-v11-f73e4ed56197ea40c26f,11,94,1586-01-15,Hven,,1586-01-15,,altitude,49669,revolving quadrant,,yes,172995
+assertion-v11-e97d16d467fb63e7cbe3,11,95,1586-03-05,Hven,,1586-03-05,,altitude,46146,revolving quadrant,,no,223200
+assertion-v11-ed003c582c0c840f7b70,11,95,1586-03-05,Hven,,1586-03-05,,declination,46146,armillae,,no,100455
+assertion-v11-2a673a3d4094208db22f,11,96,1586-11-11,Hven,,1586-11-11,,altitude,,,,no,201600
+assertion-v11-4a5ac41881049796263a,11,96,1586-11-08,Hven,,1586-11-08,,altitude,49669,revolving quadrant,,yes,173055
+assertion-v11-ae1c86ab89e8fa5bacd5,11,96,1586-11-08,Hven,,1586-11-08,,altitude,49669,mural quadrant,,yes,172980
+assertion-v11-b238ba2f986be01a023c,11,96,1586-11-11,Hven,,1586-11-11,,altitude,,,,no,122730
+assertion-v11-10c0733b703a067b8c54,11,97,1586-01-15,Hven,,1586-01-15,,altitude,65474,revolving quadrant,,yes,90525
+assertion-v11-a98ef17783319f4e705a,11,97,1586-01-15,Hven,,1586-01-15,,declination,65474,armillae,,yes,32145
+assertion-v11-6d7c929ed7f283d4f083,11,97,1586-01-15,Hven,,1586-01-15,,declination,65474,armillae,,yes,32160
+assertion-v11-1f118aa671e497c17831,11,97,1586-01-24,Hven,,1586-01-24,,altitude,65474,,,yes,90510
+assertion-v11-3d1e59cf10ce48d145cf,11,97,1586-01-24,Hven,,1586-01-24,,altitude,65474,old sextant,,yes,90540
+assertion-v11-84db2e467b2db14d4e73,11,97,1586-01-15,Hven,,1586-01-15,,altitude,63608,sextant,,yes,170340
+assertion-v11-8998da2b163a006101fe,11,97,1586-01-24,Hven,,1586-01-24,,altitude,65474,new sextant,,yes,90530
+assertion-v11-a9f78ecf3fabe1fb3820,11,97,1586-01-24,Hven,,1586-01-24,,altitude,65474,Tychonic quadrant,,yes,90520
+assertion-v11-bbf770febaab91694153,11,97,1586-01-15,Hven,,1586-01-15,,altitude,63608,revolving quadrant,,yes,170280
+assertion-v11-fb1ee9e3d0017cacc413,11,97,1586-01-15,Hven,,1586-01-15,,altitude,65474,sextant,,yes,90555
+assertion-v11-2b5df03d2e7c6f54d616,11,98,1586-02-07,Hven,,1586-02-07,,altitude,74785,new sextant,,yes,94785
+assertion-v11-302cc1ac88ed445d9d87,11,98,1586-02-07,Hven,,1586-02-07,,altitude,74785,old sextant,,yes,94785
+assertion-v11-4fa540a33d46cce2bbb3,11,98,1586-02-07,Hven,,1586-02-07,,altitude,74785,Tychonic quadrant,,yes,94735
+assertion-v11-7f58ffa6f6c8aafb8e5a,11,98,1586-02-07,Hven,,1586-02-07,,altitude,74785,,,yes,94740
+assertion-v11-0353c5b5a1e1345c3ac0,11,99,1586-09-30,Hven,,1586-09-30,,declination,106278,armillae,,yes,26340
+assertion-v11-58325cbd13f4d95571e3,11,99,1586-09-30,Hven,,1586-09-30,,altitude,106278,revolving quadrant,,yes,96345
+assertion-v11-6d08d9625055bdf296ba,11,99,1586-09-30,Hven,,1586-09-30,,declination,106278,armillae,,yes,26355
+assertion-v11-6c66d17440a446a20b24,11,99,1586-09-22,Hven,,1586-09-22,,altitude,,,,no,73290
+assertion-v11-aa3a1cf5f90466188955,11,99,1586-09-27,Hven,,1586-09-27,,declination,106278,armillae,,yes,26340
+assertion-v11-d5db476d61586928f9e0,11,99,1586-09-27,Hven,,1586-09-27,,altitude,106278,,,yes,96380
+assertion-v11-f9cbb33a1bcfe41d0f1d,11,99,1586-09-27,Hven,,1586-09-27,,declination,106278,,,no,26350
+assertion-v11-03c6c492e398146fa81d,11,102,1586-01-13,Hven,,1586-01-13,,altitude,,,,no,232740
+assertion-v11-51c907ae5079e7f8e195,11,102,1586-01-15,Hven,,1586-01-15,,altitude,69673,revolving quadrant,,yes,199710
+assertion-v11-5521688a4258fe371897,11,102,1586-01-15,Hven,,1586-01-15,,declination,69673,armillae,,no,77025
+assertion-v11-2b14e2e5a1efad4cee77,11,102,1586-01-15,Hven,,1586-01-15,,declination,69673,armillae,,no,77020
+assertion-v11-d20847a92f5d60e35fdb,11,102,1586-01-15,Hven,,1586-01-15,,altitude,15863,,,yes,296655
+assertion-v11-db94e24555b33526929c,11,102,1586-01-15,Hven,,1586-01-15,,altitude,14576,,,yes,264150
+assertion-v11-77395c92519c13ae936b,11,102,1586-01-15,Hven,,1586-01-15,,declination,14576,armillae,,no,141450
+assertion-v11-6f11789f571b26301118,11,102,1586-01-15,Hven,,1586-01-15,,declination,14576,armillae,,no,141465
+assertion-v11-e0447be0a97232dd3012,11,102,1586-01-14,Hven,,1586-01-14,,altitude,,,,no,141105
+assertion-v11-2a4e21486b69f3a82f1f,11,105,1586-02-07,Hven,,1586-02-07,,altitude,,,,no,239405
+assertion-v11-9f2faf2ce4aca95a3608,11,105,1586-02-07,Hven,,1586-02-07,,altitude,,Tychonic quadrant,,no,239400
+assertion-v11-0f50f62bd4e4c091451b,11,107,1586-09-27,Hven,,1586-09-27,,altitude,104732,,,no,225700
+assertion-v11-43968118f36b6bd3e2e5,11,107,1586-09-23,Hven,,1586-09-23,,altitude,100453,revolving quadrant,,yes,263130
+assertion-v11-5cb5ef2ff57a41809c8c,11,107,1586-09-23,Hven,,1586-09-23,,altitude,1067,,,no,169170
+assertion-v11-712c312594a753d327b0,11,107,1586-09-23,Hven,,1586-09-23,,altitude,107315,revolving quadrant,,yes,151750
+assertion-v11-89921665b23dcfe5c897,11,107,1586-09-27,Hven,,1586-09-27,,altitude,107315,,,yes,151650
+assertion-v11-acef34657a7866a06ace,11,107,1586-09-23,Hven,,1586-09-23,,altitude,4427,,,no,314805
+assertion-v11-e8b7bf529793e4a55284,11,107,1586-09-23,Hven,,1586-09-23,,altitude,677,quadrant,,yes,219330
+assertion-v11-fffbf552c5aa82a27ea6,11,107,1586-09-23,Hven,,1586-09-23,,altitude,11767,quadrant,upper,yes,211860
+assertion-v11-bd3208a075c0c78646f9,11,108,1586-09-30,Hven,,1586-09-30,,altitude,109427,,,no,137960
+assertion-v11-e32eb9cde3c3e9abe491,11,108,1586-09-30,Hven,,1586-09-30,,declination,109427,armillae,,no,15240
+assertion-v11-32b26d3cdd93b80b7ec4,11,108,1586-09-30,Hven,,1586-09-30,,declination,109427,armillae,,no,15210
+assertion-v11-0f7ae24993dc1c212227,11,121,1586-01-14,Hven,,1586-01-14,,altitude,25336,revolving quadrant,,yes,143940
+assertion-v11-193ab5dc72a136ee9d61,11,121,1586-01-14,Hven,,1586-01-14,,altitude,,revolving quadrant,,no,102255
+assertion-v11-44084238fe29a0ce3bd1,11,121,1586-01-14,Hven,,1586-01-14,,altitude,23972,new sextant,,no,102300
+assertion-v11-4f1216f077544de8324c,11,121,1586-01-15,Hven,,1586-01-15,,altitude,,,,no,144920
+assertion-v11-cc51085b078b0f2d81f0,11,121,1586-01-14,Hven,,1586-01-14,,altitude,25336,sextant,,yes,144000
+assertion-v11-0a681b927072952e0a44,11,125,,Frombork,1525,1586-11-08,Nicolaus Copernicus,altitude,65474,,,yes,97200
+assertion-v11-1fad66096048e17db184,11,207,1587-01-09,Hven,,1587-01-09,,altitude,8903,,,no,190290
+assertion-v11-26ffb1d172182373c869,11,207,1587-01-16,Hven,,1587-01-16,,altitude,9884,,,no,200050
+assertion-v11-3c99656b4b0f42f1f79d,11,207,1587-01-16,Hven,,1587-01-16,,altitude,9884,,,no,200050
+assertion-v11-40a5afade26807cadf9f,11,207,1587-12-26,Hven,,1587-12-26,,altitude,9884,,,no,214600
+assertion-v11-428a369054409bd44650,11,207,1587-01-14,Hven,,1587-01-14,,altitude,9884,,,no,200040
+assertion-v11-77dfec04cb1385f15ad5,11,207,1587-01-16,Hven,,1587-01-16,,altitude,9884,,,no,200060
+assertion-v11-8e3da62c0231b814cfda,11,207,1587-12-26,Hven,,1587-12-26,,altitude,9884,,,no,214570
+assertion-v11-de361bc7827648bc9b2c,11,207,1587-01-15,Hven,,1587-01-15,,altitude,9884,,,no,200040
+assertion-v11-eb08c92c0d34a959871f,11,207,1587-01-17,Hven,,1587-01-17,,altitude,9884,revolving quadrant,,no,200090
+assertion-v11-fcc61f8e01d705212fc7,11,207,1587-01-16,Hven,,1587-01-16,,altitude,9884,,,no,200060
+assertion-v11-0ee111229cdc12b3fbc8,11,208,1587-01-27,Hven,,1587-01-27,,altitude,21421,,,yes,178910
+assertion-v11-2206dc4ce84c4ba3a88d,11,208,1587-01-26,Hven,,1587-01-26,,altitude,20889,,,no,188230
+assertion-v11-2a8949d0620efe9a2407,11,208,1587-01-06,Hven,,1587-01-06,,altitude,18724,Tychonic quadrant,,no,163320
+assertion-v11-41d0ff1ad85381876d2c,11,208,1587-02-05,Hven,,1587-02-05,,altitude,21421,,,yes,178910
+assertion-v11-4ff2823dd9639c828483,11,208,1587-01-20,Hven,,1587-01-20,,altitude,,,,no,175190
+assertion-v11-d151e0b378ddb28ced78,11,208,1587-01-26,Hven,,1587-01-26,,altitude,21421,,,yes,178920
+assertion-v11-020539c544b11144bd62,11,209,1587-01-27,Hven,,1587-01-27,,altitude,,,,no,196170
+assertion-v11-10f41ce06b7672a04520,11,209,1587-01-14,Hven,,1587-01-14,,altitude,37826,,,yes,226910
+assertion-v11-158dab8c15de0d734da9,11,209,1587-01-26,Hven,,1587-01-26,,altitude,31681,,,yes,182730
+assertion-v11-1b7d8c2eafa5ecf3556b,11,209,1587-01-26,Hven,,1587-01-26,,altitude,31681,,,yes,182720
+assertion-v11-243979019fa4c7cd25da,11,209,1587-01-27,Hven,,1587-01-27,,altitude,,,,no,203890
+assertion-v11-2a961f2c835a9bf4e3e8,11,209,1587-01-14,Hven,,1587-01-14,,altitude,30343,,,no,204240
+assertion-v11-2dfee8e1521cc456c477,11,209,1587-01-27,Hven,,1587-01-27,,altitude,36850,,,no,240460
+assertion-v11-55dc2c5a54cbbb4445b8,11,209,1587-01-27,Hven,,1587-01-27,,altitude,31681,,,yes,182760
+assertion-v11-9610741b37befe3ef700,11,209,1587-01-15,Hven,,1587-01-15,,altitude,,,,no,182730
+assertion-v11-c70eb2b0f9339694a41d,11,209,1587-01-15,Hven,,1587-01-15,,altitude,,,,no,182740
+assertion-v11-eaea5e00024133b78c06,11,209,1587-01-14,Hven,,1587-01-14,,altitude,36850,,,no,240500
+assertion-v11-ef0eb3f57836bd17ecdf,11,209,1587-01-09,Hven,,1587-01-09,,altitude,37826,,,yes,226940
+assertion-v11-f6649933c54ca60a82ad,11,209,1587-01-14,Hven,,1587-01-14,,altitude,37826,,,yes,226920
+assertion-v11-16f7764081d56c27a12c,11,210,1587-02-05,Hven,,1587-02-05,,altitude,,Tychonic quadrant,,no,198330
+assertion-v11-4f9c0aa9fca88f27f9db,11,210,1587-02-17,Hven,,1587-02-17,,altitude,,,,no,198120
+assertion-v11-862282196b648034372c,11,210,1587-02-05,Hven,,1587-02-05,,altitude,,revolving quadrant,,no,198090
+assertion-v11-1d41278e742e93a78969,11,211,1587-01-09,Hven,,1587-01-09,,altitude,49669,,,yes,172960
+assertion-v11-6ac38bd0184efca6501e,11,211,1587-01-26,Hven,,1587-01-26,,altitude,,,,no,204700
+assertion-v11-6d9e60ab21e030616f46,11,211,1587-01-26,Hven,,1587-01-26,,altitude,,Tychonic quadrant,,no,204705
+assertion-v11-be8ca4081ad9687af879,11,211,1587-01-26,Hven,,1587-01-26,,altitude,57632,,,yes,183560
+assertion-v11-d5c31421a8184d5ab1d7,11,211,1587-01-14,Hven,,1587-01-14,,altitude,49669,,,yes,172960
+assertion-v11-febb81e0e07ead2c12bf,11,211,1587-01-27,Hven,,1587-01-27,,altitude,49669,,,yes,172980
+assertion-v11-49def68e779657d05c62,11,212,1587-01-27,Hven,,1587-01-27,,altitude,65474,revolving quadrant,,yes,90500
+assertion-v11-5b883c6bd80c8d84a5c9,11,212,1587-01-11,Hven,,1587-01-11,,altitude,65474,Tychonic quadrant,,yes,90480
+assertion-v11-63a60eb0820b6da5d65b,11,212,1587-01-27,Hven,,1587-01-27,,altitude,65474,Tychonic quadrant,,yes,90465
+assertion-v11-9ea00ece7acd6389c4e5,11,212,1587-01-27,Hven,,1587-01-27,,altitude,65474,,,yes,90470
+assertion-v11-a05c37dac3c18103a873,11,212,1587-01-27,Hven,,1587-01-27,,altitude,65474,sextant,,yes,90480
+assertion-v11-cedfd58336ca2317f68c,11,212,1587-01-27,Hven,,1587-01-27,,altitude,65474,,,yes,90480
+assertion-v11-ded44db5da6aa18fd84f,11,212,1587-01-11,Hven,,1587-01-11,,altitude,65474,,,yes,90495
+assertion-v11-177c31a4f91005ea5292,11,213,1587-03-03,Hven,,1587-03-03,,altitude,,,,no,128700
+assertion-v11-1c8dddbb63453715dc1b,11,213,1587-01-11,Hven,,1587-01-11,,altitude,72622,,,no,71505
+assertion-v11-494164bc1b8b65cc22bb,11,213,1587-05-06,Hven,,1587-05-06,,altitude,65474,revolving quadrant,,yes,90500
+assertion-v11-88df208f9a834f7d3aad,11,213,1587-03-02,Hven,,1587-03-02,,altitude,,,,no,125790
+assertion-v11-8fe4fdcbc31d22b35ccf,11,213,1587-05-05,Hven,,1587-05-05,,altitude,65474,revolving quadrant,,yes,90500
+assertion-v11-9336e3a05ed9d4fb27ab,11,213,1587-05-05,Hven,,1587-05-05,,altitude,65474,Tychonic quadrant,,yes,90495
+assertion-v11-94cca131a8d289db12be,11,213,1587-01-11,Hven,,1587-01-11,,altitude,72622,Tychonic quadrant,,no,71500
+assertion-v11-a8440cb5c3de8bea5021,11,213,1587-05-06,Hven,,1587-05-06,,altitude,65474,Tychonic quadrant,,yes,90490
+assertion-v11-e12428c531aaee6b3379,11,213,1587-03-02,Hven,,1587-03-02,,altitude,,revolving quadrant,,no,128700
+assertion-v11-1b5b3fc00ff12daaa8fb,11,214,1587-08-29,Hven,,1587-08-29,,altitude,,least quadrant,,no,58260
+assertion-v11-66183b5bffbc9a333d08,11,214,1587-08-29,Hven,,1587-08-29,,altitude,106985,new sextant,,no,56460
+assertion-v11-823ba70efbfe40d438c9,11,214,1587-08-29,Hven,,1587-08-29,,altitude,,new sextant,,no,58320
+assertion-v11-f5071ffc5d711884e658,11,214,1587-08-29,Hven,,1587-08-29,,altitude,106985,least quadrant,,no,56340
+assertion-v11-91536c53b8c2b19049d0,11,215,1587-08-29,Hven,,1587-08-29,,altitude,102618,new sextant,,no,83520
+assertion-v11-a194d3e876bf8002b574,11,215,1587-08-29,Hven,,1587-08-29,,altitude,102618,least quadrant,,no,83430
+assertion-v11-ae0540dd65959b8fbb1b,11,215,1587-08-29,Hven,,1587-08-29,,altitude,102618,old sextant,,no,83490
+assertion-v11-1f97b6d272cd3fac27b5,11,220,1587-01-20,Hven,,1587-01-20,,altitude,23015,,,no,239460
+assertion-v11-167d6524c16067982eee,11,221,1587-01-29,Hven,,1587-01-29,,altitude,4427,new sextant,,no,87825
+assertion-v11-b40b3bb0046b5f49de30,11,221,1587-01-29,Hven,,1587-01-29,,altitude,4427,revolving quadrant,,no,87820
+assertion-v11-312672d345c379109d46,11,224,1587-02-05,Hven,,1587-02-05,,altitude,23416,revolving quadrant,,no,277890
+assertion-v11-13b638ca2d7e1ae10c87,11,225,1587-08-29,Hven,,1587-08-29,,altitude,104987,new sextant,,no,135780
+assertion-v11-59d69ce8c44f41a39ed5,11,225,1587-08-29,Hven,,1587-08-29,,altitude,104987,old sextant,,no,135810
+assertion-v11-8567166e385c4b0b43ec,11,225,1587-08-29,Hven,,1587-08-29,,altitude,104521,new sextant,,no,153480
+assertion-v11-88c04114a2094f53bae2,11,225,1587-08-29,Hven,,1587-08-29,,altitude,104521,old sextant,,no,153460
+assertion-v11-e07ce1ebc82abf3c240d,11,225,1587-08-29,Hven,,1587-08-29,,altitude,104987,least quadrant,,no,135780
+assertion-v11-1064937bfd2b339c459a,11,226,1587-10-02,Hven,,1587-10-02,,altitude,97649,new sextant,,no,151050
+assertion-v11-696933d4e9aa7ec8c866,11,226,1587-10-02,Hven,,1587-10-02,,altitude,97649,Tychonic quadrant,,no,151035
+assertion-v11-fad988d3a78a3b7f6ae5,11,226,1587-10-02,Hven,,1587-10-02,,altitude,97649,old sextant,,no,151050
+assertion-v11-ac6b69890d9e8dbd3c0d,11,229,1587-12-28,Hven,,1587-12-28,,altitude,11569,,,no,303495
+assertion-v11-02d1eaed7da4ec48a193,11,237,1587-12-15,Hven,,1587-12-15,,altitude,677,,,yes,219300
+assertion-v11-12e246315723553f5579,11,237,1587-01-01,Hven,,1587-01-01,,altitude,69673,,,yes,199665
+assertion-v11-413b86832eec26ddd8d2,11,237,1587-12-15,Hven,,1587-12-15,,altitude,1067,,,no,169170
+assertion-v11-7c6af4df7835c094d322,11,237,1587-01-11,Hven,,1587-01-11,,altitude,3179,,,no,72825
+assertion-v11-a199966666ed6d1e60b7,11,237,1587-01-09,Hven,,1587-01-09,,altitude,69673,,,yes,199680
+assertion-v11-a1ad1be3c3fa05ff7c7a,11,237,1587-12-27,Hven,,1587-12-27,,altitude,677,,,yes,219300
+assertion-v11-b997e4468956faf8df37,11,237,1587-01-09,Hven,,1587-01-09,,altitude,65378,,,no,82510
+assertion-v11-c7c04b498555631b2e49,11,237,1587-12-27,Hven,,1587-12-27,,altitude,677,,,yes,219285
+assertion-v11-d9cb4af3d0fc5ca29106,11,237,1587-12-15,Hven,,1587-12-15,,altitude,1067,,,no,169155
+assertion-v11-e5ec3d6b0c4aa5e678ce,11,237,1587-01-01,Hven,,1587-01-01,,altitude,69673,,,yes,199680
+assertion-v11-0b88c1066b3cd1c2cfb7,11,239,1587-01-20,Hven,,1587-01-20,,altitude,,,,no,102300
+assertion-v11-3b24ff7532fa34d79140,11,239,1587-01-14,Hven,,1587-01-14,,altitude,37279,,,no,145150
+assertion-v11-d3bd8055c60673f34923,11,239,1587-01-09,Hven,,1587-01-09,,altitude,36188,,,no,155330
+assertion-v11-7bdb3b4ad542dc1b10d6,11,240,1587-02-05,Hven,,1587-02-05,,altitude,,revolving quadrant,,no,102290
+assertion-v11-8c1684bde44671516058,11,240,1587-01-27,Hven,,1587-01-27,,altitude,37279,,,no,145140
+assertion-v11-d6e07801032b75d99fb6,11,240,1587-01-26,Hven,,1587-01-26,,altitude,,,,no,49410
+assertion-v11-da1ddf95d0fc6cf157f7,11,240,1587-01-26,Hven,,1587-01-26,,altitude,59803,,,no,67940
+assertion-v11-e063b4a56292a0b50f1a,11,240,1587-02-22,Hven,,1587-02-22,,altitude,,,,no,20760
+assertion-v11-8009eeb3c93027e09439,11,243,1587-12-26,Hven,,1587-12-26,,altitude,69673,,,yes,199710
+assertion-v11-1c1a770733ade84bf63d,11,293,1588-01-09,Hven,,1588-01-09,,altitude,9884,,,no,200060
+assertion-v11-e73105f8b80496560ad4,11,293,1588-01-09,Hven,,1588-01-09,,declination,9884,armillae,,no,77340
+assertion-v11-d98b6f6ab2bd9bd65302,11,293,1588-01-09,Hven,,1588-01-09,,declination,9884,armillae,,no,77310
+assertion-v11-b1e53299eab836b51a2f,11,293,1588-01-10,Hven,,1588-01-10,,altitude,9884,,,no,200060
+assertion-v11-f4498888e1a6322457a5,11,293,1588-01-12,Hven,,1588-01-12,,altitude,9884,,,no,200055
+assertion-v11-10223e89a09a8145ad24,11,294,1588-02-04,Hven,,1588-02-04,,altitude,21421,,,yes,178940
+assertion-v11-17818ac209922101fa15,11,294,1588-12-15,Hven,,1588-12-15,,altitude,8903,revolving quadrant,,no,190300
+assertion-v11-35a8bc4062e0e572039b,11,294,1588-02-05,Hven,,1588-02-05,,altitude,21421,,,yes,178920
+assertion-v11-4a3f49621a00a30a4869,11,294,1588-02-06,Hven,,1588-02-06,,altitude,21421,,,yes,178930
+assertion-v11-4d89b38cda6ee661755d,11,294,1588-02-04,Hven,,1588-02-04,,altitude,21421,revolving quadrant,,yes,178910
+assertion-v11-4f44a9890280ac1bfbe2,11,294,1588-02-06,Hven,,1588-02-06,,altitude,21421,revolving quadrant,,yes,178910
+assertion-v11-5a7b0931e7fa5aa8603a,11,294,1588-12-21,Hven,,1588-12-21,,altitude,21421,revolving quadrant,,yes,178890
+assertion-v11-5b7ce779f7b8015ccfce,11,294,1588-12-15,Hven,,1588-12-15,,altitude,9884,steel quadrant,,no,200080
+assertion-v11-7bd691b031443769c87a,11,294,1588-12-15,Hven,,1588-12-15,,altitude,9884,revolving quadrant,,no,200100
+assertion-v11-8a8d3d0e8ef782a901bf,11,294,1588-02-07,Hven,,1588-02-07,,altitude,21421,steel quadrant,,yes,178920
+assertion-v11-929b46823c7a869cbb3b,11,294,1588-12-19,Hven,,1588-12-19,,altitude,9884,revolving quadrant,,no,200110
+assertion-v11-936d337cab4ccb8b47e5,11,294,1588-02-04,Hven,,1588-02-04,,altitude,21421,mural quadrant,,yes,178920
+assertion-v11-a5ce7231b6a3cccdd20a,11,294,1588-02-04,Hven,,1588-02-04,,altitude,21421,steel quadrant,,yes,178910
+assertion-v11-b795240fecd32800b330,11,294,1588-02-07,Hven,,1588-02-07,,altitude,21421,,,yes,178920
+assertion-v11-ca32471d07c832110e44,11,294,1588-12-15,Hven,,1588-12-15,,altitude,8903,steel quadrant,,no,190300
+assertion-v11-df3cac04eae73bab20cb,11,294,1588-12-21,Hven,,1588-12-21,,altitude,21421,steel quadrant,,yes,178930
+assertion-v11-2ea5367746eb3c538d73,11,295,1588-02-25,Hven,,1588-02-25,,altitude,49669,revolving quadrant,,yes,172935
+assertion-v11-923c9d6037cc09ee41f6,11,295,1588-02-19,Hven,,1588-02-19,,altitude,,steel quadrant,,no,203840
+assertion-v11-9266542ae3e1718a7beb,11,295,1588-02-19,Hven,,1588-02-19,,altitude,,revolving quadrant,,no,203820
+assertion-v11-bc1c812c8dc9de243dac,11,295,1588-02-25,Hven,,1588-02-25,,altitude,49669,steel quadrant,,yes,172950
+assertion-v11-f4a4af512a7041711c81,11,295,1588-02-25,Hven,,1588-02-25,,altitude,49669,mural quadrant,,yes,172935
+assertion-v11-153b543f972c759b7b0b,11,296,1588-12-18,Hven,,1588-12-18,,altitude,65474,mural quadrant,,yes,90475
+assertion-v11-2007bd8b92efb14b0171,11,296,1588-12-18,Hven,,1588-12-18,,altitude,65474,revolving quadrant,,yes,90460
+assertion-v11-3008ed53ec0b9673137b,11,296,1588-12-18,Hven,,1588-12-18,,altitude,65474,steel quadrant,,yes,90505
+assertion-v11-3b0e234acb8f0cf4d5f9,11,296,1588-12-27,Hven,,1588-12-27,,altitude,65474,sextant,,yes,90420
+assertion-v11-43506ce4b401a5eaf5ea,11,296,1588-01-10,Hven,,1588-01-10,,altitude,72622,revolving quadrant,,no,71475
+assertion-v11-4684229683f4b93e3fe2,11,296,1588-02-20,Hven,,1588-02-20,,altitude,65474,revolving quadrant,,yes,90475
+assertion-v11-dbad2e80de07e2de64b8,11,296,1588-02-20,Hven,,1588-02-20,,declination,65474,armillae,,no,32220
+assertion-v11-fd7244f1883e0ee16fcd,11,296,1588-02-20,Hven,,1588-02-20,,declination,65474,armillae,,no,32235
+assertion-v11-7602e4b5b56e25f92b04,11,296,1588-02-20,Hven,,1588-02-20,,altitude,65474,steel quadrant,,yes,90480
+assertion-v11-79556ce3a300accd6a35,11,296,1588-12-18,Hven,,1588-12-18,,altitude,65474,,,yes,90505
+assertion-v11-96c128666e2c39124415,11,296,1588-02-20,Hven,,1588-02-20,,altitude,65474,mural quadrant,,yes,90450
+assertion-v11-9d084ce4277bb62da25e,11,296,1588-12-27,Hven,,1588-12-27,,altitude,65474,steel quadrant,,yes,90510
+assertion-v11-b2b84670ac49219c3c8e,11,296,1588-12-27,Hven,,1588-12-27,,altitude,65474,mural quadrant,,yes,90500
+assertion-v11-fa857daa61d5df01dd56,11,297,1588-01-10,Hven,,1588-01-10,,altitude,69673,,,yes,199685
+assertion-v11-208102049c2a809bb774,11,297,1588-01-10,Hven,,1588-01-10,,declination,69673,armillae,,no,76935
+assertion-v11-ca484c8c7d990c75e7d7,11,299,1588-01-15,Hven,,1588-01-15,,altitude,,,,no,232785
+assertion-v11-4143c6425ade60dfd862,11,300,1588-02-05,Hven,,1588-02-05,,altitude,,revolving quadrant,lower,no,102180
+assertion-v11-5279a88b7c2f870df29a,11,300,1588-02-05,Hven,,1588-02-05,,altitude,24608,steel quadrant,,yes,286400
+assertion-v11-61d74836a9fd5e342332,11,300,1588-02-05,Hven,,1588-02-05,,altitude,24608,revolving quadrant,,yes,286410
+assertion-v11-b5eb3ef544ec324aed1a,11,300,1588-02-05,Hven,,1588-02-05,,altitude,,steel quadrant,lower,no,102170
+assertion-v11-1df7e7468707b36bac41,11,301,1588-02-12,Hven,,1588-02-12,,declination,24608,,,yes,163730
+assertion-v11-529eb55c0ba5435a8f62,11,301,1588-02-12,Hven,,1588-02-12,,altitude,24608,steel quadrant,,yes,286420
+assertion-v11-dc694fe83d3365a6b130,11,301,1588-02-12,Hven,,1588-02-12,,declination,24608,,,yes,163740
+assertion-v11-e9fe9258332f2933af48,11,301,1588-02-12,Hven,,1588-02-12,,altitude,24608,,,yes,286440
+assertion-v11-0be27920c19e33cb5d11,11,304,1588-12-16,Hven,,1588-12-16,,altitude,62956,steel quadrant,,no,86940
+assertion-v11-1454abe2e3f12f8a769c,11,304,1588-12-18,Hven,,1588-12-18,,altitude,,steel quadrant,,no,243045
+assertion-v11-32fa6a265f9e3f074d0b,11,304,1588-12-18,Hven,,1588-12-18,,altitude,,revolving quadrant,,no,243020
+assertion-v11-9c5b06222f728b508848,11,304,1588-12-16,Hven,,1588-12-16,,altitude,62956,revolving quadrant,,no,86880
+assertion-v11-0b8dc8364b92715352e0,11,305,1588-12-19,Hven,,1588-12-19,,altitude,,revolving quadrant,,no,243040
+assertion-v11-67daa90d3c2d4f2de4bc,11,305,1588-12-19,Hven,,1588-12-19,,altitude,,steel quadrant,,no,243035
+assertion-v11-945b985bb6fbfede887d,11,305,1588-12-19,Hven,,1588-12-19,,altitude,,steel quadrant,,no,141180
+assertion-v11-d04f4694d4683b3dafc8,11,305,1588-12-19,Hven,,1588-12-19,,altitude,,revolving quadrant,,no,141150
+assertion-v11-271c01748e251b9a8727,11,307,1588-02-04,Hven,,1588-02-04,,altitude,,,,no,102300
+assertion-v11-344552bc119e82cbe6a1,11,309,1588-02-29,Hven,,1588-02-29,,altitude,,,,no,64455
+assertion-v11-60819d1ee0eb3d32e6ce,11,309,1588-12-15,Hven,,1588-12-15,,altitude,14135,revolving quadrant,,no,131500
+assertion-v11-c3aa7a340c3126ce4ac9,11,309,1588-12-15,Hven,,1588-12-15,,altitude,14135,steel quadrant,,no,131520
+assertion-v11-72bb753337b311b497a0,11,340,1589-01-05,Hven,,1589-01-05,,altitude,9884,revolving quadrant,,no,200100
+assertion-v11-f6dbaece427b02b79687,11,340,1589-01-05,Hven,,1589-01-05,,altitude,9884,steel quadrant,,no,200080
+assertion-v11-0e1df37d9e9abb945c40,11,342,1589-11-23,Hven,,1589-11-23,,altitude,9884,revolving quadrant,,no,200090
+assertion-v11-1238d05012232c2de5af,11,342,1589-12-03,Hven,,1589-12-03,,altitude,8832,revolving quadrant,,no,184860
+assertion-v11-134cb613b65337a2c048,11,342,1589-11-29,Hven,,1589-11-29,,altitude,9884,revolving quadrant,,no,200090
+assertion-v11-1ac6c4bfc123bbe805ad,11,342,1589-12-03,Hven,,1589-12-03,,altitude,9884,steel quadrant,,no,200070
+assertion-v11-3ca5737e8052c93d2c20,11,342,1589-12-03,Hven,,1589-12-03,,altitude,9884,revolving quadrant,,no,200060
+assertion-v11-465752189f9a19c3b1cd,11,342,1589-11-29,Hven,,1589-11-29,,altitude,9884,steel quadrant,,no,200050
+assertion-v11-674c559c1bddace57c07,11,342,1589-11-29,Hven,,1589-11-29,,altitude,8903,steel quadrant,,no,190270
+assertion-v11-74b87cb3b095ae610b34,11,342,1589-12-03,Hven,,1589-12-03,,altitude,8832,steel quadrant,,no,184840
+assertion-v11-958e5ec0512229380669,11,342,1589-11-29,Hven,,1589-11-29,,altitude,8903,revolving quadrant,,no,190270
+assertion-v11-95c5a985bc494cd369bc,11,342,1589-12-03,Hven,,1589-12-03,,altitude,8903,revolving quadrant,,no,190290
+assertion-v11-d8ae359861d51b044691,11,342,1589-12-03,Hven,,1589-12-03,,altitude,8903,steel quadrant,,no,190280
+assertion-v11-f71b8b4316f513879c43,11,342,1589-11-23,Hven,,1589-11-23,,altitude,9884,steel quadrant,,no,200115
+assertion-v11-124d68efbbb86b976206,11,346,1589-01-11,Hven,,1589-01-11,,altitude,21421,revolving quadrant,,yes,178940
+assertion-v11-588a826e224e30865b9d,11,346,1589-01-11,Hven,,1589-01-11,,altitude,21421,steel quadrant,,yes,178925
+assertion-v11-7a3501b6d611098f5598,11,346,1589-01-29,Hven,,1589-01-29,,altitude,21421,steel quadrant,,yes,178915
+assertion-v11-da59a5fe52b648a9006e,11,346,1589-01-29,Hven,,1589-01-29,,altitude,21421,revolving quadrant,,yes,178900
+assertion-v11-3d67955b5510f9147938,11,347,1589-11-23,Hven,,1589-11-23,,altitude,21421,revolving quadrant,,yes,178910
+assertion-v11-41e3e5cf05bbcee5be18,11,347,1589-11-23,Hven,,1589-11-23,,altitude,21421,steel quadrant,,yes,178955
+assertion-v11-c4cb9f268b4242e0ef35,11,347,1589-11-23,Hven,,1589-11-23,,altitude,21421,sextant,,yes,178920
+assertion-v11-039d29ab0eea06087627,11,349,1589-01-11,Hven,,1589-01-11,,altitude,,,,no,203850
+assertion-v11-0c301a9e542e98113c74,11,349,1589-01-11,Hven,,1589-01-11,,altitude,,mural quadrant,,no,203880
+assertion-v11-0d312751109eccbd3e79,11,349,1589-01-11,Hven,,1589-01-11,,altitude,30343,mural quadrant,,no,204240
+assertion-v11-317a2ec32f7bd9af8b95,11,349,1589-01-11,Hven,,1589-01-11,,altitude,,steel quadrant,,no,203890
+assertion-v11-581d56fb6791b3c4d90d,11,349,1589-01-11,Hven,,1589-01-11,,altitude,28734,revolving quadrant,,no,206235
+assertion-v11-5b48c443166d14120ba1,11,349,1589-01-11,Hven,,1589-01-11,,declination,28734,,,no,83550
+assertion-v11-32029679f348dff7e000,11,349,1589-01-11,Hven,,1589-01-11,,declination,28734,,,no,83580
+assertion-v11-58daea0471f72ddd9888,11,349,1589-01-11,Hven,,1589-01-11,,altitude,,revolving quadrant,,no,203850
+assertion-v11-7ac9d21c18fccf353805,11,349,1589-01-11,Hven,,1589-01-11,,altitude,30343,steel quadrant,,no,204240
+assertion-v11-82c045fcd96ac04727c4,11,349,1589-01-11,Hven,,1589-01-11,,altitude,30343,revolving quadrant,,no,204200
+assertion-v11-97d2f9197fe48156e48a,11,349,1589-01-11,Hven,,1589-01-11,,altitude,31681,steel quadrant,,no,182770
+assertion-v11-b58c29b3cba48e31cde1,11,349,1589-01-11,Hven,,1589-01-11,,altitude,28734,steel quadrant,,no,206260
+assertion-v11-c8f65fee4a670763c474,11,349,1589-01-11,Hven,,1589-01-11,,altitude,31681,revolving quadrant,,no,182720
+assertion-v11-d316390417540d141409,11,349,1589-01-11,Hven,,1589-01-11,,altitude,31681,sextant,,no,182730
+assertion-v11-073a5db09b3dea4954ab,11,350,1589-02-09,Hven,,1589-02-09,,altitude,37826,revolving quadrant,,yes,226890
+assertion-v11-354bac8dd5ff8693d356,11,350,1589-02-09,Hven,,1589-02-09,,altitude,37826,steel quadrant,,yes,226900
+assertion-v11-535a17d3c8a301f28e96,11,350,1589-02-09,Hven,,1589-02-09,,altitude,30343,steel quadrant,,no,204225
+assertion-v11-4928f53a23c12e46ac8c,11,350,1589-02-09,Hven,,1589-02-09,,declination,30343,,,no,81540
+assertion-v11-7c29accd7d4593ca815a,11,350,1589-02-09,Hven,,1589-02-09,,declination,30343,,,no,81550
+assertion-v11-56bdd941d7bd2ae750fe,11,350,1589-02-09,Hven,,1589-02-09,,altitude,,mural quadrant,,no,203880
+assertion-v11-60b3a34cf002296cd3dc,11,350,1589-02-09,Hven,,1589-02-09,,altitude,,revolving quadrant,,no,203880
+assertion-v11-8069c8e6d01ee1d31386,11,350,1589-02-09,Hven,,1589-02-09,,altitude,36850,revolving quadrant,,no,240420
+assertion-v11-91f8c458cd04da1925ee,11,350,1589-02-09,Hven,,1589-02-09,,altitude,30343,mural quadrant,,no,204225
+assertion-v11-978be807ba47a58a0d27,11,350,1589-02-09,Hven,,1589-02-09,,altitude,36850,mural quadrant,,no,240465
+assertion-v11-9d6c182a2f9cb3cca374,11,350,1589-02-09,Hven,,1589-02-09,,altitude,30343,revolving quadrant,,no,204190
+assertion-v11-a12abe844cbedde584bd,11,350,1589-02-09,Hven,,1589-02-09,,altitude,37826,mural quadrant,,yes,226920
+assertion-v11-b3d4c9f14b03f05c6c1a,11,350,1589-02-09,Hven,,1589-02-09,,altitude,,steel quadrant,,no,203855
+assertion-v11-e2b7ee19f828605c0bb8,11,350,1589-02-09,Hven,,1589-02-09,,altitude,36850,steel quadrant,,no,240405
+assertion-v11-09eb0cc513ebf93c94b6,11,351,1589-02-12,Hven,,1589-02-12,,altitude,31681,lesser portable quadrant,,no,182790
+assertion-v11-207c340a9a183a845bf5,11,351,1589-02-12,Hven,,1589-02-12,,altitude,,lesser portable quadrant,,no,203775
+assertion-v11-4092626b23480bafaf3f,11,351,1589-02-12,Hven,,1589-02-12,,altitude,30343,lesser portable quadrant,,no,204150
+assertion-v11-436d873d14f68216f71f,11,351,1589-02-12,Hven,,1589-02-12,,altitude,30343,,,no,204210
+assertion-v11-47885448cc403fcbe2ab,11,351,1589-02-12,Hven,,1589-02-12,,altitude,30343,revolving quadrant,,no,204195
+assertion-v11-7c8872942ab3c741e357,11,351,1589-02-12,Hven,,1589-02-12,,altitude,,steel quadrant,,no,203890
+assertion-v11-974f15127c68874afb34,11,351,1589-02-12,Hven,,1589-02-12,,altitude,31681,revolving quadrant,,no,182800
+assertion-v11-b82c6512f39a8776466f,11,351,1589-02-12,Hven,,1589-02-12,,altitude,31681,,,no,182760
+assertion-v11-bfba4dcd90dc4456ca4e,11,351,1589-02-12,Hven,,1589-02-12,,altitude,30343,mural quadrant,,no,204230
+assertion-v11-c8ec5e5f225c602a3f5e,11,351,1589-02-12,Hven,,1589-02-12,,altitude,,revolving quadrant,,no,203850
+assertion-v11-cc8389ebdb8ac3fc6f86,11,351,1589-02-12,Hven,,1589-02-12,,altitude,30343,steel quadrant,,no,204240
+assertion-v11-d0420158d50d1909b388,11,351,1589-02-12,Hven,,1589-02-12,,altitude,,mural quadrant,,no,203890
+assertion-v11-d8146ec803fea8231dde,11,351,1589-02-12,Hven,,1589-02-12,,altitude,,,,no,203865
+assertion-v11-03eb197327c48627e6b0,11,356,1589-03-24,Hven,,1589-03-24,,altitude,49669,revolving quadrant,,yes,172920
+assertion-v11-08433851ab3f2a90c942,11,356,1589-03-24,Hven,,1589-03-24,,altitude,50583,steel quadrant,,no,201530
+assertion-v11-36ec2ed7b3b04ecdadc2,11,356,1589-03-22,Hven,,1589-03-22,,altitude,50583,revolving quadrant,,no,201525
+assertion-v11-44cb62fa8167dc4f1491,11,356,1589-03-13,Hven,,1589-03-13,,altitude,49669,steel quadrant,,yes,172925
+assertion-v11-4d40e1bc950577d4de65,11,356,1589-03-10,Hven,,1589-03-10,,altitude,49669,revolving quadrant,,yes,172965
+assertion-v11-500aa802c4f192220a78,11,356,1589-03-15,Hven,,1589-03-15,,altitude,49669,steel quadrant,,yes,172945
+assertion-v11-5d5c73ed87c03add6f03,11,356,1589-03-15,Hven,,1589-03-15,,altitude,49669,lesser azimuthal quadrant,,yes,172830
+assertion-v11-63eb79d368f82ecd41fb,11,356,1589-03-24,Hven,,1589-03-24,,altitude,50583,revolving quadrant,,no,201540
+assertion-v11-6a0640a8a457bda68ecb,11,356,1589-03-15,Hven,,1589-03-15,,altitude,,mural quadrant,,no,201580
+assertion-v11-6a60e2264825dab5bbee,11,356,1589-03-13,Hven,,1589-03-13,,altitude,49669,sextant,,yes,172920
+assertion-v11-7a9ac0cf5a767f02ebe7,11,356,1589-03-15,Hven,,1589-03-15,,altitude,49669,mural quadrant,,yes,172950
+assertion-v11-a012b1e0a799d55d3b2e,11,356,1589-03-13,Hven,,1589-03-13,,altitude,,steel quadrant,,no,164940
+assertion-v11-aded1e8f171be235bdc1,11,356,1589-03-22,Hven,,1589-03-22,,altitude,49669,steel and revolving,,yes,172920
+assertion-v11-b8fc2be0d0476b4c2058,11,356,1589-03-10,Hven,,1589-03-10,,altitude,49669,sextant,,yes,172890
+assertion-v11-b913cbcf7b753b7872c5,11,356,1589-03-13,Hven,,1589-03-13,,altitude,,sextant,,no,164930
+assertion-v11-c08cc116f787421902f0,11,356,1589-03-15,Hven,,1589-03-15,,altitude,49669,revolving quadrant,,yes,172920
+assertion-v11-d41e47d00e375c6e17cd,11,356,1589-03-10,Hven,,1589-03-10,,altitude,49669,steel quadrant,,yes,172950
+assertion-v11-e297b5cc8d603ddae1da,11,356,1589-03-15,Hven,,1589-03-15,,altitude,,,,no,201600
+assertion-v11-e9873d48336b94227c54,11,356,1589-03-22,Hven,,1589-03-22,,altitude,50583,steel quadrant,,no,201540
+assertion-v11-f29f7e609315efcf532c,11,356,1589-03-13,Hven,,1589-03-13,,altitude,49669,revolving quadrant,,yes,172940
+assertion-v11-fca8093e0a5c9e85146e,11,356,1589-03-15,Hven,,1589-03-15,,altitude,49669,,,yes,172965
+assertion-v11-fd7359faf26a62673ff6,11,356,1589-03-13,Hven,,1589-03-13,,altitude,,steel quadrant,,no,214990
+assertion-v11-feddd656f69094abe07a,11,356,1589-03-24,Hven,,1589-03-24,,altitude,49669,steel quadrant,,yes,172920
+assertion-v11-11e73c6cb19bdb4512f8,11,357,1589-02-12,Hven,,1589-02-12,,altitude,65474,steel quadrant,,yes,90495
+assertion-v11-1d4186b2c2675a4db8cb,11,357,1589-02-13,Hven,,1589-02-13,,altitude,65474,least portable quadrant,,yes,90480
+assertion-v11-40dbcff6c3997cce550b,11,357,1589-02-13,Hven,,1589-02-13,,altitude,65474,old sextant,,yes,90480
+assertion-v11-44f7a03689319bbb8f14,11,357,1589-01-07,Hven,,1589-01-07,,altitude,65474,revolving quadrant,,yes,90470
+assertion-v11-741ca95e4bff19e4cc1e,11,357,1589-02-12,Hven,,1589-02-12,,altitude,65474,steel instrument,,yes,90480
+assertion-v11-9194d2b7e319de86bf90,11,357,1589-01-07,Hven,,1589-01-07,,altitude,65474,steel quadrant,,yes,90480
+assertion-v11-a2262c96fe460b803dd5,11,357,1589-02-13,Hven,,1589-02-13,,altitude,65474,steel quadrant,,yes,90490
+assertion-v11-a388db7735418226d28c,11,357,1589-01-07,Hven,,1589-01-07,,altitude,63608,steel and revolving,,yes,170240
+assertion-v11-b71cb4dba7d4b65ce83d,11,357,1589-02-12,Hven,,1589-02-12,,altitude,65474,mural quadrant,,yes,90470
+assertion-v11-bc15ab99616c646ec7aa,11,357,1589-01-07,Hven,,1589-01-07,,altitude,65474,mural quadrant,,yes,90470
+assertion-v11-c0e083f4f5def34287f3,11,357,1589-02-12,Hven,,1589-02-12,,altitude,65474,sextant,,yes,90460
+assertion-v11-f840b7726596eb0530a4,11,357,1589-02-12,Hven,,1589-02-12,,altitude,65474,revolving quadrant,,yes,90450
+assertion-v11-fc2359e1fca78c792806,11,357,1589-01-07,Hven,,1589-01-07,,altitude,65474,sextant,,yes,90475
+assertion-v11-0a06ca4c199fbc59c4f4,11,358,1589-03-11,Hven,,1589-03-11,,altitude,65474,sextant,,yes,90465
+assertion-v11-e504032261cb42a8d526,11,358,1589-03-11,Hven,,1589-03-11,,altitude,65474,steel quadrant,,yes,90480
+assertion-v11-46e23aa3c473d63ff8da,11,360,1589-04-23,Hven,,1589-04-23,,altitude,65474,least quadrant,,yes,90600
+assertion-v11-7630e6e4f5457457abf1,11,360,1589-03-30,Hven,,1589-03-30,,altitude,,revolving quadrant,,no,74740
+assertion-v11-7c2084d507af611d7b7c,11,360,1589-04-23,Hven,,1589-04-23,,altitude,65474,revolving quadrant,,yes,90460
+assertion-v11-8e2aeba646389cd3df52,11,360,1589-04-23,Hven,,1589-04-23,,altitude,65474,steel quadrant,,yes,90470
+assertion-v11-14b868c4d2bce32e70a6,11,361,1589-03-31,Hven,,1589-03-31,,altitude,80763,revolving quadrant,,yes,31500
+assertion-v11-0740c21642a9fdab3da2,11,371,1589-02-15,Hven,,1589-02-15,,altitude,,lesser quadrant,,no,224160
+assertion-v11-23901de51bd00ed0f377,11,371,1589-02-12,Hven,,1589-02-12,,altitude,69673,,,yes,199655
+assertion-v11-27bb7c327c5c0e2a0fac,11,371,1589-02-12,Hven,,1589-02-12,,altitude,69673,steel quadrant,,yes,199650
+assertion-v11-5c92f67c89d0e4b7aefb,11,371,1589-02-12,Hven,,1589-02-12,,altitude,69673,mural quadrant,,yes,199675
+assertion-v11-5ccc9d420b6f284f4481,11,371,1589-02-12,Hven,,1589-02-12,,altitude,69673,revolving quadrant,,yes,199640
+assertion-v11-6dc80c953706f5f0e20c,11,371,1589-02-15,Hven,,1589-02-15,,altitude,,steel quadrant,,no,224175
+assertion-v11-722ae0b1172d368eb485,11,371,1589-02-06,Hven,,1589-02-06,,altitude,24608,revolving quadrant,,yes,286470
+assertion-v11-9d725dc1f35b8c94e455,11,371,1589-03-12,Hven,,1589-03-12,,altitude,,sextant,,no,150780
+assertion-v11-a8fd04fb236f4437388f,11,371,1589-03-12,Hven,,1589-03-12,,altitude,,revolving quadrant,,no,150795
+assertion-v11-b9403e0a3d32f54b1317,11,371,1589-02-10,Hven,,1589-02-10,,altitude,24608,revolving quadrant,,yes,286485
+assertion-v11-c603388c792630a691aa,11,371,1589-03-12,Hven,,1589-03-12,,altitude,,steel quadrant,,no,150790
+assertion-v11-c648a41b1b1578ea1ee4,11,371,1589-02-15,Hven,,1589-02-15,,altitude,,revolving quadrant,,no,224100
+assertion-v11-255a7e762a8ff9026796,11,372,1589-03-22,Hven,,1589-03-22,,altitude,,revolving quadrant,,no,148530
+assertion-v11-7a40069bd8603e11329e,11,372,1589-03-22,Hven,,1589-03-22,,altitude,,steel quadrant,,no,148525
+assertion-v11-9b1bcf6cd82ca0d10139,11,372,1589-03-15,Hven,,1589-03-15,,altitude,,revolving quadrant,,no,148545
+assertion-v11-a39126856dca62e27ec1,11,372,1589-03-14,Hven,,1589-03-14,,altitude,,revolving quadrant,,no,150795
+assertion-v11-b6d9fe6ff9e9163b02d8,11,372,1589-03-15,Hven,,1589-03-15,,altitude,,steel quadrant,,no,148540
+assertion-v11-c1d10d964200792d8daa,11,372,1589-03-30,Hven,,1589-03-30,,altitude,81377,revolving quadrant,,no,88050
+assertion-v11-f86f7ea384814ca9f2cc,11,372,1589-03-15,Hven,,1589-03-15,,altitude,,lesser azimuthal quadrant,,no,148530
+assertion-v11-0f29eb5109165169d4c7,11,373,1589-12-03,Hven,,1589-12-03,,altitude,,steel quadrant,,no,141140
+assertion-v11-230b524d72f4c8e94803,11,373,1589-12-03,Hven,,1589-12-03,,altitude,,revolving quadrant,,no,141135
+assertion-v11-44973e1bc8d5e93d163f,11,373,1589-11-29,Hven,,1589-11-29,,altitude,,revolving quadrant,,no,243040
+assertion-v11-6ee901e816d400286fba,11,373,1589-12-03,Hven,,1589-12-03,,altitude,,steel quadrant,,no,221850
+assertion-v11-72a90020ac7767fac0f3,11,373,1589-12-03,Hven,,1589-12-03,,altitude,,revolving quadrant,,no,150250
+assertion-v11-87bd43a4e6eaec50c727,11,373,1589-11-29,Hven,,1589-11-29,,altitude,,steel quadrant,,no,243050
+assertion-v11-ba6b52c0aa8a3dc08abf,11,373,1589-12-03,Hven,,1589-12-03,,altitude,,revolving quadrant,,no,221890
+assertion-v11-d07d9603fa0ebf2a63ce,11,373,1589-12-03,Hven,,1589-12-03,,altitude,,steel quadrant,,no,150220
+assertion-v11-5558e15e22f166be70eb,11,374,1589-12-04,Hven,,1589-12-04,,altitude,,revolving quadrant,,no,278415
+assertion-v11-665c1122eaf58bcfcdd4,11,374,1589-01-03,Hven,,1589-01-03,,altitude,,steel quadrant,,no,117420
+assertion-v11-df2fb1d60d320edba0d2,11,374,1589-01-03,Hven,,1589-01-03,,altitude,,revolving quadrant,,no,117450
+assertion-v11-e03a090677895c69fb26,11,374,1589-01-03,Hven,,1589-01-03,,altitude,,sextant,,no,117420
+assertion-v11-fc92b1c0df2cc9560629,11,374,1589-12-04,Hven,,1589-12-04,,altitude,,revolving quadrant,,no,295320
+assertion-v11-6239d2811cf120ffeb1a,11,375,1589-02-09,Hven,,1589-02-09,,altitude,25336,steel quadrant,,yes,144000
+assertion-v11-86769da28daed4920453,11,375,1589-01-11,Hven,,1589-01-11,,altitude,,steel quadrant,,no,58770
+assertion-v11-c4a681164cefa85d0053,11,375,1589-01-11,Hven,,1589-01-11,,altitude,,revolving quadrant,,no,58720
+assertion-v11-ca2836e449b730c69b83,11,375,1589-02-09,Hven,,1589-02-09,,altitude,25336,new sextant,,yes,143980
+assertion-v11-fd34794e9be8ca846874,11,375,1589-01-11,Hven,,1589-01-11,,altitude,,sextant,,no,58740
+assertion-v11-07f14ab5534c0c774717,11,376,1589-11-29,Hven,,1589-11-29,,altitude,,steel quadrant,,no,50090
+assertion-v11-2d1c8d59dca0d0e28a3f,11,376,1589-03-15,Hven,,1589-03-15,,altitude,46390,revolving quadrant,,no,97910
+assertion-v11-40110ea308d35457dcbd,11,376,1589-03-15,Hven,,1589-03-15,,altitude,46390,,,no,97860
+assertion-v11-4bc69a288ad1d48bcc33,11,376,1589-11-29,Hven,,1589-11-29,,altitude,,new sextant,,no,50030
+assertion-v11-4ceb70c03bdeea195172,11,376,1589-03-15,Hven,,1589-03-15,,altitude,46390,lesser azimuthal quadrant,,no,97860
+assertion-v11-50fcf07f4d80a6d5abe2,11,376,1589-03-22,Hven,,1589-03-22,,altitude,46390,revolving quadrant,,no,97890
+assertion-v11-5236312b88906255c889,11,376,1589-02-12,Hven,,1589-02-12,,altitude,25336,revolving quadrant,,yes,144000
+assertion-v11-6bc455aca7c99766fee9,11,376,1589-02-15,Hven,,1589-02-15,,altitude,24436,revolving quadrant,,yes,91240
+assertion-v11-7189863974ef6a21d38c,11,376,1589-03-15,Hven,,1589-03-15,,altitude,46390,mural quadrant,,no,97890
+assertion-v11-7ee50361e599a4f3532a,11,376,1589-03-22,Hven,,1589-03-22,,altitude,46390,steel quadrant,,no,97885
+assertion-v11-8108b0a8fc7c44547cbf,11,376,1589-02-12,Hven,,1589-02-12,,altitude,25336,lesser portable quadrant,,yes,144000
+assertion-v11-96cdb56e2ec1f1addf32,11,376,1589-02-12,Hven,,1589-02-12,,altitude,25336,steel quadrant,,yes,144015
+assertion-v11-ce5a4307d314d0f9d3f1,11,376,1589-03-15,Hven,,1589-03-15,,altitude,46390,steel quadrant,,no,97910
+assertion-v11-f95823f320a8a050a189,11,376,1589-11-29,Hven,,1589-11-29,,altitude,,revolving quadrant,,no,50045
+assertion-v11-02dc9bcd13bcb85dc77b,11,381,1589-01-03,Hven,,1589-01-03,,altitude,,revolving quadrant,,no,141160
+assertion-v11-2a8a74865ba4cca793e9,11,381,1589-01-03,Hven,,1589-01-03,,altitude,65378,revolving quadrant,,no,82860
+assertion-v11-30cafa9a25922b1ea2ea,11,381,1589-01-07,Hven,,1589-01-07,,altitude,,steel quadrant,,no,252300
+assertion-v11-5902e397ae5678ba729d,11,381,1589-01-03,Hven,,1589-01-03,,altitude,,steel quadrant,,no,141170
+assertion-v11-724ac25ca646fef8ac6b,11,381,1589-01-03,Hven,,1589-01-03,,altitude,65378,steel quadrant,,no,82920
+assertion-v11-9d9707d9c7953941e5d0,11,381,1589-01-07,Hven,,1589-01-07,,altitude,,revolving quadrant,,no,252320
+assertion-v11-23361fe5b93659e552f0,11,382,1589-03-28,Hven,,1589-03-28,,altitude,3179,steel quadrant,,no,72730
+assertion-v11-280b1970501a252231cf,11,382,1589-12-13,Hven,,1589-12-13,,altitude,62956,steel quadrant,lower,no,86900
+assertion-v11-2d069310c333fcddd832,11,382,1589-12-13,Hven,,1589-12-13,,altitude,67301,steel quadrant,lower,no,62430
+assertion-v11-4535bf6f6ad49f2a463a,11,382,1589-03-28,Hven,,1589-03-28,,altitude,4427,steel quadrant,,no,87835
+assertion-v11-88659f627e38a9a69b36,11,382,1589-12-13,Hven,,1589-12-13,,altitude,65378,steel quadrant,lower,no,82930
+assertion-v11-944acdfa8b1b3f0d3aaf,11,382,1589-12-13,Hven,,1589-12-13,,altitude,11767,steel quadrant,upper,yes,211735
+assertion-v11-e88f707d1ac4e3610642,11,382,1589-03-28,Hven,,1589-03-28,,altitude,746,steel quadrant,,no,82140
+assertion-v11-ee4ea344887cc70cd47c,11,382,1589-03-28,Hven,,1589-03-28,,altitude,11767,steel quadrant,lower,yes,190730
+assertion-v12-182359bfdb3c361e2ca7,12,75,1590-01-18,Hven,,1590-01-18,,altitude,65474,revolving quadrant,,yes,90460
+assertion-v12-44254761fefa6aebdf7e,12,75,1590-01-29,Hven,,1590-01-29,,altitude,21421,revolving quadrant,,yes,178905
+assertion-v12-8ae4d6f23315410fd85a,12,75,1590-01-05,Hven,,1590-01-05,,altitude,65474,steel quadrant,,yes,90490
+assertion-v12-9cef8b4bbea9da4f119a,12,75,1590-01-29,Hven,,1590-01-29,,altitude,21421,steel quadrant,,yes,178870
+assertion-v12-f0596da227e61aee9f8d,12,75,1590-01-05,Hven,,1590-01-05,,altitude,65474,revolving quadrant,,yes,90470
+assertion-v12-4fbc2fa9f6d6871f7614,12,76,1590-02-06,Hven,,1590-02-06,,altitude,80763,steel quadrant,,yes,31505
+assertion-v12-594046551685f9dc5266,12,76,1590-02-06,Hven,,1590-02-06,,altitude,80763,revolving quadrant,,yes,31510
+assertion-v12-5718357db93b75ca6eea,12,90,1590-09-01,Hven,,1590-09-01,,altitude,,revolving quadrant,,no,142500
+assertion-v12-4e17d8175159f728132c,12,99,1590-12-04,Hven,,1590-12-04,,altitude,,revolving quadrant,,no,169540
+assertion-v12-2eb5bdd05c6cdf889a96,12,105,1590-12-19,Hven,,1590-12-19,,altitude,27989,,,yes,148810
+assertion-v12-67f8309679c2ece0e54a,12,157,1591-02-18,Hven,,1591-02-18,,altitude,91262,,lower,yes,16350
+assertion-v12-03da11bb29e5b92e9d45,12,158,1591-02-18,Hven,,1591-02-18,,altitude,102098,steel quadrant,lower,yes,35440
+assertion-v12-e596c4e5709051f24cfb,12,158,1591-02-18,Hven,,1591-02-18,,altitude,102098,revolving quadrant,lower,yes,35450
+assertion-v12-58d7b4610d7248521005,12,168,1591-04-30,Hven,,1591-04-30,,altitude,65474,steel quadrant,,yes,90465
+assertion-v12-9c2f65c14439d6d9483d,12,168,1591-04-27,Hven,,1591-04-27,,altitude,65474,revolving quadrant,,yes,90410
+assertion-v12-a4046f40748f016f7a68,12,168,1591-04-30,Hven,,1591-04-30,,altitude,65474,revolving quadrant,,yes,90425
+assertion-v12-aa26dd3aff363fa2bc6b,12,168,1591-04-29,Hven,,1591-04-29,,altitude,65474,revolving quadrant,,yes,90410
+assertion-v12-b9f2e0e63acb8bc12194,12,168,1591-04-29,Hven,,1591-04-29,,altitude,65474,steel quadrant,,yes,90420
+assertion-v12-f00a08ad4219fb41f4fd,12,168,1591-04-27,Hven,,1591-04-27,,altitude,65474,steel quadrant,,yes,90380
+assertion-v12-32e5669b22026fe7b27b,12,181,1591-02-19,Hven,,1591-02-19,,altitude,80763,,,yes,31590
+assertion-v12-27cd8a036ecbcd57eb97,12,207,1592-08-25,Hven,,1592-08-25,,altitude,97649,,,yes,151035
+assertion-v12-ac1926d0394561726b78,12,207,1592-08-25,Hven,,1592-08-25,,altitude,95947,,,no,220495
+assertion-v12-fe72662f2f2486a1fb2f,12,207,1592-08-25,Hven,,1592-08-25,,altitude,,,,no,175680
+assertion-v12-9301f54073c104eb18b6,12,208,1592-09-04,Hven,,1592-09-04,,altitude,,,,no,65245
+assertion-v12-b5974090cad34c01c3d3,12,219,1592-09-04,Hven,,1592-09-04,,altitude,,,,no,58260
+assertion-v12-24439bc9959e6d479f93,12,485,1595-12-17,Hven,,1595-12-17,,altitude,21421,,,yes,178990

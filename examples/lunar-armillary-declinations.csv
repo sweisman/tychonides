@@ -1,0 +1,19 @@
+id,day,page,clock_id,clock_seconds,edge,part,expression,value_arcseconds
+assertion-v11-11249b272939c0e2c19a,1586-11-24,42,assertion-v11-2de8d8f581f0a6e35268,28440,upper,upper limb,1° 33′,5580
+assertion-v11-bfa45c32a6a0608d2a12,1586-11-24,42,assertion-v11-2de8d8f581f0a6e35268,28440,lower,lower limb,1° 3′,3780
+assertion-v11-9f8e3ef1988021d195eb,1586-11-24,42,assertion-v11-4eaa1387d28944d97a8d,28860,upper,upper horn,1° 32⅔′,5560
+assertion-v11-8b38bf10b2f9eadbb616,1586-11-24,42,assertion-v11-4eaa1387d28944d97a8d,28860,lower,lower limb,1° 2½′,3750
+assertion-v11-be428395a7e22a19caaa,1586-11-24,42,assertion-v11-53de0448918fc28a541c,29150,upper,upper horn,1° 32½′,5550
+assertion-v11-5ea1e625e289531ef113,1586-11-24,42,assertion-v11-53de0448918fc28a541c,29150,lower,lower limb,1° 2⅓′,3740
+assertion-v11-cd68c18eb59d2f1b3456,1586-11-24,42,assertion-v11-aef3ec9c913c0540265e,29360,upper,upper horn,1° 31′,5460
+assertion-v11-1d143353a3f2daa36244,1586-11-24,42,assertion-v11-aef3ec9c913c0540265e,29360,lower,lower horn,1° 1⅓′,3680
+assertion-v11-0c21928e8a3b7da01592,1586-11-24,42,assertion-v11-87d92b6a611a0f7063ea,29590,upper,upper horn,1° 30′,5400
+assertion-v11-ddf3edd4e4d8627e23c3,1586-11-24,42,assertion-v11-87d92b6a611a0f7063ea,29590,lower,lower horn,1° 0⅓′,3620
+assertion-v11-6bd894534361fe774768,1586-11-24,42,assertion-v11-8e3ae9d50bca2eb21d57,30010,upper,upper horn,1° 27′,5220
+assertion-v11-0f7d73e9cdaebfae55ed,1586-11-24,42,assertion-v11-8e3ae9d50bca2eb21d57,30010,lower,"lower, as headed",0° 59′,3540
+assertion-v11-2f0cfbb02018610f6b00,1586-11-24,42,assertion-v11-6945b916a7b1ef0e1a71,30180,upper,upper horn,1° 26′,5160
+assertion-v11-eab732169fd2c2de6b16,1586-11-24,42,assertion-v11-6945b916a7b1ef0e1a71,30180,lower,"lower, as headed",0° 58′,3480
+assertion-v11-0dcb94bd552a7f958054,1586-11-24,42,assertion-v11-038c903d64069a31caec,30260,upper,upper horn,1° 26′,5160
+assertion-v11-7a347c402db2cdf047d7,1586-11-24,42,assertion-v11-038c903d64069a31caec,30260,lower,"lower, as headed",0° 58′,3480
+assertion-v11-23f6adf9f313d1848693,1586-11-24,42,assertion-v11-625a25ab2dd65d03226c,30370,upper,upper horn,1° 25′,5100
+assertion-v11-c7ce918acbc02583ada6,1586-11-24,42,assertion-v11-625a25ab2dd65d03226c,30370,lower,"lower, as headed",0° 57′,3420

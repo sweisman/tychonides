@@ -93,6 +93,11 @@ hidden in them” (p. 344). The book quotes the nine figures 58 more times, in
 the determinations of the place and in the comparisons with other observers.
 Those quotations are repetitions, not further measurements.
 
+Immediately after the table, Tycho reports repeated examinations of the
+distance to the pole star. Release 1.4.8 includes that occurrence on p. 344,
+with the original notation *p. 25, l. 14* for 25°14′. The later passages
+remain linked by their own quantity IDs. [Selected distances](../examples/new-star-distances.csv)
+
 | No. | Tycho’s name | Star | Tycho | From the center of the remnant | Tycho less modern | Left by the best place |
 | --- | --- | --- | --- | --- | ---: | ---: |
 | 1 | Head | ζ Cassiopeiae | 10° 22′ | 10° 20′ 49″ | +71″ | −9″ |
@@ -295,16 +300,64 @@ table.
   that differ between 76° and 20° of altitude would enter it whole.
 - Refraction is for standard air. A tenth more refraction moves the parallax
   from −83″ to −63″.
-- The other observers’ distances are as Tycho prints them. The catalog does
-  not mark the columns of the table of Digges’s distances on p. 654, so
-  Tycho’s column is taken to be the one that repeats his own figures. Gemma’s
+- The other observers’ distances are as Tycho prints them. On p. 654 the
+  printed heading assigns the single degree-and-minute cell to Digges and
+  the two adjacent degree and minute cells to Tycho. Gemma’s
   distance from the pole star on p. 558, 24° 40′, does not agree with the
   difference of 26′ printed beside it.
 - For the pole star the table of parallaxes prints a declination of
   86° 59′ 34″ and a complement of 3° 0′ 15″, which differ by 11″. The table
   follows the complement, and so does the recomputation.
-- The altitudes of the new star that the Landgrave of Hesse took at Kassel,
-  and the distances of observers the book quotes once, are not used.
+
+## Kassel and the other observers
+
+Wilhelm IV sent Tycho 23 altitudes taken at Kassel. The dated readings are
+on pp. 491–492, and Tycho interprets the culminations on pp. 492–493.
+The altitude at upper culmination on December 26, 1572 was 79° 30′. The
+two lower culminations were 23° 2½′ on December 29 and 23° 3′ on January 2,
+1573. Tycho explicitly uses the pole altitude of 51° 16′ determined with the
+same instrument. He notes that its value was subsequently raised by 2′ or 3′.
+
+With that pole altitude held fixed, the upper reading combined with each
+lower reading gives a horizontal parallax of −0.45′ and −0.91′, respectively.
+Removing Bennett refraction for standard air changes the estimates to +1.82′
+and +1.36′. The calculation subtracts the two observed altitudes, corrected
+for refraction, from twice the adopted pole altitude and divides by the sum
+of the cosines of the altitudes. Each 1′ change in adopted pole altitude
+shifts either result by 1.81′. One upper reading is shared by both estimates.
+The instrument latitude and the refraction at the lower culmination therefore
+limit what the observations can distinguish.
+
+Tycho also gives the 36 mutual distances of the nine reference stars and
+four distances from them to the pole star on pp. 345–346. Against the modern
+apparent distances at the close of 1572, the median differences are −34″ and
+−19″ respectively. Their root mean square differences are 96″ and 26″.
+The foot is named explicitly on p. 346 even though its number there is 6,
+the number of the leg. On p. 370 the nine Copernican longitudes have a
+median difference of −11.7′ from the modern mean longitudes, the Alphonsine
+ones −63.7′. Both columns of latitude have a median difference of +14.7′.
+All entries contribute, including the large difference at the foot.
+
+The same fit used for Tycho’s nine distances gives these places from the
+six other printed sets with three or more named reference stars. The offsets
+are east and north on the sky from the center of the remnant. A single
+distance constrains a circle and does not determine a unique point.
+
+| Account | Distances | East | North | RMS left in the distances |
+| --- | ---: | ---: | ---: | ---: |
+| Hagecius, first | 6 | −3.3′ | −5.9′ | 7.5′ |
+| Hagecius, revised | 4 | −5.5′ | −4.2′ | 1.9′ |
+| Gemma, first | 4 | +19.1′ | −4.3′ | 55.1′ |
+| Gemma, later | 9 | +19.6′ | −9.2′ | 20.1′ |
+| Muñoz | 4 | −27.7′ | −29.4′ | 35.1′ |
+| Digges | 6 | −2.8′ | −3.2′ | 2.1′ |
+
+The extension reads the public database, retaining every input ID. Its
+optional output directory receives the four comparison tables. [Reproduce the extension](../examples/new_star_extensions.py)
+
+```sh
+python examples/new_star_extensions.py downloads/tychonides.sqlite --output results
+```
 
 ## Inputs and reproduction
 

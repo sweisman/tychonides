@@ -7,8 +7,8 @@ are written beside this script, each by a rule that uses no modern value:
 
 - new-star-distances.csv: the nine distances of the new star from stars of
   Cassiopeia in the table of p. 344 of the Progymnasmata, in the order of the
-  table, and its distance from the pole star where the catalog first holds it
-  (p. 416). Each carries the count of later rows that quote the same figure for
+  table, and the pole-star distance in the passage that follows on p. 344.
+  Each carries the count of later rows that quote the same figure for
   the same star, which are repetitions and not further observations.
 - new-star-series.csv: every other set of distances from the same stars. Tycho's
   own are the three of his booklet of 1573 as the book quotes them (p. 585) and
@@ -17,8 +17,9 @@ are written beside this script, each by a rule that uses no modern value:
   The other observers' are the rows of the pages where the book sets their
   distances beside Tycho's: the rows the catalog attributes to Hagecius (pp. 507
   to 509), the readings it records for Gemma (pp. 554 and 558) and for Muñoz
-  (pp. 566 and 570), and on p. 654, where it marks no columns, the figure that
-  is not Tycho's own for the star, which is Digges's.
+  (pp. 566 and 570), and Digges's column on p. 654. Its degrees and minutes
+  occupy one physical cell. Tycho's adjacent degree and minute cells are
+  joined by a vertical bar in the preserved expressions.
 - new-star-stars.csv: Tycho's places of the nine stars for the close of 1572
   (p. 369).
 - new-star-places.csv: his six determinations of the new star's longitude and
@@ -52,7 +53,7 @@ HERE = Path(__file__).resolve().parent
 LOG = "tycho-oo-10"
 NOVA = "New Star of 1572"
 DISTANCES = 344  # The table of the nine distances.
-POLE_STAR = 416  # Where the catalog first holds the distance from the pole star.
+POLE_STAR = 416  # The earliest available repetition in releases through 1.4.7.
 PLACES = 369  # The places of the nine stars for the close of 1572.
 DETERMINATIONS = (371, 380)
 ADOPTED = 388
@@ -109,7 +110,7 @@ COMPARISONS = (  # Each observer's distances: the pages, and what marks a row as
     ("Gemma, first paper", (554,), "reading"),
     ("Gemma, later account", (558,), "reading"),
     ("Muñoz", (566, 570), "reading"),
-    ("Digges", (654,), "other column"),
+    ("Digges", (654,), "Digges column"),
 )
 MONTHS = (
     "January",
@@ -291,9 +292,10 @@ def stated(db, row):
 
 def distances(db):
     table = {row["star"]: row for row in intervals(db, BOOK, DISTANCES, DISTANCES)}
-    table["pole star"] = next(
-        row for row in intervals(db, BOOK, POLE_STAR, POLE_STAR) if row["star"] == "pole star"
-    )
+    if "pole star" not in table:
+        table["pole star"] = next(
+            row for row in intervals(db, BOOK, POLE_STAR, POLE_STAR) if row["star"] == "pole star"
+        )
     later = intervals(db, BOOK, DISTANCES + 1, 9999)
     lines = []
     for star in ORDER:
@@ -358,7 +360,7 @@ def log_series(db):
     return lines
 
 
-def series(db, own):
+def series(db):
     booklet = [
         row for row in intervals(db, BOOK, BOOKLET, BOOKLET) if row["role"] == "adopted_value"
     ]
@@ -370,8 +372,10 @@ def series(db, own):
             found = [row for row in found if attributed(db, row, name.split(",")[0])]
         elif mark == "reading":
             found = [row for row in found if row["role"] == "recorded_reading"]
-        else:
-            found = [row for row in found if Fraction(row["value"]) != Fraction(own[row["star"]])]
+        elif mark == "Digges column":
+            found = [
+                row for row in found if "°" in row["expression"] and "|" not in row["expression"]
+            ]
         lines += [shown(row, series=name, date="") for row in one_each(found)]
     return lines
 
@@ -594,7 +598,7 @@ def select(db):
     reference = stars(db, {line["star"]: line["name"] for line in own})
     return {
         "distances": own,
-        "series": series(db, {line["star"]: line["distance_arcseconds_exact"] for line in own}),
+        "series": series(db),
         "stars": reference,
         "places": places(db),
         "altitudes": altitudes(db),

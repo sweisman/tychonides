@@ -1,0 +1,18 @@
+item,id,page,expression,unit,value_exact
+sidereal,assertion-sbrahe-progymnasmata-erara-10b4b0414d808275d2c3,253,"365^d^ 6^h^ 9^m^ 26^s^, and 43 thirds",second_of_time,1893490003/60
+tropical,assertion-sbrahe-progymnasmata-erara-c069c19830f8e2490e73,253,365^d^ 5^h^ 48^m^ 45^s^,second_of_time,31556925
+copernicus,assertion-sbrahe-progymnasmata-erara-61401b834fa3e6084e13,253,17° 3½′,arcsecond,61410
+tycho_spica,assertion-sbrahe-progymnasmata-erara-83c4dce4d3d61e774284,253,18° 3′,arcsecond,64980
+hipparchus,assertion-sbrahe-progymnasmata-erara-ad7562f4ecec6bd53b0d,253,29° 50′,arcsecond,107400
+tycho_regulus,assertion-sbrahe-progymnasmata-erara-03e9daf6315828cf0afc,253,24° 5′,arcsecond,86700
+battani,assertion-sbrahe-progymnasmata-erara-7a2028d2a6f640edc250,253,14° 5′,arcsecond,50700
+timocharis,assertion-sbrahe-progymnasmata-erara-a36248e423b58438d7e4,254,22⟦⅓/⅕⟧°,arcsecond,
+ptolemy,assertion-sbrahe-progymnasmata-erara-5ce4720f54037f138b24,254,26° 40′,arcsecond,96000
+years_copernicus,assertion-sbrahe-progymnasmata-erara-81473a7117ced07f0253,253,70 years,source_scalar,70
+years_hipparchus,assertion-sbrahe-progymnasmata-erara-df73228e4075fe950670,253,1713 years,source_scalar,1713
+years_hipparchus_battani,assertion-sbrahe-progymnasmata-erara-253c29c78e3719c75edd,254,1006 years,source_scalar,1006
+years_battani,assertion-sbrahe-progymnasmata-erara-af2bb648bff54e0a76d9,254,705 years,source_scalar,705
+years_timocharis,assertion-sbrahe-progymnasmata-erara-19d9e15318f79c881ade,254,1879 years,source_scalar,1879
+years_ptolemy,assertion-sbrahe-progymnasmata-erara-9a0a149a9795a51364fa,254,1446 years,source_scalar,1446
+advance_ptolemy_edition,assertion-sbrahe-progymnasmata-erara-10dbfec3558964ece781,254,21° 21′,arcsecond,76860
+advance_timocharis,assertion-sbrahe-progymnasmata-erara-591f15e442b8eabbb648,254,25° 43′,arcsecond,92580

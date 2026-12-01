@@ -621,7 +621,7 @@ def summary_rows(own, lines, reference, places, extras, heights, table):
             "pole star distance less modern",
             next(line for line in mine if line["star"] == "pole star")["minus_modern_arcsec"],
             "arcsecond",
-            "p. 416",
+            "p. " + str(next(row["printed_page"] for row in own if row["star"] == "pole star")),
         ),
         entry(
             "rms of the nine about the fitted place",

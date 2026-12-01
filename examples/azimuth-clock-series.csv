@@ -1,0 +1,27 @@
+target,day,page,instrument,side,clock_id,clock_seconds,azimuth_or_hour_angle_id,angle_arcseconds,altitude_id,altitude_arcseconds
+Venus,1586-12-22,72,revolving quadrant,west,assertion-v11-ef7e73c5ee4d72dc0867,19503,assertion-v11-d1d7b07442319d53cc82,102060,assertion-v11-e04f385d587295efabfa,62670
+Venus,1586-12-22,72,revolving quadrant,west,assertion-v11-6cd84a9524a55ff32489,19735,assertion-v11-19d5fbd0751b6eacf015,104700,assertion-v11-98aff26e15683f3ab9b9,61940
+Venus,1586-12-22,72,revolving quadrant,west,assertion-v11-41bf5618cf0a0bb392f8,20064,assertion-v11-993079418f2ba3e69ae6,110100,assertion-v11-5bfd23371a5526d6af8d,60420
+Venus,1586-12-22,72,revolving quadrant,west,assertion-v11-44c50ae3dc8f764d7a5a,20848,assertion-v11-c8277c485eb3b46d9724,121620,assertion-v11-befcf27cc78dca8933d9,56955
+Venus,1586-12-22,72,revolving quadrant,west,assertion-v11-9da389ba1e83ba1d9cd3,20938,assertion-v11-e18504a89820735c1eed,122970,assertion-v11-ca5c7b48dd7ca0c5eb8a,56475
+Venus,1586-12-22,72,revolving quadrant,west,assertion-v11-a0af22df2002f3ce5e04,21000,assertion-v11-ee4b23380eb2b15516c0,123900,assertion-v11-130c71f8fb0f96085eed,56220
+Venus,1586-12-22,72,revolving quadrant,west,assertion-v11-996cfbc5577a1d868f71,21110,assertion-v11-35a43acbceb1b6b59368,125640,assertion-v11-ec75172a45092690d94c,55665
+Saturn,1586-12-22,72,equatorial armillae,east,assertion-v11-f04a494679ba404bae4b,19470,assertion-v11-5c5faa9b61afccf57e2d,97320,,
+Saturn,1586-12-22,72,equatorial armillae,east,assertion-v11-62fa908e8357399d2da7,20369,assertion-v11-5cc42edba48fbc46e456,83910,,
+Saturn,1586-12-22,72,equatorial armillae,east,assertion-v11-feeb408bbfc47db947e7,20740,assertion-v11-98f5fa4eff89799005b0,78540,,
+bright star of Aries,1586-12-22,72,unstated clock check,east,assertion-v11-617b6226b9a28b410abb,21195,assertion-v11-ef880fde062b8df541db,75930,,
+Sun,1587-03-12,134,revolving quadrant,east,,,assertion-v11-5cb96f8edae9142ad488,7200,assertion-v11-78121e8579501fd62d09,124510
+Sun,1587-03-12,134,revolving quadrant,east,,,assertion-v11-e23a4877dc5aabea022a,5400,assertion-v11-53687dcc6e737958f8c5,124515
+Sun,1587-03-12,134,revolving quadrant,east,,,assertion-v11-7418c6d1b4b3e8fb7fcf,3600,assertion-v11-0265fc96fb0e5d761271,124530
+Sun,1587-03-12,134,revolving quadrant,east,,,assertion-v11-9bf26c9b82f13cba38d0,1800,assertion-v11-06ba510a87abf2301041,124560
+Sun,1587-03-12,134,revolving quadrant,meridian,,,assertion-v11-741a50748f12a936989a,0,assertion-v11-fcd06ae64953edc6a763,124560
+Sun,1587-03-12,134,revolving quadrant,west,,,assertion-v11-bc23cd63d634d46d91f0,1800,assertion-v11-a247365fe4896655d96c,124560
+Sun,1587-03-12,134,revolving quadrant,west,,,assertion-v11-0b9402f1dcb5acd8fc5f,3600,assertion-v11-edd448f15802a15dde95,124540
+Sun,1587-03-12,134,revolving quadrant,west,,,assertion-v11-8c61f292123486ef0edc,5400,assertion-v11-5e67ab16399f7fd4c236,124520
+Sun,1587-03-12,134,revolving quadrant,west,,,assertion-v11-a1080aa263fccaa88935,7200,assertion-v11-33bb2c24ee0b9804af25,124510
+heart of Leo,1588-01-16,271,revolving quadrant,east,,,assertion-v11-3e9492b8ebda51df37fc,269820,assertion-v11-b5b7c8563ab412ea9ea8,95700
+heart of Leo,1588-01-16,271,revolving quadrant,east,,,assertion-v11-41e67c1868e92ccd175e,267300,assertion-v11-1b59877740281a3cd8e7,97020
+heart of Leo,1588-01-16,271,revolving quadrant,east,,,assertion-v11-7deb30cbeebf16625504,265500,assertion-v11-1188aab919221932d41c,98240
+heart of Leo,1588-01-16,271,revolving quadrant,east,,,assertion-v11-cabf81f008418c34a56d,262620,assertion-v11-867cbdd3695638d0c62e,99915
+heart of Leo,1588-01-16,271,revolving quadrant,east,,,assertion-v11-f327aa916e1718cf1b33,260640,assertion-v11-9426494977e40fee5e14,101460
+heart of Leo,1588-01-16,271,revolving quadrant,east,,,assertion-v11-ac538b7aece6c82beb36,259200,assertion-v11-f0003989203221a320a9,101820

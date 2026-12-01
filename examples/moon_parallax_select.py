@@ -100,8 +100,9 @@ COMPANIONS = """SELECT id, quantity, subject, expression, value_exact, unit FROM
     WHERE event_id = ? AND status = 'exact' AND quantity IN ('azimuth', 'recorded_clock')
     ORDER BY id"""
 LABELS = """SELECT c.value_json FROM quantity_contexts q
-    JOIN contexts c ON c.context_id = q.context_id
-    WHERE q.id = ? AND c.kind = 'source_observation_context' ORDER BY c.context_id"""
+    JOIN contexts c USING(context_id,scope_id)
+    WHERE q.id = ? AND c.kind = 'source_observation_context'
+      AND json_extract(c.value_json,'$.review') IS NOT 'study_context' ORDER BY c.context_id"""
 ITEM = """SELECT id, source_id, printed_page, quantity, expression, status, value_exact, unit
     FROM catalogue WHERE id = ?"""
 

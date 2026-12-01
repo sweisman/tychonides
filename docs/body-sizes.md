@@ -155,6 +155,67 @@ of the Earth. Tycho’s true diameters here are the printed ratios.
    384,400 km, and those of Mars, Jupiter, and Saturn the semimajor axes of
    their orbits, 1.52371, 5.20289, and 9.53668 astronomical units.
 
+## Riccioli’s comparisons and Longomontanus’s two triangles
+
+Riccioli prints 100 apparent diameters of the five planets under the names
+of the observers or authorities he consulted. He distinguishes apogee, mean
+distance and perigee, and sometimes distinguishes Saturn alone from Saturn
+with its companions or handles. The five mean diameters attributed jointly
+to Tycho, Clavius, Biancani and Argoli repeat the five values in Tycho’s
+chapter. One cell for Hevelius gives the unresolved expression 0 39.36″.
+[Riccioli, *Astronomia Reformata*, p. 359](sources.md)
+
+On p. 374 Riccioli gives 72 distances from Earth for six bodies under four
+assumptions about the solar distance. Combining his own scale with the angular
+diameters he attributes to himself and Grimaldi gives the following diameters
+in Earth diameters. Each pairing uses the same body and distance configuration.
+The crescent of Venus has a second printed perigee value; both are retained.
+
+| Planet | Greatest distance | Mean | Least distance | Modern disk diameter |
+| --- | ---: | ---: | ---: | ---: |
+| Mercury | 0.236 | 0.257 | 0.302 | 0.383 |
+| Venus | 1.036 | 1.144 | 1.170 or 0.778 | 0.949 |
+| Mars | 0.479 | 0.593 | 0.595 | 0.531 |
+| Jupiter | 4.240 | 4.496 | 4.811 | 10.961 |
+| Saturn alone | 4.325 | 4.503 | 5.080 | 9.130 |
+
+The four comparative tables of the *Almagestum Novum* give 345 distances
+from the Earth and 253 from the Sun. The row-level comparison retains each
+authority, including where Riccioli made the calculation from another
+author’s assumptions. It also retains the relative directions of the apsides
+and the chosen solar distance. For example, Riccioli’s two Earth-distance
+rows for Tycho give the same mean distances as Tycho’s chapter for Saturn
+(10,550 Earth radii), Jupiter (3,990), and Mars (1,745). The two rows for
+Longomontanus give 12,354, 6,605 and 1,967. The Mercury distance from the
+Sun attributed to Longomontanus on p. 688 prints two alternatives, 422 or
+525 Earth radii. [*Almagestum Novum*, pp. 686–688](sources.md)
+
+The modern distance column in the downloadable calculation uses JPL’s
+orbital elements evaluated at 1650. For a distance from the Sun the two
+extremes are the perihelion and aphelion radii. For distances from Earth
+they are geometric bounds obtained by aligning the apsides and putting the
+bodies on a line. The reference for “mean” follows the convention of the
+Tycho comparison above, the larger of the two semimajor axes. It is a scale
+for comparison and does not specify a visible planet at a particular date.
+Rows including Saturn’s companions retain their extent without a modern
+disk comparison. [JPL orbital elements, table 2a](https://ssd.jpl.nasa.gov/planets/approx_pos.html)
+
+Longomontanus sets out two right triangles for the Sun and Moon. The
+adjacent distances are 1,288 Earth radii for the mean Sun and 57 + 38/60
+Earth radii for the full Moon at apogee. Their apparent semidiameters are
+15′ 30″ and 16′. Multiplying each distance by the tangent gives radii
+of 5.8073 and 0.2682 Earth radii. He prints 5.807 and 16.1 parts of
+60 (0.2683). The Sun’s printed radius at his distances of 1,334 and
+1,242 gives apparent semidiameters of 14′ 57.9″ and 16′ 4.4″, alongside
+his stated approximately 15′ and 16 1/15′. [*Astronomia Danica*,
+pp. 295, 297](sources.md)
+
+Run `python examples/planet_size_comparisons.py --catalog downloads/tychonides.sqlite`.
+Add `--rows` for all 778 cells and operands with their authorities,
+configurations and applicable modern comparisons. The catalog check also
+rebuilds the fourteen rows used for Tycho’s chapter. [Source-linked values](../examples/planet-size-comparison-cells.csv) ·
+[Calculation](../examples/planet_size_comparisons.py)
+
 ## Limits
 
 - The modern apparent diameter of a planet is that of its disk in a telescope.
@@ -163,14 +224,14 @@ of the Earth. Tycho’s true diameters here are the printed ratios.
 - A planet’s distance from the Earth changes through its cycle, and the book
   gives one apparent diameter for one mean distance. The modern figure is for
   that one distance.
-- Saturn’s rings are not counted. With them the planet spans about 40″ at its
-  mean distance.
+- The modern Saturn diameters above cover the planetary disk. With its rings
+  the planet spans about 40″ at its mean distance. Riccioli’s separate
+  “with companions” and “with the handles” entries retain their printed extent.
 - No modern value is set beside the fixed stars or the new star. The apparent
   diameters of stars that have been measured are a few hundredths of an
   arcsecond at most, and a single distance for all the stars has no modern
   counterpart.
-- The catalog holds each figure with its page and subject but not the part it
-  plays in the computation. The parts follow the text of the chapter, and the
+- The parts played by the figures follow the text of the chapter, and the
   selection stops if a figure is not a catalog row of its page and subject.
 - The edition reads 52 to 13 for the stars of the first magnitude where the
   sentence and the bulk need about 53 to 13. The study takes the 4 1/13

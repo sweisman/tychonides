@@ -135,6 +135,39 @@ for the same case, and the night observation that follows in the text is dated
 October 27. At the same hour on October 26 the place is 4.9′ behind DE441. The
 study keeps the text’s date and does not account for case XI.
 
+### Before Tycho averaged the days
+
+Tycho gives a result for the bright star of Aries on each of 27 occasions,
+all referred to the end of 1585. Taking the three single results and the
+arithmetic means of the other twelve pairs reproduces every entry in his
+summary on p. 193 within half an arcsecond. The individual results range from
+8′ 17.5″ below to 8′ 12.5″ above the modern mean right ascension. Both extremes
+belong to case IX. [All 27 daily results](figures/zero-point-days.csv)
+
+On December 27, 1586, the first day of case IX, the right ascension of Tycho’s
+Sun exceeds DE441 by 175.1″. On November 29, 1588, it falls below DE441 by
+90.2″. After subtracting each solar difference and the apparent shift of the
+reference star, the two daily remainders are −684.7″ and +573.8″. A pair’s
+mean therefore conceals differences of several arcminutes in the two
+reductions. The September–October date conflict in case XI permits the
+historical average to be reconstructed even though its solar accounting
+depends on the date. [Daily solar places](figures/zero-point-sun.csv)
+
+The text gives 49 declinations of Venus at the clocks used in the
+investigations. Compared with the apparent topocentric declination in DE441,
+the 47 determinations with an unambiguous numeral and date range from −4.97′
+to +4.98′, with a median of +1.72′. Two northern signs come from the polar
+complements printed with the calculations. On February 26, 1582, the ink
+leaves the denominator of a fraction uncertain. Reading it as ⅛′ gives
+−0.18′ and reading it as ⅙′ gives −0.14′. In case XI, the daytime
+declination on the date in the text differs by +487.20′. The comparison
+table retains that date and its identification in the investigation.
+[Declination readings and clocks](figures/zero-point-venus-declinations.csv)
+
+Run `python examples/zero_point_days.py` to reproduce both tables offline.
+Use `--select downloads/tychonides.sqlite` to extract the daily results and
+declinations from release 1.4.8. [Calculation](../examples/zero_point_days.py)
+
 ### The nine reference stars
 
 | Star | Right ascension | Less modern | Declination | Less modern | Refraction on the meridian |
@@ -234,14 +267,15 @@ first star in the wing of Pegasus, where the triangles on pp. 199 and 202 print
 
 ## Limits
 
-- The remainder is not resolved. The study does not compute the refraction and
-  parallax of the measured distances, the place and motion of Venus, or the
-  declinations Tycho used for it, so it cannot say what in the remainder
-  balances the Sun’s part.
+- The comparison below uses a topocentric ephemeris for Venus and removes
+  refraction where both altitudes survive. The transfer of Venus from the
+  daytime to the nighttime observations still contributes to the remainder
+  of each investigation.
 - The Sun’s part is measured from the geocentric Sun of DE441. The Sun’s
   modern parallax, under 9″, is not applied.
-- The single results of the two days of a pair are in the catalog but are not
-  typed by day, so the accounting stops at the pair.
+- The individual reductions share the star-to-star calibration and the
+  transfer of Venus between the two observing times. Each day contributes
+  once to the reconstructed mean of its investigation.
 - Case XI is not accounted for, because the date printed with its second
   daytime observation does not agree with the Sun’s place printed beside it.
   The dates of the table of p. 193 differ from the text’s in two more cases:
@@ -261,6 +295,58 @@ first star in the wing of Pegasus, where the triangles on pp. 199 and 202 print
   both stars at one altitude and is the smallest shortening at any altitude.
 - The identification of the nine stars is that of the
   [study of star distances](star-distances.md).
+
+## The measured distances of Venus
+
+The catalog gives 49 exact observed distances of Venus on pp. 157–192, each
+linked through its observing group to its clock. Twenty-five give the Sun or
+the Sun’s center as the other endpoint. At the recorded local apparent time,
+their median difference from the apparent airless distance at Uraniborg in
+JPL DE441 is −4.76′. All 25 groups give both altitudes. Removing standard-air
+refraction gives a median of −0.14′. For that calculation the two measured
+altitudes and the measured separation determine the difference in azimuth.
+Each altitude is then lowered by its Bennett refraction and the separation
+recomputed. The change is specific to the orientation of each observation.
+
+Of the 24 nighttime distances from Venus to a star, 22 have a counterpart
+used in the Hipparcos comparison. Their median uncorrected difference is
+−1.36′. Two distances to the upper head of Gemini (Castor) are retained
+without extrapolating its binary motion from Hipparcos. Using the height
+recorded for Venus and the star’s calculated apparent height at the clock,
+the median for the 22 is +0.20′ after removing standard-air refraction.
+On December 15, 1588, the text leaves the endpoint of the 19° height uncertain.
+Assigning the height to Venus gives +0.61′ for the corrected distance to Spica.
+Assigning it to Spica and calculating the height of Venus gives +0.51′.
+[Individual distances and altitude choices](figures/zero-point-venus-distances.csv) ·
+[DE441 reference directions at Uraniborg](../examples/zero-point-venus-ephemeris.csv)
+
+For 21 of the 27 daily results, both the daytime and nighttime triangles
+have a measured distance, a declination of Venus and a modern comparison.
+At each clock we start with the modern directions and substitute the measured
+distance, then Venus’s recorded declination. The triangle gives the magnitude
+of the right-ascension difference. The modern east–west order supplies its
+sign. On the second day of case IX the two substitutions together give +443.31″
+from the Sun to Venus and +102.69″ from Venus to Spica using the distances as
+measured. Their sum accounts for +546.00″ of the +573.8″ left after the Sun
+and the reference star’s apparent shift. The remaining 27.8″ includes the
+transfer between clocks and the observations and reductions held at their
+modern values in this calculation. The table also repeats the substitutions
+after correcting the distances for refraction. [Day and night triangles](figures/zero-point-venus-legs.csv) · [Calculation](../examples/zero_point_extensions.py)
+
+Tycho’s table of 100 stars for 1600 and 1700 carries the zero point out to
+other stars. Each 1600 row is preserved with its coordinate IDs. The star
+names and positions in the constellation figures identify 83 right ascensions
+with a secure Hipparcos counterpart and a proper motion used here. The median
+printed minus modern difference is −0.08′ in right ascension along the equator.
+The 82 signed declinations with the same coverage have a median difference of
++0.84′. The script retains a missing or qualified hemisphere mark, an
+ambiguous name, or a binary without a suitable long-baseline motion. The
+companion catalog comparison also covers the ecliptic places of 777 entries.
+[100 equatorial entries](../examples/zero-point-equatorial.csv) · [The ecliptic catalogs](longomontanus-stars.md)
+
+```sh
+python examples/zero_point_extensions.py downloads/tychonides.sqlite --output results
+```
 
 ## Inputs and reproduction
 

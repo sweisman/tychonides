@@ -126,6 +126,29 @@ class StarDistancesSelectionTests(unittest.TestCase):
         for name in ("Aldebaran", "fixed star", "heart of Leo", "Canis Minor"):
             self.assertTrue(chosen.fixed(name), name)
 
+    def test_drawing_targets_and_directly_named_standards_keep_their_source_roles(self):
+        excluded = {r["id"]: r for r in records(EXAMPLES / "star-distances-excluded.csv")}
+        campaign = records(EXAMPLES / "star-distances-campaign.csv")
+        self.assertEqual(len(campaign), 126)
+        for reading in campaign:
+            row = excluded[reading["id"]]
+            self.assertIn(row["role"], {"recorded_reading", "repeated_reading"})
+            self.assertEqual(row["reason"], "star not on the list")
+
+        rows = records(EXAMPLES / "star-distances-readings.csv")
+        january = {r["id"]: r for r in rows if r["julian_date"] == "1587-01-14"}
+        standards = [
+            r for r in records(EXAMPLES / "star-distances-standard.csv") if r["day"] == "1587-01-14"
+        ]
+        self.assertEqual(set(january), {r["id"] for r in standards if r["role"] == "calibration"})
+        for standard in standards:
+            if standard["role"] == "calibration":
+                self.assertEqual(
+                    january[standard["id"]]["separation_arcseconds_exact"], standard["arcseconds"]
+                )
+            else:
+                self.assertEqual(excluded[standard["id"]]["role"], "adopted_value")
+
     def test_every_printed_row_has_two_stars_and_a_page_of_the_book(self):
         import star_distances_select as chosen
 

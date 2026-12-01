@@ -1,0 +1,6 @@
+id,day,instrument,role,multiplicity,expression,arcseconds
+assertion-v11-cf0f1f6e84a51cded86e,1587-01-14,sextant,calibration,1,35° 32½′,127950
+assertion-v11-8347b83bef5c5e16381e,1587-01-14,sextant,calibration,3,35° 32⅙′,127930
+assertion-v11-dfcd016b39d4a7af6fa7,1587-01-14,sextant,adopted_value,1,35° 32⅙′,127930
+assertion-v13-80a36091c55b33d5e108,1598-03-09,new brass sextant,calibration,1,0 32⅙,
+assertion-v13-bc5af7c1dfa4a6781ab3,1598-03-09,new brass sextant,calibration,1,0 32¼,

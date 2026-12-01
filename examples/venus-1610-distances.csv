@@ -1,0 +1,5 @@
+julian_date,local_hour,epoch_basis,distance_arcmin,id
+1610-12-12,43/3,printed hour after noon,2822,assertion-slongomontanus-astronomia-danica-c4ea14e88cab8bb66110
+1610-12-13,43/3,about the same time,2821,assertion-slongomontanus-astronomia-danica-ed07bd07fd971b20aa17
+1610-12-15,43/3,same solar altitude with hour assumed,2819,assertion-slongomontanus-astronomia-danica-5d12ab22a4df7495a558
+1610-12-16,43/3,hour assumed,2815,assertion-slongomontanus-astronomia-danica-6996567b66e53106d205

@@ -481,8 +481,10 @@ def main():
     args.output.mkdir(parents=True, exist_ok=True)
     tables = write_tables(args.output)
     whole = tables["summary"][1][0]
+    dates = {row["julian_date"] for row in kept_of(tables["rows"][1])}
     print(
-        f"{whole['readings']} log readings of {whole['pairs']} pairs on {whole['nights']} nights: "
+        f"{whole['readings']} log readings of {whole['pairs']} pairs on {len(dates)} dates "
+        f"({whole['nights']} pair/date groups): "
         f"median {whole['median_arcsec']}″ from the modern distance, "
         f"{whole['median_after_least_arcsec']}″ after the least refraction"
     )

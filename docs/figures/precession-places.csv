@@ -1,0 +1,9 @@
+observer,epoch,hip,historical_degrees_exact,modern_degrees,historical_minus_modern_arcmin
+copernicus,1515,65474,23647/120,197.0794317,-1.27
+tycho_spica,1585,65474,3961/20,198.0544892,-0.27
+hipparchus,-128,49669,719/6,120.3776998,-32.66
+tycho_regulus,1585,49669,1729/12,144.0640109,1.16
+battani,880,49669,1609/12,134.2943757,-12.66
+timocharis_third,-294,65474,517/3,171.9835632,20.99
+timocharis_fifth,-294,65474,861/5,171.9835632,12.99
+ptolemy,139,65474,530/3,177.9728346,-78.37

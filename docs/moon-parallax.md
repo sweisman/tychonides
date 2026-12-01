@@ -11,7 +11,7 @@ distances that Tycho printed in his own table of the Moon. The
 [plain-language guide](plain-language.md) explains the terms.
 
 The study starts from the altitudes of the Moon in the logs, volumes X to XIII
-of the *Opera Omnia*. Of 1,145 altitudes of the Moon with an exact value, 145
+of the *Opera Omnia*. Of 1,138 altitudes of the Moon with an exact value, 145
 on 18 dates from 1586 to 1595 stand in a row that also gives one azimuth of a
 named limb of the Moon and one clock time. All are in volumes
 [XI](https://arsastronomica.com/works/tycho-brahe-thesaurus-observationum-tomus-secundus/)
@@ -186,10 +186,97 @@ terms. Each error comes from leaving out one date at a time.
   0.3′, where a zero of 7′ would make them differ by 3.4′.
 - With every term the ratio stays between 1.03 and 1.09.
 
+## Altitudes on the clock and the armillary declinations
+
+On November 24, 1586, the observers measured the Moon’s declination and
+altitude while relating it first to Jupiter and later to the Sun. Of the
+900 additional log altitudes without a single azimuth, 29 fall on this
+date, the only overlap with the six dates that have timed lunar crossings
+and an explicit east or west side in the earlier selection. The 29 now
+have times. Two say only “altitude of the Moon.” The other 27 specify a
+limb or horn, including ten readings explicitly assigned to the revolving
+quadrant. An armilla named for a longitude measurement in the same row does
+not identify the instrument used for its altitude. [*Opera Omnia* XI,
+pp. 42–43](sources.md) · [The 29 clocked altitudes](../examples/lunar-clock-altitudes.csv)
+
+The log reports the clock two minutes slow against Regulus at 7h15 and
+5m57s fast at noon. It says to reckon the latter error from the previous
+noon and use it to correct the azimuth times. Eleven lunar azimuths, assuming
+a zero circle error, give a median lead of −0.10 minutes. The table shows
+how the inferred horizontal parallax changes with the clock reconstruction.
+The two drift columns assume linear change between the named checks. The log
+gives their endpoints.
+
+| Instrument for altitude | Heights | Clock from lunar azimuths | Drift from previous noon, initially zero | Drift from Regulus to noon | DE441 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Revolving quadrant | 10 | 28.7′ | 74.2′ | 61.3′ | 59.2′ |
+| Unstated | 17 | 32.5′ | 72.4′ | 59.3′ | 59.2′ |
+
+Each result is the mean of the parallax inferred from the individual
+heights. The calculation uses the recorded point of the illuminated Moon
+and standard refraction, and assigns the remaining difference to vertical
+parallax. At the nine times with paired armillary declinations from the
+Jupiter series, the midpoint of the two measured edges lies on average
+0.20′ south of the calculated refracted lunar center, with individual
+differences from −1.52′ to +1.21′. With the Regulus-to-noon clock,
+interpreting those midpoints as centers gives a conditional horizontal
+parallax of 59.4′. Several of the upper readings refer to the horn, and the
+midpoint can move with the shape and orientation of the illuminated disk.
+[Declination readings](../examples/lunar-armillary-declinations.csv)
+
+On January 2, 1596, the western limb crossed six azimuths east of the
+meridian. The revolving instrument gave twelve alternating lower and upper
+heights. At the six DE441 crossing times the mean height difference is
+−0.26′ and the mean implied horizontal parallax is 56.4′. At the meridian
+the observers used both their steel and revolving instruments. The steel
+instrument reads ½′ higher for both limbs. This difference compares the
+instruments at the same event without a clock interpolation. On the next
+evening the observers explicitly compared Aldebaran with the preceding
+night’s Moon. [*Opera Omnia* XIII, p. 5](sources.md) · [Azimuth and clock
+study](azimuth-clocks.md) · [Reproducible calculation](../examples/observing_circles.py)
+
+### Ten more dated sessions
+
+The revised catalog count of 900 measured heights without a single lunar
+azimuth in their group also includes heights whose **neighboring rows** give
+a clock check. A meridian crossing supplies a zero azimuth. On August 18,
+1587 the log instead names the eastern prime vertical, where the Moon’s
+eastern edge crossed due east. Table headings, explicit clock resets, and
+passages identifying a limb supply the clock segments used here. The
+comparison uses 91 crossings and 78 separate heights on ten dates. Each
+clock lead is the indicated apparent solar time minus the time of the
+calculated crossing, assuming the azimuth zero is correct.
+[Source-linked readings](../examples/lunar-session-inputs.csv) · [Every clock check](figures/lunar-session-crossings.csv)
+
+| Julian date | Clock lead in minutes | Horizontal parallax from the clocked heights |
+| --- | ---: | --- |
+| Nov. 6, 1586 | −1.78 | 63.1′ from four upper-horn heights after the clock was set against the Sun. |
+| Dec. 7, 1586 | −4.51 | 51.1′ using the lower horn in the heading, 50.9′ using the lower limb in the following note. |
+| Aug. 18, 1587 | +0.22 | 76.1′ from the four lower-limb heights, using the due-east crossing. |
+| Aug. 20, 1592 | +0.51 | 61.3′ on the revolving quadrant and 60.1′ on the steel instrument, using the eastern-limb transit. The page marks several figures as copied from another hand. |
+| Feb. 6, 1595 | +6.60 | The two heights at the meridian give 58.2′ for steel and 21.1′ for the revolving quadrant. Its printed upper reading is 52°50′ against 52°06⅓′ on steel. |
+| Feb. 12, 1595 | +2.04 before reset, +1.41 after | Before the reset, two pairs of limbs each give a mean 57.9′ for steel and 56.3′ for the revolving quadrant. The observers say they set the clock back four minutes. |
+| Feb. 13, 1595 | +5.66 before reset, −1.06 after | At the meridian the steel pair gives 59.5′ and the revolving pair 60.8′. The clock was reset at half past midnight. |
+| Oct. 14, 1595 | −0.40 to +2.24 | The azimuth column names the Moon. Using its eastern edge, center, or western edge gives 37.5′, 53.1′, or 63.9′ respectively. |
+| Oct. 15, 1595 | +3.25 | The azimuth names the eastern edge, but the two heights leave the part of the disk unstated. The upper, center, and lower scenarios give 48.8′, 17.4′, and −13.7′. |
+| Oct. 16, 1595 | +2.50 | Five western crossings of the eastern limb set the morning clock. The 23 other upper-limb, lower-limb, and lower-horn heights give a mean 46.6′. |
+
+The calculation takes the median clock lead for each continuous segment.
+It keeps the disk size and illumination from DE441, applies standard
+refraction to the specified part of the disk, and attributes the remaining
+vertical difference to parallax. Instrument zero, refraction, and clock
+drift can produce the same difference. The alternatives for an unnamed
+limb are geometric scenarios. Several heights sharing one clock correction
+also share its uncertainty. [Each height and parallax](figures/lunar-session-heights.csv)
+
+Run `python examples/lunar_clock_sessions.py` to reproduce both tables.
+The optional `--select downloads/tychonides.sqlite` reads the identifications
+and clock links from release 1.4.8. [Calculation](../examples/lunar_clock_sessions.py)
+
 ## Limits
 
-- The instrument of these rows is not recorded in the catalog, and neither is
-  its zero. The Sun’s [noon altitudes](sun-year.md) of the same years, taken
+- Instrument identity and zero are known for only a subset of the rows.
+  The Sun’s [noon altitudes](sun-year.md) of the same years, taken
   on the meridian, have a median 23.5″ below DE441. A zero of 2′ in the
   instrument of these rows would account for the whole difference.
 - The dates differ from one another by more than their rows do, and nine of
@@ -201,11 +288,11 @@ terms. Each error comes from leaving out one date at a time.
   stood 10° high, where refraction is 5′ and a tenth of it is ½′.
 - Tycho’s lunar theory is not run. His table is compared through the range of
   its distances, not at the instants of the rows.
-- The selection excludes 909 lunar altitudes without a single azimuth. One is
-  [Mästlin’s report from Tübingen](maestlin-eclipse.md). For the 908 other
+- The original crossing selection excludes 901 lunar altitudes without a single azimuth. One is
+  [Mästlin’s report from Tübingen](maestlin-eclipse.md). For the 900 other
   altitudes, timing depends on the clock. A minute of time changes the Moon’s
-  altitude by as much as 8′, so they are not used. The declinations of the
-  Moon in the logs are not used either.
+  altitude by as much as 8′. The clocked-height studies above give the
+  results for sessions with identified clock checks.
 - DE441’s place of the Moon in these years depends on the adopted difference
   between ephemeris time and the Earth’s rotation. Twenty seconds of it move
   the Moon by 11″.

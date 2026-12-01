@@ -142,6 +142,25 @@ quantities to dates, series, reductions, alternatives and contextual evidence.
 Context identities include their source scope, so different qualifications
 attached to the same passage remain distinct.
 
+Release 1.4.8 attaches the arguments of historical tables, stellar
+identifications, and observing circumstances to the individual quantities
+used in a study. These SQLite contexts carry `review=study_context` and
+the study name in `value_json`. For example, the following query returns
+the printed readings and the stars Tycho uses in the precession passage.
+
+```sql
+SELECT q.id, q.printed_page, q.expression,
+       json_extract(c.value_json, '$.star') AS star
+FROM catalogue AS q
+JOIN quantity_contexts AS link ON link.id = q.id
+JOIN contexts AS c USING (context_id, scope_id)
+WHERE json_extract(c.value_json, '$.study') = 'precession'
+ORDER BY q.printed_page, q.id;
+```
+
+A quantity can have several contexts. Inspect the study's row selection for
+the meaning of each field and for any conditional identifications.
+
 A context with `record_type` `source_table_row` quotes the cells of a printed
 table row, in `native_field_1`, `native_field_2`, and so on, as the edition
 printed them when the row was taken in. A context is not revised. When a later

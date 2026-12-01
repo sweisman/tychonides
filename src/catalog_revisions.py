@@ -323,7 +323,15 @@ def apply_reading_revisions(db, decisions: Iterable[dict], editions: Mapping):
         signed, normalized = current["signed_value_exact"], current["normalized_json"]
         flags = json.loads(current["flags_json"])
         if revised["quantity"] != previous["quantity"] or turn is not None:
-            if not {previous["quantity"], revised["quantity"]} <= PLAIN_ANGLES:
+            if {previous["quantity"], revised["quantity"]} <= PLAIN_ANGLES:
+                unit = "arcsecond"
+            elif (
+                previous["quantity"] == "unclassified_time"
+                and revised["quantity"] in {"recorded_clock", "expected_clock"}
+                and turn is None
+            ):
+                unit = "second_of_time"
+            else:
                 raise ValueError(
                     "A reading revision cannot change the printed value: " + identifier
                 )
@@ -342,9 +350,9 @@ def apply_reading_revisions(db, decisions: Iterable[dict], editions: Mapping):
             )
             if (
                 current["status"] != "exact"
-                or current["unit"] != "arcsecond"
+                or current["unit"] != unit
                 or trial.get("status") != "exact"
-                or trial.get("unit") != "arcsecond"
+                or trial.get("unit") != unit
                 or trial.get("magnitude") != current["value_exact"]
                 or (turn is None and trial.get("signed_magnitude") != signed)
             ):

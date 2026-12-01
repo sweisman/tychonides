@@ -21,7 +21,7 @@ from moon_parallax import HERE, wanted
 MOON, SUN = "301", "10"
 
 
-def table(epochs, target, quantities):
+def table(epochs, target, quantities, *, source=None):
     """The numbers Horizons prints for a target at each UT Julian date, in the order given."""
     found = []
     for start in range(0, len(epochs), CHUNK):
@@ -39,6 +39,11 @@ def table(epochs, target, quantities):
             text = response.read().decode("utf-8")
         if "$$SOE" not in text:
             raise RuntimeError("Horizons returned no table:\n" + text[-600:])
+        if source and not any(
+            line.startswith("Target body name:") and "{source: " + source + "}" in line
+            for line in text.splitlines()
+        ):
+            raise RuntimeError(f"Horizons did not identify {source} as its target ephemeris")
         lines = [numbers(line) for line in text.split("$$SOE")[1].split("$$EOE")[0].splitlines()]
         lines = [line for line in lines if len(line) >= 3]
         for jd in part:

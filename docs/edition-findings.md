@@ -66,6 +66,10 @@ cell and gives the difference its value.
 
 ## Progymnasmata
 
+### Ptolemy’s interval for Spica on page 254
+
+The edition gives 21°21′ for the advance of Spica from Ptolemy to Tycho. The Zürich copy prints 21°23′. The two end positions on pp. 253–254 also subtract to 21°23′. The precession study retains the edition reading and identifies the printed witness beside it. [Printed p. 254](https://www.e-rara.ch/zut/content/pageview/84465) · [Calculation](precession.md)
+
 ### Progymnasmata: minute panel described as hours
 
 In the *In Horis et Minutis* table, printed p.14, the English description,

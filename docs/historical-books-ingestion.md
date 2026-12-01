@@ -1,6 +1,6 @@
 # Supplementary Historical Collections: Coverage and Limits
 
-Seven historical editions contribute **303,133 quantities and 10,930 source groups**,
+Seven historical editions contribute **303,134 quantities and 10,930 source groups**,
 covering all celestial bodies and relevant supporting material in the selected
 editions. All **4,078 selected source regions** have recorded review decisions.
 The acquisition added 303,175 quantities. Release 1.3.4 merged 50 records
@@ -16,7 +16,7 @@ These records join the earlier Mars and modern collections in the
 | Work | Quantities | Selected regions with decisions | Material represented |
 | --- | ---: | ---: | --- |
 | Snellius, *Observationes Hassiacae* | 6,189 | 47 / 47 | Hessian, Bohemian and earlier observations, reductions and observer attributions |
-| Brahe, *Progymnasmata* | 22,902 | 629 / 629 | Recorded observations, stellar and solar material, refraction, parallax and historical calculations |
+| Brahe, *Progymnasmata* | 22,903 | 629 / 629 | Recorded observations, stellar and solar material, refraction, parallax and historical calculations |
 | Longomontanus, *Astronomia Danica*, 1640 | 35,336 | 691 / 691 | Observations, reductions, planetary parameters, correction tables and worked calculations |
 | Ursus, *Fundamentum Astronomicum* | 43 | 64 / 64 | Observational material, coordinate reductions and numerical evidence for the stated hypothesis |
 | Origanus, *Ephemerides Brandenburgicae* | 88,727 | 275 / 275 | Material present in the supplied introductory edition, time conventions, correction tables and astronomical examples |

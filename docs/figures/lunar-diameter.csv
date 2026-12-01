@@ -1,0 +1,12 @@
+id,julian_date,method,printed_arcmin,minus_mean_33_arcmin,minus_full_table_min_arcmin,minus_full_table_max_arcmin,de441_at_start_arcmin,de441_at_end_arcmin,printed_minus_de441_at_start,printed_minus_de441_at_end
+assertion-v10-f350084815018a68ab39,1570-01-16,occultation calculation input,30.0,-3.0,-2.0,-6.0,,,,
+assertion-v10-89085d576976dd4002a4,1578-09-16,sextant during eclipse,25.0,-8.0,-7.0,-11.0,30.109,30.0972,-5.109,-5.097
+assertion-v10-aad690e5bff9067d490e,1578-09-16,radius during eclipse,29.0,-4.0,-3.0,-7.0,30.109,30.0972,-1.109,-1.097
+assertion-v10-c399043427f2b88e32a9,1578-09-16,sextant and radius after eclipse,32.0,-1.0,0.0,-4.0,30.0274,30.0274,1.973,1.973
+assertion-v11-e8138bae1c80cf3b3fa6,1586-10-24,upper and lower horn declinations,30.5,-2.5,-1.5,-5.5,31.5872,31.5868,-1.087,-1.087
+assertion-v11-8514fc68db212f5ea758,1586-10-24,upper and lower horn declinations,30.25,-2.75,-1.75,-5.75,31.5865,31.5862,-1.337,-1.336
+assertion-v11-aefebe690eab827d065d,1587-08-18,lower and upper horn declinations,29.75,-3.25,-2.25,-6.25,30.4375,30.4375,-0.687,-0.687
+assertion-v11-7d3170bac7355334756b,1587-08-18,upper and lower horn declinations,29.5,-3.5,-2.5,-6.5,30.4431,30.4431,-0.943,-0.943
+assertion-v11-8112e625a31303620353,1587-08-18,upper and lower horn declinations,29.75,-3.25,-2.25,-6.25,30.4437,30.4437,-0.694,-0.694
+assertion-sbrahe-progymnasmata-erara-9894894a1e99da66a421,1586-10-24,published diameter at the ninetieth degree,33.0,0.0,1.0,-3.0,31.5919,31.5919,1.408,1.408
+assertion-sbrahe-progymnasmata-erara-a8902eeb38aed5041d45,1587-08-18,published difference of meridian altitudes,30.5,-2.5,-1.5,-5.5,30.446,30.446,0.054,0.054

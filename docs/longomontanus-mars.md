@@ -271,6 +271,29 @@ the theory stands 3.1′ from DE441 in the root mean square, and 6.7′ at most.
 For his example of 1587 the theory gives 3° 10′ 19″ north, his table gives
 3° 8⅙′, he reports 3° 13′ as observed, and DE441 gives 3° 11′ 42″.
 
+## The four observations behind the annual orb
+
+Longomontanus took four observations from Kepler’s account of Tycho’s work to infer the radius of the annual orb. His table gives the distance of Mars from the center of its eccentric and two angles of the triangle formed by Mars, the Sun, and the Earth. The sine rule then gives the annual radius. The four radii printed on p. 345 are recovered to within one part on the book’s scale of 100,000. The second reconstruction takes the turn directly from the observed and eccentric longitudes. It differs most on November 1, 1589, by 3.6 parts from the printed result. [Printed p. 345](https://archive.org/details/astronomiadanica00long/page/n360/mode/1up) · [Row calculations](figures/mars-annual-orb.csv)
+
+| Julian date | Printed radius | From the table angles | From the observed longitude | Rule, directed minimum | Rule, derived minimum |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Jan. 1, 1587 | 65,691 | 65,691.0 | 65,691.9 | 65,726.5 | 65,654.0 |
+| Nov. 1, 1589 | 63,394 | 63,394.9 | 63,397.6 | 63,461.6 | 63,389.1 |
+| Sept. 26, 1591 | 64,077 | 64,076.5 | 64,076.5 | 64,131.8 | 64,059.3 |
+| March 6, 1600 | 66,586 | 66,586.6 | 66,585.5 | 66,677.0 | 66,604.5 |
+
+The rule columns use the eccentric and solar longitudes actually printed for each observation, with the apsidal directions advanced to the named date. That retains the input from which he inferred the rule. In a separate check he takes Kepler’s two radii, 62,227 and 60,291, and rescales their difference by 109,000/100,000. The result is 2,110.24 parts, against 2,110 printed. All six are historical inputs to the derivation. [Source quantities](../examples/longomontanus-mars-table-inputs.csv)
+
+## The latitude canon and the triangular calculation
+
+Longomontanus says that the latitude canon uses the **mean** annual radius, 654,950 on a scale of one million, while the triangular calculation can use the radius appropriate to the observation. The canon supplies a northern or southern limit for each degree of annual anomaly and a proportion for the distance from the node. Recomputing the two limits uses his inclination of 1°50′ and eccentric distances of 110,910 and 89,090 on a scale of 100,000. The line from Earth to the projected position of Mars gives the horizontal side of the triangle. Its vertical side is the eccentric distance multiplied by the sine of the inclination. [The 372 printed northern and southern cells beside their geometry](figures/mars-latitude-canon.csv)
+
+The median absolute difference across the 186 printed entries on each side is 0.52′ north and 2.23′ south. At 150° the last line of p. 398 gives 2°32′ south, while the first line of p. 399 gives 3°32′. The calculation keeps both. Interpolation uses the two bracketing entries on one page and the new page at an exact boundary. Applied at the epochs of 139 log rows with latitudes on 116 dates, the table and the varying-radius geometry differ by a median of 2.44′ and a maximum of 26.03′. These rows retain the original study’s clock qualifications. [Printed p. 398](https://archive.org/details/astronomiadanica00long/page/n413/mode/1up) · [Printed p. 399](https://archive.org/details/astronomiadanica00long/page/n414/mode/1up) · [Comparisons with the logs](figures/mars-latitude-logs.csv)
+
+On January 15, 1587, his published example gives a northern limit of 3°18′ and a proportion of 57′18″ out of 60′. Multiplying gives 3°09.09′. Interpolating the canon at his printed arguments, 152°02′ and 106°56′, gives 3°09.17′. He prints 3°08⅙′ for the result and 3°13′ for the observation. The direct triangular calculation above gives 3°10′19″. [Printed p. 401](https://archive.org/details/astronomiadanica00long/page/n416/mode/1up) · [Worked arithmetic](figures/mars-latitude-worked.csv)
+
+Run `python examples/mars_orb_tables.py` to reproduce the four extension tables offline. With `--select`, the script recovers the 602 inputs from their reviewed catalog contexts. [Calculation](../examples/mars_orb_tables.py)
+
 ## His elements beside modern elements
 
 The modern column gives the mean elements of Mars for the end of 1600,

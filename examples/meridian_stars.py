@@ -20,8 +20,7 @@ any difference was computed.
    standard conditions. A star crosses south of the zenith when its
    declination is less than the latitude and north of it otherwise. A heading
    that says "minimum" is the crossing below the pole.
-3. A row is set aside when its altitude stands more than 10 minutes of arc
-   from the modern one.
+3. All source-selected Hven altitudes enter the comparison.
 4. The latitude that a row gives is the one at which the modern declination
    and a table of refraction return its altitude.
 
@@ -48,7 +47,6 @@ from refraction_tables import COLD, bennett
 from solstice_altitudes import printed, write_csv
 
 HERE = Path(__file__).parent
-GATE_ARCSEC = 600.0  # A row this far from the modern altitude is counted and set aside.
 J2000 = 2451545.0
 BASE_LATITUDE = 55 + 54 / 60  # Latitudes are given in seconds past 55° 54′.
 SPICA = "65474"
@@ -296,9 +294,7 @@ def row_records(rows):
             "modern_altitude_degrees": f"{apparent:.5f}",
             "log_minus_modern_arcsec": f"{difference:.1f}",
             "latitude_seconds": f"{(latitude_from(altitude, modern, side) - BASE_LATITUDE) * 3600:.1f}",
-            "status": "kept"
-            if abs(difference) <= GATE_ARCSEC
-            else "set aside: more than 10′ from the modern altitude",
+            "status": "kept",
         }
         lines.append(line)
     return lines
@@ -624,9 +620,19 @@ def study():
     """Rows of the eight output tables."""
     lines = row_records(observations())
     days = sun_tables()[0]
+    reviewed = {r["id"]: r for r in read("meridian-stars-reviewed.csv")}
+    single = [
+        line
+        for line in lines
+        if reviewed[line["id"]]["culmination"]
+        or crossing(float(line["declination_degrees"]), "lower")[1] < 0
+    ]
     return {
         "rows": (ROW_FIELDS, lines),
-        "summary": (SUMMARY_FIELDS, summary_rows(lines)),
+        "summary": (
+            SUMMARY_FIELDS,
+            [*summary_rows(lines), measure("stated or single visible crossing", single)],
+        ),
         "stars": (STAR_FIELDS, star_rows(lines)),
         "sun": (SUN_FIELDS, sun_rows(lines, days)),
         "shifts": (SHIFT_FIELDS, shift_rows(lines, days)),

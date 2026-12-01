@@ -210,7 +210,6 @@ tycho-oo-12,200,1592-08-20,"Altitude of the limb, lower",1,no single azimuth of 
 tycho-oo-12,200,1592-08-20,"Altitude of the limb, upper",1,no single azimuth of the Moon in the row
 tycho-oo-12,200,1592-08-20,Altitude of the upper limb,2,no single azimuth of the Moon in the row
 tycho-oo-12,200,1592-08-20,"Altitude, upper",1,no single azimuth of the Moon in the row
-tycho-oo-12,201,1592-08-20,Altitude,3,no single azimuth of the Moon in the row
 tycho-oo-12,201,1592-08-20,Altitude of the centre of the Moon,1,no single azimuth of the Moon in the row
 tycho-oo-12,201,1592-08-20,Altitude of the lower horn,1,no single azimuth of the Moon in the row
 tycho-oo-12,201,1592-08-20,"Azimuth of the Moon 29° 32′, altitude",1,no single azimuth of the Moon in the row
@@ -249,8 +248,8 @@ tycho-oo-12,270,1593-03-15,Altitude of the upper horn,1,no single azimuth of the
 tycho-oo-12,316,1594-10-18,Altitude of the Moon,2,no single azimuth of the Moon in the row
 tycho-oo-12,321,1594-11-17,Azimuth of the eastern limb and altitude,4,no single azimuth of the Moon in the row
 tycho-oo-12,322,1594-12-09,Altitude of the Moon,1,azimuth names no limb
-tycho-oo-12,322,1594-12-09,Altitude of the Moon,6,no single azimuth of the Moon in the row
-tycho-oo-12,323,1594-12-09,Altitude of the Moon,3,no single azimuth of the Moon in the row
+tycho-oo-12,322,1594-12-09,Altitude of the Moon,3,no single azimuth of the Moon in the row
+tycho-oo-12,323,1594-12-09,Altitude of the Moon,1,no single azimuth of the Moon in the row
 tycho-oo-12,323,1594-12-10,Altitude of the upper horn,1,no single azimuth of the Moon in the row
 tycho-oo-12,323,1594-12-10,"Altitude, upper/lower",7,no single azimuth of the Moon in the row
 tycho-oo-12,323,1594-12-11,"Altitude, upper/lower",11,no single azimuth of the Moon in the row

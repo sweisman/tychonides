@@ -128,7 +128,7 @@ def apply_event_phases(db, decisions: Iterable[dict], editions: Mapping):
     return done
 
 
-def attach_reviewed_context(db, identifier, source_id, value):
+def attach_reviewed_context(db, identifier, source_id, value, *, loci=None):
     """Attach a source review to the reading and its existing public loci."""
     scopes = sorted(
         scope
@@ -139,12 +139,14 @@ def attach_reviewed_context(db, identifier, source_id, value):
     if not scopes:
         raise ValueError("Reading has no scope for a reviewed context: " + identifier)
     scope = scopes[0]
-    loci = sorted(
-        locus
-        for (locus,) in db.execute(
-            "SELECT locus_id FROM locus_quantities WHERE quantity_id=?", (identifier,)
+    if loci is None:
+        loci = (
+            locus
+            for (locus,) in db.execute(
+                "SELECT locus_id FROM locus_quantities WHERE quantity_id=?", (identifier,)
+            )
         )
-    )
+    loci = sorted(loci)
     digest = hashlib.sha256(encoded([value["review"], identifier, value]).encode()).hexdigest()
     stem = identifier.rsplit("-", 1)[0]
     context = "context-" + stem.removeprefix("assertion-") + "-" + digest[:20]

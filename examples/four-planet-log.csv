@@ -1,0 +1,405 @@
+id,planet,quantity,source,page,julian_date,calendar,daypart,clock_id,clock_expression,time_basis,jd_ut,role,expression,degrees_exact,date_weight
+assertion-v11-ea242b5d8e23fe27bc97,Jupiter,ecliptic_latitude,tycho-oo-11,54,1586-09-23,,,,,nominal noon,2300609.9647314,reduction,0° 4⅓′,-13/180,1/2
+assertion-v11-f3f332514f1b5c30be12,Jupiter,ecliptic_latitude,tycho-oo-11,54,1586-09-23,,,,,nominal noon,2300609.9647314,reduction,0° 4⅓′,-13/180,1/2
+assertion-v11-97606f69ad1eef34f4b2,Jupiter,ecliptic_latitude,tycho-oo-11,58,1586-11-23,,,,,nominal noon,2300670.9647314,reduction,0° 2½′,1/24,1
+assertion-v11-98c7bbb25dd0d3dd69b7,Jupiter,ecliptic_latitude,tycho-oo-11,175,1587-01-09,,,,,nominal noon,2300717.9647314,reduction,0° 9′ 0″,3/20,1
+assertion-v11-1aa53919a85fd7d60a41,Jupiter,ecliptic_latitude,tycho-oo-11,176,1587-01-14,,,,,nominal noon,2300722.9647314,reduction,0° 8′ 3″,161/1200,1
+assertion-v11-a4750bab36d883249138,Jupiter,ecliptic_latitude,tycho-oo-11,176,1587-01-15,,,,,nominal noon,2300723.9647314,reduction,0° 8′ 6″,27/200,1
+assertion-v11-c8ef5b6aa2b2751062a2,Jupiter,ecliptic_latitude,tycho-oo-11,272,1588-02-28,,,,,nominal noon,2301132.9647314,reduction,0° 57′ 53″ north,3473/3600,1
+assertion-v11-272d681b8d9cea6c5969,Jupiter,ecliptic_latitude,tycho-oo-11,273,1588-10-15,,morning,assertion-v11-b6a6a2bf3d87648b1d6c,4⅚^h^,printed morning hour,2301362.6661203,reduction,latitude 1° 1′ 40″,37/36,1
+assertion-v11-fc4405d2650006832897,Jupiter,ecliptic_latitude,tycho-oo-11,329,1589-01-30,,,,,nominal noon,2301469.9647314,reduction,1° 28′ 10″,529/360,1
+assertion-v11-1a37ffd045393c54f5e1,Jupiter,ecliptic_latitude,tycho-oo-11,329,1589-02-21,,,,,nominal noon,2301491.9647314,reduction,1° 30′,3/2,1/2
+assertion-v11-1fc44962f69bee7bd6ad,Jupiter,ecliptic_latitude,tycho-oo-11,329,1589-02-21,,,,,nominal noon,2301491.9647314,reduction,1° 30′ 11″,5411/3600,1/2
+assertion-v12-ab9909cd4aacdf0e9641,Jupiter,ecliptic_latitude,tycho-oo-12,42,1590-01-24,,,,,nominal noon,2301828.9647314,reduction,1° 28′ 7″,5287/3600,1
+assertion-v12-93e1e7908244633f5d29,Jupiter,ecliptic_latitude,tycho-oo-12,43,1590-03-15,,,,,nominal noon,2301878.9647314,reduction,1° 36′ 15″,77/48,1
+assertion-v12-008523c3b44a498a9b9e,Jupiter,ecliptic_latitude,tycho-oo-12,43,1590-03-21,,,,,nominal noon,2301884.9647314,reduction,1° 37′ 15″,389/240,1
+assertion-v12-4d3ec1fa8e2025692251,Jupiter,ecliptic_latitude,tycho-oo-12,43,1590-03-25,,,,,nominal noon,2301888.9647314,reduction,1° 37′ 25″,1169/720,1
+assertion-v12-f4a12d3b92df93afe9fb,Jupiter,ecliptic_latitude,tycho-oo-12,43,1590-04-17,,,,,nominal noon,2301911.9647314,reduction,1° 34′ 15″,-377/240,1
+assertion-v12-78d795e3370779a06cdc,Jupiter,ecliptic_latitude,tycho-oo-12,43,1590-07-11,,,,,nominal noon,2301996.9647314,reduction,1° 19′ 33″,1591/1200,1
+assertion-v12-c5da7d5f568215eef64e,Jupiter,ecliptic_latitude,tycho-oo-12,270,1593-03-15,,,,,nominal noon,2302974.9647314,reduction,0° 0¾′,1/80,1
+assertion-v12-d6220324be282886c7ef,Jupiter,ecliptic_latitude,tycho-oo-12,279,1593-06-25,,,,,nominal noon,2303076.9647314,reduction,0° 17′ 35″,-211/720,1
+assertion-v12-2f849f57a5c5af52f5d0,Jupiter,ecliptic_latitude,tycho-oo-12,280,1593-06-29,,,assertion-v12-3204fbc8d586db76aa7f,3½^h^,printed hour from noon,2303081.1105647,reduction,0° 17′ 0″,-17/60,1/3
+assertion-v12-de6c4f6621eaf10c59bb,Jupiter,ecliptic_latitude,tycho-oo-12,279,1593-06-29,,,,,nominal noon,2303080.9647314,reduction,0° 13′ 50″ south,-83/360,1/3
+assertion-v12-ea2cf512bdfdfce6f0bc,Jupiter,ecliptic_latitude,tycho-oo-12,280,1593-06-29,,,assertion-v12-e1abe8ae387ce874b7cf,12^h^,printed hour from noon,2303081.4647314,reduction,0° 17′,-17/60,1/3
+assertion-v12-32e0a1a3a6343f737a26,Jupiter,ecliptic_latitude,tycho-oo-12,279,1593-07-02,,,,,nominal noon,2303083.9647314,reduction,0° 13′ 20″,-2/9,1/2
+assertion-v12-967c342b56efd27aa26b,Jupiter,ecliptic_latitude,tycho-oo-12,279,1593-07-02,,,,,nominal noon,2303083.9647314,reduction,0° 18′ 15″,-73/240,1/2
+assertion-v12-3aaecc48b0fe4d1bd26e,Jupiter,ecliptic_latitude,tycho-oo-12,432,1595-09-10,,morning,assertion-v12-38c1e36d1a566fd62200,0¼^h^,printed morning hour,2303883.4751481,reduction,1° 38′ 25″ south,-1181/720,1/2
+assertion-v12-c6f1607cfadd33d99b1e,Jupiter,ecliptic_latitude,tycho-oo-12,431,1595-09-10,,morning,assertion-v12-7a77473be689e520ada6,0¼^h^,printed morning hour,2303883.4751481,reduction,1° 27′,-29/20,1/2
+assertion-v12-e75532648bd42e0706eb,Jupiter,ecliptic_latitude,tycho-oo-12,432,1595-09-11,,,assertion-v12-ad80b7c0dbc67dc34be8,0⅙^h^,printed hour from noon,2303884.9716758,reduction,1° 39′ 2″ south,-2971/1800,1
+assertion-v13-49d2c24018c6a25936eb,Jupiter,ecliptic_latitude,tycho-oo-13,41,1596-12-05,,,,,nominal noon,2304335.9647314,reduction,1 15 38M.,-2269/1800,1
+assertion-v10-726eccdf8f8b9353711a,Jupiter,ecliptic_longitude,tycho-oo-10,5,1564-05-01,,after_noon,,,nominal noon,2292429.9647314,adopted_value,♃ in 3 ♌ ⎭,123,1
+assertion-v10-35fbb1ab7d76f2f25925,Jupiter,ecliptic_longitude,tycho-oo-10,6,1564-05-25,,,,,nominal noon,2292453.9647314,adopted_value,♃ 5° 10′ ♌,751/6,1
+assertion-v11-1785a0865682117bf8d0,Jupiter,ecliptic_longitude,tycho-oo-11,54,1586-09-23,,,,,nominal noon,2300609.9647314,reduction,13° 53½′ ♋,12467/120,1/2
+assertion-v11-8a61a7c0362a2c2fc28e,Jupiter,ecliptic_longitude,tycho-oo-11,54,1586-09-23,,,,,nominal noon,2300609.9647314,reduction,13° 53½′ ♋,12467/120,1/2
+assertion-v11-151605133fe393a7c901,Jupiter,ecliptic_longitude,tycho-oo-11,54,1586-10-10,,,,,nominal noon,2300626.9647314,reduction,♋ 15° 6′,1051/10,1
+assertion-v11-91e88a5aa9166b46b4cf,Jupiter,ecliptic_longitude,tycho-oo-11,58,1586-11-23,,,,,nominal noon,2300670.9647314,reduction,13° 50⅚′ ♋,7477/72,1
+assertion-v11-19c9323aba5e7168dc15,Jupiter,ecliptic_longitude,tycho-oo-11,175,1587-01-09,,,,,nominal noon,2300717.9647314,reduction,7° 51′ 46″ ♋,176153/1800,1
+assertion-v11-d3ed7425b32d2a66544a,Jupiter,ecliptic_longitude,tycho-oo-11,176,1587-01-14,,,,,nominal noon,2300722.9647314,reduction,7° 18′ 55″ ♋,70067/720,1
+assertion-v11-d0b6610f652eeaaa6cfe,Jupiter,ecliptic_longitude,tycho-oo-11,176,1587-01-15,,,,,nominal noon,2300723.9647314,reduction,7° 14′ 5″ ♋,70009/720,1
+assertion-v11-af33c2b1acf68c61beb6,Jupiter,ecliptic_longitude,tycho-oo-11,272,1588-02-28,,,,,nominal noon,2301132.9647314,reduction,8° 11′ 10″ ♌,46147/360,1
+assertion-v11-eb2a60149a0e79d9624c,Jupiter,ecliptic_longitude,tycho-oo-11,273,1588-10-15,,morning,assertion-v11-b6a6a2bf3d87648b1d6c,4⅚^h^,printed morning hour,2301362.6661203,reduction,Corresponding longitude 11° 12′ 29″ ♍,580349/3600,1
+assertion-v11-a1f2a63d980674a9a2d1,Jupiter,ecliptic_longitude,tycho-oo-11,329,1589-01-30,,,,,nominal noon,2301469.9647314,reduction,15° 43′ 7″ ♍,596587/3600,1
+assertion-v11-3a28427f939c01649def,Jupiter,ecliptic_longitude,tycho-oo-11,329,1589-02-21,,,assertion-v11-5b21276781bf7ffd4fd9,0^h^ 36^m^,printed hour: same day before noon,2301491.4897314,reduction,13° 1′ 58″ ♍,293459/1800,1/2
+assertion-v11-e2b930c08ed7b5bfd41d,Jupiter,ecliptic_longitude,tycho-oo-11,329,1589-02-21,,,,,nominal noon,2301491.9647314,reduction,13° 2′ ♍,4891/30,1/2
+assertion-v12-ab08cb84aae7ed630496,Jupiter,ecliptic_longitude,tycho-oo-12,42,1590-01-24,,,,,nominal noon,2301828.9647314,reduction,17° 45′ 40″ ♎,35597/180,1
+assertion-v12-00dcb59f8cd7c460b521,Jupiter,ecliptic_longitude,tycho-oo-12,43,1590-03-15,,,,,nominal noon,2301878.9647314,reduction,13° 55′ 55″ ♎,139631/720,1
+assertion-v12-a2abe4b04e2fa0a32a4e,Jupiter,ecliptic_longitude,tycho-oo-12,43,1590-03-21,,,,,nominal noon,2301884.9647314,reduction,13° 11′ 35″ ♎,139099/720,1
+assertion-v12-0c4e36ece5bfb6351284,Jupiter,ecliptic_longitude,tycho-oo-12,43,1590-03-25,,,,,nominal noon,2301888.9647314,reduction,12° 40⅓′ ♎,34681/180,1
+assertion-v12-d3e4d0d1e633f352b40c,Jupiter,ecliptic_longitude,tycho-oo-12,43,1590-04-17,,,,,nominal noon,2301911.9647314,reduction,9° 54′ 25″ ♎,136733/720,1
+assertion-v12-b032faddfdf192a20558,Jupiter,ecliptic_longitude,tycho-oo-12,43,1590-07-11,,,,,nominal noon,2301996.9647314,reduction,11° 19′ 39″ ♎,76531/400,1
+assertion-v12-0a61be4431f962d84326,Jupiter,ecliptic_longitude,tycho-oo-12,135,1591-04-14,,,,,nominal noon,2302273.9647314,reduction,14° 16′ 8″ ♏,100921/450,1/2
+assertion-v12-22ccdc8cf6fe2c4b48eb,Jupiter,ecliptic_longitude,tycho-oo-12,138,1591-04-14,,,assertion-v12-42f3eb72cbc0eeda128a,11^h^ 0^m^,"printed hour: 1591 April 14 at the eleventh hour of the night, Astronomia Danica II.13",2302274.4230647,reduction,14° 16⅙′ ♏,80737/360,1/2
+assertion-v12-b47c8172638af67737dc,Jupiter,ecliptic_longitude,tycho-oo-12,136,1591-04-24,,after_noon,,,nominal noon,2302283.9647314,reduction,12° 58′ ♏,6689/30,1
+assertion-v12-e0362fb508144ea8bf77,Jupiter,ecliptic_longitude,tycho-oo-12,137,1591-04-26,,,,,nominal noon,2302285.9647314,reduction,12° 44′ ♏,3341/15,1
+assertion-v12-5370d75636703de558ef,Jupiter,ecliptic_longitude,tycho-oo-12,138,1591-06-12,,,,,nominal noon,2302332.9647314,reduction,8° 21⅓′ ♏,9826/45,1
+assertion-v12-1023239fb8746bbc502a,Jupiter,ecliptic_longitude,tycho-oo-12,215,1592-05-16,,,,,nominal noon,2302671.9647314,reduction,15° 33⅓′ ♐,2300/9,1
+assertion-v12-2f44f606414365e08f72,Jupiter,ecliptic_longitude,tycho-oo-12,215,1592-05-18,,,,,nominal noon,2302673.9647314,reduction,15° 21⅙′ ♐,91927/360,1
+assertion-v12-269e0634bd717c3d15c2,Jupiter,ecliptic_longitude,tycho-oo-12,216,1592-05-22,,,,,nominal noon,2302677.9647314,reduction,14° 46⅚′ ♐,91721/360,1/2
+assertion-v12-e5947873ddf81cfbbe8c,Jupiter,ecliptic_longitude,tycho-oo-12,216,1592-05-22,,,,,nominal noon,2302677.9647314,reduction,14° 54¾′ ♐,20393/80,1/2
+assertion-v12-947ef9132d6abe9759bf,Jupiter,ecliptic_longitude,tycho-oo-12,217,1592-05-28,,,,,nominal noon,2302683.9647314,reduction,14° 2⅚′ ♐,91457/360,1
+assertion-v12-2300daece25084ba1b40,Jupiter,ecliptic_longitude,tycho-oo-12,217,1592-05-31,,,,,nominal noon,2302686.9647314,reduction,13° 47′ 3″ ♐,304541/1200,1/2
+assertion-v12-c3cdcf267cba241ae49f,Jupiter,ecliptic_longitude,tycho-oo-12,217,1592-05-31,,,,,nominal noon,2302686.9647314,reduction,13° 39′ 27″ ♐,101463/400,1/2
+assertion-v12-6da1783f51a2c00fcd00,Jupiter,ecliptic_longitude,tycho-oo-12,270,1593-03-15,,,,,nominal noon,2302974.9647314,reduction,19° 26′ ♑,8683/30,1
+assertion-v12-4d4f7ffd5610ef48b67b,Jupiter,ecliptic_longitude,tycho-oo-12,277,1593-06-25,,,,,nominal noon,2303076.9647314,reduction,17° 55½′ ♑,11517/40,1/4
+assertion-v12-8ef09bc7405e74ab996a,Jupiter,ecliptic_longitude,tycho-oo-12,277,1593-06-25,,,assertion-v12-d476a2409a6369795779,1^h^ 0^m^,printed hour: the reduction identifies June 25 after midnight,2303076.5063981,reduction,17° 56¼′ ♑,4607/16,1/4
+assertion-v12-942d6cfd734358214d41,Jupiter,ecliptic_longitude,tycho-oo-12,279,1593-06-25,,,,,nominal noon,2303076.9647314,reduction,17° 55′ 20″ ♑,25913/90,1/4
+assertion-v12-c401a36fffb1c221c488,Jupiter,ecliptic_longitude,tycho-oo-12,277,1593-06-25,,,,,nominal noon,2303076.9647314,reduction,17° 56¼′ ♑,4607/16,1/4
+assertion-v12-b6ed87a093614670a66b,Jupiter,ecliptic_longitude,tycho-oo-12,280,1593-06-29,,,assertion-v12-7ca76d37abbe87f96ec7,12^h^,printed hour from noon,2303081.4647314,adopted_value,17° 23′ 0″ ♑,17243/60,1
+assertion-v12-540bbf5347a717d82e2c,Jupiter,ecliptic_longitude,tycho-oo-12,279,1593-07-02,,,,,nominal noon,2303083.9647314,reduction,16° 59′ 54″ ♑,172199/600,1/3
+assertion-v12-8c54fd57e2aa2dfc288f,Jupiter,ecliptic_longitude,tycho-oo-12,279,1593-07-02,,,,,nominal noon,2303083.9647314,reduction,16° 59′ 15″ ♑,22959/80,1/3
+assertion-v12-940f14cf81fa2db7960b,Jupiter,ecliptic_longitude,tycho-oo-12,279,1593-07-02,,,,,nominal noon,2303083.9647314,reduction,16° 59′ 35″ ♑,41327/144,1/3
+assertion-v12-4ad8a5078011080a5e52,Jupiter,ecliptic_longitude,tycho-oo-12,341,1594-10-28,,,,,nominal noon,2303566.9647314,reduction,18° 43⅚′ ♒,114743/360,1
+assertion-v12-129e08d6c876b1d8d876,Jupiter,ecliptic_longitude,tycho-oo-12,433,1595-09-07,,,,,nominal noon,2303880.9647314,reduction,29° 42⅙′ ♓,129493/360,1/3
+assertion-v12-552f72b3aefe0347cae9,Jupiter,ecliptic_longitude,tycho-oo-12,433,1595-09-07,,before_noon,,,nominal noon,2303880.9647314,reduction,29° 41′ 48″ ♓,107909/300,1/3
+assertion-v12-bc56a86f112f74e66c77,Jupiter,ecliptic_longitude,tycho-oo-12,433,1595-09-07,,,assertion-v12-e8a0ea711ef19ce5d8f1,12^h^ 45^m^,printed hour: September 6 at 12h45 after noon is September 7 at 0h45 a.m.,2303880.4959814,reduction,29° 42′ 10″ ♓,129493/360,1/3
+assertion-v12-7862f233afb202becdad,Jupiter,ecliptic_longitude,tycho-oo-12,431,1595-09-10,,morning,assertion-v12-7a77473be689e520ada6,0¼^h^,printed morning hour,2303883.4751481,reduction,29° 23′ ♓,21563/60,1/2
+assertion-v12-ee01c7c72709cdd0d5f2,Jupiter,ecliptic_longitude,tycho-oo-12,432,1595-09-10,,morning,assertion-v12-38c1e36d1a566fd62200,0¼^h^,printed morning hour,2303883.4751481,reduction,29° 17′ 33″ ♓,143717/400,1/2
+assertion-v12-d4034dcd481400cea0e4,Jupiter,ecliptic_longitude,tycho-oo-12,432,1595-09-11,,,assertion-v12-ad80b7c0dbc67dc34be8,0⅙^h^,printed hour from noon,2303884.9716758,reduction,29° 10¾′ ♓,86203/240,1
+assertion-v12-b97af0d6502f8f99edf6,Jupiter,ecliptic_longitude,tycho-oo-12,435,1595-10-26,,,,,nominal noon,2303929.9647314,reduction,24° 23⅔′ ♓,63791/180,1
+assertion-v12-edb45fbd6e7faae9901c,Jupiter,ecliptic_longitude,tycho-oo-12,435,1595-10-27,,,,,nominal noon,2303930.9647314,reduction,24° 20′ 35″ ♓,255127/720,1
+assertion-v12-8b3481c276acb8ad7792,Jupiter,ecliptic_longitude,tycho-oo-12,437,1595-11-13,,,,,nominal noon,2303947.9647314,reduction,24° 5′ 23″ ♓,1274723/3600,1
+assertion-v12-1b318510f9dde7134037,Jupiter,ecliptic_longitude,tycho-oo-12,439,1595-12-06,,,,,nominal noon,2303970.9647314,reduction,25° 16′ 48″ ♓,8882/25,1
+assertion-v12-93b8dbb8f58aeebe8e30,Jupiter,ecliptic_longitude,tycho-oo-12,439,1595-12-14,,,,,nominal noon,2303978.9647314,reduction,26° 5′ 38″ ♓,640969/1800,1
+assertion-v13-fb5fa9f01ebd93ecb29a,Jupiter,ecliptic_longitude,tycho-oo-13,41,1596-12-05,,,,,nominal noon,2304335.9647314,reduction,0 55 50♉,2227/72,1
+assertion-v13-f6106b74af65b5e26593,Jupiter,ecliptic_longitude,tycho-oo-13,141,1598-12-23,,,,,nominal noon,2305083.9647314,reduction,15° 31′ 6″ ♋,63311/600,1
+assertion-v13-1e7c795ef70689fbbe13,Jupiter,ecliptic_longitude,tycho-oo-13,141,1598-12-30,,,,,nominal noon,2305090.9647314,reduction,14° 22′ 35″ ♋,75151/720,1
+assertion-v13-e1451f854d38f21c1cf5,Jupiter,ecliptic_longitude,tycho-oo-13,218,1600-04-27,,,,,nominal noon,2305574.9647314,reduction,12°25′52″ ♌,29797/225,1
+assertion-v13-7d555c3506b16e0b70fe,Jupiter,ecliptic_longitude,tycho-oo-13,218,1600-05-02,,after_noon,,,nominal noon,2305579.9647314,reduction,12°44′20″ ♌,23893/180,1
+assertion-v13-de36369cbd0ceb528bb0,Jupiter,ecliptic_longitude,tycho-oo-13,269,1601-07-13,,,assertion-v13-7c5fa97a8bd2a4e063ad,H. 9,printed hour: evening heading,2306017.3397314,reduction,18° 5′31″ ♍,605131/3600,1
+assertion-v11-8b0084a54ba24c019c96,Mercury,ecliptic_latitude,tycho-oo-11,77,1586-01-23,,,,,nominal noon,2300366.9647314,reduction,0° 3′,1/20,1/2
+assertion-v11-ebb4374055a43eb9a634,Mercury,ecliptic_latitude,tycho-oo-11,77,1586-01-23,,,,,nominal noon,2300366.9647314,reduction,0° 6′,-1/10,1/2
+assertion-v11-206607f4ca548fb2aedb,Mercury,ecliptic_latitude,tycho-oo-11,206,1587-01-09,,,,,nominal noon,2300717.9647314,reduction,0° 5¾′,23/240,1/2
+assertion-v11-98beffde79068d80803a,Mercury,ecliptic_latitude,tycho-oo-11,206,1587-01-09,,,,,nominal noon,2300717.9647314,reduction,0° 1¼′,1/48,1/2
+assertion-v11-6a645340264e95531cf1,Mercury,ecliptic_latitude,tycho-oo-11,206,1587-01-14,,,,,nominal noon,2300722.9647314,reduction,1° 26½′,173/120,1/2
+assertion-v11-f68eb3660283256593d0,Mercury,ecliptic_latitude,tycho-oo-11,206,1587-01-14,,,,,nominal noon,2300722.9647314,reduction,1° 21⅗′,34/25,1/2
+assertion-v11-12dab3f1fa68604c045a,Mercury,ecliptic_latitude,tycho-oo-11,206,1587-01-15,,,,,nominal noon,2300723.9647314,reduction,1° 44⅙′,125/72,1/2
+assertion-v11-4f51f5c09b916a5d6dcb,Mercury,ecliptic_latitude,tycho-oo-11,206,1587-01-15,,,,,nominal noon,2300723.9647314,reduction,1° 50⅔′,83/45,1/2
+assertion-v12-021403913e2fbe32ef12,Mercury,ecliptic_latitude,tycho-oo-12,161,1591-02-16,,,assertion-v12-54deee2950ca9232f6bf,6^h^ 27^m^,printed hour: evening apparition,2302217.2334814,reduction,0° 40′ 46″,1223/1800,1
+assertion-v12-73a0eba06541f057058b,Mercury,ecliptic_latitude,tycho-oo-12,161,1591-02-26,,,assertion-v12-b90aec68df4eab522546,6^h^ 35^m^,printed hour: evening apparition,2302227.2390369,reduction,2° 50′ 48″,427/150,1
+assertion-v12-1999b95a2a47af879836,Mercury,ecliptic_latitude,tycho-oo-12,225,1592-02-03,,,assertion-v12-414ed165c4a0d413d751,5⅔^h^,printed hour from noon,2302569.2008425,reduction,0° 50′ 33″ north,337/400,1/3
+assertion-v12-3e0f782a97dd5bd82231,Mercury,ecliptic_latitude,tycho-oo-12,225,1592-02-03,,,assertion-v12-414ed165c4a0d413d751,5⅔^h^,printed hour from noon,2302569.2008425,reduction,0° 47⅖′ north,79/100,1/3
+assertion-v12-fb8ab75f4745bb100b11,Mercury,ecliptic_latitude,tycho-oo-12,225,1592-02-03,,,assertion-v12-65cf4462422367df8047,5^h^ 40^m^,printed hour from noon,2302569.2008425,reduction,0° 46½′ north,31/40,1/3
+assertion-v12-6a3fbc626db53c3eda30,Mercury,ecliptic_latitude,tycho-oo-12,226,1592-02-06,,,assertion-v12-25552a2aea6bb79d542e,5^h^ 54^m^,printed hour from noon,2302572.2105647,reduction,1° 38⅙′ north,589/360,1/2
+assertion-v12-7e56614f7445da7dfed7,Mercury,ecliptic_latitude,tycho-oo-12,226,1592-02-06,,,assertion-v12-dd6d7b121dbc39084f6f,5^h^ 52^m^,printed hour from noon,2302572.2091758,reduction,1° 32⅔′ north,139/90,1/2
+assertion-v11-32b17514fa71dd14f083,Mercury,ecliptic_longitude,tycho-oo-11,77,1586-01-23,,,,,nominal noon,2300366.9647314,reduction,0° 19′ ♓,19819/60,1/2
+assertion-v11-b2b2b5991d32c1de4d2c,Mercury,ecliptic_longitude,tycho-oo-11,77,1586-01-23,,,,,nominal noon,2300366.9647314,reduction,29° 20′ ♒,988/3,1/2
+assertion-v11-737e16722c923d0c0e03,Mercury,ecliptic_longitude,tycho-oo-11,80,1586-10-25,,before_noon,,,nominal noon,2300641.9647314,reduction,22° 39′ ♎,4053/20,1/5
+assertion-v11-86b80e5c0d902eaaf7df,Mercury,ecliptic_longitude,tycho-oo-11,88,1586-10-25,,,,,nominal noon,2300641.9647314,reduction,22° 33½′ ♎,24307/120,1/5
+assertion-v11-8fa85a8cc5f975dc3439,Mercury,ecliptic_longitude,tycho-oo-11,88,1586-10-25,,,,,nominal noon,2300641.9647314,reduction,22° 37⅓′ ♎,9118/45,1/5
+assertion-v11-c9ca62e5915a0f8a1319,Mercury,ecliptic_longitude,tycho-oo-11,85,1586-10-25,,,,,nominal noon,2300641.9647314,reduction,22° 41′ ♎,12161/60,1/5
+assertion-v11-db620263ccaddeaf5515,Mercury,ecliptic_longitude,tycho-oo-11,85,1586-10-25,,,,,nominal noon,2300641.9647314,reduction,22° 38¾′ ♎,9727/48,1/5
+assertion-v11-21af211ffff532af6777,Mercury,ecliptic_longitude,tycho-oo-11,79,1586-10-29,,,,,nominal noon,2300645.9647314,reduction,26° 42½′ ♎,4961/24,1/6
+assertion-v11-276f1a998e5f8f74a4cb,Mercury,ecliptic_longitude,tycho-oo-11,79,1586-10-29,,,,,nominal noon,2300645.9647314,reduction,26° 41′ ♎,12401/60,1/6
+assertion-v11-5e93eac9285c90576d69,Mercury,ecliptic_longitude,tycho-oo-11,80,1586-10-29,,,,,nominal noon,2300645.9647314,reduction,26° 41′ ♎,12401/60,1/6
+assertion-v11-7ae55a448f8b26df6656,Mercury,ecliptic_longitude,tycho-oo-11,85,1586-10-29,,,,,nominal noon,2300645.9647314,reduction,26° 42½′ ♎,4961/24,1/6
+assertion-v11-818c122d8ddd87f76006,Mercury,ecliptic_longitude,tycho-oo-11,88,1586-10-29,,,,,nominal noon,2300645.9647314,reduction,26° 29′ 56″ ♎,185849/900,1/6
+assertion-v11-fce15e918e43886b598f,Mercury,ecliptic_longitude,tycho-oo-11,88,1586-10-29,,,,,nominal noon,2300645.9647314,reduction,26° 33⅓′ ♎,1859/9,1/6
+assertion-v11-202affa79b842623c160,Mercury,ecliptic_longitude,tycho-oo-11,85,1586-10-31,,,,,nominal noon,2300647.9647314,reduction,29° 10⅙′ ♎,75301/360,1
+assertion-v11-621d0359cd3e7cbd593c,Mercury,ecliptic_longitude,tycho-oo-11,85,1586-11-01,,,,,nominal noon,2300648.9647314,reduction,0° 26′ ♏,6313/30,1
+assertion-v11-9408f71a7fcaa8fab056,Mercury,ecliptic_longitude,tycho-oo-11,85,1586-11-02,,,,,nominal noon,2300649.9647314,reduction,1° 48′ ♏,1059/5,1/2
+assertion-v11-a98caa7db8e922e5151a,Mercury,ecliptic_longitude,tycho-oo-11,86,1586-11-02,,,,,nominal noon,2300649.9647314,reduction,1° 48¼′ ♏,50833/240,1/2
+assertion-v11-6c0a850fc748d7e0354b,Mercury,ecliptic_longitude,tycho-oo-11,86,1586-11-04,,,,,nominal noon,2300651.9647314,reduction,4° 37⅔′ ♏,38633/180,1
+assertion-v11-325d2f43ee3f0b7b1600,Mercury,ecliptic_longitude,tycho-oo-11,86,1586-11-07,,,,,nominal noon,2300654.9647314,reduction,9° 6½′ ♏,26293/120,1
+assertion-v11-b296bb37c04f6d35dd56,Mercury,ecliptic_longitude,tycho-oo-11,86,1586-11-08,,,,,nominal noon,2300655.9647314,reduction,10° 36′ ♏,1103/5,1
+assertion-v11-c0de1d34d77b75547297,Mercury,ecliptic_longitude,tycho-oo-11,86,1586-11-10,,,,,nominal noon,2300657.9647314,reduction,13° 36⅓′ ♏,40249/180,1
+assertion-v11-7c37c495bfb023a2775d,Mercury,ecliptic_longitude,tycho-oo-11,88,1586-11-11,,,,,nominal noon,2300658.9647314,reduction,15° 11′ 0″ ♏,13511/60,1/2
+assertion-v11-daeb2b63ef277fe10790,Mercury,ecliptic_longitude,tycho-oo-11,86,1586-11-11,,,,,nominal noon,2300658.9647314,reduction,15° 13½′ ♏,9009/40,1/2
+assertion-v11-b16ff0c16856615ab8b1,Mercury,ecliptic_longitude,tycho-oo-11,205,1587-01-09,,,,,nominal noon,2300717.9647314,reduction,17° 45′ 7″ ♒,1143907/3600,1/3
+assertion-v11-cb59a57c5b90312f3e1a,Mercury,ecliptic_longitude,tycho-oo-11,206,1587-01-09,,,,,nominal noon,2300717.9647314,reduction,17° 45⅚′ ♒,22879/72,1/3
+assertion-v11-dafaefefb1d313a4919f,Mercury,ecliptic_longitude,tycho-oo-11,206,1587-01-09,,,,,nominal noon,2300717.9647314,reduction,17° 49⅔′ ♒,57209/180,1/3
+assertion-v11-84844a78258cf9e444e6,Mercury,ecliptic_longitude,tycho-oo-11,206,1587-01-14,,,,,nominal noon,2300722.9647314,reduction,21° 5½′ ♒,38531/120,1/3
+assertion-v11-b14e8c5394eda9970543,Mercury,ecliptic_longitude,tycho-oo-11,205,1587-01-14,,,,,nominal noon,2300722.9647314,reduction,21° 2′ 56″ ♒,72236/225,1/3
+assertion-v11-f1493793dfea2b452a4d,Mercury,ecliptic_longitude,tycho-oo-11,206,1587-01-14,,,,,nominal noon,2300722.9647314,reduction,21° 10′ 55″ ♒,231251/720,1/3
+assertion-v11-4d52b960362050a80f45,Mercury,ecliptic_longitude,tycho-oo-11,206,1587-01-15,,,,,nominal noon,2300723.9647314,reduction,21° 27½′ ♒,7715/24,1/3
+assertion-v11-81f0edc4d6bbf0511134,Mercury,ecliptic_longitude,tycho-oo-11,206,1587-01-15,,,,,nominal noon,2300723.9647314,reduction,21° 20′ ♒,964/3,1/3
+assertion-v11-8e0d8ad1fc53bfff30e2,Mercury,ecliptic_longitude,tycho-oo-11,205,1587-01-15,,,,,nominal noon,2300723.9647314,reduction,21° 14′ 42″ ♒,64249/200,1/3
+assertion-v11-1f4c3e7f08fb2874e492,Mercury,ecliptic_longitude,tycho-oo-11,293,1588-04-11,,,assertion-v11-c32f9f4fa1d8c912b203,8^h^ 48^m^ 14^s^,"printed hour: evening Mercury apparition, setting altitudes",2301176.3315601,reduction,20° 13½′ ♉,2009/40,1
+assertion-v11-bb560ef91408c1d884ab,Mercury,ecliptic_longitude,tycho-oo-11,339,1589-03-24,,,,,nominal noon,2301522.9647314,reduction,3° 4′ 42″ ♉,19847/600,1
+assertion-v11-7d2311f095e75ee2e52c,Mercury,ecliptic_longitude,tycho-oo-11,339,1589-03-27,,,,,nominal noon,2301525.9647314,reduction,6° 17′ 23″ ♉,130643/3600,1
+assertion-v11-b8fa1d14704e96e86953,Mercury,ecliptic_longitude,tycho-oo-11,339,1589-03-28,,,,,nominal noon,2301526.9647314,reduction,7° 10′ 13″ ♉,133813/3600,1
+assertion-v11-f0bc376ad059dc765ebb,Mercury,ecliptic_longitude,tycho-oo-11,339,1589-03-31,,,,,nominal noon,2301529.9647314,reduction,9° 15′ 56″ ♉,35339/900,1
+assertion-v12-5ff6702f08526e8c9c6f,Mercury,ecliptic_longitude,tycho-oo-12,74,1590-03-01,,,,,nominal noon,2301864.9647314,reduction,6° 8⅔′ ♈,553/90,1/2
+assertion-v12-edf8b09ce01402269af1,Mercury,ecliptic_longitude,tycho-oo-12,74,1590-03-01,,,,,nominal noon,2301864.9647314,reduction,6° 3⅙′ ♈,2179/360,1/2
+assertion-v12-1d27433278ad42102f8a,Mercury,ecliptic_longitude,tycho-oo-12,74,1590-03-06,,,,,nominal noon,2301869.9647314,reduction,13° 8¼′ ♈,1051/80,1/2
+assertion-v12-4dbe8a4b15242e304868,Mercury,ecliptic_longitude,tycho-oo-12,74,1590-03-06,,,,,nominal noon,2301869.9647314,reduction,13° 11½′ ♈,1583/120,1/2
+assertion-v12-855a47cca80bc11c890b,Mercury,ecliptic_longitude,tycho-oo-12,74,1590-03-11,,,,,nominal noon,2301874.9647314,reduction,19° 18⅚′ ♈,6953/360,1/2
+assertion-v12-b0e36d9fd7eb17140f99,Mercury,ecliptic_longitude,tycho-oo-12,74,1590-03-11,,,,,nominal noon,2301874.9647314,reduction,19° 24½′ ♈,2329/120,1/2
+assertion-v12-31f0a09b000fa0443f7b,Mercury,ecliptic_longitude,tycho-oo-12,74,1590-03-15,,,,,nominal noon,2301878.9647314,reduction,21° 44′ 3″ ♈,26081/1200,1/2
+assertion-v12-614246c8846fc4fb0acf,Mercury,ecliptic_longitude,tycho-oo-12,74,1590-03-15,,,,,nominal noon,2301878.9647314,reduction,21° 40′ ♈,65/3,1/2
+assertion-v12-a55681d3d9cc60ab29be,Mercury,ecliptic_longitude,tycho-oo-12,161,1591-02-16,,,assertion-v12-54deee2950ca9232f6bf,6^h^ 27^m^,printed hour: evening apparition,2302217.2334814,reduction,24° 35′ 13″ ♓,1276513/3600,1
+assertion-v12-71036f221227358b2542,Mercury,ecliptic_longitude,tycho-oo-12,161,1591-02-17,,,assertion-v12-18be89a88d91b55fc540,6^h^ 31^m^,printed hour: evening apparition,2302218.2362592,reduction,26° 2′ 15″ ♓,28483/80,1
+assertion-v12-3780d59790a6c8fd4afb,Mercury,ecliptic_longitude,tycho-oo-12,161,1591-02-18,,,assertion-v12-b615afe693b47e739779,6^h^ 30^m^,printed hour: evening apparition,2302219.2355647,reduction,27° 25′ ♓,4289/12,1
+assertion-v12-baaeb67ffb6fa3222802,Mercury,ecliptic_longitude,tycho-oo-12,161,1591-02-19,,,assertion-v12-ad42580b7fce66460305,6^h^ 30^m^,printed hour: evening apparition,2302220.2355647,reduction,28° 40′ 0″ ♓,1076/3,1
+assertion-v12-6d417af0789a858f202f,Mercury,ecliptic_longitude,tycho-oo-12,161,1591-02-20,,,assertion-v12-46bbded582a350de5c95,6^h^ 10^m^,printed hour: evening apparition,2302221.2216758,reduction,29° 50′ 8″ ♓,80963/225,1
+assertion-v12-d9dfc5f2a7d6e2ece4cf,Mercury,ecliptic_longitude,tycho-oo-12,161,1591-02-21,,,assertion-v12-57a291d3e8e40387cbec,6^h^ 10^m^,printed hour: evening apparition,2302222.2216758,reduction,0° 52′ 0″ ♈,13/15,1
+assertion-v12-dddbd3b68f9f2cbcd39e,Mercury,ecliptic_longitude,tycho-oo-12,161,1591-02-22,,,assertion-v12-509dce0bb65da43b8306,6^h^ 17^m^,printed hour: evening apparition,2302223.2265369,reduction,1° 45′ 10″ ♈,631/360,1
+assertion-v12-3eb784dd30302d76718c,Mercury,ecliptic_longitude,tycho-oo-12,161,1591-02-26,,,assertion-v12-b90aec68df4eab522546,6^h^ 35^m^,printed hour: evening apparition,2302227.2390369,reduction,4° 9′ 6″ ♈,2491/600,1
+assertion-v12-32008ee75babb11a47fe,Mercury,ecliptic_longitude,tycho-oo-12,225,1592-02-03,,,assertion-v12-65cf4462422367df8047,5^h^ 40^m^,printed hour from noon,2302569.2008425,reduction,12° 15¾′ ♓,27381/80,1/3
+assertion-v12-c0d822a6f4f012f75b37,Mercury,ecliptic_longitude,tycho-oo-12,225,1592-02-03,,,assertion-v12-414ed165c4a0d413d751,5⅔^h^,printed hour from noon,2302569.2008425,reduction,12° 18′ 0″ ♓,3423/10,1/3
+assertion-v12-e4232d5269394abbc8a6,Mercury,ecliptic_longitude,tycho-oo-12,225,1592-02-03,,,assertion-v12-414ed165c4a0d413d751,5⅔^h^,printed hour from noon,2302569.2008425,reduction,12° 21′ 46″ ♓,616253/1800,1/3
+assertion-v12-4abe621e735604ed1fe4,Mercury,ecliptic_longitude,tycho-oo-12,226,1592-02-06,,,assertion-v12-dd6d7b121dbc39084f6f,5^h^ 52^m^,printed hour from noon,2302572.2091758,reduction,15° 18⅓′ ♓,12431/36,1/3
+assertion-v12-8e1b9d8f30d9cd7c9195,Mercury,ecliptic_longitude,tycho-oo-12,226,1592-02-06,,,assertion-v12-25552a2aea6bb79d542e,5^h^ 54^m^,printed hour from noon,2302572.2105647,reduction,15° 23½′ ♓,41447/120,1/3
+assertion-v12-c9c3ee9f415877aba50f,Mercury,ecliptic_longitude,tycho-oo-12,226,1592-02-06,,,assertion-v12-25552a2aea6bb79d542e,5^h^ 54^m^,printed hour from noon,2302572.2105647,reduction,15° 19¼′ ♓,82877/240,1/3
+assertion-v12-55b00ea03967432b8709,Mercury,ecliptic_longitude,tycho-oo-12,476,1595-03-30,,,,,nominal noon,2303719.9647314,reduction,7° 10⅙′ ♉,13381/360,1/2
+assertion-v12-bbe27c9fa531d3302079,Mercury,ecliptic_longitude,tycho-oo-12,476,1595-03-30,,,,,nominal noon,2303719.9647314,reduction,7° 4⅙′ ♉,2669/72,1/2
+assertion-v12-0e63cf926f3f43dbb28f,Mercury,ecliptic_longitude,tycho-oo-12,476,1595-04-01,,,,,nominal noon,2303721.9647314,reduction,10° 6½′ ♉,4813/120,1/2
+assertion-v12-c525044bbc3c94c0e564,Mercury,ecliptic_longitude,tycho-oo-12,476,1595-04-01,,,,,nominal noon,2303721.9647314,reduction,10° 10½′ ♉,1607/40,1/2
+assertion-v12-1cb3e6a699b06e6a5aec,Mercury,ecliptic_longitude,tycho-oo-12,477,1595-04-02,,,,,nominal noon,2303722.9647314,reduction,11° 28½′ ♉,1659/40,1/2
+assertion-v12-ef7ae834dc612c08ad9b,Mercury,ecliptic_longitude,tycho-oo-12,477,1595-04-02,,,,,nominal noon,2303722.9647314,reduction,11° 32½′ ♉,997/24,1/2
+assertion-v12-1d923b2694b9c311204e,Mercury,ecliptic_longitude,tycho-oo-12,477,1595-04-03,,,,,nominal noon,2303723.9647314,reduction,12° 52′ ♉,643/15,1/2
+assertion-v12-dce6499640cee0af64a5,Mercury,ecliptic_longitude,tycho-oo-12,477,1595-04-03,,,,,nominal noon,2303723.9647314,reduction,12° 48′ ♉,214/5,1/2
+assertion-v12-36caede171069034acbc,Mercury,ecliptic_longitude,tycho-oo-12,478,1595-04-04,,,,,nominal noon,2303724.9647314,reduction,14° 5′ 0″ ♉,529/12,1
+assertion-v12-97f9e1fcdc5f8711cad3,Mercury,ecliptic_longitude,tycho-oo-12,478,1595-04-06,,,,,nominal noon,2303726.9647314,reduction,16° 8½′ ♉,5537/120,1/2
+assertion-v12-a8d8ced89695d0755d66,Mercury,ecliptic_longitude,tycho-oo-12,478,1595-04-06,,,,,nominal noon,2303726.9647314,reduction,16° 12⅓′ ♉,8317/180,1/2
+assertion-v12-e636f8c38f4c65f9150a,Mercury,ecliptic_longitude,tycho-oo-12,478,1595-04-11,,,,,nominal noon,2303731.9647314,reduction,20° 13½′ ♉,2009/40,1
+assertion-v13-c6fb2e460cca8c250160,Mercury,ecliptic_longitude,tycho-oo-13,56,1596-03-09,,,,,nominal noon,2304064.9647314,reduction,13 51 0♈,277/20,1
+assertion-v13-56baa5263f403117b8a8,Mercury,ecliptic_longitude,tycho-oo-13,56,1596-03-11,,,,,nominal noon,2304066.9647314,reduction,17 27⅚ ♈,6287/360,1
+assertion-v13-a4134c82a4c16d9ca2aa,Mercury,ecliptic_longitude,tycho-oo-13,56,1596-03-14,,,,,nominal noon,2304069.9647314,reduction,21 29⅓♈,967/45,1
+assertion-v13-ad1440318c2d578d11cc,Mercury,ecliptic_longitude,tycho-oo-13,57,1596-03-15,,,,,nominal noon,2304070.9647314,reduction,23 37 30 ♈,189/8,1
+assertion-v13-33a4663ad97abc33ff56,Mercury,ecliptic_longitude,tycho-oo-13,58,1596-03-16,,,,,nominal noon,2304071.9647314,reduction,25 8⅓♈,905/36,1
+assertion-v13-7f8876de0bbe971912d9,Mercury,ecliptic_longitude,tycho-oo-13,58,1596-03-17,,,,,nominal noon,2304072.9647314,reduction,26 12⅓♈,4717/180,1
+assertion-v13-4a914390abf8a1ea75e7,Mercury,ecliptic_longitude,tycho-oo-13,59,1596-03-18,,,,,nominal noon,2304073.9647314,reduction,27 17 50♈,9827/360,1
+assertion-v13-857f1586bd879d2dc083,Mercury,ecliptic_longitude,tycho-oo-13,59,1596-03-22,,,,,nominal noon,2304077.9647314,reduction,29 45⅓♈,1339/45,1
+assertion-v13-4e5821d6bec44a53d1cf,Mercury,ecliptic_longitude,tycho-oo-13,96,1597-03-03,,,,,nominal noon,2304423.9647314,reduction,11 38 30 ♈,1397/120,1
+assertion-v13-c25f315ac4d1a07f9c28,Mercury,ecliptic_longitude,tycho-oo-13,97,1597-03-04,,,,,nominal noon,2304424.9647314,reduction,12 24 16 ♈,2791/225,1
+assertion-v13-cf6c442de17c56ac59be,Mercury,ecliptic_longitude,tycho-oo-13,97,1597-03-05,,,,,nominal noon,2304425.9647314,reduction,13 10 ♈,79/6,1
+assertion-v13-169a4db41aec8e6b7473,Mercury,ecliptic_longitude,tycho-oo-13,273,1601-04-29,,,,,nominal noon,2305941.9647314,reduction,29°50′♉,359/6,1
+assertion-v10-36e7bdb449f28e0b3218,Saturn,ecliptic_latitude,tycho-oo-10,320,1584-09-13,,,assertion-v10-7bdbb00de1e2538cc46e,H. 10 M. 43,printed hour from noon,2299870.4112592,reduction,2 39 40,-479/180,1
+assertion-v10-2af8f424c17cba3486be,Saturn,ecliptic_latitude,tycho-oo-10,409,1585-10-08,,,,,nominal noon,2300259.9647314,reduction,2°47′0″,-167/60,1
+assertion-v11-d218cf8116b91c59e855,Saturn,ecliptic_latitude,tycho-oo-11,53,1586-12-26,,,,,nominal noon,2300703.9647314,reduction,2° 30′ 30″,-301/120,1
+assertion-v10-4b86d1f79cc8f10c4c67,Saturn,ecliptic_longitude,tycho-oo-10,5,1564-05-01,,after_noon,,,nominal noon,2292429.9647314,adopted_value,♄ in 0 ♌ ⎬ pleto,120,1
+assertion-v10-2d6924bbdb4081941b1d,Saturn,ecliptic_longitude,tycho-oo-10,6,1564-05-25,,,,,nominal noon,2292453.9647314,reduction,♄ in 29° 50′ ♋,719/6,1
+assertion-v10-7903dbba981ca1d1cd53,Saturn,ecliptic_longitude,tycho-oo-10,21,1570-01-07,,,,,nominal noon,2294506.9647314,reduction,21¾ ♎,807/4,1
+assertion-v10-57bbc626fac2f4927c6f,Saturn,ecliptic_longitude,tycho-oo-10,31,1570-03-31,,,,,nominal noon,2294589.9647314,reduction,18 16 ♎,2974/15,1/4
+assertion-v10-601640004483ed8d814c,Saturn,ecliptic_longitude,tycho-oo-10,32,1570-03-31,,,,,nominal noon,2294589.9647314,reduction,18 26 ♎,5953/30,1/4
+assertion-v10-9d0e4de84d6e4e559525,Saturn,ecliptic_longitude,tycho-oo-10,32,1570-03-31,,,,,nominal noon,2294589.9647314,reduction,18 31 ♎,11911/60,1/4
+assertion-v10-e2e28565b43fe34fdc17,Saturn,ecliptic_longitude,tycho-oo-10,34,1570-03-31,,,,,nominal noon,2294589.9647314,reduction,18 25 ♎,2381/12,1/4
+assertion-v10-25f4ee6cc530038a97ad,Saturn,ecliptic_longitude,tycho-oo-10,254,1583-08-05,,after_noon,,,nominal noon,2299464.9647314,reduction,21 50 ♓,2111/6,1
+assertion-v10-fb9a981c1ae301911505,Saturn,ecliptic_longitude,tycho-oo-10,255,1583-08-28,,,,,nominal noon,2299487.9647314,reduction,20°19′43″ ♓,1261183/3600,1
+assertion-v10-f65d039a7115ab0f0de3,Saturn,ecliptic_longitude,tycho-oo-10,256,1583-09-04,,,,,nominal noon,2299494.9647314,reduction,19°40′23″ ♓,1258823/3600,1
+assertion-v10-b0746a5364ad05dc31a4,Saturn,ecliptic_longitude,tycho-oo-10,262,1583-09-05,,,,,nominal noon,2299495.9647314,reduction,19 42⅗ ♓,34971/100,1
+assertion-v10-b665906c3fced18d5b25,Saturn,ecliptic_longitude,tycho-oo-10,257,1583-09-06,,,,,nominal noon,2299496.9647314,reduction,19°37⅓′ ♓,15733/45,1
+assertion-v10-4861e612fae5d511fec1,Saturn,ecliptic_longitude,tycho-oo-10,258,1583-09-09,,,,,nominal noon,2299499.9647314,reduction,19°19½′ ♓,13973/40,1
+assertion-v10-b3174518ef91463ca073,Saturn,ecliptic_longitude,tycho-oo-10,320,1584-09-13,,,assertion-v10-7bdbb00de1e2538cc46e,H. 10 M. 43,printed hour from noon,2299870.4112592,reduction,2 45 15 ♈,661/240,1/2
+assertion-v10-f16014742d4c2d02f5ee,Saturn,ecliptic_longitude,tycho-oo-10,320,1584-09-13,,,,,nominal noon,2299869.9647314,reduction,2 46 20 ♈,499/180,1/2
+assertion-v10-10651c54c8c06ea12148,Saturn,ecliptic_longitude,tycho-oo-10,409,1585-09-23,,,,,nominal noon,2300244.9647314,reduction,16 10 40 ♈,728/45,1/3
+assertion-v10-b7516bf4b5f685fd3b64,Saturn,ecliptic_longitude,tycho-oo-10,408,1585-09-23,,,,,nominal noon,2300244.9647314,reduction,16 11⅚ ♈,5831/360,1/3
+assertion-v10-d5f13278b23a6acd145c,Saturn,ecliptic_longitude,tycho-oo-10,408,1585-09-23,,,,,nominal noon,2300244.9647314,reduction,16°11′48″♈,4859/300,1/3
+assertion-v10-44bc05b9dff55c9e397e,Saturn,ecliptic_longitude,tycho-oo-10,409,1585-09-26,,,,,nominal noon,2300247.9647314,reduction,15 50 20 ♈,2851/180,1/2
+assertion-v10-88c8f1f05cadccfc1698,Saturn,ecliptic_longitude,tycho-oo-10,408,1585-09-26,,,,,nominal noon,2300247.9647314,reduction,15 52 40 ♈,1429/90,1/2
+assertion-v10-a4fecf953bcc47dd154f,Saturn,ecliptic_longitude,tycho-oo-10,408,1585-10-10,,,,,nominal noon,2300261.9647314,reduction,16 10 40 ♈,728/45,1/3
+assertion-v10-a5773b227bdb4bd5a8fd,Saturn,ecliptic_longitude,tycho-oo-10,408,1585-10-10,,,,,nominal noon,2300261.9647314,reduction,15 51 27 ♈,6343/400,1/3
+assertion-v10-f711492eb90af9c1a282,Saturn,ecliptic_longitude,tycho-oo-10,408,1585-10-10,,,,,nominal noon,2300261.9647314,reduction,14 47 ♈,887/60,1/3
+assertion-v11-d6a31b90f82cec2d254b,Saturn,ecliptic_longitude,tycho-oo-11,47,1586-09-23,,,,,nominal noon,2300609.9647314,reduction,0° 38⅙′ ♉,11029/360,1/2
+assertion-v11-fde7656859d527734cab,Saturn,ecliptic_longitude,tycho-oo-11,47,1586-09-23,,,assertion-v11-e8505d0253738da86e7c,4⅔^h^,printed hour: a.m. heading,2300609.6591758,reduction,0° 38⅙′ ♉,11029/360,1/2
+assertion-v11-513dd7af6370e05e3c4c,Saturn,ecliptic_longitude,tycho-oo-11,53,1586-12-26,,,,,nominal noon,2300703.9647314,reduction,25° 43′ 20″ ♈,463/18,1/2
+assertion-v11-c96468eaf457fefcb4f3,Saturn,ecliptic_longitude,tycho-oo-11,53,1586-12-26,,,,,nominal noon,2300703.9647314,reduction,25° 43′ 0″ ♈,1543/60,1/2
+assertion-v11-c1cfe5d48a0daacd8887,Saturn,ecliptic_longitude,tycho-oo-11,166,1587-01-06,,,,,nominal noon,2300714.9647314,reduction,26° 0′ 43″ ♈,93643/3600,1
+assertion-v11-0a88263f2d4bf57505b8,Saturn,ecliptic_longitude,tycho-oo-11,170,1587-01-09,,,,,nominal noon,2300717.9647314,reduction,26° 9⅓′ ♈,1177/45,1/2
+assertion-v11-0e8aa0ea9827a14c9900,Saturn,ecliptic_longitude,tycho-oo-11,168,1587-01-09,,,,,nominal noon,2300717.9647314,reduction,26° 10′ 38″ ♈,47119/1800,1/2
+assertion-v11-1970ed27d45b2c401fb9,Saturn,ecliptic_longitude,tycho-oo-11,171,1587-01-14,,,,,nominal noon,2300722.9647314,reduction,26° 21′ 20″ ♈,1186/45,1/3
+assertion-v11-4f79ce7e1a2195076e11,Saturn,ecliptic_longitude,tycho-oo-11,170,1587-01-14,,,,,nominal noon,2300722.9647314,reduction,26° 20⅚′ ♈,1897/72,1/3
+assertion-v11-b6a74ef0c28247189f5e,Saturn,ecliptic_longitude,tycho-oo-11,168,1587-01-14,,,,,nominal noon,2300722.9647314,reduction,26° 20′ 49″ ♈,94849/3600,1/3
+assertion-v11-dcb4bed1f762a773d8dc,Saturn,ecliptic_longitude,tycho-oo-11,168,1587-01-15,,,,,nominal noon,2300723.9647314,reduction,26° 24′ 7″ ♈,95047/3600,1
+assertion-v11-380090e776a8a011a461,Saturn,ecliptic_longitude,tycho-oo-11,171,1587-08-18,,,,,nominal noon,2300938.9647314,reduction,16° 19⅓′ ♉,4169/90,1/2
+assertion-v11-d501b1dd13700442adfc,Saturn,ecliptic_longitude,tycho-oo-11,171,1587-08-18,,,,,nominal noon,2300938.9647314,reduction,16° 18½′ ♉,5557/120,1/2
+assertion-v11-f812b5fd7313e40a2a3b,Saturn,ecliptic_longitude,tycho-oo-11,172,1587-10-23,,,,,nominal noon,2301004.9647314,reduction,13° 1⅗′ ♉,3227/75,1
+assertion-v11-0483694df7757c543525,Saturn,ecliptic_longitude,tycho-oo-11,172,1587-11-03,,,,,nominal noon,2301015.9647314,reduction,12° 14¾′ ♉,10139/240,1
+assertion-v11-64f6d8b014c2f6b11af4,Saturn,ecliptic_longitude,tycho-oo-11,172,1587-11-11,,,,,nominal noon,2301023.9647314,reduction,11° 31′ 40″ ♉,1495/36,1
+assertion-v11-4b169b1fa5be10af9e74,Saturn,ecliptic_longitude,tycho-oo-11,271,1588-11-05,,,,,nominal noon,2301383.9647314,reduction,27° 0⅙′ ♉,20521/360,1
+assertion-v11-7b8d7298d525eccad38e,Saturn,ecliptic_longitude,tycho-oo-11,271,1588-11-10,,,,,nominal noon,2301388.9647314,reduction,26° 36′ ♉,283/5,1
+assertion-v11-ab2ecc9e8a0d8792af35,Saturn,ecliptic_longitude,tycho-oo-11,327,1589-11-20,,,,,nominal noon,2301763.9647314,reduction,11° 5′ 30″ ♊,8531/120,1
+assertion-v11-76b1a726af7a39b5db78,Saturn,ecliptic_longitude,tycho-oo-11,328,1589-11-23,,,,,nominal noon,2301766.9647314,reduction,10° 49½′ ♊,2833/40,1
+assertion-v12-25ef37ea91065abff60d,Saturn,ecliptic_longitude,tycho-oo-12,31,1590-02-04,,,,,nominal noon,2301839.9647314,reduction,7° 30′ 50″ ♊,4861/72,1
+assertion-v12-dc22c5575a72b0683a66,Saturn,ecliptic_longitude,tycho-oo-12,32,1590-08-30,,,,,nominal noon,2302046.9647314,reduction,27° 41⅚′ ♊,31571/360,1
+assertion-v12-5a8befa8d2a979f9cd9e,Saturn,ecliptic_longitude,tycho-oo-12,33,1590-09-07,,,,,nominal noon,2302054.9647314,reduction,28° 7′ 10″ ♊,31723/360,1
+assertion-v12-a1d91bed2c7b6e76c3c0,Saturn,ecliptic_longitude,tycho-oo-12,128,1591-10-11,,,,,nominal noon,2302453.9647314,reduction,12° 49′ 30″ ♋,4113/40,1/2
+assertion-v12-c23ae6e4c478e75025c0,Saturn,ecliptic_longitude,tycho-oo-12,128,1591-10-11,,,,,nominal noon,2302453.9647314,reduction,12° 50′ 52″ ♋,92563/900,1/2
+assertion-v12-47aec6114b07be949b3c,Saturn,ecliptic_longitude,tycho-oo-12,128,1591-10-25,,,,,nominal noon,2302467.9647314,reduction,12° 50′ ♋,617/6,1
+assertion-v12-3195a43d1dd6410ddd7c,Saturn,ecliptic_longitude,tycho-oo-12,133,1591-12-04,,,assertion-v12-77a03562885727e3b409,10^h^ 3^m^,printed hour: December acronychal series,2302508.3834814,reduction,10° 44½′ ♋,12089/120,1
+assertion-v12-2fd079f3032a06bbc3c3,Saturn,ecliptic_longitude,tycho-oo-12,129,1591-12-06,,,,,nominal noon,2302509.9647314,reduction,10° 44½′ ♋,12089/120,1/3
+assertion-v12-c45d01d9902e83f0c831,Saturn,ecliptic_longitude,tycho-oo-12,130,1591-12-06,,,,,nominal noon,2302509.9647314,reduction,10° 36′ ♋,503/5,1/3
+assertion-v12-e1cef528300007b98875,Saturn,ecliptic_longitude,tycho-oo-12,130,1591-12-06,,,,,nominal noon,2302509.9647314,reduction,10° 40⅚′ ♋,7249/72,1/3
+assertion-v12-32c8d44fc5b51e6ff47a,Saturn,ecliptic_longitude,tycho-oo-12,130,1591-12-09,,,,,nominal noon,2302512.9647314,reduction,10° 21′ ♋,2007/20,1
+assertion-v12-a36055ed8205c5d75bcc,Saturn,ecliptic_longitude,tycho-oo-12,131,1591-12-10,,,,,nominal noon,2302513.9647314,reduction,10° 16′ 26″ ♋,180493/1800,1
+assertion-v12-08dff976711119ad4018,Saturn,ecliptic_longitude,tycho-oo-12,131,1591-12-16,,,,,nominal noon,2302519.9647314,reduction,9° 47⅔′ ♋,17963/180,1
+assertion-v12-58d9abf23196c277c66a,Saturn,ecliptic_longitude,tycho-oo-12,132,1591-12-21,,,,,nominal noon,2302524.9647314,reduction,9° 23′ ♋,5963/60,1
+assertion-v12-1428930095ce49efe1b3,Saturn,ecliptic_longitude,tycho-oo-12,132,1591-12-24,,,,,nominal noon,2302527.9647314,reduction,9° 8′ 50″ ♋,35693/360,1
+assertion-v12-108d24540e559d831597,Saturn,ecliptic_longitude,tycho-oo-12,132,1591-12-25,,,,,nominal noon,2302528.9647314,reduction,9° 3′ 20″ ♋,1783/18,1/2
+assertion-v12-8a93f6fe251cd26e608e,Saturn,ecliptic_longitude,tycho-oo-12,133,1591-12-25,,,,,nominal noon,2302528.9647314,reduction,9° 25⅓′ ♋,4474/45,1/2
+assertion-v12-e10fb946491b84c2a281,Saturn,ecliptic_longitude,tycho-oo-12,213,1592-12-29,,,,,nominal noon,2302898.9647314,reduction,23° 57⅚′ ♋,41027/360,1
+assertion-v12-1a4b1b4d962dc8ad1efb,Saturn,ecliptic_longitude,tycho-oo-12,272,1593-01-07,,,,,nominal noon,2302907.9647314,reduction,23° 12⅔′ ♋,10189/90,1
+assertion-v12-8b572e87b64bc60b5c8f,Saturn,ecliptic_longitude,tycho-oo-12,273,1593-01-08,,,,,nominal noon,2302908.9647314,reduction,23° 58′ ♋,3419/30,1/2
+assertion-v12-b3638798f99a06ba123b,Saturn,ecliptic_longitude,tycho-oo-12,273,1593-01-08,,,,,nominal noon,2302908.9647314,reduction,23° 32½′ ♋,2725/24,1/2
+assertion-v12-2395326bbcae38f78b89,Saturn,ecliptic_longitude,tycho-oo-12,332,1594-01-14,,,,,nominal noon,2303279.9647314,reduction,7° 45′ 0″ ♌,511/4,1/3
+assertion-v12-770a2b2c689fc1791ec1,Saturn,ecliptic_longitude,tycho-oo-12,332,1594-01-14,,,,,nominal noon,2303279.9647314,reduction,7° 26¾′ ♌,30587/240,1/3
+assertion-v12-f4554ea5fa3beb431025,Saturn,ecliptic_longitude,tycho-oo-12,331,1594-01-14,,,,,nominal noon,2303279.9647314,reduction,7° 45′ 0″ ♌,511/4,1/3
+assertion-v12-611418e966ce28a0c0b1,Saturn,ecliptic_longitude,tycho-oo-12,333,1594-01-26,,,,,nominal noon,2303291.9647314,reduction,6° 47⅙′ ♌,45643/360,1
+assertion-v12-b5a79b4c4c9558e744df,Saturn,ecliptic_longitude,tycho-oo-12,333,1594-01-27,,,,,nominal noon,2303292.9647314,reduction,6° 42′ 0″ ♌,1267/10,1
+assertion-v12-12a1f7f41caba2b2493b,Saturn,ecliptic_longitude,tycho-oo-12,335,1594-10-28,,,,,nominal noon,2303566.9647314,reduction,23° 54′ ♌,1439/10,1/2
+assertion-v12-e715cdbe8be020952dcd,Saturn,ecliptic_longitude,tycho-oo-12,335,1594-10-28,,,,,nominal noon,2303566.9647314,reduction,23° 55′ ♌,1727/12,1/2
+assertion-v12-5510d0be3e9be0445b81,Saturn,ecliptic_longitude,tycho-oo-12,336,1594-11-29,,,,,nominal noon,2303598.9647314,reduction,24° 50⅔′ ♌,6518/45,1
+assertion-v12-42d378d26c02baeaf212,Saturn,ecliptic_longitude,tycho-oo-12,337,1594-12-10,,,,,nominal noon,2303609.9647314,reduction,24° 30⅓′ ♌,26011/180,1
+assertion-v12-995b31cdb42f9fbca262,Saturn,ecliptic_longitude,tycho-oo-12,420,1595-01-24,,,,,nominal noon,2303654.9647314,reduction,21° 47′ 30″ ♌,3403/24,1
+assertion-v12-e706d6c17bc558425ff3,Saturn,ecliptic_longitude,tycho-oo-12,421,1595-01-31,,,,,nominal noon,2303661.9647314,reduction,21° 18′ 0″ ♌,1413/10,1
+assertion-v12-415060b303c6b45863b7,Saturn,ecliptic_longitude,tycho-oo-12,421,1595-02-01,,,,,nominal noon,2303662.9647314,reduction,21° 8½′ ♌,16937/120,1
+assertion-v12-dee20738bf2a0a0b57bb,Saturn,ecliptic_longitude,tycho-oo-12,424,1595-03-19,,,,,nominal noon,2303708.9647314,reduction,18° 43′ 23″ ♌,499403/3600,1
+assertion-v12-2af38e785edd0f1c5d16,Saturn,ecliptic_longitude,tycho-oo-12,427,1595-11-21,,,,,nominal noon,2303955.9647314,reduction,7° 46′ 5″ ♍,113593/720,1
+assertion-v13-b5d6dcd981314aad946d,Saturn,ecliptic_longitude,tycho-oo-13,25,1596-01-02,,,,,nominal noon,2303997.9647314,reduction,7 35 21 ♍,189107/1200,1
+assertion-v13-f3486f68e016a61e53ff,Saturn,ecliptic_longitude,tycho-oo-13,26,1596-01-17,,,,,nominal noon,2304012.9647314,reduction,6 46 2 ♍,282181/1800,1
+assertion-v13-971f355ffbdb9a5cc035,Saturn,ecliptic_longitude,tycho-oo-13,26,1596-01-29,,,,,nominal noon,2304024.9647314,reduction,5 52 17 ♍,561137/3600,1
+assertion-v13-2b22ea6ba7a5c19c66df,Saturn,ecliptic_longitude,tycho-oo-13,27,1596-02-13,,,,,nominal noon,2304039.9647314,reduction,4 41 0 ♍,9281/60,1/2
+assertion-v13-2c89f5dd87b9c44b3368,Saturn,ecliptic_longitude,tycho-oo-13,27,1596-02-13,,,,,nominal noon,2304039.9647314,reduction,4 42 39 ♍,185653/1200,1/2
+assertion-v13-1eabbe36099c66f7c9e2,Saturn,ecliptic_longitude,tycho-oo-13,29,1596-02-15,,,,,nominal noon,2304041.9647314,reduction,4 31 40 ♍,5563/36,1/4
+assertion-v13-6bf77318c76a43d0bb80,Saturn,ecliptic_longitude,tycho-oo-13,28,1596-02-15,,,,,nominal noon,2304041.9647314,reduction,4 32 0 ♍,2318/15,1/4
+assertion-v13-cffc2274e49ae07fe1a0,Saturn,ecliptic_longitude,tycho-oo-13,28,1596-02-15,,,,,nominal noon,2304041.9647314,reduction,4 30 43 ♍,556243/3600,1/4
+assertion-v13-fda2c95f843f4d0aa71c,Saturn,ecliptic_longitude,tycho-oo-13,28,1596-02-15,,,,,nominal noon,2304041.9647314,reduction,4 31 17 ♍,556277/3600,1/4
+assertion-v13-6a30d246b42927207ec1,Saturn,ecliptic_longitude,tycho-oo-13,29,1596-02-17,,,,,nominal noon,2304043.9647314,reduction,4 21¼ ♍,7409/48,1
+assertion-v13-6b8dffaaa13498f4236c,Saturn,ecliptic_longitude,tycho-oo-13,29,1596-02-22,,,,,nominal noon,2304048.9647314,reduction,4 42 ♍,1547/10,1/2
+assertion-v13-ebc8b10ec533cc8bb242,Saturn,ecliptic_longitude,tycho-oo-13,29,1596-02-22,,,,,nominal noon,2304048.9647314,reduction,3 58⅙ ♍,55429/360,1/2
+assertion-v13-acee2ecffc359b24ba14,Saturn,ecliptic_longitude,tycho-oo-13,30,1596-02-25,,,,,nominal noon,2304051.9647314,reduction,3 43⅓ ♍,2767/18,1
+assertion-v13-a5272aeddc6dcbd56438,Saturn,ecliptic_longitude,tycho-oo-13,30,1596-03-09,,,,,nominal noon,2304064.9647314,reduction,2 48⅔ ♍,13753/90,1
+assertion-v13-b10bb5cddd52c9334cb1,Saturn,ecliptic_longitude,tycho-oo-13,31,1596-04-25,,,,,nominal noon,2304111.9647314,reduction,1 13⅓ ♍,1361/9,1
+assertion-v13-0856cc7fc26fcfef6888,Saturn,ecliptic_longitude,tycho-oo-13,86,1597-02-28,,,,,nominal noon,2304420.9647314,reduction,17 35⅙ ♍,60331/360,1/5
+assertion-v13-4109612066383342d05d,Saturn,ecliptic_longitude,tycho-oo-13,87,1597-02-28,,,assertion-v13-ca62959805491635550a,H. 14⅙,printed hour: February 27 at 14h10 after noon is February 28 at 2h10 a.m.,2304420.5550092,reduction,17 39⅙ ♍,12071/72,1/5
+assertion-v13-42bd97d1992fd5d32479,Saturn,ecliptic_longitude,tycho-oo-13,86,1597-02-28,,,,,nominal noon,2304420.9647314,reduction,17 35 10 ♍,60331/360,1/5
+assertion-v13-4c26da4cc6c06f6d9e58,Saturn,ecliptic_longitude,tycho-oo-13,86,1597-02-28,,,,,nominal noon,2304420.9647314,reduction,17 34 10 ♍,12065/72,1/5
+assertion-v13-6e769f3e12079d4e3188,Saturn,ecliptic_longitude,tycho-oo-13,87,1597-02-28,,,,,nominal noon,2304420.9647314,reduction,17 25 20 ♍,7534/45,1/5
+assertion-v13-075b9e9fd81fbcdfb81e,Saturn,ecliptic_longitude,tycho-oo-13,88,1597-03-02,,,,,nominal noon,2304422.9647314,reduction,17 25 25 ♍,24109/144,1
+assertion-v13-79f8b4d4b5f262f0cbc2,Saturn,ecliptic_longitude,tycho-oo-13,139,1598-05-26,,,,,nominal noon,2304872.9647314,reduction,0 56 ♎,2714/15,1/2
+assertion-v13-81a77bb8a7af7569ffe8,Saturn,ecliptic_longitude,tycho-oo-13,139,1598-05-26,,,,,nominal noon,2304872.9647314,reduction,29 50 ♍,1079/6,1/2
+assertion-v13-9955a8d6cf2801602d44,Saturn,ecliptic_longitude,tycho-oo-13,169,1599-03-16,,,,,nominal noon,2305166.9647314,reduction,13 37 16 ♎,174259/900,1
+assertion-v13-212e228b6be85cc786d0,Saturn,ecliptic_longitude,tycho-oo-13,169,1599-03-22,,,,,nominal noon,2305172.9647314,reduction,13 8 20 ♎,6953/36,1
+assertion-v13-3869448e26fed514a3ea,Saturn,ecliptic_longitude,tycho-oo-13,169,1599-03-25,,,,,nominal noon,2305175.9647314,reduction,12 53 43 ♎,694423/3600,1
+assertion-v13-43564e7bd3e9aeb393ff,Saturn,ecliptic_longitude,tycho-oo-13,169,1599-03-26,,,,,nominal noon,2305176.9647314,reduction,12 49 25 ♎,138833/720,1
+assertion-v13-0a3f39afd102c7a0a317,Saturn,ecliptic_longitude,tycho-oo-13,207,1600-03-25,,,,,nominal noon,2305541.9647314,reduction,26 39 40 ♎,37199/180,1
+assertion-v13-f4336cc6cabb6395b089,Saturn,ecliptic_longitude,tycho-oo-13,207,1600-04-04,,,,,nominal noon,2305551.9647314,reduction,26° 5′ 6″ ♎,41217/200,1
+assertion-v13-b150196e3bfe4554ec48,Saturn,ecliptic_longitude,tycho-oo-13,242,1600-04-08,,,,,nominal noon,2305555.9647314,reduction,24 57½ ♎,4919/24,1
+assertion-v13-b76e285079c10f6ad661,Saturn,ecliptic_longitude,tycho-oo-13,260,1601-04-06,,,,,nominal noon,2305918.9647314,reduction,8 35⅚ ♏,15739/72,1
+assertion-v13-b0992ea7997e98f9ac4e,Saturn,ecliptic_longitude,tycho-oo-13,261,1601-04-19,,,,,nominal noon,2305931.9647314,reduction,7° 39′ 12″ ♏,16324/75,1
+assertion-v13-83ffd35274a7ee5d162e,Saturn,ecliptic_longitude,tycho-oo-13,261,1601-04-20,,,,,nominal noon,2305932.9647314,reduction,7° 34′ 43″ ♏,783283/3600,1
+assertion-v13-4ec12838c26a69c0bb96,Saturn,ecliptic_longitude,tycho-oo-13,261,1601-04-26,,,,,nominal noon,2305938.9647314,reduction,7 5 36 ♏,16282/75,1
+assertion-v13-51e2a9797debe27d2667,Saturn,ecliptic_longitude,tycho-oo-13,262,1601-04-28,,,,,nominal noon,2305940.9647314,reduction,6°58′54″ ♏,130189/600,1
+assertion-v13-60e51334478ee1618aec,Saturn,ecliptic_longitude,tycho-oo-13,263,1601-05-01,,,,,nominal noon,2305943.9647314,reduction,6°45′37″ ♏,780337/3600,1
+assertion-v13-9a9174cc4998b230dcee,Saturn,ecliptic_longitude,tycho-oo-13,264,1601-07-03,,,,,nominal noon,2306006.9647314,reduction,3 46 35 ♏,153919/720,1
+assertion-v13-60e9a5c3e1214060db3a,Saturn,ecliptic_longitude,tycho-oo-13,264,1601-07-04,,,,,nominal noon,2306007.9647314,reduction,3 48 19 ♏,769699/3600,1
+assertion-v13-40c46a89ec5ee73f6136,Saturn,ecliptic_longitude,tycho-oo-13,264,1601-07-16,,,,,nominal noon,2306019.9647314,reduction,3°50¾′ ♏,51323/240,1
+assertion-v12-2ef9f4e04e290e59f17a,Venus,ecliptic_latitude,tycho-oo-12,153,1591-09-27,,evening,assertion-v12-075c07eda24d133d4346,6^h^ 11^m^,printed hour from noon,2302440.2223703,reduction,3° 30′ 53″ south,-12653/3600,1/4
+assertion-v12-4710359297a4b153d90d,Venus,ecliptic_latitude,tycho-oo-12,156,1591-09-27,,,assertion-v12-ac583cbe56e9919df124,6^h^ 11^m^,printed hour: Venus as Hesperus,2302440.2223703,reduction,3° 30′ 53″,-12653/3600,1/4
+assertion-v12-622bf9e7841ba0e65b34,Venus,ecliptic_latitude,tycho-oo-12,153,1591-09-27,,evening,,,nominal noon,2302439.9647314,reduction,3° 26½′,-413/120,1/4
+assertion-v12-c8460f8a084edd2f8080,Venus,ecliptic_latitude,tycho-oo-12,153,1591-09-27,,evening,,,nominal noon,2302439.9647314,reduction,3° 9′ 45″,-253/80,1/4
+assertion-v12-bee439f4926ba65f7bef,Venus,ecliptic_latitude,tycho-oo-12,154,1591-09-30,,evening,assertion-v12-1d1a2e8f636655487af1,6^h^ 12^m^,printed hour from noon,2302443.2230647,reduction,3° 32⅙′ south,-1273/360,1
+assertion-v12-24a58156e3cc490ff244,Venus,ecliptic_latitude,tycho-oo-12,154,1591-10-02,,evening,assertion-v12-9f2b3b855f2e2c216fa7,5 56′,printed hour from noon,2302445.2119536,reduction,3° 42⅔′ south,-167/45,1
+assertion-v12-27a24db1db44a21a8837,Venus,ecliptic_latitude,tycho-oo-12,154,1591-10-09,,evening,assertion-v12-098cd6f1a06b262eea01,5^h^ 40^m^,printed hour from noon,2302452.2008425,reduction,3° 57′ 19″ south,-14239/3600,1
+assertion-v12-22dadf30f8eac85bba72,Venus,ecliptic_latitude,tycho-oo-12,155,1591-10-10,,evening,assertion-v12-5e964bb8e0685e07f9d1,5^h^ 36^m^,printed hour from noon,2302453.1980647,reduction,4° 2′ 30″ south,-97/24,1
+assertion-v12-4f67106c7953f806b27c,Venus,ecliptic_latitude,tycho-oo-12,155,1591-11-10,,evening,assertion-v12-8a466fdf2006ba52ba8b,5^h^ 20^m^,printed hour from noon,2302484.1869536,reduction,3° 32¾′ south,-851/240,1
+assertion-v12-a00cea923f86a8cf4522,Venus,ecliptic_latitude,tycho-oo-12,155,1591-11-11,,evening,,,nominal noon,2302484.9647314,reduction,3° 23⅙′ south,-1219/360,1
+assertion-v12-e7b560abda3cfc984f58,Venus,ecliptic_latitude,tycho-oo-12,471,1595-03-17,,,,,nominal noon,2303706.9647314,reduction,5° 38′ 0″,169/30,1
+assertion-v10-9ecd986e34eeacc788c2,Venus,ecliptic_longitude,tycho-oo-10,5,1564-05-01,,after_noon,,,nominal noon,2292429.9647314,adopted_value,♀ in 25^G^ ♊ ⎫,85,1
+assertion-v10-b7a27882281ce9ef5af7,Venus,ecliptic_longitude,tycho-oo-10,6,1564-05-25,,,,,nominal noon,2292453.9647314,reduction,nearly 21° 0′ ♋,111,1
+assertion-v10-23062a273beecd585249,Venus,ecliptic_longitude,tycho-oo-10,19,1569-11-11,,,,,nominal noon,2294449.9647314,reduction,16 24 ♎,982/5,1
+assertion-v10-df5a0331fa370305c9f0,Venus,ecliptic_longitude,tycho-oo-10,395,1585-03-09,,,,,nominal noon,2300046.9647314,reduction,7 21⅔ ♉,1345/36,1/2
+assertion-v10-f271f4c00868baae5508,Venus,ecliptic_longitude,tycho-oo-10,395,1585-03-09,,,,,nominal noon,2300046.9647314,reduction,7 21 40 ♉,1345/36,1/2
+assertion-v10-0e417e2f83af0798bb42,Venus,ecliptic_longitude,tycho-oo-10,400,1585-05-06,,,,,nominal noon,2300104.9647314,reduction,11 3 5♋,72757/720,1
+assertion-v10-f53ee5131509abcb8961,Venus,ecliptic_longitude,tycho-oo-10,410,1585-10-11,,,,,nominal noon,2300262.9647314,reduction,12 1⅓ ♍,7291/45,1
+assertion-v11-3360a6129352c024b975,Venus,ecliptic_longitude,tycho-oo-11,189,1587-01-06,,,,,nominal noon,2300714.9647314,reduction,10° 50′ 23″ ♓,1227023/3600,1
+assertion-v11-38937368cfad32ef7fc0,Venus,ecliptic_longitude,tycho-oo-11,199,1587-01-09,,,,,nominal noon,2300717.9647314,reduction,13° 4′ 48″ ♓,8577/25,1
+assertion-v11-2b510a9b5e7e7a4a60fe,Venus,ecliptic_longitude,tycho-oo-11,199,1587-01-15,,,,,nominal noon,2300723.9647314,reduction,16° 55′ 20″ ♓,31223/90,1
+assertion-v11-69fc217e04a698de37aa,Venus,ecliptic_longitude,tycho-oo-11,200,1587-02-17,,,,,nominal noon,2300756.9647314,reduction,18° 15′ ♓,1393/4,1
+assertion-v11-eecbbc451d3804bbc1d6,Venus,ecliptic_longitude,tycho-oo-11,201,1587-02-18,,,,,nominal noon,2300757.9647314,reduction,17° 41½′ ♓,41723/120,1
+assertion-v11-0e6be94a1d5c8f86531e,Venus,ecliptic_longitude,tycho-oo-11,201,1587-03-03,,,,,nominal noon,2300770.9647314,reduction,10° 6⅔′ ♓,3061/9,1
+assertion-v11-3217c19daeccc47b131c,Venus,ecliptic_longitude,tycho-oo-11,277,1588-02-12,,,,,nominal noon,2301116.9647314,reduction,19° 8⅔′ ♓,31423/90,1/2
+assertion-v11-ed0a52ae46f451b359ce,Venus,ecliptic_longitude,tycho-oo-11,277,1588-02-12,,,,,nominal noon,2301116.9647314,reduction,19° 1′ 40″ ♓,12565/36,1/2
+assertion-v11-383fc8524b2c870082bb,Venus,ecliptic_longitude,tycho-oo-11,278,1588-03-01,,,,,nominal noon,2301134.9647314,reduction,11° 27⅙′ ♈,4123/360,1
+assertion-v11-1fbc4b29ae09a957f609,Venus,ecliptic_longitude,tycho-oo-11,282,1588-07-25,,,,,nominal noon,2301280.9647314,reduction,27° 27⅙′ ♍,63883/360,1/2
+assertion-v11-541bea867bfe051eae7c,Venus,ecliptic_longitude,tycho-oo-11,282,1588-07-25,,,,,nominal noon,2301280.9647314,reduction,27° 28⅔′ ♍,15973/90,1/2
+assertion-v11-7d89003be5da11416bab,Venus,ecliptic_longitude,tycho-oo-11,291,1588-12-15,,,,,nominal noon,2301423.9647314,reduction,17° 12½′ ♏,5453/24,1
+assertion-v12-7b1454a54109d70db549,Venus,ecliptic_longitude,tycho-oo-12,70,1590-02-28,,,,,nominal noon,2301863.9647314,reduction,5° 54½′ ♉,4309/120,1/2
+assertion-v12-e6f3a2c176638640e991,Venus,ecliptic_longitude,tycho-oo-12,70,1590-02-28,,,,,nominal noon,2301863.9647314,reduction,6° 1′ 0″ ♉,2161/60,1/2
+assertion-v12-32ae6413c552b4229548,Venus,ecliptic_longitude,tycho-oo-12,71,1590-04-15,,,,,nominal noon,2301909.9647314,reduction,2° 6′ 30″ ♊,7453/120,1/5
+assertion-v12-855261aee98c64f766ad,Venus,ecliptic_longitude,tycho-oo-12,70,1590-04-15,,,,,nominal noon,2301909.9647314,reduction,2° 8′ ♊,932/15,1/5
+assertion-v12-87d06e427fba8a68f8ea,Venus,ecliptic_longitude,tycho-oo-12,70,1590-04-15,,,,,nominal noon,2301909.9647314,reduction,2° 9¾′ ♊,4973/80,1/5
+assertion-v12-9793a123ec37d169fb01,Venus,ecliptic_longitude,tycho-oo-12,70,1590-04-15,,,,,nominal noon,2301909.9647314,reduction,2° 13¼′ ♊,14933/240,1/5
+assertion-v12-c707d33cf4ab6a969232,Venus,ecliptic_longitude,tycho-oo-12,70,1590-04-15,,,,,nominal noon,2301909.9647314,reduction,2° 12⅕′ ♊,18661/300,1/5
+assertion-v12-c9192fb93fb988e20c24,Venus,ecliptic_longitude,tycho-oo-12,71,1590-07-15,,,,,nominal noon,2302000.9647314,reduction,13° 42⅔′ ♊,3317/45,1/2
+assertion-v12-caef0127c0ff9e4b21fb,Venus,ecliptic_longitude,tycho-oo-12,71,1590-07-15,,,,,nominal noon,2302000.9647314,reduction,13° 43′ 3″ ♊,29487/400,1/2
+assertion-v12-1b75a9a55c18a4788e86,Venus,ecliptic_longitude,tycho-oo-12,71,1590-09-01,,morning,,,nominal noon,2302048.9647314,reduction,7° 48½′ ♌,15337/120,1
+assertion-v12-196e6d88c7535c66a423,Venus,ecliptic_longitude,tycho-oo-12,72,1590-11-14,,,,,nominal noon,2302122.9647314,reduction,7° 22′ 0″ ♏,6521/30,1/2
+assertion-v12-79bf4a48914578c98366,Venus,ecliptic_longitude,tycho-oo-12,72,1590-11-14,,,,,nominal noon,2302122.9647314,reduction,7° 24⅓′ ♏,39133/180,1/2
+assertion-v12-1199d5a9393a1162abd6,Venus,ecliptic_longitude,tycho-oo-12,72,1590-12-18,,,,,nominal noon,2302156.9647314,reduction,20° 0′ 5″ ♐,187201/720,1/2
+assertion-v12-d41784d365e4a9c3e0d8,Venus,ecliptic_longitude,tycho-oo-12,72,1590-12-18,,,,,nominal noon,2302156.9647314,reduction,19° 55⅗′ ♐,38989/150,1/2
+assertion-v12-2d2fbb8b2a35b64e5855,Venus,ecliptic_longitude,tycho-oo-12,153,1591-09-27,,evening,assertion-v12-075c07eda24d133d4346,6^h^ 11^m^,printed hour from noon,2302440.2223703,reduction,0° 31′ 43″ ♐,865903/3600,1/2
+assertion-v12-821fa3e0f32a1741d5b8,Venus,ecliptic_longitude,tycho-oo-12,156,1591-09-27,,,assertion-v12-ac583cbe56e9919df124,6^h^ 11^m^,printed hour: Venus as Hesperus,2302440.2223703,reduction,3° 31′ 43″ ♐,876703/3600,1/2
+assertion-v12-6bd645cc113f10e93a20,Venus,ecliptic_longitude,tycho-oo-12,154,1591-09-30,,evening,assertion-v12-1d1a2e8f636655487af1,6^h^ 12^m^,printed hour from noon,2302443.2230647,reduction,3° 31⅙′ ♐,87667/360,1
+assertion-v12-a3b20b454b08b17b20b6,Venus,ecliptic_longitude,tycho-oo-12,154,1591-10-02,,evening,assertion-v12-9f2b3b855f2e2c216fa7,5 56′,printed hour from noon,2302445.2119536,reduction,5° 31′ ♐,14731/60,1
+assertion-v12-3a79dd9a6903c7ae26e5,Venus,ecliptic_longitude,tycho-oo-12,154,1591-10-09,,evening,assertion-v12-098cd6f1a06b262eea01,5^h^ 40^m^,printed hour from noon,2302452.2008425,reduction,12° 4′ 19″ ♐,907459/3600,1
+assertion-v12-47bd396a125d2e0bfda4,Venus,ecliptic_longitude,tycho-oo-12,155,1591-10-10,,evening,assertion-v12-5e964bb8e0685e07f9d1,5^h^ 36^m^,printed hour from noon,2302453.1980647,reduction,13° 0′ 24″ ♐,37951/150,1
+assertion-v12-6d3f9e53704625395e50,Venus,ecliptic_longitude,tycho-oo-12,155,1591-11-10,,evening,assertion-v12-8a466fdf2006ba52ba8b,5^h^ 20^m^,printed hour from noon,2302484.1869536,reduction,3° 45⅓′ ♑,12319/45,1/2
+assertion-v12-84f5ffcf3f476cec513e,Venus,ecliptic_longitude,tycho-oo-12,156,1591-11-10,,,assertion-v12-b0d7e5d8d52382d581de,5^h^ 20^m^,printed hour: Venus as Hesperus,2302484.1869536,reduction,3° 45⅓′ ♑,12319/45,1/2
+assertion-v12-bc9538c16f592b4e8c11,Venus,ecliptic_longitude,tycho-oo-12,155,1591-11-11,,evening,,,nominal noon,2302484.9647314,reduction,3° 58¾′ ♑,13151/48,1
+assertion-v12-2b253deba81f57ed49f6,Venus,ecliptic_longitude,tycho-oo-12,224,1592-01-30,,,,,nominal noon,2302564.9647314,reduction,5° 1′ 30″ ♑,11001/40,1
+assertion-v12-667da03c82cd34587994,Venus,ecliptic_longitude,tycho-oo-12,224,1592-02-21,,,,,nominal noon,2302586.9647314,reduction,25° 10⅗′ ♑,88553/300,1/2
+assertion-v12-d100637667e90ea0f4be,Venus,ecliptic_longitude,tycho-oo-12,224,1592-02-21,,,,,nominal noon,2302586.9647314,reduction,25° 10⅚′ ♑,21253/72,1/2
+assertion-v12-7afba3c73a60ea70b5f4,Venus,ecliptic_longitude,tycho-oo-12,302,1593-05-06,,,,,nominal noon,2303026.9647314,reduction,11° 0⅙′ ♋,36361/360,1
+assertion-v12-46028f7e5f46e2c33bbe,Venus,ecliptic_longitude,tycho-oo-12,302,1593-09-25,,,,,nominal noon,2303168.9647314,reduction,25° 26′ 50″ ♌,52361/360,1/2
+assertion-v12-735da802947d39683b67,Venus,ecliptic_longitude,tycho-oo-12,302,1593-09-25,,,,,nominal noon,2303168.9647314,reduction,25° 29′ 10″ ♌,10475/72,1/2
+assertion-v12-31d741ec821779e6c99b,Venus,ecliptic_longitude,tycho-oo-12,351,1594-12-10,,,,,nominal noon,2303609.9647314,reduction,15° 53′ 58″ ♒,568619/1800,1/2
+assertion-v12-4525648eecf9edbf2897,Venus,ecliptic_longitude,tycho-oo-12,351,1594-12-10,,,,,nominal noon,2303609.9647314,reduction,15° 54½′ ♒,37909/120,1/2
+assertion-v12-5a99510df1a27f1304fe,Venus,ecliptic_longitude,tycho-oo-12,351,1594-12-11,,,,,nominal noon,2303610.9647314,reduction,16° 56′ 20″ ♒,57049/180,1/2
+assertion-v12-f3274b362caf8c354a5e,Venus,ecliptic_longitude,tycho-oo-12,351,1594-12-11,,,assertion-v12-1960cf0acc5a53c1c445,4½^h^,printed hour: evening heading,2303611.1522314,reduction,16° 56⅙′ ♒,114097/360,1/2
+assertion-v12-238e809d8ff7da7a56d9,Venus,ecliptic_longitude,tycho-oo-12,352,1594-12-15,,,,,nominal noon,2303614.9647314,reduction,20° 57⅚′ ♒,115547/360,1/3
+assertion-v12-32867aaddf2a52ded7e8,Venus,ecliptic_longitude,tycho-oo-12,352,1594-12-15,,,,,nominal noon,2303614.9647314,reduction,20° 57′ 26″ ♒,577723/1800,1/3
+assertion-v12-3f516525558d77a27008,Venus,ecliptic_longitude,tycho-oo-12,352,1594-12-15,,,,,nominal noon,2303614.9647314,reduction,20° 59½′ ♒,38519/120,1/3
+assertion-v12-56c68a43707808a161f4,Venus,ecliptic_longitude,tycho-oo-12,353,1594-12-17,,,assertion-v12-2edeac81f9c3ad2d8904,4^h^ 45^m^,printed hour: evening apparition,2303617.1626481,reduction,22° 56¼′ ♒,5167/16,1
+assertion-v12-a078b99777ae28f62a8a,Venus,ecliptic_longitude,tycho-oo-12,463,1595-02-03,,,,,nominal noon,2303664.9647314,reduction,20° 12′ 50″ ♓,126077/360,1/2
+assertion-v12-a5981d5872d22f30de70,Venus,ecliptic_longitude,tycho-oo-12,463,1595-02-03,,,,,nominal noon,2303664.9647314,reduction,20° 9⅓′ ♓,15757/45,1/2
+assertion-v12-0e9484da16ad5b269883,Venus,ecliptic_longitude,tycho-oo-12,463,1595-02-05,,,,,nominal noon,2303666.9647314,reduction,19° 52′ 10″ ♓,125953/360,1/2
+assertion-v12-c212b93767b27a1b6870,Venus,ecliptic_longitude,tycho-oo-12,463,1595-02-05,,,,,nominal noon,2303666.9647314,reduction,19° 49½′ ♓,13993/40,1/2
+assertion-v12-c1b4988811d27be864e7,Venus,ecliptic_longitude,tycho-oo-12,464,1595-02-06,,,,,nominal noon,2303667.9647314,reduction,19° 34′ 0″ ♓,10487/30,1
+assertion-v12-2a580729953c1c7d5b6c,Venus,ecliptic_longitude,tycho-oo-12,467,1595-02-08,,,,,nominal noon,2303669.9647314,reduction,19° 6⅓′ ♓,62839/180,1/2
+assertion-v12-8eec5219dcc99e250a24,Venus,ecliptic_longitude,tycho-oo-12,467,1595-02-08,,,,,nominal noon,2303669.9647314,reduction,19° 5⅔′ ♓,62837/180,1/2
+assertion-v12-aaa65ed6b74a0d93d733,Venus,ecliptic_longitude,tycho-oo-12,466,1595-02-17,,,,,nominal noon,2303678.9647314,reduction,14° 39⅔′ ♓,62039/180,1
+assertion-v12-ad1437728a5cf190560e,Venus,ecliptic_longitude,tycho-oo-12,468,1595-03-07,,,,,nominal noon,2303696.9647314,reduction,5° 10′ 56″ ♓,75416/225,1/2
+assertion-v12-c63d9458100c56e62260,Venus,ecliptic_longitude,tycho-oo-12,468,1595-03-07,,,,,nominal noon,2303696.9647314,reduction,5° 10⅙′ ♓,120661/360,1/2
+assertion-v12-36b32f22db5c3ea86a7b,Venus,ecliptic_longitude,tycho-oo-12,471,1595-03-16,,,,,nominal noon,2303705.9647314,reduction,4° 19⅔′ ♓,60179/180,1
+assertion-v12-ca904c1c776f308cca56,Venus,ecliptic_longitude,tycho-oo-12,471,1595-03-17,,,,,nominal noon,2303706.9647314,reduction,4° 27′ 0″ ♓,6689/20,1
+assertion-v12-72dad1bdad42ac99ecef,Venus,ecliptic_longitude,tycho-oo-12,471,1595-03-18,,,,,nominal noon,2303707.9647314,reduction,4° 35½′ ♓,40151/120,1
+assertion-v12-4169848718df532bd41d,Venus,ecliptic_longitude,tycho-oo-12,472,1595-03-20,,,,,nominal noon,2303709.9647314,reduction,4° 56′ 20″ ♓,60289/180,1
+assertion-v12-a8266f608f78b724d4f8,Venus,ecliptic_longitude,tycho-oo-12,474,1595-09-22,,,,,nominal noon,2303895.9647314,reduction,19° 29¼′ ♍,13559/80,1
+assertion-v13-330ad4e3ceea40aa4b07,Venus,ecliptic_longitude,tycho-oo-13,49,1596-02-23,,,,,nominal noon,2304049.9647314,reduction,3 23 ♈,203/60,1
+assertion-v13-462d0b4a5bd445682ce5,Venus,ecliptic_longitude,tycho-oo-13,50,1596-02-29,,,,,nominal noon,2304055.9647314,reduction,10 51⅚ ♈,3911/360,1/2
+assertion-v13-9de70e3fdd676aebc2c2,Venus,ecliptic_longitude,tycho-oo-13,50,1596-02-29,,,,,nominal noon,2304055.9647314,reduction,10 54⅙ ♈,785/72,1/2
+assertion-v13-b5683e3e13f70346b1d3,Venus,ecliptic_longitude,tycho-oo-13,50,1596-03-06,,,,,nominal noon,2304061.9647314,reduction,18 13⅓ ♈,164/9,1
+assertion-v13-9d5a8d1a59edbc685325,Venus,ecliptic_longitude,tycho-oo-13,51,1596-03-09,,,,,nominal noon,2304064.9647314,reduction,21 46⅚ ♈,7841/360,1
+assertion-v13-22449e02e9fe1c58e61f,Venus,ecliptic_longitude,tycho-oo-13,51,1596-03-14,,,,,nominal noon,2304069.9647314,reduction,28 5⅚ ♈,2023/72,1
+assertion-v13-dbcc878e2ddbc4f56c8d,Venus,ecliptic_longitude,tycho-oo-13,51,1596-04-26,,,,,nominal noon,2304112.9647314,reduction,20 7⅓ ♊,7211/90,1
+assertion-v13-1767e4198fb9a25048f1,Venus,ecliptic_longitude,tycho-oo-13,52,1596-06-04,,,,,nominal noon,2304151.9647314,reduction,5 26 30 ♌,15053/120,1
+assertion-v13-e38df5e05857f7543a8c,Venus,ecliptic_longitude,tycho-oo-13,52,1596-06-11,,,,,nominal noon,2304158.9647314,reduction,13 16 0 ♌,1999/15,1
+assertion-v13-6aa9ee4613e52e6bbc00,Venus,ecliptic_longitude,tycho-oo-13,53,1596-06-20,,,,,nominal noon,2304167.9647314,reduction,23 3⅚ ♌,51503/360,1
+assertion-v13-5ff72abcb6c34874aa30,Venus,ecliptic_longitude,tycho-oo-13,53,1596-07-02,,,,,nominal noon,2304179.9647314,reduction,5 36⅚ ♍,56021/360,1
+assertion-v13-776423298841303aeab6,Venus,ecliptic_longitude,tycho-oo-13,53,1596-07-05,,,,,nominal noon,2304182.9647314,reduction,8 43⅔ ♍,28571/180,1
+assertion-v13-7e632e875a9345f1eafb,Venus,ecliptic_longitude,tycho-oo-13,54,1596-07-09,,,,,nominal noon,2304186.9647314,reduction,12 44⅓ ♍,29293/180,1
+assertion-v13-1e4851d40525676926f8,Venus,ecliptic_longitude,tycho-oo-13,234,1600-02-22,,,,,nominal noon,2305509.9647314,reduction,16°28′35″ ♑,206263/720,1/2
+assertion-v13-71f327b2ea162ccf0dfc,Venus,ecliptic_longitude,tycho-oo-13,234,1600-02-22,,,assertion-v13-ee902aa211de311a0323,H. 8⅓,printed hour: source reduces the Sun back from noon to the observation,2305509.8119536,reduction,16°28′35″ ♑,206263/720,1/2
+assertion-v13-8427ea0f0d119afb81da,Venus,ecliptic_longitude,tycho-oo-13,273,1601-05-11,,,,,nominal noon,2305953.9647314,reduction,♋ 6°16′53″,346613/3600,1
+assertion-v13-2739bd17f510a977b3ca,Venus,ecliptic_longitude,tycho-oo-13,273,1601-05-28,,,,,nominal noon,2305970.9647314,reduction,22 6 54 ♋,22423/200,1

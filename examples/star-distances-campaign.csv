@@ -1,0 +1,127 @@
+id,page,day,figure,drawing_number,reference_star,target_plate,reference_plate,hip,reference_hip,flag,reference_flag,instrument,expression,arcseconds
+assertion-v11-b88d05ed6f5c20183476,341,1589-01-08,Ari,6,eye of Taurus,,Tau14,,21421,,1,,28° 7′,101220
+assertion-v11-356e52c258a36b483bae,341,1589-01-30,Ari,3,head of Andromeda,Ari3,And1,9884,677,1,1,,27° 7⅓′,97640
+assertion-v11-a64219b2d8350002fb23,341,1589-01-30,Ari,3,head of Andromeda,Ari3,And1,9884,677,1,1,,27° 7½′,97650
+assertion-v11-893aab2219d1fb5ffc61,341,1589-01-30,Ari,2,head of Andromeda,Ari2,And1,8903,677,1,1,,25° 24½′,91470
+assertion-v11-bddc3598217f1f8b7bca,341,1589-01-30,Ari,1,head of Andromeda,Ari1,And1,8832,677,1,1,,25° 49′,92940
+assertion-v11-2701e0b722875e4f065d,341,1589-01-30,Ari,1,head of Andromeda,Ari1,And1,8832,677,1,1,,25° 48⅚′,92930
+assertion-v11-7dcbb05ec917617712a8,341,1589-01-30,Ari,5,head of Andromeda,Ari6,And1,9110,677,1,1,,27° 21′,98460
+assertion-v11-1d29c74180e9d04b20fb,341,1589-01-30,Ari,5,head of Andromeda,Ari6,And1,9110,677,1,1,,27° 21½′,98490
+assertion-v11-a688018268953acdb775,341,1589-01-30,Ari,16,head of Andromeda,,And1,,677,,1,,27° 14¾′,98085
+assertion-v11-adb631e460390b0c35ac,341,1589-01-30,Ari,16,head of Andromeda,,And1,,677,,1,,27° 15½′,98130
+assertion-v11-e32787db79966c62bc7e,341,1589-01-30,Ari,3 vet.,head of Andromeda,,And1,,677,,1,,29° 10⅙′,105010
+assertion-v11-76de66774770a78ae0fe,341,1589-01-30,Ari,3 vet.,head of Andromeda,,And1,,677,,1,,29° 11′,105060
+assertion-v11-d6a3964702750a38c173,341,1589-01-30,Ari,4,head of Andromeda,Ari4,And1,10306,677,1,1,,30° 50⅚′,111050
+assertion-v11-a3dcb81125a3bc52042c,341,1589-01-30,Ari,4,head of Andromeda,Ari4,And1,10306,677,1,1,,30° 51′,111060
+assertion-v11-fd6b312d5ad95bb0d0c8,341,1589-01-30,Ari,6,head of Andromeda,,And1,,677,,1,,34° 32⅔′,124360
+assertion-v11-3c9e60c0b90656cf2709,341,1589-01-30,Ari,6,head of Andromeda,,And1,,677,,1,,34° 31⅚′,124310
+assertion-v11-65db0bab06a2f3185612,341,1589-01-30,Ari,15,head of Andromeda,,And1,,677,,1,,36° 1½′,129690
+assertion-v11-b7e9421a4c4cd047a86f,341,1589-01-30,Ari,15,head of Andromeda,,And1,,677,,1,,36° 2′,129720
+assertion-v11-62dc6ea2e97df129d6a8,341,1589-01-30,Ari,14,head of Andromeda,,And1,,677,,1,,38° 31′,138660
+assertion-v11-7d43ec8e945cb4c066c7,341,1589-01-30,Ari,14,head of Andromeda,,And1,,677,,1,,38° 30′,138600
+assertion-v11-6cb216cea8ae5045e30f,341,1589-01-30,Ari,13,head of Andromeda,,And1,,677,,1,,40° 4⅓′,144260
+assertion-v11-37a66a22cbb2b2f8377d,341,1589-01-30,Ari,13,head of Andromeda,,And1,,677,,1,,40° 5′,144300
+assertion-v11-d8b36c25bb86c9cbc987,341,1589-01-30,Ari,12,head of Andromeda,,And1,,677,,1,,38° 31′,138660
+assertion-v11-3f6126eb9410facb550f,341,1589-01-30,Ari,12,head of Andromeda,,And1,,677,,1,,38° 31⅔′,138700
+assertion-v11-9ef6dbb3016a270f82b4,341,1589-01-30,Ari,11,head of Andromeda,,And1,,677,,1,,39° 49′,143340
+assertion-v11-8611881f1e46986b945e,341,1589-01-30,Ari,7,head of Andromeda,Ari8,And1,13914,677,1,1,,39° 12′,141120
+assertion-v11-b3dc291fb9c10f38c977,341,1589-01-30,Ari,8,head of Andromeda,Ari9,And1,14838,677,1,1,,42° 28′,152880
+assertion-v11-57f2938a0e94434c9f2e,341,1589-01-30,Ari,8,head of Andromeda,Ari9,And1,14838,677,1,1,,42° 27½′,152850
+assertion-v11-30414a9c918a7123830e,341,1589-01-30,Ari,9,head of Andromeda,Ari10,And1,15110,677,1,1,,42° 44⅚′,153890
+assertion-v11-31a4fa776164dcba1edd,341,1589-01-30,Ari,9,head of Andromeda,Ari10,And1,15110,677,1,1,,42° 45½′,153930
+assertion-v11-57aee2ccd6746c7eb6b9,341,1589-01-30,Ari,10,head of Andromeda,Ari11,And1,15627,677,1,1,,44° 3⅓′,158600
+assertion-v11-d9e958c045d2c07202d0,354,1589-02-10,Leo,1,lower head of Gemini,Leo1,Gem2,46146,37826,1,1,new trigonal sextant,22° 3′,79380
+assertion-v11-f1b3528ced48e7aacb61,354,1589-02-10,Leo,1,lower head of Gemini,Leo1,Gem2,46146,37826,1,1,new trigonal sextant,22° 2¾′,79365
+assertion-v11-c49bebb29a7cbc81422d,354,1589-02-10,Leo,2,lower head of Gemini,Leo2,Gem2,46750,37826,1,1,new trigonal sextant,24° 23′,87780
+assertion-v11-4b2be0db7a1c61058452,354,1589-02-10,Leo,2,lower head of Gemini,Leo2,Gem2,46750,37826,1,1,new trigonal sextant,24° 23½′,87810
+assertion-v11-e598a31bc1c3524ba097,354,1589-02-10,Leo,4,lower head of Gemini,Leo4,Gem2,47908,37826,1,1,new trigonal sextant,27° 16⅚′,98210
+assertion-v11-a8e60f5c4bb39251c2c5,354,1589-02-10,Leo,4,lower head of Gemini,Leo4,Gem2,47908,37826,1,1,new trigonal sextant,27° 17′,98220
+assertion-v11-0ecc4b5fbf2189369459,354,1589-02-10,Leo,3,lower head of Gemini,Leo3,Gem2,48455,37826,1,1,new trigonal sextant,28° 18½′,101910
+assertion-v11-3687d040db579a16d4c7,354,1589-02-10,Leo,3,lower head of Gemini,Leo3,Gem2,48455,37826,1,1,new trigonal sextant,28° 18¾′,101925
+assertion-v11-0a43dbe24d0c467233f9,354,1589-02-10,Leo,5,lower head of Gemini,Leo5,Gem2,50335,37826,1,1,new trigonal sextant,34° 11′,123060
+assertion-v11-b2ad77be63ec8778739e,354,1589-02-10,Leo,6,lower head of Gemini,Leo6,Gem2,50583,37826,1,1,new trigonal sextant,35° 59′,129540
+assertion-v11-5d1b00af5910624ba947,354,1589-02-10,Leo,6,lower head of Gemini,Leo6,Gem2,50583,37826,1,1,new trigonal sextant,35° 58⅚′,129530
+assertion-v11-7e56edff9094a854aa4a,354,1589-02-10,Leo,7,Canis Minor,Leo7,CMi2,49583,37279,1,1,new trigonal sextant,37° 58′,136680
+assertion-v11-def0e26eaddc039ea8a5,354,1589-02-10,Leo,8,Canis Minor,Leo8,CMi2,49669,37279,1,1,new trigonal sextant,37° 20′,134400
+assertion-v11-994274a8cad97d2d7b77,354,1589-02-10,Leo,13,Canis Minor,Leo13,CMi2,47508,37279,1,1,new trigonal sextant,30° 25′,109500
+assertion-v11-d3802db51b1c8479603b,354,1589-02-10,Leo,13,Canis Minor,Leo13,CMi2,47508,37279,1,1,new trigonal sextant,30° 25⅙′,109510
+assertion-v11-e1d9bb755300f23a364b,354,1589-02-10,Leo,15,Canis Minor,Leo15,CMi2,51624,37279,1,1,new trigonal sextant,43° 5′,155100
+assertion-v11-2f70e1469e6af1c87d6f,354,1589-02-10,Leo,15,Canis Minor,Leo15,CMi2,51624,37279,1,1,new trigonal sextant,43° 5⅙′,155110
+assertion-v11-5bee162f5a727f2d1e30,354,1589-02-10,Leo,23,Canis Minor,Leo23,CMi2,55642,37279,1,1,new trigonal sextant,55° 41′,200460
+assertion-v11-97d2a0fd08368b556aa1,354,1589-02-10,Leo,23,Canis Minor,Leo23,CMi2,55642,37279,1,1,new trigonal sextant,55° 41⅓′,200480
+assertion-v11-353bce8870cae5080bb0,354,1589-02-10,Leo,22,Canis Minor,Leo22,CMi2,55016,37279,1,1,new trigonal sextant,53° 34′,192840
+assertion-v11-5b152e2e5ebe636e9861,354,1589-02-10,Leo,22,Canis Minor,Leo22,CMi2,55016,37279,1,1,new trigonal sextant,53° 34½′,192870
+assertion-v11-86fefc85d2305c2bf2ca,354,1589-02-10,Leo,20,Canis Minor,Leo20,CMi2,54872,37279,1,1,new trigonal sextant,54° 5¾′,194745
+assertion-v11-306ec6222bd4a3848a6e,354,1589-02-10,Leo,20,Canis Minor,Leo20,CMi2,54872,37279,1,1,new trigonal sextant,54° 6′,194760
+assertion-v11-d8e0edcc954c535e32cc,354,1589-02-10,Leo,19,Canis Minor,Leo19,CMi2,53954,37279,1,1,new trigonal sextant,51° 20¼′,184815
+assertion-v11-978a19348a5daee3b875,354,1589-02-10,Leo,19,Canis Minor,Leo19,CMi2,53954,37279,1,1,new trigonal sextant,51° 20½′,184830
+assertion-v11-dbf18745bc7e1e2efa3f,354,1589-02-10,Leo,9,Canis Minor,Leo9,CMi2,49637,37279,1,1,new trigonal sextant,37° 0′,133200
+assertion-v11-c366025b6a5c67fe91ad,354,1589-02-10,Leo,27,heart of Leo,Leo27,Leo8,57632,49669,1,1,new trigonal sextant,24° 37′,88620
+assertion-v11-dc1bbc6cadee52739cd5,354,1589-02-10,Leo,27,heart of Leo,Leo27,Leo8,57632,49669,1,1,new trigonal sextant,24° 37½′,88650
+assertion-v11-c9c29aff3a13ea301cf8,358,1589-03-14,Vir,1,northern scale-pan of Libra,Vir1,Lib3,57328,74785,1,1,,55° 36½′,200190
+assertion-v11-43683316f47d04c7766a,358,1589-03-14,Vir,1,northern scale-pan of Libra,Vir1,Lib3,57328,74785,1,1,,55° 36¾′,200205
+assertion-v11-82d13f0e138af2fb5925,358,1589-03-14,Vir,2,northern scale-pan of Libra,Vir2,Lib3,57380,74785,1,1,,55° 0′,198000
+assertion-v11-d87648e83e6229cbf0a0,358,1589-03-14,Vir,2,northern scale-pan of Libra,Vir2,Lib3,57380,74785,1,1,,54° 59½′,197970
+assertion-v11-283a59623596d33e0f95,358,1589-03-14,Vir,4,northern scale-pan of Libra,Vir4,Lib3,58590,74785,1,1,,51° 25′,185100
+assertion-v11-6fc4e88a4b90ee81631c,358,1589-03-14,Vir,4,northern scale-pan of Libra,Vir4,Lib3,58590,74785,1,1,,51° 25⅓′,185120
+assertion-v11-d4c61f0f3dd571f5f824,358,1589-03-14,Vir,3,northern scale-pan of Libra,Vir3,Lib3,58948,74785,1,1,,51° 2¼′,183735
+assertion-v11-cccef2b50c830aeb8f95,358,1589-03-14,Vir,3,northern scale-pan of Libra,Vir3,Lib3,58948,74785,1,1,,51° 2¾′,183765
+assertion-v11-5201be093531347a43d6,358,1589-03-14,Vir,5,northern scale-pan of Libra,Vir5,Lib3,57757,74785,1,1,,52° 40½′,189630
+assertion-v11-d3293736b328d81d26e9,358,1589-03-14,Vir,6,northern scale-pan of Libra,Vir6,Lib3,60129,74785,1,1,,44° 55′,161700
+assertion-v11-81d8e2a555d5812ca2ca,358,1589-03-14,Vir,6,northern scale-pan of Libra,Vir6,Lib3,60129,74785,1,1,,44° 55⅙′,161710
+assertion-v11-35f8854032bc1ddf991a,358,1589-03-14,Vir,7,northern scale-pan of Libra,Vir7,Lib3,61941,74785,1,1,,39° 23¾′,141825
+assertion-v11-aaf0be5ac04a6fa682ec,358,1589-03-14,Vir,7,northern scale-pan of Libra,Vir7,Lib3,61941,74785,1,1,,39° 23½′,141810
+assertion-v11-5d6e13c8c5ca50c68e10,358,1589-03-14,Vir,9,northern scale-pan of Libra,,Lib3,,74785,,1,,31° 43½′,114210
+assertion-v11-88649b616d79d68043f9,358,1589-03-14,Vir,9,northern scale-pan of Libra,,Lib3,,74785,,1,,31° 43¾′,114225
+assertion-v11-19c644d783f72bfd7877,358,1589-03-14,Vir,16,northern scale-pan of Libra,Vir9,Lib3,64238,74785,1,1,,26° 13′,94380
+assertion-v11-16bd4c76d7f36215da3a,358,1589-03-14,Vir,16,northern scale-pan of Libra,Vir9,Lib3,64238,74785,1,1,,26° 13¾′,94425
+assertion-v11-5c0e65578630c26ddf25,358,1589-03-14,Vir,33,northern scale-pan of Libra,Vir28,Lib3,60172,74785,1,1,,50° 49′,182940
+assertion-v11-39e480f6d1d76f3eae08,358,1589-03-14,Vir,33,northern scale-pan of Libra,Vir28,Lib3,60172,74785,1,1,,50° 49¼′,182955
+assertion-v11-c224df9d2d3ba5b0915d,358,1589-03-14,Vir,10,northern scale-pan of Libra,Vir10,Lib3,63090,74785,1,1,,37° 26′,134760
+assertion-v11-2919acbce358a77db769,358,1589-03-14,Vir,10,northern scale-pan of Libra,Vir10,Lib3,63090,74785,1,1,,37° 26½′,134790
+assertion-v11-84d3aa712847451a3280,358,1589-03-14,Vir,29,northern scale-pan of Libra,,Lib3,,74785,,1,,48° 57′,176220
+assertion-v11-758d7e15638c2419b876,358,1589-03-14,Vir,29,northern scale-pan of Libra,,Lib3,,74785,,1,,48° 57¾′,176265
+assertion-v11-932b2833d1ca35d96f30,358,1589-03-14,Vir,28,northern scale-pan of Libra,,Lib3,,74785,,1,,45° 47½′,164850
+assertion-v11-9bd2474330e64d428481,358,1589-03-14,Vir,28,northern scale-pan of Libra,,Lib3,,74785,,1,,45° 47¼′,164835
+assertion-v11-35620bfdf79dec23dc3e,358,1589-03-14,Vir,11,northern scale-pan of Libra,,Lib3,,74785,,1,,43° 18⅓′,155900
+assertion-v11-d7de0dd7b445ee04f043,358,1589-03-14,Vir,11,northern scale-pan of Libra,,Lib3,,74785,,1,,43° 18½′,155910
+assertion-v11-2206872a4683cbe743fa,358,1589-03-14,Vir,12,northern scale-pan of Libra,,Lib3,,74785,,1,,41° 21½′,148890
+assertion-v11-03246dc77cdffe2f4506,358,1589-03-14,Vir,12,northern scale-pan of Libra,,Lib3,,74785,,1,,41° 22′,148920
+assertion-v11-c3bb61001e6d20c67fdf,359,1589-03-14,Vir,29¹,northern scale-pan of Libra,,Lib3,,74785,,1,,41° 51½′,150690
+assertion-v11-a24223cad0dca480b56a,359,1589-03-14,Vir,29¹,northern scale-pan of Libra,,Lib3,,74785,,1,,41° 52¼′,150735
+assertion-v11-fa126772c98fe026f638,359,1589-03-14,Vir,13,northern scale-pan of Libra,Vir13,Lib3,63608,74785,1,1,,39° 9′,140940
+assertion-v11-c2a44f2794a6801e21b8,359,1589-03-14,Vir,13,northern scale-pan of Libra,Vir13,Lib3,63608,74785,1,1,,39° 9⅙′,140950
+assertion-v11-0e8ebd1fc36f218f495d,359,1589-03-14,Vir,30,northern scale-pan of Libra,,Lib3,,74785,,1,,35° 17½′,127050
+assertion-v11-ea8b705b0ed609dcdf1e,359,1589-03-14,Vir,30,northern scale-pan of Libra,,Lib3,,74785,,1,,35° 17¾′,127065
+assertion-v11-fff820b5962c5bd6d256,359,1589-03-14,Vir,31,northern scale-pan of Libra,,Lib3,,74785,,1,,33° 16′,119760
+assertion-v11-1e2da4268cd16a04c46b,359,1589-03-14,Vir,31,northern scale-pan of Libra,,Lib3,,74785,,1,,33° 15½′,119730
+assertion-v11-77010b0ddedc3de86ea4,359,1589-03-14,Vir,32,northern scale-pan of Libra,,Lib3,,74785,,1,,28° 45′,103500
+assertion-v11-1ad128f412d7ae25e871,359,1589-03-14,Vir,8,northern scale-pan of Libra,,Lib3,,74785,,1,,34° 35′,124500
+assertion-v11-112cf31e69f2fb94fe2b,359,1589-03-14,Vir,8,northern scale-pan of Libra,,Lib3,,74785,,1,,34° 36′,124560
+assertion-v11-2465c73b7a51bacc3d48,359,1589-03-14,Vir,19,northern scale-pan of Libra,,Lib3,,74785,,1,,25° 39′,92340
+assertion-v11-2e916b36fe865a37a100,359,1589-03-14,Vir,19,northern scale-pan of Libra,,Lib3,,74785,,1,,25° 40′,92400
+assertion-v11-c30e4bad5c92ca4d0f26,359,1589-03-14,Vir,18,northern scale-pan of Libra,,Lib3,,74785,,1,,23° 34′,84840
+assertion-v11-ba7ba44d2fd9b5ab0a44,359,1589-03-14,Vir,18,northern scale-pan of Libra,,Lib3,,74785,,1,,23° 33′,84780
+assertion-v11-2d4a8832edeefba1a8ed,359,1589-03-14,Vir,15,northern scale-pan of Libra,,Lib3,,74785,,1,,26° 57′,97020
+assertion-v11-d877a3a88d82323b2a71,359,1589-03-14,Vir,15,northern scale-pan of Libra,,Lib3,,74785,,1,,26° 56¾′,97005
+assertion-v11-74865d803227ff5f59e4,359,1589-03-14,Vir,21²,northern scale-pan of Libra,,Lib3,,74785,,1,,21° 54′,78840
+assertion-v11-3b3491dca6a35e5a180c,359,1589-03-14,Vir,21²,northern scale-pan of Libra,,Lib3,,74785,,1,,21° 54¾′,78885
+assertion-v11-000fd09d7afc0cc84bad,359,1589-03-14,Vir,34,northern scale-pan of Libra,,Lib3,,74785,,1,,21° 43¾′,78225
+assertion-v11-95575001aad7b0308c7c,365,1589-10-03,Aqr,6,lower horn of Capricorn,Aqr6,,104459,,1,,,12° 18′,44280
+assertion-v11-1117d6916b8f38b29e8b,365,1589-10-03,Aqr,6,lower horn of Capricorn,Aqr6,,104459,,1,,,12° 19′,44340
+assertion-v11-af1bc2d6b1fce6cf9321,365,1589-10-03,Aqr,5,lower horn of Capricorn,Aqr5,,106786,,1,,,20° 3¾′,72225
+assertion-v11-dc86ad955029b05daee2,365,1589-10-03,Aqr,5,lower horn of Capricorn,Aqr5,,106786,,1,,,20° 4⅙′,72250
+assertion-v11-d643dabc743e75fb1f8f,365,1589-10-03,Aqr,3,lower horn of Capricorn,,,,,,,,28° 13½′,101610
+assertion-v11-1f823ab030d8c3c5f92f,365,1589-10-03,Aqr,3,lower horn of Capricorn,,,,,,,,28° 14′,101640
+assertion-v11-815d338fab184c04d5c0,365,1589-10-03,Aqr,16,lower horn of Capricorn,Aqr16,,109139,,1,,,25° 33½′,92010
+assertion-v11-fb071acb173326cac4cc,365,1589-10-03,Aqr,16,lower horn of Capricorn,Aqr16,,109139,,1,,,25° 34′,92040
+assertion-v11-ca4a5aa5864fc9b09970,365,1589-10-03,Aqr,13,lower horn of Capricorn,,,,,,,,29° 13′,105180
+assertion-v11-334e7c95c18d166bec56,365,1589-10-03,Aqr,13,lower horn of Capricorn,,,,,,,,29° 13⅔′,105220
+assertion-v11-a6a11579008b2ad942fa,365,1589-10-03,Aqr,24,left shoulder of Aquarius,,Aqr4,,106278,,1,,20° 15⅚′,72950
+assertion-v11-755ae6cc49a911144de0,365,1589-10-03,Aqr,24,left shoulder of Aquarius,,Aqr4,,106278,,1,,20° 16⅙′,72970
+assertion-v11-1a0421b6efaac87da5d2,365,1589-10-03,Aqr,15,left shoulder of Aquarius,Aqr15,Aqr4,111123,106278,1,1,,15° 29½′,55770
+assertion-v11-26d0901fac2766a01342,365,1589-10-03,Aqr,15,left shoulder of Aquarius,Aqr15,Aqr4,111123,106278,1,1,,15° 30′,55800
+assertion-v11-3c4269c6662f02d34c93,365,1589-10-03,Aqr,19,left shoulder of Aquarius,Aqr18,Aqr4,112716,106278,1,1,,20° 49′,74940
+assertion-v11-f0dde6b926f4a3b12ccc,365,1589-10-03,Aqr,19,left shoulder of Aquarius,Aqr18,Aqr4,112716,106278,1,1,,20° 49¾′,74985
+assertion-v11-056d009f6d3887754a35,365,1589-10-03,Aqr,18,left shoulder of Aquarius,,Aqr4,,106278,,1,,22° 46⅚′,82010
+assertion-v11-85ece3e5769a419d467a,365,1589-10-03,Aqr,18,left shoulder of Aquarius,,Aqr4,,106278,,1,,22° 47′,82020

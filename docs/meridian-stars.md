@@ -12,9 +12,9 @@ latitude and to his place for Spica. The
 [plain-language guide](plain-language.md) explains the terms.
 
 The study starts from the altitudes of fixed stars in the logs, volumes X to
-XIII of the *Opera Omnia*. Of 1,487 with an exact value, 426 stand under a
-heading that puts the star on the meridian, and 186 of those name one of 25
-stars in full and carry one complete date through 1596. All are in volumes
+XIII of the *Opera Omnia*. Of 1,509 exact altitudes under fixed-star subjects,
+428 stand under a heading that puts the star on the meridian. The Hven sample
+contains 178 readings of 25 stars named in full on 68 dates through 1596. All are in volumes
 [XI](https://arsastronomica.com/works/tycho-brahe-thesaurus-observationum-tomus-secundus/)
 and
 [XII](https://arsastronomica.com/works/tycho-brahe-thesaurus-observationum-tomus-tertius/).
@@ -122,6 +122,7 @@ Readings were left out for these reasons:
 | No single complete date | 8 |
 | Dated after 1596 | 5 |
 | The heading times one star by another | 4 |
+| The log quotes Copernicus’s 1525 observation at Frombork | 1 |
 
 Sirius, Procyon, and Castor are not on the list. Each moves in an orbit about
 a companion, so a present-day proper motion does not carry its place back
@@ -139,8 +140,8 @@ star, such as the feet of Erichthonius and the bend of Cassiopeia.
 3. The modern altitude is that of the crossing at the modern latitude of
    Uraniborg, 55° 54′ 28″, raised by Bennett’s refraction for air at 10 °C and
    1,010 hPa.
-4. A reading more than 10′ from the modern altitude is set aside.
-5. The readings of a star on one night count as one value, their mean.
+4. Each selected Hven altitude enters the comparison. The readings of a star
+   on one night count as one value, their mean.
 
 The first run showed rows far from the modern altitude, and three rules were
 added to the selection after it. Each reads a heading and none reads a value.
@@ -151,12 +152,20 @@ readings, XI, pp. 219–224). A heading that names another star of the same
 figure, the northern eye of Taurus or the lowest of three in the Vulture, is
 not the catalog’s star (two readings).
 
-Eight readings are then set aside under rule 4. Seven are declinations by the
-armillae that the catalog files as altitudes: two of Spica (XI, p. 97), three
-of the left shoulder of Aquarius (p. 99), and two of Capella (p. 301). In each
-table the middle column says “declination”, and the catalog does not yet hold
-that column. The eighth is an altitude of 27° 0′ under a heading that begins
-“In the year 1525 at Frombork” (XI, p. 125).
+The instrument columns identify seven entries formerly typed as altitudes
+as declinations. They comprise two of Spica (XI, p. 97), three of the left
+shoulder of Aquarius (p. 99), and two of Capella (p. 301). A separate row
+records a meridian altitude of Spica of 27° 0′ and explicitly credits
+Copernicus at Frombork in 1525, at a pole height of 54° 22¼′. November 8,
+1586, dates the log entry quoting this observation (XI, p. 125). The
+quotation supplies only the year for the observation itself.
+
+The 178-reading calculation assumes upper culmination where the heading
+leaves it open. For nine readings of four circumpolar stars, both crossings
+are geometrically visible and the review found no direction in the source.
+Using only the 169 readings with a stated or unique visible crossing gives
+88 star-nights, with mean observed minus modern altitude −19″ ± 3″ and
+median −18″. [Sensitivity to the crossing](figures/meridian-stars-summary.csv)
 
 ## The stars and the Sun
 
@@ -287,16 +296,55 @@ Tycho’s table stands within 13″ of Bennett’s at 10 °C on all seven lines.
 of the seven readings show 23″ to 41″ less refraction than Bennett’s at 10 °C,
 which is about the amount by which the stars between 25° and 45° stand low.
 
-## Limits
+## The instrument columns and the armillae
 
-- Two hundred meridian altitudes stand under shortened names and are not
-  used. Their stars are named in the section headings of the logs, which the
-  catalog does not yet carry down to each row.
-- The catalog does not yet hold the middle column of the logs’ three-column
-  tables, which names the instrument. Only 34 of the 178 readings name one in
-  their heading, so the study cannot yet divide the stars by instrument as the
-  Sun’s study does. “By the steel” is counted with the steel instrument and
-  “by the revolving” with the revolving quadrant.
+The log frequently gives the star in the first column, the instrument in the
+second, and the angle in the third. The second column can also change the
+quantity being measured. In XI, p. 97, two meridian altitudes of Spica are
+followed by a declination with the armillae and a second declination taken
+with the other sight. Carrying the original heading through both lines
+would turn the declinations into altitudes.
+
+The extension reviews 409 candidate readings from the earlier catalog,
+including the 200 under shortened names and 23 under other names left out
+of the original selection.
+It follows explicit declination labels to adjacent rows as well. Of 432
+distinct quantities in the resulting table, 271 Hven meridian altitudes have
+an identified star, suitable motion and a usable culmination. Of these 102
+come from the earlier exclusions. A star that never comes above the horizon
+at lower culmination has only one visible meridian crossing. A circumpolar
+star can cross twice, so an unqualified “meridian altitude” remains open
+when the text leaves the crossing unspecified. [Reviewed quantities and instrument assignments](../examples/meridian-stars-reviewed.csv)
+
+| Instrument | Altitudes compared | Median observed less modern, after refraction |
+| --- | ---: | ---: |
+| Revolving quadrant | 70 | −0.43′ |
+| Steel quadrant | 54 | −0.21′ |
+| Mural quadrant | 15 | −0.14′ |
+| Sextant | 14 | −0.47′ |
+| Tychonic quadrant | 12 | −0.55′ |
+| New sextant | 11 | −0.15′ |
+
+These are medians by reading, including repetitions. The median for all
+271 altitudes is −0.25′. By year the medians are −0.11′ (47 readings, 1586),
+−0.21′ (64, 1587), −0.15′ (36, 1588) and −0.30′ (103, 1589). No year
+after 1589 contributes more than ten. Instrument names are retained when
+supplied by a heading or the corresponding instrument cell.
+
+Thirty declinations can be compared as angular distances from the equator,
+including 22 explicitly attributed to armillae. The latter have a median
+observed minus modern difference of +0.29′. On 12 dates the same star has
+both an armillary reading and a usable altitude. Taking the median of each
+method for each star and date, the armillae give an absolute declination
+0.34′ greater in the median. This uses the same site latitude and standard
+air as the altitude comparison. The log does not supply atmospheric
+conditions for these pairs. [Reproduce the comparisons by reading, instrument and year](../examples/star_log_extensions.py)
+
+```sh
+python examples/star_log_extensions.py --catalog downloads/tychonides.sqlite --output results
+```
+
+## Limits of the original selection
 - The stars are winter nights: 159 of the 178 readings fall between December
   and April. The Sun stands above 45° at noon only from spring to autumn, so
   the stars and the Sun of one band of altitude are of different seasons.
@@ -315,8 +363,8 @@ which is about the amount by which the stars between 25° and 45° stand low.
 ## Inputs and reproduction
 
 The [selection script](../examples/meridian_stars_select.py) reads
-[Tychonides 1.4.7](https://github.com/sweisman/tychonides/releases/tag/tychonides-1.4.7)
-and writes the [186 readings](../examples/meridian-stars-altitudes.csv), the
+[Tychonides 1.4.8](https://github.com/sweisman/tychonides/releases/tag/tychonides-1.4.8)
+and writes the [178 readings](../examples/meridian-stars-altitudes.csv), the
 [readings left out](../examples/meridian-stars-excluded.csv) with the reason
 for each, and
 [Tycho’s three values for Spica and the pole](../examples/meridian-stars-inputs.csv)

@@ -1,0 +1,98 @@
+day,segment,assumed_limb,anchor_id,clock_id,clock_lead_minutes
+1586-11-06,after clock set,as stated,assertion-v11-e6f7d6fa978f05a48842,assertion-v11-38694eceff278461033a,-1.97
+1586-11-06,after clock set,as stated,assertion-v11-8838af42968c3a915575,assertion-v11-9dca2e9f13e888f53f3b,-1.779
+1586-11-06,after clock set,as stated,assertion-v11-d2c51656bb5567bfda79,assertion-v11-ca43f551ce33737d2319,-2.066
+1586-11-06,after clock set,as stated,assertion-v11-0d6e7b38b195aaf71c41,assertion-v11-d1953c4008496e752ca8,-1.555
+1586-11-06,after clock set,as stated,assertion-v11-4204f3b58181f576aba9,assertion-v11-fa88abb756b289e7eea2,-1.608
+1586-12-07,afternoon,as stated,assertion-v11-0ba0b2647619de337d63,assertion-v11-39b0ee40fe07c0b51583,-4.511
+1586-12-07,afternoon,as stated,assertion-v11-d57fb22cea5c66821d52,assertion-v11-eeea1bf3073095bcf206,-4.455
+1586-12-07,afternoon,as stated,assertion-v11-c5f67342e3a3f5a4e201,assertion-v11-fad2df27a324a1d83064,-4.571
+1587-08-18,morning,as stated,assertion-v11-040feefe19d5902e1698,assertion-v11-6547853aa4dd2cf1b750,0.217
+1592-08-20,morning,as stated,assertion-v12-ec0a9a6f0abb6f035521,assertion-v12-ec0a9a6f0abb6f035521,0.513
+1595-02-06,evening,as stated,assertion-v12-396cc7638aa1dae9fcbe,assertion-v12-396cc7638aa1dae9fcbe,6.597
+1595-02-12,after setback,as stated,assertion-v12-5af697cfee9521ac3ab1,assertion-v12-1cd6122d1e350f294da9,3.519
+1595-02-12,after setback,as stated,assertion-v12-b6d39008d5dfb2861167,assertion-v12-31402518fb835b5e0abc,0.723
+1595-02-12,after setback,as stated,assertion-v12-d99a666aabd577fc653d,assertion-v12-48a06992347b77c77c71,1.143
+1595-02-12,after setback,as stated,assertion-v12-5732187563ce3fc2bd79,assertion-v12-48e41327eb7a2df409b8,0.759
+1595-02-12,after setback,as stated,assertion-v12-0fc9210174d6b2345270,assertion-v12-7a99bd8f383d794d80db,1.673
+1595-02-12,after setback,as stated,assertion-v12-5c9e0e122823717fc122,assertion-v12-899f17d600201dc73f00,1.407
+1595-02-12,after setback,as stated,assertion-v12-10baeb002bc081128ed1,assertion-v12-95c48807b6a9f6b00035,1.831
+1595-02-12,after setback,as stated,assertion-v12-edfab459818760a11699,assertion-v12-9fc0d1e21048c8cf66b6,1.741
+1595-02-12,after setback,as stated,assertion-v12-7c4c6c1bef1a7c0866f5,assertion-v12-a6a6b8d632f6a8987db4,2.116
+1595-02-12,after setback,as stated,assertion-v12-8be8a78f677fb119a046,assertion-v12-cad54f1d02ae8de2f3ec,0.755
+1595-02-12,after setback,as stated,assertion-v12-f1456c5e4c798fa1a854,assertion-v12-f87346333cb0d6dbb08f,1.061
+1595-02-12,before setback,as stated,assertion-v12-38629c43c3132600420c,assertion-v12-0155813c672e54a1c739,1.48
+1595-02-12,before setback,as stated,assertion-v12-173f6e46aac363eb91ac,assertion-v12-12c5d04855de3ee76147,3.84
+1595-02-12,before setback,as stated,assertion-v12-b7a9468f8cf49034d778,assertion-v12-180cff8156cf4bca3493,4.153
+1595-02-12,before setback,as stated,assertion-v12-2bcb23de682dab825d98,assertion-v12-1a7b7efda874465af946,2.113
+1595-02-12,before setback,as stated,assertion-v12-c888e9643e089c0f2c60,assertion-v12-1b0c9ad96421d9f48185,3.961
+1595-02-12,before setback,as stated,assertion-v12-58c4fa5fe0e02cc453c0,assertion-v12-1e33f6c6b33583f8f3ea,4.295
+1595-02-12,before setback,as stated,assertion-v12-21aed2861296539807a5,assertion-v12-21aed2861296539807a5,4.16
+1595-02-12,before setback,as stated,assertion-v12-47f89bfe22837fda811f,assertion-v12-21e6bfa126b75f2b6c36,1.502
+1595-02-12,before setback,as stated,assertion-v12-df0afd02f085183aecaa,assertion-v12-293cf419ee45d7a22232,1.866
+1595-02-12,before setback,as stated,assertion-v12-f14afc004ef0802fda51,assertion-v12-338f43d40e3c0c3ff747,4.162
+1595-02-12,before setback,as stated,assertion-v12-6ce7603fc5ebe85d962b,assertion-v12-3a66e058ab82e1f456de,1.25
+1595-02-12,before setback,as stated,assertion-v12-b347fdfad639adca8c97,assertion-v12-3a736c793ff7912c1434,2.356
+1595-02-12,before setback,as stated,assertion-v12-bb1de208406fb9bc14c8,assertion-v12-3b63c2f7c3be7e692aae,0.694
+1595-02-12,before setback,as stated,assertion-v12-d65092f5c80e1a4eba95,assertion-v12-523b1675b5782bde9610,1.815
+1595-02-12,before setback,as stated,assertion-v12-56c36a016b84bf31ed56,assertion-v12-70c9348a52840f82f59b,3.51
+1595-02-12,before setback,as stated,assertion-v12-171753e98399e250932d,assertion-v12-760359683381e6f26278,0.815
+1595-02-12,before setback,as stated,assertion-v12-04c7a5cec7fb07d3a14d,assertion-v12-80098376cfb73100016f,1.007
+1595-02-12,before setback,as stated,assertion-v12-f5ab37c49896810c8a6e,assertion-v12-9d1c597934cc9d80b965,1.974
+1595-02-12,before setback,as stated,assertion-v12-dd35dbf553e15dd704e1,assertion-v12-b707a3feb0a6aab6138a,4.129
+1595-02-12,before setback,as stated,assertion-v12-22db2e61f43020f44fbe,assertion-v12-b812219fd603865479ec,1.876
+1595-02-12,before setback,as stated,assertion-v12-da61d8f2f7f549b6d40f,assertion-v12-db231f4f9c248213629a,4.523
+1595-02-12,before setback,as stated,assertion-v12-cb7979e640e23ec59835,assertion-v12-dce46d76dc4a286a23e4,0.905
+1595-02-12,before setback,as stated,assertion-v12-1e56bea17c76106175b8,assertion-v12-f4b25c276e01c853d24b,0.719
+1595-02-12,before setback,as stated,assertion-v12-c303f63b58a4c3a954b3,assertion-v12-f76035be7e9daf75800e,1.319
+1595-02-12,before setback,as stated,assertion-v12-39d14e615560942c7b67,assertion-v12-fbccc9efb43d40e792d1,3.937
+1595-02-12,before setback,as stated,assertion-v12-ef52c5c5202f8ad05b48,assertion-v12-fd0ae69e14767e7811da,2.939
+1595-02-13,after setback,as stated,assertion-v12-9558c6453eb9fd7f453d,assertion-v12-06c403d9332b0ecc4fde,-1.532
+1595-02-13,after setback,as stated,assertion-v12-a33fc74de557203c90be,assertion-v12-311c0b7102b8adcda482,-0.921
+1595-02-13,after setback,as stated,assertion-v12-9e026846ef1308987c95,assertion-v12-3edf2df09be947db0b6d,-0.938
+1595-02-13,after setback,as stated,assertion-v12-b2f74eeff53466896143,assertion-v12-44dc4e7d4c0db394b98f,-0.774
+1595-02-13,after setback,as stated,assertion-v12-49a0ace3fa157439b269,assertion-v12-46447eea9be7bdb9c126,-1.18
+1595-02-13,after setback,as stated,assertion-v12-f91d1b6aac0746e336f0,assertion-v12-5065abb6426b27d4776e,-0.84
+1595-02-13,after setback,as stated,assertion-v12-33ab6b69b490b6780b4a,assertion-v12-66ef7a2548f4cbc74221,-1.379
+1595-02-13,after setback,as stated,assertion-v12-46183f636622e5fd8613,assertion-v12-79944bfb98abeab110bc,-1.557
+1595-02-13,after setback,as stated,assertion-v12-62614d915dbeeb1697cb,assertion-v12-7cd87d40b6c9f4428207,-2.023
+1595-02-13,after setback,as stated,assertion-v12-490c490a486abcda939b,assertion-v12-7fb447427394f5d2c5c7,-1.431
+1595-02-13,after setback,as stated,assertion-v12-924762e0fd2dfe5b4cad,assertion-v12-b544f957e627669f8bb7,-0.887
+1595-02-13,after setback,as stated,assertion-v12-ca3f8222d5c85b2fe4c7,assertion-v12-c08d995d0e8549ee8654,-0.71
+1595-02-13,after setback,as stated,assertion-v12-07e6b88b67dc1b2017a1,assertion-v12-e2322bd9c15c39083271,-0.802
+1595-02-13,after setback,as stated,assertion-v12-1d8ad15d9d59a2cae61d,assertion-v12-f971250820cd43b817a9,-1.597
+1595-02-13,before setback,as stated,assertion-v12-6919284c46d80e4aad50,assertion-v12-12a636275fac2c9053f8,8.711
+1595-02-13,before setback,as stated,assertion-v12-1f85db5333dcd9b588b2,assertion-v12-1f85db5333dcd9b588b2,9.775
+1595-02-13,before setback,as stated,assertion-v12-47fea927ba7d17186189,assertion-v12-2c34de212d6941f7b407,5.754
+1595-02-13,before setback,as stated,assertion-v12-68027e7ba06004b5d5a4,assertion-v12-64bf4454e7529ad2895b,5.427
+1595-02-13,before setback,as stated,assertion-v12-95a96b701b1721ca39c1,assertion-v12-69dafd25e5819c60cbb7,4.077
+1595-02-13,before setback,as stated,assertion-v12-13697f641a4074eb45cc,assertion-v12-738a25e6673788efa957,4.992
+1595-02-13,before setback,as stated,assertion-v12-38021e176625615e44fc,assertion-v12-73bdb540d4c02f57cc5f,5.568
+1595-02-13,before setback,as stated,assertion-v12-42c56bb699366e44b22b,assertion-v12-a6181c5b58acf551fb53,8.493
+1595-02-13,before setback,as stated,assertion-v12-9e6f7c7321e7a5f934ce,assertion-v12-acd1a964076e2972f6bf,5.28
+1595-02-13,before setback,as stated,assertion-v12-a4b61dd5ef5706f0d10f,assertion-v12-b21622b104288aa60455,9.516
+1595-02-13,before setback,as stated,assertion-v12-5700419283313b7d0d42,assertion-v12-b219100fba897c1370f1,7.409
+1595-02-13,before setback,as stated,assertion-v12-ec336ab2f97627565072,assertion-v12-bbd1e9055f30f7c62759,8.384
+1595-02-13,before setback,as stated,assertion-v12-1f33e399635ea9aea628,assertion-v12-c37ff31b81a32d46b101,4.844
+1595-02-13,before setback,as stated,assertion-v12-abaea14eb0e1f862bfb6,assertion-v12-c92345a1350d8b954603,5.014
+1595-02-13,before setback,as stated,assertion-v12-b65f61f401895ed5f07c,assertion-v12-f2d20b53fa6c3df75c14,4.32
+1595-02-13,before setback,as stated,assertion-v12-46849e4b685a27d4a604,assertion-v12-f7c599738fb25a5869f7,9.277
+1595-10-14,morning,eastern,assertion-v12-94d1630bf438ccea0526,assertion-v12-31af48065d70dd635da4,-0.574
+1595-10-14,morning,eastern,assertion-v12-f65588fe36836d1688bd,assertion-v12-6d54ff96cb3e76ebeab9,-0.399
+1595-10-14,morning,eastern,assertion-v12-cc20182243478492b01a,assertion-v12-d52e3648586b7108140e,-0.233
+1595-10-14,morning,centre,assertion-v12-94d1630bf438ccea0526,assertion-v12-31af48065d70dd635da4,0.983
+1595-10-14,morning,centre,assertion-v12-f65588fe36836d1688bd,assertion-v12-6d54ff96cb3e76ebeab9,1.16
+1595-10-14,morning,centre,assertion-v12-cc20182243478492b01a,assertion-v12-d52e3648586b7108140e,1.327
+1595-10-14,morning,western,assertion-v12-94d1630bf438ccea0526,assertion-v12-31af48065d70dd635da4,2.056
+1595-10-14,morning,western,assertion-v12-f65588fe36836d1688bd,assertion-v12-6d54ff96cb3e76ebeab9,2.238
+1595-10-14,morning,western,assertion-v12-cc20182243478492b01a,assertion-v12-d52e3648586b7108140e,2.406
+1595-10-15,morning,as stated,assertion-v12-0d9816e9a3c2bc37e7fd,assertion-v12-1112dabacd49a9f8a0e0,3.712
+1595-10-15,morning,as stated,assertion-v12-735798e82f5fb4dfccb7,assertion-v12-131dd4fb6008d81656e7,2.276
+1595-10-15,morning,as stated,assertion-v12-098e6e1df708f9273154,assertion-v12-397ef6b98b9779a8cf3a,3.25
+1595-10-15,morning,as stated,assertion-v12-e351815eb1e04549f3e3,assertion-v12-ac9ae2077b1ea635aa1c,-10.255
+1595-10-15,morning,as stated,assertion-v12-6fd12b8609e1183b76c4,assertion-v12-ecbc65faa31e4fd26fef,3.551
+1595-10-16,morning,as stated,assertion-v12-ac53a182f1551f04b306,assertion-v12-0f6c87d3305743b223be,2.544
+1595-10-16,morning,as stated,assertion-v12-cc0e6c941c27cfea3ff9,assertion-v12-3c9b970d1c40a2b68afe,2.498
+1595-10-16,morning,as stated,assertion-v12-688daf3d0bd207854c0a,assertion-v12-4a25d0864f39d5679cd8,2.344
+1595-10-16,morning,as stated,assertion-v12-8a9f12c6c02e63aa95d1,assertion-v12-9e450df3fad663714ddf,2.707
+1595-10-16,morning,as stated,assertion-v12-5bd7eb61afeb854ca804,assertion-v12-be2aea35c2c52c406eea,1.914

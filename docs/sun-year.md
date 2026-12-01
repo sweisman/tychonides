@@ -293,11 +293,10 @@ give each entry as printed, with what its own page has beside it.
 - **The errors of the medians understate the uncertainty.** They come from the
   scatter of the days and do not include a shift shared by a year or an
   instrument.
-- **Only labeled meridian readings are taken.** Another 1,496 dated altitudes
-  of the Sun are
-  [listed with the reason](../examples/sun-year-altitudes-excluded.csv) they
-  are left out: 1,294 carry no label that names the meridian, 179 are not
-  instrument readings, and 23 have no single label. These include the [Sun’s altitude at moonset in Tübingen](maestlin-eclipse.md). Altitudes dated after 1596
+- **Only labeled meridian readings are taken.** The exclusions cover 1,504
+  dated solar altitudes. For 1,302 the label omits the meridian, 179 carry
+  another role, and 23 have no single observation label. These include the
+  Sun’s altitude at moonset in Tübingen. [Exclusions by date and reason](../examples/sun-year-altitudes-excluded.csv) · [Mästlin’s eclipse](maestlin-eclipse.md). Altitudes dated after 1596
   are outside the study, because Tycho left Hven in 1597.
 - **Tycho’s correction is one printed set.** The parallax and the table of
   solar refraction come from the *Progymnasmata*. The table is read by linear

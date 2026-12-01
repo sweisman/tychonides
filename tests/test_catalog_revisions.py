@@ -323,6 +323,50 @@ class ProjectionTests(DatabaseCase):
 
 
 class ReadingRevisionTests(DatabaseCase):
+    def test_retyping_a_previously_unassigned_clock_preserves_its_seconds(self):
+        db = self.database()
+        key = reading("clock")
+        components = encoded({"hour": "2", "minute": "93/2"})
+        normalized = encoded(dict(status="exact", unit="second_of_time", magnitude="9990"))
+        db.execute(
+            """UPDATE interpretations SET quantity='unclassified_time',status='exact',
+               components_json=?,normalized_json=?,value_exact=? WHERE quantity_id=?""",
+            (components, normalized, "9990", key),
+        )
+        before = dict(
+            quantity="unclassified_time",
+            subject="observing clock",
+            reference=None,
+            role="recorded_clock",
+        )
+        decision = dict(
+            quantity_id=key,
+            source_id=SOURCE,
+            edition_sha256=EDITIONS[SOURCE]["sha256"],
+            source_expression="2^h^ 46½^m^",
+            printed_page=12,
+            version=0,
+            previous=before,
+            revised=dict(before, quantity="recorded_clock"),
+            basis=dict(
+                kind="printed_table_column",
+                label="2^h^ 46½^m^",
+                lines=[5],
+                statement="The observing row gives this time beside its measured angle.",
+            ),
+        )
+        db.execute("UPDATE interpretations SET value_exact='9900' WHERE quantity_id=?", (key,))
+        with self.assertRaisesRegex(ValueError, "cannot change the printed value"):
+            apply_reading_revisions(db, [decision], EDITIONS)
+        db.execute("UPDATE interpretations SET value_exact='9990' WHERE quantity_id=?", (key,))
+        apply_reading_revisions(db, [decision], EDITIONS)
+        self.assertEqual(
+            db.execute(
+                "SELECT quantity,unit,value_exact FROM catalogue WHERE id=?", (key,)
+            ).fetchone(),
+            ("recorded_clock", "second_of_time", "9990"),
+        )
+
     def test_retyping_uses_the_flags_of_the_selected_interpretation(self):
         db = self.database()
         identifier = reading("result")

@@ -10,9 +10,7 @@ assertion-v11-5a42d4e4fa4d282a2cdb,1586-01-15,tycho-oo-11,94,heart of Leo,alf Le
 assertion-v11-70714c99b9f509da0036,1586-01-15,tycho-oo-11,94,tail of Leo,bet Leo,57632,upper,south,,50.98333,16.87701,48.4,50.98259,2.7,25.6,kept
 assertion-v11-f73e4ed56197ea40c26f,1586-01-15,tycho-oo-11,94,heart of Leo,alf Leo,49669,upper,south,,48.05417,13.94600,53.7,48.05304,4.0,24.3,kept
 assertion-v11-10c0733b703a067b8c54,1586-01-15,tycho-oo-11,97,Spica,alf Vir,65474,upper,south,,25.14583,-8.97325,126.4,25.15399,-29.4,57.7,kept
-assertion-v11-6d7c929ed7f283d4f083,1586-01-15,tycho-oo-11,97,Spica,alf Vir,65474,upper,south,,8.93333,-8.97325,126.4,25.15399,-58394.4,58655.6,set aside: more than 10′ from the modern altitude
 assertion-v11-84db2e467b2db14d4e73,1586-01-15,tycho-oo-11,97,Vindemiatrix,eps Vir,63608,upper,south,,47.31667,13.20053,55.1,47.30797,31.3,-3.0,kept
-assertion-v11-a98ef17783319f4e705a,1586-01-15,tycho-oo-11,97,Spica,alf Vir,65474,upper,south,,8.92917,-8.97325,126.4,25.15399,-58409.4,58670.7,set aside: more than 10′ from the modern altitude
 assertion-v11-bbf770febaab91694153,1586-01-15,tycho-oo-11,97,Vindemiatrix,eps Vir,63608,upper,south,,47.30000,13.20053,55.1,47.30797,-28.7,57.0,kept
 assertion-v11-fb1ee9e3d0017cacc413,1586-01-15,tycho-oo-11,97,Spica,alf Vir,65474,upper,south,,25.15417,-8.97325,126.4,25.15399,0.6,27.7,kept
 assertion-v11-51c907ae5079e7f8e195,1586-01-15,tycho-oo-11,102,fixed star,alf Boo,69673,upper,south,revolving quadrant,55.47500,21.37266,41.1,55.47621,-4.3,32.6,kept
@@ -35,16 +33,12 @@ assertion-v11-43968118f36b6bd3e2e5,1586-09-23,tycho-oo-11,107,breast of Cygnus,g
 assertion-v11-712c312594a753d327b0,1586-09-23,tycho-oo-11,107,mouth of Pegasus,eps Peg,107315,upper,south,,42.15278,8.02900,65.9,42.13945,48.0,-19.7,kept
 assertion-v11-e8b7bf529793e4a55284,1586-09-23,tycho-oo-11,107,fixed star,alf And,677,upper,south,quadrant,60.92500,26.81063,33.2,60.91200,46.8,-18.5,kept
 assertion-v11-fffbf552c5aa82a27ea6,1586-09-23,tycho-oo-11,107,fixed star,alf UMi,11767,upper,north,quadrant,58.85000,87.06639,36.1,58.85150,-5.4,22.9,kept
-assertion-v11-aa3a1cf5f90466188955,1586-09-27,tycho-oo-11,99,left shoulder of Aquarius,bet Aqr,106278,upper,south,,7.31667,-7.33415,117.6,26.79066,-70106.4,70447.2,set aside: more than 10′ from the modern altitude
 assertion-v11-d5db476d61586928f9e0,1586-09-27,tycho-oo-11,99,left shoulder of Aquarius,bet Aqr,106278,upper,south,,26.77222,-7.33415,117.6,26.79066,-66.4,94.8,kept
 assertion-v11-89921665b23dcfe5c897,1586-09-27,tycho-oo-11,107,mouth of Pegasus,eps Peg,107315,upper,south,,42.12500,8.02904,65.9,42.13950,-52.2,80.5,kept
-assertion-v11-0353c5b5a1e1345c3ac0,1586-09-30,tycho-oo-11,99,left shoulder of Aquarius,bet Aqr,106278,upper,south,,7.31667,-7.33421,117.6,26.79061,-70106.2,70447.0,set aside: more than 10′ from the modern altitude
 assertion-v11-58325cbd13f4d95571e3,1586-09-30,tycho-oo-11,99,left shoulder of Aquarius,bet Aqr,106278,upper,south,,26.76250,-7.33421,117.6,26.79061,-101.2,129.6,kept
-assertion-v11-6d08d9625055bdf296ba,1586-09-30,tycho-oo-11,99,left shoulder of Aquarius,bet Aqr,106278,upper,south,,7.32083,-7.33421,117.6,26.79061,-70091.2,70431.8,set aside: more than 10′ from the modern altitude
 assertion-v11-1e9154c480e2fe74cb89,1586-11-08,tycho-oo-11,93,lower head of Gemini,bet Gem,37826,upper,south,,63.03333,28.93427,30.4,63.03485,-5.5,33.8,kept
 assertion-v11-4a5ac41881049796263a,1586-11-08,tycho-oo-11,96,heart of Leo,alf Leo,49669,upper,south,,48.07083,13.94434,53.7,48.05139,70.0,-41.7,kept
 assertion-v11-ae1c86ab89e8fa5bacd5,1586-11-08,tycho-oo-11,96,heart of Leo,alf Leo,49669,upper,south,,48.05000,13.94434,53.7,48.05139,-5.0,33.3,kept
-assertion-v11-0a681b927072952e0a44,1586-11-08,tycho-oo-11,125,Spica,alf Vir,65474,upper,south,,27.00000,-8.97452,126.4,25.15272,6650.2,-6631.7,set aside: more than 10′ from the modern altitude
 assertion-v11-aa01ee4c6843513e6a70,1586-11-16,tycho-oo-11,50,bright star of Aries,alf Ari,9884,upper,south,,55.57500,21.46613,40.9,55.56964,19.3,9.0,kept
 assertion-v11-12e246315723553f5579,1587-01-01,tycho-oo-11,237,Arcturus,alf Boo,69673,upper,south,,55.46250,21.36861,41.1,55.47216,-34.8,63.1,kept
 assertion-v11-e5ec3d6b0c4aa5e678ce,1587-01-01,tycho-oo-11,237,Arcturus,alf Boo,69673,upper,south,,55.46667,21.36861,41.1,55.47216,-19.8,48.1,kept
@@ -89,9 +83,7 @@ assertion-v11-4a3f49621a00a30a4869,1588-02-06,tycho-oo-11,294,eye of Taurus,alf 
 assertion-v11-4f44a9890280ac1bfbe2,1588-02-06,tycho-oo-11,294,eye of Taurus,alf Tau,21421,upper,south,,49.69722,15.59615,50.6,49.70236,-18.5,46.8,kept
 assertion-v11-8a8d3d0e8ef782a901bf,1588-02-07,tycho-oo-11,294,eye of Taurus,alf Tau,21421,upper,south,,49.70000,15.59613,50.6,49.70233,-8.4,36.7,kept
 assertion-v11-b795240fecd32800b330,1588-02-07,tycho-oo-11,294,eye of Taurus,alf Tau,21421,upper,south,,49.70000,15.59613,50.6,49.70233,-8.4,36.7,kept
-assertion-v11-1df7e7468707b36bac41,1588-02-12,tycho-oo-11,301,fixed star,alf Aur,24608,upper,south,,45.48056,45.46758,11.0,79.56276,-122695.9,122772.0,set aside: more than 10′ from the modern altitude
 assertion-v11-529eb55c0ba5435a8f62,1588-02-12,tycho-oo-11,301,fixed star,alf Aur,24608,upper,south,,79.56111,45.46758,11.0,79.56276,-5.9,34.2,kept
-assertion-v11-dc694fe83d3365a6b130,1588-02-12,tycho-oo-11,301,fixed star,alf Aur,24608,upper,south,,45.48333,45.46758,11.0,79.56276,-122685.9,122762.0,set aside: more than 10′ from the modern altitude
 assertion-v11-e9fe9258332f2933af48,1588-02-12,tycho-oo-11,301,fixed star,alf Aur,24608,upper,south,,79.56667,45.46758,11.0,79.56276,14.1,14.2,kept
 assertion-v11-4684229683f4b93e3fe2,1588-02-20,tycho-oo-11,296,Spica,alf Vir,65474,upper,south,,25.13194,-8.98430,126.4,25.14295,-39.6,68.0,kept
 assertion-v11-7602e4b5b56e25f92b04,1588-02-20,tycho-oo-11,296,Spica,alf Vir,65474,upper,south,,25.13333,-8.98430,126.4,25.14295,-34.6,63.0,kept
