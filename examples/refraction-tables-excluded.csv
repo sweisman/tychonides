@@ -1,9 +1,9 @@
-author,source_id,printed_page,body,entries,reason
-Longomontanus,longomontanus-astronomia-danica,285,Moon,46,no altitude argument recorded
-Longomontanus,longomontanus-astronomia-danica,285,Sun,46,no altitude argument recorded
-Longomontanus,longomontanus-astronomia-danica,285,fixed stars,21,no altitude argument recorded
-Tycho,brahe-progymnasmata-erara,,Moon,47,no altitude argument recorded
-Tycho,brahe-progymnasmata-erara,79,Sun,2,no altitude argument recorded
-"Tycho, as printed by Riccioli",riccioli-astronomia-reformata,57,Moon,46,no altitude argument recorded
-"Tycho, as printed by Riccioli",riccioli-astronomia-reformata,57,Sun,48,no altitude argument recorded
-"Tycho, as printed by Riccioli",riccioli-astronomia-reformata,57,fixed stars,23,no altitude argument recorded
+author,source_id,printed_page,body,entries,reason,quantity_id,expression,altitude_id,altitude_degrees,panel
+Tycho,brahe-progymnasmata-erara,79,Sun,1,prose estimate of atmospheric variation,assertion-sbrahe-progymnasmata-erara-51866a13a99dcb3a7ce4,half a minute,,,
+Tycho,brahe-progymnasmata-erara,79,Sun,1,prose estimate of atmospheric variation,assertion-sbrahe-progymnasmata-erara-6badb1fd48e044d06de1,whole one,,,
+Tycho,brahe-progymnasmata-erara,,Moon,1,printed correction incomplete at 30 degrees (panel 2),assertion-sbrahe-progymnasmata-erara-1c6c5c6572cca4b6721e,1′ 4[?]″,assertion-sbrahe-progymnasmata-erara-12aa8712b42b0bbf09de,30,2
+"Tycho, as printed by Riccioli",riccioli-astronomia-reformata,57,Sun,1,prose report or rule outside the table,assertion-sriccioli-astronomia-reformata-0375fb0c73b0d0a5a16e,15′,,,
+"Tycho, as printed by Riccioli",riccioli-astronomia-reformata,57,fixed stars,1,prose report or rule outside the table,assertion-sriccioli-astronomia-reformata-2860dc25e618996c5cb6,5′ ½,,,
+"Tycho, as printed by Riccioli",riccioli-astronomia-reformata,57,Sun,1,prose report or rule outside the table,assertion-sriccioli-astronomia-reformata-df5f3c411d58aa34cad7,20′,,,
+"Tycho, as printed by Riccioli",riccioli-astronomia-reformata,57,fixed stars,1,prose report or rule outside the table,assertion-sriccioli-astronomia-reformata-f0bb7adef7bbdae791f9,2′ ⅓ [?],,,
+"Tycho, as printed by Riccioli",riccioli-astronomia-reformata,57,fixed stars,1,prose report or rule outside the table,assertion-sriccioli-astronomia-reformata-fb95db5cadd303f9ee62,4′ ½,,,

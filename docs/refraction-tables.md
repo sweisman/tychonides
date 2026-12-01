@@ -1,20 +1,17 @@
 # Historical refraction tables against modern refraction
 
 **In plain terms.** Air bends light, so everything near the horizon looks
-higher than it is. Tycho and Riccioli printed tables of how much to take off.
-This study sets those tables beside a modern formula. It also works out how
+higher than it is. Tycho, Longomontanus, and Riccioli printed tables of how
+much to take off. We compare 583 entries at their printed altitudes and trace
+which of Tycho’s values appear in the later books. We also work out how
 the 3′ parallax Tycho assumed for the Sun relates to his solar table and to
 Riccioli’s. The [plain-language guide](plain-language.md) explains the terms.
 
-No observation enters this study. It compares printed tables with a formula.
-Whether the tables match the refraction Tycho observed is a separate question
-that needs his altitude readings.
-
-Tycho corrected his altitudes with printed refraction tables: one for the Sun
-and one for the fixed stars. Riccioli later printed tables for the Sun, the
-Moon, and the stars in three seasons. This study sets each table entry beside a
-modern refraction formula at the same altitude.
-[*Progymnasmata*, pp. 79 and 280](https://arsastronomica.com/works/tycho-brahe-astronomiae-instauratae-progymnasmata/) · [*Astronomia Reformata*, p. 47](https://arsastronomica.com/works/giovanni-battista-riccioli-astronomia-reformata/)
+In June 1589 Tycho’s observers measured the Sun through the day for this very
+purpose. At 7° his two sights give 5′11″ and 5′29″ by his own method. The
+solar table gives 12′45″. The companion study follows the readings from the
+quadrant to Tycho’s procedure and to two later astronomers’ reductions.
+[The solar refraction experiment of June 1589](refraction-solstice.md)
 
 ![Printed refraction tables and their difference from modern refraction](figures/refraction-tables.png)
 
@@ -50,16 +47,37 @@ air (−10 °C, 1030 hPa). The black line is standard air (10 °C, 1010 hPa).
 - **Above 20° his star altitudes carry no refraction correction.** Modern
   refraction there falls from 2′42″ at 20° to 1′00″ at 45°.
 
-## Riccioli’s tables follow Tycho’s
+## Tycho’s tables in the later books
+
+Longomontanus prints 46 solar, 46 lunar, and 21 stellar entries on p. 285.
+Riccioli reprints the same three series on p. 57. For the Sun and stars, 65
+of Longomontanus’s 67 entries agree with Tycho’s. At 5° he gives 14′13″ for
+the Sun against Tycho’s 14′30″. At 19° he gives 1′00″ for the stars against
+Tycho’s 0′30″. Riccioli’s reprint agrees with Tycho in all 67 places.
+[*Astronomia Danica*, p. 285](https://arsastronomica.com/works/longomontanus-astronomia-danica/) · [*Astronomia Reformata*, p. 57](https://arsastronomica.com/works/giovanni-battista-riccioli-astronomia-reformata/)
+
+Tycho’s lunar table occupies three panels. The catalog edition gives two
+readings at 15°, 8′09″ at the foot of the first panel and 8′00″ at the head
+of the second. Both later books give 8′00″. At 22°, Tycho and Longomontanus
+give 4′35″ and Riccioli gives 4′25″. At 30°, the last figure at the foot of
+Tycho’s middle panel is indistinct in the Zürich copy. The third panel starts
+with a legible 1′45″, which Longomontanus also gives. Riccioli gives 1′40″.
+Each legible edition reading enters the comparison separately. The incomplete
+cell keeps its altitude and identity in the exclusions. The catalog leaves
+the lunar page field blank. The page number 124 is visible above the table
+in the Zürich copy. [Tycho’s printed p. 124](https://www.e-rara.ch/i3f/v20/84335/full/1200,/0/default.jpg) · [Each pair of readings](figures/refraction-tables-transmission.csv) · [Exclusions](../examples/refraction-tables-excluded.csv)
+
+## Riccioli’s seasonal tables
 
 Riccioli’s equinoctial solar table equals Tycho’s solar table less Tycho’s own
 solar parallax in altitude. From 0° to 24° the two agree within 1.1″ at every
 degree except 7°, where they differ by 6.6″. At 25° and 26°, where that
 difference would be negative, Riccioli prints zero. The
 [derivation check](figures/refraction-tables-derivation.csv) lists every
-altitude. The agreement suggests how the table was built. Riccioli’s text has
-not been read for this study, so the derivation is an inference from the
-numbers.
+altitude. Riccioli distinguishes simple refraction from the refraction with
+parallax that Tycho tabulated. He credits his Table 40 to observations by
+Tycho, other observers, and himself. The numerical comparison alone cannot
+identify how he combined them for each entry. [*Astronomia Reformata*, book I, chapters XIV–XV and Table 40](https://arsastronomica.com/works/giovanni-battista-riccioli-astronomia-reformata/)
 
 For the Sun, his winter values exceed his summer values by 7% at the horizon,
 19% at 5°, and 41% at 15°. A 25 °C change in air temperature changes modern
@@ -69,35 +87,34 @@ therefore grows with altitude in a way temperature alone does not produce. The
 
 One entry breaks its table’s sequence. The summer fixed-star value at 10° is
 7′38″, above the 7′06″ at 9° and the 6′11″ at 11°. It is kept as the catalog
-gives it and [listed](figures/refraction-tables-sequence.csv) for a check
-against the printed page.
+and the final edition give it. [Sequence check](figures/refraction-tables-sequence.csv)
 
 ## Limits
 
-- **This compares printed tables, not observed refraction.** It does not test
-  the altitudes from which the tables were made. A
-  [separate study](refraction-logs.md) measures the refraction in the series
-  that Tycho observed for Spica in 1586 and for the Sun in March 1587.
+- **Observed refraction varies across sessions.** The log supplies separate
+  campaigns for Spica in 1586 and for the Sun in March 1587 and June 1589.
+  [Spica and the March Sun](refraction-logs.md) · [The June solstice](refraction-solstice.md)
 - **The modern values use Bennett’s formula for apparent altitude.** The
   conditions at Uraniborg and Bologna on any night are unknown, and the band
   shows how much they matter. Each table’s argument is taken as apparent
   altitude.
-- **Several tables cannot be used yet.** The catalog holds Tycho’s lunar table,
-  Longomontanus’s three tables, and Riccioli’s reprint of Tycho’s tables, 277
-  entries in all, without the altitude that belongs to each entry. Two entries
-  of Tycho’s solar table are in the same state. An altitude is never supplied
-  from the order of the entries, so these are
-  [listed and left out](../examples/refraction-tables-excluded.csv).
+- **The column identifies the altitude.** For 274 cells we matched the printed
+  row and panel to the catalog identity of the altitude. The pairs yield 273
+  exact corrections and one incomplete reading. Seven further catalog entries
+  on these pages describe atmospheric variation, other observers’ results, or
+  a rule in the prose. [Argument and correction identities](../examples/refraction-table-arguments.csv)
 
 ## Inputs and reproduction
 
 The [selection script](../examples/refraction_select.py) reads
-[Tychonides 1.4.6](https://github.com/sweisman/tychonides/releases/tag/tychonides-1.4.6)
+[Tychonides 1.4.8](https://github.com/sweisman/tychonides/releases/tag/tychonides-1.4.8)
 and writes the [table entries](../examples/refraction-tables.csv) with their
 catalog identities. The [analysis script](../examples/refraction_tables.py)
 writes the [entry-by-entry comparison](figures/refraction-tables-comparison.csv),
 the [summary](figures/refraction-tables-summary.csv), the checks linked above,
-and the figure. It runs offline and needs NumPy for the tables and Matplotlib
+and the figure. The summary leaves the single-value field at 15° blank for
+Tycho’s Moon. The entry-by-entry file gives both readings with their panel
+numbers. The script runs offline and needs NumPy for the tables and Matplotlib
 for the figure.
 
 Modern refraction is `R = 60 cot(h + 7.31/(h + 4.4))` arcseconds for apparent

@@ -68,6 +68,8 @@ def compare(tables):
                 "altitude_degrees": row["altitude_degrees"],
                 "expression": row["expression"],
                 "quantity_id": row["quantity_id"],
+                "altitude_id": row["altitude_id"],
+                "panel": row["panel"],
                 "table_arcseconds": f"{printed[index]:.1f}",
                 "modern_arcseconds": f"{modern[index]:.1f}",
                 "table_minus_modern_arcseconds": f"{difference[index]:.1f}",
@@ -93,7 +95,7 @@ def compare(tables):
         for check in CHECK_ALTITUDES:
             at = np.flatnonzero(altitude == check)
             line[f"difference_at_{check}_arcseconds"] = (
-                f"{difference[at[0]]:.1f}" if len(at) else ""
+                f"{difference[at[0]]:.1f}" if len(at) == 1 else ""
             )
         summary.append(line)
     return comparison, summary
@@ -152,7 +154,7 @@ def sequence_breaks(tables):
     lines = []
     for (author, body, season), rows in tables.items():
         for lower, row in pairwise(rows):
-            if row["refraction"] > lower["refraction"]:
+            if row["altitude"] > lower["altitude"] and row["refraction"] > lower["refraction"]:
                 lines.append(
                     {
                         "author": author,
@@ -165,6 +167,35 @@ def sequence_breaks(tables):
                         "quantity_id": row["quantity_id"],
                     }
                 )
+    return lines
+
+
+def transmission(tables):
+    """Compare every later entry with each exact Tycho reading at its printed altitude."""
+    lines = []
+    for author in ("Longomontanus", "Tycho, as printed by Riccioli"):
+        for body in ("Sun", "Moon", "fixed stars"):
+            originals = tables[("Tycho", body, "")]
+            for later in tables[(author, body, "")]:
+                for original in originals:
+                    if original["altitude_degrees"] != later["altitude_degrees"]:
+                        continue
+                    lines.append(
+                        {
+                            "author": author,
+                            "body": body,
+                            "altitude_degrees": later["altitude_degrees"],
+                            "tycho_id": original["quantity_id"],
+                            "tycho_panel": original["panel"],
+                            "later_id": later["quantity_id"],
+                            "tycho_arcseconds": original["refraction_arcseconds_exact"],
+                            "later_arcseconds": later["refraction_arcseconds_exact"],
+                            "later_minus_tycho_arcseconds": str(
+                                Fraction(later["refraction_arcseconds_exact"])
+                                - Fraction(original["refraction_arcseconds_exact"])
+                            ),
+                        }
+                    )
     return lines
 
 
@@ -185,6 +216,7 @@ def write_tables(output):
     write_csv(output / "refraction-tables-seasons.csv", seasonal(tables))
     write_csv(output / "refraction-tables-derivation.csv", derivation_check(tables))
     write_csv(output / "refraction-tables-sequence.csv", sequence_breaks(tables))
+    write_csv(output / "refraction-tables-transmission.csv", transmission(tables))
     return tables
 
 
@@ -192,6 +224,7 @@ def plot(plt, output, tables):
     shown = (
         (("Tycho", "Sun", ""), "Tycho, Sun", "#984481", "o"),
         (("Tycho", "fixed stars", ""), "Tycho, fixed stars", "#07678a", "s"),
+        (("Tycho", "Moon", ""), "Tycho, Moon", "#57479a", "+"),
         (("Riccioli", "Sun", "equinoctial"), "Riccioli, Sun, equinoctial", "#996019", "^"),
         (
             ("Riccioli", "fixed stars", "equinoctial"),

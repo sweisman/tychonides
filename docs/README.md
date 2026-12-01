@@ -73,7 +73,8 @@ the extraction pipeline.
 | [The Earth’s shadow measured in lunar eclipses](eclipse-shadow.md) | The shadow from Tycho’s listed eclipse magnitudes, from the eclipses timed in his logs, and from the timings of the eclipse of 1642, beside his table and the modern shadow. |
 | [The equation of time in Tycho’s eclipses of the Moon](equation-of-time.md) | The hours Tycho printed for 21 eclipses of the Moon and the phases timed in his logs beside the modern moments, his table of the equation of time beside the modern one, and the rule of his second table, which Longomontanus adopts, tested on the eclipses. |
 | [The obliquity of the ecliptic from Pytheas to Riccioli](obliquity-history.md) | The obliquities in Riccioli’s table of authors beside the modern obliquity of each year, with his corrections. |
-| [Historical refraction tables against modern refraction](refraction-tables.md) | The printed tables of Tycho and Riccioli beside a modern formula, entry by entry. |
+| [Historical refraction tables against modern refraction](refraction-tables.md) | Tycho’s solar, lunar, and stellar tables in three books, and Riccioli’s seasonal tables beside a modern formula. |
+| [The solar refraction experiment of June 1589](refraction-solstice.md) | Tycho’s two methods applied to 59 measured altitudes, with Riccioli’s and Cassini’s calculations. |
 | [Refraction in Tycho’s series for the Sun and for Spica](refraction-logs.md) | The refraction that Tycho’s own series of 1586 and 1587 show for Spica and for the Sun, beside his two tables and modern refraction. |
 | [Mars, Jupiter, and Saturn corrections](planetary-parallax-comparisons.md) | Recorded parallax and refraction corrections beside modern distances and refraction. |
 | [Mercury and Venus parallax](mercury-venus-parallax.md) | Historical reductions and the 1590 Venus experiment under historical and modern assumptions. |

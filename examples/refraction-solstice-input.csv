@@ -1,0 +1,385 @@
+series,row,field,quantity_id,printed_page,expression,arcseconds_exact
+Log June 11 noon,1,altitude,assertion-v11-d1111b158bae3a44d417,320,57° 35′ 30″,207330
+Log June 11 noon,1,first_declination,assertion-v11-b7c373e78b6899f28909,320,23° 29′ 50″,84590
+Log June 11 noon,1,second_declination,assertion-v11-8184fb243002cd46a715,320,23° 29′ 45″,84585
+Log June 12 noon,1,altitude,assertion-v11-153e417589e2f60fcdea,321,57° 35′ 30″,207330
+Log June 12 noon,1,first_declination,assertion-v11-d3a7b03603d6d9e3eb4a,321,23° 29⅚′,84590
+Log June 12 noon,1,second_declination,assertion-v11-da8e9e848a19950fdd20,321,23° 30′,84600
+Log June 11 afternoon,1,first_declination,assertion-v11-7e7e3ecb4658ab89fe3d,320,23° 29¾′,84585
+Log June 11 afternoon,1,second_declination,assertion-v11-bed0881093f49fbce62a,320,23° 29⅚′,84590
+Log June 11 afternoon,1,altitude,assertion-v11-52da4fa752306cdccbf9,320,35° 2½′,126150
+Log June 11 afternoon,1,azimuth,assertion-v11-6bcf92987bc8d2b771f9,320,80° 40′,290400
+Log June 11 afternoon,2,first_declination,assertion-v11-1b649032b0613f74ca5e,320,23° 29¾′,84585
+Log June 11 afternoon,2,second_declination,assertion-v11-84a64e1b2d9f42f15f2b,320,23° 29⅔′,84580
+Log June 11 afternoon,2,altitude,assertion-v11-c05538aabe97f78be354,320,33° 22½′,120150
+Log June 11 afternoon,2,azimuth,assertion-v11-79b1e76bc5778f395c9c,320,83° 10′,299400
+Log June 11 afternoon,3,first_declination,assertion-v11-77b0a7fb9b6ad75928e6,320,23° 29¾′,84585
+Log June 11 afternoon,3,second_declination,assertion-v11-8681377d8e3823b8fb10,320,23° 29⅔′,84580
+Log June 11 afternoon,3,altitude,assertion-v11-a2fa1c1b06e2c23172ca,320,30° 13¾′,108825
+Log June 11 afternoon,3,azimuth,assertion-v11-5ff2f3a3384a196db866,320,87° 50′,316200
+Log June 11 afternoon,4,first_declination,assertion-v11-a8da31f7ce023a66183a,320,23° 29⅔′,84580
+Log June 11 afternoon,4,second_declination,assertion-v11-fdac49381f5f682fa625,320,23° 29¾′,84585
+Log June 11 afternoon,4,altitude,assertion-v11-71301b9088298be68eab,320,29° 13′,105180
+Log June 11 afternoon,4,azimuth,assertion-v11-0e770845af1a4aee2661,320,89° 38′,322680
+Log June 11 afternoon,5,first_declination,assertion-v11-0dc1b282d392eb98f7cb,320,23° 29¾′,84585
+Log June 11 afternoon,5,altitude,assertion-v11-5c92f5523f67883c8cc0,320,27° 10½′,97830
+Log June 11 afternoon,5,azimuth,assertion-v11-213fc96307c4076b2ec7,320,92° 37′,333420
+Log June 11 afternoon,6,first_declination,assertion-v11-6fac04137349e93a4985,320,23° 29¾′,84585
+Log June 11 afternoon,6,second_declination,assertion-v11-c5234dcedb63fb0a9386,320,23° 29⅚′,84590
+Log June 11 afternoon,6,altitude,assertion-v11-d8d3fefc4a5a54623434,320,20⅚°,75000
+Log June 11 afternoon,7,first_declination,assertion-v11-7228ab3d5714bf337d22,320,23° 30′,84600
+Log June 11 afternoon,7,second_declination,assertion-v11-4873897cb0408dfbca39,320,23° 30⅓′,84620
+Log June 11 afternoon,7,altitude,assertion-v11-a6958e8002f9a77d9838,320,18¾°,67500
+Log June 11 afternoon,8,first_declination,assertion-v11-2eb89d5c12988c3f3948,320,23° 30½′,84630
+Log June 11 afternoon,8,second_declination,assertion-v11-db1e37f2bf795c43b92e,320,23° 30′,84600
+Log June 11 afternoon,8,altitude,assertion-v11-e02f5639b0019e409c60,320,17° 10′,61800
+Log June 11 afternoon,9,first_declination,assertion-v11-a8be7db1967cd4b06b0e,320,23° 30¼′,84615
+Log June 11 afternoon,9,second_declination,assertion-v11-0300ab96ee9b54f7c6fc,320,23° 30⅔′,84640
+Log June 11 afternoon,9,altitude,assertion-v11-1da18a12308e28f01aa7,320,15° 54′,57240
+Log June 11 afternoon,10,first_declination,assertion-v11-92e96c2bd94728b38933,320,23° 30⅔′,84640
+Log June 11 afternoon,10,second_declination,assertion-v11-835de2f7032b20cd53e7,320,23° 30⅓′,84620
+Log June 11 afternoon,10,altitude,assertion-v11-cc533f0fed9c4b8d4dfa,320,13° 44½′,49470
+Log June 11 afternoon,11,first_declination,assertion-v11-4dc3707c487dba984085,320,23° 32¼′,84735
+Log June 11 afternoon,11,second_declination,assertion-v11-52376432dd3fd06b8aa7,320,23° 31⅚′,84710
+Log June 11 afternoon,11,altitude,assertion-v11-18b1729d974f2fe418c5,320,10° 15′,36900
+Log June 11 afternoon,12,first_declination,assertion-v11-e59d704be2e9958c680c,320,23° 32⅓′,84740
+Log June 11 afternoon,12,second_declination,assertion-v11-9e92020bfcdfa8476a2c,320,23° 31⅚′,84710
+Log June 11 afternoon,12,altitude,assertion-v11-e8dcd8b823e955349dcc,320,9° 47′,35220
+Log June 11 afternoon,13,first_declination,assertion-v11-d61e06b42ffe7a79146f,320,23° 33′,84780
+Log June 11 afternoon,13,second_declination,assertion-v11-85c45a8576ada5b1d6d6,320,23° 32⅔′,84760
+Log June 11 afternoon,13,altitude,assertion-v11-be72d569efa4650d70f6,320,7° 45′,27900
+Log June 11 afternoon,14,first_declination,assertion-v11-e436f68ea1a188cdd630,320,23° 33¾′,84825
+Log June 11 afternoon,14,second_declination,assertion-v11-8274e4011865385bd30b,320,23° 34′,84840
+Log June 11 afternoon,14,altitude,assertion-v11-d1a67e5e53a0754c94b1,320,7°,25200
+Log June 11 afternoon,15,first_declination,assertion-v11-3a606bb31896e59f731d,320,23° 34¼′,84855
+Log June 11 afternoon,15,second_declination,assertion-v11-b75491aee28d63a3f902,320,23° 34′,84840
+Log June 11 afternoon,15,altitude,assertion-v11-8301ac51adadc9072a45,320,6½°,23400
+Log June 11 afternoon,16,first_declination,assertion-v11-c52b3da07520a9543215,320,23° 34⅓′,84860
+Log June 11 afternoon,16,second_declination,assertion-v11-a3daf7e3bd0e234678fc,320,23° 34′,84840
+Log June 11 afternoon,16,altitude,assertion-v11-a2a1e84db22fcf4c736d,320,6¼°,22500
+Log June 11 afternoon,17,first_declination,assertion-v11-8d5127d93ba36e3a3846,320,23° 34′ 30″,84870
+Log June 11 afternoon,17,second_declination,assertion-v11-b9a3839e3d8b065f4f7b,320,23° 34′ 45″,84885
+Log June 11 afternoon,17,altitude,assertion-v11-e118f905c03a105ae710,320,5° 30′,19800
+Log June 11 afternoon,18,first_declination,assertion-v11-12c36b67a7c2f2dd9425,320,23° 35⅔′,84940
+Log June 11 afternoon,18,second_declination,assertion-v11-9fb29b8def74354079de,320,23° 36¼′,84975
+Log June 11 afternoon,18,altitude,assertion-v11-cbafeea6d0faeef65cf5,320,4° 50′,17400
+Log June 11 afternoon,19,first_declination,assertion-v11-5c6b689d99f509c5cee9,320,23° 36½′,84990
+Log June 11 afternoon,19,second_declination,assertion-v11-ba240068286cd5c20a93,320,23° 35¾′,84945
+Log June 11 afternoon,19,altitude,assertion-v11-64cc5572d8b785f3bba2,320,4° 5′,14700
+Log June 11 afternoon,20,first_declination,assertion-v11-1b9c84db4f69da82ca13,320,23° 37⅔′,85060
+Log June 11 afternoon,20,second_declination,assertion-v11-92c822362959411545a7,320,23° 38′,85080
+Log June 11 afternoon,20,altitude,assertion-v11-f4b5aecea9ffb74970d9,320,3° 40′,13200
+Log June 11 afternoon,21,first_declination,assertion-v11-f3b74a123c441ae7955e,320,23° 38′,85080
+Log June 11 afternoon,21,second_declination,assertion-v11-8333ee54aeebc9a084a6,320,23° 38½′,85110
+Log June 11 afternoon,21,altitude,assertion-v11-c3f9076b3ffe259f14d8,320,3° 10′,11400
+Log June 11 afternoon,22,first_declination,assertion-v11-fba461831525ff54f2f9,320,23° 40′,85200
+Log June 11 afternoon,22,second_declination,assertion-v11-4992aa5c4d4f82c31cdd,320,23° 39¾′,85185
+Log June 11 afternoon,22,altitude,assertion-v11-4ea7cf5dff3a1b80b918,320,2° 45′,9900
+Log June 11 afternoon,23,first_declination,assertion-v11-d793cef726fe08818372,320,23° 40½′,85230
+Log June 11 afternoon,23,second_declination,assertion-v11-4800cc4aef970c3c3b0a,320,23° 40⅙′,85210
+Log June 11 afternoon,23,altitude,assertion-v11-61032f26d453c3945100,320,2° 20′,8400
+Log June 11 afternoon,24,first_declination,assertion-v11-fa2aa256953ab3452ed2,320,23° 41½′,85290
+Log June 11 afternoon,24,second_declination,assertion-v11-8684954d12168d892bca,320,23° 42′,85320
+Log June 11 afternoon,24,altitude,assertion-v11-ea641ad9674856a77bd0,320,1⅚°,6600
+Log June 11 afternoon,25,first_declination,assertion-v11-f43330e219be2e9e2ed1,320,23° 42⅚′,85370
+Log June 11 afternoon,25,altitude,assertion-v11-617a8b8000cd5e5b3b7e,320,1½°,5400
+Log June 11 afternoon,26,first_declination,assertion-v11-d284d6bc022ddb496e0a,320,23° 44′,85440
+Log June 12 morning,1,first_declination,assertion-v11-f088e99669c178e1a659,320,23° 40½′,85230
+Log June 12 morning,1,second_declination,assertion-v11-b061af4be383b2f96504,320,23° 40⅚′,85250
+Log June 12 morning,1,altitude,assertion-v11-ae95ed8fa9f5363263dc,320,2° 43½′,9810
+Log June 12 morning,2,first_declination,assertion-v11-f4e84a4849eda734ca7f,320,23° 40½′,85230
+Log June 12 morning,2,altitude,assertion-v11-1cab187a28c441d01a20,320,3° 17⅔′,11860
+Log June 12 morning,2,azimuth,assertion-v11-7a69212086a42f2b1b55,320,129° 8′,464880
+Log June 12 morning,3,first_declination,assertion-v11-45bd0223f0a779681475,320,23° 37′,85020
+Log June 12 morning,3,second_declination,assertion-v11-aa81ff84f1d55cfe1f5b,320,23° 36½′,84990
+Log June 12 morning,3,altitude,assertion-v11-d7a9ef1baabf8391b0b0,320,4° 42′,16920
+Log June 12 morning,3,azimuth,assertion-v11-112cad2088bcb99ad79e,320,126° 25′,455100
+Log June 12 morning,4,first_declination,assertion-v11-bb744cec9ce722fa6a30,320,23° 35′,84900
+Log June 12 morning,4,second_declination,assertion-v11-8ebd54700d13cbfc358f,320,23° 35⅙′,84910
+Log June 12 morning,4,altitude,assertion-v11-49133234b2b5908ec1c9,320,5° 4′,18240
+Log June 12 morning,4,azimuth,assertion-v11-80996cf321b99fe194f0,320,125° 50′,453000
+Log June 12 morning,5,first_declination,assertion-v11-e306ace1cfc28a7d4d16,320,23° 34⅚′,84890
+Log June 12 morning,5,second_declination,assertion-v11-4674ff9cbeaa55de6f2f,320,23° 35′,84900
+Log June 12 morning,5,altitude,assertion-v11-2757215b582ba1346221,320,5° 25′,19500
+Log June 12 morning,5,azimuth,assertion-v11-7b449cde83f776604605,320,125° 15′,450900
+Log June 12 morning,6,first_declination,assertion-v11-7e98f29401e5399b4e18,320,23° 34′,84840
+Log June 12 morning,6,altitude,assertion-v11-7bcae6cf632c5e8f3acc,320,6° 54′,24840
+Log June 12 morning,6,azimuth,assertion-v11-f00e2241c6f8c1610cec,320,122° 32′,441120
+Log June 12 morning,7,first_declination,assertion-v11-0e9b4165761983cdcbed,320,23° 32⅓′,84740
+Log June 12 morning,7,second_declination,assertion-v11-2498879fa3a407829205,320,23° 32⅚′,84770
+Log June 12 morning,7,altitude,assertion-v11-2ef0968d49dc27731fa7,320,8° 33½′,30810
+Log June 12 morning,7,azimuth,assertion-v11-c5cca34f19ba4258143c,320,119° 55′,431700
+Log June 12 morning,8,first_declination,assertion-v11-d5ecdf10089860f4a6e7,320,23° 31⅔′,84700
+Log June 12 morning,8,second_declination,assertion-v11-35da64873a4ec1c1f0b9,320,23° 32⅙′,84730
+Log June 12 morning,8,altitude,assertion-v11-bc6847e3e65a36e796bf,320,10° 42′,38520
+Log June 12 morning,8,azimuth,assertion-v11-2639051c0a30661ee5be,320,116° 20′,418800
+Log June 12 morning,9,first_declination,assertion-v11-fef2eeda5f92aac33601,320,23° 31′,84660
+Log June 12 morning,9,second_declination,assertion-v11-a0cf1a2924dc64578ec1,320,23° 31½′,84690
+Log June 12 morning,9,altitude,assertion-v11-fc805de6cfed0cd63143,320,11° 17′,40620
+Log June 12 morning,9,azimuth,assertion-v11-9901d09347b70a56cfbd,320,115° 25′,415500
+Log June 12 morning,10,first_declination,assertion-v11-7a0ea725ad06bfd2e125,321,23° 30⅚′,84650
+Log June 12 morning,10,altitude,assertion-v11-f387330aa74afcc17bfc,321,11° 50′,42600
+Log June 12 morning,10,azimuth,assertion-v11-7d15f690a20771747b43,321,114° 35′,412500
+Log June 12 morning,11,first_declination,assertion-v11-6bb3b3b3102b5a544e4e,321,23° 30¾′,84645
+Log June 12 morning,11,altitude,assertion-v11-27631899b385c232864e,321,13° 48′,49680
+Log June 12 morning,11,azimuth,assertion-v11-8c013e935b0ad7ee41da,321,111° 40′,402000
+Log June 12 morning,12,first_declination,assertion-v11-01e266252e3ad46d5f4e,321,23° 30½′,84630
+Log June 12 morning,12,second_declination,assertion-v11-e18fd903fdf40f691ed9,321,23° 30¾′,84645
+Log June 12 morning,12,altitude,assertion-v11-45cbcf4783b213f38b57,321,16° 27½′,59250
+Log June 12 morning,12,azimuth,assertion-v11-48315a2bf8e97a41b9e0,321,107° 45′,387900
+Log June 12 morning,13,first_declination,assertion-v11-7bf9299ab71c49afd4e3,321,23° 29⅚′,84590
+Log June 12 morning,13,second_declination,assertion-v11-bc9b6a5584b2932d272c,321,23° 30¼′,84615
+Log June 12 morning,13,altitude,assertion-v11-b0b868fd50feed37bb96,321,19° 57′,71820
+Log June 12 morning,13,azimuth,assertion-v11-dbcfef9e79e8c466c177,321,102° 40′,369600
+Log June 12 morning,14,first_declination,assertion-v11-667019910ab78f0deb92,321,23° 30⅓′,84620
+Log June 12 morning,14,second_declination,assertion-v11-e1ec4cfe1c52aa59b814,321,23° 29⅚′,84590
+Log June 12 morning,14,altitude,assertion-v11-3e2d3adaebf939740903,321,22° 44′,81840
+Log June 12 morning,14,azimuth,assertion-v11-57b0114aa16662090d03,321,99° 3′,356580
+Log June 12 morning,15,first_declination,assertion-v11-468a378cbc4029fa9804,321,23° 29½′,84570
+Log June 12 morning,15,second_declination,assertion-v11-41fd1e3b402e562a8b01,321,23° 30⅓′,84620
+Log June 12 morning,15,altitude,assertion-v11-864cd3cedd5a7856da45,321,25° 36′,92160
+Log June 12 morning,15,azimuth,assertion-v11-2ebc7a517742cc3e8114,321,94° 35′,340500
+Log June 12 morning,16,first_declination,assertion-v11-ee1c5243477bec8e2463,321,23° 30¼′,84615
+Log June 12 morning,16,second_declination,assertion-v11-d635dce91d1bbffedd52,321,23° 29½′,84570
+Log June 12 morning,16,altitude,assertion-v11-91fa6c1b1fbed91c7ce2,321,32° 10′,115800
+Log June 12 morning,16,azimuth,assertion-v11-04de5cca4dcd0da2ba68,321,84° 50′,305400
+Log June 12 afternoon,1,first_declination,assertion-v11-bcbfaba3f9889aea5ff8,321,23° 29½′,84570
+Log June 12 afternoon,1,second_declination,assertion-v11-3abaa0bd87a833ecfa2d,321,23° 29⅓′,84560
+Log June 12 afternoon,1,altitude,assertion-v11-9564e0b4201512bac528,321,28° 1¾′,100905
+Log June 12 afternoon,1,azimuth,assertion-v11-e8a2a9656161f9f12c9f,321,91° 5′,327900
+Log June 12 afternoon,2,first_declination,assertion-v11-b59399a93e9119c3c737,321,23° 29½′,84570
+Log June 12 afternoon,2,second_declination,assertion-v11-bc6708b3b34e6d65945f,321,23° 29⅓′,84560
+Log June 12 afternoon,2,altitude,assertion-v11-73e921a16b92ebc79d99,321,26° 57½′,97050
+Log June 12 afternoon,2,azimuth,assertion-v11-ff18959eaff63cfd9d1b,321,92° 45′,333900
+Log June 12 afternoon,3,first_declination,assertion-v11-cd5c80c388b6c05b9209,321,23° 29½′,84570
+Log June 12 afternoon,3,second_declination,assertion-v11-cef6e775af1d5e3a235b,321,23° 29⅓′,84560
+Log June 12 afternoon,3,altitude,assertion-v11-3180770ce0c90534fc05,321,20¾°,74700
+Log June 12 afternoon,4,first_declination,assertion-v11-a3e622bd1097d89dd175,321,23° 29⅔′,84580
+Log June 12 afternoon,4,second_declination,assertion-v11-5c95c34816fd6264eea4,321,23° 29⅚′,84590
+Log June 12 afternoon,4,altitude,assertion-v11-a200d51018c2dea06f2d,321,20 1/12°,72300
+Log June 12 afternoon,5,first_declination,assertion-v11-f95d03f7b99476ae9c9d,321,23° 30′,84600
+Log June 12 afternoon,5,altitude,assertion-v11-c8e0e0444f39c38bac29,321,17°,61200
+Log June 12 afternoon,6,first_declination,assertion-v11-bfc11c75cebe7f8d89c3,321,23° 30⅓′,84620
+Log June 12 afternoon,6,second_declination,assertion-v11-69fbbd813710f685ef87,321,23° 30⅙′,84610
+Log June 12 afternoon,6,altitude,assertion-v11-480bfb9453cbb633e4c8,321,15⅙°,54600
+Log June 12 afternoon,7,first_declination,assertion-v11-5ff8a2d32b7c912616bd,321,23° 30¼′,84615
+Log June 12 afternoon,7,second_declination,assertion-v11-4ae46c3f0c28739fea4f,321,23° 30⅓′,84620
+Log June 12 afternoon,7,altitude,assertion-v11-4f86a3e1fe215d1c4681,321,14° 0′,50400
+Log June 12 afternoon,8,first_declination,assertion-v11-41b8f1fb7d4691bcf28e,321,23° 30¼′,84615
+Log June 12 afternoon,8,second_declination,assertion-v11-3f9b86be31624f1e4ea4,321,23° 30⅓′,84620
+Log June 12 afternoon,8,altitude,assertion-v11-a4eba74de8e8e3315665,321,13° 20′,48000
+Log June 12 afternoon,9,first_declination,assertion-v11-93b24e58d35bb2d5fc52,321,23° 30⅚′,84650
+Log June 12 afternoon,9,second_declination,assertion-v11-2c71465c2112f2088dd0,321,23° 30½′,84630
+Log June 12 afternoon,9,altitude,assertion-v11-121b01b1c6c25f8c5312,321,12° 40′,45600
+Log June 12 afternoon,10,first_declination,assertion-v11-74dfdd0ae092f913bdde,321,23° 30⅔′,84640
+Log June 12 afternoon,10,second_declination,assertion-v11-5a47633e13f93fb74a77,321,23° 31⅓′,84680
+Log June 12 afternoon,10,altitude,assertion-v11-be6ff5b2345c779cce60,321,11⅙°,40200
+Log June 12 afternoon,11,first_declination,assertion-v11-6990276ef256587bb940,321,23° 32′,84720
+Log June 12 afternoon,11,second_declination,assertion-v11-ab7b4147833b0ad47a47,321,23° 31⅓′,84680
+Log June 12 afternoon,11,altitude,assertion-v11-ff7a6c4f232ba418c433,321,9¼°,33300
+Log June 12 afternoon,12,first_declination,assertion-v11-afa06ec21af934a4e313,321,23° 32′,84720
+Log June 12 afternoon,12,second_declination,assertion-v11-29a3ae262a7ae9ecd04c,321,23° 32½′,84750
+Log June 12 afternoon,12,altitude,assertion-v11-0f76b129c6e11e263d01,321,8° 0′,28800
+Log June 12 afternoon,13,first_declination,assertion-v11-e707422467ca65e1a12d,321,23° 32⅓′,84740
+Log June 12 afternoon,13,second_declination,assertion-v11-49d3a0194d118c63ef6c,321,23° 33′,84780
+Log June 12 afternoon,13,altitude,assertion-v11-61958ec00fbe6e5efcb8,321,6° 45′,24300
+Log June 12 afternoon,14,first_declination,assertion-v11-4a81c45e2a73c3130c6a,321,23° 33½′,84810
+Log June 12 afternoon,14,second_declination,assertion-v11-f20da20256ff903b66a8,321,23° 33⅔′,84820
+Log June 12 afternoon,14,altitude,assertion-v11-830776a47ed42ca8108d,321,6° 10′,22200
+Log June 12 afternoon,15,first_declination,assertion-v11-a03aea3ff963328b1287,321,23° 34¼′,84855
+Log June 12 afternoon,15,second_declination,assertion-v11-70e78fbbd1bb583b60da,321,23° 33⅚′,84830
+Log June 12 afternoon,15,altitude,assertion-v11-9158b81dd5b64a7599fe,321,5° 40′,20400
+Log June 12 afternoon,16,first_declination,assertion-v11-0511e4130bb8a1217c55,321,23° 34⅚′,84890
+Log June 12 afternoon,16,second_declination,assertion-v11-cd27fd7b87d238489869,321,23° 34¼′,84855
+Log June 12 afternoon,16,altitude,assertion-v11-17feef99a3629436fdb6,321,5° 15′,18900
+Log June 12 afternoon,17,first_declination,assertion-v11-526a7ce3347c2829505a,321,23° 35⅙′,84910
+Log June 12 afternoon,17,second_declination,assertion-v11-14a8c418481c29a493c8,321,23° 35½′,84930
+Log June 12 afternoon,17,altitude,assertion-v11-84439d740a97b39a7fbf,321,4° 50′,17400
+Log June 12 afternoon,18,first_declination,assertion-v11-0236bed73aa35b01e8cf,321,23° 35⅚′,84950
+Log June 12 afternoon,18,altitude,assertion-v11-b8c6bbbffbbc39b11a1e,321,4° 30′,16200
+Riccioli parameters,1,declination,assertion-sriccioli-astronomia-reformata-2264c8f726fff50b5f2f,59,23° 30′ 20″,84620
+Riccioli parameters,1,geographical_latitude,assertion-sriccioli-astronomia-reformata-585bfc82003951bb7d56,59,55° 54′ 40″,201280
+Riccioli June 11 afternoon,1,altitude,assertion-sriccioli-astronomia-reformata-50c07a31350ef7d160e4,58,35 | 2 | 30,126150
+Riccioli June 11 afternoon,1,first_declination,assertion-sriccioli-astronomia-reformata-8bec11f3a2da4b635be8,58,23 | 29 | 45,84585
+Riccioli June 11 afternoon,1,second_declination,assertion-sriccioli-astronomia-reformata-d8c56095d32a59d3aa3e,58,23 | 29 | 50,84590
+Riccioli June 11 afternoon,2,altitude,assertion-sriccioli-astronomia-reformata-47e7a6b2fcf0e5420591,58,33 | 22 | 30,120150
+Riccioli June 11 afternoon,2,first_declination,assertion-sriccioli-astronomia-reformata-6f545aaa18d0e58374eb,58,23 | 29 | 45,84585
+Riccioli June 11 afternoon,2,second_declination,assertion-sriccioli-astronomia-reformata-3157adaf62ba512fb548,58,23 | 29 | 40,84580
+Riccioli June 11 afternoon,3,altitude,assertion-sriccioli-astronomia-reformata-956ddecb382e72978605,58,30 | 13 | 45,108825
+Riccioli June 11 afternoon,3,first_declination,assertion-sriccioli-astronomia-reformata-9a3977dfb7997ab824e1,58,23 | 29 | 45,84585
+Riccioli June 11 afternoon,3,second_declination,assertion-sriccioli-astronomia-reformata-43b998c34d4b9e4862ec,58,23 | 29 | 40,84580
+Riccioli June 11 afternoon,4,altitude,assertion-sriccioli-astronomia-reformata-6d10c38b159a50926bc0,58,29 | 13 | 0,105180
+Riccioli June 11 afternoon,4,first_declination,assertion-sriccioli-astronomia-reformata-18d6d8b614be9a05e983,58,23 | 29 | 40,84580
+Riccioli June 11 afternoon,4,second_declination,assertion-sriccioli-astronomia-reformata-3a17e5ee8ab4885ac39e,58,23 | 29 | 45,84585
+Riccioli June 11 afternoon,5,altitude,assertion-sriccioli-astronomia-reformata-4d3daafef7b102a21233,58,27 | 10 | 30,97830
+Riccioli June 11 afternoon,5,first_declination,assertion-sriccioli-astronomia-reformata-be095c47957b600b0652,58,23 | 29 | 45,84585
+Riccioli June 11 afternoon,6,altitude,assertion-sriccioli-astronomia-reformata-6f27dcf5f6009ab46e6f,58,20 | 50,75000
+Riccioli June 11 afternoon,6,first_declination,assertion-sriccioli-astronomia-reformata-f672e6c6efb5ef7f416e,58,23 | 29 | 45,84585
+Riccioli June 11 afternoon,6,second_declination,assertion-sriccioli-astronomia-reformata-a2dfe1670315f2b6ea55,58,23 | 29 | 50,84590
+Riccioli June 11 afternoon,7,altitude,assertion-sriccioli-astronomia-reformata-5572ed91aee72e155824,58,18 | 45 | 0,67500
+Riccioli June 11 afternoon,7,first_declination,assertion-sriccioli-astronomia-reformata-4ff295752b904fc0a38b,58,23 | 30 | 30,84630
+Riccioli June 11 afternoon,7,second_declination,assertion-sriccioli-astronomia-reformata-273cd2b89085087ba3d5,58,23 | 30 | 0,84600
+Riccioli June 11 afternoon,8,altitude,assertion-sriccioli-astronomia-reformata-26b4738cbd4196b47746,58,15 | 54,57240
+Riccioli June 11 afternoon,8,first_declination,assertion-sriccioli-astronomia-reformata-3fd2f2e350d8130edce8,58,23 | 30 | 15,84615
+Riccioli June 11 afternoon,8,second_declination,assertion-sriccioli-astronomia-reformata-18ab0aac79fcbaf7a125,58,23 | 30 | 40,84640
+Riccioli June 11 afternoon,9,altitude,assertion-sriccioli-astronomia-reformata-c7d3074f590b6d573b62,58,13 | 44 | 30,49470
+Riccioli June 11 afternoon,9,first_declination,assertion-sriccioli-astronomia-reformata-97b7b595d819c963959f,58,23 | 30 | 40,84640
+Riccioli June 11 afternoon,9,second_declination,assertion-sriccioli-astronomia-reformata-282e1b77ea4e1ab2c3d5,58,23 | 30 | 20,84620
+Riccioli June 11 afternoon,10,altitude,assertion-sriccioli-astronomia-reformata-e1031484d05d4b523e91,58,10 | 15 | 0,36900
+Riccioli June 11 afternoon,10,first_declination,assertion-sriccioli-astronomia-reformata-b7cafaee1089011ede25,58,23 | 32 | 15,84735
+Riccioli June 11 afternoon,10,second_declination,assertion-sriccioli-astronomia-reformata-3c855f690fe0c70d3061,58,23 | 31 | 50,84710
+Riccioli June 11 afternoon,11,altitude,assertion-sriccioli-astronomia-reformata-d8d31bf48b35c9dd9479,58,9 | 47 | 0,35220
+Riccioli June 11 afternoon,11,first_declination,assertion-sriccioli-astronomia-reformata-ce6ae1c2115e6063ca46,58,23 | 32 | 20,84740
+Riccioli June 11 afternoon,11,second_declination,assertion-sriccioli-astronomia-reformata-848ada961e491777d3e6,58,23 | 31 | 50,84710
+Riccioli June 11 afternoon,12,altitude,assertion-sriccioli-astronomia-reformata-54adbe44916aaacb8798,58,7 | 45 | 0,27900
+Riccioli June 11 afternoon,12,first_declination,assertion-sriccioli-astronomia-reformata-2d741aca279777929777,58,23 | 33 | 0,84780
+Riccioli June 11 afternoon,12,second_declination,assertion-sriccioli-astronomia-reformata-e54402e34ce76f655071,58,23 | 32 | 40,84760
+Riccioli June 11 afternoon,13,altitude,assertion-sriccioli-astronomia-reformata-b1b7125a447ee9df2f21,58,7 | 0 | 0,25200
+Riccioli June 11 afternoon,13,first_declination,assertion-sriccioli-astronomia-reformata-39c577bdd2b2ee2a607f,58,23 | 33 | 45,84825
+Riccioli June 11 afternoon,13,second_declination,assertion-sriccioli-astronomia-reformata-9b5c3e7ab0f9d3626d26,58,23 | 54 [?] | 0,
+Riccioli June 11 afternoon,14,altitude,assertion-sriccioli-astronomia-reformata-4a0c62e105587d827ae9,58,6 | 30 | 0,23400
+Riccioli June 11 afternoon,14,first_declination,assertion-sriccioli-astronomia-reformata-c08c7675a5daf9a2966c,58,23 | 34 | 15,84855
+Riccioli June 11 afternoon,14,second_declination,assertion-sriccioli-astronomia-reformata-1a18f3814673b5c5b7eb,58,23 | 34 | 0,84840
+Riccioli June 11 afternoon,15,altitude,assertion-sriccioli-astronomia-reformata-cac0e5cbc5e952a7aedb,58,6 | 15 | 0,22500
+Riccioli June 11 afternoon,15,first_declination,assertion-sriccioli-astronomia-reformata-6ccecef5f2047ff97b08,58,23 | 34 | 20,84860
+Riccioli June 11 afternoon,15,second_declination,assertion-sriccioli-astronomia-reformata-cc75cd812d458909f0b7,58,23 | 34 | 0,84840
+Riccioli June 11 afternoon,16,altitude,assertion-sriccioli-astronomia-reformata-94ff75b06f33a0025c6a,58,5 | 30 | 0,19800
+Riccioli June 11 afternoon,16,first_declination,assertion-sriccioli-astronomia-reformata-bc7eef2d230cd55cc601,58,23 | 34 | 30,84870
+Riccioli June 11 afternoon,16,second_declination,assertion-sriccioli-astronomia-reformata-9d21e5a23c6f255d01ed,58,23 | 34 | 45,84885
+Riccioli June 11 afternoon,17,altitude,assertion-sriccioli-astronomia-reformata-4fd8bbcec8f9d312bd6c,58,4 | 50 | 0,17400
+Riccioli June 11 afternoon,17,first_declination,assertion-sriccioli-astronomia-reformata-594eb581982a7ae52e87,58,23 | 35 | 40,84940
+Riccioli June 11 afternoon,17,second_declination,assertion-sriccioli-astronomia-reformata-15576dbdad6deda03d30,58,23 | 36 | 15,84975
+Riccioli June 11 afternoon,18,altitude,assertion-sriccioli-astronomia-reformata-84b57c07932fc61bba81,58,4 | 5 | 0,14700
+Riccioli June 11 afternoon,18,first_declination,assertion-sriccioli-astronomia-reformata-1b8e29eebfbd5d234180,58,23 | 36 | 30,84990
+Riccioli June 11 afternoon,18,second_declination,assertion-sriccioli-astronomia-reformata-cfcca88c6309941516e0,58,23 | 35 | 45,84945
+Riccioli June 11 afternoon,19,altitude,assertion-sriccioli-astronomia-reformata-1b96ed78e1ab16ee56c9,58,3 | 40 | 0,13200
+Riccioli June 11 afternoon,19,first_declination,assertion-sriccioli-astronomia-reformata-cf76f8bf3e1b71a08d7d,58,23 | 37 | 40,85060
+Riccioli June 11 afternoon,19,second_declination,assertion-sriccioli-astronomia-reformata-e13f73104aa3846ac7a8,58,23 | 38 | 0,85080
+Riccioli June 11 afternoon,20,altitude,assertion-sriccioli-astronomia-reformata-94f67883689ace5107ca,58,3 | 10 | 0,11400
+Riccioli June 11 afternoon,20,first_declination,assertion-sriccioli-astronomia-reformata-b2f358b9891ed7858cc9,58,23 | 38 | 0,85080
+Riccioli June 11 afternoon,20,second_declination,assertion-sriccioli-astronomia-reformata-7aaa1ed4e71645f4bc1c,58,23 | 38 | 30,85110
+Riccioli June 11 afternoon,21,altitude,assertion-sriccioli-astronomia-reformata-41fc573587234b2ae1bf,58,2 | 45 | 0,9900
+Riccioli June 11 afternoon,21,first_declination,assertion-sriccioli-astronomia-reformata-4baf5d35a01f16362ec0,58,23 | 40 | 0,85200
+Riccioli June 11 afternoon,21,second_declination,assertion-sriccioli-astronomia-reformata-099541bdfb088d3dd6f8,58,23 | 39 | 45,85185
+Riccioli June 11 afternoon,22,altitude,assertion-sriccioli-astronomia-reformata-5032af833c70912a6c06,58,2 | 20 | 0,8400
+Riccioli June 11 afternoon,22,first_declination,assertion-sriccioli-astronomia-reformata-2e8c07e2866263dd4d0a,58,23 | 40 | 30,85230
+Riccioli June 11 afternoon,22,second_declination,assertion-sriccioli-astronomia-reformata-cdc013b877bb45d9cc52,58,23 | 40 | 10,85210
+Riccioli June 11 afternoon,23,altitude,assertion-sriccioli-astronomia-reformata-687fddc97eeaca447e0f,58,1 | 50 | 0,6600
+Riccioli June 11 afternoon,23,first_declination,assertion-sriccioli-astronomia-reformata-68e820a43e2d49a3b572,58,23 | 41 | 30,85290
+Riccioli June 11 afternoon,23,second_declination,assertion-sriccioli-astronomia-reformata-b8591c3849f28c88745f,58,23 | 42 | 0,85320
+Riccioli June 11 afternoon,24,altitude,assertion-sriccioli-astronomia-reformata-41d5f101ce576027d845,58,1 | 30 | 0,5400
+Riccioli June 11 afternoon,24,first_declination,assertion-sriccioli-astronomia-reformata-4bf8b19c7907bf85000c,58,23 | 42 | 50,85370
+Riccioli reduction,1,north_azimuth,assertion-sriccioli-astronomia-reformata-6538e59b2b56a9c882de,59,50 | 52,183120
+Riccioli reduction,1,seen_zenith_distance,assertion-sriccioli-astronomia-reformata-d175bd4181a1bba77a79,59,86 | 42 | 20,312140
+Riccioli reduction,1,true_zenith_distance,assertion-sriccioli-astronomia-reformata-e93beca64571ce033b37,59,86 | 50 | 20,312620
+Riccioli reduction,1,refraction,assertion-sriccioli-astronomia-reformata-f68c29bcc19ba29375c3,59,8 | 0,480
+Riccioli reduction,2,north_azimuth,assertion-sriccioli-astronomia-reformata-a8c45ca34f093623356e,59,53 | 35,192900
+Riccioli reduction,2,seen_zenith_distance,assertion-sriccioli-astronomia-reformata-6568fd02f2b9d8140247,59,85 | 18 | 0,307080
+Riccioli reduction,2,true_zenith_distance,assertion-sriccioli-astronomia-reformata-f33bcaf5a29430558a81,59,85 | 20 | 45,307245
+Riccioli reduction,2,refraction,assertion-sriccioli-astronomia-reformata-ad595c675f24cdb76d29,59,2 | 45,165
+Riccioli reduction,3,north_azimuth,assertion-sriccioli-astronomia-reformata-5ce2fb22e3eb1191f1e9,59,54 | 10,195000
+Riccioli reduction,3,seen_zenith_distance,assertion-sriccioli-astronomia-reformata-b0c088d2ec12b101bdf1,59,84 | 56 | 0,305760
+Riccioli reduction,3,true_zenith_distance,assertion-sriccioli-astronomia-reformata-ad846400463eb0e92b00,59,85 | 1 | 0,306060
+Riccioli reduction,3,refraction,assertion-sriccioli-astronomia-reformata-bed11abd87965310cb73,59,5 | 0,300
+Riccioli reduction,4,north_azimuth,assertion-sriccioli-astronomia-reformata-a8152ab85b4607be2024,59,54 | 45,197100
+Riccioli reduction,4,seen_zenith_distance,assertion-sriccioli-astronomia-reformata-d7187006abe486fd21e9,59,84 | 35 | 0,304500
+Riccioli reduction,4,true_zenith_distance,assertion-sriccioli-astronomia-reformata-c57126f2c179545c6714,59,84 | 41 | 10,304870
+Riccioli reduction,4,refraction,assertion-sriccioli-astronomia-reformata-092aa292fd077cf4d2d6,59,6 | 10,370
+Riccioli reduction,5,north_azimuth,assertion-sriccioli-astronomia-reformata-bd3897729de050f64075,59,57 | 28,206880
+Riccioli reduction,5,seen_zenith_distance,assertion-sriccioli-astronomia-reformata-8dd75ee73c42abf48579,59,83 | 6 | 0,299160
+Riccioli reduction,5,true_zenith_distance,assertion-sriccioli-astronomia-reformata-b3eda4823e5536500e43,59,83 | 5 | 30,299130
+Riccioli reduction,6,north_azimuth,assertion-sriccioli-astronomia-reformata-483d29c41788ba3cd9aa,59,60 | 5,216300
+Riccioli reduction,6,seen_zenith_distance,assertion-sriccioli-astronomia-reformata-ab717a1c13a5ff84d0e5,59,81 | 26 | 30,293190
+Riccioli reduction,6,true_zenith_distance,assertion-sriccioli-astronomia-reformata-c2bb5cc1e3e4ae61aa34,59,81 | 30 | 22,293422
+Riccioli reduction,6,refraction,assertion-sriccioli-astronomia-reformata-580b40027a271aa830e3,59,3 | 52,232
+Riccioli reduction,7,north_azimuth,assertion-sriccioli-astronomia-reformata-4559df79053d4d9fe664,59,63 | 40,229200
+Riccioli reduction,7,seen_zenith_distance,assertion-sriccioli-astronomia-reformata-e2175fe7be06bc6d3489,59,79 | 56 | 0,287760
+Riccioli reduction,7,true_zenith_distance,assertion-sriccioli-astronomia-reformata-26bb5da714ed9fbf33dd,59,79 | 13 | 54,285234
+Riccioli reduction,8,north_azimuth,assertion-sriccioli-astronomia-reformata-2b9dde204571327774ad,59,64 | 35,232500
+Riccioli reduction,8,seen_zenith_distance,assertion-sriccioli-astronomia-reformata-05a323d333c35d3f3f42,59,78 | 43 | 0,283380
+Riccioli reduction,8,true_zenith_distance,assertion-sriccioli-astronomia-reformata-699c4a496fa91f7b70af,59,78 | 39 | 0,283140
+Riccioli reduction,9,north_azimuth,assertion-sriccioli-astronomia-reformata-ad31c905bca0bc92fbb7,59,65 | 25,235500
+Riccioli reduction,9,seen_zenith_distance,assertion-sriccioli-astronomia-reformata-8c95a71d349519d09252,59,78 | 10 | 0,281400
+Riccioli reduction,9,true_zenith_distance,assertion-sriccioli-astronomia-reformata-8392ac08a4855316c1ab,59,78 | 6 | 30,281190
+Riccioli reduction,10,north_azimuth,assertion-sriccioli-astronomia-reformata-077979567d443f53a0f9,59,68 | 20,246000
+Riccioli reduction,10,seen_zenith_distance,assertion-sriccioli-astronomia-reformata-539acda88d2e3d427e8a,59,76 | 12 | 0,274320
+Riccioli reduction,10,true_zenith_distance,assertion-sriccioli-astronomia-reformata-6c4ccabfab9f04b14b89,59,76 | 10 | 33,274233
+Riccioli reduction,11,north_azimuth,assertion-sriccioli-astronomia-reformata-d95c980544c22e1e7997,59,72 | 15,260100
+Riccioli reduction,11,seen_zenith_distance,assertion-sriccioli-astronomia-reformata-d9ca0437f023d6eccd6a,59,73 | 32 | 30,264750
+Riccioli reduction,11,true_zenith_distance,assertion-sriccioli-astronomia-reformata-3a53e4b8cac0d4b14f10,59,73 | 30 | 37,264637
+Riccioli reduction,12,north_azimuth,assertion-sriccioli-astronomia-reformata-6f907c75b9193d305e39,59,77 | 20,278400
+Riccioli reduction,12,seen_zenith_distance,assertion-sriccioli-astronomia-reformata-56e061475e2be5d1ef6b,59,70 | 3 | 0,252180
+Riccioli reduction,12,true_zenith_distance,assertion-sriccioli-astronomia-reformata-bad8d0dc57b517d5d7f9,59,69 | 59 | 30,251970
+Riccioli reduction,13,north_azimuth,assertion-sriccioli-astronomia-reformata-28b3103a232aae0d875a,59,80 | 57,291420
+Riccioli reduction,13,seen_zenith_distance,assertion-sriccioli-astronomia-reformata-de34d08087a99cda166f,59,67 | 16 | 0,242160
+Riccioli reduction,13,true_zenith_distance,assertion-sriccioli-astronomia-reformata-ccca4048d36f0e3a71fc,59,67 | 10 | 10,241810
+Riccioli reduction,14,north_azimuth,assertion-sriccioli-astronomia-reformata-31fd507531d281d39926,59,85 | 25,307500
+Riccioli reduction,14,seen_zenith_distance,assertion-sriccioli-astronomia-reformata-9e5aea869dfd98d7f0b5,59,64 | 24 | 0,231840
+Riccioli reduction,14,true_zenith_distance,assertion-sriccioli-astronomia-reformata-05babf561de51ba977c5,59,64 | 21 | 35,231695
+Cassini reduction,1,altitude,assertion-sriccioli-astronomia-reformata-e4a5a945f8da31730744,60,18 | 45,67500
+Cassini reduction,1,first_refraction,assertion-sriccioli-astronomia-reformata-1f324fdc50a9a50959a9,60,0 | 56,56
+Cassini reduction,1,second_refraction,assertion-sriccioli-astronomia-reformata-476e1d7c6adcacd9d3c1,60,0 | 19,19
+Cassini reduction,2,altitude,assertion-sriccioli-astronomia-reformata-fcc9543d28acf2124ea2,60,15 | 54,57240
+Cassini reduction,2,first_refraction,assertion-sriccioli-astronomia-reformata-bce67a92398887b3e9e7,60,0 | 37,37
+Cassini reduction,2,second_refraction,assertion-sriccioli-astronomia-reformata-f9b62b7ea44ae309233e,60,1 | 7,67
+Cassini reduction,2,difference,assertion-sriccioli-astronomia-reformata-6df53efd651ea99e6f57,60,37,37
+Cassini reduction,3,altitude,assertion-sriccioli-astronomia-reformata-4595b6819db5562bd2ec,60,13 | 44½,49470
+Cassini reduction,3,first_refraction,assertion-sriccioli-astronomia-reformata-fef429a105a3e375aeb9,60,1 | 7,67
+Cassini reduction,3,second_refraction,assertion-sriccioli-astronomia-reformata-f48cd29a1b6c10bce600,60,0 | 42,42
+Cassini reduction,3,difference,assertion-sriccioli-astronomia-reformata-5ad17f90fdcd7412a23c,60,30,30
+Cassini reduction,4,altitude,assertion-sriccioli-astronomia-reformata-7b888823f56957f13600,60,9 | 47,35220
+Cassini reduction,4,first_refraction,assertion-sriccioli-astronomia-reformata-eb6230f3eaed5c077a1d,60,3 | 0,180
+Cassini reduction,4,second_refraction,assertion-sriccioli-astronomia-reformata-3328dbb33fb9dd5bebe2,60,2 | 35,155
+Cassini reduction,4,difference,assertion-sriccioli-astronomia-reformata-5967605c54ba73ebfd5b,60,25,25
+Cassini reduction,5,altitude,assertion-sriccioli-astronomia-reformata-0b4952d4247aa8004b08,60,7 | 45,27900
+Cassini reduction,5,first_refraction,assertion-sriccioli-astronomia-reformata-58bc7cfc1175bd18d768,60,3 | 55,235
+Cassini reduction,5,second_refraction,assertion-sriccioli-astronomia-reformata-dc4913dfcb3cd13944f1,60,3 | 21,201
+Cassini reduction,5,difference,assertion-sriccioli-astronomia-reformata-5000f53f75fdd402f6dd,60,34,34
+Cassini reduction,6,altitude,assertion-sriccioli-astronomia-reformata-56ee391c415252f54b65,60,7 | 0,25200
+Cassini reduction,6,first_refraction,assertion-sriccioli-astronomia-reformata-b21650af86c571d59ad9,60,4 | 48,288
+Cassini reduction,6,second_refraction,assertion-sriccioli-astronomia-reformata-03d950da89b032092e1d,60,5 | 6,306
+Cassini reduction,6,difference,assertion-sriccioli-astronomia-reformata-f98535d44ff9ca7cf5e9,60,18,18
+Cassini reduction,7,altitude,assertion-sriccioli-astronomia-reformata-fa02137f33e198db0406,60,6 | 30,23400
+Cassini reduction,7,first_refraction,assertion-sriccioli-astronomia-reformata-c2c3ce01c3d9ffe2fc44,60,5 | 24,324
+Cassini reduction,7,second_refraction,assertion-sriccioli-astronomia-reformata-3db055fc5e8221e315a0,60,5 | 6,306
+Cassini reduction,7,difference,assertion-sriccioli-astronomia-reformata-d37377f5d2f0e7862cb6,60,18,18
+Cassini reduction,8,altitude,assertion-sriccioli-astronomia-reformata-4c333c3a20fe57bb9833,60,6 | 15,22500
+Cassini reduction,8,first_refraction,assertion-sriccioli-astronomia-reformata-2dfac9f9e463ca208d78,60,5 | 30,330
+Cassini reduction,8,second_refraction,assertion-sriccioli-astronomia-reformata-a9b8afef9217653ea37c,60,5 | 6,306
+Cassini reduction,8,difference,assertion-sriccioli-astronomia-reformata-962746e2a59f7dd103a8,60,24,24
+Cassini reduction,9,altitude,assertion-sriccioli-astronomia-reformata-d3ce6eaa4e0e3980c5bc,60,5 | 30,19800
+Cassini reduction,9,first_refraction,assertion-sriccioli-astronomia-reformata-849ce653661d1e5373de,60,5 | 42,342
+Cassini reduction,9,second_refraction,assertion-sriccioli-astronomia-reformata-44ba22b25938a2a857ef,60,6 | 0,360
+Cassini reduction,9,difference,assertion-sriccioli-astronomia-reformata-335bb3eea4d7ab8eda91,60,18,18
+Cassini reduction,10,altitude,assertion-sriccioli-astronomia-reformata-93412206d53555828587,60,4 | 50,17400
+Cassini reduction,10,first_refraction,assertion-sriccioli-astronomia-reformata-ac513b3185ffadf04013,60,7 | 6,426
+Cassini reduction,10,second_refraction,assertion-sriccioli-astronomia-reformata-5a7b545960d1b9e14f41,60,7 | 48,468
+Cassini reduction,10,difference,assertion-sriccioli-astronomia-reformata-97f1372ecd345bda8112,60,42,42
+Cassini reduction,11,altitude,assertion-sriccioli-astronomia-reformata-45aa8b0124a6e42c65b5,60,4 | 5,14700
+Cassini reduction,11,first_refraction,assertion-sriccioli-astronomia-reformata-e4792be7345105eaecd7,60,8 | 6,486
+Cassini reduction,11,second_refraction,assertion-sriccioli-astronomia-reformata-91e412a5a5b5ccf92776,60,7 | 12,432
+Cassini reduction,11,difference,assertion-sriccioli-astronomia-reformata-3894c5c21711dd94bd3f,60,54,54
+Cassini reduction,12,altitude,assertion-sriccioli-astronomia-reformata-21ca3922bedd53a2a372,60,3 | 40,13200
+Cassini reduction,12,first_refraction,assertion-sriccioli-astronomia-reformata-1ba45142548f02755f74,60,9 | 31,571
+Cassini reduction,12,second_refraction,assertion-sriccioli-astronomia-reformata-7a2429d17947e439b658,60,9 | 55,595
+Cassini reduction,12,difference,assertion-sriccioli-astronomia-reformata-b92776d675d1a1ef7eca,60,24,24
+Cassini reduction,13,altitude,assertion-sriccioli-astronomia-reformata-5a6be545c88230842bd2,60,3 | 10,11400
+Cassini reduction,13,first_refraction,assertion-sriccioli-astronomia-reformata-9822170d9654622d5379,60,9 | 55,595
+Cassini reduction,13,second_refraction,assertion-sriccioli-astronomia-reformata-769b7f592502fcb5958d,60,10 | 31,631
+Cassini reduction,13,difference,assertion-sriccioli-astronomia-reformata-61822b33b95318b0f9bf,60,36,36
+Cassini reduction,14,altitude,assertion-sriccioli-astronomia-reformata-6fec9796367544460df5,60,2 | 45,9900
+Cassini reduction,14,first_refraction,assertion-sriccioli-astronomia-reformata-4c0473dee029e5e92580,60,12 | 6,726
+Cassini reduction,14,second_refraction,assertion-sriccioli-astronomia-reformata-71b57c93d933db34087a,60,11 | 54,714
+Cassini reduction,14,difference,assertion-sriccioli-astronomia-reformata-89929cc7acf7f81a5c42,60,12,12
+Cassini reduction,15,altitude,assertion-sriccioli-astronomia-reformata-44f321ea500892c7606d,60,2 | 20,8400
+Cassini reduction,15,first_refraction,assertion-sriccioli-astronomia-reformata-8def88834a03e43443f5,60,12 | 55,775
+Cassini reduction,15,second_refraction,assertion-sriccioli-astronomia-reformata-91d7531d73228656caa7,60,12 | 36,756
+Cassini reduction,15,difference,assertion-sriccioli-astronomia-reformata-3b3b96f8d138c4ba58dd,60,19,19
+Cassini reduction,16,altitude,assertion-sriccioli-astronomia-reformata-41e00dceb0a7cef74e39,60,1 | 50,6600
+Cassini reduction,16,first_refraction,assertion-sriccioli-astronomia-reformata-592fef3618b62fc4cfd5,60,14 | 9,849
+Cassini reduction,16,second_refraction,assertion-sriccioli-astronomia-reformata-4bb9c0613ed7c4a8d21b,60,14 | 42,882
+Cassini reduction,16,difference,assertion-sriccioli-astronomia-reformata-6aec408ec072ae3d04dd,60,33,33
+Cassini reduction,17,altitude,assertion-sriccioli-astronomia-reformata-9b6768cdf6ac13c6c5ae,60,1 | 30,5400
+Cassini reduction,17,first_refraction,assertion-sriccioli-astronomia-reformata-3eed30907aa40e3a2319,60,15 | 42,942
+Cassini reduction,18,altitude,assertion-sriccioli-astronomia-reformata-a2460955486f66435d88,60,0 | 0,0
+Cassini reduction,18,first_refraction,assertion-sriccioli-astronomia-reformata-5108ca8c25d2e0af4657,60,17 | 15,1035

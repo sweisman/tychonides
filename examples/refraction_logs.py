@@ -179,28 +179,30 @@ def azimuth_at(hour_angle, declination):
     )
 
 
-def altitude_from_azimuth(azimuth, declination):
+def altitude_from_azimuth(azimuth, declination, *, pole=PHI):
     """Altitude at which a body of a given declination stands on a given azimuth."""
     bearing, tilt = np.deg2rad(azimuth), np.deg2rad(declination)
-    first, second = np.sin(PHI), np.cos(PHI) * np.cos(bearing)
+    first, second = np.sin(pole), np.cos(pole) * np.cos(bearing)
     return float(
         np.rad2deg(np.arcsin(np.sin(tilt) / np.hypot(first, second)) + np.arctan2(second, first))
     )
 
 
-def azimuth_from_declination(altitude, declination):
+def azimuth_from_declination(altitude, declination, *, pole=PHI):
     """Azimuth from the south on which a body of a given declination has a given altitude."""
     height, tilt = np.deg2rad(altitude), np.deg2rad(declination)
-    cosine = (np.sin(PHI) * np.sin(height) - np.sin(tilt)) / (np.cos(PHI) * np.cos(height))
+    cosine = (np.sin(pole) * np.sin(height) - np.sin(tilt)) / (np.cos(pole) * np.cos(height))
     return float(np.rad2deg(np.arccos(np.clip(cosine, -1, 1))))
 
 
-def declination_on(azimuth, altitude):
+def declination_on(azimuth, altitude, *, pole=PHI):
     """Declination of a point at an azimuth from the south and an altitude."""
     bearing, height = np.deg2rad(azimuth), np.deg2rad(altitude)
     return float(
         np.rad2deg(
-            np.arcsin(np.sin(PHI) * np.sin(height) - np.cos(PHI) * np.cos(height) * np.cos(bearing))
+            np.arcsin(
+                np.sin(pole) * np.sin(height) - np.cos(pole) * np.cos(height) * np.cos(bearing)
+            )
         )
     )
 

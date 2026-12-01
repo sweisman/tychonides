@@ -13,8 +13,8 @@ Rules:
 1. A candidate is an exact refraction angle in arcseconds from a printed
    refraction table in the Progymnasmata, Astronomia Danica, or Astronomia
    Reformata. The tables are identified by source and printed page.
-2. An entry is used when the catalog records its altitude argument. The
-   argument is never supplied from the order of the entries.
+2. Use the cataloged argument in the row context or the reviewed pair of
+   argument and correction cells printed in the same row and panel.
 3. A season label is carried where the catalog records one.
 """
 
@@ -22,6 +22,7 @@ import argparse
 import csv
 import json
 import sqlite3
+from contextlib import closing
 from fractions import Fraction
 from pathlib import Path
 
@@ -38,9 +39,21 @@ TABLES = (
 )
 FIELDS = [
     "author", "source_id", "printed_page", "body", "season", "altitude_degrees",
-    "refraction_arcseconds_exact", "expression", "quantity_id",
+    "refraction_arcseconds_exact", "expression", "quantity_id", "altitude_id", "panel",
 ]  # fmt: skip
-EXCLUDED_FIELDS = ["author", "source_id", "printed_page", "body", "entries", "reason"]
+EXCLUDED_FIELDS = [
+    "author",
+    "source_id",
+    "printed_page",
+    "body",
+    "entries",
+    "reason",
+    "quantity_id",
+    "expression",
+    "altitude_id",
+    "altitude_degrees",
+    "panel",
+]
 
 
 def contexts(db, identifier):
@@ -55,27 +68,59 @@ def contexts(db, identifier):
 
 
 def select(db):
-    kept, excluded = [], {}
+    with (HERE / "refraction-table-arguments.csv").open(encoding="utf-8", newline="") as f:
+        pairs = {r["quantity_id"]: r for r in csv.DictReader(f)}
+    kept, excluded = [], []
     for source, page, author in TABLES:
         where = "c.printed_page IS NULL" if page is None else "c.printed_page = ?"
         rows = db.execute(
-            f"""SELECT c.id, c.subject, c.expression, c.value_exact FROM catalogue c
+            f"""SELECT c.id, c.subject, c.expression, c.value_exact, c.status FROM catalogue c
                 WHERE c.source_id = ? AND {where} AND c.quantity = 'refraction_angle'
-                  AND c.status = 'exact' AND c.unit = 'arcsecond' ORDER BY c.id""",
+                  AND c.unit = 'arcsecond' ORDER BY c.id""",
             (source,) if page is None else (source, page),
         ).fetchall()
-        for identifier, body, expression, value in rows:
+        for identifier, body, expression, value, status in rows:
             altitude, season = None, ""
+            pair = pairs.pop(identifier, None)
             for item in contexts(db, identifier):
                 for key in ARGUMENT_KEYS:
                     if key in item:
                         altitude = item[key]
                 season = item.get("source_season", season)
-            try:
-                altitude = Fraction(str(altitude))
-            except (ValueError, ZeroDivisionError):
-                key = (author, source, page if page is not None else "", body)
-                excluded[key] = excluded.get(key, 0) + 1
+            if pair:
+                argument = db.execute(
+                    """SELECT value_exact FROM catalogue WHERE id=? AND source_id=?
+                       AND printed_page IS ? AND quantity IN ('altitude','calculation_angle')
+                       AND status='exact' AND unit='arcsecond'""",
+                    (pair["altitude_id"], source, page),
+                ).fetchone()
+                if argument is None:
+                    raise ValueError(f"Missing reviewed altitude for {identifier}")
+                altitude = Fraction(argument[0]) / 3600
+            if altitude is None or status != "exact":
+                if pair:
+                    reason = f"printed correction incomplete at {altitude} degrees (panel {pair['panel']})"
+                elif source == "brahe-progymnasmata-erara" and page == 79:
+                    reason = "prose estimate of atmospheric variation"
+                elif source == "riccioli-astronomia-reformata" and page == 57:
+                    reason = "prose report or rule outside the table"
+                else:
+                    reason = "no altitude argument recorded"
+                excluded.append(
+                    {
+                        "author": author,
+                        "source_id": source,
+                        "printed_page": page,
+                        "body": body,
+                        "entries": 1,
+                        "reason": reason,
+                        "quantity_id": identifier,
+                        "expression": expression.replace("\xa0", " "),
+                        "altitude_degrees": altitude,
+                        "altitude_id": pair["altitude_id"] if pair else "",
+                        "panel": pair["panel"] if pair else "",
+                    }
+                )
                 continue
             kept.append(
                 {
@@ -84,12 +129,16 @@ def select(db):
                     "printed_page": page if page is not None else "",
                     "body": body,
                     "season": season,
-                    "altitude_degrees": str(altitude),
+                    "altitude_degrees": str(Fraction(altitude)),
                     "refraction_arcseconds_exact": value,
                     "expression": (expression or "").replace("\xa0", " ").strip(),
                     "quantity_id": identifier,
+                    "altitude_id": pair["altitude_id"] if pair else "",
+                    "panel": pair["panel"] if pair else "",
                 }
             )
+    if pairs:
+        raise ValueError(f"{len(pairs)} reviewed refraction cells missing from release")
     kept.sort(
         key=lambda row: (
             row["author"],
@@ -100,18 +149,7 @@ def select(db):
             row["quantity_id"],
         )
     )
-    left_out = [
-        {
-            "author": author,
-            "source_id": source,
-            "printed_page": page,
-            "body": body,
-            "entries": count,
-            "reason": "no altitude argument recorded",
-        }
-        for (author, source, page, body), count in sorted(excluded.items(), key=str)
-    ]
-    return kept, left_out
+    return kept, excluded
 
 
 def write(path, fields, rows):
@@ -126,8 +164,8 @@ def main():
     parser.add_argument("catalog", type=Path, help="path to tychonides.sqlite")
     parser.add_argument("--output", type=Path, default=HERE)
     args = parser.parse_args()
-    db = sqlite3.connect(f"file:{args.catalog}?mode=ro", uri=True)
-    kept, left_out = select(db)
+    with closing(sqlite3.connect(f"file:{args.catalog}?mode=ro", uri=True)) as db:
+        kept, left_out = select(db)
     write(args.output / "refraction-tables.csv", FIELDS, kept)
     write(args.output / "refraction-tables-excluded.csv", EXCLUDED_FIELDS, left_out)
     tables = {}

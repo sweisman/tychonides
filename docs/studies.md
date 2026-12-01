@@ -40,7 +40,7 @@ Where a study has no observation to measure from, its entry says so. The
 | [The comet of 1577](#the-comet-of-1577) | Changes in comet–star distance within an evening | November 1577 |
 | [The Moon’s variation](#the-moons-variation) | Tycho’s worked lunar longitude and his timed comparisons | 1587 and 1594 |
 | [The two horizons in Mästlin’s eclipse](#the-two-horizons-in-mästlins-eclipse) | Reported altitudes of the eclipsed Moon and rising Sun at Tübingen | July 7, 1590 |
-| [Historical refraction tables](#historical-refraction-tables) | The printed tables of Tycho and Riccioli against a modern formula | 1602 and 1665 |
+| [Historical refraction tables](#historical-refraction-tables) | Tycho’s tables in three books and the observations of June 1589 | 1589–1665 |
 | [Refraction in Tycho’s series for the Sun and for Spica](#refraction-in-tychos-series-for-the-sun-and-for-spica) | The refraction that his own series show, against his two tables and a modern formula | October 1586 to March 1587 |
 | [Mars, Jupiter, and Saturn corrections](#mars-jupiter-and-saturn-corrections) | Recorded parallax and refraction against modern values | 1582 to 1599 |
 | [Mercury and Venus parallax](#mercury-and-venus-parallax) | Historical reductions and the 1590 Venus test | 1582 to 1610 |
@@ -715,30 +715,12 @@ also leaves the shortfall from two degrees open.
 
 [Read the study](refraction-tables.md)
 
-- **Question.** How do the refraction tables Tycho and Riccioli printed compare
-  with modern refraction at the same altitudes?
-- **Result.** Tycho’s fixed-star table stays within 1′ of modern refraction
-  from 4° to 16°, then falls to zero at 20°, where modern refraction is 2′42″.
-  His solar table runs 4½′ higher, which does not cancel his 3′ solar parallax.
-  Riccioli’s equinoctial solar table equals Tycho’s solar table less that
-  parallax, within about an arcsecond from 0° to 24°.
-- **What it means.** Near the horizon Tycho’s refractions for the stars and
-  the modern ones agree within 1′. He ended his star table at 20°, where
-  modern refraction is still 2′ 42″, so above that his star altitudes carry
-  no correction where the modern account applies one. His larger table for
-  the Sun goes with his 3′ solar parallax and does not cancel it, so his
-  corrected solar altitudes differ from modern ones by the net of the two.
-  Riccioli took the solar table over and removed that parallax from it.
-- **Inputs.** 310 table entries from the *Progymnasmata* and the *Astronomia
-  Reformata*, [selected from the catalog](../examples/refraction-tables.csv)
-  with their altitude arguments.
-- **Limits.** Printed tables, not observed refraction. Modern values come from
-  Bennett’s formula over a stated range of air conditions. Tycho’s lunar table,
-  Longomontanus’s tables, and Riccioli’s reprint of Tycho lack recorded
-  altitudes in the catalog and are left out.
-- **Rerun.** `python examples/refraction_tables.py --output docs/figures`
-  regenerates the [summary](figures/refraction-tables-summary.csv), the other
-  tables, and the figure. A test regenerates the tables.
+- **Question.** How do the printed values compare across the three books, and what refraction do the observations behind Tycho’s solar table give?
+- **Tables.** Of 67 solar and stellar values, 65 in Longomontanus and all 67 in Riccioli’s reprint agree with Tycho. The lunar comparison preserves both panel readings at 15° and the incomplete reading at 30°. The modern comparison uses Bennett’s formula over a stated range of air conditions. [583 table entries](figures/refraction-tables-comparison.csv)
+- **Observations.** At 7° on June 11, 1589, Tycho’s method gives 5′11″ and 5′29″ from the two declination sights. His solar table gives 12′45″. The observations span two days of a campaign that contributed to the table. The weights assigned to different campaigns are unknown. [The solstice calculations, including Riccioli and Cassini](refraction-solstice.md)
+- **Rerun.** `python examples/refraction_tables.py --output docs/figures` and
+  `python examples/refraction_solstice.py --output docs/figures` regenerate
+  the comparison and the reductions.
 
 ## Refraction in Tycho’s series for the Sun and for Spica
 
