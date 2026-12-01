@@ -84,9 +84,19 @@ class LaterPlanetStudyTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temporary:
             written = Path(temporary) / "comets.csv"
             comets.write(written, [r for group in found.values() for r in group])
-            self.assertEqual(
-                written.read_bytes(), (ROOT / "docs/figures/later-comets.csv").read_bytes()
-            )
+            actual = comets.read(written)
+        expected = comets.read(ROOT / "docs/figures/later-comets.csv")
+        self.assertEqual(list(actual[0]), list(expected[0]))
+        for row, published in zip(actual, expected, strict=True):
+            with self.subTest(reading=published["longitude_id"]):
+                # The trigonometric functions and the cubic fit can differ in their
+                # last digits across NumPy builds. Tolerance is in arcminutes.
+                for key in ("sky_separation_arcmin", "interpolation_separation_arcmin"):
+                    if published[key]:
+                        self.assertAlmostEqual(
+                            float(row.pop(key)), float(published.pop(key)), delta=1e-8
+                        )
+                self.assertEqual(row, published)
 
     def test_gemini_additions_and_single_regulus_alignment(self):
         import later_comets as comets
