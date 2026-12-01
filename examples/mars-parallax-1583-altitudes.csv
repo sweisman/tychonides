@@ -1,0 +1,89 @@
+id,printed_page,julian_date,daypart,night,clock_origin,origin_basis,expression,altitude_arcseconds_exact,clock_expression,clock_seconds
+assertion-v10-d50156cea1c97688c87c,174,1582-11-23,,1582-11-23,noon,"Mars in the eastern 90th degree at 10 28 50, and on the meridian at 3 20 8 under the next heading, DIE 24 NOUEMBRIS, MANE",15 36,56160,51 20,31880
+assertion-v10-cd3dcd96fb4c97426a39,174,1582-11-23,,1582-11-23,noon,"Mars in the eastern 90th degree at 10 28 50, and on the meridian at 3 20 8 under the next heading, DIE 24 NOUEMBRIS, MANE",16 20,58800,56 25,32185
+assertion-v10-7fb0efb7aebb282bd755,174,1582-11-23,,1582-11-23,noon,"Mars in the eastern 90th degree at 10 28 50, and on the meridian at 3 20 8 under the next heading, DIE 24 NOUEMBRIS, MANE",17 0,61200,9 2 20,32540
+assertion-v10-0cdce5e01de05b1f85b4,174,1582-11-23,,1582-11-23,noon,"Mars in the eastern 90th degree at 10 28 50, and on the meridian at 3 20 8 under the next heading, DIE 24 NOUEMBRIS, MANE",17 44,63840,7 30,32850
+assertion-v10-a01d53b5868085dbaa3b,174,1582-11-23,,1582-11-23,noon,"Mars in the eastern 90th degree at 10 28 50, and on the meridian at 3 20 8 under the next heading, DIE 24 NOUEMBRIS, MANE",17 59,64740,11 0,33060
+assertion-v10-b82a54865059f7f73dcf,174,1582-11-23,,1582-11-23,noon,"Mars in the eastern 90th degree at 10 28 50, and on the meridian at 3 20 8 under the next heading, DIE 24 NOUEMBRIS, MANE",18 50,67800,14 40,33280
+assertion-v10-0b848d516eda7c513c52,174,1582-11-23,,1582-11-23,noon,"Mars in the eastern 90th degree at 10 28 50, and on the meridian at 3 20 8 under the next heading, DIE 24 NOUEMBRIS, MANE",19 39,70740,21 10,33670
+assertion-v10-68e48f308895bf1cb976,174,1582-11-23,,1582-11-23,noon,"Mars in the eastern 90th degree at 10 28 50, and on the meridian at 3 20 8 under the next heading, DIE 24 NOUEMBRIS, MANE",28 52½,103950,10 28 50,37730
+assertion-v10-a9a4f6e43fda3f76e18f,175,1582-11-24,morning,1582-11-23,midnight,date claim: morning,57 26½,206790,2 57 20,10640
+assertion-v10-e123c1b72fa4e909860e,175,1582-11-24,morning,1582-11-23,midnight,date claim: morning,57 35½,207330,3 3 10,10990
+assertion-v10-438a0c4241e62d8091dd,175,1582-11-24,morning,1582-11-23,midnight,date claim: morning,57 41½,207690,12 35,11555
+assertion-v10-ea5cafc1f459e111e468,175,1582-11-24,morning,1582-11-23,midnight,date claim: morning,57 45½,207930,20 8,12008
+assertion-v10-306243f5213357e7e000,175,1582-11-24,morning,1582-11-23,midnight,date claim: morning,57 30,207000,40 48,13248
+assertion-v10-6eb1ab318a314517ad73,175,1582-11-25,evening,1582-11-25,noon,date claim: evening,11 50,42600,8 27 0,30420
+assertion-v10-81178bcffe8ed049d9c7,175,1582-11-25,evening,1582-11-25,noon,date claim: evening,12 30,45000,33 0,30780
+assertion-v10-d0eda304c671feecc3e0,175,1582-11-25,evening,1582-11-25,noon,date claim: evening,13 8,47280,36 30,30990
+assertion-v10-55b4dac59fc66924dfeb,175,1582-11-25,evening,1582-11-25,noon,date claim: evening,13 30,48600,41 22,31282
+assertion-v10-99738ade5e547c8978ea,175,1582-11-25,evening,1582-11-25,noon,date claim: evening,14 34,52440,48 12,31692
+assertion-v10-5895eadf080cafa225cd,175,1582-11-25,evening,1582-11-25,noon,date claim: evening,15 10,54600,52 44,31964
+assertion-v10-85acba73256882cbef03,175,1582-11-25,evening,1582-11-25,noon,date claim: evening,17 37,63420,57 16,32236
+assertion-v10-5edc4f0b8df7d4311def,175,1582-11-25,evening,1582-11-25,noon,date claim: evening,18 0,64800,9 0 10,32410
+assertion-v10-803017b66befb7078ae6,175,1582-11-25,evening,1582-11-25,noon,date claim: evening,18 17,65820,5 56,32756
+assertion-v10-2f7bd2a1e9ae1c3c3055,175,1582-11-25,evening,1582-11-25,noon,date claim: evening,18 39,67140,18 0,33480
+assertion-v10-2452c4da35c2e48b4eb0,175,1582-11-25,evening,1582-11-25,noon,date claim: evening,18 58,68280,21 22,33682
+assertion-v10-60432686c70cb1fde674,175,1582-11-25,evening,1582-11-25,noon,date claim: evening,19 19,69540,24 14,33854
+assertion-v10-b74b503941769ebcdd57,175,1582-11-25,evening,1582-11-25,noon,date claim: evening,19 50,71400,28 2,34082
+assertion-v10-78edbc8f975972601213,175,1582-11-25,evening,1582-11-25,noon,date claim: evening,29 0,104400,10 34 52,38092
+assertion-v10-9a8f5ef79dca2c87d0f5,175,1582-11-26,morning,1582-11-25,midnight,date claim: morning,57 40,207600,3 11 10,11470
+assertion-v10-1c63084df620a5c2e196,175,1582-11-26,morning,1582-11-25,midnight,date claim: morning,57 51½,208290,3 26 0,12360
+assertion-v10-fa2e1bb7353c830c9635,175,1582-11-26,morning,1582-11-25,midnight,date claim: morning,57 50,208200,44 31,13471
+assertion-v10-6f906e8be6036a15060e,175,1582-11-26,morning,1582-11-25,midnight,date claim: morning,57 30,207000,50 45,13845
+assertion-v10-3987986388897a718bf5,175,1582-11-26,morning,1582-11-25,midnight,date claim: morning,57 10,205800,55 20,14120
+assertion-v10-f54cc39f61761bd0bfba,175,1582-11-26,morning,1582-11-25,midnight,date claim: morning,33 6,119160,7 48 5,28085
+assertion-v10-df4109573999f9d87817,175,1582-11-26,morning,1582-11-25,midnight,date claim: morning,29 7,104820,8 18 25,29905
+assertion-v10-88d8256d9678436e9078,176,1582-12-26,,1582-12-26,noon,"Mars in the 90th degree at hora 7 M. 28, and on the meridian at H. 0 12′ 10″ under the next heading, DIE 27 DECEMBRIS, MANE",32 20,116400,7` M. `28,26880
+assertion-v10-14cf368f1165ba756c7b,176,1582-12-26,,1582-12-26,noon,"Mars in the 90th degree at hora 7 M. 28, and on the meridian at H. 0 12′ 10″ under the next heading, DIE 27 DECEMBRIS, MANE",33 10,119400,7` `33⅔,27220
+assertion-v10-ef0c99113b4d1db69b6c,176,1582-12-26,,1582-12-26,noon,"Mars in the 90th degree at hora 7 M. 28, and on the meridian at H. 0 12′ 10″ under the next heading, DIE 27 DECEMBRIS, MANE",37 14,134040,8` `3,28980
+assertion-v10-21511d49d414b69d66bd,176,1582-12-26,,1582-12-26,noon,"Mars in the 90th degree at hora 7 M. 28, and on the meridian at H. 0 12′ 10″ under the next heading, DIE 27 DECEMBRIS, MANE",40 4,144240,H. 8 23′ 0″,30180
+assertion-v10-3b5f27b8afa8d8c4c05b,177,1582-12-27,morning,1582-12-26,midnight,date claim: morning,17 40,63600,6 39′ 0″,23940
+assertion-v10-60d30dda00a567456e42,177,1582-12-27,morning,1582-12-26,midnight,date claim: morning,14 59,53940,7 0 8,25208
+assertion-v10-f5260233bd04c181ab98,177,1582-12-27,morning,1582-12-26,midnight,date claim: morning,14 0,50400,7 7 30,25650
+assertion-v10-aa5a9936d391f1b6c993,177,1582-12-27,morning,1582-12-26,midnight,date claim: morning,13 4,47040,7 15 10,26110
+assertion-v10-aafe4839940a27e35602,177,1582-12-29,after_noon,1582-12-29,noon,date claim: after_noon,36 1,129660,7` M. `47⅙,28030
+assertion-v10-3bf3f1803b8dd59685a3,177,1582-12-29,after_noon,1582-12-29,noon,date claim: after_noon,58 50,211800,H. 11 6′,39960
+assertion-v10-7b0bfda940abdf7cf08c,177,1582-12-29,after_noon,1582-12-29,noon,date claim: after_noon,59 14,213240,11 13 40″,40420
+assertion-v10-65c15880f16a6c1df38d,177,1582-12-29,after_noon,1582-12-29,noon,date claim: after_noon,61 0,219600,11 29 45,41385
+assertion-v10-296b4f7ac076b7f2e501,243,1583-01-16,evening,1583-01-16,noon,date claim: evening,61 16,220560,"10, minute 9⅓",36560
+assertion-v10-5d51ce226af973871faf,243,1583-01-16,evening,1583-01-16,noon,date claim: evening,61 18,220680,"10, minute 9⅓",36560
+assertion-v10-d0635278e70fee456a3a,243,1583-01-17,after_midnight,1583-01-16,midnight,date claim: after_midnight,20^g^,72000,4^tam^,14400
+assertion-v10-6a3c2afd498f01b5cc85,243,1583-01-17,after_midnight,1583-01-16,midnight,date claim: after_midnight,15^g^,54000,5 M. 0,18000
+assertion-v10-d40291c7a51532083773,243,1583-01-17,,1583-01-17,noon,eadem veſperi,33 M. 32,120720,5 26⅙,19570
+assertion-v10-2c8aadf9fe02557438bc,243,1583-01-17,,1583-01-17,noon,eadem veſperi,39 3,140580,6 M. 10,22200
+assertion-v10-b255f3cbd383f2480dd6,243,1583-01-17,,1583-01-17,noon,eadem veſperi,41 10,148200,6 20½,22830
+assertion-v10-26f7ffd7d250a8e77eed,243,1583-01-17,,1583-01-17,noon,"after ♂ crossed the meridian at hour 10, minute 3: when ♂ was near the top of the sky",61 16½,220590,"10, minute 3",36180
+assertion-v10-d277076ad29075a4dfc0,243,1583-01-17,,1583-01-17,noon,"after ♂ crossed the meridian at hour 10, minute 3: when ♂ was near the top of the sky",61 16,220560,"10, minute 3",36180
+assertion-v10-47ceeb0bd61268df3a0b,244,1583-01-17,,1583-01-17,midnight,when ♂ was near the 90th degree toward the west,30 26,109560,3 2′,10920
+assertion-v10-fa8eace16892ee43e9db,244,1583-01-17,,1583-01-17,midnight,when ♂ was near the 90th degree toward the west,29 0,104400,3 11½,11490
+assertion-v10-76e62bdca5ef486964c4,244,1583-01-17,,1583-01-17,midnight,when ♂ was near the 90th degree toward the west,28 24,102240,3 16⅙,11770
+assertion-v10-a9db4a45bd2842034369,244,1583-01-17,,1583-01-17,midnight,when ♂ was near the 90th degree toward the west,23 19,83940,4 5⅓,14720
+assertion-v10-0bfebc75f19b846a34da,244,1583-01-17,,1583-01-17,midnight,when ♂ was near the 90th degree toward the west,22 14,80040,4 8½,14910
+assertion-v10-cd07968f37dfaa27c285,244,1583-01-17,,1583-01-17,midnight,when ♂ was near the 90th degree toward the west,20 21,73260,4 13,15180
+assertion-v10-3f58bad9fd124ebae175,244,1583-01-17,,1583-01-17,midnight,when ♂ was near the 90th degree toward the west,19 59,71940,4 18¾,15525
+assertion-v10-2c438989960bc1773c02,244,1583-01-17,,1583-01-17,midnight,when ♂ was near the 90th degree toward the west,18 56,68160,4 25½,15930
+assertion-v10-a0b084426af42df2d5fd,244,1583-01-17,,1583-01-17,midnight,when ♂ was near the 90th degree toward the west,18 24,66240,4 29⅓,16160
+assertion-v10-27128750f0a5f0a6c7ff,244,1583-01-17,,1583-01-17,midnight,when ♂ was near the 90th degree toward the west,15 10,54600,4 53⅔,17620
+assertion-v10-2d03d0d951dc8f5526a3,244,1583-01-18,evening,1583-01-18,noon,date claim: evening,61 17,220620,10 2′ 30″,36150
+assertion-v10-be337d4d5d02f5e6f1ab,244,1583-01-18,evening,1583-01-18,noon,date claim: evening,61 16½,220590,10 2′ 30″,36150
+assertion-v10-8dab367a69f02d6fbd78,245,1583-01-19,morning,1583-01-18,midnight,date claim: morning,23 32,84720,3 51′ 10″,13870
+assertion-v10-63c3474b48d4c0a14f96,245,1583-01-19,morning,1583-01-18,midnight,date claim: morning,22 28,80880,3 58 30,14310
+assertion-v10-08b019751710d110696f,245,1583-01-19,morning,1583-01-18,midnight,date claim: morning,21 57,79020,4 4 30,14670
+assertion-v10-72e51e53c75f08d78965,245,1583-01-19,morning,1583-01-18,midnight,date claim: morning,21 0,75600,4 9 40,14980
+assertion-v10-7d87c37069d422526107,245,1583-01-19,morning,1583-01-18,midnight,date claim: morning,19 13,69180,4 23 50,15830
+assertion-v10-d9823c0864ad5476b7ee,245,1583-01-19,morning,1583-01-18,midnight,date claim: morning,15 38,56280,4 51 40,17500
+assertion-v10-00b0f8f1ca323537a81f,245,1583-01-19,morning,1583-01-18,midnight,date claim: morning,13 45,49500,5 6 30,18390
+assertion-v10-17ba4b24c72be19c83a0,247,1583-02-06,evening,1583-02-06,noon,date claim: evening,50 5½,180330,6 2′50″,21770
+assertion-v10-e2eed40f946e40f1b6dd,247,1583-02-06,evening,1583-02-06,noon,date claim: evening,57 25½,206730,7 14 0,26040
+assertion-v10-93a43309a0252b96cdb3,247,1583-02-06,evening,1583-02-06,noon,date claim: evening,58 3,208980,7 21 40,26500
+assertion-v10-150a70837709c6628a14,247,1583-02-06,evening,1583-02-06,noon,date claim: evening,58 36,210960,7 27 30,26850
+assertion-v10-16fd322546f542c44cde,247,1583-02-06,,1583-02-06,noon,Ad veſperas diej 6 Feb.,61 0,219600,8 35 44,30944
+assertion-v10-3b2d29ea1e58cf7fce35,247,1583-02-06,,1583-02-06,noon,Ad veſperas diej 6 Feb.,61 1,219660,8 36 0,30960
+assertion-v10-f509c2be4504c3c22e26,247,1583-02-07,morning,1583-02-06,midnight,date claim: morning,33 0,118800,1 15′20″,4520
+assertion-v10-d442e13264281a6217d2,248,1583-02-07,after_noon,1583-02-07,noon,date claim: after_noon,48 9,173340,5 43 0,20580
+assertion-v10-6d9275826610c07d5d19,248,1583-02-07,after_noon,1583-02-07,noon,date claim: after_noon,49 0,176400,49 40,20980
+assertion-v10-ffbdf9de0a58fe5c249d,248,1583-02-07,after_noon,1583-02-07,noon,date claim: after_noon,49 26,177960,53 30,21210
+assertion-v10-85c42678163e916fa73b,248,1583-02-07,after_noon,1583-02-07,noon,date claim: after_noon,49 59,179940,57 55,21475
+assertion-v10-20420f709637c4dccb1c,248,1583-02-07,after_noon,1583-02-07,noon,date claim: after_noon,60 56½,219390,8 31 5,30665
+assertion-v10-a0d4e53a2b0cc7383016,248,1583-02-07,after_noon,1583-02-07,noon,date claim: after_noon,60 57½,219450,31 33,30693
+assertion-v10-06dd65147d1b3c20f147,248,1583-02-08,morning,1583-02-07,midnight,date claim: morning,33 0,118800,1 11′12″,4272

@@ -60,9 +60,12 @@ in the hours he printed for his eclipses. The
 antiquity to 1650 beside the modern obliquity.
 The
 [refraction study](docs/refraction-tables.md) sets the printed tables of Tycho
-and Riccioli beside modern refraction. The
-[1587 parallax study](docs/mars-parallax-1587.md) tests his distances of Mars
-from the stars for a parallax. The [Kassel study](docs/mars-kassel.md) sets
+and Riccioli beside modern refraction, and a
+[second study](docs/refraction-logs.md) measures the refraction in the series
+he observed for it. The parallax studies of
+[1582 and 1583](docs/mars-parallax-1583.md) and
+[1587](docs/mars-parallax-1587.md) test his distances of Mars from the stars
+for a parallax. The [Kassel study](docs/mars-kassel.md) sets
 those distances beside the ones Jost Bürgi measured at Kassel on the same
 nights. The
 [planetary correction comparisons](docs/planetary-parallax-comparisons.md)

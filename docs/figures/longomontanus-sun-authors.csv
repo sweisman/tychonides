@@ -1,0 +1,17 @@
+table,author,years_of_the_world,year,printed,by_his_rule,modern,printed_minus_modern_arcmin
+"apogee, observed",Hipparchus of Rhodes,3810,-156,65.500,65.270,66.080,-35
+"apogee, observed",Albategnius the Muhammadan,4849,883,82.267,82.901,83.788,-91
+"apogee, observed",Walther of Nuremberg,5454,1488,94.250,93.705,94.146,6
+"apogee, observed",N. Copernicus of Toruń,5492,1526,95.133,94.387,94.797,20
+"apogee, observed",Tycho Brahe the Dane,5554,1588,95.500,95.500,95.861,-22
+"apogee, reduced",Hipparchus of Rhodes,3810,-156,65.267,65.270,66.080,-49
+"apogee, reduced",C. Ptolemy of Alexandria,4099,133,70.050,70.050,70.995,-57
+"apogee, reduced",Albategnius the Muhammadan,4849,883,82.883,82.901,83.788,-54
+"apogee, reduced",Walther of Nuremberg,5454,1488,93.717,93.705,94.146,-26
+"apogee, reduced",N. Copernicus of Toruń,5492,1526,94.383,94.387,94.797,-25
+"apogee, reduced",Tycho Brahe the Dane,5554,1588,95.500,95.500,95.861,-22
+greatest equation,Hipparchus & Ptolemy,3810,-156,125.43,122.80,120.71,4.7
+greatest equation,Albategnius & Arzachel,4849,883,120.00,122.80,118.00,2.0
+greatest equation,Walther of Nuremberg,5454,1488,122.00,122.80,116.34,5.7
+greatest equation,N. Copernicus of Toruń,5492,1526,123.00,122.80,116.23,6.8
+greatest equation,Tycho Brahe the Dane,5554,1588,122.80,122.80,116.06,6.7

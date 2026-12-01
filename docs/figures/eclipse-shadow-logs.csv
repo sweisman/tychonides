@@ -1,0 +1,12 @@
+eclipse,account,place,counted,partial_minutes,total_minutes,modern_partial_minutes,modern_total_minutes,shadow_from_partial_arcsec,shadow_from_total_arcsec,modern_shadow_arcsec,tycho_table_arcsec,partial_minus_modern_arcsec,total_minus_modern_arcsec
+1577-04-02,summary of the observations,,yes,220.0,90.0,211.7,94.1,2882,2673,2740,2760,142,-67
+1577-04-02,times from the altitudes,,yes,,86.3,,94.1,,2614,2740,2760,,-126
+1578-09-15,note on the eclipse,,yes,104.0,,105.7,,2371,,2382,2574,-11,
+1578-09-15,"table, by observation",,yes,105.0,,105.7,,2377,,2382,2574,-5,
+1578-09-15,"time rectified by the star, struck out",,"no, struck out on the page",108.0,,105.7,,2397,,2382,2574,15,
+1580-01-31,report from Iceland,in southern Iceland,yes,165.0,,209.8,,1824,,2379,2559,-555,
+1581-01-19,examination of the eclipse,,yes,237.0,82.0,228.0,86.1,2439,2276,2321,2527,118,-45
+1581-01-19,table of the phases,,yes,237.0,86.0,228.0,86.1,2439,2319,2321,2527,118,-1
+1584-11-07,first beginning and final end,,yes,228.0,,214.1,,2905,,2673,2705,232,
+1588-03-02,clock,,yes,,82.2,,83.7,,2590,2610,2682,,-20
+1588-03-02,corrected time,,yes,,82.3,,83.7,,2592,2610,2682,,-18

@@ -1,0 +1,20 @@
+julian_date,side,rows,rows_kept,parts,hour_basis,clock_minus_instant_minutes,elongation_degrees,altitude_degrees,altitude_per_azimuth,parallax_de441_arcmin,log_minus_de441_mean_arcmin,log_minus_de441_spread_arcmin,horizontal_de441_arcmin,horizontal_log_arcmin
+1586-10-25,west,5,5,upper horn,from midnight,0.3,90,42.5,-0.25,42.78,-0.96,0.29,58.05,59.36
+1586-11-03,west,7,7,upper horn,from noon,13.4,36,9.9,-0.32,57.82,-5.37,6.44,58.81,64.28
+1586-11-05,west,6,6,"lower, upper horn",from noon,0.9,62,16.7,-0.07,54.38,-3.71,0.86,56.97,60.85
+1586-11-06,east,5,5,upper horn,from noon,-1.8,73,16.3,0.26,53.81,-3.14,4.54,56.17,59.44
+1586-11-07,east,8,8,upper limb,from noon,-2.0,85,18.0,0.31,52.59,-5.18,2.09,55.42,60.88
+1586-11-12,east,11,11,upper limb,from noon,-3.4,141,35.7,0.32,43.94,-2.76,1.41,54.17,57.57
+1586-11-18,east,10,10,upper limb,from noon of the day before,-5.4,160,52.1,0.06,34.37,-2.42,1.65,55.96,59.89
+1586-11-24,west,21,21,"lower horn, upper horn",from midnight,-0.1,82,28.4,-0.36,51.85,1.55,1.06,59.13,57.36
+1586-12-07,east,3,3,upper horn,from noon,-4.5,86,25.1,0.37,49.30,-4.66,0.43,54.52,59.68
+1587-03-03,west,7,7,lower limb,from noon,3.3,48,31.9,-0.48,45.70,6.23,2.00,54.07,46.70
+1587-08-18,east,3,0,upper horn,from midnight,-18.0,,,,,,,,
+1587-08-31,west,6,6,upper horn,from noon,-14.7,106,14.9,-0.08,56.32,0.15,1.15,58.38,58.23
+1587-09-06,east,2,2,upper limb,from noon,-2.0,179,31.6,0.07,47.11,-0.96,0.05,55.36,56.49
+1588-11-06,east,2,2,lower horn,from midnight,2.5,32,20.9,0.34,54.83,-6.70,0.10,58.99,66.21
+1593-08-24,west,2,2,lower limb,from noon,5.0,102,8.0,-0.05,53.75,1.04,0.10,54.45,53.39
+1595-02-12,east,24,24,"upper, upper limb",from noon,1.9,158,48.7,0.28,39.84,-3.05,2.40,60.69,65.04
+1595-02-12,west,11,11,upper,from noon,1.4,159,52.6,-0.19,36.85,-2.76,4.02,60.77,65.36
+1595-02-13,east,7,7,upper limb,from noon,8.5,172,44.6,0.27,43.46,-4.37,5.00,61.21,67.20
+1595-10-16,west,5,5,upper,from midnight,2.5,90,56.8,-0.15,31.49,-1.92,0.50,57.53,61.06

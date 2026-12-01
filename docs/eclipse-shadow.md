@@ -10,11 +10,16 @@ that was covered, and Riccioli prints the times of one eclipse in 1642 as
 fourteen observers recorded them. Tycho’s four eclipses show a shadow 3′
 smaller than his table and equal to the modern one. The timings of 1642 are
 too rough to decide as firmly, and they lie nearer the modern shadow than
-Tycho’s. The [plain-language guide](plain-language.md) explains the terms.
+Tycho’s. Tycho’s own logs time the phases of six eclipses from 1577 to 1588.
+In them, as in 1642, the eclipse from its first darkening to its last is
+timed longer than the modern shadow gives, and the time of total darkness is
+timed shorter. The [plain-language guide](plain-language.md) explains the
+terms.
 
-Observations enter this study: four magnitudes that Tycho lists as observed
-and 54 contact times of the eclipse of April 14, 1642. The Moon’s path past
-the shadow on each night comes from the modern ephemeris. The
+Observations enter this study: four magnitudes that Tycho lists as observed,
+54 contact times of the eclipse of April 14, 1642, and 28 times of the phases
+of six eclipses in Tycho’s logs. The Moon’s path past the shadow on each
+night comes from the modern ephemeris. The
 [semidiameter study](semidiameters.md) treats the printed tables themselves.
 
 ![The shadow measured from Tycho’s four partial eclipses and from the eclipse of 1642, beside the modern shadow and Tycho’s table](figures/eclipse-shadow.png)
@@ -45,10 +50,18 @@ which a later hand numbers 114. Riccioli’s table is his eclipse 104.
   gives 42′ 08″ from twelve. A wider shadow lengthens both, so the difference
   of 2′ 41″ is an error of the timings. It is larger than the difference
   between the shadows being compared.
+- **Tycho’s logs show the same two differences.** At his own station he timed
+  four eclipses from beginning to end, from 1577 to 1584. The partial eclipse
+  lasted 8, −1, 9, and 14 minutes longer than the modern shadow gives. Those
+  lengths give a shadow of 44′ 10″ on average, 2′ 01″ wider than the modern
+  shadow of those nights and 9″ wider than his table. He timed the total
+  phase of three eclipses, and it lasted 6, 2, and 1½ minutes less than the
+  modern shadow gives. Those lengths give a shadow 46″ narrower than the
+  modern one.
 - **Eclipses seen by eye do not resolve a parallax as small as the modern
   one.** The shadow gives the parallax only after the Moon’s parallax and the
   Sun’s size are taken away. Read that way, Tycho’s digits give 48″ and the
-  timings of 1642 give 86″. The modern shadow reads as 55″ to 60″, because
+  timings of 1642 give 86″. The modern shadow reads as 54″ to 63″, because
   the modern account widens it by about 50″ for the Earth’s atmosphere. The
   modern parallax of 8.8″ is smaller than that widening and smaller than the
   scatter. Tycho’s 3′ requires a shadow 2′ 12″
@@ -89,7 +102,9 @@ Longomontanus reports that the shadow was observed in Denmark with a diameter
 of about 1° 29½′, a radius of 44′ 45″, which is the mean of Tycho’s table. The
 [semidiameter study](semidiameters.md) quotes the passage. The four
 magnitudes of the list do not give that radius when the Moon’s path is the
-modern one. The study does not show how Tycho found his figure.
+modern one. The study does not show how Tycho found his figure. The
+[lengths of the partial eclipse in his logs](#the-eclipses-timed-in-tychos-logs)
+come nearer to it.
 
 The clock times of the list do not enter. They serve as a check of the dates.
 For the first three eclipses the listed time leads the modern middle in
@@ -149,6 +164,78 @@ phase 2.0 minutes shorter. Taken together the lengths give a shadow 27″ wider
 than the modern one, 13″ narrower than Riccioli’s table, and 71″ narrower
 than Tycho’s.
 
+## The eclipses timed in Tycho’s logs
+
+Tycho’s logs give the hour of a phase for nineteen eclipses, and the catalog
+holds 77 such times with the phase that the page names. A length needs two
+of them from one eclipse: the beginning and the end, or the immersion and
+the emersion. Six eclipses of the Moon have such a pair, from April 2, 1577
+to March 2, 1588 in the Julian calendar.
+
+A page often gives a phase more than once: as the clock showed it, as
+corrected, in a table, and again in a summary. The study takes a length only
+between two times of one account, and it names each account by the printed
+words beside its times. An eclipse counts once, with the median of its
+accounts. One account of 1578 is struck out on the page. It is listed and
+not counted. The hours are counted from noon in some accounts and from
+midnight in others, so a length is the later time less the earlier on a
+twelve-hour dial.
+
+![The shadow from each account of an eclipse in Tycho’s logs, beside the modern shadow and his table](figures/eclipse-shadow-logs.png)
+
+| Eclipse | Account | Partial eclipse, minutes (modern) | Total phase, minutes (modern) | Shadow from the partial eclipse | Shadow from the total phase | Modern shadow | His table |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| April 2, 1577 | Summary of the observations | 220.0 (211.7) | 90.0 (94.1) | 48′ 02″ | 44′ 33″ | 45′ 40″ | 46′ 00″ |
+| April 2, 1577 | Times from the altitudes | | 86.3 (94.1) | | 43′ 34″ | 45′ 40″ | 46′ 00″ |
+| September 15, 1578 | Note on the eclipse | 104.0 (105.7) | | 39′ 31″ | | 39′ 42″ | 42′ 54″ |
+| September 15, 1578 | Table, by observation | 105.0 (105.7) | | 39′ 37″ | | 39′ 42″ | 42′ 54″ |
+| September 15, 1578 | Time rectified by a star, struck out | 108.0 (105.7) | | 39′ 57″ | | 39′ 42″ | 42′ 54″ |
+| January 31, 1580 | Report from southern Iceland | 165.0 (209.8) | | 30′ 24″ | | 39′ 39″ | 42′ 39″ |
+| January 19, 1581 | Examination of the eclipse | 237.0 (228.0) | 82.0 (86.1) | 40′ 39″ | 37′ 56″ | 38′ 41″ | 42′ 07″ |
+| January 19, 1581 | Table of the phases | 237.0 (228.0) | 86.0 (86.1) | 40′ 39″ | 38′ 39″ | 38′ 41″ | 42′ 07″ |
+| November 7, 1584 | First beginning and final end | 228.0 (214.1) | | 48′ 25″ | | 44′ 33″ | 45′ 05″ |
+| March 2, 1588 | Clock | | 82.2 (83.7) | | 43′ 10″ | 43′ 30″ | 44′ 42″ |
+| March 2, 1588 | Corrected time | | 82.3 (83.7) | | 43′ 12″ | 43′ 30″ | 44′ 42″ |
+
+The eclipse of 1578 was a small partial one, and its two counted accounts
+give 104 and 105 minutes where the modern shadow gives 105.7. The log itself
+says that 1 hour 44 minutes, or at most 1 hour 45, ran from the beginning to
+the end. A minute of length is about 6″ of shadow in that eclipse, so the
+two accounts lie 11″ and 5″ below the modern shadow.
+
+The three larger eclipses timed from beginning to end at his own station
+lasted 8.3, 9.0, and 13.9 minutes longer than the modern shadow gives. The
+three total phases lasted 5.9, 2.1, and 1.5 minutes less, by the median of
+their accounts. The observers of 1642 differ from the modern shadow in the
+same two directions, by 3.7 and 2.0 minutes at the median. A wider shadow
+lengthens both phases, so no single sharp-edged shadow gives both lengths.
+
+The report from southern Iceland gives the hours in quarters, the beginning
+at 6¼ and the end at 9. Its 165 minutes are 45 fewer than the modern shadow
+gives. The samples below are given with it and without it.
+
+| Sample | Eclipses | Mean shadow | Standard error | Less the modern shadow | Less Tycho’s table |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Partial eclipse | 5 | 41′ 25″ | 141″ | −14″ | −140″ |
+| Partial eclipse, at his own station | 4 | 44′ 10″ | 49″ | +121″ | +9″ |
+| Total phase | 3 | 41′ 51″ | 25″ | −46″ | −146″ |
+| Both | 8 | 41′ 35″ | 85″ | −26″ | −142″ |
+| Both, at his own station | 7 | 43′ 10″ | 44″ | +49″ | −57″ |
+
+The four partial eclipses timed at his own station are the one sample of
+this study that gives the shadow of Tycho’s table: 44′ 10″ on average, where
+his table gives 44′ 01″ for those nights and Longomontanus reports 44′ 45″
+as observed in Denmark. The agreement is one of averages. The four differ
+from his table by +122″, −200″, −88″, and +200″, and from the modern shadow
+by +142″, −8″, +118″, and +232″. The study does not show that the table was
+drawn from these lengths.
+
+For the eclipse of 1581 the log sets its own lengths beside two calculations
+(*Opera Omnia* X, p. 96): 3 hours 57 minutes for the whole eclipse, against
+3 hours 38 by the Alphonsine tables and 3 hours 58 by Copernicus, and
+1 hour 22 minutes in the shadow, against 1 hour 10 and 1 hour 34. The modern
+shadow gives 3 hours 48 minutes and 1 hour 26.
+
 ## What the shadow says about the Sun’s parallax
 
 The radius of the shadow’s cone at the Moon is the Moon’s horizontal parallax,
@@ -162,15 +249,18 @@ directly.
 | 1642, both lengths, without Pisa | 86″ |
 | 1642, partial eclipse alone, without Pisa | 163″ |
 | 1642, total phase alone | 3″ |
-| The modern shadow, read the same way | 55″ to 60″ |
+| Tycho’s logs, both lengths, at his own station | 108″ |
+| Tycho’s logs, partial eclipse alone, at his own station | 180″ |
+| Tycho’s logs, total phase alone | 13″ |
+| The modern shadow, read the same way | 54″ to 63″ |
 
 The last row is not the modern parallax of the Sun. The modern shadow is
-widened by a fiftieth for the atmosphere, which is 47″ to 51″ on these nights,
+widened by a fiftieth for the atmosphere, which is 46″ to 54″ on these nights,
 and the relation reads that widening as parallax. A measurement must be good
 to a few arcseconds, and the widening must be known as well, before it can
 show a parallax as small as the modern 8.8″. The standard
-errors here are 39″ and 29″, and the two kinds of timing in 1642 differ by
-161″.
+errors here are 39″, 29″, and 44″, and the two kinds of timing differ by
+161″ in 1642 and by 139″ in the logs.
 
 Tycho used a parallax of 3′. With the modern Moon and Sun it requires a cone
 of 41′ 55″ on the nights of his four eclipses, before any widening by the
@@ -197,8 +287,17 @@ atmosphere. The digits give 39′ 43″.
   as a contact of the Moon’s limb with a circular shadow.
 - **The printed day of 1598.** The list’s day for that eclipse is one day
   before the eclipse. The study has not compared the printed page.
-- **Tycho’s logs are not used.** They record lunar eclipses, and the catalog
-  holds the phases of those he timed. This study does not yet use them.
+- **Few eclipses in the logs.** Four eclipses give a length of the partial
+  eclipse at his own station and three give a length of the total phase.
+  Their standard errors treat the eclipses as independent.
+- **The accounts are named by the study.** The catalog records the phase of
+  each time and the printed words beside it. Which times stand in one
+  account is read from the page and declared in the selection script.
+- **The report from Iceland.** Its length is 45 minutes shorter than the
+  modern one. The study has not examined how the report was made.
+- **Phases not yet recorded.** A second account of the eclipse of 1584 times
+  its total phase (*Opera Omnia* X, p. 313). The catalog holds those times as
+  printed expressions with no phase, and the study does not use them.
 
 ## Inputs and reproduction
 
@@ -206,21 +305,26 @@ The [selection script](../examples/eclipse_shadow_select.py) reads the
 [catalog](../resources/catalog/README.md) and writes the 62
 [printed values](../examples/eclipse-shadow-inputs.csv) with their catalog
 identities: the digits and the clock time of each of Tycho’s four eclipses,
-and 54 contact times of the eclipse of 1642 by observer and place. The
+and 54 contact times of the eclipse of 1642 by observer and place. A
+[second selection](../examples/eclipse_phases_select.py) writes the 77
+[times of a phase](../examples/eclipse-phases-inputs.csv) in Tycho’s logs.
+This study takes 28 of them, from eleven accounts. The
 [ephemeris script](../examples/eclipse_shadow_ephemeris.py) caches the
 [positions of the Moon and the Sun](../examples/eclipse-shadow-ephemeris.csv)
-from JPL Horizons (DE441) for the five nights, from the dates alone. The
+from JPL Horizons (DE441) for the ten nights, from the dates alone. The
 [analysis script](../examples/eclipse_shadow.py) runs offline and writes the
 [circumstances of each night](figures/eclipse-shadow-circumstances.csv), the
 [table of digits](figures/eclipse-shadow-digits.csv), the
 [table of observers](figures/eclipse-shadow-1642.csv), the
-[summary](figures/eclipse-shadow-summary.csv), and the figure.
+[table of the logs’ accounts](figures/eclipse-shadow-logs.csv), the
+[summary](figures/eclipse-shadow-summary.csv), and the two figures.
 
 ```sh
 python examples/eclipse_shadow_select.py downloads/tychonides.sqlite
+python examples/eclipse_phases_select.py downloads/tychonides.sqlite
 python examples/eclipse_shadow.py --output docs/figures
 ```
 
 The printed shadows come from the inputs of the
-[semidiameter study](semidiameters.md). A test regenerates the four tables
-from the committed inputs and checks the selection against the catalog.
+[semidiameter study](semidiameters.md). A test regenerates the five tables
+from the committed inputs and checks both selections against the catalog.

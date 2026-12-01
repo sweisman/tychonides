@@ -1,0 +1,187 @@
+id,source_id,printed_page,julian_date,role,subject,label,hip,star,culmination,instrument,expression,altitude_arcseconds_exact
+assertion-v11-8c4d394c27c5125d0559,tycho-oo-11,88,1586-01-13,recorded_reading,bright star of Aries,Meridian altitude of the bright star of ♈ Value,9884,alf Ari,upper,,55° 33′,199980
+assertion-v11-e8d3862b6ac0387469bb,tycho-oo-11,90,1586-01-13,recorded_reading,eye of Taurus,Meridian altitude of the eye of ♉ Value,21421,alf Tau,upper,,49° 40¼′,178815
+assertion-v11-31d448ce4e1beb6cf3fb,tycho-oo-11,90,1586-01-14,repeated_reading,Aldebaran,Meridian altitude of Aldebaran Value,21421,alf Tau,upper,,49° 40′ 35″,178835
+assertion-v11-611852e1f9f6265b5402,tycho-oo-11,90,1586-01-14,recorded_reading,Aldebaran,Meridian altitude of Aldebaran Value,21421,alf Tau,upper,,49° 41′ 40″,178900
+assertion-v11-0f7ae24993dc1c212227,tycho-oo-11,121,1586-01-14,recorded_reading,fixed star,"Meridian altitude of the left shoulder of Orion, by the sextant Value",25336,gam Ori,upper,sextant,39° 59′,143940
+assertion-v11-cc51085b078b0f2d81f0,tycho-oo-11,121,1586-01-14,recorded_reading,fixed star,"Meridian altitude of the left shoulder of Orion, by the sextant Value",25336,gam Ori,upper,sextant,40° 0′,144000
+assertion-v11-05277e79d3bacc291ec4,tycho-oo-11,94,1586-01-15,repeated_reading,tail of Leo,Meridian altitude of the tail of ♌ Value,57632,bet Leo,upper,,51° 0′,183600
+assertion-v11-5a42d4e4fa4d282a2cdb,tycho-oo-11,94,1586-01-15,repeated_reading,heart of Leo,Meridian altitude of the heart of ♌ Value,49669,alf Leo,upper,,48° 4′,173040
+assertion-v11-70714c99b9f509da0036,tycho-oo-11,94,1586-01-15,recorded_reading,tail of Leo,Meridian altitude of the tail of ♌ Value,57632,bet Leo,upper,,50° 59′,183540
+assertion-v11-f73e4ed56197ea40c26f,tycho-oo-11,94,1586-01-15,recorded_reading,heart of Leo,Meridian altitude of the heart of ♌ Value,49669,alf Leo,upper,,48° 3¼′,172995
+assertion-v11-10c0733b703a067b8c54,tycho-oo-11,97,1586-01-15,recorded_reading,Spica,Meridian altitude of Spica ♍ Value,65474,alf Vir,upper,,25° 8¾′,90525
+assertion-v11-6d7c929ed7f283d4f083,tycho-oo-11,97,1586-01-15,repeated_reading,Spica,Meridian altitude of Spica ♍ Value,65474,alf Vir,upper,,8° 56′,32160
+assertion-v11-84db2e467b2db14d4e73,tycho-oo-11,97,1586-01-15,recorded_reading,Vindemiatrix,Meridian altitude of Vindemiatrix Value,63608,eps Vir,upper,,47° 19′,170340
+assertion-v11-a98ef17783319f4e705a,tycho-oo-11,97,1586-01-15,repeated_reading,Spica,Meridian altitude of Spica ♍ Value,65474,alf Vir,upper,,8° 55¾′,32145
+assertion-v11-bbf770febaab91694153,tycho-oo-11,97,1586-01-15,recorded_reading,Vindemiatrix,Meridian altitude of Vindemiatrix Value,63608,eps Vir,upper,,47° 18′,170280
+assertion-v11-fb1ee9e3d0017cacc413,tycho-oo-11,97,1586-01-15,repeated_reading,Spica,Meridian altitude of Spica ♍ Value,65474,alf Vir,upper,,25° 9¼′,90555
+assertion-v11-51c907ae5079e7f8e195,tycho-oo-11,102,1586-01-15,recorded_reading,fixed star,Meridian altitude of Arcturus by the revolving Value,69673,alf Boo,upper,revolving quadrant,55° 28½′,199710
+assertion-v11-d20847a92f5d60e35fdb,tycho-oo-11,102,1586-01-15,recorded_reading,fixed star,Meridian altitude of the side of Perseus Value,15863,alf Per,upper,,82° 24¼′,296655
+assertion-v11-db94e24555b33526929c,tycho-oo-11,102,1586-01-15,recorded_reading,head of Medusa,Meridian altitude of the head of Medusa Value,14576,bet Per,upper,,73° 22½′,264150
+assertion-v11-1f118aa671e497c17831,tycho-oo-11,97,1586-01-24,repeated_reading,Spica,Altitude of Spica ♍ in the meridian Value,65474,alf Vir,upper,,25° 8½′,90510
+assertion-v11-3d1e59cf10ce48d145cf,tycho-oo-11,97,1586-01-24,recorded_reading,Spica,Altitude of Spica ♍ in the meridian Value,65474,alf Vir,upper,,25° 9′,90540
+assertion-v11-8998da2b163a006101fe,tycho-oo-11,97,1586-01-24,repeated_reading,Spica,Altitude of Spica ♍ in the meridian Value,65474,alf Vir,upper,,25° 8⅚′,90530
+assertion-v11-a9f78ecf3fabe1fb3820,tycho-oo-11,97,1586-01-24,repeated_reading,Spica,Altitude of Spica ♍ in the meridian Value,65474,alf Vir,upper,,25° 8⅔′,90520
+assertion-v11-6f358508c7200ca1565d,tycho-oo-11,91,1586-02-01,recorded_reading,eye of Taurus,"Meridian altitude of the eye of ♉ by the Tychonic quadrant, with both pinnules Value",21421,alf Tau,upper,Tychonic quadrant,49° 41⅔′,178900
+assertion-v11-2b5df03d2e7c6f54d616,tycho-oo-11,98,1586-02-07,recorded_reading,fixed star,Meridian altitude of the northern scale-pan of ♎ Value,74785,bet Lib,upper,,26° 19¾′,94785
+assertion-v11-302cc1ac88ed445d9d87,tycho-oo-11,98,1586-02-07,recorded_reading,fixed star,Meridian altitude of the northern scale-pan of ♎ Value,74785,bet Lib,upper,,26° 19¾′,94785
+assertion-v11-4fa540a33d46cce2bbb3,tycho-oo-11,98,1586-02-07,recorded_reading,fixed star,Meridian altitude of the northern scale-pan of ♎ Value,74785,bet Lib,upper,,26° 18′ 55″,94735
+assertion-v11-7f58ffa6f6c8aafb8e5a,tycho-oo-11,98,1586-02-07,recorded_reading,fixed star,Meridian altitude of the northern scale-pan of ♎ Value,74785,bet Lib,upper,,26° 19′,94740
+assertion-v11-372b8025fe24127156bb,tycho-oo-11,93,1586-03-04,recorded_reading,lower head of Gemini,Meridian altitude of the lower head of ♊ Value,37826,bet Gem,upper,,63° 2½′,226950
+assertion-v11-659a0fe763c894a9e22a,tycho-oo-11,93,1586-03-04,repeated_reading,lower head of Gemini,Meridian altitude of the lower head of ♊ Value,37826,bet Gem,upper,,63° 2¼′,226935
+assertion-v11-9e17f39c1f13d902fbff,tycho-oo-11,93,1586-03-05,repeated_reading,lower head of Gemini,Meridian altitude of the lower head of ♊ Value,37826,bet Gem,upper,,63° 1⅔′,226900
+assertion-v11-be3e98d2e78992c5084a,tycho-oo-11,93,1586-03-05,recorded_reading,lower head of Gemini,Meridian altitude of the lower head of ♊ Value,37826,bet Gem,upper,,63° 2½′,226950
+assertion-v11-43968118f36b6bd3e2e5,tycho-oo-11,107,1586-09-23,recorded_reading,breast of Cygnus,Meridian altitude of the breast of Cygnus Value,100453,gam Cyg,upper,,73° 5½′,263130
+assertion-v11-712c312594a753d327b0,tycho-oo-11,107,1586-09-23,recorded_reading,mouth of Pegasus,Meridian altitude of the mouth of Pegasus Value,107315,eps Peg,upper,,42° 9⅙′,151750
+assertion-v11-e8b7bf529793e4a55284,tycho-oo-11,107,1586-09-23,recorded_reading,fixed star,The head of Andromeda Meridian altitude by the quadrant,677,alf And,upper,quadrant,60° 55½′,219330
+assertion-v11-fffbf552c5aa82a27ea6,tycho-oo-11,107,1586-09-23,recorded_reading,fixed star,"Of the pole star, maximum altitude Meridian altitude by the quadrant",11767,alf UMi,upper,quadrant,58° 51′,211860
+assertion-v11-aa3a1cf5f90466188955,tycho-oo-11,99,1586-09-27,repeated_reading,left shoulder of Aquarius,Meridian altitude of the left shoulder of ♒ Value,106278,bet Aqr,upper,,7° 19′,26340
+assertion-v11-d5db476d61586928f9e0,tycho-oo-11,99,1586-09-27,recorded_reading,left shoulder of Aquarius,Meridian altitude of the left shoulder of ♒ Value,106278,bet Aqr,upper,,26° 46⅓′,96380
+assertion-v11-89921665b23dcfe5c897,tycho-oo-11,107,1586-09-27,recorded_reading,mouth of Pegasus,Meridian altitude of the mouth of Pegasus Value,107315,eps Peg,upper,,42° 7½′,151650
+assertion-v11-0353c5b5a1e1345c3ac0,tycho-oo-11,99,1586-09-30,repeated_reading,left shoulder of Aquarius,Meridian altitude of the left shoulder of ♒ Value,106278,bet Aqr,upper,,7° 19′,26340
+assertion-v11-58325cbd13f4d95571e3,tycho-oo-11,99,1586-09-30,recorded_reading,left shoulder of Aquarius,Meridian altitude of the left shoulder of ♒ Value,106278,bet Aqr,upper,,26° 45¾′,96345
+assertion-v11-6d08d9625055bdf296ba,tycho-oo-11,99,1586-09-30,repeated_reading,left shoulder of Aquarius,Meridian altitude of the left shoulder of ♒ Value,106278,bet Aqr,upper,,7° 19¼′,26355
+assertion-v11-1e9154c480e2fe74cb89,tycho-oo-11,93,1586-11-08,recorded_reading,lower head of Gemini,Meridian altitude of the lower head of ♊ Value,37826,bet Gem,upper,,63° 2′,226920
+assertion-v11-4a5ac41881049796263a,tycho-oo-11,96,1586-11-08,recorded_reading,heart of Leo,Meridian altitude of the heart of ♌ Value,49669,alf Leo,upper,,48° 4¼′,173055
+assertion-v11-ae1c86ab89e8fa5bacd5,tycho-oo-11,96,1586-11-08,repeated_reading,heart of Leo,Meridian altitude of the heart of ♌ Value,49669,alf Leo,upper,,48° 3′ 0″,172980
+assertion-v11-0a681b927072952e0a44,tycho-oo-11,125,1586-11-08,recorded_reading,Spica,"In the year 1525 at Frombork,¹ where the pole is elevated 54° 22¼′, the meridian altitude of Spica ♍ was, for Copernicus Value",65474,alf Vir,upper,,27° 0′,97200
+assertion-v11-aa01ee4c6843513e6a70,tycho-oo-11,50,1586-11-16,recorded_reading,bright star of Aries,Altitude of the bright star of ♈ on the meridian Value,9884,alf Ari,upper,,55° 34½′,200070
+assertion-v11-12e246315723553f5579,tycho-oo-11,237,1587-01-01,recorded_reading,Arcturus,Meridian altitude of Arcturus Value,69673,alf Boo,upper,,55° 27¾′,199665
+assertion-v11-e5ec3d6b0c4aa5e678ce,tycho-oo-11,237,1587-01-01,recorded_reading,Arcturus,Meridian altitude of Arcturus Value,69673,alf Boo,upper,,55° 28′,199680
+assertion-v11-ef0eb3f57836bd17ecdf,tycho-oo-11,209,1587-01-09,recorded_reading,lower head of Gemini,Meridian altitude of the lower head of ♊ Value,37826,bet Gem,upper,,63° 2⅓′,226940
+assertion-v11-1d41278e742e93a78969,tycho-oo-11,211,1587-01-09,recorded_reading,heart of Leo,Meridian altitude of the heart of ♌ Value,49669,alf Leo,upper,,48° 2⅔′,172960
+assertion-v11-a199966666ed6d1e60b7,tycho-oo-11,237,1587-01-09,recorded_reading,Arcturus,Meridian altitude of Arcturus Value,69673,alf Boo,upper,,55° 28′,199680
+assertion-v11-5b883c6bd80c8d84a5c9,tycho-oo-11,212,1587-01-11,recorded_reading,Spica,Meridian altitude of Spica ♍ Value,65474,alf Vir,upper,,25° 8′,90480
+assertion-v11-ded44db5da6aa18fd84f,tycho-oo-11,212,1587-01-11,repeated_reading,Spica,Meridian altitude of Spica ♍ Value,65474,alf Vir,upper,,25° 8¼′,90495
+assertion-v11-10f41ce06b7672a04520,tycho-oo-11,209,1587-01-14,repeated_reading,lower head of Gemini,Meridian altitude of the lower head of ♊ Value,37826,bet Gem,upper,,63° 1⅚′,226910
+assertion-v11-f6649933c54ca60a82ad,tycho-oo-11,209,1587-01-14,recorded_reading,lower head of Gemini,Meridian altitude of the lower head of ♊ Value,37826,bet Gem,upper,,63° 2′,226920
+assertion-v11-d5c31421a8184d5ab1d7,tycho-oo-11,211,1587-01-14,recorded_reading,heart of Leo,Meridian altitude of the heart of ♌ Value,49669,alf Leo,upper,,48° 2⅔′,172960
+assertion-v11-d151e0b378ddb28ced78,tycho-oo-11,208,1587-01-26,recorded_reading,Aldebaran,Meridian altitude of Aldebaran Value,21421,alf Tau,upper,,49° 42′,178920
+assertion-v11-158dab8c15de0d734da9,tycho-oo-11,209,1587-01-26,recorded_reading,fixed star,Meridian altitude of the bright foot of ♊ Value,31681,gam Gem,upper,,50° 45½′,182730
+assertion-v11-1b7d8c2eafa5ecf3556b,tycho-oo-11,209,1587-01-26,recorded_reading,fixed star,Meridian altitude of the bright foot of ♊ Value,31681,gam Gem,upper,,50° 45⅓′,182720
+assertion-v11-be8ca4081ad9687af879,tycho-oo-11,211,1587-01-26,recorded_reading,tail of Leo,Meridian altitude of the tail of ♌¹ Value,57632,bet Leo,upper,,50° 59⅓′,183560
+assertion-v11-0ee111229cdc12b3fbc8,tycho-oo-11,208,1587-01-27,recorded_reading,Aldebaran,Meridian altitude of Aldebaran Value,21421,alf Tau,upper,,49° 41⅚′,178910
+assertion-v11-55dc2c5a54cbbb4445b8,tycho-oo-11,209,1587-01-27,recorded_reading,bright foot of Gemini,The bright foot of ♊ Meridian altitude,31681,gam Gem,upper,,50° 46′,182760
+assertion-v11-febb81e0e07ead2c12bf,tycho-oo-11,211,1587-01-27,recorded_reading,heart of Leo,Meridian altitude of the heart of ♌ Value,49669,alf Leo,upper,,48° 3′,172980
+assertion-v11-49def68e779657d05c62,tycho-oo-11,212,1587-01-27,recorded_reading,Spica,Meridian altitude of Spica ♍ Value,65474,alf Vir,upper,,25° 8⅓′,90500
+assertion-v11-63a60eb0820b6da5d65b,tycho-oo-11,212,1587-01-27,repeated_reading,Spica,Meridian altitude of Spica ♍ Value,65474,alf Vir,upper,,25° 7¾′,90465
+assertion-v11-9ea00ece7acd6389c4e5,tycho-oo-11,212,1587-01-27,repeated_reading,Spica,Meridian altitude of Spica ♍ Value,65474,alf Vir,upper,,25° 7⅚′,90470
+assertion-v11-a05c37dac3c18103a873,tycho-oo-11,212,1587-01-27,repeated_reading,Spica,Meridian altitude of Spica ♍ Value,65474,alf Vir,upper,,25° 8′,90480
+assertion-v11-cedfd58336ca2317f68c,tycho-oo-11,212,1587-01-27,repeated_reading,Spica,Meridian altitude of Spica ♍ Value,65474,alf Vir,upper,,25° 8′,90480
+assertion-v11-41d0ff1ad85381876d2c,tycho-oo-11,208,1587-02-05,recorded_reading,Aldebaran,Meridian altitude of Aldebaran Value,21421,alf Tau,upper,,49° 41⅚′,178910
+assertion-v11-8fe4fdcbc31d22b35ccf,tycho-oo-11,213,1587-05-05,recorded_reading,Spica,Meridian altitude of Spica ♍ Value,65474,alf Vir,upper,,25° 8⅓′,90500
+assertion-v11-9336e3a05ed9d4fb27ab,tycho-oo-11,213,1587-05-05,repeated_reading,Spica,Meridian altitude of Spica ♍ Value,65474,alf Vir,upper,,25° 8¼′,90495
+assertion-v11-494164bc1b8b65cc22bb,tycho-oo-11,213,1587-05-06,recorded_reading,Spica,Meridian altitude of Spica ♍ Value,65474,alf Vir,upper,,25° 8⅓′,90500
+assertion-v11-a8440cb5c3de8bea5021,tycho-oo-11,213,1587-05-06,repeated_reading,Spica,Meridian altitude of Spica ♍ Value,65474,alf Vir,upper,,25° 8⅙′,90490
+assertion-v11-02d1eaed7da4ec48a193,tycho-oo-11,237,1587-12-15,recorded_reading,head of Andromeda,Meridian altitude of the head of Andromeda Value,677,alf And,upper,,60° 55′,219300
+assertion-v11-8009eeb3c93027e09439,tycho-oo-11,243,1587-12-26,recorded_reading,Arcturus,Meridian altitude of Arcturus Value,69673,alf Boo,upper,,55° 28½′,199710
+assertion-v11-a1ad1be3c3fa05ff7c7a,tycho-oo-11,237,1587-12-27,recorded_reading,head of Andromeda,Meridian altitude of the head of Andromeda Value,677,alf And,upper,,60° 55′,219300
+assertion-v11-c7c04b498555631b2e49,tycho-oo-11,237,1587-12-27,recorded_reading,head of Andromeda,Meridian altitude of the head of Andromeda Value,677,alf And,upper,,60° 54¾′,219285
+assertion-v11-fa857daa61d5df01dd56,tycho-oo-11,297,1588-01-10,recorded_reading,Arcturus,Meridian altitude of Arcturus Value,69673,alf Boo,upper,,55° 28 1/12′,199685
+assertion-v11-10223e89a09a8145ad24,tycho-oo-11,294,1588-02-04,repeated_reading,eye of Taurus,Meridian altitude of the eye of ♉ Value,21421,alf Tau,upper,,49° 42⅓′,178940
+assertion-v11-4d89b38cda6ee661755d,tycho-oo-11,294,1588-02-04,repeated_reading,eye of Taurus,Meridian altitude of the eye of ♉ Value,21421,alf Tau,upper,,49° 41⅚′,178910
+assertion-v11-936d337cab4ccb8b47e5,tycho-oo-11,294,1588-02-04,repeated_reading,eye of Taurus,Meridian altitude of the eye of ♉ Value,21421,alf Tau,upper,,49° 42′,178920
+assertion-v11-a5ce7231b6a3cccdd20a,tycho-oo-11,294,1588-02-04,repeated_reading,eye of Taurus,Meridian altitude of the eye of ♉ Value,21421,alf Tau,upper,,49° 41⅚′,178910
+assertion-v11-35a8bc4062e0e572039b,tycho-oo-11,294,1588-02-05,recorded_reading,eye of Taurus,"Altitude of the eye of ♉ in the meridian, precisely Value",21421,alf Tau,upper,,49° 42′,178920
+assertion-v11-5279a88b7c2f870df29a,tycho-oo-11,300,1588-02-05,recorded_reading,Capella,Meridian altitude of Capella Value,24608,alf Aur,upper,,79° 33⅓′,286400
+assertion-v11-61d74836a9fd5e342332,tycho-oo-11,300,1588-02-05,recorded_reading,Capella,Meridian altitude of Capella Value,24608,alf Aur,upper,,79° 33½′,286410
+assertion-v11-4a3f49621a00a30a4869,tycho-oo-11,294,1588-02-06,recorded_reading,eye of Taurus,Meridian altitude of the eye of ♉ Value,21421,alf Tau,upper,,49° 42⅙′,178930
+assertion-v11-4f44a9890280ac1bfbe2,tycho-oo-11,294,1588-02-06,repeated_reading,eye of Taurus,Meridian altitude of the eye of ♉ Value,21421,alf Tau,upper,,49° 41⅚′,178910
+assertion-v11-8a8d3d0e8ef782a901bf,tycho-oo-11,294,1588-02-07,repeated_reading,eye of Taurus,Meridian altitude of the eye of ♉ Value,21421,alf Tau,upper,,49° 42′,178920
+assertion-v11-b795240fecd32800b330,tycho-oo-11,294,1588-02-07,recorded_reading,eye of Taurus,Meridian altitude of the eye of ♉ Value,21421,alf Tau,upper,,49° 42′,178920
+assertion-v11-1df7e7468707b36bac41,tycho-oo-11,301,1588-02-12,recorded_reading,fixed star,Altitude of Capella in the meridian Value,24608,alf Aur,upper,,45° 28⅚′,163730
+assertion-v11-529eb55c0ba5435a8f62,tycho-oo-11,301,1588-02-12,recorded_reading,fixed star,Altitude of Capella in the meridian Value,24608,alf Aur,upper,,79° 33⅔′,286420
+assertion-v11-dc694fe83d3365a6b130,tycho-oo-11,301,1588-02-12,recorded_reading,fixed star,Altitude of Capella in the meridian Value,24608,alf Aur,upper,,45° 29′,163740
+assertion-v11-e9fe9258332f2933af48,tycho-oo-11,301,1588-02-12,recorded_reading,fixed star,Altitude of Capella in the meridian Value,24608,alf Aur,upper,,79° 34′,286440
+assertion-v11-4684229683f4b93e3fe2,tycho-oo-11,296,1588-02-20,repeated_reading,Spica,Meridian altitude of Spica ♍ Value,65474,alf Vir,upper,,25° 7′ 55″,90475
+assertion-v11-7602e4b5b56e25f92b04,tycho-oo-11,296,1588-02-20,repeated_reading,Spica,Meridian altitude of Spica ♍ Value,65474,alf Vir,upper,,25° 8′ 0″,90480
+assertion-v11-96c128666e2c39124415,tycho-oo-11,296,1588-02-20,repeated_reading,Spica,Meridian altitude of Spica ♍ Value,65474,alf Vir,upper,,25° 7′ 30″,90450
+assertion-v11-2ea5367746eb3c538d73,tycho-oo-11,295,1588-02-25,repeated_reading,heart of Leo,Altitude of the heart of ♌ in the meridian Value,49669,alf Leo,upper,,48° 2¼′,172935
+assertion-v11-bc1c812c8dc9de243dac,tycho-oo-11,295,1588-02-25,repeated_reading,heart of Leo,Altitude of the heart of ♌ in the meridian Value,49669,alf Leo,upper,,48° 2½′,172950
+assertion-v11-f4a4af512a7041711c81,tycho-oo-11,295,1588-02-25,repeated_reading,heart of Leo,Altitude of the heart of ♌ in the meridian Value,49669,alf Leo,upper,,48° 2¼′,172935
+assertion-v11-153b543f972c759b7b0b,tycho-oo-11,296,1588-12-18,repeated_reading,Spica,Meridian altitude of Spica ♍ Value,65474,alf Vir,upper,,25° 7′ 55″,90475
+assertion-v11-2007bd8b92efb14b0171,tycho-oo-11,296,1588-12-18,repeated_reading,Spica,Meridian altitude of Spica ♍ Value,65474,alf Vir,upper,,25° 7′ 40″,90460
+assertion-v11-3008ed53ec0b9673137b,tycho-oo-11,296,1588-12-18,repeated_reading,Spica,Meridian altitude of Spica ♍ Value,65474,alf Vir,upper,,25° 8′ 25″,90505
+assertion-v11-79556ce3a300accd6a35,tycho-oo-11,296,1588-12-18,repeated_reading,Spica,Meridian altitude of Spica ♍ Value,65474,alf Vir,upper,,25° 8′ 25″,90505
+assertion-v11-5a7b0931e7fa5aa8603a,tycho-oo-11,294,1588-12-21,repeated_reading,Aldebaran,Meridian altitude of Aldebaran Value,21421,alf Tau,upper,,49° 41½′,178890
+assertion-v11-df3cac04eae73bab20cb,tycho-oo-11,294,1588-12-21,repeated_reading,Aldebaran,Meridian altitude of Aldebaran Value,21421,alf Tau,upper,,49° 42⅙′,178930
+assertion-v11-3b0e234acb8f0cf4d5f9,tycho-oo-11,296,1588-12-27,repeated_reading,Spica,Meridian altitude of Spica ♍ Value,65474,alf Vir,upper,,25° 7′,90420
+assertion-v11-9d084ce4277bb62da25e,tycho-oo-11,296,1588-12-27,repeated_reading,Spica,Meridian altitude of Spica ♍ Value,65474,alf Vir,upper,,25° 8½′,90510
+assertion-v11-b2b84670ac49219c3c8e,tycho-oo-11,296,1588-12-27,repeated_reading,Spica,Meridian altitude of Spica ♍ Value,65474,alf Vir,upper,,25° 8⅓′,90500
+assertion-v11-44f7a03689319bbb8f14,tycho-oo-11,357,1589-01-07,repeated_reading,Spica,"Meridian altitude of Spica ♍, good Value",65474,alf Vir,upper,,25° 7′ 50″,90470
+assertion-v11-9194d2b7e319de86bf90,tycho-oo-11,357,1589-01-07,recorded_reading,Spica,"Meridian altitude of Spica ♍, good Value",65474,alf Vir,upper,,25° 8′ 0″,90480
+assertion-v11-a388db7735418226d28c,tycho-oo-11,357,1589-01-07,recorded_reading,Vindemiator,Meridian altitude of Vindemiator Value,63608,eps Vir,upper,,47° 17⅓′,170240
+assertion-v11-bc15ab99616c646ec7aa,tycho-oo-11,357,1589-01-07,repeated_reading,Spica,"Meridian altitude of Spica ♍, good Value",65474,alf Vir,upper,,25° 7′ 50″,90470
+assertion-v11-fc2359e1fca78c792806,tycho-oo-11,357,1589-01-07,repeated_reading,Spica,"Meridian altitude of Spica ♍, good Value",65474,alf Vir,upper,,25° 7′ 55″,90475
+assertion-v11-124d68efbbb86b976206,tycho-oo-11,346,1589-01-11,repeated_reading,eye of Taurus,Meridian altitude of the eye of ♉ Value,21421,alf Tau,upper,,49° 42⅓′,178940
+assertion-v11-588a826e224e30865b9d,tycho-oo-11,346,1589-01-11,repeated_reading,eye of Taurus,Meridian altitude of the eye of ♉ Value,21421,alf Tau,upper,,49° 42′ 5″,178925
+assertion-v11-7a3501b6d611098f5598,tycho-oo-11,346,1589-01-29,repeated_reading,eye of Taurus,Meridian altitude of the eye of ♉ Value,21421,alf Tau,upper,,49° 41′ 55″,178915
+assertion-v11-da59a5fe52b648a9006e,tycho-oo-11,346,1589-01-29,recorded_reading,eye of Taurus,Meridian altitude of the eye of ♉ Value,21421,alf Tau,upper,,49° 41⅔′,178900
+assertion-v11-722ae0b1172d368eb485,tycho-oo-11,371,1589-02-06,recorded_reading,Capella,Meridian altitude of Capella Value,24608,alf Aur,upper,,79° 34½′,286470
+assertion-v11-073a5db09b3dea4954ab,tycho-oo-11,350,1589-02-09,repeated_reading,lower head of Gemini,Meridian altitude of the lower head of ♊ Value,37826,bet Gem,upper,,63° 1′ 30″,226890
+assertion-v11-354bac8dd5ff8693d356,tycho-oo-11,350,1589-02-09,recorded_reading,lower head of Gemini,Meridian altitude of the lower head of ♊ Value,37826,bet Gem,upper,,63° 1′ 40″,226900
+assertion-v11-a12abe844cbedde584bd,tycho-oo-11,350,1589-02-09,repeated_reading,lower head of Gemini,Meridian altitude of the lower head of ♊ Value,37826,bet Gem,upper,,63° 2′ 0″,226920
+assertion-v11-6239d2811cf120ffeb1a,tycho-oo-11,375,1589-02-09,recorded_reading,left shoulder of Orion,Meridian altitude of the left shoulder of Orion Value,25336,gam Ori,upper,,40° 0′,144000
+assertion-v11-ca2836e449b730c69b83,tycho-oo-11,375,1589-02-09,recorded_reading,left shoulder of Orion,Meridian altitude of the left shoulder of Orion Value,25336,gam Ori,upper,,39° 59⅔′,143980
+assertion-v11-b9403e0a3d32f54b1317,tycho-oo-11,371,1589-02-10,recorded_reading,Capella,Meridian altitude of Capella Value,24608,alf Aur,upper,,79° 34¾′,286485
+assertion-v11-11e73c6cb19bdb4512f8,tycho-oo-11,357,1589-02-12,recorded_reading,Spica,Meridian altitude of Spica ♍ by the steel Value,65474,alf Vir,upper,steel instrument,25° 8¼′,90495
+assertion-v11-741ca95e4bff19e4cc1e,tycho-oo-11,357,1589-02-12,repeated_reading,Spica,Meridian altitude of Spica ♍ by the steel Value,65474,alf Vir,upper,steel instrument,25° 8′,90480
+assertion-v11-b71cb4dba7d4b65ce83d,tycho-oo-11,357,1589-02-12,repeated_reading,Spica,Meridian altitude of Spica ♍ by the steel Value,65474,alf Vir,upper,steel instrument,25° 7⅚′,90470
+assertion-v11-c0e083f4f5def34287f3,tycho-oo-11,357,1589-02-12,repeated_reading,Spica,Meridian altitude of Spica ♍ by the steel Value,65474,alf Vir,upper,steel instrument,25° 7⅔′,90460
+assertion-v11-f840b7726596eb0530a4,tycho-oo-11,357,1589-02-12,repeated_reading,Spica,Meridian altitude of Spica ♍ by the steel Value,65474,alf Vir,upper,steel instrument,25° 7½′,90450
+assertion-v11-23901de51bd00ed0f377,tycho-oo-11,371,1589-02-12,recorded_reading,Arcturus,Meridian altitude of Arcturus Value,69673,alf Boo,upper,,55° 27′ 35″,199655
+assertion-v11-27bb7c327c5c0e2a0fac,tycho-oo-11,371,1589-02-12,recorded_reading,Arcturus,Meridian altitude of Arcturus Value,69673,alf Boo,upper,,55° 27½′,199650
+assertion-v11-5c92f67c89d0e4b7aefb,tycho-oo-11,371,1589-02-12,recorded_reading,Arcturus,Meridian altitude of Arcturus Value,69673,alf Boo,upper,,55° 27′ 55″,199675
+assertion-v11-5ccc9d420b6f284f4481,tycho-oo-11,371,1589-02-12,recorded_reading,Arcturus,Meridian altitude of Arcturus Value,69673,alf Boo,upper,,55° 27⅓′,199640
+assertion-v11-5236312b88906255c889,tycho-oo-11,376,1589-02-12,recorded_reading,left shoulder of Orion,Meridian altitude of the left shoulder of Orion Value,25336,gam Ori,upper,,40° 0′,144000
+assertion-v11-8108b0a8fc7c44547cbf,tycho-oo-11,376,1589-02-12,recorded_reading,left shoulder of Orion,Meridian altitude of the left shoulder of Orion Value,25336,gam Ori,upper,,40° 0′,144000
+assertion-v11-96cdb56e2ec1f1addf32,tycho-oo-11,376,1589-02-12,recorded_reading,left shoulder of Orion,Meridian altitude of the left shoulder of Orion Value,25336,gam Ori,upper,,40° 0¼′,144015
+assertion-v11-1d4186b2c2675a4db8cb,tycho-oo-11,357,1589-02-13,repeated_reading,Spica,Meridian altitude of Spica ♍ by the steel Value,65474,alf Vir,upper,steel instrument,25° 8′,90480
+assertion-v11-40dbcff6c3997cce550b,tycho-oo-11,357,1589-02-13,repeated_reading,Spica,Meridian altitude of Spica ♍ by the steel Value,65474,alf Vir,upper,steel instrument,25° 8′,90480
+assertion-v11-a2262c96fe460b803dd5,tycho-oo-11,357,1589-02-13,recorded_reading,Spica,Meridian altitude of Spica ♍ by the steel Value,65474,alf Vir,upper,steel instrument,25° 8⅙′,90490
+assertion-v11-6bc455aca7c99766fee9,tycho-oo-11,376,1589-02-15,recorded_reading,left foot of Orion,Meridian altitude of the left foot of Orion Value,24436,bet Ori,upper,,25° 20⅔′,91240
+assertion-v11-4d40e1bc950577d4de65,tycho-oo-11,356,1589-03-10,repeated_reading,heart of Leo,Meridian altitude of the heart of ♌ Value,49669,alf Leo,upper,,48° 2¾′,172965
+assertion-v11-b8fc2be0d0476b4c2058,tycho-oo-11,356,1589-03-10,repeated_reading,heart of Leo,Meridian altitude of the heart of ♌ Value,49669,alf Leo,upper,,48° 1½′,172890
+assertion-v11-d41e47d00e375c6e17cd,tycho-oo-11,356,1589-03-10,recorded_reading,heart of Leo,Meridian altitude of the heart of ♌ Value,49669,alf Leo,upper,,48° 2½′,172950
+assertion-v11-0a06ca4c199fbc59c4f4,tycho-oo-11,358,1589-03-11,repeated_reading,Spica,Meridian altitude of Spica by the steel Value,65474,alf Vir,upper,steel instrument,25° 7¾′,90465
+assertion-v11-e504032261cb42a8d526,tycho-oo-11,358,1589-03-11,recorded_reading,Spica,Meridian altitude of Spica by the steel Value,65474,alf Vir,upper,steel instrument,25° 8′,90480
+assertion-v11-44cb62fa8167dc4f1491,tycho-oo-11,356,1589-03-13,recorded_reading,heart of Leo,Meridian altitude of the heart of ♌ Value,49669,alf Leo,upper,,48° 2′ 5″,172925
+assertion-v11-6a60e2264825dab5bbee,tycho-oo-11,356,1589-03-13,repeated_reading,heart of Leo,Meridian altitude of the heart of ♌ Value,49669,alf Leo,upper,,48° 2′ 0″,172920
+assertion-v11-f29f7e609315efcf532c,tycho-oo-11,356,1589-03-13,repeated_reading,heart of Leo,Meridian altitude of the heart of ♌ Value,49669,alf Leo,upper,,48° 2′ 20″,172940
+assertion-v11-500aa802c4f192220a78,tycho-oo-11,356,1589-03-15,recorded_reading,heart of Leo,Meridian altitude of the heart of ♌ Value,49669,alf Leo,upper,,48° 2′ 25″,172945
+assertion-v11-5d5c73ed87c03add6f03,tycho-oo-11,356,1589-03-15,repeated_reading,heart of Leo,Meridian altitude of the heart of ♌ Value,49669,alf Leo,upper,,48° 0½′,172830
+assertion-v11-7a9ac0cf5a767f02ebe7,tycho-oo-11,356,1589-03-15,repeated_reading,heart of Leo,Meridian altitude of the heart of ♌ Value,49669,alf Leo,upper,,48° 2½′,172950
+assertion-v11-c08cc116f787421902f0,tycho-oo-11,356,1589-03-15,repeated_reading,heart of Leo,Meridian altitude of the heart of ♌ Value,49669,alf Leo,upper,,48° 2′ 0″,172920
+assertion-v11-fca8093e0a5c9e85146e,tycho-oo-11,356,1589-03-15,repeated_reading,heart of Leo,Meridian altitude of the heart of ♌ Value,49669,alf Leo,upper,,48° 2¾′,172965
+assertion-v11-aded1e8f171be235bdc1,tycho-oo-11,356,1589-03-22,recorded_reading,heart of Leo,Meridian altitude of the heart of ♌ Value,49669,alf Leo,upper,,48° 2′,172920
+assertion-v11-03eb197327c48627e6b0,tycho-oo-11,356,1589-03-24,repeated_reading,heart of Leo,Meridian altitude of the heart of ♌ Value,49669,alf Leo,upper,,48° 2′,172920
+assertion-v11-feddd656f69094abe07a,tycho-oo-11,356,1589-03-24,recorded_reading,heart of Leo,Meridian altitude of the heart of ♌ Value,49669,alf Leo,upper,,48° 2′,172920
+assertion-v11-ee4ea344887cc70cd47c,tycho-oo-11,382,1589-03-28,recorded_reading,fixed star,"Of the pole star, minimum Meridian altitude by the steel",11767,alf UMi,lower,steel instrument,52° 58⅚′,190730
+assertion-v11-14b868c4d2bce32e70a6,tycho-oo-11,361,1589-03-31,recorded_reading,heart of Scorpio,Meridian altitude of Cor ♏ by the revolving quadrant Value,80763,alf Sco,upper,revolving quadrant,8° 45′,31500
+assertion-v11-46e23aa3c473d63ff8da,tycho-oo-11,360,1589-04-23,repeated_reading,Spica,Meridian altitude of Spica ♍ Value,65474,alf Vir,upper,,25° 10′,90600
+assertion-v11-7c2084d507af611d7b7c,tycho-oo-11,360,1589-04-23,repeated_reading,Spica,Meridian altitude of Spica ♍ Value,65474,alf Vir,upper,,25° 7⅔′,90460
+assertion-v11-8e2aeba646389cd3df52,tycho-oo-11,360,1589-04-23,repeated_reading,Spica,Meridian altitude of Spica ♍ Value,65474,alf Vir,upper,,25° 7⅚′,90470
+assertion-v11-3d67955b5510f9147938,tycho-oo-11,347,1589-11-23,repeated_reading,eye of Taurus,Meridian altitude of the eye of ♉ Value,21421,alf Tau,upper,,49° 41⅚′,178910
+assertion-v11-41e3e5cf05bbcee5be18,tycho-oo-11,347,1589-11-23,recorded_reading,eye of Taurus,Meridian altitude of the eye of ♉ Value,21421,alf Tau,upper,,49° 42′ 35″,178955
+assertion-v11-c4cb9f268b4242e0ef35,tycho-oo-11,347,1589-11-23,repeated_reading,eye of Taurus,Meridian altitude of the eye of ♉ Value,21421,alf Tau,upper,,49° 42′,178920
+assertion-v11-944acdfa8b1b3f0d3aaf,tycho-oo-11,382,1589-12-13,recorded_reading,fixed star,"Of the pole star, maximum Meridian altitude by the steel",11767,alf UMi,upper,steel instrument,58° 48′ 55″,211735
+assertion-v12-8ae4d6f23315410fd85a,tycho-oo-12,75,1590-01-05,repeated_reading,Spica,Meridian altitude of Spica ♍; by the steel instrument,65474,alf Vir,upper,steel instrument,25° 8⅙′,90490
+assertion-v12-f0596da227e61aee9f8d,tycho-oo-12,75,1590-01-05,repeated_reading,Spica,Meridian altitude of Spica ♍; by the revolving quadrant,65474,alf Vir,upper,revolving quadrant,25° 7⅚′,90470
+assertion-v12-182359bfdb3c361e2ca7,tycho-oo-12,75,1590-01-18,repeated_reading,Spica,Meridian altitude of Spica ♍; by the steel instrument and the revolving quadrant,65474,alf Vir,upper,steel instrument and revolving quadrant,25° 7⅔′,90460
+assertion-v12-44254761fefa6aebdf7e,tycho-oo-12,75,1590-01-29,repeated_reading,eye of Taurus,"Meridian altitude of the eye of ♉, by the steel instrument; by the revolving quadrant",21421,alf Tau,upper,revolving quadrant,49° 41¾′,178905
+assertion-v12-9cef8b4bbea9da4f119a,tycho-oo-12,75,1590-01-29,recorded_reading,eye of Taurus,"Meridian altitude of the eye of ♉, by the steel instrument",21421,alf Tau,upper,steel instrument,49° 41⅙′,178870
+assertion-v12-4fbc2fa9f6d6871f7614,tycho-oo-12,76,1590-02-06,repeated_reading,heart of Scorpio,Meridian altitude of cor ♏; by the steel instrument,80763,alf Sco,upper,steel instrument,8° 45¹⁄₁₂′,31505
+assertion-v12-594046551685f9dc5266,tycho-oo-12,76,1590-02-06,repeated_reading,heart of Scorpio,Meridian altitude of cor ♏; by the revolving quadrant,80763,alf Sco,upper,revolving quadrant,8° 45⅙′,31510
+assertion-v12-2eb5bdd05c6cdf889a96,tycho-oo-12,105,1590-12-19,recorded_reading,right shoulder of Orion,Meridian altitude of the right shoulder of Orion,27989,alf Ori,upper,,41° 20⅙′,148810
+assertion-v12-67f8309679c2ece0e54a,tycho-oo-12,157,1591-02-18,recorded_reading,Lyra,"Meridian altitude of Lyra, minimum, good",91262,alf Lyr,lower,,4° 32½′,16350
+assertion-v12-03da11bb29e5b92e9d45,tycho-oo-12,158,1591-02-18,repeated_reading,tail of Cygnus,Minimum meridian altitude of the tail of the Swan; by the steel instrument,102098,alf Cyg,lower,steel instrument,9° 50⅔′,35440
+assertion-v12-e596c4e5709051f24cfb,tycho-oo-12,158,1591-02-18,repeated_reading,tail of Cygnus,Minimum meridian altitude of the tail of the Swan; by the revolving quadrant,102098,alf Cyg,lower,revolving quadrant,9° 50⅚′,35450
+assertion-v12-32e5669b22026fe7b27b,tycho-oo-12,181,1591-02-19,recorded_reading,heart of Scorpio,Meridian altitude of cor ♏,80763,alf Sco,upper,,8° 46½′,31590
+assertion-v12-9c2f65c14439d6d9483d,tycho-oo-12,168,1591-04-27,repeated_reading,Spica,"Meridian altitude of Spica ♍, with the Moon shining; by the revolving quadrant",65474,alf Vir,upper,revolving quadrant,25° 6⅚′,90410
+assertion-v12-f00a08ad4219fb41f4fd,tycho-oo-12,168,1591-04-27,repeated_reading,Spica,"Meridian altitude of Spica ♍, with the Moon shining; by the steel instrument",65474,alf Vir,upper,steel instrument,25° 6⅓′,90380
+assertion-v12-aa26dd3aff363fa2bc6b,tycho-oo-12,168,1591-04-29,repeated_reading,Spica,Meridian altitude of Spica; by the revolving quadrant,65474,alf Vir,upper,revolving quadrant,25° 6⅚′,90410
+assertion-v12-b9f2e0e63acb8bc12194,tycho-oo-12,168,1591-04-29,repeated_reading,Spica,Meridian altitude of Spica; by the steel instrument,65474,alf Vir,upper,steel instrument,25° 7′,90420
+assertion-v12-58d7b4610d7248521005,tycho-oo-12,168,1591-04-30,repeated_reading,Spica,The meridian altitude of Spica was then; by the steel instrument,65474,alf Vir,upper,steel instrument,25° 7¾′,90465
+assertion-v12-a4046f40748f016f7a68,tycho-oo-12,168,1591-04-30,repeated_reading,Spica,The meridian altitude of Spica was then; by the revolving quadrant,65474,alf Vir,upper,revolving quadrant,25° 7¹⁄₁₂′,90425
+assertion-v12-27cd8a036ecbcd57eb97,tycho-oo-12,207,1592-08-25,recorded_reading,Bright star of the Vulture,Of the bright star of the Vulture Meridian altitude,97649,alf Aql,upper,,41° 57¼′,151035
+assertion-v12-24439bc9959e6d479f93,tycho-oo-12,485,1595-12-17,recorded_reading,Aldebaran,Altitude of Aldebaran by the meridian,21421,alf Tau,upper,,49° 43′ 10″,178990

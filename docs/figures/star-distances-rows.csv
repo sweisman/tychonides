@@ -1,0 +1,66 @@
+id,source_id,printed_page,julian_date,period,role,pair,first,second,expression,logged_arcsec,modern_arcsec,minus_modern_arcsec,least_refraction_arcsec,after_least_refraction_arcsec,status
+assertion-v10-7a54f7eb9505ab284cb2,tycho-oo-10,27,1570-03-03,before Hven,calibration,"alf Tau, bet Tau",Aldebaran,northern horn of Taurus,16^g^ 55′,60900.0,60328.8,571.2,17.6,588.7,kept
+assertion-v10-ac10670cbba90143c2f7,tycho-oo-10,29,1570-03-03,before Hven,calibration,"alf Tau, bet Tau",Aldebaran,northern horn of Taurus,I found it 16.53,60780.0,60328.8,451.2,17.6,468.7,kept
+assertion-v10-67ded130087fa1e50559,tycho-oo-10,104,1581-02-27,Hven,recorded_reading,"bet Tau, zet Tau",northern horn of Taurus,southern horn of Taurus,7 48,28080.0,28490.2,-410.2,8.3,-401.9,kept
+assertion-v10-9fc37a83a092c4673292,tycho-oo-10,104,1581-03-18,Hven,recorded_reading,"bet Tau, zet Tau",northern horn of Taurus,southern horn of Taurus,7 48,28080.0,28490.0,-410.0,8.3,-401.7,kept
+assertion-v10-02b6d1c7100a8e480b4c,tycho-oo-10,174,1582-11-12,Hven,calibration,"alf Leo, alf Vir",heart of Leo,Spica,54 1⅔,194500.0,194516.8,-16.8,60.9,44.1,kept
+assertion-v10-b3ab7d62333c6758427a,tycho-oo-10,243,1583-01-17,Hven,calibration,"bet Tau, bet Gem",foot of Erichthonius,lower head of Gemini,30 34,110040.0,110038.4,1.6,32.6,34.2,kept
+assertion-v11-452f4f3dc99dc167a467,tycho-oo-11,160,1587-08-18,Hven,calibration,"alf Ari, alf Tau",bright star of Aries,Aldebaran,35° 32′,127920.0,127928.4,-8.4,38.3,29.8,kept
+assertion-v11-938189b4bd40ca387a23,tycho-oo-11,160,1587-08-18,Hven,calibration,"alf Ari, alf Tau",bright star of Aries,Aldebaran,35° 31½′,127890.0,127928.4,-38.4,38.3,-0.2,kept
+assertion-v11-d4d0d4ce0f6bf9f26c25,tycho-oo-11,160,1587-08-18,Hven,calibration,"alf Ari, alf Tau",bright star of Aries,Aldebaran,35° 32′,127920.0,127928.4,-8.4,38.3,29.8,kept
+assertion-v11-567775bb22e734c2a163,tycho-oo-11,169,1587-08-18,Hven,calibration,"alf Ari, alf Tau",bright star of Aries,Aldebaran,35° 32′,127920.0,127928.4,-8.4,38.3,29.8,kept
+assertion-v11-a5e8a73046ebf51ac870,tycho-oo-11,169,1587-08-18,Hven,calibration,"alf Ari, alf Tau",bright star of Aries,Aldebaran,35° 31½′,127890.0,127928.4,-38.4,38.3,-0.2,kept
+assertion-v11-a76464abc8d60c1047ab,tycho-oo-11,169,1587-08-18,Hven,calibration,"alf Ari, alf Tau",bright star of Aries,Aldebaran,35° 32′,127920.0,127928.4,-8.4,38.3,29.8,kept
+assertion-v11-c676866f6502050c412b,tycho-oo-11,175,1587-01-30,Hven,calibration,"alf Ari, alf Tau",bright star of Aries,Aldebaran,35° 32′,127920.0,127952.9,-32.9,38.3,5.3,kept
+assertion-v11-a55ef9bc9d9e53eb7649,tycho-oo-11,185,1587-03-10,Hven,recorded_reading,"bet Leo, alf Boo",tail of Leo,Arcturus,35° 22′,127320.0,127381.7,-61.7,38.1,-23.6,kept
+assertion-v11-d26f1bce5841080d8ab4,tycho-oo-11,185,1587-03-10,Hven,recorded_reading,"bet Leo, alf Boo",tail of Leo,Arcturus,35° 22½′,127350.0,127381.7,-31.7,38.1,6.4,kept
+assertion-v11-e215a5915fa354900184,tycho-oo-11,185,1587-03-10,Hven,recorded_reading,"bet Leo, alf Boo",tail of Leo,Arcturus,35° 22¼′,127335.0,127381.7,-46.7,38.1,-8.6,kept
+assertion-v11-5d33d1fb53e5c77f2e53,tycho-oo-11,186,1587-03-10,Hven,recorded_reading,"alf Leo, alf Vir",heart of Leo,Spica,54° 0¾′,194445.0,194537.9,-92.9,60.9,-32.0,kept
+assertion-v11-93bfe53a0f7d69189604,tycho-oo-11,186,1587-03-10,Hven,recorded_reading,"alf Leo, alf Vir",heart of Leo,Spica,54° 0⅓′,194420.0,194537.9,-117.9,60.9,-57.0,kept
+assertion-v11-a72fd5fb8ba3c81fd8a8,tycho-oo-11,186,1587-03-10,Hven,recorded_reading,"alf Leo, alf Vir",heart of Leo,Spica,54° 0½′,194430.0,194537.9,-107.9,60.9,-47.0,kept
+assertion-v11-b25cafd24d76974e5a4c,tycho-oo-11,186,1587-03-10,Hven,recorded_reading,"alf Leo, alf Vir",heart of Leo,Spica,54° 0⅓′,194420.0,194537.9,-117.9,60.9,-57.0,kept
+assertion-v12-5f0a0ac59f6def55f71b,tycho-oo-12,143,1591-06-12,Hven,calibration,"alf Oph, alf Aql",head of Ophiuchus,Vulture,33° 30⅓′,120620.0,120637.2,-17.2,35.9,18.8,kept
+assertion-v12-b0f84ef4f3cf0f6c0788,tycho-oo-12,143,1591-06-12,Hven,calibration,"alf Oph, alf Aql",head of Ophiuchus,Vulture,33° 30′,120600.0,120637.2,-37.2,35.9,-1.2,kept
+assertion-v12-90ed5b55dc440405c5cc,tycho-oo-12,147,1591-06-10,Hven,calibration,"alf Leo, alf Vir",heart of Leo,Spica,54° 4′,194640.0,194554.4,85.6,60.9,146.5,kept
+assertion-v12-9c518b0308414e8e6719,tycho-oo-12,147,1591-06-10,Hven,calibration,"alf Vir, bet Lib",Spica,northern scale-pan of Libra,27° 30′,99000.0,99221.5,-221.5,29.3,-192.2,kept
+assertion-v12-d8af509522441893a5fc,tycho-oo-12,147,1591-06-10,Hven,calibration,"alf Vir, alf Sco",Spica,heart of Scorpio,45° 50′,165000.0,165263.2,-263.2,50.6,-212.6,kept
+assertion-v12-7d92bc5ce59e8c16d834,tycho-oo-12,148,1591-06-11,Hven,calibration,"alf Sco, alf Aql",heart of Scorpio,Vulture,60° 7′,216420.0,216671.2,-251.2,69.2,-182.0,kept
+assertion-v12-8c5e5b64dbaa6d210301,tycho-oo-12,157,1591-02-18,Hven,calibration,"alf Ari, alf Tau",bright star of Aries,Aldebaran,35° 32½′,127950.0,127951.7,-1.7,38.3,36.6,kept
+assertion-v12-c9f8725be1f1854994ee,tycho-oo-12,157,1591-02-18,Hven,calibration,"alf Ari, alf Tau",bright star of Aries,Aldebaran,35° 32′,127920.0,127951.7,-31.7,38.3,6.6,kept
+assertion-v12-f95b80800e0435cf878c,tycho-oo-12,157,1591-02-18,Hven,calibration,"alf Ari, alf Tau",bright star of Aries,Aldebaran,35° 32½′,127950.0,127951.7,-1.7,38.3,36.6,kept
+assertion-v12-649d4ad5f2fdf1de8c56,tycho-oo-12,219,1592-02-03,Hven,calibration,"alf Ari, alf Tau",bright star of Aries,Aldebaran,35° 33′,127980.0,127952.4,27.6,38.3,65.8,kept
+assertion-v12-b78bcc3debcba2357334,tycho-oo-12,219,1592-02-03,Hven,calibration,"alf Ari, alf Tau",bright star of Aries,Aldebaran,35° 33′,127980.0,127952.4,27.6,38.3,65.8,kept
+assertion-v12-d19a52dbfe42d30e1024,tycho-oo-12,219,1592-02-03,Hven,calibration,"alf Ari, alf Tau",bright star of Aries,Aldebaran,35° 33′,127980.0,127952.4,27.6,38.3,65.8,kept
+assertion-v12-c3da7070af1cb3402860,tycho-oo-12,220,1592-02-06,Hven,calibration,"alf Ari, alf Tau",bright star of Aries,Aldebaran,35° 32⅙′,127930.0,127952.3,-22.3,38.3,15.9,kept
+assertion-v12-d865639f743db025fed0,tycho-oo-12,220,1592-02-06,Hven,calibration,"alf Ari, alf Tau",bright star of Aries,Aldebaran,35° 33′,127980.0,127952.3,27.7,38.3,65.9,kept
+assertion-v12-ce3ba7ea768442a39479,tycho-oo-12,285,1593-08-11,Hven,calibration,"alf Ari, alf Tau",bright star of Aries,Aldebaran,35° 32½′,127950.0,127927.6,22.4,38.3,60.7,kept
+assertion-v12-1baea93ba834d8f35249,tycho-oo-12,348,1594-12-28,Hven,calibration,"alf Vir, alf Sco",Spica,heart of Scorpio,45° 56½′,165390.0,165236.8,153.2,50.6,203.7,kept
+assertion-v12-07184ea8ad1be965fb85,tycho-oo-12,431,1595-11-13,Hven,calibration,"alf Aql, eps Peg",Vulture,mouth of Pegasus,28° 3′ 50″,101030.0,100961.5,68.5,29.8,98.3,kept
+assertion-v12-2b0d7a7785b64980e246,tycho-oo-12,431,1595-11-13,Hven,calibration,"alf Cet, alf Peg",bright star of jaw of Cetus,first star in wing of Pegasus,59° 25′ 30″,213930.0,213893.6,36.4,68.1,104.5,kept
+assertion-v12-90c63af69b1921878bbb,tycho-oo-12,431,1595-11-13,Hven,calibration,"eps Peg, alf Peg",mouth of Pegasus,first star in wing of Pegasus,20° 20′ 55″,73255.0,73294.1,-39.1,21.4,-17.7,kept
+assertion-v12-af9c6c60943b01262fb5,tycho-oo-12,431,1595-11-13,Hven,calibration,"alf Cet, alf Tau",bright star of jaw of Cetus,Aldebaran,26° 5′ 40″,93940.0,94023.1,-83.1,27.7,-55.5,kept
+assertion-v12-a853ec26224f5fc37f86,tycho-oo-12,446,1595-10-16,Hven,calibration,"alf Ari, alf Tau",bright star of Aries,Aldebaran,35° 32⅓′,127940.0,127936.4,3.6,38.3,41.8,kept
+assertion-v12-75251dea1b1c0b6fc4c2,tycho-oo-12,447,1595-10-25,Hven,calibration,"alf Ari, alf Tau",bright star of Aries,Aldebaran,35° 32⅙′,127930.0,127938.4,-8.4,38.3,29.9,kept
+assertion-v12-7aa0a777a8a6a28978c2,tycho-oo-12,447,1595-10-25,Hven,calibration,"alf Ari, alf Tau",bright star of Aries,Aldebaran,35° 32′,127920.0,127938.4,-18.4,38.3,19.9,kept
+assertion-v12-b95b7208e7e42337f7a3,tycho-oo-12,451,1595-10-27,Hven,calibration,"alf Ari, alf Tau",bright star of Aries,Aldebaran,35° 32′ twice,127920.0,127938.8,-18.8,38.3,19.4,kept
+assertion-v12-f0e1cbff7ade6b073515,tycho-oo-12,451,1595-10-27,Hven,calibration,"alf Per, alf Tau",bright side of Perseus,Aldebaran,36° 20′ twice,130800.0,130796.0,4.0,39.2,43.2,kept
+assertion-v12-1d943dd9215bee148798,tycho-oo-12,459,1595-12-18,Hven,calibration,"alf Ari, alf Tau",bright star of Aries,Aldebaran,35° 32′,127920.0,127949.1,-29.1,38.3,9.2,kept
+assertion-v12-440a42c1ff22803f66b7,tycho-oo-12,459,1595-12-18,Hven,calibration,"alf Ari, alf Tau",bright star of Aries,Aldebaran,35° 32⅙′,127930.0,127949.1,-19.1,38.3,19.2,kept
+assertion-v12-485c960134eeb8718449,tycho-oo-12,459,1595-12-18,Hven,calibration,"alf Ari, alf Tau",bright star of Aries,Aldebaran,35° 31⅙′,127870.0,127949.1,-79.1,38.3,-40.8,kept
+assertion-v12-49ea83d8d210084b2ca2,tycho-oo-12,459,1595-12-18,Hven,calibration,"alf Ari, alf Tau",bright star of Aries,Aldebaran,35° 31½′,127890.0,127949.1,-59.1,38.3,-20.8,kept
+assertion-v12-4acdb3ced20eb991f380,tycho-oo-12,459,1595-12-18,Hven,calibration,"alf Ari, alf Tau",bright star of Aries,Aldebaran,35° 31⅓′,127880.0,127949.1,-69.1,38.3,-30.8,kept
+assertion-v12-bb8669eb5b28277a79e2,tycho-oo-12,459,1595-12-18,Hven,calibration,"alf Ari, alf Tau",bright star of Aries,Aldebaran,35° 31¼′,127875.0,127949.1,-74.1,38.3,-35.8,kept
+assertion-v12-c6dcf0fb677d6e90b437,tycho-oo-12,459,1595-12-18,Hven,calibration,"alf Ari, alf Tau",bright star of Aries,Aldebaran,35° 31⅙′,127870.0,127949.1,-79.1,38.3,-40.8,kept
+assertion-v12-362a312faf8a317adcff,tycho-oo-12,460,1595-12-23,Hven,calibration,"alf Ari, alf Tau",bright star of Aries,Aldebaran,35° 32½′,127950.0,127949.8,0.2,38.3,38.5,kept
+assertion-v12-8d55945bf6e231dfaa05,tycho-oo-12,460,1595-12-23,Hven,calibration,"alf Ari, alf Tau",bright star of Aries,Aldebaran,35° 32½′,127950.0,127949.8,0.2,38.3,38.5,kept
+assertion-v13-014fe0649f59c470d0c5,tycho-oo-13,47,1596-03-14,Hven,repeated_reading,"bet Gem, alf Leo",lower head of Gemini,Regulus,36 59¾,133185.0,133234.0,-49.0,40.0,-9.1,kept
+assertion-v13-4869637ba53dc5d16181,tycho-oo-13,47,1596-03-14,Hven,repeated_reading,"bet Gem, alf Leo",lower head of Gemini,Regulus,36 59¾,133185.0,133234.0,-49.0,40.0,-9.1,kept
+assertion-v13-84af863098c1cf852e7f,tycho-oo-13,47,1596-03-14,Hven,calibration,"bet Gem, alf Leo",lower head of Gemini,Regulus,37 0 0,133200.0,133234.0,-34.0,40.0,5.9,kept
+assertion-v13-0304b555209884bbf3c9,tycho-oo-13,106,1597-10-21,after Hven,calibration,"gam Ori, alf Ori",left shoulder of Orion,right shoulder of Orion,7 28,26880.0,27092.7,-212.7,7.9,-204.8,kept
+assertion-v13-8eb004a45b18b9d0e1b4,tycho-oo-13,108,1597-11-30,after Hven,calibration,"gam Ori, alf Ori",left shoulder of Orion,right shoulder of Orion,7° 26½′,26790.0,27094.4,-304.4,7.9,-296.5,kept
+assertion-v13-bf0f756651e8161e30ab,tycho-oo-13,108,1597-11-30,after Hven,calibration,"gam Ori, alf Ori",left shoulder of Orion,right shoulder of Orion,7° 28′,26880.0,27094.4,-214.4,7.9,-206.5,kept
+assertion-v13-63df1a9bda30e65acaa9,tycho-oo-13,220,1600-01-20,after Hven,calibration,"bet Gem, alf Leo",lower head of Gemini,heart of Leo,36 58,133080.0,133225.3,-145.3,40.0,-105.4,kept
+assertion-v13-3199fa5f6e3af4979ea7,tycho-oo-13,223,1600-02-22,after Hven,calibration,"alf Tau, gam Gem",Aldebaran,bright foot of Gemini,29 9⅚,104990.0,105044.6,-54.6,31.1,-23.5,kept
+assertion-v13-a27712c23c3e931acbbe,tycho-oo-13,223,1600-02-22,after Hven,calibration,"alf Tau, gam Gem",Aldebaran,bright foot of Gemini,29 9⅚,104990.0,105044.6,-54.6,31.1,-23.5,kept
+assertion-v13-de5f99ab7213c2a5cb86,tycho-oo-13,223,1600-02-22,after Hven,calibration,"alf Tau, gam Gem",Aldebaran,bright foot of Gemini,29 9⅚,104990.0,105044.6,-54.6,31.1,-23.5,kept
+assertion-v13-e06225dcc21df7ef1d26,tycho-oo-13,223,1600-02-18,after Hven,calibration,"alf Tau, gam Gem",Aldebaran,bright foot of Gemini,29 10½,105030.0,105044.5,-14.5,31.1,16.5,kept

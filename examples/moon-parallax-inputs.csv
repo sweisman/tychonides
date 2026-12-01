@@ -1,0 +1,13 @@
+item,id,source_id,printed_page,quantity,expression,status,value_exact,unit
+distance: farthest at new and full Moon,assertion-sbrahe-progymnasmata-erara-9087009280d93bdb216e,brahe-progymnasmata-erara,119,distance_in_semidiameters,58 8,exact,872/15,source_semidiameter
+distance: mean distance,assertion-sbrahe-progymnasmata-erara-b85f0cf8f4e81a53ef64,brahe-progymnasmata-erara,119,distance_in_semidiameters,56 30,exact,113/2,source_semidiameter
+distance: nearest at new and full Moon,assertion-sbrahe-progymnasmata-erara-0fe03afe429ae5500e3d,brahe-progymnasmata-erara,119,distance_in_semidiameters,54 52,exact,823/15,source_semidiameter
+distance: nearest at the quarters,assertion-sbrahe-progymnasmata-erara-3d0d15e259c75c963b47,brahe-progymnasmata-erara,119,distance_in_semidiameters,52⅖,exact,262/5,source_semidiameter
+parallax: farthest at new and full Moon,assertion-sbrahe-progymnasmata-erara-123ea20c1b7a4a7a529f,brahe-progymnasmata-erara,119,parallax_angle,59 9,unsupported,,arcsecond
+parallax: mean distance,assertion-sbrahe-progymnasmata-erara-511593747612cd39dd01,brahe-progymnasmata-erara,119,parallax_angle,60 51,unsupported,,arcsecond
+parallax: nearest at new and full Moon,assertion-sbrahe-progymnasmata-erara-e7bacef5a3eb57d2107f,brahe-progymnasmata-erara,119,parallax_angle,61 39,unsupported,,arcsecond
+parallax: nearest at the quarters,assertion-sbrahe-progymnasmata-erara-5f0d360329aac0740d9f,brahe-progymnasmata-erara,119,parallax_angle,65 36,unsupported,,arcsecond
+diameter: farthest at new and full Moon,assertion-sbrahe-progymnasmata-erara-22bdcc8a6e3db60b4eda,brahe-progymnasmata-erara,119,angular_diameter,33 9,unsupported,,arcsecond
+diameter: mean distance,assertion-sbrahe-progymnasmata-erara-ce6005dd7594f909e69f,brahe-progymnasmata-erara,119,angular_diameter,34 0,unsupported,,arcsecond
+diameter: nearest at new and full Moon,assertion-sbrahe-progymnasmata-erara-eac9aced005f5bed436c,brahe-progymnasmata-erara,119,angular_diameter,34 48,unsupported,,arcsecond
+diameter: nearest at the quarters,assertion-sbrahe-progymnasmata-erara-fc6ae07bbd31b2fc60f2,brahe-progymnasmata-erara,119,angular_diameter,36 0,unsupported,,arcsecond

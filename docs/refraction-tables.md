@@ -75,7 +75,9 @@ against the printed page.
 ## Limits
 
 - **This compares printed tables, not observed refraction.** It does not test
-  the altitudes from which the tables were made.
+  the altitudes from which the tables were made. A
+  [separate study](refraction-logs.md) measures the refraction in the series
+  that Tycho observed for Spica in 1586 and for the Sun in March 1587.
 - **The modern values use Bennett’s formula for apparent altitude.** The
   conditions at Uraniborg and Bologna on any night are unknown, and the band
   shows how much they matter. Each table’s argument is taken as apparent

@@ -1,0 +1,11 @@
+element,longomontanus,tycho,modern,unit
+eccentricity,0.035714,0.03584,0.03376,radius of the orbit; twice the eccentricity of the ellipse
+eccentricity as printed in the commentary,0.035714,0.03584,,radius of the orbit
+greatest equation,122.80,123.25,116.06,arcminute
+apogee from the true equinox,95.482,95.500,95.861,degree
+Tycho's apogee as Longomontanus reports it,,95.633,,degree
+"yearly motion of the apogee, from his table of mean motions",61.79,,61.76,arcsecond in a Julian year
+"yearly motion of the apogee, from the motions he states for a common year",61.88,,,arcsecond in a Julian year
+"yearly motion of the apogee, from his table of apogees",61.82,,,arcsecond in a Julian year
+mean year,365.242304,365.242361,365.242215,day
+year between the vernal equinoxes of 1584 and 1588,365.24159,365.24218,365.24508,day

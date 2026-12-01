@@ -1,0 +1,50 @@
+quantity,value,unit,basis
+adopted right ascension,26° 0′ 30″,,p. 204
+modern mean right ascension,26° 0′ 39.5″,,Hipparcos at the end of 1585
+adopted minus modern,-9.5,arcsec,
+results,15,,p. 193
+mean of the results minus modern,-10.6,arcsec,
+standard error of that mean,2.9,arcsec,
+scatter of the results,11.1,arcsec,standard deviation
+lowest result minus modern,-35.5,arcsec,
+highest result minus modern,4.5,arcsec,
+reference stars,9,,p. 204
+mean right ascension minus modern,-12.2,arcsec,nine stars
+standard error of that mean,10.0,arcsec,nine stars
+scatter in right ascension,29.9,arcsec,nine stars
+mean of the other eight against the bright star of Aries,-3.1,arcsec,right ascension less that of the bright star of Aries
+scatter of the other eight,32.0,arcsec,
+mean declination minus modern,52.3,arcsec,nine stars
+scatter in declination,32.1,arcsec,nine stars
+mean declination less refraction minus modern,-10.0,arcsec,refraction at each star's altitude on the meridian
+scatter of the same,37.6,arcsec,nine stars
+four-star circuit: printed sum less the circle,-2.0,arcsec,
+four-star circuit: sum with each distance shortened less the circle,-518.9,arcsec,"modern places, each distance less its least refraction"
+six-star circuit: printed sum less the circle,9.0,arcsec,
+six-star circuit: sum with each distance shortened less the circle,-453.8,arcsec,"modern places, each distance less its least refraction"
+eight-star circuit: printed sum less the circle,-4.0,arcsec,
+eight-star circuit: sum with each distance shortened less the circle,-430.4,arcsec,"modern places, each distance less its least refraction"
+daytime observations,27,,pp. 157 to 192
+daytime observations kept,26,,within 10 minutes of DE441
+mean place of the Sun minus DE441,86.2,arcsec,kept days
+scatter of the place of the Sun,332.4,arcsec,kept days
+lowest place of the Sun minus DE441,-404.7,arcsec,kept days
+highest place of the Sun minus DE441,422.2,arcsec,kept days
+lowest part from the Sun on one day,-374.8,arcsec,kept days
+highest part from the Sun on one day,398.3,arcsec,kept days
+investigations of one day accounted for,3,,
+"mean part from the Sun, one day",321.7,arcsec,
+"mean remainder, one day",-322.4,arcsec,
+"scatter of the remainders, one day",66.6,arcsec,
+investigations of two days accounted for,11,,
+"mean part from the Sun, two days",36.9,arcsec,
+"mean remainder, two days",-55.8,arcsec,
+"scatter of the remainders, two days",40.2,arcsec,
+investigations accounted for,14,,every daytime observation kept
+their mean minus modern,-10.6,arcsec,
+their scatter,11.5,arcsec,standard deviation
+mean part from the Sun,97.9,arcsec,right ascension of the Sun minus DE441
+mean shift of the star,4.5,arcsec,apparent minus mean place on the days observed
+mean remainder,-112.9,arcsec,
+standard error of the mean remainder,32.5,arcsec,
+scatter of the remainders,121.7,arcsec,standard deviation

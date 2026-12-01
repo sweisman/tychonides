@@ -1,0 +1,102 @@
+id,printed_page,julian_date,daypart,night,session,clock_origin,origin_basis,star,hip,expression,separation_arcseconds_exact,clock_expression,clock_seconds,event_id
+assertion-v10-cb7709c4ddea7754c327,174,1582-11-23,,1582-11-23,first,noon,"Mars in the eastern 90th degree at 10 28 50, and on the meridian at 3 20 8 under the next heading, DIE 24 NOUEMBRIS, MANE",foot of Erichthonius in horn of Taurus,25428,39 53½,143610,9 2 20,32540,event-v10-c93f11a8e07b71eb0900
+assertion-v10-c019fb0bee3697780156,174,1582-11-23,,1582-11-23,first,noon,"Mars in the eastern 90th degree at 10 28 50, and on the meridian at 3 20 8 under the next heading, DIE 24 NOUEMBRIS, MANE",foot of Erichthonius in horn of Taurus,25428,39 54,143640,7 30,32850,event-v10-812070a3703393f66897
+assertion-v10-0d1651b6b3c7609f3213,174,1582-11-23,,1582-11-23,first,noon,"Mars in the eastern 90th degree at 10 28 50, and on the meridian at 3 20 8 under the next heading, DIE 24 NOUEMBRIS, MANE",foot of Erichthonius in horn of Taurus,25428,39 53,143580,11 0,33060,event-v10-e2f522be68f2c444e961
+assertion-v10-9bd19a4bc0520ee50c19,174,1582-11-23,,1582-11-23,first,noon,"Mars in the eastern 90th degree at 10 28 50, and on the meridian at 3 20 8 under the next heading, DIE 24 NOUEMBRIS, MANE",foot of Erichthonius in horn of Taurus,25428,39 53½,143610,14 40,33280,event-v10-7aaf302a6647be611d7a
+assertion-v10-315bd862bafdd02460c9,174,1582-11-23,,1582-11-23,first,noon,"Mars in the eastern 90th degree at 10 28 50, and on the meridian at 3 20 8 under the next heading, DIE 24 NOUEMBRIS, MANE",foot of Erichthonius in horn of Taurus,25428,39 53½,143610,21 10,33670,event-v10-862b5ed749f19d0bdde6
+assertion-v10-d23f76b0fdf016d853c1,175,1582-11-24,morning,1582-11-23,second,midnight,date claim: morning,foot of Erichthonius,25428,39 52,143520,4 52,17520,event-v10-e611aa853449d3bbdeee
+assertion-v10-2165ef265c8433c62588,175,1582-11-25,evening,1582-11-25,first,noon,date claim: evening,foot of Erichthonius,25428,39 43,142980,48 12,31692,event-v10-690d32454c0d97d42ecd
+assertion-v10-2577e84f266230d00887,175,1582-11-25,evening,1582-11-25,first,noon,date claim: evening,foot of Erichthonius,25428,39 43,142980,52 44,31964,event-v10-367dac9d5b82a860b3bb
+assertion-v10-d19e4d3705f51881b5a5,175,1582-11-25,evening,1582-11-25,first,noon,date claim: evening,foot of Erichthonius,25428,39 42½,142950,57 16,32236,event-v10-035ac18eb66475a61204
+assertion-v10-97bbbd65f1f8b3686e23,175,1582-11-25,evening,1582-11-25,first,noon,date claim: evening,foot of Erichthonius,25428,39 42⅔,142960,9 0 10,32410,event-v10-cf488356b9b6dffa77a2
+assertion-v10-1f1e32afc3b5fbff6409,175,1582-11-25,evening,1582-11-25,first,noon,date claim: evening,foot of Erichthonius,25428,39 42½,142950,5 56,32756,event-v10-a59a55f87bb81d8a91a2
+assertion-v10-9c95203a39b644cbd176,175,1582-11-25,evening,1582-11-25,first,noon,date claim: evening,foot of Erichthonius,25428,39 43,142980,18 0,33480,event-v10-3d252cc0c205c5aa1792
+assertion-v10-7ca321a36b9927fd68d1,175,1582-11-25,evening,1582-11-25,first,noon,date claim: evening,foot of Erichthonius,25428,39 43,142980,21 22,33682,event-v10-13f2c57268f798dd675f
+assertion-v10-3ef90cf3a4fcc29c4637,175,1582-11-25,evening,1582-11-25,first,noon,date claim: evening,foot of Erichthonius,25428,39 43,142980,24 14,33854,event-v10-241152dcce1fa2d21261
+assertion-v10-2d77848ffa9f6921f2d6,175,1582-11-25,evening,1582-11-25,first,noon,date claim: evening,foot of Erichthonius,25428,39 43,142980,28 2,34082,event-v10-20d28ce38f3d7c8afe11
+assertion-v10-de83e2054770724c09dc,175,1582-11-26,morning,1582-11-25,second,midnight,date claim: morning,foot of Erichthonius,25428,39 42,142920,3 11 10,11470,event-v10-2d594bb7437dd5131574
+assertion-v10-0e2dd3fc3a06739caa55,175,1582-11-26,morning,1582-11-25,second,midnight,date claim: morning,foot of Erichthonius,25428,39 42,142920,44 31,13471,event-v10-c1610fc2292ed5de8d2f
+assertion-v10-68e10eb79957d2b7a54c,175,1582-11-26,morning,1582-11-25,second,midnight,date claim: morning,foot of Erichthonius,25428,39 42,142920,50 45,13845,event-v10-bc39e561ffe5fda70f42
+assertion-v10-1795ce6a8223e5fc2caa,175,1582-11-26,morning,1582-11-25,second,midnight,date claim: morning,foot of Erichthonius,25428,39 42,142920,55 20,14120,event-v10-4725ca5a7e687dc92c00
+assertion-v10-907582bb5e41338c3e98,176,1582-12-26,,1582-12-26,first,noon,"Mars in the 90th degree at hora 7 M. 28, and on the meridian at H. 0 12′ 10″ under the next heading, DIE 27 DECEMBRIS, MANE",lower head of Gemini,37826,2 26,8760,7.0,25200,event-v10-a6b2c2a54b6b8f50a8ac
+assertion-v10-98cbc833bbe1a7e0a663,176,1582-12-26,,1582-12-26,first,noon,"Mars in the 90th degree at hora 7 M. 28, and on the meridian at H. 0 12′ 10″ under the next heading, DIE 27 DECEMBRIS, MANE",lower head of Gemini,37826,2 26,8760,7` M. `10½,25830,event-v10-990f84a4bd260c1c5115
+assertion-v10-d5a1191a1d77dc6fd832,176,1582-12-26,,1582-12-26,first,noon,"Mars in the 90th degree at hora 7 M. 28, and on the meridian at H. 0 12′ 10″ under the next heading, DIE 27 DECEMBRIS, MANE",northern head of Gemini,36850,6 48½′,24510,7` M. `40,27600,event-v10-4c36f0ea00e02de6fa66
+assertion-v10-b7346c7fa06b5612a69a,176,1582-12-26,,1582-12-26,first,noon,"Mars in the 90th degree at hora 7 M. 28, and on the meridian at H. 0 12′ 10″ under the next heading, DIE 27 DECEMBRIS, MANE",northern head of Gemini,36850,6 49½,24570,7⅚,28200,event-v10-dc3c9cf676f47df9683f
+assertion-v10-250e71c71f71b2f29b49,177,1582-12-27,morning,1582-12-26,second,midnight,date claim: morning,lower head of Gemini,37826,2 26,8760,6 15′40″,22540,event-v10-10a8fa4295c049f86cf7
+assertion-v10-b74afe9416de024c0e2a,177,1582-12-27,morning,1582-12-26,second,midnight,date claim: morning,upper head of Gemini,36850,6 43,24180,6 43 30,24210,event-v10-8995df859f30a3f7b1ea
+assertion-v10-8f14260bb09e0dc625bc,177,1582-12-27,morning,1582-12-26,second,midnight,date claim: morning,upper head of Gemini,36850,6 43¼,24195,6 51 0,24660,event-v10-c0933860e3ac704b584c
+assertion-v10-34d4bd33162afcfe204b,177,1582-12-27,morning,1582-12-26,second,midnight,date claim: morning,lower head of Gemini,37826,2 25,8700,7 1 10,25270,event-v10-0f9b306d3365fa27b4c1
+assertion-v10-ebe5883851035dc5c6d0,177,1582-12-27,morning,1582-12-26,second,midnight,date claim: morning,lower head of Gemini,37826,2 27,8820,7 24 0,26640,event-v10-dbcacbef09d808a54411
+assertion-v10-99f270e0313332640deb,177,1582-12-29,after_noon,1582-12-29,first,noon,date claim: after_noon,lower head of Gemini,37826,2 35,9300,7 40,27600,event-v10-4da5be2aefaa34fd5b9b
+assertion-v10-84b66f1d991a3e34a31f,177,1582-12-29,after_noon,1582-12-29,first,noon,date claim: after_noon,lower head of Gemini,37826,2 36,9360,7 47,28020,event-v10-fcfed32cd1876e6c19aa
+assertion-v10-0a2c8b646d0c1f3e8f02,177,1582-12-30,morning,1582-12-29,third,midnight,date claim: morning,lower head of Gemini,37826,2° 38′,9480,6 5′ 0″,21900,event-v10-f7fa626171a0916dbe96
+assertion-v10-9f6d3fa836680ae6aee2,177,1582-12-30,morning,1582-12-29,third,midnight,date claim: morning,lower head of Gemini,37826,2 38,9480,6 13 0,22380,event-v10-24f665d9b7ede7ffce96
+assertion-v10-2a97deee6c6649c8d870,242,1583-01-16,evening,1583-01-16,first,noon,date claim: evening,foot of Erichthonius,25428,23 M. 29,84540,7½,27000,event-v10-609ab6bf23935639a799
+assertion-v10-492e53a09127b4d51562,242,1583-01-16,evening,1583-01-16,first,noon,date claim: evening,southern head of Gemini,37826,7 *37′,27420,8,28800,event-v10-22636a9c7d0d302f4fc8
+assertion-v10-c67daf33907cb1ecc4f0,243,1583-01-16,evening,1583-01-16,first,noon,date claim: evening,southern head of Gemini,37826,7 37¼,27435,8,28800,event-v10-22636a9c7d0d302f4fc8
+assertion-v10-3c509be7d3a6965f1658,243,1583-01-16,evening,1583-01-16,second,noon,date claim: evening,brighter foot of Erichthonius,25428,23 25,84300,10½,37800,event-v10-ba6118b38141f7a905af
+assertion-v10-4446e982ff378fec3bc4,243,1583-01-16,evening,1583-01-16,second,noon,date claim: evening,brighter foot of Erichthonius,25428,23 27,84420,10½,37800,event-v10-ba6118b38141f7a905af
+assertion-v10-7fc3a4923ba82d55e51b,243,1583-01-16,evening,1583-01-16,second,noon,date claim: evening,southern head of Gemini,37826,7 40,27600,11,39600,event-v10-80e771e6dbcdedd0eb7f
+assertion-v10-2f6b9b261dfd33dd7642,243,1583-01-17,after_midnight,1583-01-16,third,midnight,date claim: after_midnight,southern head of Gemini,37826,7^g^ 42½′,27750,4^tam^,14400,event-v10-15f973072f834ed0d92c
+assertion-v10-bcc6e6a782f07a74f9ef,243,1583-01-17,,1583-01-17,first,noon,eadem veſperi,upper head of Gemini,36850,"and ♂, 7 24¼",26655,5 M. 45,20700,event-v10-4d92328f3e412a77717f
+assertion-v10-d184c93d515855fab2cf,243,1583-01-17,,1583-01-17,first,noon,eadem veſperi,upper head of Gemini,36850,7^g^ 24′,26640,5 M. 45,20700,event-v10-4d92328f3e412a77717f
+assertion-v10-d4cdc76e7a47eb0a42ee,243,1583-01-17,,1583-01-17,first,noon,eadem veſperi,upper head of Gemini,36850,7 24½,26670,5 M. 45,20700,event-v10-4d92328f3e412a77717f
+assertion-v10-1f1f3f90a8a2205e8d73,243,1583-01-17,,1583-01-17,first,noon,eadem veſperi,upper head of Gemini,36850,7 M. 23⅔,26620,6 27,23220,event-v10-8c7d70f561c76f60005a
+assertion-v10-de93b4c44f75e09ba532,243,1583-01-17,,1583-01-17,first,noon,eadem veſperi,lower head of Gemini,37826,7 47,28020,7 34,27240,event-v10-05676379af7d04cd9ef5
+assertion-v10-2de28842d6b61f00fa61,243,1583-01-17,,1583-01-17,first,noon,eadem veſperi,heart of Leo,49669,44 M. 6½,158790,7¾,27900,event-v10-ec547a45ade251e793b8
+assertion-v10-c2e16e40d663d3ff55cb,244,1583-01-17,,1583-01-17,second,noon,"after ♂ crossed the meridian at hour 10, minute 3: when ♂ was near the top of the sky",foot of Erichthonius,25428,23 12½,83550,10 35,38100,event-v10-308ccbdbed6e5f8b3bb9
+assertion-v10-77f42f8758feae6b5f6b,244,1583-01-17,,1583-01-17,second,noon,"after ♂ crossed the meridian at hour 10, minute 3: when ♂ was near the top of the sky",lower head of Gemini,37826,7 52½,28350,11¼,40500,event-v10-c743ce3c8952cc194862
+assertion-v10-faadab0a18395c74fd77,244,1583-01-17,,1583-01-17,second,noon,"after ♂ crossed the meridian at hour 10, minute 3: when ♂ was near the top of the sky",foot of Erichthonius,25428,23 12,83520,quarter of an hour after 11,40500,event-v10-f7a7f3e60efbc3606dba
+assertion-v10-45ab24e79f56f2d100a1,244,1583-01-17,,1583-01-17,second,noon,"after ♂ crossed the meridian at hour 10, minute 3: when ♂ was near the top of the sky",preceding head of Gemini,36850,7 26½,26790,11¾,42300,event-v10-9dab278eab75e1efe7f3
+assertion-v10-aa9b71c9d6787b69f558,244,1583-01-17,,1583-01-17,second,noon,"after ♂ crossed the meridian at hour 10, minute 3: when ♂ was near the top of the sky",heart of Leo,49669,44 11,159060,12 6,43560,event-v10-fa17a63afa98b501f205
+assertion-v10-2b0cce2a5d38cf86aa3a,244,1583-01-17,,1583-01-17,second,noon,"after ♂ crossed the meridian at hour 10, minute 3: when ♂ was near the top of the sky",heart of Leo,49669,44 11,159060,12 14,44040,event-v10-bd583e64706902afcff0
+assertion-v10-004fa0edd8c4f395beb8,244,1583-01-17,,1583-01-17,third,midnight,when ♂ was near the 90th degree toward the west,foot of Erichthonius,25428,23 8⅔,83320,2 54′,10440,event-v10-0a3282a7b2690320d99a
+assertion-v10-c75c3d4cca29ea6d1245,244,1583-01-17,,1583-01-17,third,midnight,when ♂ was near the 90th degree toward the west,foot of Erichthonius,25428,23 9,83340,3 0,10800,event-v10-4c09ff17cc4d72b996bb
+assertion-v10-8d6ea12ef242427889e6,244,1583-01-17,,1583-01-17,third,midnight,when ♂ was near the 90th degree toward the west,foot of Erichthonius,25428,23 9,83340,3 8,11280,event-v10-b22756459ca86ddfab32
+assertion-v10-fae0a765cfb6db68923e,244,1583-01-17,,1583-01-17,third,midnight,when ♂ was near the 90th degree toward the west,foot of Erichthonius,25428,23 9,83340,3 11,11460,event-v10-e24ba1e05f34084e6a21
+assertion-v10-07cf77207b4b1ed2dc6e,244,1583-01-17,,1583-01-17,third,midnight,when ♂ was near the 90th degree toward the west,foot of Erichthonius,25428,23 9,83340,3 16,11760,event-v10-32a10fbaa6198e2f24c7
+assertion-v10-59b494bf8f1cddab3ead,244,1583-01-17,,1583-01-17,third,midnight,when ♂ was near the 90th degree toward the west,heart of Leo,49669,44 13,159180,3 24,12240,event-v10-4932d606d1f4c1388150
+assertion-v10-9732fea529982ca5d268,244,1583-01-17,,1583-01-17,third,midnight,when ♂ was near the 90th degree toward the west,heart of Leo,49669,44 13,159180,3 30,12600,event-v10-5dd0d9e7a39975a2b75f
+assertion-v10-fd09133312de90a6669a,244,1583-01-17,,1583-01-17,third,midnight,when ♂ was near the 90th degree toward the west,heart of Leo,49669,44 13,159180,3 38,13080,event-v10-a5fc243c44f603586846
+assertion-v10-a3490ec9fae0eb207bb8,244,1583-01-17,,1583-01-17,third,midnight,when ♂ was near the 90th degree toward the west,upper head of Gemini,36850,7 28¼,26895,3 50,13800,event-v10-6c95326be46dc664941b
+assertion-v10-a73048e6aae21236b59f,244,1583-01-17,,1583-01-17,third,midnight,when ♂ was near the 90th degree toward the west,upper head of Gemini,36850,7 28½,26910,4 0,14400,event-v10-8a693b6927860f13754b
+assertion-v10-ec18737ed837c1e4d1f4,244,1583-01-17,,1583-01-17,third,midnight,when ♂ was near the 90th degree toward the west,lower head of Gemini,37826,7 52,28320,4 11,15060,event-v10-44e107bc728f9f9e1946
+assertion-v10-47eb52f0380be7d079ec,244,1583-01-17,,1583-01-17,third,midnight,when ♂ was near the 90th degree toward the west,lower head of Gemini,37826,7 52½,28350,4 30,16200,event-v10-58912cadc311d3f7b167
+assertion-v10-6ff5d3ebefa9c34adf62,244,1583-01-17,,1583-01-17,third,midnight,when ♂ was near the 90th degree toward the west,heart of Leo,49669,44 13½,159210,4 58,17880,event-v10-4a9267ce7fa00f1c7d5d
+assertion-v10-ca3cfea415c352924d9c,244,1583-01-17,,1583-01-17,third,midnight,when ♂ was near the 90th degree toward the west,heart of Leo,49669,44 14,159240,5 3,18180,event-v10-c07eb3692f1a0a637d3b
+assertion-v10-2e27e35cb529f2cd171e,244,1583-01-17,,1583-01-17,third,midnight,when ♂ was near the 90th degree toward the west,heart of Leo,49669,44 14,159240,5 6,18360,event-v10-22b77796666335cb117d
+assertion-v10-86ef70b663b32d64ed9b,244,1583-01-18,evening,1583-01-18,first,noon,date claim: evening,foot of Erichthonius,25428,23 1½,82890,5 5′,18300,event-v10-f3199a6ac79124081bdf
+assertion-v10-52fdc3f7f104bcdd798f,244,1583-01-18,evening,1583-01-18,first,noon,date claim: evening,upper head of Gemini,36850,7 33½,27210,5 30,19800,event-v10-8ac6db3196976f713724
+assertion-v10-6e3c77ab24678fcbc330,244,1583-01-18,evening,1583-01-18,first,noon,date claim: evening,upper head of Gemini,36850,7 34,27240,5 30,19800,event-v10-8ac6db3196976f713724
+assertion-v10-c1ea85e49e9207354ce7,244,1583-01-18,evening,1583-01-18,first,noon,date claim: evening,lower head of Gemini,37826,8 1,28860,5 40,20400,event-v10-87c14911f43e9d7f2f5d
+assertion-v10-abee52d4cabb7e988967,244,1583-01-18,evening,1583-01-18,second,noon,date claim: evening,heart of Leo,49669,44 22,159720,8 52′,31920,event-v10-ce95973d637d481fca83
+assertion-v10-a250880f8bf5036f9675,244,1583-01-18,evening,1583-01-18,second,noon,date claim: evening,heart of Leo,49669,44 22,159720,8 56,32160,event-v10-22c1f22332dc3474825e
+assertion-v10-ca8ecae9f8d7abfed7aa,244,1583-01-18,evening,1583-01-18,third,noon,date claim: evening,foot of Erichthonius,25428,22 58,82680,11 20,40800,event-v10-2c2b7a239ad1c8d6cee5
+assertion-v10-9ac3b917dcad46711e06,245,1583-01-19,morning,1583-01-18,fourth,midnight,date claim: morning,foot of Erichthonius,25428,22 55′,82500,3 10′,11400,event-v10-c02ff523f3f75b128be0
+assertion-v10-75c4f9cfabe194c6cd7c,245,1583-01-19,morning,1583-01-18,fourth,midnight,date claim: morning,upper head of Gemini,36850,7 34,27240,3½,12600,event-v10-3201f011c6b86a53c1f3
+assertion-v10-9c7279d66bf95d6a6236,245,1583-01-19,morning,1583-01-18,fourth,midnight,date claim: morning,upper head of Gemini,36850,7 33½,27210,3½,12600,event-v10-3201f011c6b86a53c1f3
+assertion-v10-bea129a9a60bb3e22cf4,245,1583-01-19,morning,1583-01-18,fourth,midnight,date claim: morning,lower head of Gemini,37826,8 3,28980,3¾,13500,event-v10-bfb01774e48b7ee558d4
+assertion-v10-ee9d13cb5daa1bb793d8,245,1583-01-19,morning,1583-01-18,fourth,midnight,date claim: morning,lower head of Gemini,37826,8 2,28920,3¾,13500,event-v10-bfb01774e48b7ee558d4
+assertion-v10-e3e16fc49030a4221f70,245,1583-01-19,morning,1583-01-18,fourth,midnight,date claim: morning,heart of Leo,49669,44 27⅓,160040,4¾,17100,event-v10-742c54038321da2dab28
+assertion-v10-e274f4cb6bcf4261b81f,245,1583-01-19,morning,1583-01-18,fourth,midnight,date claim: morning,heart of Leo,49669,44 27½,160050,5 0,18000,event-v10-9a16b8a1c07f55f332a0
+assertion-v10-fc74a55828c18f78d770,245,1583-01-19,morning,1583-01-18,fourth,midnight,date claim: morning,lower head of Gemini,37826,8 2½,28950,6⅓,22800,event-v10-d08e3da1dc84b4207d16
+assertion-v10-33198de4c0b4b0e0bba2,245,1583-01-19,morning,1583-01-18,fourth,midnight,date claim: morning,lower head of Gemini,37826,8 3,28980,6⅔,24000,event-v10-0366169c82571aaacd32
+assertion-v10-cd0ebf6028e163cc7e1f,245,1583-01-19,morning,1583-01-18,fourth,midnight,date claim: morning,lower head of Gemini,37826,8 3½,29010,6⅚,24600,event-v10-936abaf93526be9ea110
+assertion-v10-63f77c74e1535da24eef,247,1583-02-06,,1583-02-06,first,noon,Ad veſperas diej 6 Feb.,foot of Erichthonius,25428,21 0,75600,5 57,21420,event-v10-3a885a3f79af1b08990f
+assertion-v10-908c571c3a7286ed88ce,247,1583-02-06,,1583-02-06,first,noon,Ad veſperas diej 6 Feb.,foot of Erichthonius,25428,21 0,75600,6 2,21720,event-v10-c008a7e09b0b68850a8c
+assertion-v10-2b990d069a604ddac626,247,1583-02-06,,1583-02-06,second,noon,Ad veſperas diej 6 Feb.,foot of Erichthonius,25428,21 0,75600,10 0,36000,event-v10-b33daec1a09101f42185
+assertion-v10-1d053e4997693d62cda1,247,1583-02-06,,1583-02-06,second,noon,Ad veſperas diej 6 Feb.,foot of Erichthonius,25428,21 0,75600,10 2,36120,event-v10-6889aa5f8c737f2d8722
+assertion-v10-5226de96625c3c0f1847,247,1583-02-06,,1583-02-06,second,noon,Ad veſperas diej 6 Feb.,foot of Erichthonius,25428,21 0,75600,10 2,36120,event-v10-f5794106fa46b9000fbb
+assertion-v10-9b88fae954aa45b03985,248,1583-02-07,after_noon,1583-02-07,first,noon,date claim: after_noon,foot of Erichthonius,25428,21 2,75720,5 37′,20220,event-v10-b6f3d663c0641125c373
+assertion-v10-5a561b3f0fa6b427be47,248,1583-02-07,after_noon,1583-02-07,first,noon,date claim: after_noon,foot of Erichthonius,25428,21 2,75720,42,20520,event-v10-dde514fcba64574a80c5
+assertion-v10-11f5a62f2af8586319b7,248,1583-02-07,after_noon,1583-02-07,first,noon,date claim: after_noon,foot of Erichthonius,25428,21 2,75720,46,20760,event-v10-c68dd220e35ff5c9edd3
+assertion-v10-7579419de2246f982bed,248,1583-02-07,after_noon,1583-02-07,first,noon,date claim: after_noon,heart of Leo,49669,46 20,166800,6 27,23220,event-v10-d2598673d59e485e92dd
+assertion-v10-ed94221b82d7dc27d42d,248,1583-02-07,after_noon,1583-02-07,first,noon,date claim: after_noon,heart of Leo,49669,46 19½,166770,31,23460,event-v10-8189e0be77338cda7f27
+assertion-v10-9146ef2958e1408cbe61,248,1583-02-07,after_noon,1583-02-07,first,noon,date claim: after_noon,heart of Leo,49669,46 20,166800,34,23640,event-v10-754a8fbcefa007c16802
+assertion-v10-64e232899cbb2902acbb,248,1583-02-07,after_noon,1583-02-07,first,noon,date claim: after_noon,heart of Leo,49669,46 19½,166770,36,23760,event-v10-7796957eb8855fbc7430
+assertion-v10-ef714eff62494c88198b,248,1583-02-07,after_noon,1583-02-07,first,noon,date claim: after_noon,heart of Leo,49669,46 19½,166770,37,23820,event-v10-40cc04690c0e01e2060e
+assertion-v10-020a09215081fda4a221,248,1583-02-07,after_noon,1583-02-07,second,noon,date claim: after_noon,foot of Erichthonius,25428,21 2½,75750,9 41′,34860,event-v10-5d4c5d50b51e37e851b8
+assertion-v10-1ac5a74c54a14146662b,248,1583-02-07,after_noon,1583-02-07,second,noon,date claim: after_noon,foot of Erichthonius,25428,21 2½,75750,45,35100,event-v10-1e15ce3bf2cd0a657f0e
+assertion-v10-6a49fad1e807c54f18ba,248,1583-02-07,after_noon,1583-02-07,second,noon,date claim: after_noon,foot of Erichthonius,25428,21 2⅔,75760,51,35460,event-v10-6ae10cab1555385a65d8
+assertion-v10-04147ab42c670d2fb41c,248,1583-02-07,after_noon,1583-02-07,second,noon,date claim: after_noon,foot of Erichthonius,25428,21 2½,75750,10 1,36060,event-v10-c240fd16b85f9e375ff3
+assertion-v10-d9139cd8961866e9bd67,248,1583-02-08,morning,1583-02-07,third,midnight,date claim: morning,heart of Leo,49669,46 19½,166770,2 17,8220,event-v10-63cef85ba6cb6afc4909

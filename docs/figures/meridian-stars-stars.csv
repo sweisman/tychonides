@@ -1,0 +1,26 @@
+hip,star,names,side,rows,rows_kept,nights,first_year,last_year,altitude_degrees,median_arcsec,mean_arcsec,scatter_arcsec,error_arcsec
+677,alf And,fixed star; head of Andromeda,south,4,4,3,1586,1587,60.92,-4.4,10.6,31.5,18.2
+9884,alf Ari,bright star of Aries,south,2,2,2,1586,1586,55.56,-17.2,-17.2,51.6,36.5
+11767,alf UMi,fixed star,below the pole; north,3,3,3,1586,1589,56.88,-54.4,-39.8,29.9,17.3
+14576,bet Per,head of Medusa,south,1,1,1,1586,1586,73.38,-47.3,-47.3,,
+15863,alf Per,fixed star,south,1,1,1,1586,1586,82.40,10.3,10.3,,
+21421,alf Tau,Aldebaran; eye of Taurus,south,28,28,16,1586,1595,49.70,-12.4,-24.3,25.7,6.4
+24436,bet Ori,left foot of Orion,south,1,1,1,1589,1589,25.34,-102.3,-102.3,,
+24608,alf Aur,Capella; fixed star,south,8,6,4,1588,1589,79.57,20.9,18.4,33.2,16.6
+25336,gam Ori,fixed star; left shoulder of Orion,south,7,7,3,1586,1589,40.00,-25.2,-23.0,12.0,6.9
+27989,alf Ori,right shoulder of Orion,south,1,1,1,1590,1590,41.34,-76.0,-76.0,,
+31681,gam Gem,bright foot of Gemini; fixed star,south,3,3,2,1587,1587,50.76,-16.1,-16.1,24.7,17.4
+37826,bet Gem,lower head of Gemini,south,11,11,6,1586,1589,63.03,-8.0,-2.9,11.2,4.6
+49669,alf Leo,heart of Leo,south,24,24,11,1586,1589,48.04,-15.8,-8.4,20.8,6.3
+57632,bet Leo,tail of Leo,south,3,3,2,1586,1587,50.99,37.2,37.2,6.3,4.4
+63608,eps Vir,Vindemiator; Vindemiatrix,south,3,3,2,1586,1589,47.30,-8.0,-8.0,13.2,9.3
+65474,alf Vir,Spica,south,56,53,19,1586,1591,25.13,-27.5,-28.2,18.4,4.2
+69673,alf Boo,Arcturus; fixed star,south,10,10,6,1586,1589,55.47,-4.3,-4.0,18.6,7.6
+74785,bet Lib,fixed star,south,4,4,1,1586,1586,26.32,-32.9,-32.9,,
+80763,alf Sco,heart of Scorpio,south,4,4,3,1589,1591,8.76,-27.9,-0.4,59.0,34.1
+91262,alf Lyr,Lyra,below the pole,1,1,1,1591,1591,4.54,20.2,20.2,,
+97649,alf Aql,Bright star of the Vulture,south,1,1,1,1592,1592,41.95,-62.4,-62.4,,
+100453,gam Cyg,breast of Cygnus,south,1,1,1,1586,1586,73.09,29.4,29.4,,
+102098,alf Cyg,tail of Cygnus,below the pole,2,2,1,1591,1591,9.85,-28.4,-28.4,,
+106278,bet Aqr,left shoulder of Aquarius,south,5,2,2,1586,1586,26.77,-83.8,-83.8,24.6,17.4
+107315,eps Peg,mouth of Pegasus,south,2,2,2,1586,1586,42.14,-2.1,-2.1,70.9,50.1

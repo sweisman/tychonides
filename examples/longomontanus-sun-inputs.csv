@@ -1,0 +1,49 @@
+item,id,source_id,printed_page,quantity,expression,value_exact,unit,julian_date,years_of_the_world
+motion in longitude in a common year,assertion-slongomontanus-astronomia-danica-e3c4c07b2cc03b18226e,longomontanus-astronomia-danica,228,calculation_angle,11 signs 29° 45′ 40″ 13‴ 38⁗,2331252409/1800,arcsecond,,
+motion in anomaly in a common year,assertion-slongomontanus-astronomia-danica-64249263c175ca4bb4a7,longomontanus-astronomia-danica,228,calculation_angle,11 signs 29° 44′ 38″ 23‴ 24⁗,129507839/100,arcsecond,,
+mean longitude at the epoch of Christ,assertion-slongomontanus-astronomia-danica-3cf6e01b5e00f70a07d1,longomontanus-astronomia-danica,229,calculation_angle,9 | 8 | 38 | 10,1003090,arcsecond,,
+anomaly at the epoch of Christ,assertion-slongomontanus-astronomia-danica-bde55d8fce89dd44b3e5,longomontanus-astronomia-danica,229,calculation_angle,7 | 0 | 30 | 44,757844,arcsecond,,
+radius of the epicycle,assertion-slongomontanus-astronomia-danica-402c3fb9fb65397da62a,longomontanus-astronomia-danica,231,source_scalar,1 part,1,source_scalar,,
+radius of the orbit,assertion-slongomontanus-astronomia-danica-47c834240d61124b7fa7,longomontanus-astronomia-danica,231,source_scalar,28 parts,28,source_scalar,,
+mean distance of the poles,assertion-slongomontanus-astronomia-danica-ea852924f9002e7ce9a1,longomontanus-astronomia-danica,221,calculation_angle,23° 42′,85320,arcsecond,,
+radius of the circle of the pole,assertion-slongomontanus-astronomia-danica-49dd8f1ccb70437d248b,longomontanus-astronomia-danica,221,calculation_angle,10′ 53″,653,arcsecond,,
+anomaly of the equinox at the epoch of Christ,assertion-slongomontanus-astronomia-danica-1280dc1150880d5b702a,longomontanus-astronomia-danica,219,calculation_angle,1 | 6 | 37 1/12,131825,arcsecond,,
+period of the anomaly of the equinox,assertion-slongomontanus-astronomia-danica-2b4373c28803a61e2441,longomontanus-astronomia-danica,218,source_scalar,3600 solar years,3600,source_scalar,,
+example: mean longitude,assertion-slongomontanus-astronomia-danica-3bc77df0a24374523dc3,longomontanus-astronomia-danica,235,calculation_angle,11 signs 28 degrees 59 minutes 30 seconds,1292370,arcsecond,,
+example: anomaly,assertion-slongomontanus-astronomia-danica-e04de15f7627b11d69d5,longomontanus-astronomia-danica,234,calculation_angle,"8 signs, 23 degrees, 29 minutes, 18 seconds",948558,arcsecond,,
+example: equation of the Sun,assertion-slongomontanus-astronomia-danica-217463820d6fe8bbac72,longomontanus-astronomia-danica,235,calculation_angle,2 degrees 2 minutes 28 seconds,7348,arcsecond,,
+example: place from the mean equinox,assertion-slongomontanus-astronomia-danica-2a5237d13a9120309c25,longomontanus-astronomia-danica,235,calculation_angle,1 degree 1 minute 58 seconds,3718,arcsecond,,
+example: equation of the equinox,assertion-slongomontanus-astronomia-danica-f1c5ad8d0543a89dbdfe,longomontanus-astronomia-danica,235,calculation_angle,7 minutes 38 seconds,458,arcsecond,,
+example: place from the true equinox,assertion-slongomontanus-astronomia-danica-7e194a5cd8c5dec85c0b,longomontanus-astronomia-danica,235,calculation_angle,1 degree 9 minutes 36 seconds,4176,arcsecond,,
+example: observed place,assertion-slongomontanus-astronomia-danica-6d9f6e2568710e01e163,longomontanus-astronomia-danica,235,calculation_angle,1 degree 7 minutes 45 seconds,4065,arcsecond,,
+example: place from Tycho's tables,assertion-slongomontanus-astronomia-danica-6ad00f837479429e5fad,longomontanus-astronomia-danica,235,calculation_angle,1 degree 11 minutes 12 seconds,4272,arcsecond,,
+Tycho's eccentricity as reported,assertion-slongomontanus-astronomia-danica-fa9d8e423ce297f1a197,longomontanus-astronomia-danica,181,source_scalar,3584 parts,3584,source_scalar,,
+Tycho's greatest equation as reported,assertion-slongomontanus-astronomia-danica-d4df0dd8fdad0e2337d3,longomontanus-astronomia-danica,181,calculation_angle,2 degrees 3¼ minutes,7395,arcsecond,,
+Tycho's apogee in Cancer as reported,assertion-slongomontanus-astronomia-danica-b46b4c71e1807418472b,longomontanus-astronomia-danica,181,calculation_angle,5 degrees 38 minutes,20280,arcsecond,,
+obliquity in the reduction,assertion-slongomontanus-astronomia-danica-a465b84ddadee4c8e0f6,longomontanus-astronomia-danica,182,calculation_angle,23 degrees 31½ minutes,84690,arcsecond,,
+pole altitude in the reduction,assertion-slongomontanus-astronomia-danica-d2f16a38a4bc0f40cf23,longomontanus-astronomia-danica,182,calculation_angle,55 degrees 54½ minutes,201270,arcsecond,,
+eccentricity,assertion-slongomontanus-astronomia-danica-4d0f65672158d08ff850,longomontanus-astronomia-danica,186,source_scalar,"35,714",35714,source_scalar,,
+radius for the eccentricity,assertion-slongomontanus-astronomia-danica-30acad608cdda367ca65,longomontanus-astronomia-danica,186,source_scalar,"1,000,000",1000000,source_scalar,,
+altitude at Copenhagen,assertion-slongomontanus-astronomia-danica-a2ab7af693ea2acf1097,longomontanus-astronomia-danica,185,altitude,"35 degrees, 1½ minutes",126090,arcsecond,1610-09-11,
+pole altitude at Copenhagen,assertion-slongomontanus-astronomia-danica-2500b833f8f81e130610,longomontanus-astronomia-danica,185,geographical_latitude,"55 degrees, 43 minutes",200580,arcsecond,1610-09-11,
+declination at Copenhagen,assertion-slongomontanus-astronomia-danica-e4cd1cf8de72b325997f,longomontanus-astronomia-danica,185,declination,"0 degrees, 46⅖ minutes",2784,arcsecond,1610-09-11,
+observed place at Copenhagen,assertion-slongomontanus-astronomia-danica-2f844ee9d963cf339bfa,longomontanus-astronomia-danica,185,ecliptic_longitude,"28 degrees, 3¾ minutes",101025,arcsecond,1610-09-11,
+place from Tycho's tables at Copenhagen,assertion-slongomontanus-astronomia-danica-df9211f69888b6710a9f,longomontanus-astronomia-danica,185,ecliptic_longitude,"28 degrees, 4⅙ minutes",101050,arcsecond,1610-09-11,
+motion in longitude in 6300 Julian years,assertion-slongomontanus-astronomia-danica-c256df287c7a9303b5c6,longomontanus-astronomia-danica,229,calculation_angle,1 | 17 | 47 | 30,172050,arcsecond,,
+motion in anomaly in 6300 Julian years,assertion-slongomontanus-astronomia-danica-e843ef4d1200ce7e4864,longomontanus-astronomia-danica,229,calculation_angle,9 | 29 | 39 | 50,1078790,arcsecond,,
+greatest equation: Albategnius & Arzachel,assertion-slongomontanus-astronomia-danica-7a9074520ef786aee887,longomontanus-astronomia-danica,186,calculation_angle,2 | 0 | 0,7200,arcsecond,,
+greatest equation: Hipparchus & Ptolemy,assertion-slongomontanus-astronomia-danica-d4e492179372aa5fa150,longomontanus-astronomia-danica,186,calculation_angle,2 | 5 | 26,7526,arcsecond,,
+greatest equation: N. Copernicus of Toruń,assertion-slongomontanus-astronomia-danica-787abaee1191f167d1e4,longomontanus-astronomia-danica,186,calculation_angle,2 | 3 | 0,7380,arcsecond,,
+greatest equation: Tycho Brahe the Dane,assertion-slongomontanus-astronomia-danica-06387df080a76fe8e5fe,longomontanus-astronomia-danica,186,calculation_angle,2 | 2 | 48,7368,arcsecond,,
+greatest equation: Walther of Nuremberg,assertion-slongomontanus-astronomia-danica-a7cad80dfe6f1fd0082a,longomontanus-astronomia-danica,186,calculation_angle,2 | 2 | 0,7320,arcsecond,,
+apogee observed: Albategnius the Muhammadan,assertion-slongomontanus-astronomia-danica-06372c2dc91cf0fec739,longomontanus-astronomia-danica,187,ecliptic_longitude,82 | 16,296160,arcsecond,,4849
+apogee observed: Hipparchus of Rhodes,assertion-slongomontanus-astronomia-danica-013db185eb6fff0062bb,longomontanus-astronomia-danica,187,ecliptic_longitude,65 | 30,235800,arcsecond,,3810
+apogee observed: N. Copernicus of Toruń,assertion-slongomontanus-astronomia-danica-a9d7c01e5c99cec53e79,longomontanus-astronomia-danica,187,ecliptic_longitude,95 | 8,342480,arcsecond,,5492
+apogee observed: Tycho Brahe the Dane,assertion-slongomontanus-astronomia-danica-8c9e055f0b4eed4c8af5,longomontanus-astronomia-danica,187,ecliptic_longitude,95 | 30,343800,arcsecond,,5554
+apogee observed: Walther of Nuremberg,assertion-slongomontanus-astronomia-danica-a3d8101992f10db86e28,longomontanus-astronomia-danica,187,ecliptic_longitude,94 | 15,339300,arcsecond,,5454
+apogee reduced: Albategnius the Muhammadan,assertion-slongomontanus-astronomia-danica-cecd24faba93eea16435,longomontanus-astronomia-danica,187,ecliptic_longitude,82 | 53,298380,arcsecond,,4849
+apogee reduced: C. Ptolemy of Alexandria,assertion-slongomontanus-astronomia-danica-fb64cdb3ac56b24caa7e,longomontanus-astronomia-danica,187,ecliptic_longitude,70 | 3,252180,arcsecond,,4099
+apogee reduced: Hipparchus of Rhodes,assertion-slongomontanus-astronomia-danica-7b513f53ebcd0488c260,longomontanus-astronomia-danica,187,ecliptic_longitude,65 | 16,234960,arcsecond,,3810
+apogee reduced: N. Copernicus of Toruń,assertion-slongomontanus-astronomia-danica-dc7f6c1de2c121bf2b50,longomontanus-astronomia-danica,187,ecliptic_longitude,94 | 23,339780,arcsecond,,5492
+apogee reduced: Tycho Brahe the Dane,assertion-slongomontanus-astronomia-danica-3e38232d6e5db61c33f4,longomontanus-astronomia-danica,187,ecliptic_longitude,95 | 30,343800,arcsecond,,5554
+apogee reduced: Walther of Nuremberg,assertion-slongomontanus-astronomia-danica-5e31103db655d67340fc,longomontanus-astronomia-danica,187,ecliptic_longitude,93 | 43,337380,arcsecond,,5454

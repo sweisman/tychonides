@@ -1,0 +1,19 @@
+circuit,leg,from,to,pair,angle,angle_degrees,distance,recomputed_degrees,angle_minus_recomputed_arcsec,other_distance,angle_minus_other_arcsec,modern_degrees,angle_minus_modern_arcsec,modern_distance_degrees,distance_minus_modern_arcsec,least_refraction_arcsec,shortened_minus_modern_arcsec
+four,1,bright star of Aries,southern head of Gemini,"alf Ari, bet Gem",83° 57′ 33″,83.959167,74° 45 ½′,83.964103,-17.8,,,83.951280,28.4,74.760424,-7.5,91.2,-108.7
+four,2,southern head of Gemini,Spica,"bet Gem, alf Vir",85° 54′ 18″,85.905000,90 | 46 ⅓,85.902140,10.3,,,85.912556,-27.2,90.793464,-76.5,121.0,-140.4
+four,3,Spica,Flying Vulture,"alf Vir, alf Aql",96° 45′ 9″,96.752500,97° 50′,96.752053,1.6,,,96.766561,-50.6,97.849920,-59.7,137.0,-139.6
+four,4,Flying Vulture,bright star of Aries,"alf Aql, alf Ari",93° 22′ 58″,93.382778,90 | 15,93.383098,-1.2,,,93.369603,47.4,90.243880,22.0,119.9,-130.3
+six,1,bright star of Aries,first star in wing of Pegasus,"alf Ari, alf Peg",44° 58′ 0″,44.966667,43° 37¼′,44.966526,0.5,34° 37¼′,35007.4,44.962398,15.4,43.620146,2.5,47.8,-51.4
+six,2,first star in wing of Pegasus,Flying Vulture,"alf Peg, alf Aql",48° 25′ 0″,48.416667,47° 49′,48.406079,38.1,47° 49⅔′,-2.9,48.407205,34.1,47.819517,-10.3,52.9,-54.3
+six,3,Flying Vulture,Spica,"alf Aql, alf Vir",96° 45′ 9″,96.752500,97° 50′,96.752053,1.6,,,96.766561,-50.6,97.849920,-59.7,137.0,-139.6
+six,4,Spica,Regulus,"alf Vir, alf Leo",49° 19′ 20″,49.322222,54° 2′,49.326766,-16.4,,,49.321181,3.7,54.037454,-14.8,60.9,-67.8
+six,5,Regulus,heel of foot of Gemini,"alf Leo, mu Gem",57° 4′ 10″,57.069444,54° 33¾′,57.067479,7.1,,,57.076483,-25.3,54.574884,-44.6,61.6,-66.7
+six,6,heel of foot of Gemini,bright star of Aries,"mu Gem, alf Ari",63° 28′ 30″,63.475000,58° 22′,63.475680,-2.4,,,63.466172,31.8,58.363884,10.0,66.7,-73.9
+eight,1,bright star of Aries,Aldebaran,"alf Ari, alf Tau",37° 3′ 15″,37.054167,35° 32⅛′,37.055181,-3.7,35° 32⅙′,-6.3,37.056944,-10.0,35.539033,-13.0,38.3,-41.2
+eight,2,Aldebaran,southern head of Gemini,"alf Tau, bet Gem",46° 53′ 53″,46.898056,45° 5′,46.896719,4.8,,,46.894336,13.4,45.083082,0.9,49.6,-57.0
+eight,3,southern head of Gemini,Regulus,"bet Gem, alf Leo",36° 34′ 47″,36.579722,36° 59½′,36.574857,17.5,,,36.591376,-42.0,37.005340,-49.2,40.0,-47.5
+eight,4,Regulus,Spica,"alf Leo, alf Vir",49° 19′ 20″,49.322222,54° 2′,49.326766,-16.4,,,49.321181,3.7,54.037454,-14.8,60.9,-67.8
+eight,5,Spica,northern star of left hand of Ophiuchus,"alf Vir, del Oph",42° 19′ 20″,42.322222,42° 3½′,41.813194,1832.5,42° 33½′,0.1,42.309440,46.0,42.548979,-1766.3,46.5,-47.3
+eight,6,northern star of left hand of Ophiuchus,Flying Vulture,"del Oph, alf Aql",54° 26′ 21″,54.439167,55° 17⅓′,54.439690,-1.9,,,54.457121,-64.6,55.304616,-56.6,62.6,-63.9
+eight,7,Flying Vulture,first star in wing of Pegasus,"alf Aql, alf Peg",48° 25′ 0″,48.416667,47° 49⅔′,48.417485,-2.9,47° 49′,38.1,48.407205,34.1,47.819517,29.7,52.9,-54.3
+eight,8,first star in wing of Pegasus,bright star of Aries,"alf Peg, alf Ari",44° 58′ 0″,44.966667,43° 37¼′,44.966526,0.5,34° 37¼′,35007.4,44.962398,15.4,43.620146,2.5,47.8,-51.4

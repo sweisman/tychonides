@@ -183,6 +183,9 @@ recomputed from DE441: the instant at which the apparent longitude of Mars is
   1600. A solar equation 7′ larger than the modern one accounts for the
   implied Sun within 2.7′ in every row.
 
+A [separate study](longomontanus-mars.md) runs Longomontanus’s theory of Mars
+from its own epochs at these fourteen instants and through the logs.
+
 The [refraction study](refraction-tables.md) found Tycho’s corrections to a
 solar altitude 2.8′ to 2.9′ from the modern ones between 30° and 45°. At an
 equinox a difference in altitude of that size moves a longitude taken from the Sun’s

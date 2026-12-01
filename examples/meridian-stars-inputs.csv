@@ -1,0 +1,4 @@
+item,id,source_id,printed_page,expression,arcseconds_exact
+spica_altitude,assertion-sbrahe-progymnasmata-erara-f9d30293f448765a7ead,brahe-progymnasmata-erara,218,25° 8′ 55″,90535
+pole_altitude,assertion-sbrahe-progymnasmata-erara-60667f0e87d3cd341eaa,brahe-progymnasmata-erara,218,55° 54′ 45″,201285
+spica_declination,assertion-sbrahe-progymnasmata-erara-350ba918637a15c88a1b,brahe-progymnasmata-erara,218,8° 56′ 20″,32180

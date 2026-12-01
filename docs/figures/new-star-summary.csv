@@ -1,0 +1,79 @@
+quantity,value,unit,basis
+distances in the table,9,count,p. 344
+quotations of the nine distances,58,count,later rows that quote the same figure for the same star
+mean of the nine less modern,108.4,arcsecond,
+rms of the nine less modern,140.7,arcsecond,
+largest of the nine less modern,197.8,arcsecond,del Cas
+pole star distance less modern,-13.4,arcsecond,p. 416
+rms of the nine about the fitted place,42.42,arcsecond,modern star places
+fitted place east of the remnant,-97.9,arcsecond,nine distances and modern star places
+fitted place north of the remnant,156.4,arcsecond,nine distances and modern star places
+fitted place from the remnant,184.5,arcsecond,nine distances and modern star places
+adopted place east of the remnant,-79.9,arcsecond,"p. 388, beside the remnant on the mean ecliptic of the close of 1572"
+adopted place north of the remnant,142.8,arcsecond,"p. 388, beside the remnant on the mean ecliptic of the close of 1572"
+adopted place from the remnant,163.6,arcsecond,"p. 388, beside the remnant on the mean ecliptic of the close of 1572"
+recomputed place east of the remnant,-75.0,arcsecond,nine distances and his star places
+recomputed place north of the remnant,139.1,arcsecond,nine distances and his star places
+recomputed place from the remnant,158.0,arcsecond,nine distances and his star places
+fitted place east on the equator,-177.7,arcsecond,"the same fit, east and north on the equator of the close of 1572"
+fitted place north on the equator,49.6,arcsecond,"the same fit, east and north on the equator of the close of 1572"
+fitted place from the remnant on the equator,184.5,arcsecond,"the same fit, east and north on the equator of the close of 1572"
+adopted place east on the equator,-251.7,arcsecond,his right ascension and declination beside the remnant's mean place
+adopted place north on the equator,53.5,arcsecond,his right ascension and declination beside the remnant's mean place
+adopted place from the remnant on the equator,257.3,arcsecond,his right ascension and declination beside the remnant's mean place
+"place from the nine distances, from the remnant",184.5,arcsecond,
+rms of the nine distances about their place,42.42,arcsecond,
+common excess of the nine distances,-119.1,arcsecond,fitted with the place
+error of the common excess of the nine distances,28.0,arcsecond,
+"place from the nine distances less a common excess, from the remnant",320.1,arcsecond,
+"place from the ten distances, from the remnant",184.9,arcsecond,
+rms of the ten distances about their place,41.43,arcsecond,
+common excess of the ten distances,-15.7,arcsecond,fitted with the place
+error of the common excess of the ten distances,26.3,arcsecond,
+"place from the ten distances less a common excess, from the remnant",202.2,arcsecond,
+remnant right ascension at the close of 1572,0° 35′ 15.9″,,mean place
+remnant declination at the close of 1572,61° 45′ 51.5″,,mean place
+modern obliquity at the close of 1572,23° 29′ 41.3″,,
+adopted longitude and latitude east on the equator,-155.3,arcsecond,carried to the equator with the modern obliquity
+adopted longitude and latitude north on the equator,51.6,arcsecond,carried to the equator with the modern obliquity
+error of the fitted place east,26.9,arcsecond,
+error of the fitted place north,20.0,arcsecond,
+recomputed place east of the adopted,4.9,arcsecond,
+recomputed place north of the adopted,-3.7,arcsecond,
+scatter of the six determinations east,8.6,arcsecond,standard deviation
+scatter of the six determinations north,10.3,arcsecond,standard deviation
+"his nine star places east of modern, mean",21.9,arcsecond,"p. 369, mean ecliptic of the close of 1572"
+"his nine star places east of modern, scatter",72.5,arcsecond,standard deviation
+"his nine star places north of modern, mean",-39.3,arcsecond,"p. 369, mean ecliptic of the close of 1572"
+"his nine star places north of modern, scatter",33.7,arcsecond,standard deviation
+upper culminations,4,count,p. 360
+mean upper altitude,76° 34′ 11.3″,,
+scatter of the upper altitudes,33.3,arcsecond,standard deviation
+pole altitude from the upper culminations,48° 19′ 57.4″,,
+lower culminations,5,count,p. 360
+mean lower altitude,20° 9′ 32″,,
+scatter of the lower altitudes,8.4,arcsecond,standard deviation
+pole altitude from the lower culminations,48° 20′ 56.4″,,
+half the difference of the two altitudes,28° 12′ 19.6″,,the distance from the pole as the altitudes give it
+modern distance of the remnant from the pole,28° 14′ 2.7″,,mean of the nine days
+refraction at the upper culmination,14.2,arcsecond,Bennett
+refraction at the lower culmination,160.9,arcsecond,Bennett
+horizontal parallax from the altitudes,-83.4,arcsecond,"pole altitude above less pole altitude below, over the difference of the cosines"
+error of that parallax,23.8,arcsecond,from the scatter of the altitudes
+horizontal parallax with a tenth more refraction,-62.7,arcsecond,
+pole altitude with that parallax,48° 19′ 38.1″,,
+pole altitude with no parallax,48° 20′ 26.9″,,"midway between the two, the star's distance from the pole left free"
+star nearer the pole than the remnant with no parallax,29.5,arcsecond,half the gap between the two pole altitudes
+error of that distance,8.4,arcsecond,from the scatter of the altitudes
+pole altitude in the book,48° 22′,,"p. 364, from circumpolar stars without refraction"
+figures of the table recomputed,32,count,pp. 430 and 436
+rms of printed less recomputed,0.8,arcsecond,
+largest printed less recomputed,2.4,arcsecond,"11, the Moon's distance, below"
+parallax at the horizon at the Moon's distance,1° 6′ 6.9″,,52 radii
+least change of a distance at the Moon's distance,0° 37′ 3″,,p. 436
+greatest change of a distance at the Moon's distance,1° 5′ 14″,,p. 436
+greatest change for each arcsecond of parallax at the Moon's distance,0.987,,
+parallax at the horizon at the Sun's distance,0° 2′ 54.5″,,1182 radii
+least change of a distance at the Sun's distance,0° 1′ 47″,,p. 436
+greatest change of a distance at the Sun's distance,0° 2′ 52″,,p. 436
+greatest change for each arcsecond of parallax at the Sun's distance,0.986,,

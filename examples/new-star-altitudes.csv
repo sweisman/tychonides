@@ -1,0 +1,13 @@
+kind,id,printed_page,date,daypart,clock,clock_seconds_exact,expression,altitude_arcseconds_exact
+upper,assertion-sbrahe-progymnasmata-erara-4758cc607f656b7bfdc4,360,1572-11-14,after_noon,"hour 8, minute 0",28800,76° 34′,275640
+upper,assertion-sbrahe-progymnasmata-erara-f3bf88e37d117af73a0a,360,1572-11-21,after_noon,hour 7½,27000,76° 33¾′,275625
+lower,assertion-sbrahe-progymnasmata-erara-53b58a91f31570312873,360,1572-11-22,before_noon,"hour 7, minute 28",26880,20° 9⅔′,72580
+upper,assertion-sbrahe-progymnasmata-erara-6cfccd26f4bf5a95ff9f,360,1572-11-26,after_noon,"hour 7, minute 8",25680,76° 34′,275640
+lower,assertion-sbrahe-progymnasmata-erara-d5c4d88d322f7c35deea,360,1572-11-27,before_noon,"hour 7, minute 6",25560,20° 9½′,72570
+lower,assertion-sbrahe-progymnasmata-erara-73b990fedc8d85404be1,360,1573-01-03,before_noon,"hour 4, minute 23",15780,20° 9⅔′,72580
+upper,assertion-sbrahe-progymnasmata-erara-0a976e6e8ab4ab2a7bcc,360,1573-01-04,after_noon,hour 4¼,15300,76° 35′,275700
+lower,assertion-sbrahe-progymnasmata-erara-e435f7aa4975c0ac93d2,360,1573-03-03,before_noon,"hour 0, minute 26",1560,20° 9½′,72570
+lower,assertion-sbrahe-progymnasmata-erara-ad52ec222510d4ffbccc,360,1573-03-12,after_noon,"hour 11, minute 54",42840,20° 9⅓′,72560
+adopted lower,assertion-sbrahe-progymnasmata-erara-8a65425035dc31590bab,360,,,,,20° 9½′,72570
+adopted upper,assertion-sbrahe-progymnasmata-erara-9d06d4f5bcfb737aef59,360,,,,,76° 34½′,275670
+pole,assertion-sbrahe-progymnasmata-erara-6bf7187afe8b991c5a0a,364,,,,,48° 22′,174120

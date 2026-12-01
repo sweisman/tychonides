@@ -1,0 +1,16 @@
+altitude_degrees,declination_id,declination_expression,declination_arcseconds_exact,ascension_id,ascension_expression,ascension_arcseconds_exact
+1,assertion-v11-add8edc24a959e1300d7,22′ 0″,1320,assertion-v11-b52a233d4ed6d9a61560,7′ 0″,420
+2,assertion-v11-459b3ac487330341a08b,15′ 30″,930,assertion-v11-518b41be0a57429de4db,5′ 0″,300
+3,assertion-v11-7bd902a2834e35dbf5dc,11′ 40″,700,assertion-v11-4dc52f63f34baaec8e9d,4′ 30″,270
+4,assertion-v11-79431c5ec3ac18648701,9′ 20″,560,assertion-v11-78b2d34f9d50f694cb6b,4′ 0″,240
+5,assertion-v11-600ea552b6997348646c,7′ 40″,460,assertion-v11-e989df5e14a09ec1fa39,3′ 20″,200
+6,assertion-v11-2046b7cdf428671eafcf,6′ 50″,410,assertion-v11-93570febf8d745e16ce3,2′ 50″,170
+7,assertion-v11-a1fc5aa1c53ea18e2a4e,5′ 45″,345,assertion-v11-6de3643d7ecc7e0f8967,2′ 10″,130
+8,assertion-v11-5be89f70c4d9a0f4dcca,4′ 40″,280,assertion-v11-cf01e8f06d200cd4b93d,1′ 40″,100
+9,assertion-v11-2a9663ca426eff83a2b9,4′ 0″,240,assertion-v11-8d5941879c564980b820,1′ 15″,75
+10,assertion-v11-12f1f91f1b092d72d406,3′ 20″,200,assertion-v11-08eca1d3c3587978eec0,1′ 0″,60
+11,assertion-v11-5e09ea16a6325ee62f44,3′ 0″,180,assertion-v11-d9a2a83390bb8cc2a31e,0′ 50″,50
+12,assertion-v11-cdc3e63623f5707ab7bd,2′ 50″,170,assertion-v11-53ea2c50c58e0d0e4da3,0′ 35″,35
+13,assertion-v11-de4e90f8c8712775c2b9,2′ 40″,160,assertion-v11-ed2941cb8328c9b5980a,0′ 20″,20
+14,assertion-v11-a0e9d7e5c928b60a12f7,2′ 35″,155,assertion-v11-f43efd32aeff1df86a4d,0′ 10″,10
+15,assertion-v11-c7f78ff3bfcebde9585c,2′ 30″,150,assertion-v11-9dbd34b425aff5492148,0′ 0″,0

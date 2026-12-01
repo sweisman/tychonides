@@ -1,0 +1,78 @@
+eclipse,body,phase,account,place,id,source_id,printed_page,quantity,role,expression,value_exact,unit,label
+1573-12-08,Moon,middle,,,assertion-v10-b022dd38bc4c2cef9f1d,tycho-oo-10,39,annotated_time,reduction,H. 8 M. 18,29880,second_of_time,whose apparent Middle I observed exactly at
+1577-04-02,Moon,beginning,summary of the observations,,assertion-v10-654b50d7db9c0fd91157,tycho-oo-10,47,unclassified_time,unresolved,H. 7 M. 5,25500,second_of_time,"The beginning of this eclipse, all the first observations down to half-obscuration being compared, falls exactly at"
+1577-04-02,Moon,immersion,summary of the observations,,assertion-v10-58b282feb5e24cfa5833,tycho-oo-10,47,annotated_time,reduction,hora 8 M. 10,29400,second_of_time,Beginning of the whole obscuration
+1577-04-02,Moon,immersion,times from the altitudes,,assertion-v10-67a26a28a9faccca385a,tycho-oo-10,48,annotated_time,reduction,H. 8 M. 10 S. 40,29440,second_of_time,When the whole of ☾ was beginning to be within the shadow
+1577-04-02,Moon,middle,,in meridiano Huenenſi,assertion-v10-59e0a36e30318a1a3d91,tycho-oo-10,47,annotated_time,reduction,8 55,32100,second_of_time,Therefore the middle of the eclipse
+1577-04-02,Moon,middle,,,assertion-v10-6527fcf9edc49e897b6b,tycho-oo-10,48,unclassified_time,unresolved,8^H^ 54^M^,32040,second_of_time,So the middle of this eclipse was exactly
+1577-04-02,Moon,middle,,,assertion-v10-c8c0cfb6b094f28e9cda,tycho-oo-10,48,unclassified_time,unresolved,8^H^ 54^M^,32040,second_of_time,Put the middle by this reckoning at
+1577-04-02,Moon,emersion,summary of the observations,,assertion-v10-b49ef9d0995de71702b1,tycho-oo-10,47,annotated_time,reduction,hora 9 M. 40,34800,second_of_time,Beginning of the emergence
+1577-04-02,Moon,emersion,times from the altitudes,,assertion-v10-b5204695ebcfbc0f9fa2,tycho-oo-10,48,annotated_time,reduction,H. 9 M. 37,34620,second_of_time,so that the true emergence was at
+1577-04-02,Moon,end,summary of the observations,,assertion-v10-07d3b3bda15b2e39c94e,tycho-oo-10,47,annotated_time,reduction,10 45,38700,second_of_time,Last end of the eclipse
+1577-09-26,Moon,emersion,,,assertion-v10-d92b32095da26219c1ec,tycho-oo-10,50,annotated_time,reduction,H.1 M.56,6960,second_of_time,the first beginning of the emergence was at
+1578-09-15,Moon,beginning,note on the eclipse,,assertion-v10-bf848f66a6374736cb64,tycho-oo-10,62,calculation_epoch,calculation_epoch,M. 26 P. M. N.,1560,second_of_time,the time of first ingress is gathered to have been
+1578-09-15,Moon,beginning,"table, by observation",,assertion-v10-b743cb55996b32c19470,tycho-oo-10,62,calculation_epoch,historical_input,12 25,44700,second_of_time,Initium
+1578-09-15,Moon,beginning,"time rectified by the star, struck out",,assertion-v10-2fdc73acd53ab4fbce1a,tycho-oo-10,62,calculation_epoch,calculation_epoch,12 28,44880,second_of_time,Initium
+1578-09-15,Moon,middle,,,assertion-v10-eb33c669cb6a1d40a26a,tycho-oo-10,62,calculation_epoch,calculation_epoch,1 M. 22,4920,second_of_time,when mid-eclipse fell
+1578-09-15,Moon,middle,"table, by observation",,assertion-v10-aae9919143749a7ebe6f,tycho-oo-10,62,calculation_epoch,historical_input,13 17,47820,second_of_time,Medium
+1578-09-15,Moon,middle,"time rectified by the star, struck out",,assertion-v10-9ce05d07beed9e49f768,tycho-oo-10,62,calculation_epoch,calculation_epoch,1 22,4920,second_of_time,Medium
+1578-09-15,Moon,end,note on the eclipse,,assertion-v10-464678bda4709b8f8148,tycho-oo-10,62,calculation_epoch,calculation_epoch,H. 2 M. 10,7800,second_of_time,The last end of the eclipse came when
+1578-09-15,Moon,end,"table, by observation",,assertion-v10-efb9989ec7c33a4cf39e,tycho-oo-10,62,calculation_epoch,historical_input,14 10,51000,second_of_time,Finis
+1578-09-15,Moon,end,"time rectified by the star, struck out",,assertion-v10-65e36e8142dad1a679b0,tycho-oo-10,62,calculation_epoch,calculation_epoch,2 16,8160,second_of_time,Finis
+1580-01-31,Moon,beginning,report from Iceland,in southern Iceland,assertion-v10-90566b344feef06a220c,tycho-oo-10,83,annotated_time,reduction,Hora 6¼,22500,second_of_time,The beginning
+1580-01-31,Moon,end,report from Iceland,in southern Iceland,assertion-v10-fc1259e1dc8b556a3a56,tycho-oo-10,83,annotated_time,reduction,Hora 9,32400,second_of_time,The end
+1581-01-19,Moon,beginning,,,assertion-v10-a83777ca234ed80db972,tycho-oo-10,94,recorded_clock,recorded_clock,7^H^ 58^M^ 30^S^,28710,second_of_time,The first beginning of the Moon's entry into the shadow
+1581-01-19,Moon,beginning,examination of the eclipse,,assertion-v10-904e88741df7324b3ddd,tycho-oo-10,96,annotated_time,reduction,H. 8 M. 0,28800,second_of_time,"The first ingress, both by the corrected clock and from the altitude of ☾, was"
+1581-01-19,Moon,beginning,table of the phases,,assertion-v10-b530503fe4c3d9e507ac,tycho-oo-10,96,annotated_time,reduction,8^H^ 0^M^,28800,second_of_time,The beginning is
+1581-01-19,Moon,immersion,,,assertion-v10-c17412b89cb88bebbbd3,tycho-oo-10,96,annotated_time,reduction,9^H^ 18^M^,33480,second_of_time,First total darkening
+1581-01-19,Moon,immersion,examination of the eclipse,,assertion-v10-0a786f5db5e0cf7a597e,tycho-oo-10,96,annotated_time,reduction,9 18,33480,second_of_time,First total darkening
+1581-01-19,Moon,immersion,table of the phases,,assertion-v10-bdab568c110c485ece5c,tycho-oo-10,96,annotated_time,reduction,9 17,33420,second_of_time,Beginning of the obscuration
+1581-01-19,Moon,emersion,,,assertion-v10-adb4566d4f7ceeb55d8a,tycho-oo-10,96,annotated_time,reduction,10^H^ 40^M^,38400,second_of_time,First total emergence
+1581-01-19,Moon,emersion,examination of the eclipse,,assertion-v10-da6c59e2d1493ab0eb15,tycho-oo-10,96,annotated_time,reduction,10 40,38400,second_of_time,First emergence from the shadow
+1581-01-19,Moon,emersion,table of the phases,,assertion-v10-5901b2e8d2e1e686e729,tycho-oo-10,96,annotated_time,reduction,10 43,38580,second_of_time,Beginning of the emergence
+1581-01-19,Moon,end,examination of the eclipse,,assertion-v10-02bc74ad4eee2e33a450,tycho-oo-10,96,annotated_time,reduction,11 57,43020,second_of_time,Final release from the shadow
+1581-01-19,Moon,end,table of the phases,,assertion-v10-95d2bebc220e7e7d1803,tycho-oo-10,96,annotated_time,reduction,11 57,43020,second_of_time,End of the whole
+1584-11-07,Moon,beginning,,,assertion-v10-3e09f316c4e6834eea96,tycho-oo-10,311,annotated_time,reduction,11ᴴ 15ᴹ,40500,second_of_time,Beginning
+1584-11-07,Moon,beginning,first beginning and final end,,assertion-v10-6d75f84b3df4f8ed26bd,tycho-oo-10,311,annotated_time,reduction,11 15,40500,second_of_time,First beginning of the defect
+1584-11-07,Moon,middle,,,assertion-v10-00e92ee9af024805dac6,tycho-oo-10,311,annotated_time,reduction,13 11,47460,second_of_time,Middle of the defect
+1584-11-07,Moon,middle,,,assertion-v10-b14f82926b1ef57dffe2,tycho-oo-10,311,annotated_time,reduction,13 11,47460,second_of_time,Middle of the defect
+1584-11-07,Moon,end,,,assertion-v10-560fce3f36dc95b20b6b,tycho-oo-10,311,annotated_time,reduction,15ᴴ 3ᴹ,54180,second_of_time,End
+1584-11-07,Moon,end,first beginning and final end,,assertion-v10-8e9ecb20f8d135e2e1ca,tycho-oo-10,311,annotated_time,reduction,15ᴴ 3ᴹ,54180,second_of_time,Final end of the defect
+1588-02-16,Sun,beginning,,,assertion-v11-3b28f740559c7b09f313,tycho-oo-11,245,unclassified_time,unresolved,1^h^ 25^m^,5100,second_of_time,If you set the beginning of this eclipse at
+1588-02-16,Sun,beginning,,,assertion-v11-69fcff0cd3404616cf37,tycho-oo-11,246,recorded_clock,recorded_clock,1^h^ 30^m^,5400,second_of_time,Beginning of the eclipse
+1588-02-16,Sun,middle,,,assertion-v11-a516979d648be9fedb9c,tycho-oo-11,245,unclassified_time,unresolved,2^h^ 10^m^,7800,second_of_time,middle of the eclipse
+1588-02-16,Sun,middle,,,assertion-v11-1e17cc48a50ba829a712,tycho-oo-11,246,recorded_clock,recorded_clock,2^h^ 11^m^,7860,second_of_time,Middle of the eclipse
+1588-02-16,Sun,middle,,,assertion-v11-d4388847867f1d856d61,tycho-oo-11,246,unclassified_time,unresolved,2^h^ 10^m^,7800,second_of_time,Middle of this eclipse
+1588-02-16,Sun,end,,,assertion-v11-a97c4beee8a823ddf803,tycho-oo-11,245,unclassified_time,unresolved,2^h^ 55^m^,10500,second_of_time,and the end at
+1588-02-16,Sun,end,,,assertion-v11-2a7e3f5758ea8d74c9ff,tycho-oo-11,246,recorded_clock,recorded_clock,2^h^ 52^m^,10320,second_of_time,End of the eclipse
+1588-03-02,Moon,beginning,,,assertion-v11-094679eaea6c1dfb45f1,tycho-oo-11,261,annotated_time,reduction,1^h^ 12^m^,4320,second_of_time,would have begun at
+1588-03-02,Moon,beginning,,,assertion-v11-fa77aed570ef67694c0a,tycho-oo-11,261,annotated_time,reduction,13^h^ 17^m^ 0^s^,47820,second_of_time,Beginning of the ingress of ☾ into the shadow. Time by the armillae
+1588-03-02,Moon,immersion,clock,,assertion-v11-56a44f4d0f7a23b32cd3,tycho-oo-11,258,recorded_clock,recorded_clock,2^h^ 20⅚^m^,8450,second_of_time,"The whole ☾ seemed immersed in the shadow, or rather one minute before"
+1588-03-02,Moon,immersion,corrected time,,assertion-v11-c7e72311075e7b0cdf04,tycho-oo-11,258,annotated_time,reduction,2^h^ 21^m^ 25^s^,8485,second_of_time,"The whole ☾ seemed immersed in the shadow, or rather one minute before"
+1588-03-02,Moon,middle,,,assertion-v11-7d40ba09baf86492a782,tycho-oo-11,263,annotated_time,reduction,3^h^ 5^m^,11100,second_of_time,True middle of this eclipse
+1588-03-02,Moon,emersion,clock,,assertion-v11-a76805f0e036158d143d,tycho-oo-11,259,recorded_clock,recorded_clock,3^h^ 43^m^,13380,second_of_time,☾ began to come out of the shadow
+1588-03-02,Moon,emersion,corrected time,,assertion-v11-d0f416da31fdda4fa72a,tycho-oo-11,259,annotated_time,reduction,3^h^ 43^m^ 45^s^,13425,second_of_time,☾ began to come out of the shadow
+1590-07-21,Sun,beginning,,,assertion-v12-04119a15e27996f51fc1,tycho-oo-12,10,annotated_time,reduction,6^h^ 50^m^,24600,second_of_time,this eclipse of the Sun began at
+1590-07-21,Sun,beginning,,,assertion-v12-c4c27bea0bac9f35099f,tycho-oo-12,8,annotated_time,reduction,6^h^ 50^m^,24600,second_of_time,The beginning was therefore
+1590-07-21,Sun,middle,,,assertion-v12-5c6d699156098df94f07,tycho-oo-12,10,annotated_time,reduction,7^h^ 55^m^,28500,second_of_time,The middle of this eclipse was at about
+1590-07-21,Sun,end,,,assertion-v12-4d6f2d421a7102a437d0,tycho-oo-12,10,annotated_time,reduction,9^h^ 0^m^,32400,second_of_time,and ended at
+1590-12-30,Moon,end,,,assertion-v12-7938dce49a4678255b70,tycho-oo-12,24,annotated_time,reduction,8^h^ 42⅔^m^,31360,second_of_time,"the end of this eclipse was observed, according to the assistant, at"
+1590-12-30,Moon,end,,,assertion-v12-b70e029d7eedcb7dcfe1,tycho-oo-12,24,annotated_time,reduction,8^h^ 44^m^,31440,second_of_time,the mean is
+1590-12-30,Moon,end,,,assertion-v12-ede5dc019867f780a951,tycho-oo-12,24,annotated_time,reduction,8^h^ 45^m^,31500,second_of_time,according to my own observation at
+1592-06-14,Moon,end,,,assertion-v12-424e45b53b4887b7d09c,tycho-oo-12,197,annotated_time,reduction,11^h^ 58^m^,43080,second_of_time,Set the end of the eclipse at
+1592-12-08,Moon,middle,,,assertion-v12-0d31102b1397d6aa6a8d,tycho-oo-12,211,annotated_time,reduction,7^h^ 48^m^,28080,second_of_time,"Put the time of the middle of the eclipse, limited and reduced to our meridian, as"
+1592-12-08,Moon,end,,,assertion-v12-1ea8e852397de6a84015,tycho-oo-12,211,annotated_time,reduction,9^h^ 2½^m^,32550,second_of_time,the last end of the eclipse occurred here at
+1592-12-08,Moon,end,,At Sorø in Zealand,assertion-v12-53439bc0a3147e9c5fd2,tycho-oo-12,211,annotated_time,reduction,8^h^ 50^m^,31800,second_of_time,"as for the end of the observed eclipse, as"
+1594-10-19,Moon,beginning,,,assertion-v12-fab2add7be149f99bbe1,tycho-oo-12,317,annotated_time,reduction,5^h^ 56⅙^m^,21370,second_of_time,The Moon began to be eclipsed at the upper limb
+1594-10-19,Moon,beginning,,,assertion-v12-fc81341bcf82f986c4dc,tycho-oo-12,317,recorded_clock,recorded_clock,5^h^ 54½^m^,21270,second_of_time,The Moon began to be eclipsed at the upper limb
+1595-04-13,Moon,immersion,,,assertion-v12-ae10c565b3cec692ac97,tycho-oo-12,391,annotated_time,reduction,3^h^ 47¼^m^,13635,second_of_time,Last. Wholly darkened. Resp.
+1595-10-08,Moon,beginning,,,assertion-v12-9f4edd87b4cdcce34288,tycho-oo-12,406,annotated_time,reduction,6^h^ 35^m^,23700,second_of_time,From these it is gathered that the beginning of the eclipse was
+1595-10-08,Moon,beginning,,,assertion-v12-949bfad24971fc5e04a8,tycho-oo-12,407,annotated_time,reduction,6 27,23220,second_of_time,The true beginning
+1595-10-08,Moon,beginning,,,assertion-v12-b2b7ebd6b41bd487f222,tycho-oo-12,407,annotated_time,reduction,6^h^ 31^m^,23460,second_of_time,The beginning observed by the clock corrected by proportion
+1595-10-08,Moon,middle,,,assertion-v12-30caba386566e3b33c48,tycho-oo-12,407,annotated_time,reduction,8^h^ 34^m^,30840,second_of_time,Therefore the middle of the eclipse
+1595-10-08,Moon,middle,,,assertion-v12-82dcf0c35478bc48979b,tycho-oo-12,407,annotated_time,reduction,8 26,30360,second_of_time,The middle of the eclipse
+1595-10-08,Moon,middle,,,assertion-v12-b5060b088e40bd499878,tycho-oo-12,407,annotated_time,reduction,8^h^ 11^m^ 20^s^,29480,second_of_time,The equated middle
+1596-04-02,Moon,beginning,,,assertion-v13-5bb7c2dfa650b13c0ef9,tycho-oo-13,15,recorded_clock,recorded_clock,H. 8 M. 18,29880,second_of_time,"The beginning of the obscuration, as far as it could be seen, was in nearly every one of the observatories at"
+1598-02-10,Moon,beginning,,OBSERUATIONES IN WANDESBURG,assertion-v13-2701b0d415cbd6f3ca32,tycho-oo-13,125,annotated_time,reduction,4^h^ 14^m^,15240,second_of_time,the altitude of the upper limb of the Moon at the very beginning of the eclipse
+1598-02-10,Moon,middle,,observed at Rostock,assertion-v13-bfb0c9e16320d02b7f7d,tycho-oo-13,127,annotated_time,reduction,H. 6 M. 4,21840,second_of_time,The middle of the eclipse of the ☾ observed at Rostock
+1598-08-06,Moon,emersion,,AT WANDSBEK,assertion-v13-8203082780d3978cf044,tycho-oo-13,131,annotated_time,reduction,H. 7 M. 55,28500,second_of_time,set the first emergence of the ☾ from the shadow at

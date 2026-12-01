@@ -1,0 +1,14 @@
+check,date,readings,mean,scatter,unit
+recorded azimuth minus the azimuth from declination and altitude,"March 3, 1587",22,15.82,3.11,arcmin
+recorded azimuth minus the azimuth from declination and altitude,"March 10, 1587",46,9.56,7.01,arcmin
+printed clock minus the apparent time from declination and altitude,"March 3, 1587",22,256.26,15.12,seconds
+printed clock minus the apparent time from declination and altitude,"March 10, 1587",46,8.94,11.39,seconds
+printed clock minus the apparent time from declination and altitude,"March 11, 1587",5,-256.34,23.70,seconds
+"equatorial distance of Spica from the heart of Leo, measured minus expected","October 31, 1586",4,3.47,0.38,arcmin
+"equatorial distance of Spica from the heart of Leo, measured minus expected","November 1, 1586",7,2.26,0.44,arcmin
+"equatorial distance of Spica from the heart of Leo, measured minus expected","November 2, 1586",15,2.07,0.35,arcmin
+"equatorial distance of Spica from the heart of Leo, measured minus expected","November 8, 1586",3,2.37,0.20,arcmin
+"equatorial distance of Spica from the heart of Leo, measured minus expected","November 10, 1586",2,2.39,0.05,arcmin
+"equatorial distance of Spica from the heart of Leo, measured minus expected","November 11, 1586",9,1.62,0.68,arcmin
+"equatorial distance of Spica from the heart of Leo, measured minus expected",all days,40,2.18,0.66,arcmin
+"equatorial distance of Spica from the heart of Leo, measured minus expected, with the instrument fixed","November 11, 1586",6,-0.29,0.79,arcmin

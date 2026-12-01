@@ -4,9 +4,10 @@
 slightly lower in the sky than it would from the Earth’s center. That drop is
 its parallax, and its size gives the planet’s distance. This page shows that
 the parallax corrections printed in Tycho’s records for Mars, Jupiter, and
-Saturn were calculated from distances he adopted. His attempt to measure the
-drop for Mars is the subject of the [1587 study](mars-parallax-1587.md). The
-[plain-language guide](plain-language.md) explains the terms.
+Saturn were calculated from distances he adopted. His attempts to measure the
+drop for Mars are the subject of the studies of
+[1582 and 1583](mars-parallax-1583.md) and of [1587](mars-parallax-1587.md).
+The [plain-language guide](plain-language.md) explains the terms.
 
 Tycho’s records contain a direct observing program for Mars and numerical
 diurnal-parallax calculations for Jupiter and Saturn. The tables below hold the

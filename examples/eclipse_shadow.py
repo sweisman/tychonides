@@ -47,6 +47,14 @@ TIMED = "1642-04-14"
 QUERIED = (
     "D. Vincentius Reiner., Pisis"  # Its printed end stands where other rows have the emersion.
 )
+PAIRS = (  # A length, the two contacts that bound it, and whether they are the outer contacts.
+    ("partial", "beginning", "end", True),
+    ("total", "immersion", "emersion", False),
+)
+DIAL = 12 * 3600  # Seconds of the dial on which the logs count the hours.
+STRUCK_OUT = {  # Accounts that the page strikes out. They are listed and not counted.
+    ("1578-09-15", "time rectified by the star, struck out"),
+}
 OBSERVERS = {  # Observer and place as printed, and the name the study gives the row.
     "Ego, & P. Grimaldus, Bononiæ": "Riccioli and Grimaldi, Bologna",
     "P. Vinc. Maria Grim., Mantuæ": "V. M. Grimaldi, Mantua",
@@ -102,6 +110,22 @@ TIMED_FIELDS = [
     "partial_minus_modern_arcsec",
     "total_minus_modern_arcsec",
 ]
+LOG_FIELDS = [
+    "eclipse",
+    "account",
+    "place",
+    "counted",
+    "partial_minutes",
+    "total_minutes",
+    "modern_partial_minutes",
+    "modern_total_minutes",
+    "shadow_from_partial_arcsec",
+    "shadow_from_total_arcsec",
+    "modern_shadow_arcsec",
+    "tycho_table_arcsec",
+    "partial_minus_modern_arcsec",
+    "total_minus_modern_arcsec",
+]
 SUMMARY_FIELDS = [
     "sample",
     "measurements",
@@ -132,9 +156,32 @@ def load():
     return groups
 
 
+def accounts():
+    """Times of the lunar eclipses in Tycho's logs, in seconds, by eclipse and account.
+
+    Each account also gives the place that the page states for its times, which is empty for
+    the log's own station.
+    """
+    found = {}
+    for row in read("eclipse-phases-inputs.csv"):
+        if not row["account"] or row["body"] != "Moon":
+            continue
+        if row["unit"] != "second_of_time":
+            raise ValueError(f"{row['id']} is not a time in seconds")
+        entry = found.setdefault((row["eclipse"], row["account"]), {"place": row["place"]})
+        entry[row["phase"]] = float(Fraction(row["value_exact"]))
+    return found
+
+
+def length(first, last):
+    """Seconds from one printed time to a later one, whichever count of the hours each uses."""
+    return (last - first) % DIAL
+
+
 def eclipses():
     """Recorded date and calendar of every eclipse of the study."""
-    return [(when, "Julian") for when in sorted(load()["Tycho's list"])] + [(TIMED, "Gregorian")]
+    julian = set(load()["Tycho's list"]) | {eclipse for eclipse, _ in accounts()}
+    return [(when, "Julian") for when in sorted(julian)] + [(TIMED, "Gregorian")]
 
 
 def offset(moon_longitude, moon_latitude, sun_longitude, sun_latitude):
@@ -153,17 +200,23 @@ def digits_for_shadow(shadow, least, moon):
     return 12 * (shadow + moon - least) / (2 * moon)
 
 
-def span(seconds, edge, shadow):
-    """Seconds for which the edge of the Moon's disc lies inside a shadow."""
+def crossings(seconds, edge, shadow):
+    """Seconds at which the edge of the Moon's disc enters a shadow and leaves it, if it does."""
     inside = np.flatnonzero(edge < shadow)
     if inside.size == 0:
-        return 0.0
+        return None
     first, last = inside[0], inside[-1]
     if first == 0 or last == len(edge) - 1:
         raise ValueError("The track does not cover the contacts")
     start = np.interp(shadow, edge[[first, first - 1]], seconds[[first, first - 1]])
     stop = np.interp(shadow, edge[[last, last + 1]], seconds[[last, last + 1]])
-    return float(stop - start)
+    return float(start), float(stop)
+
+
+def span(seconds, edge, shadow):
+    """Seconds for which the edge of the Moon's disc lies inside a shadow."""
+    found = crossings(seconds, edge, shadow)
+    return found[1] - found[0] if found else 0.0
 
 
 def shadow_for_duration(seconds, separation, moon, duration, outer):
@@ -252,6 +305,21 @@ class Track:
             span(self.seconds, self.separation - self.moon, shadow),
             span(self.seconds, self.separation + self.moon, shadow),
         )
+
+    def contacts(self, shadow):
+        """UT Julian date of each phase of the eclipse for a shadow.
+
+        The middle is the least separation. An eclipse that is not total has no immersion
+        and no emersion.
+        """
+        found = {"middle": self.middle}
+        for _name, first, last, outer in PAIRS:
+            edge = self.separation - self.moon if outer else self.separation + self.moon
+            crossed = crossings(self.seconds, edge, shadow)
+            if crossed:
+                found[first] = self.origin + crossed[0] / 86400
+                found[last] = self.origin + crossed[1] / 86400
+        return found
 
 
 def tracks():
@@ -358,10 +426,7 @@ def study():
     timed, partial, total = [], {}, {}
     for row, contacts in groups["eclipse of 1642"].items():
         spans = {}
-        for name, first, last, outer in (
-            ("partial", "beginning", "end", True),
-            ("total", "immersion", "emersion", False),
-        ):
+        for name, first, last, outer in PAIRS:
             if first in contacts and last in contacts:
                 duration = contacts[last] - contacts[first]
                 spans[name] = (
@@ -405,6 +470,47 @@ def study():
     def sample(shadows):
         return [(value, night(TIMED)) for value in shadows]
 
+    # The eclipses that Tycho's logs time. Each account of an eclipse gives a length, and an
+    # eclipse counts once, with the median of its accounts.
+    logged, counted, elsewhere = [], {name: {} for name, *_ in PAIRS}, set()
+    for (key, account), times in sorted(accounts().items()):
+        track = paths[key]
+        modern = dict(zip([name for name, *_ in PAIRS], track.lengths(track.modern), strict=True))
+        keep = (key, account) not in STRUCK_OUT
+        if times["place"]:
+            elsewhere.add(key)
+        spans = {}
+        for name, first, last, outer in PAIRS:
+            if first in times and last in times:
+                duration = length(times[first], times[last])
+                shadow = shadow_for_duration(
+                    track.seconds, track.separation, track.moon, duration, outer
+                )
+                spans[name] = (duration, shadow)
+                if keep:
+                    counted[name].setdefault(key, []).append(shadow)
+        entry = {
+            "eclipse": key,
+            "account": account,
+            "place": times["place"],
+            "counted": "yes" if keep else "no, struck out on the page",
+            "modern_shadow_arcsec": f"{track.modern:.0f}",
+            "tycho_table_arcsec": f"{printed[key]:.0f}",
+        }
+        for name in spans:
+            entry[f"{name}_minutes"] = f"{spans[name][0] / 60:.1f}"
+            entry[f"modern_{name}_minutes"] = f"{modern[name] / 60:.1f}"
+            entry[f"shadow_from_{name}_arcsec"] = f"{spans[name][1]:.0f}"
+            entry[f"{name}_minus_modern_arcsec"] = f"{spans[name][1] - track.modern:.0f}"
+        logged.append({field: entry.get(field, "") for field in LOG_FIELDS})
+
+    def nights(name, own_station=False):
+        return [
+            (statistics.median(shadows), night(key))
+            for key, shadows in sorted(counted[name].items())
+            if not (own_station and key in elsewhere)
+        ]
+
     kept = [value for row, value in partial.items() if row != QUERIED]
     rows = [
         summary("Tycho's digits", [(from_digits[key], night(key)) for key in sorted(from_digits)]),
@@ -413,23 +519,35 @@ def study():
         summary("1642, length of the total phase", sample(total.values())),
         summary("1642, both lengths", sample([*partial.values(), *total.values()])),
         summary("1642, both lengths, without Pisa", sample([*kept, *total.values()])),
+        summary("Tycho's logs, length of the partial eclipse", nights("partial")),
+        summary(
+            "Tycho's logs, length of the partial eclipse, at his own station",
+            nights("partial", own_station=True),
+        ),
+        summary("Tycho's logs, length of the total phase", nights("total")),
+        summary("Tycho's logs, both lengths", nights("partial") + nights("total")),
+        summary(
+            "Tycho's logs, both lengths, at his own station",
+            nights("partial", own_station=True) + nights("total", own_station=True),
+        ),
     ]
-    return circumstances, digits, timed, rows
+    return circumstances, digits, timed, logged, rows
 
 
 def write_tables(output):
     """Write every numerical output. Needs NumPy only."""
-    circumstances, digits, timed, rows = study()
+    circumstances, digits, timed, logged, rows = study()
     write_csv(output / "eclipse-shadow-circumstances.csv", CIRCUMSTANCE_FIELDS, circumstances)
     write_csv(output / "eclipse-shadow-digits.csv", DIGIT_FIELDS, digits)
     write_csv(output / "eclipse-shadow-1642.csv", TIMED_FIELDS, timed)
+    write_csv(output / "eclipse-shadow-logs.csv", LOG_FIELDS, logged)
     write_csv(output / "eclipse-shadow-summary.csv", SUMMARY_FIELDS, rows)
-    return circumstances, digits, timed, rows
+    return circumstances, digits, timed, logged, rows
 
 
 def plot(plt, output):
     """The measured shadows beside the modern shadow and Tycho's printed one, in arcminutes."""
-    circumstances, digits, timed, _rows = study()
+    circumstances, digits, timed, _logged, _rows = study()
     nights = {row["eclipse"]: row for row in circumstances}
     fig, (left, right) = plt.subplots(
         1, 2, figsize=(11.5, 5.6), layout="constrained", gridspec_kw={"width_ratios": [1, 1.5]}
@@ -542,13 +660,74 @@ def plot(plt, output):
     plt.close(fig)
 
 
+def plot_logs(plt, output):
+    """The shadow from each account of an eclipse in Tycho's logs, in arcminutes."""
+    _circumstances, _digits, _timed, logged, _rows = study()
+    ordered = logged[::-1]
+    fig, ax = plt.subplots(figsize=(10.5, 5.4), layout="constrained")
+    for position, row in enumerate(ordered):
+        ax.plot(
+            [float(row["modern_shadow_arcsec"]) / 60] * 2,
+            [position - 0.32, position + 0.32],
+            color="#00699a",
+            lw=2.4,
+            solid_capstyle="butt",
+            zorder=2,
+        )
+        ax.plot(
+            float(row["tycho_table_arcsec"]) / 60, position, "D", ms=6.5, color="#263445", zorder=3
+        )
+        for key, filled in (
+            ("shadow_from_partial_arcsec", True),
+            ("shadow_from_total_arcsec", False),
+        ):
+            if row[key]:
+                ax.plot(
+                    float(row[key]) / 60,
+                    position,
+                    "o",
+                    ms=8,
+                    color="#c8553d",
+                    markerfacecolor="#c8553d" if filled else "white",
+                    markeredgewidth=1.4,
+                    alpha=1 if row["counted"] == "yes" else 0.45,
+                    zorder=4,
+                )
+    names = [f"{row['eclipse'][:4]}, {row['account']}" for row in ordered]
+    ax.set_yticks(range(len(ordered)), names, fontsize=9.5, color="#263445")
+    ax.set_ylim(-0.8, len(ordered) - 0.2)
+    ax.set_xlabel("Semidiameter of the shadow, arcminutes")
+    ax.set_title("The eclipses timed in Tycho's logs", loc="left")
+    ax.plot([], [], "o", ms=8, color="#c8553d", label="From the length of the partial eclipse")
+    ax.plot(
+        [],
+        [],
+        "o",
+        ms=8,
+        color="#c8553d",
+        markerfacecolor="white",
+        markeredgewidth=1.4,
+        label="From the length of the total phase",
+    )
+    ax.plot([], [], "D", ms=6.5, color="#263445", label="His printed table")
+    ax.plot([], [], color="#00699a", lw=2.4, label="Modern shadow")
+    ax.legend(loc="upper center", bbox_to_anchor=(0.4, -0.13), ncol=2, frameon=False, fontsize=9.5)
+    ax.grid(axis="y", color="#e3e7ec", lw=0.6)
+    ax.set_axisbelow(True)
+    ax.tick_params(axis="y", length=0)
+    for side in ("top", "right"):
+        ax.spines[side].set_visible(False)
+    fig.savefig(output / "eclipse-shadow-logs.png", dpi=170)
+    plt.close(fig)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--tables-only", action="store_true", help="skip the figure")
     args = parser.parse_args()
     args.output.mkdir(parents=True, exist_ok=True)
-    _circumstances, _digits, _timed, rows = write_tables(args.output)
+    _circumstances, _digits, _timed, _logged, rows = write_tables(args.output)
     means = ", ".join(f"{row['mean_arcsec']}″" for row in rows)
     print(f"{len(rows)} samples; mean shadow by sample: {means}")
     if args.tables_only:
@@ -560,6 +739,7 @@ def main():
 
     plt.rcParams.update({"font.size": 11, "axes.titleweight": "bold", "axes.labelcolor": "#263445"})
     plot(plt, args.output)
+    plot_logs(plt, args.output)
 
 
 if __name__ == "__main__":

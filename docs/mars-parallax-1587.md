@@ -128,7 +128,8 @@ keeps them.
 - **Two nights.** The log marks these two nights as parallax observations.
   [The 108 other distances](../examples/mars-parallax-excluded.csv) on pages
   181 to 187 fall on other nights, lack a single complete date, or use a star
-  that the log does not identify. The campaign of 1582 and 1583 is not covered.
+  that the log does not identify. The campaign of 1582 and 1583 has
+  [its own study](mars-parallax-1583.md).
 - **Rules.** The selection rules were fixed before any distance was computed.
   The grouping of the fit and the list of cases were settled after a first
   look at the residuals, so every case is shown.

@@ -9,13 +9,18 @@ happens at one moment for the whole Earth, and a modern ephemeris gives that
 moment in even time. So each of his eclipses shows how far his clock stood
 from even time on that night. This study sets the 21 hours beside the modern
 moments. Fifteen eclipses timed on Hven show the Sun’s uneven time plainly,
-and his table follows the modern one to within a minute. The
-[plain-language guide](plain-language.md) explains the terms.
+and his table follows the modern one to within a minute. His logs time the
+beginning, the end, and other phases of 13 eclipses on Hven, and those times
+show the same. Tycho printed a second table for use with the Moon, which
+keeps one of the two parts of the equation of time, and Longomontanus later
+held that this part is the only one. The eclipse times follow the other part
+as well. The [plain-language guide](plain-language.md) explains the terms.
 
 Observations enter this study. They are the hours that Tycho printed for the
-middle of each eclipse. The modern Moon and Sun give the moment of each
-eclipse, and the study measures the difference. The printed table is a
-calculation of Tycho’s and is tested as one.
+middle of each eclipse and the hours that his logs give for the phases of
+the eclipses he timed. The modern Moon and Sun give the moment of each
+phase, and the study measures the difference. The printed tables are
+calculations and are tested as such.
 
 ![Tycho’s eclipse times against the modern equation of time, and his table beside the modern curve](figures/equation-of-time.png)
 
@@ -47,6 +52,31 @@ The list of eclipses and the table stand in the first part of the
   and by 1.0 minute at most. The table is printed to the half minute.
 - **Three rows of the list do not match an eclipse as printed.** They are
   listed below and left out. None is corrected here.
+- **The phases timed in the logs follow the Sun too.** The logs give 29
+  phases of 13 eclipses timed on Hven from 1577 to 1596. Their hours rise by
+  0.83 ± 0.17 minutes for each minute of the modern equation of time. About
+  the mean of each kind of phase they scatter by 10.6 minutes as they stand,
+  by 6.7 minutes with the modern equation of time taken off, and by 6.8
+  minutes with Tycho’s table taken off.
+- **The times of the logs stand on the modern instants.** With the equation
+  of time and the longitude of Uraniborg taken off, the 13 eclipses stand
+  0.8 ± 2.2 minutes before the modern instants. Read as a longitude, they
+  put Uraniborg at 12.5° ± 0.6° east. In the five eclipses that have a
+  middle in both, the hour of the list stands 2.7 ± 1.4 minutes before the
+  middle of the logs.
+- **Each kind of phase has its own difference.** The beginnings stand
+  3.7 ± 2.0 minutes before the modern contact and the ends 6.1 ± 3.0 minutes
+  after it. The emersions stand 4.1 ± 1.9 minutes before theirs.
+- **Tycho’s second table holds one part of the equation of time.** Its 93
+  cells give the part that comes from the slant of the ecliptic, within 2
+  seconds of the modern value and within 1 second of the value for his own
+  obliquity. Longomontanus prints the same table. One of his cells differs,
+  by 2 seconds.
+- **The eclipses keep the part that the second table omits.** With the
+  second table taken off, what is left of the list’s hours rises by
+  0.91 ± 0.32 minutes for each minute of the omitted part, and what is left
+  of the logs’ phases by 0.80 ± 0.29. The rule of the second table gives 0
+  and the whole equation of time gives 1.
 
 ## The eclipses
 
@@ -90,7 +120,8 @@ Three rows are set aside by rules that use no expected hour.
   this date. The row stands between 1587 and 1590 in the list, and Tycho’s log
   describes an eclipse on March 2, 1588. The year is a candidate misprint. The
   scan, the edition, and the catalog give 1585, and the study leaves the row
-  out.
+  out. The log puts the middle of the eclipse of 1588 at 3h 05m after
+  midnight (*Opera Omnia* XI, p. 263), which is 15h 05m after noon.
 - **October 19, 1594** and **February 9, 1598.** Each printed day and hour
   falls about a day from the modern eclipse, one after it and one before it. A
   row is set aside when it falls more than an hour from the modern middle. The
@@ -121,6 +152,158 @@ eccentricity of the Sun is 0.03585, where the modern Sun gives 0.0338, as the
 [study of his solar theory](solar-theory.md) shows. That difference alone
 moves the equation of time by up to half a minute.
 
+## The phases timed in the logs
+
+Tycho’s logs give the hour of a phase for 17 eclipses of the Moon, in 66
+times. The catalog holds each with the phase that the page names: the
+beginning, the immersion into the shadow, the middle, the emersion, and the
+end. The modern instant of a beginning or an end is the moment when the
+Moon’s limb touches the modern shadow from outside. For an immersion or an
+emersion it touches from inside. The middle is the least distance of the
+Moon’s center from the axis of the shadow.
+
+The study keeps the times taken on Hven, and it reads the place of a time
+from the printed words beside it.
+
+- **54 times stand at Hven.** A time with no stated place in the years 1576
+  to 1596 is taken as timed there. One time is stated for the meridian of
+  Hven.
+- **7 times belong to another place or year.** They are a report from
+  Iceland, an observation at Sorø, the eclipse of 1573, and the eclipses of
+  1598 at Wandsbek and Rostock.
+- **5 times are set aside.** Three stand in a table of 1578 that is struck
+  out on the page. One is called an equated time, which is even time and
+  not the Sun’s. One is a beginning that Tycho inferred and added afterwards.
+- **A corrected time is taken before the reading of the clock.** Four
+  readings of the clock stand beside a corrected time for the same phase,
+  and the corrected time enters. Where several times remain for one phase of
+  one eclipse, their median enters.
+
+That leaves 29 phases of 13 eclipses. The table gives each one less its
+modern instant, with the modern equation of time and the 50.8 minutes of
+Uraniborg’s longitude taken off. A positive number is a time later than the
+modern instant.
+
+| Eclipse | Modern equation of time | Beginning | Immersion | Middle | Emersion | End |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| April 2, 1577 | −0.6 | −5.1 | +1.5 | −1.9 | −4.5 | +3.2 |
+| September 26, 1577 | +12.0 | | | | −9.3 | |
+| September 15, 1578 | +8.5 | 0.0 | | +1.2 | | −1.2 |
+| January 19, 1581 | −14.1 | −5.3 | +1.8 | | −2.3 | +3.8 |
+| November 7, 1584 | +14.3 | −5.2 | | +3.7 | | +8.8 |
+| March 2, 1588 | −9.9 | +1.1 | +1.0 | +2.7 | −0.4 | |
+| December 30, 1590 | −8.1 | | | | | +9.5 |
+| June 14, 1592 | −1.6 | | | | | −2.3 |
+| December 8, 1592 | +2.1 | | | +10.1 | | +20.7 |
+| October 19, 1594 | +15.9 | +2.4 | | | | |
+| April 13, 1595 | +2.0 | | −11.5 | | | |
+| October 8, 1595 | +14.5 | −15.4 | | −13.5 | | |
+| April 2, 1596 | −0.5 | −2.6 | | | | |
+
+![Each kind of phase timed in Tycho’s logs against its modern instant](figures/equation-of-time-phases.png)
+
+The beginnings come before the modern contact and the ends after it, by 3.7
+and 6.1 minutes on average. The
+[study of the Earth’s shadow](eclipse-shadow.md#the-eclipses-timed-in-tychos-logs)
+finds the same from the lengths alone: at his station the partial eclipse
+lasted longer than the modern shadow gives. A clock that is fast or slow
+moves every phase of a night together and does not change a length. The
+eclipses of December 8, 1592 and October 8, 1595 stand 10 to 21 minutes
+late and 13 to 15 minutes early in all their phases.
+
+The study fits one slope to the 29 phases, with a mean of its own for each
+kind of phase. The uncertainty of the slope comes from leaving out each
+eclipse in turn, because the phases of one night share a clock.
+
+Five of these eclipses have a middle both in the logs and in the printed
+list of 1602. The hour of the list is 4.0, 2.5, 7.0, and 1.0 minutes before
+the middle of the logs in four of them and 1.0 minute after it in the fifth.
+The log itself shows how a middle could be made. For the eclipse of
+October 8, 1595 it adds a half-duration of 1 hour 59 minutes to the observed
+beginning. The half-duration is computed from a shadow 39′ 16″ in radius and
+a Moon 15′ in radius (*Opera Omnia* XII, pp. 406–407).
+
+## Tycho’s second table and Longomontanus’s rule
+
+The equation of time has two parts. One comes from the Sun’s unequal motion
+along the ecliptic through the year. The other comes from the slant of the
+ecliptic to the equator. Tycho’s table on page 113 holds both.
+
+With his theory of the Moon Tycho prints a second table. He writes that the
+equal motions of the Moon “do not conform to the same equation of natural
+days that the Sun produces,” and that he has “devised another method and
+table for the equation of time with respect to the Moon,” built from the
+right ascensions of the degrees of the ecliptic. Longomontanus goes further
+in the *Astronomia Danica* (pp. 181 and 198). He writes that the part from
+the Sun’s unequal motion is to be omitted, he keeps “only that one which
+arises from the obliquity,” and he says of his own table that it follows
+Tycho alone.
+
+The second table gives one quarter of the circle in 93 cells. Each cell
+serves four places of the Sun, with the minutes taken from the Sun’s time in
+the first three signs after an equinox and added in the three signs before
+one. The study sets each cell beside four minutes of time for every degree
+by which the Sun’s longitude exceeds its right ascension.
+
+| Comparison | Root mean square | Largest |
+| --- | ---: | ---: |
+| Tycho’s second table less the modern part, obliquity of 1590 | 0.02 min | 0.03 min |
+| Tycho’s second table less the same part, his obliquity of 23° 31½′ | 0.01 min | 0.01 min |
+
+Longomontanus’s table has the same 93 cells. Ninety-two are equal to
+Tycho’s. At 12° of Aries Longomontanus prints 3 minutes 51 seconds where
+Tycho prints 3 minutes 53 seconds. His table prints no operation at the head
+of its columns in the edition, so the study compares its cells as sizes.
+
+### What the second table leaves in the eclipses
+
+A clock set by the Sun runs ahead of even time by the whole equation of
+time. If the part from the slant were the only one, taking the second table
+off the hour of an eclipse would leave the same remainder all year. The
+study takes the second table off each hour and sets what is left against
+the part that the table omits, which runs from −7.7 to +7.7 minutes through
+the year.
+
+![What Tycho’s second table leaves in the list and in the logs, against the part of the equation of time that it omits](figures/equation-of-time-parts.png)
+
+| Sample | Scatter, nothing taken off | Second table taken off | Whole modern equation taken off | Slope of the remainder against the omitted part |
+| --- | ---: | ---: | ---: | ---: |
+| The list, 15 eclipses | 11.1 min | 8.5 min | 6.4 min | 0.91 ± 0.32 |
+| The logs, 29 phases of 13 eclipses | 10.6 min | 8.3 min | 6.7 min | 0.80 ± 0.29 |
+
+Both remainders rise with the omitted part, at a slope within one standard
+error of 1 and nearly three standard errors from 0. The two samples are not
+independent, because the hours of the list were made from the timings of the
+logs.
+
+The logs show which table was in use on Hven. For the eclipse of
+December 30, 1590 the log notes that the equation of time, “if it were to
+be applied, is imperceptible” (*Opera Omnia* XII, p. 24). The table of page
+113 gives 0.6 minutes at that place of the Sun, and the second table gives
+6.4. For the eclipse of October 8, 1595 the log takes an equation of time of
+22 minutes 40 seconds (p. 407). The table of page 113 gives 23.0 minutes
+there, and the second table gives 7.3. Longomontanus dates the change to the
+last work on the Moon, in Bohemia in 1600.
+
+### What the rule does to the Moon
+
+The rule was made for the Moon’s place and not for clocks. Tycho says that
+the difference is “absorbed” where the Moon’s motion depends on the Sun’s
+true motion. Longomontanus writes that the motions of the Moon recoil from
+the part that comes from the Sun’s unequal motion, and that a comparison of
+eclipses with his tables gives that part no place (between pp. 181 and 198).
+He compares eclipses with his own tables of the Sun and the Moon. This study
+compares them with the modern ephemeris, and the two comparisons can differ
+by what a lunar theory leaves out.
+
+In the modern account the Moon has an inequality with the period of a year,
+the annual equation, of 11.1′. Leaving the part from the Sun’s unequal
+motion out of the equation of time moves the computed time by up to 7.7
+minutes with the same period. The Moon covers 4.2′ in that time, and the
+shift has the sign of the annual equation. This is arithmetic from modern
+values. The study has not tested it against the places of the Moon in the
+logs.
+
 ## What the eclipses can and cannot show
 
 The equation of time depends on the Sun’s apparent motion and on the tilt of
@@ -134,31 +317,55 @@ by 3 seconds in the equation of time at most, as the
 
 The middle of an eclipse was not seen directly. It was taken from the
 beginning and the end, or from the two edges of totality, and sometimes from
-one of them and a computed duration. The 4.6 minutes by which the printed
-middles come early may lie in that step. The study does not explain it.
+one of them and a computed duration. The printed middles of the list come
+4.6 minutes early. The phases timed in the logs do not: they stand
+0.8 ± 2.2 minutes before the modern instants, and the middles in the logs
+0.4 ± 3.2 minutes after them. The study does not explain the difference
+between the list and the logs.
 
 ## Limits
 
-- The hours come from the printed list of 1602. Tycho’s logs give the
-  beginnings and ends from which most of them were made. Those are not used
-  here.
 - The list gives the day and the hour. It does not say for which place the
-  hour holds. The fit takes the years on Hven.
+  hour holds. The fit takes the years on Hven. A time of the logs with no
+  stated place in those years is taken as timed there.
 - Fifteen eclipses fix the slope to 0.18. They cannot separate Tycho’s table
   from the modern equation of time, which differ by half a minute.
+- The logs give 29 phases, and they come from 13 nights. The phases of one
+  night share a clock. The list and the logs share their eclipses, so the
+  two samples do not confirm each other as independent ones would.
+- The study decides which times of the logs enter, by the rules stated
+  above. The catalog records the phase and the printed words beside each
+  time. Further times of a phase in the logs are not yet recorded as such
+  in the catalog and are not used.
+- The modern instant of a contact is taken at the edge of the modern shadow,
+  which is the cone widened by a fiftieth. The mean difference of each kind
+  of phase depends on that edge. The slopes do not.
+- The slope of 0.9 for the part that the second table omits is nearly three
+  standard errors from 0. It rests on 15 eclipses in one sample and 13 in
+  the other.
 - The modern middle depends on the slowing of the Earth’s rotation since
   1600. JPL Horizons applies its own value, which is uncertain by about 20
   seconds for these years.
-- The other printed tables of the equation of time that the catalog holds are
-  not compared here. They are those of Origanus, Longomontanus, and Riccioli.
+- The tables of the equation of time in Origanus and Riccioli are not
+  compared here. The catalog holds their cells. It does not yet record the
+  degree of each cell in Origanus’s tables, or the sign and the operation of
+  each column in Riccioli’s.
+- Longomontanus’s table prints no operation in the edition. Its cells are
+  compared as sizes.
 - The nine eclipses of the Sun in the same list are not used. The hour of an
   eclipse of the Sun depends on the place of the observer.
 
 ## Inputs and reproduction
 
-The study uses 180 cells of the table and 21 hours of the list,
+The study uses 180 cells of the table, 21 hours of the list, the 93 cells of
+Tycho’s second table, and the 93 cells of Longomontanus’s table,
 [selected from the catalog](../examples/equation-of-time-inputs.csv) by
 [`examples/equation_of_time_select.py`](../examples/equation_of_time_select.py).
+The times of the logs are the 66 times of a phase of an eclipse of the Moon
+among the [phase times](../examples/eclipse-phases-inputs.csv) that
+[`examples/eclipse_phases_select.py`](../examples/eclipse_phases_select.py)
+selects for this study and for the
+[study of the Earth’s shadow](eclipse-shadow.md).
 The [modern positions](../examples/equation-of-time-ephemeris.csv) are apparent
 geocentric positions of the Moon and the Sun from JPL Horizons (DE441), cached
 by
@@ -167,10 +374,15 @@ from the dates alone. One cell of the table could not be read whole and has no
 value.
 
 ```bash
+python examples/equation_of_time_select.py downloads/tychonides.sqlite
+python examples/eclipse_phases_select.py downloads/tychonides.sqlite
 python examples/equation_of_time.py --output docs/figures
 ```
 
 The script writes the [eclipses](figures/equation-of-time-eclipses.csv), the
 [cells of the table](figures/equation-of-time-table.csv), the
-[summary](figures/equation-of-time-summary.csv), and the figure. A test
-regenerates the tables.
+[phases of the logs](figures/equation-of-time-phases.csv), the
+[middles of the list beside those of the logs](figures/equation-of-time-middles.csv),
+the [cells of the two tables of one part](figures/equation-of-time-oblique.csv),
+the [summary](figures/equation-of-time-summary.csv), and the three figures.
+Tests regenerate the tables and check both selections against the catalog.

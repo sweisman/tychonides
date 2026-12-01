@@ -1,0 +1,35 @@
+case,altitudes_degrees,readings,minus_modern_arcmin,scatter_arcmin,minus_tycho_sun_arcmin,minus_tycho_stars_arcmin,with_tycho_parallax_minus_tycho_sun_arcmin
+"Sun, all three days, azimuth and altitude",0 to 4,32,8.16,4.58,5.94,10.37,8.79
+"Sun, all three days, azimuth and altitude",4 to 18,40,6.23,4.43,1.63,6.13,4.44
+"Sun, all three days, declination and altitude",0 to 4,31,-0.10,0.75,-2.58,1.88,0.27
+"Sun, all three days, declination and altitude",4 to 18,42,-0.79,0.61,-5.37,-0.87,-2.56
+"Sun, March 3, 1587, azimuth and altitude",0 to 4,14,11.67,3.10,9.76,14.15,12.61
+"Sun, March 3, 1587, azimuth and altitude",4 to 18,9,7.55,2.28,2.81,7.31,5.64
+"Sun, March 3, 1587, declination and altitude",0 to 4,13,-0.10,1.11,-2.14,2.28,0.71
+"Sun, March 3, 1587, declination and altitude",4 to 18,9,-1.65,0.39,-6.40,-1.90,-3.57
+"Sun, March 3, 1587, clock and altitude",0 to 4,14,37.11,3.09,35.20,39.60,38.05
+"Sun, March 3, 1587, clock and altitude",4 to 18,9,31.33,2.08,26.58,31.08,29.41
+"Sun, March 10, 1587, azimuth and altitude",0 to 4,18,5.44,3.59,2.97,7.44,5.82
+"Sun, March 10, 1587, azimuth and altitude",4 to 18,31,5.84,4.84,1.28,5.78,4.09
+"Sun, March 10, 1587, declination and altitude",0 to 4,15,0.01,0.29,-2.68,1.82,0.17
+"Sun, March 10, 1587, declination and altitude",4 to 18,31,-0.54,0.42,-5.11,-0.61,-2.29
+"Sun, March 10, 1587, clock and altitude",0 to 4,18,-0.23,1.80,-2.71,1.77,0.14
+"Sun, March 10, 1587, clock and altitude",4 to 18,31,1.46,1.05,-3.10,1.40,-0.29
+"Sun, March 11, 1587, declination and altitude",0 to 4,3,-0.61,0.19,-4.02,0.48,-1.17
+"Sun, March 11, 1587, declination and altitude",4 to 18,2,-0.81,0.43,-4.94,-0.44,-2.09
+"Sun, March 11, 1587, clock and altitude",0 to 4,3,34.81,4.27,31.40,35.90,34.25
+"Sun, March 11, 1587, clock and altitude",4 to 18,2,35.66,1.37,31.53,36.03,34.38
+"Sun, March 10, 1587, declination and altitude, former pinnule",0 to 4,15,0.01,0.29,-2.68,1.82,0.17
+"Sun, March 10, 1587, declination and altitude, former pinnule",4 to 18,23,-0.38,0.34,-4.92,-0.42,-2.11
+"Sun, March 10, 1587, declination and altitude, other pinnule",4 to 18,8,-1.00,0.27,-5.64,-1.14,-2.83
+"Spica, declination and altitude",0 to 4,3,1.17,0.73,-1.68,2.82,
+"Spica, declination and altitude",4 to 18,41,-0.01,0.55,-4.52,-0.02,
+"Spica, declination and altitude, with the log's declination",0 to 4,3,0.02,0.72,-2.83,1.67,
+"Spica, declination and altitude, with the log's declination",4 to 18,41,-1.13,0.54,-5.64,-1.14,
+"Spica, October 31, 1586, declination and altitude",4 to 18,4,-0.34,0.10,-5.17,-0.67,
+"Spica, November 1, 1586, declination and altitude",4 to 18,10,-0.07,0.54,-4.69,-0.19,
+"Spica, November 2, 1586, declination and altitude",0 to 4,3,1.17,0.73,-1.68,2.82,
+"Spica, November 2, 1586, declination and altitude",4 to 18,13,0.32,0.44,-4.23,0.27,
+"Spica, November 8, 1586, declination and altitude",4 to 18,3,-0.97,0.04,-5.54,-1.04,
+"Spica, November 10, 1586, declination and altitude",4 to 18,2,-0.63,0.05,-3.96,0.54,
+"Spica, November 11, 1586, declination and altitude",4 to 18,9,0.19,0.42,-4.25,0.25,

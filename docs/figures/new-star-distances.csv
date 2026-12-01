@@ -1,0 +1,54 @@
+series,star,designation,name,printed_page,date,distance,distance_arcsec,modern,modern_arcsec,least_refraction_arcsec,minus_modern_arcsec,minus_tycho_arcsec,minus_fitted_arcsec
+"Tycho, Progymnasmata",1,zet Cas,the Head of Cassiopeia [Capite Cassiopeæ],344,,10° 22′,37320.0,10° 20′ 49.1″,37249.11,10.8,70.9,,-9.01
+"Tycho, Progymnasmata",2,alf Cas,Schedir,344,,7° 50½′,28230.0,7° 49′ 17.6″,28157.56,8.2,72.4,,-24.29
+"Tycho, Progymnasmata",3,eta Cas,the Girdle [Cingulo],344,,6° 53′,24780.0,6° 50′ 2.6″,24602.61,7.1,177.4,,52.83
+"Tycho, Progymnasmata",4,gam Cas,the Bend [Flexura],344,,5° 2′,18120.0,4° 58′ 50.4″,17930.40,5.2,189.6,,20.71
+"Tycho, Progymnasmata",5,del Cas,the Knee [Poplite],344,,8° 3½′,29010.0,8° 0′ 12.2″,28812.19,8.4,197.8,,14.44
+"Tycho, Progymnasmata",6,eps Cas,the Leg [Crure],344,,9° 48′,35280.0,9° 45′ 5.9″,35105.90,10.2,174.1,,4.59
+"Tycho, Progymnasmata",7,iot Cas,the Tip of the Foot [Extrema pedis],344,,12° 58½′,46710.0,12° 57′ 40.4″,46660.35,13.6,49.6,,-82.79
+"Tycho, Progymnasmata",11,kap Cas,the Upright of the Seat [Erectione Sedis],344,,1° 31′,5460.0,1° 28′ 40.6″,5320.58,1.5,139.4,,-7.34
+"Tycho, Progymnasmata",12,bet Cas,the Bright Star of the Throne [Lucida Cathedræ],344,,5° 19′,19140.0,5° 20′ 35.3″,19235.28,5.6,-95.3,,-71.86
+"Tycho, Progymnasmata",pole star,alf UMi,the pole star,416,,25° 14′,90840.0,25° 14′ 13.4″,90853.36,26.7,-13.4,,
+"Tycho, booklet of 1573",2,alf Cas,Schedir,585,,7° and 55 minutes,28500.0,7° 49′ 17.6″,28157.56,8.2,342.4,270.0,
+"Tycho, booklet of 1573",4,gam Cas,bend of Cassiopeia,585,,5° 1′,18060.0,4° 58′ 50.4″,17930.40,5.2,129.6,-60.0,
+"Tycho, booklet of 1573",12,bet Cas,topmost star of Chair (Brahe early booklet),585,,5° 21′,19260.0,5° 20′ 35.3″,19235.28,5.6,24.7,120.0,
+"Tycho, log of May 10, 1573, larger figure",2,alf Cas,Schedir,38,1573-05-10,8 5,29100.0,7° 49′ 15.1″,28155.07,8.2,944.9,870.0,
+"Tycho, log of May 10, 1573, larger figure",4,gam Cas,bend of Cassiopeia,38,1573-05-10,5^g^ 8′,18480.0,4° 58′ 48.9″,17928.92,5.2,551.1,360.0,
+"Tycho, log of May 10, 1573, larger figure",12,bet Cas,topmost star of the Chair,38,1573-05-10,5 28,19680.0,5° 20′ 33.6″,19233.63,5.6,446.4,540.0,
+"Tycho, log of May 10, 1573, smaller figure",2,alf Cas,Schedir,38,1573-05-10,7 52,28320.0,7° 49′ 15.1″,28155.07,8.2,164.9,90.0,
+"Tycho, log of May 10, 1573, smaller figure",4,gam Cas,bend of Cassiopeia,38,1573-05-10,5 0,18000.0,4° 58′ 48.9″,17928.92,5.2,71.1,-120.0,
+"Tycho, log of May 10, 1573, smaller figure",12,bet Cas,topmost star of the Chair,38,1573-05-10,5 20,19200.0,5° 20′ 33.6″,19233.63,5.6,-33.6,60.0,
+"Tycho, log of August 14, 1573",pole star,alf UMi,pole star,38,1573-08-14,25^P^ 9′,90540.0,25° 14′ 5.7″,90845.69,26.7,-305.7,-300.0,
+"Hagecius, first version",2,alf Cas,Cassiopeia plate star 2,508,,7° 47′,28020.0,7° 49′ 17.6″,28157.56,8.2,-137.6,-210.0,
+"Hagecius, first version",3,eta Cas,Cassiopeia plate star 3,508,,7° 0′,25200.0,6° 50′ 2.6″,24602.61,7.1,597.4,420.0,
+"Hagecius, first version",4,gam Cas,Cassiopeia plate star 4,508,,4° 51′,17460.0,4° 58′ 50.4″,17930.40,5.2,-470.4,-660.0,
+"Hagecius, first version",11,kap Cas,Cassiopeia plate star 11,508,,1° 24′,5040.0,1° 28′ 40.6″,5320.58,1.5,-280.6,-420.0,
+"Hagecius, first version",12,bet Cas,Cassiopeia plate star 12,508,,5° 15′,18900.0,5° 20′ 35.3″,19235.28,5.6,-335.3,-240.0,
+"Hagecius, first version",pole star,alf UMi,Pole Star,508,,25° 30′,91800.0,25° 14′ 13.4″,90853.36,26.7,946.6,960.0,
+"Hagecius, revised",2,alf Cas,Cassiopeia plate star 2,507,,7.47,28020.0,7° 49′ 17.6″,28157.56,8.2,-137.6,-210.0,
+"Hagecius, revised",4,gam Cas,Cassiopeia plate star 4,509,,5° 3′,18180.0,4° 58′ 50.4″,17930.40,5.2,249.6,60.0,
+"Hagecius, revised",11,kap Cas,Cassiopeia plate star 11,507,,1.26,5160.0,1° 28′ 40.6″,5320.58,1.5,-160.6,-300.0,
+"Hagecius, revised",12,bet Cas,Cassiopeia plate star 12,507,,5.15.,18900.0,5° 20′ 35.3″,19235.28,5.6,-335.3,-240.0,
+"Gemma, first paper",2,alf Cas,breast of Cassiopeia,554,,6° 58′,25080.0,7° 49′ 17.6″,28157.56,8.2,-3077.6,-3150.0,
+"Gemma, first paper",4,gam Cas,bend of Cassiopeia,554,,4° 28′,16080.0,4° 58′ 50.4″,17930.40,5.2,-1850.4,-2040.0,
+"Gemma, first paper",12,bet Cas,throne of Cassiopeia,554,,4° 40′,16800.0,5° 20′ 35.3″,19235.28,5.6,-2435.3,-2340.0,
+"Gemma, first paper",pole star,alf UMi,Pole Star,554,,23° 48′,85680.0,25° 14′ 13.4″,90853.36,26.7,-5173.4,-5160.0,
+"Gemma, later account",1,zet Cas,head of Cassiopeia,558,,9° 36′,34560.0,10° 20′ 49.1″,37249.11,10.8,-2689.1,-2760.0,
+"Gemma, later account",2,alf Cas,bright star in back or breast of Cassiopeia,558,,7° 24′,26640.0,7° 49′ 17.6″,28157.56,8.2,-1517.6,-1590.0,
+"Gemma, later account",3,eta Cas,third star of Cassiopeia (Gemma),558,,6° 36′,23760.0,6° 50′ 2.6″,24602.61,7.1,-842.6,-1020.0,
+"Gemma, later account",4,gam Cas,"bright star in loins of Cassiopeia, no. 4",558,,4° 36′,16560.0,4° 58′ 50.4″,17930.40,5.2,-1370.4,-1560.0,
+"Gemma, later account",11,kap Cas,eleventh star of Cassiopeia (Gemma),558,,1° 24′,5040.0,1° 28′ 40.6″,5320.58,1.5,-280.6,-420.0,
+"Gemma, later account",12,bet Cas,bright star in seat of Cassiopeia,558,,5° 4′,18240.0,5° 20′ 35.3″,19235.28,5.6,-995.3,-900.0,
+"Gemma, later account",pole star,alf UMi,Pole Star,558,,24° 40′,88800.0,25° 14′ 13.4″,90853.36,26.7,-2053.4,-2040.0,
+"Gemma, later account",Capella,alf Aur,Capella,558,,42° 4′,151440.0,42° 30′ 26.8″,153026.84,46.4,-1586.8,,
+"Gemma, later account",bright star of Perseus,alf Per,bright star of Perseus (later Gemma table),558,,27° 7′,97620.0,27° 25′ 15.2″,98715.20,29.1,-1095.2,,
+Muñoz,2,alf Cas,Schedir,566,,7° 50′,28200.0,7° 49′ 17.6″,28157.56,8.2,42.4,-30.0,
+Muñoz,4,gam Cas,bend of Cassiopeia,566,,5° 10′,18600.0,4° 58′ 50.4″,17930.40,5.2,669.6,480.0,
+Muñoz,12,bet Cas,bright star in seat of Cassiopeia,566,,5° 20′,19200.0,5° 20′ 35.3″,19235.28,5.6,-35.3,60.0,
+Muñoz,pole star,alf UMi,Pole Star,570,,26° 40′,96000.0,25° 14′ 13.4″,90853.36,26.7,5146.6,5160.0,
+Digges,2,alf Cas,breast of Cassiopeia,654,,7° 47′,28020.0,7° 49′ 17.6″,28157.56,8.2,-137.6,-210.0,
+Digges,4,gam Cas,bend of Cassiopeia,654,,4° 58′,17880.0,4° 58′ 50.4″,17930.40,5.2,-50.4,-240.0,
+Digges,5,del Cas,star at knees of Cassiopeia,654,,8° 5′,29100.0,8° 0′ 12.2″,28812.19,8.4,287.8,90.0,
+Digges,6,eps Cas,leg of Cassiopeia (Digges),654,,9° 45′,35100.0,9° 45′ 5.9″,35105.90,10.2,-5.9,-180.0,
+Digges,11,kap Cas,foot of seat of Cassiopeia (Digges),654,,1° 28½′,5310.0,1° 28′ 40.6″,5320.58,1.5,-10.6,-150.0,
+Digges,12,bet Cas,middle ascent of Cassiopeia (Digges),654,,5° 15′,18900.0,5° 20′ 35.3″,19235.28,5.6,-335.3,-240.0,

@@ -1,0 +1,26 @@
+statistic,value,unit
+rows set aside,3,row
+"his reduction repeated, rows",31,row
+"his reduction repeated, rows within 40 arcseconds of the print",26,row
+"his reduction repeated, mean less the print",-8,arcsecond
+"his reduction repeated, largest difference",179,arcsecond
+"equation of the equinox, change in a year at 1588",2.8,arcsecond
+"anomaly of the worked example from the motion stated for a common year, less the table's",-147,arcsecond
+"March 11, 1596: observed place of the worked example less DE441",4.55,arcminute
+"March 11, 1596: place from Tycho's tables less DE441",8.00,arcminute
+"March 11, 1596: place he computes less DE441",6.40,arcminute
+Copenhagen: altitude less DE441 at the modern latitude,-153,arcsecond
+Copenhagen: altitude less DE441 at his pole altitude,-22,arcsecond
+printed difference: agrees,23,row
+printed difference: sign,4,row
+printed difference: size,3,row
+printed difference: no value,6,row
+"summer half-year, DE441",186d 12h 33m,
+"summer half-year, Tycho",186d 18h 15m,
+"summer half-year, Longomontanus",186d 17h 52m,
+"through 1588, Longomontanus less DE441, least",-7.5,arcminute
+"through 1588, Longomontanus less DE441, greatest",5.9,arcminute
+"through 1588, Longomontanus less DE441, root mean square",4.7,arcminute
+"through 1588, Tycho less DE441, least",-7.0,arcminute
+"through 1588, Tycho less DE441, greatest",8.0,arcminute
+"through 1588, Tycho less DE441, root mean square",5.2,arcminute

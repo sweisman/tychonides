@@ -1,0 +1,187 @@
+id,julian_date,source_id,printed_page,subject,star,hip,culmination,side,instrument,altitude_degrees,declination_degrees,refraction_arcsec,modern_altitude_degrees,log_minus_modern_arcsec,latitude_seconds,status
+assertion-v11-8c4d394c27c5125d0559,1586-01-13,tycho-oo-11,88,bright star of Aries,alf Ari,9884,upper,south,,55.55000,21.46142,40.9,55.56493,-53.7,82.1,kept
+assertion-v11-e8d3862b6ac0387469bb,1586-01-13,tycho-oo-11,90,eye of Taurus,alf Tau,21421,upper,south,,49.67083,15.59233,50.6,49.69853,-99.7,128.1,kept
+assertion-v11-31d448ce4e1beb6cf3fb,1586-01-14,tycho-oo-11,90,Aldebaran,alf Tau,21421,upper,south,,49.67639,15.59231,50.6,49.69852,-79.7,108.0,kept
+assertion-v11-611852e1f9f6265b5402,1586-01-14,tycho-oo-11,90,Aldebaran,alf Tau,21421,upper,south,,49.69444,15.59231,50.6,49.69852,-14.7,43.0,kept
+assertion-v11-0f7ae24993dc1c212227,1586-01-14,tycho-oo-11,121,fixed star,gam Ori,25336,upper,south,sextant,39.98333,5.88914,71.1,40.00102,-63.7,92.0,kept
+assertion-v11-cc51085b078b0f2d81f0,1586-01-14,tycho-oo-11,121,fixed star,gam Ori,25336,upper,south,sextant,40.00000,5.88914,71.1,40.00102,-3.7,32.0,kept
+assertion-v11-05277e79d3bacc291ec4,1586-01-15,tycho-oo-11,94,tail of Leo,bet Leo,57632,upper,south,,51.00000,16.87701,48.4,50.98259,62.7,-34.4,kept
+assertion-v11-5a42d4e4fa4d282a2cdb,1586-01-15,tycho-oo-11,94,heart of Leo,alf Leo,49669,upper,south,,48.06667,13.94600,53.7,48.05304,49.0,-20.8,kept
+assertion-v11-70714c99b9f509da0036,1586-01-15,tycho-oo-11,94,tail of Leo,bet Leo,57632,upper,south,,50.98333,16.87701,48.4,50.98259,2.7,25.6,kept
+assertion-v11-f73e4ed56197ea40c26f,1586-01-15,tycho-oo-11,94,heart of Leo,alf Leo,49669,upper,south,,48.05417,13.94600,53.7,48.05304,4.0,24.3,kept
+assertion-v11-10c0733b703a067b8c54,1586-01-15,tycho-oo-11,97,Spica,alf Vir,65474,upper,south,,25.14583,-8.97325,126.4,25.15399,-29.4,57.7,kept
+assertion-v11-6d7c929ed7f283d4f083,1586-01-15,tycho-oo-11,97,Spica,alf Vir,65474,upper,south,,8.93333,-8.97325,126.4,25.15399,-58394.4,58655.6,set aside: more than 10′ from the modern altitude
+assertion-v11-84db2e467b2db14d4e73,1586-01-15,tycho-oo-11,97,Vindemiatrix,eps Vir,63608,upper,south,,47.31667,13.20053,55.1,47.30797,31.3,-3.0,kept
+assertion-v11-a98ef17783319f4e705a,1586-01-15,tycho-oo-11,97,Spica,alf Vir,65474,upper,south,,8.92917,-8.97325,126.4,25.15399,-58409.4,58670.7,set aside: more than 10′ from the modern altitude
+assertion-v11-bbf770febaab91694153,1586-01-15,tycho-oo-11,97,Vindemiatrix,eps Vir,63608,upper,south,,47.30000,13.20053,55.1,47.30797,-28.7,57.0,kept
+assertion-v11-fb1ee9e3d0017cacc413,1586-01-15,tycho-oo-11,97,Spica,alf Vir,65474,upper,south,,25.15417,-8.97325,126.4,25.15399,0.6,27.7,kept
+assertion-v11-51c907ae5079e7f8e195,1586-01-15,tycho-oo-11,102,fixed star,alf Boo,69673,upper,south,revolving quadrant,55.47500,21.37266,41.1,55.47621,-4.3,32.6,kept
+assertion-v11-d20847a92f5d60e35fdb,1586-01-15,tycho-oo-11,102,fixed star,alf Per,15863,upper,south,,82.40417,48.30696,7.9,82.40129,10.3,18.0,kept
+assertion-v11-db94e24555b33526929c,1586-01-15,tycho-oo-11,102,head of Medusa,bet Per,14576,upper,south,,73.37500,39.29104,17.8,73.38813,-47.3,75.6,kept
+assertion-v11-1f118aa671e497c17831,1586-01-24,tycho-oo-11,97,Spica,alf Vir,65474,upper,south,,25.14167,-8.97375,126.4,25.15349,-42.5,70.9,kept
+assertion-v11-3d1e59cf10ce48d145cf,1586-01-24,tycho-oo-11,97,Spica,alf Vir,65474,upper,south,,25.15000,-8.97375,126.4,25.15349,-12.5,40.9,kept
+assertion-v11-8998da2b163a006101fe,1586-01-24,tycho-oo-11,97,Spica,alf Vir,65474,upper,south,,25.14722,-8.97375,126.4,25.15349,-22.5,50.9,kept
+assertion-v11-a9f78ecf3fabe1fb3820,1586-01-24,tycho-oo-11,97,Spica,alf Vir,65474,upper,south,,25.14444,-8.97375,126.4,25.15349,-32.5,60.9,kept
+assertion-v11-6f358508c7200ca1565d,1586-02-01,tycho-oo-11,91,eye of Taurus,alf Tau,21421,upper,south,Tychonic quadrant,49.69444,15.59208,50.6,49.69829,-13.8,42.1,kept
+assertion-v11-2b5df03d2e7c6f54d616,1586-02-07,tycho-oo-11,98,fixed star,bet Lib,74785,upper,south,,26.32917,-7.79377,120.0,26.33170,-9.1,37.4,kept
+assertion-v11-302cc1ac88ed445d9d87,1586-02-07,tycho-oo-11,98,fixed star,bet Lib,74785,upper,south,,26.32917,-7.79377,120.0,26.33170,-9.1,37.4,kept
+assertion-v11-4fa540a33d46cce2bbb3,1586-02-07,tycho-oo-11,98,fixed star,bet Lib,74785,upper,south,,26.31528,-7.79377,120.0,26.33170,-59.1,87.5,kept
+assertion-v11-7f58ffa6f6c8aafb8e5a,1586-02-07,tycho-oo-11,98,fixed star,bet Lib,74785,upper,south,,26.31667,-7.79377,120.0,26.33170,-54.1,82.5,kept
+assertion-v11-372b8025fe24127156bb,1586-03-04,tycho-oo-11,93,lower head of Gemini,bet Gem,37826,upper,south,,63.04167,28.93705,30.4,63.03763,14.5,13.8,kept
+assertion-v11-659a0fe763c894a9e22a,1586-03-04,tycho-oo-11,93,lower head of Gemini,bet Gem,37826,upper,south,,63.03750,28.93705,30.4,63.03763,-0.5,28.8,kept
+assertion-v11-9e17f39c1f13d902fbff,1586-03-05,tycho-oo-11,93,lower head of Gemini,bet Gem,37826,upper,south,,63.02778,28.93708,30.4,63.03765,-35.6,63.9,kept
+assertion-v11-be3e98d2e78992c5084a,1586-03-05,tycho-oo-11,93,lower head of Gemini,bet Gem,37826,upper,south,,63.04167,28.93708,30.4,63.03765,14.4,13.8,kept
+assertion-v11-43968118f36b6bd3e2e5,1586-09-23,tycho-oo-11,107,breast of Cygnus,gam Cyg,100453,upper,south,,73.09167,38.98631,18.1,73.08349,29.4,-1.1,kept
+assertion-v11-712c312594a753d327b0,1586-09-23,tycho-oo-11,107,mouth of Pegasus,eps Peg,107315,upper,south,,42.15278,8.02900,65.9,42.13945,48.0,-19.7,kept
+assertion-v11-e8b7bf529793e4a55284,1586-09-23,tycho-oo-11,107,fixed star,alf And,677,upper,south,quadrant,60.92500,26.81063,33.2,60.91200,46.8,-18.5,kept
+assertion-v11-fffbf552c5aa82a27ea6,1586-09-23,tycho-oo-11,107,fixed star,alf UMi,11767,upper,north,quadrant,58.85000,87.06639,36.1,58.85150,-5.4,22.9,kept
+assertion-v11-aa3a1cf5f90466188955,1586-09-27,tycho-oo-11,99,left shoulder of Aquarius,bet Aqr,106278,upper,south,,7.31667,-7.33415,117.6,26.79066,-70106.4,70447.2,set aside: more than 10′ from the modern altitude
+assertion-v11-d5db476d61586928f9e0,1586-09-27,tycho-oo-11,99,left shoulder of Aquarius,bet Aqr,106278,upper,south,,26.77222,-7.33415,117.6,26.79066,-66.4,94.8,kept
+assertion-v11-89921665b23dcfe5c897,1586-09-27,tycho-oo-11,107,mouth of Pegasus,eps Peg,107315,upper,south,,42.12500,8.02904,65.9,42.13950,-52.2,80.5,kept
+assertion-v11-0353c5b5a1e1345c3ac0,1586-09-30,tycho-oo-11,99,left shoulder of Aquarius,bet Aqr,106278,upper,south,,7.31667,-7.33421,117.6,26.79061,-70106.2,70447.0,set aside: more than 10′ from the modern altitude
+assertion-v11-58325cbd13f4d95571e3,1586-09-30,tycho-oo-11,99,left shoulder of Aquarius,bet Aqr,106278,upper,south,,26.76250,-7.33421,117.6,26.79061,-101.2,129.6,kept
+assertion-v11-6d08d9625055bdf296ba,1586-09-30,tycho-oo-11,99,left shoulder of Aquarius,bet Aqr,106278,upper,south,,7.32083,-7.33421,117.6,26.79061,-70091.2,70431.8,set aside: more than 10′ from the modern altitude
+assertion-v11-1e9154c480e2fe74cb89,1586-11-08,tycho-oo-11,93,lower head of Gemini,bet Gem,37826,upper,south,,63.03333,28.93427,30.4,63.03485,-5.5,33.8,kept
+assertion-v11-4a5ac41881049796263a,1586-11-08,tycho-oo-11,96,heart of Leo,alf Leo,49669,upper,south,,48.07083,13.94434,53.7,48.05139,70.0,-41.7,kept
+assertion-v11-ae1c86ab89e8fa5bacd5,1586-11-08,tycho-oo-11,96,heart of Leo,alf Leo,49669,upper,south,,48.05000,13.94434,53.7,48.05139,-5.0,33.3,kept
+assertion-v11-0a681b927072952e0a44,1586-11-08,tycho-oo-11,125,Spica,alf Vir,65474,upper,south,,27.00000,-8.97452,126.4,25.15272,6650.2,-6631.7,set aside: more than 10′ from the modern altitude
+assertion-v11-aa01ee4c6843513e6a70,1586-11-16,tycho-oo-11,50,bright star of Aries,alf Ari,9884,upper,south,,55.57500,21.46613,40.9,55.56964,19.3,9.0,kept
+assertion-v11-12e246315723553f5579,1587-01-01,tycho-oo-11,237,Arcturus,alf Boo,69673,upper,south,,55.46250,21.36861,41.1,55.47216,-34.8,63.1,kept
+assertion-v11-e5ec3d6b0c4aa5e678ce,1587-01-01,tycho-oo-11,237,Arcturus,alf Boo,69673,upper,south,,55.46667,21.36861,41.1,55.47216,-19.8,48.1,kept
+assertion-v11-ef0eb3f57836bd17ecdf,1587-01-09,tycho-oo-11,209,lower head of Gemini,bet Gem,37826,upper,south,,63.03889,28.93419,30.4,63.03477,14.8,13.5,kept
+assertion-v11-1d41278e742e93a78969,1587-01-09,tycho-oo-11,211,heart of Leo,alf Leo,49669,upper,south,,48.04444,13.94179,53.7,48.04884,-15.8,44.1,kept
+assertion-v11-a199966666ed6d1e60b7,1587-01-09,tycho-oo-11,237,Arcturus,alf Boo,69673,upper,south,,55.46667,21.36823,41.1,55.47179,-18.4,46.7,kept
+assertion-v11-5b883c6bd80c8d84a5c9,1587-01-11,tycho-oo-11,212,Spica,alf Vir,65474,upper,south,,25.13333,-8.97772,126.4,25.14952,-58.3,86.7,kept
+assertion-v11-ded44db5da6aa18fd84f,1587-01-11,tycho-oo-11,212,Spica,alf Vir,65474,upper,south,,25.13750,-8.97772,126.4,25.14952,-43.3,71.7,kept
+assertion-v11-10f41ce06b7672a04520,1587-01-14,tycho-oo-11,209,lower head of Gemini,bet Gem,37826,upper,south,,63.03056,28.93426,30.4,63.03484,-15.4,43.7,kept
+assertion-v11-f6649933c54ca60a82ad,1587-01-14,tycho-oo-11,209,lower head of Gemini,bet Gem,37826,upper,south,,63.03333,28.93426,30.4,63.03484,-5.4,33.7,kept
+assertion-v11-d5c31421a8184d5ab1d7,1587-01-14,tycho-oo-11,211,heart of Leo,alf Leo,49669,upper,south,,48.04444,13.94165,53.7,48.04870,-15.3,43.6,kept
+assertion-v11-d151e0b378ddb28ced78,1587-01-26,tycho-oo-11,208,Aldebaran,alf Tau,21421,upper,south,,49.70000,15.59408,50.6,49.70028,-1.0,29.3,kept
+assertion-v11-158dab8c15de0d734da9,1587-01-26,tycho-oo-11,209,fixed star,gam Gem,31681,upper,south,,50.75833,16.66058,48.8,50.76626,-28.5,56.9,kept
+assertion-v11-1b7d8c2eafa5ecf3556b,1587-01-26,tycho-oo-11,209,fixed star,gam Gem,31681,upper,south,,50.75556,16.66058,48.8,50.76626,-38.5,66.9,kept
+assertion-v11-be8ca4081ad9687af879,1587-01-26,tycho-oo-11,211,tail of Leo,bet Leo,57632,upper,south,,50.98889,16.87175,48.4,50.97734,41.6,-13.3,kept
+assertion-v11-0ee111229cdc12b3fbc8,1587-01-27,tycho-oo-11,208,Aldebaran,alf Tau,21421,upper,south,,49.69722,15.59408,50.6,49.70028,-11.0,39.3,kept
+assertion-v11-55dc2c5a54cbbb4445b8,1587-01-27,tycho-oo-11,209,bright foot of Gemini,gam Gem,31681,upper,south,,50.76667,16.66059,48.8,50.76627,1.4,26.9,kept
+assertion-v11-febb81e0e07ead2c12bf,1587-01-27,tycho-oo-11,211,heart of Leo,alf Leo,49669,upper,south,,48.05000,13.94144,53.7,48.04849,5.4,22.9,kept
+assertion-v11-49def68e779657d05c62,1587-01-27,tycho-oo-11,212,Spica,alf Vir,65474,upper,south,,25.13889,-8.97858,126.4,25.14866,-35.2,63.5,kept
+assertion-v11-63a60eb0820b6da5d65b,1587-01-27,tycho-oo-11,212,Spica,alf Vir,65474,upper,south,,25.12917,-8.97858,126.4,25.14866,-70.2,98.6,kept
+assertion-v11-9ea00ece7acd6389c4e5,1587-01-27,tycho-oo-11,212,Spica,alf Vir,65474,upper,south,,25.13056,-8.97858,126.4,25.14866,-65.2,93.6,kept
+assertion-v11-a05c37dac3c18103a873,1587-01-27,tycho-oo-11,212,Spica,alf Vir,65474,upper,south,,25.13333,-8.97858,126.4,25.14866,-55.2,83.6,kept
+assertion-v11-cedfd58336ca2317f68c,1587-01-27,tycho-oo-11,212,Spica,alf Vir,65474,upper,south,,25.13333,-8.97858,126.4,25.14866,-55.2,83.6,kept
+assertion-v11-41d0ff1ad85381876d2c,1587-02-05,tycho-oo-11,208,Aldebaran,alf Tau,21421,upper,south,,49.69722,15.59396,50.6,49.70017,-10.6,38.9,kept
+assertion-v11-8fe4fdcbc31d22b35ccf,1587-05-05,tycho-oo-11,213,Spica,alf Vir,65474,upper,south,,25.13889,-8.98051,126.4,25.14673,-28.2,56.6,kept
+assertion-v11-9336e3a05ed9d4fb27ab,1587-05-05,tycho-oo-11,213,Spica,alf Vir,65474,upper,south,,25.13750,-8.98051,126.4,25.14673,-33.2,61.6,kept
+assertion-v11-494164bc1b8b65cc22bb,1587-05-06,tycho-oo-11,213,Spica,alf Vir,65474,upper,south,,25.13889,-8.98050,126.4,25.14675,-28.3,56.6,kept
+assertion-v11-a8440cb5c3de8bea5021,1587-05-06,tycho-oo-11,213,Spica,alf Vir,65474,upper,south,,25.13611,-8.98050,126.4,25.14675,-38.3,66.7,kept
+assertion-v11-02d1eaed7da4ec48a193,1587-12-15,tycho-oo-11,237,head of Andromeda,alf And,677,upper,south,,60.91667,26.81652,33.2,60.91789,-4.4,32.7,kept
+assertion-v11-8009eeb3c93027e09439,1587-12-26,tycho-oo-11,243,Arcturus,alf Boo,69673,upper,south,,55.47500,21.36418,41.1,55.46774,26.2,2.1,kept
+assertion-v11-a1ad1be3c3fa05ff7c7a,1587-12-27,tycho-oo-11,237,head of Andromeda,alf And,677,upper,south,,60.91667,26.81620,33.2,60.91756,-3.2,31.5,kept
+assertion-v11-c7c04b498555631b2e49,1587-12-27,tycho-oo-11,237,head of Andromeda,alf And,677,upper,south,,60.91250,26.81620,33.2,60.91756,-18.2,46.5,kept
+assertion-v11-fa857daa61d5df01dd56,1588-01-10,tycho-oo-11,297,Arcturus,alf Boo,69673,upper,south,,55.46806,21.36336,41.1,55.46691,4.1,24.2,kept
+assertion-v11-10223e89a09a8145ad24,1588-02-04,tycho-oo-11,294,eye of Taurus,alf Tau,21421,upper,south,,49.70556,15.59619,50.6,49.70239,11.4,16.9,kept
+assertion-v11-4d89b38cda6ee661755d,1588-02-04,tycho-oo-11,294,eye of Taurus,alf Tau,21421,upper,south,,49.69722,15.59619,50.6,49.70239,-18.6,46.9,kept
+assertion-v11-936d337cab4ccb8b47e5,1588-02-04,tycho-oo-11,294,eye of Taurus,alf Tau,21421,upper,south,,49.70000,15.59619,50.6,49.70239,-8.6,36.9,kept
+assertion-v11-a5ce7231b6a3cccdd20a,1588-02-04,tycho-oo-11,294,eye of Taurus,alf Tau,21421,upper,south,,49.69722,15.59619,50.6,49.70239,-18.6,46.9,kept
+assertion-v11-35a8bc4062e0e572039b,1588-02-05,tycho-oo-11,294,eye of Taurus,alf Tau,21421,upper,south,,49.70000,15.59617,50.6,49.70238,-8.6,36.9,kept
+assertion-v11-5279a88b7c2f870df29a,1588-02-05,tycho-oo-11,300,Capella,alf Aur,24608,upper,south,,79.55556,45.46757,11.0,79.56276,-25.9,54.2,kept
+assertion-v11-61d74836a9fd5e342332,1588-02-05,tycho-oo-11,300,Capella,alf Aur,24608,upper,south,,79.55833,45.46757,11.0,79.56276,-15.9,44.2,kept
+assertion-v11-4a3f49621a00a30a4869,1588-02-06,tycho-oo-11,294,eye of Taurus,alf Tau,21421,upper,south,,49.70278,15.59615,50.6,49.70236,1.5,26.8,kept
+assertion-v11-4f44a9890280ac1bfbe2,1588-02-06,tycho-oo-11,294,eye of Taurus,alf Tau,21421,upper,south,,49.69722,15.59615,50.6,49.70236,-18.5,46.8,kept
+assertion-v11-8a8d3d0e8ef782a901bf,1588-02-07,tycho-oo-11,294,eye of Taurus,alf Tau,21421,upper,south,,49.70000,15.59613,50.6,49.70233,-8.4,36.7,kept
+assertion-v11-b795240fecd32800b330,1588-02-07,tycho-oo-11,294,eye of Taurus,alf Tau,21421,upper,south,,49.70000,15.59613,50.6,49.70233,-8.4,36.7,kept
+assertion-v11-1df7e7468707b36bac41,1588-02-12,tycho-oo-11,301,fixed star,alf Aur,24608,upper,south,,45.48056,45.46758,11.0,79.56276,-122695.9,122772.0,set aside: more than 10′ from the modern altitude
+assertion-v11-529eb55c0ba5435a8f62,1588-02-12,tycho-oo-11,301,fixed star,alf Aur,24608,upper,south,,79.56111,45.46758,11.0,79.56276,-5.9,34.2,kept
+assertion-v11-dc694fe83d3365a6b130,1588-02-12,tycho-oo-11,301,fixed star,alf Aur,24608,upper,south,,45.48333,45.46758,11.0,79.56276,-122685.9,122762.0,set aside: more than 10′ from the modern altitude
+assertion-v11-e9fe9258332f2933af48,1588-02-12,tycho-oo-11,301,fixed star,alf Aur,24608,upper,south,,79.56667,45.46758,11.0,79.56276,14.1,14.2,kept
+assertion-v11-4684229683f4b93e3fe2,1588-02-20,tycho-oo-11,296,Spica,alf Vir,65474,upper,south,,25.13194,-8.98430,126.4,25.14295,-39.6,68.0,kept
+assertion-v11-7602e4b5b56e25f92b04,1588-02-20,tycho-oo-11,296,Spica,alf Vir,65474,upper,south,,25.13333,-8.98430,126.4,25.14295,-34.6,63.0,kept
+assertion-v11-96c128666e2c39124415,1588-02-20,tycho-oo-11,296,Spica,alf Vir,65474,upper,south,,25.12500,-8.98430,126.4,25.14295,-64.6,93.0,kept
+assertion-v11-2ea5367746eb3c538d73,1588-02-25,tycho-oo-11,295,heart of Leo,alf Leo,49669,upper,south,,48.03750,13.93730,53.7,48.04434,-24.6,53.0,kept
+assertion-v11-bc1c812c8dc9de243dac,1588-02-25,tycho-oo-11,295,heart of Leo,alf Leo,49669,upper,south,,48.04167,13.93730,53.7,48.04434,-9.6,37.9,kept
+assertion-v11-f4a4af512a7041711c81,1588-02-25,tycho-oo-11,295,heart of Leo,alf Leo,49669,upper,south,,48.03750,13.93730,53.7,48.04434,-24.6,53.0,kept
+assertion-v11-153b543f972c759b7b0b,1588-12-18,tycho-oo-11,296,Spica,alf Vir,65474,upper,south,,25.13194,-8.98594,126.4,25.14131,-33.7,62.1,kept
+assertion-v11-2007bd8b92efb14b0171,1588-12-18,tycho-oo-11,296,Spica,alf Vir,65474,upper,south,,25.12778,-8.98594,126.4,25.14131,-48.7,77.1,kept
+assertion-v11-3008ed53ec0b9673137b,1588-12-18,tycho-oo-11,296,Spica,alf Vir,65474,upper,south,,25.14028,-8.98594,126.4,25.14131,-3.7,32.0,kept
+assertion-v11-79556ce3a300accd6a35,1588-12-18,tycho-oo-11,296,Spica,alf Vir,65474,upper,south,,25.14028,-8.98594,126.4,25.14131,-3.7,32.0,kept
+assertion-v11-5a7b0931e7fa5aa8603a,1588-12-21,tycho-oo-11,294,Aldebaran,alf Tau,21421,upper,south,,49.69167,15.59894,50.6,49.70514,-48.5,76.8,kept
+assertion-v11-df3cac04eae73bab20cb,1588-12-21,tycho-oo-11,294,Aldebaran,alf Tau,21421,upper,south,,49.70278,15.59894,50.6,49.70514,-8.5,36.8,kept
+assertion-v11-3b0e234acb8f0cf4d5f9,1588-12-27,tycho-oo-11,296,Spica,alf Vir,65474,upper,south,,25.11667,-8.98650,126.4,25.14076,-86.7,115.2,kept
+assertion-v11-9d084ce4277bb62da25e,1588-12-27,tycho-oo-11,296,Spica,alf Vir,65474,upper,south,,25.14167,-8.98650,126.4,25.14076,3.3,25.0,kept
+assertion-v11-b2b84670ac49219c3c8e,1588-12-27,tycho-oo-11,296,Spica,alf Vir,65474,upper,south,,25.13889,-8.98650,126.4,25.14076,-6.7,35.1,kept
+assertion-v11-44f7a03689319bbb8f14,1589-01-07,tycho-oo-11,357,Spica,alf Vir,65474,upper,south,,25.13056,-8.98713,126.4,25.14013,-34.5,62.8,kept
+assertion-v11-9194d2b7e319de86bf90,1589-01-07,tycho-oo-11,357,Spica,alf Vir,65474,upper,south,,25.13333,-8.98713,126.4,25.14013,-24.5,52.8,kept
+assertion-v11-a388db7735418226d28c,1589-01-07,tycho-oo-11,357,Vindemiator,eps Vir,63608,upper,south,,47.28889,13.18625,55.1,47.29369,-17.3,45.6,kept
+assertion-v11-bc15ab99616c646ec7aa,1589-01-07,tycho-oo-11,357,Spica,alf Vir,65474,upper,south,,25.13056,-8.98713,126.4,25.14013,-34.5,62.8,kept
+assertion-v11-fc2359e1fca78c792806,1589-01-07,tycho-oo-11,357,Spica,alf Vir,65474,upper,south,,25.13194,-8.98713,126.4,25.14013,-29.5,57.8,kept
+assertion-v11-124d68efbbb86b976206,1589-01-11,tycho-oo-11,346,eye of Taurus,alf Tau,21421,upper,south,,49.70556,15.59882,50.6,49.70502,1.9,26.4,kept
+assertion-v11-588a826e224e30865b9d,1589-01-11,tycho-oo-11,346,eye of Taurus,alf Tau,21421,upper,south,,49.70139,15.59882,50.6,49.70502,-13.1,41.4,kept
+assertion-v11-7a3501b6d611098f5598,1589-01-29,tycho-oo-11,346,eye of Taurus,alf Tau,21421,upper,south,,49.69861,15.59863,50.6,49.70483,-22.4,50.7,kept
+assertion-v11-da59a5fe52b648a9006e,1589-01-29,tycho-oo-11,346,eye of Taurus,alf Tau,21421,upper,south,,49.69444,15.59863,50.6,49.70483,-37.4,65.7,kept
+assertion-v11-722ae0b1172d368eb485,1589-02-06,tycho-oo-11,371,Capella,alf Aur,24608,upper,south,,79.57500,45.46931,11.0,79.56449,37.8,-9.5,kept
+assertion-v11-073a5db09b3dea4954ab,1589-02-09,tycho-oo-11,350,lower head of Gemini,bet Gem,37826,upper,south,,63.02500,28.93158,30.4,63.03216,-25.8,54.1,kept
+assertion-v11-354bac8dd5ff8693d356,1589-02-09,tycho-oo-11,350,lower head of Gemini,bet Gem,37826,upper,south,,63.02778,28.93158,30.4,63.03216,-15.8,44.1,kept
+assertion-v11-a12abe844cbedde584bd,1589-02-09,tycho-oo-11,350,lower head of Gemini,bet Gem,37826,upper,south,,63.03333,28.93158,30.4,63.03216,4.2,24.1,kept
+assertion-v11-6239d2811cf120ffeb1a,1589-02-09,tycho-oo-11,375,left shoulder of Orion,gam Ori,25336,upper,south,,40.00000,5.89234,71.1,40.00423,-15.2,43.5,kept
+assertion-v11-ca2836e449b730c69b83,1589-02-09,tycho-oo-11,375,left shoulder of Orion,gam Ori,25336,upper,south,,39.99444,5.89234,71.1,40.00423,-35.2,63.5,kept
+assertion-v11-b9403e0a3d32f54b1317,1589-02-10,tycho-oo-11,371,Capella,alf Aur,24608,upper,south,,79.57917,45.46930,11.0,79.56449,52.8,-24.6,kept
+assertion-v11-11e73c6cb19bdb4512f8,1589-02-12,tycho-oo-11,357,Spica,alf Vir,65474,upper,south,steel instrument,25.13750,-8.98888,126.4,25.13838,-3.2,31.5,kept
+assertion-v11-741ca95e4bff19e4cc1e,1589-02-12,tycho-oo-11,357,Spica,alf Vir,65474,upper,south,steel instrument,25.13333,-8.98888,126.4,25.13838,-18.2,46.5,kept
+assertion-v11-b71cb4dba7d4b65ce83d,1589-02-12,tycho-oo-11,357,Spica,alf Vir,65474,upper,south,steel instrument,25.13056,-8.98888,126.4,25.13838,-28.2,56.5,kept
+assertion-v11-c0e083f4f5def34287f3,1589-02-12,tycho-oo-11,357,Spica,alf Vir,65474,upper,south,steel instrument,25.12778,-8.98888,126.4,25.13838,-38.2,66.5,kept
+assertion-v11-f840b7726596eb0530a4,1589-02-12,tycho-oo-11,357,Spica,alf Vir,65474,upper,south,steel instrument,25.12500,-8.98888,126.4,25.13838,-48.2,76.6,kept
+assertion-v11-23901de51bd00ed0f377,1589-02-12,tycho-oo-11,371,Arcturus,alf Boo,69673,upper,south,,55.45972,21.35739,41.1,55.46095,-4.4,32.7,kept
+assertion-v11-27bb7c327c5c0e2a0fac,1589-02-12,tycho-oo-11,371,Arcturus,alf Boo,69673,upper,south,,55.45833,21.35739,41.1,55.46095,-9.4,37.7,kept
+assertion-v11-5c92f67c89d0e4b7aefb,1589-02-12,tycho-oo-11,371,Arcturus,alf Boo,69673,upper,south,,55.46528,21.35739,41.1,55.46095,15.6,12.7,kept
+assertion-v11-5ccc9d420b6f284f4481,1589-02-12,tycho-oo-11,371,Arcturus,alf Boo,69673,upper,south,,55.45556,21.35739,41.1,55.46095,-19.4,47.7,kept
+assertion-v11-5236312b88906255c889,1589-02-12,tycho-oo-11,376,left shoulder of Orion,gam Ori,25336,upper,south,,40.00000,5.89229,71.1,40.00417,-15.0,43.3,kept
+assertion-v11-8108b0a8fc7c44547cbf,1589-02-12,tycho-oo-11,376,left shoulder of Orion,gam Ori,25336,upper,south,,40.00000,5.89229,71.1,40.00417,-15.0,43.3,kept
+assertion-v11-96cdb56e2ec1f1addf32,1589-02-12,tycho-oo-11,376,left shoulder of Orion,gam Ori,25336,upper,south,,40.00417,5.89229,71.1,40.00417,-0.0,28.3,kept
+assertion-v11-1d4186b2c2675a4db8cb,1589-02-13,tycho-oo-11,357,Spica,alf Vir,65474,upper,south,steel instrument,25.13333,-8.98893,126.4,25.13834,-18.0,46.3,kept
+assertion-v11-40dbcff6c3997cce550b,1589-02-13,tycho-oo-11,357,Spica,alf Vir,65474,upper,south,steel instrument,25.13333,-8.98893,126.4,25.13834,-18.0,46.3,kept
+assertion-v11-a2262c96fe460b803dd5,1589-02-13,tycho-oo-11,357,Spica,alf Vir,65474,upper,south,steel instrument,25.13611,-8.98893,126.4,25.13834,-8.0,36.3,kept
+assertion-v11-6bc455aca7c99766fee9,1589-02-15,tycho-oo-11,376,left foot of Orion,bet Ori,24436,upper,south,,25.34444,-8.75404,125.1,25.37286,-102.3,130.7,kept
+assertion-v11-4d40e1bc950577d4de65,1589-03-10,tycho-oo-11,356,heart of Leo,alf Leo,49669,upper,south,,48.04583,13.93350,53.7,48.04055,19.0,9.3,kept
+assertion-v11-b8fc2be0d0476b4c2058,1589-03-10,tycho-oo-11,356,heart of Leo,alf Leo,49669,upper,south,,48.02500,13.93350,53.7,48.04055,-56.0,84.3,kept
+assertion-v11-d41e47d00e375c6e17cd,1589-03-10,tycho-oo-11,356,heart of Leo,alf Leo,49669,upper,south,,48.04167,13.93350,53.7,48.04055,4.0,24.3,kept
+assertion-v11-0a06ca4c199fbc59c4f4,1589-03-11,tycho-oo-11,358,Spica,alf Vir,65474,upper,south,steel instrument,25.12917,-8.98974,126.4,25.13753,-30.1,58.4,kept
+assertion-v11-e504032261cb42a8d526,1589-03-11,tycho-oo-11,358,Spica,alf Vir,65474,upper,south,steel instrument,25.13333,-8.98974,126.4,25.13753,-15.1,43.4,kept
+assertion-v11-44cb62fa8167dc4f1491,1589-03-13,tycho-oo-11,356,heart of Leo,alf Leo,49669,upper,south,,48.03472,13.93351,53.7,48.04056,-21.0,49.3,kept
+assertion-v11-6a60e2264825dab5bbee,1589-03-13,tycho-oo-11,356,heart of Leo,alf Leo,49669,upper,south,,48.03333,13.93351,53.7,48.04056,-26.0,54.3,kept
+assertion-v11-f29f7e609315efcf532c,1589-03-13,tycho-oo-11,356,heart of Leo,alf Leo,49669,upper,south,,48.03889,13.93351,53.7,48.04056,-6.0,34.3,kept
+assertion-v11-500aa802c4f192220a78,1589-03-15,tycho-oo-11,356,heart of Leo,alf Leo,49669,upper,south,,48.04028,13.93353,53.7,48.04058,-1.1,29.4,kept
+assertion-v11-5d5c73ed87c03add6f03,1589-03-15,tycho-oo-11,356,heart of Leo,alf Leo,49669,upper,south,,48.00833,13.93353,53.7,48.04058,-116.1,144.5,kept
+assertion-v11-7a9ac0cf5a767f02ebe7,1589-03-15,tycho-oo-11,356,heart of Leo,alf Leo,49669,upper,south,,48.04167,13.93353,53.7,48.04058,3.9,24.4,kept
+assertion-v11-c08cc116f787421902f0,1589-03-15,tycho-oo-11,356,heart of Leo,alf Leo,49669,upper,south,,48.03333,13.93353,53.7,48.04058,-26.1,54.4,kept
+assertion-v11-fca8093e0a5c9e85146e,1589-03-15,tycho-oo-11,356,heart of Leo,alf Leo,49669,upper,south,,48.04583,13.93353,53.7,48.04058,18.9,9.4,kept
+assertion-v11-aded1e8f171be235bdc1,1589-03-22,tycho-oo-11,356,heart of Leo,alf Leo,49669,upper,south,,48.03333,13.93369,53.7,48.04074,-26.7,55.0,kept
+assertion-v11-03eb197327c48627e6b0,1589-03-24,tycho-oo-11,356,heart of Leo,alf Leo,49669,upper,south,,48.03333,13.93372,53.7,48.04077,-26.8,55.1,kept
+assertion-v11-feddd656f69094abe07a,1589-03-24,tycho-oo-11,356,heart of Leo,alf Leo,49669,upper,south,,48.03333,13.93372,53.7,48.04077,-26.8,55.1,kept
+assertion-v11-ee4ea344887cc70cd47c,1589-03-28,tycho-oo-11,382,fixed star,alf UMi,11767,lower,below the pole,steel instrument,52.98056,87.07678,45.0,52.99715,-59.7,-31.5,kept
+assertion-v11-14b868c4d2bce32e70a6,1589-03-31,tycho-oo-11,361,heart of Scorpio,alf Sco,80763,upper,south,revolving quadrant,8.75000,-25.43243,365.7,8.76130,-40.7,69.4,kept
+assertion-v11-46e23aa3c473d63ff8da,1589-04-23,tycho-oo-11,360,Spica,alf Vir,65474,upper,south,,25.16667,-8.99018,126.4,25.13709,106.5,-78.4,kept
+assertion-v11-7c2084d507af611d7b7c,1589-04-23,tycho-oo-11,360,Spica,alf Vir,65474,upper,south,,25.12778,-8.99018,126.4,25.13709,-33.5,61.9,kept
+assertion-v11-8e2aeba646389cd3df52,1589-04-23,tycho-oo-11,360,Spica,alf Vir,65474,upper,south,,25.13056,-8.99018,126.4,25.13709,-23.5,51.9,kept
+assertion-v11-3d67955b5510f9147938,1589-11-23,tycho-oo-11,347,eye of Taurus,alf Tau,21421,upper,south,,49.69722,15.60184,50.6,49.70804,-38.9,67.3,kept
+assertion-v11-41e3e5cf05bbcee5be18,1589-11-23,tycho-oo-11,347,eye of Taurus,alf Tau,21421,upper,south,,49.70972,15.60184,50.6,49.70804,6.1,22.2,kept
+assertion-v11-c4cb9f268b4242e0ef35,1589-11-23,tycho-oo-11,347,eye of Taurus,alf Tau,21421,upper,south,,49.70000,15.60184,50.6,49.70804,-28.9,57.3,kept
+assertion-v11-944acdfa8b1b3f0d3aaf,1589-12-13,tycho-oo-11,382,fixed star,alf UMi,11767,upper,north,steel instrument,58.81528,87.08751,36.1,58.83038,-54.4,-26.1,kept
+assertion-v12-8ae4d6f23315410fd85a,1590-01-05,tycho-oo-12,75,Spica,alf Vir,65474,upper,south,steel instrument,25.13611,-8.99197,126.5,25.13530,2.9,25.4,kept
+assertion-v12-f0596da227e61aee9f8d,1590-01-05,tycho-oo-12,75,Spica,alf Vir,65474,upper,south,revolving quadrant,25.13056,-8.99197,126.5,25.13530,-17.1,45.4,kept
+assertion-v12-182359bfdb3c361e2ca7,1590-01-18,tycho-oo-12,75,Spica,alf Vir,65474,upper,south,steel instrument and revolving quadrant,25.12778,-8.99269,126.5,25.13457,-24.5,52.8,kept
+assertion-v12-44254761fefa6aebdf7e,1590-01-29,tycho-oo-12,75,eye of Taurus,alf Tau,21421,upper,south,revolving quadrant,49.69583,15.60139,50.6,49.70759,-42.3,70.6,kept
+assertion-v12-9cef8b4bbea9da4f119a,1590-01-29,tycho-oo-12,75,eye of Taurus,alf Tau,21421,upper,south,steel instrument,49.68611,15.60139,50.6,49.70759,-77.3,105.7,kept
+assertion-v12-4fbc2fa9f6d6871f7614,1590-02-06,tycho-oo-12,76,heart of Scorpio,alf Sco,80763,upper,south,steel instrument,8.75139,-25.43393,365.8,8.75982,-30.4,59.0,kept
+assertion-v12-594046551685f9dc5266,1590-02-06,tycho-oo-12,76,heart of Scorpio,alf Sco,80763,upper,south,revolving quadrant,8.75278,-25.43393,365.8,8.75982,-25.4,53.9,kept
+assertion-v12-2eb5bdd05c6cdf889a96,1590-12-19,tycho-oo-12,105,right shoulder of Orion,alf Ori,27989,upper,south,,41.33611,7.24625,67.8,41.35721,-76.0,104.3,kept
+assertion-v12-67f8309679c2ece0e54a,1591-02-18,tycho-oo-12,157,Lyra,alf Lyr,91262,lower,below the pole,,4.54167,38.45037,640.2,4.53607,20.2,49.1,kept
+assertion-v12-03da11bb29e5b92e9d45,1591-02-18,tycho-oo-12,158,tail of Cygnus,alf Cyg,102098,lower,below the pole,steel instrument,9.84444,43.85475,328.0,9.85372,-33.4,-5.4,kept
+assertion-v12-e596c4e5709051f24cfb,1591-02-18,tycho-oo-12,158,tail of Cygnus,alf Cyg,102098,lower,below the pole,revolving quadrant,9.84722,43.85475,328.0,9.85372,-23.4,4.7,kept
+assertion-v12-32e5669b22026fe7b27b,1591-02-19,tycho-oo-12,181,heart of Scorpio,alf Sco,80763,upper,south,,8.77500,-25.43748,365.9,8.75630,67.3,-39.7,kept
+assertion-v12-9c2f65c14439d6d9483d,1591-04-27,tycho-oo-12,168,Spica,alf Vir,65474,upper,south,revolving quadrant,25.11389,-9.00053,126.5,25.12675,-46.3,74.7,kept
+assertion-v12-f00a08ad4219fb41f4fd,1591-04-27,tycho-oo-12,168,Spica,alf Vir,65474,upper,south,steel instrument,25.10556,-9.00053,126.5,25.12675,-76.3,104.7,kept
+assertion-v12-aa26dd3aff363fa2bc6b,1591-04-29,tycho-oo-12,168,Spica,alf Vir,65474,upper,south,revolving quadrant,25.11389,-9.00052,126.5,25.12676,-46.3,74.7,kept
+assertion-v12-b9f2e0e63acb8bc12194,1591-04-29,tycho-oo-12,168,Spica,alf Vir,65474,upper,south,steel instrument,25.11667,-9.00052,126.5,25.12676,-36.3,64.7,kept
+assertion-v12-58d7b4610d7248521005,1591-04-30,tycho-oo-12,168,Spica,alf Vir,65474,upper,south,steel instrument,25.12917,-9.00053,126.5,25.12675,8.7,19.6,kept
+assertion-v12-a4046f40748f016f7a68,1591-04-30,tycho-oo-12,168,Spica,alf Vir,65474,upper,south,revolving quadrant,25.11806,-9.00053,126.5,25.12675,-31.3,59.7,kept
+assertion-v12-27cd8a036ecbcd57eb97,1592-08-25,tycho-oo-12,207,Bright star of the Vulture,alf Aql,97649,upper,south,,41.95417,7.86094,66.3,41.97151,-62.4,90.8,kept
+assertion-v12-24439bc9959e6d479f93,1595-12-17,tycho-oo-12,485,Aldebaran,alf Tau,21421,upper,south,,49.71944,15.62056,50.6,49.72675,-26.3,54.6,kept

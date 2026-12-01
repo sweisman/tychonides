@@ -1,0 +1,8 @@
+julian_date,star,side,instrument,altitude_degrees,log_minus_modern_arcsec,shown_refraction_arcsec,modern_refraction_arcsec,cold_refraction_arcsec,tycho_table_arcsec
+1589-03-31,alf Sco,south,revolving quadrant,8.75000,-40.7,325.0,365.7,401.8,371.2
+1590-02-06,alf Sco,south,steel instrument,8.75139,-30.4,335.4,365.8,401.8,371.2
+1590-02-06,alf Sco,south,revolving quadrant,8.75278,-25.4,340.4,365.8,401.7,371.1
+1591-02-18,alf Lyr,below the pole,,4.54167,20.2,660.4,640.2,701.9,627.5
+1591-02-18,alf Cyg,below the pole,steel instrument,9.84444,-33.4,294.6,328.0,360.2,334.7
+1591-02-18,alf Cyg,below the pole,revolving quadrant,9.84722,-23.4,304.6,328.0,360.1,334.6
+1591-02-19,alf Sco,south,,8.77500,67.3,433.2,365.9,400.8,370.1

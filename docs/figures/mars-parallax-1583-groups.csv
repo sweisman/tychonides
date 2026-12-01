@@ -1,0 +1,19 @@
+night,star,readings,sessions,parallax_factor_range,observed_minus_computed_arcmin,scatter_modern_arcsec,scatter_tycho_arcsec
+1582-11-23,bright foot of Erichthonius,6,2,0.81,0.66,25,69
+1582-11-25,bright foot of Erichthonius,13,2,0.71,0.80,11,88
+1582-12-26,upper head of Gemini,4,2,0.24,0.51,25,35
+1582-12-26,lower head of Gemini,5,2,0.23,-9.44,58,43
+1582-12-29,lower head of Gemini,4,2,0.63,-8.98,37,118
+1583-01-16,bright foot of Erichthonius,3,2,0.41,-0.27,57,55
+1583-01-16,lower head of Gemini,4,3,0.88,1.52,25,84
+1583-01-17,bright foot of Erichthonius,7,2,0.44,0.63,13,50
+1583-01-17,upper head of Gemini,7,3,0.77,-0.22,27,76
+1583-01-17,lower head of Gemini,4,3,0.93,-2.11,79,133
+1583-01-17,heart of Leo,9,3,0.85,2.55,15,63
+1583-01-18,bright foot of Erichthonius,3,3,1.07,0.79,0,123
+1583-01-18,upper head of Gemini,4,2,0.76,-1.67,109,212
+1583-01-18,lower head of Gemini,6,2,1.05,-3.68,113,190
+1583-01-18,heart of Leo,4,2,0.67,2.20,21,69
+1583-02-06,bright foot of Erichthonius,5,2,0.56,-0.34,2,73
+1583-02-07,bright foot of Erichthonius,7,2,0.60,0.54,10,87
+1583-02-07,heart of Leo,6,2,0.82,1.89,23,102

@@ -1,0 +1,237 @@
+id,source_id,printed_page,role,subject,reference_object,expression,reason
+assertion-sbrahe-progymnasmata-erara-989085bc42427b8d387e,brahe-progymnasmata-erara,198,historical_input,Regulus,heel of foot of Gemini,54° 33 ⟦3/2⟧⁄4′,value is not exact
+assertion-sbrahe-progymnasmata-erara-111e745f9c82cb5f99a8,brahe-progymnasmata-erara,212,adopted_value,small star of Draco near ecliptic pole,southern head of Gemini,81° 31′ 3⅚ seconds,star not on the list
+assertion-sbrahe-progymnasmata-erara-4443be8ce11c11ff267e,brahe-progymnasmata-erara,212,historical_input,heel of foot of Gemini,small star of Draco near ecliptic pole,90° 37′,star not on the list
+assertion-sbrahe-progymnasmata-erara-510aa4c57bf9fba70549,brahe-progymnasmata-erara,212,historical_input,bright star of Aries,small star of Draco near ecliptic pole,84° 20½′,star not on the list
+assertion-sbrahe-progymnasmata-erara-52f1a989679ffa573f37,brahe-progymnasmata-erara,212,historical_input,heel of foot of Gemini,small star of Draco near ecliptic pole,90° 37′,star not on the list
+assertion-sbrahe-progymnasmata-erara-cb0d4beee71798647233,brahe-progymnasmata-erara,212,historical_input,heel of foot of Gemini,small star of Draco near ecliptic pole,90° 37′,star not on the list
+assertion-sbrahe-progymnasmata-erara-348c685ad9c6f84b41e1,brahe-progymnasmata-erara,213,historical_input,small star of Draco near ecliptic pole,southern head of Gemini,81° 31⅚′,star not on the list
+assertion-sbrahe-progymnasmata-erara-360503d190d5944233e7,brahe-progymnasmata-erara,213,adopted_value,small star of Draco near ecliptic pole,Regulus,85° 9′,star not on the list
+assertion-sbrahe-progymnasmata-erara-516b8a0694b580a0b5d3,brahe-progymnasmata-erara,215,historical_input,Regulus,small star of Draco near ecliptic pole,85° 9′,star not on the list
+assertion-sbrahe-progymnasmata-erara-dd988b9fc83a830a8c20,brahe-progymnasmata-erara,215,adopted_value,Spica,small star of Draco near ecliptic pole,87° 6½′,star not on the list
+assertion-sbrahe-progymnasmata-erara-1601a0033494a6451b03,brahe-progymnasmata-erara,216,reduction,Regulus,small star of Draco near ecliptic pole,85° 8′ 59″,star not on the list
+assertion-sbrahe-progymnasmata-erara-13a26e8d08cfd0bad774,brahe-progymnasmata-erara,217,historical_input,Spica,small star of Draco near ecliptic pole,87° 6½′,star not on the list
+assertion-sbrahe-progymnasmata-erara-3b46f9d94e4cabc9c3f3,brahe-progymnasmata-erara,217,historical_input,small star of Draco near ecliptic pole,southern head of Gemini,81°31⅚′,star not on the list
+assertion-sbrahe-progymnasmata-erara-fc6bcda6ddb8a606bde1,brahe-progymnasmata-erara,217,reduction,southern head of Gemini,small star of Draco near ecliptic pole,81° 31′ 52″,star not on the list
+assertion-sbrahe-progymnasmata-erara-5ab4599e7621b1adb5e4,brahe-progymnasmata-erara,227,historical_input,first star of Aries,Aldebaran,38°.39′,star not on the list
+assertion-sbrahe-progymnasmata-erara-cda988c182b4aa82764e,brahe-progymnasmata-erara,227,historical_input,first star of Aries,first star in wing of Pegasus,40°.23½′,star not on the list
+assertion-sbrahe-progymnasmata-erara-0c6f0323db18701ef720,brahe-progymnasmata-erara,229,historical_input,third star in southern wing of Virgo,Regulus,40 22,star not on the list
+assertion-sbrahe-progymnasmata-erara-1c27a7b5612c50ed8b09,brahe-progymnasmata-erara,229,historical_input,northern Ass,Regulus,22 29½,star not on the list
+assertion-sbrahe-progymnasmata-erara-2662c80b5b4f84c03ac8,brahe-progymnasmata-erara,229,historical_input,northern Ass,bright foot of Gemini,30 4½,star not on the list
+assertion-sbrahe-progymnasmata-erara-376ebe2988f7b19d1b92,brahe-progymnasmata-erara,229,historical_input,third star in southern wing of Virgo,Spica,14 29¼,star not on the list
+assertion-sbrahe-progymnasmata-erara-89438534edace760d1f1,brahe-progymnasmata-erara,229,historical_input,northern eye of Taurus,bright foot of Gemini,30 48,star not on the list
+assertion-sbrahe-progymnasmata-erara-b74fb07d3ebbaf821507,brahe-progymnasmata-erara,229,historical_input,first star of Aries,first star in wing of Pegasus,40 23½,star not on the list
+assertion-sbrahe-progymnasmata-erara-be8e34db02d22cdd9834,brahe-progymnasmata-erara,229,historical_input,first star of Aries,Aldebaran,38 39,star not on the list
+assertion-sbrahe-progymnasmata-erara-de2f9b63fbd297bffeba,brahe-progymnasmata-erara,229,historical_input,bright star of neck of Leo,Vindemiatrix,40 3⅙,star not on the list
+assertion-sbrahe-progymnasmata-erara-ece093843d680bd4e480,brahe-progymnasmata-erara,229,historical_input,northern eye of Taurus,bright star of Aries,33 8½,star not on the list
+assertion-sbrahe-progymnasmata-erara-ffd1295e538c90d735e4,brahe-progymnasmata-erara,229,historical_input,bright star of neck of Leo,lower head of Gemini,35 59,star not on the list
+assertion-sbrahe-progymnasmata-erara-284818ee60e0668d832b,brahe-progymnasmata-erara,230,historical_input,bright star of knot of Pisces,first star in wing of Pegasus,43 23,star not on the list
+assertion-sbrahe-progymnasmata-erara-43d3ae2acd07c41a424d,brahe-progymnasmata-erara,230,historical_input,preceding star in tail of Capricorn,first star in wing of Pegasus,38 3½,star not on the list
+assertion-sbrahe-progymnasmata-erara-43f18f2efdb4c7e3801b,brahe-progymnasmata-erara,230,historical_input,Antares,middle star in head of Sagittarius,35 37½,star not on the list
+assertion-sbrahe-progymnasmata-erara-44cd4dbced8ccd53ecf4,brahe-progymnasmata-erara,230,historical_input,bright star of knot of Pisces,Aldebaran,40 13¾,star not on the list
+assertion-sbrahe-progymnasmata-erara-b277c6efb64f38442b55,brahe-progymnasmata-erara,230,historical_input,middle star in head of Sagittarius,right shoulder of Aquarius,48 59⅓,star not on the list
+assertion-sbrahe-progymnasmata-erara-b7b3f270484d99cb4ba9,brahe-progymnasmata-erara,230,historical_input,middle star in head of Sagittarius,Antares,35 37½,star not on the list
+assertion-sbrahe-progymnasmata-erara-f7861316fc7acd489f48,brahe-progymnasmata-erara,230,historical_input,preceding star in tail of Capricorn,upper horn of Capricorn,20 15¾,star not on the list
+assertion-v10-092b6566b5cfc3980962,tycho-oo-10,14,calibration,Canis Minor,heart of Leo,37° 0′,star not on the list
+assertion-v10-1b964798676810dd1199,tycho-oo-10,18,calibration,heart of Leo,middle star in neck of Leo,8 20,star not on the list
+assertion-v10-07df1a59487ce980add3,tycho-oo-10,20,historical_input,Spica,Arcturus,34 20,"quoted, reduced, or expected value"
+assertion-v10-5b4a7234d9c75a89f7b8,tycho-oo-10,20,reduction,Spica,Arcturus,33 2,"quoted, reduced, or expected value"
+assertion-v10-e659c55d9d8503a88897,tycho-oo-10,21,recorded_reading,tail of Leo,southern star in haunch of Leo,8^g^ 25′,star not on the list
+assertion-v10-d2a1a3d19353a917e42d,tycho-oo-10,22,recorded_reading,tail of Leo,back of Leo,8^g^ 25′,star not on the list
+assertion-v10-063ff25839b297a9b21e,tycho-oo-10,27,expected_calibration,Aldebaran,northern horn of Taurus,16 45,"quoted, reduced, or expected value"
+assertion-v10-2523a8670d3d0dd5a847,tycho-oo-10,27,calibration,middle star in neck of Leo,star behind heart in belly of Leo,10^g^ 58′,star not on the list
+assertion-v10-59ba84f1b4c9a459ccf8,tycho-oo-10,27,reduction,Aldebaran,northern horn of Taurus,16^g^ 53′,"quoted, reduced, or expected value"
+assertion-v10-964d14a8544f2e25746e,tycho-oo-10,27,reduction,Aldebaran,northern horn of Taurus,17 grad.,"quoted, reduced, or expected value"
+assertion-v10-00c925657e6e8ff91175,tycho-oo-10,29,expected_calibration,Aldebaran,northern horn of Taurus,is 16.45,"quoted, reduced, or expected value"
+assertion-v10-196f0ed8594262b16fc1,tycho-oo-10,29,calibration,one head of Gemini,other head of Gemini,4 31,star not on the list
+assertion-v10-4bebe2680c6c1f845089,tycho-oo-10,29,calibration,one head of Gemini,other head of Gemini,4 25,star not on the list
+assertion-v10-63160956bd2daaff4d16,tycho-oo-10,29,reduction,Aldebaran,northern horn of Taurus,was given as 16.53 parts,"quoted, reduced, or expected value"
+assertion-v10-84ace6c78f71c9ad23a5,tycho-oo-10,29,calibration,heart of Leo,little star below heart of Leo,two degrees,star not on the list
+assertion-v10-92fdb004b971fe7dfdbf,tycho-oo-10,29,calibration,heart of Leo,lowest star of Leo neck,4 45,star not on the list
+assertion-v10-ae01ef19715b775fce89,tycho-oo-10,29,calibration,heart of Leo,middle star in neck of Leo,11° 3′,star not on the list
+assertion-v10-d5793e1fffb1c0be6481,tycho-oo-10,29,reduction,Aldebaran,northern horn of Taurus,17.0 parts,"quoted, reduced, or expected value"
+assertion-v10-e587a45fcdbce320dbb5,tycho-oo-10,29,calibration,heart of Leo,middle star in neck of Leo,10° 58′,star not on the list
+assertion-v10-e93b3d02ea7182461b49,tycho-oo-10,29,calibration,heart of Leo,lowest star of Leo neck,4 49,star not on the list
+assertion-v10-addd13ed5cc5744b94c8,tycho-oo-10,30,calibration,heart of Leo,lowest star of Leo neck,4 43,star not on the list
+assertion-v10-cf6fe30ec304c559caaa,tycho-oo-10,48,recorded_reading,capram,Aldebaran,30^g^ 38′,star not on the list
+assertion-v10-79c1dbe200a49182fdca,tycho-oo-10,72,recorded_reading,more southerly star of right horn of Capricorn,bright star in head of Sagittarius,18 0,star not on the list
+assertion-v10-8c180aaa987240bd6830,tycho-oo-10,72,recorded_reading,second star of Aries,third star of Aries,4 1,star not on the list
+assertion-v10-e67259ddf37567dfa7c2,tycho-oo-10,72,recorded_reading,first star of Aries,second star of Aries,1 33,star not on the list
+assertion-v10-7a689908b5e38fd66b20,tycho-oo-10,73,recorded_reading,second star of Aries,third star of Aries,4 9′,star not on the list
+assertion-v10-b980d9103856b336aba7,tycho-oo-10,73,recorded_reading,first star of Aries,second star of Aries,1 38,star not on the list
+assertion-v10-40013cf72b5653ba9f56,tycho-oo-10,86,calibration,head of Medusa,Aldebaran,30.54⅔,no single complete date claim: no single complete date claim
+assertion-v10-cec89b19aaf1d26c7e7b,tycho-oo-10,86,calibration,head of Medusa,bright star of Aries,21.38½,no single complete date claim: no single complete date claim
+assertion-v10-337275204d61618ca198,tycho-oo-10,197,historical_input,upper foot of Erichthonius,southern head of Gemini,36 24,"quoted, reduced, or expected value"
+assertion-v10-429cb10f810ebea3690f,tycho-oo-10,197,historical_input,southern head of Gemini,heart of Leo,37 1,"quoted, reduced, or expected value"
+assertion-v10-9c1f743eb8614581bb74,tycho-oo-10,197,historical_input,Aldebaran,southern head of Gemini,45° 7′,"quoted, reduced, or expected value"
+assertion-v10-4caf21947bde677d183d,tycho-oo-10,198,printed_correction,lower foot of Erichthonius,heart of Leo,67° 20′ 10″,"quoted, reduced, or expected value"
+assertion-v10-55283c3f04579ecb0fc9,tycho-oo-10,198,historical_input,lower foot of Erichthonius,heart of Leo,67 20½,"quoted, reduced, or expected value"
+assertion-v10-42f5d04bae22a35af480,tycho-oo-10,243,calibration,upper head of Gemini,lower head of Gemini,4 31½,star not on the list
+assertion-v10-d3f585f3498e5fbc1a62,tycho-oo-10,248,recorded_reading,Gemini,lower head of Gemini,10 7⅔,star not on the list
+assertion-v10-65e5b8bc4a88f5f6baec,tycho-oo-10,286,historical_input,foot of Erichthonius,heart of Leo,67 20½,"quoted, reduced, or expected value"
+assertion-v10-938943ee06bad231fcb3,tycho-oo-10,286,historical_input,foot of Erichthonius,heart of Leo,67 20½,"quoted, reduced, or expected value"
+assertion-v11-303bd7341a65a095e46f,tycho-oo-11,182,calibration,third star in wing of Virgo,heart of Leo,40° 22⅙′,star not on the list
+assertion-v11-56e93ca6be2833b35992,tycho-oo-11,182,calibration,second star in wing of Virgo,third star in wing of Virgo,5° 31½′,star not on the list
+assertion-v11-78eff0bcecfc7d48ccea,tycho-oo-11,182,calibration,second star in wing of Virgo,heart of Leo,34° 58 1/12′,star not on the list
+assertion-v11-b5888a08ee983f0d488c,tycho-oo-11,182,calibration,third star in wing of Virgo,Spica,19° 15⅚′,star not on the list
+assertion-v11-e92110ab5327bcdb7acf,tycho-oo-11,182,calibration,second star in wing of Virgo,Spica,14° 29⅙′,star not on the list
+assertion-v11-4f0ddcc4fdb235caa99c,tycho-oo-11,331,calibration,preceding knee of Ophiuchus,Vulture,51° 51⅔′,star not on the list
+assertion-v11-69d2286e463c9dda8486,tycho-oo-11,331,calibration,preceding knee of Ophiuchus,Spica,47° 4′,star not on the list
+assertion-v11-8cf44ddcec4c76173f94,tycho-oo-11,331,calibration,preceding knee of Ophiuchus,Spica,47° 3½′,star not on the list
+assertion-v11-c7badd739f7283e1d887,tycho-oo-11,331,calibration,preceding knee of Ophiuchus,Vulture,51° 51′,star not on the list
+assertion-v11-1d29c74180e9d04b20fb,tycho-oo-11,341,historical_input,fixed star,head of Andromeda,27° 21½′,"quoted, reduced, or expected value"
+assertion-v11-2701e0b722875e4f065d,tycho-oo-11,341,historical_input,fixed star,head of Andromeda,25° 48⅚′,"quoted, reduced, or expected value"
+assertion-v11-30414a9c918a7123830e,tycho-oo-11,341,historical_input,fixed star,head of Andromeda,42° 44⅚′,"quoted, reduced, or expected value"
+assertion-v11-31a4fa776164dcba1edd,tycho-oo-11,341,historical_input,fixed star,head of Andromeda,42° 45½′,"quoted, reduced, or expected value"
+assertion-v11-356e52c258a36b483bae,tycho-oo-11,341,historical_input,fixed star,head of Andromeda,27° 7⅓′,"quoted, reduced, or expected value"
+assertion-v11-37a66a22cbb2b2f8377d,tycho-oo-11,341,historical_input,fixed star,head of Andromeda,40° 5′,"quoted, reduced, or expected value"
+assertion-v11-3c9e60c0b90656cf2709,tycho-oo-11,341,historical_input,fixed star,head of Andromeda,34° 31⅚′,"quoted, reduced, or expected value"
+assertion-v11-3f6126eb9410facb550f,tycho-oo-11,341,historical_input,fixed star,head of Andromeda,38° 31⅔′,"quoted, reduced, or expected value"
+assertion-v11-57aee2ccd6746c7eb6b9,tycho-oo-11,341,historical_input,fixed star,head of Andromeda,44° 3⅓′,"quoted, reduced, or expected value"
+assertion-v11-57f2938a0e94434c9f2e,tycho-oo-11,341,historical_input,fixed star,head of Andromeda,42° 27½′,"quoted, reduced, or expected value"
+assertion-v11-62dc6ea2e97df129d6a8,tycho-oo-11,341,historical_input,fixed star,head of Andromeda,38° 31′,"quoted, reduced, or expected value"
+assertion-v11-65db0bab06a2f3185612,tycho-oo-11,341,historical_input,fixed star,head of Andromeda,36° 1½′,"quoted, reduced, or expected value"
+assertion-v11-6cb216cea8ae5045e30f,tycho-oo-11,341,historical_input,fixed star,head of Andromeda,40° 4⅓′,"quoted, reduced, or expected value"
+assertion-v11-76de66774770a78ae0fe,tycho-oo-11,341,historical_input,fixed star,head of Andromeda,29° 11′,"quoted, reduced, or expected value"
+assertion-v11-7d43ec8e945cb4c066c7,tycho-oo-11,341,historical_input,fixed star,head of Andromeda,38° 30′,"quoted, reduced, or expected value"
+assertion-v11-7dcbb05ec917617712a8,tycho-oo-11,341,historical_input,fixed star,head of Andromeda,27° 21′,"quoted, reduced, or expected value"
+assertion-v11-8611881f1e46986b945e,tycho-oo-11,341,historical_input,fixed star,head of Andromeda,39° 12′,"quoted, reduced, or expected value"
+assertion-v11-893aab2219d1fb5ffc61,tycho-oo-11,341,historical_input,fixed star,head of Andromeda,25° 24½′,"quoted, reduced, or expected value"
+assertion-v11-9ef6dbb3016a270f82b4,tycho-oo-11,341,historical_input,fixed star,head of Andromeda,39° 49′,"quoted, reduced, or expected value"
+assertion-v11-a3dcb81125a3bc52042c,tycho-oo-11,341,historical_input,fixed star,head of Andromeda,30° 51′,"quoted, reduced, or expected value"
+assertion-v11-a64219b2d8350002fb23,tycho-oo-11,341,historical_input,fixed star,head of Andromeda,27° 7½′,"quoted, reduced, or expected value"
+assertion-v11-a688018268953acdb775,tycho-oo-11,341,historical_input,fixed star,head of Andromeda,27° 14¾′,"quoted, reduced, or expected value"
+assertion-v11-adb631e460390b0c35ac,tycho-oo-11,341,historical_input,fixed star,head of Andromeda,27° 15½′,"quoted, reduced, or expected value"
+assertion-v11-b3dc291fb9c10f38c977,tycho-oo-11,341,historical_input,fixed star,head of Andromeda,42° 28′,"quoted, reduced, or expected value"
+assertion-v11-b7e9421a4c4cd047a86f,tycho-oo-11,341,historical_input,fixed star,head of Andromeda,36° 2′,"quoted, reduced, or expected value"
+assertion-v11-b88d05ed6f5c20183476,tycho-oo-11,341,historical_input,fixed star,eye of Taurus,28° 7′,"quoted, reduced, or expected value"
+assertion-v11-bddc3598217f1f8b7bca,tycho-oo-11,341,historical_input,fixed star,head of Andromeda,25° 49′,"quoted, reduced, or expected value"
+assertion-v11-d6a3964702750a38c173,tycho-oo-11,341,historical_input,fixed star,head of Andromeda,30° 50⅚′,"quoted, reduced, or expected value"
+assertion-v11-d8b36c25bb86c9cbc987,tycho-oo-11,341,historical_input,fixed star,head of Andromeda,38° 31′,"quoted, reduced, or expected value"
+assertion-v11-e32787db79966c62bc7e,tycho-oo-11,341,historical_input,fixed star,head of Andromeda,29° 10⅙′,"quoted, reduced, or expected value"
+assertion-v11-fd6b312d5ad95bb0d0c8,tycho-oo-11,341,historical_input,fixed star,head of Andromeda,34° 32⅔′,"quoted, reduced, or expected value"
+assertion-v11-0a43dbe24d0c467233f9,tycho-oo-11,354,historical_input,fixed star,lower head of Gemini,34° 11′,"quoted, reduced, or expected value"
+assertion-v11-0ecc4b5fbf2189369459,tycho-oo-11,354,historical_input,fixed star,lower head of Gemini,28° 18½′,"quoted, reduced, or expected value"
+assertion-v11-2f70e1469e6af1c87d6f,tycho-oo-11,354,historical_input,fixed star,lower head of Gemini,43° 5⅙′,"quoted, reduced, or expected value"
+assertion-v11-306ec6222bd4a3848a6e,tycho-oo-11,354,historical_input,fixed star,lower head of Gemini,54° 6′,"quoted, reduced, or expected value"
+assertion-v11-353bce8870cae5080bb0,tycho-oo-11,354,historical_input,fixed star,lower head of Gemini,53° 34′,"quoted, reduced, or expected value"
+assertion-v11-3687d040db579a16d4c7,tycho-oo-11,354,historical_input,fixed star,lower head of Gemini,28° 18¾′,"quoted, reduced, or expected value"
+assertion-v11-4b2be0db7a1c61058452,tycho-oo-11,354,historical_input,fixed star,lower head of Gemini,24° 23½′,"quoted, reduced, or expected value"
+assertion-v11-5b152e2e5ebe636e9861,tycho-oo-11,354,historical_input,fixed star,lower head of Gemini,53° 34½′,"quoted, reduced, or expected value"
+assertion-v11-5bee162f5a727f2d1e30,tycho-oo-11,354,historical_input,fixed star,lower head of Gemini,55° 41′,"quoted, reduced, or expected value"
+assertion-v11-5d1b00af5910624ba947,tycho-oo-11,354,historical_input,fixed star,lower head of Gemini,35° 58⅚′,"quoted, reduced, or expected value"
+assertion-v11-7e56edff9094a854aa4a,tycho-oo-11,354,historical_input,fixed star,lower head of Gemini,37° 58′,"quoted, reduced, or expected value"
+assertion-v11-86fefc85d2305c2bf2ca,tycho-oo-11,354,historical_input,fixed star,lower head of Gemini,54° 5¾′,"quoted, reduced, or expected value"
+assertion-v11-978a19348a5daee3b875,tycho-oo-11,354,historical_input,fixed star,lower head of Gemini,51° 20½′,"quoted, reduced, or expected value"
+assertion-v11-97d2a0fd08368b556aa1,tycho-oo-11,354,historical_input,fixed star,lower head of Gemini,55° 41⅓′,"quoted, reduced, or expected value"
+assertion-v11-994274a8cad97d2d7b77,tycho-oo-11,354,historical_input,fixed star,lower head of Gemini,30° 25′,"quoted, reduced, or expected value"
+assertion-v11-a8e60f5c4bb39251c2c5,tycho-oo-11,354,historical_input,fixed star,lower head of Gemini,27° 17′,"quoted, reduced, or expected value"
+assertion-v11-b2ad77be63ec8778739e,tycho-oo-11,354,historical_input,fixed star,lower head of Gemini,35° 59′,"quoted, reduced, or expected value"
+assertion-v11-c366025b6a5c67fe91ad,tycho-oo-11,354,historical_input,fixed star,lower head of Gemini,24° 37′,"quoted, reduced, or expected value"
+assertion-v11-c49bebb29a7cbc81422d,tycho-oo-11,354,historical_input,fixed star,lower head of Gemini,24° 23′,"quoted, reduced, or expected value"
+assertion-v11-d3802db51b1c8479603b,tycho-oo-11,354,historical_input,fixed star,lower head of Gemini,30° 25⅙′,"quoted, reduced, or expected value"
+assertion-v11-d8e0edcc954c535e32cc,tycho-oo-11,354,historical_input,fixed star,lower head of Gemini,51° 20¼′,"quoted, reduced, or expected value"
+assertion-v11-d9e958c045d2c07202d0,tycho-oo-11,354,historical_input,fixed star,lower head of Gemini,22° 3′,"quoted, reduced, or expected value"
+assertion-v11-dbf18745bc7e1e2efa3f,tycho-oo-11,354,historical_input,fixed star,lower head of Gemini,37° 0′,"quoted, reduced, or expected value"
+assertion-v11-dc1bbc6cadee52739cd5,tycho-oo-11,354,historical_input,fixed star,lower head of Gemini,24° 37½′,"quoted, reduced, or expected value"
+assertion-v11-def0e26eaddc039ea8a5,tycho-oo-11,354,historical_input,fixed star,lower head of Gemini,37° 20′,"quoted, reduced, or expected value"
+assertion-v11-e1d9bb755300f23a364b,tycho-oo-11,354,historical_input,fixed star,lower head of Gemini,43° 5′,"quoted, reduced, or expected value"
+assertion-v11-e598a31bc1c3524ba097,tycho-oo-11,354,historical_input,fixed star,lower head of Gemini,27° 16⅚′,"quoted, reduced, or expected value"
+assertion-v11-f1b3528ced48e7aacb61,tycho-oo-11,354,historical_input,fixed star,lower head of Gemini,22° 2¾′,"quoted, reduced, or expected value"
+assertion-v11-03246dc77cdffe2f4506,tycho-oo-11,358,historical_input,fixed star,northern scale-pan of Libra,41° 22′,"quoted, reduced, or expected value"
+assertion-v11-16bd4c76d7f36215da3a,tycho-oo-11,358,historical_input,fixed star,northern scale-pan of Libra,26° 13¾′,"quoted, reduced, or expected value"
+assertion-v11-19c644d783f72bfd7877,tycho-oo-11,358,historical_input,fixed star,northern scale-pan of Libra,26° 13′,"quoted, reduced, or expected value"
+assertion-v11-2206872a4683cbe743fa,tycho-oo-11,358,historical_input,fixed star,northern scale-pan of Libra,41° 21½′,"quoted, reduced, or expected value"
+assertion-v11-283a59623596d33e0f95,tycho-oo-11,358,historical_input,fixed star,northern scale-pan of Libra,51° 25′,"quoted, reduced, or expected value"
+assertion-v11-2919acbce358a77db769,tycho-oo-11,358,historical_input,fixed star,northern scale-pan of Libra,37° 26½′,"quoted, reduced, or expected value"
+assertion-v11-35620bfdf79dec23dc3e,tycho-oo-11,358,historical_input,fixed star,northern scale-pan of Libra,43° 18⅓′,"quoted, reduced, or expected value"
+assertion-v11-35f8854032bc1ddf991a,tycho-oo-11,358,historical_input,fixed star,northern scale-pan of Libra,39° 23¾′,"quoted, reduced, or expected value"
+assertion-v11-39e480f6d1d76f3eae08,tycho-oo-11,358,historical_input,fixed star,northern scale-pan of Libra,50° 49¼′,"quoted, reduced, or expected value"
+assertion-v11-43683316f47d04c7766a,tycho-oo-11,358,historical_input,fixed star,northern scale-pan of Libra,55° 36¾′,"quoted, reduced, or expected value"
+assertion-v11-5201be093531347a43d6,tycho-oo-11,358,historical_input,fixed star,northern scale-pan of Libra,52° 40½′,"quoted, reduced, or expected value"
+assertion-v11-5c0e65578630c26ddf25,tycho-oo-11,358,historical_input,fixed star,northern scale-pan of Libra,50° 49′,"quoted, reduced, or expected value"
+assertion-v11-5d6e13c8c5ca50c68e10,tycho-oo-11,358,historical_input,fixed star,northern scale-pan of Libra,31° 43½′,"quoted, reduced, or expected value"
+assertion-v11-6fc4e88a4b90ee81631c,tycho-oo-11,358,historical_input,fixed star,northern scale-pan of Libra,51° 25⅓′,"quoted, reduced, or expected value"
+assertion-v11-758d7e15638c2419b876,tycho-oo-11,358,historical_input,fixed star,northern scale-pan of Libra,48° 57¾′,"quoted, reduced, or expected value"
+assertion-v11-81d8e2a555d5812ca2ca,tycho-oo-11,358,historical_input,fixed star,northern scale-pan of Libra,44° 55⅙′,"quoted, reduced, or expected value"
+assertion-v11-82d13f0e138af2fb5925,tycho-oo-11,358,historical_input,fixed star,northern scale-pan of Libra,55° 0′,"quoted, reduced, or expected value"
+assertion-v11-84d3aa712847451a3280,tycho-oo-11,358,historical_input,fixed star,northern scale-pan of Libra,48° 57′,"quoted, reduced, or expected value"
+assertion-v11-88649b616d79d68043f9,tycho-oo-11,358,historical_input,fixed star,northern scale-pan of Libra,31° 43¾′,"quoted, reduced, or expected value"
+assertion-v11-932b2833d1ca35d96f30,tycho-oo-11,358,historical_input,fixed star,northern scale-pan of Libra,45° 47½′,"quoted, reduced, or expected value"
+assertion-v11-9bd2474330e64d428481,tycho-oo-11,358,historical_input,fixed star,northern scale-pan of Libra,45° 47¼′,"quoted, reduced, or expected value"
+assertion-v11-aaf0be5ac04a6fa682ec,tycho-oo-11,358,historical_input,fixed star,northern scale-pan of Libra,39° 23½′,"quoted, reduced, or expected value"
+assertion-v11-c224df9d2d3ba5b0915d,tycho-oo-11,358,historical_input,fixed star,northern scale-pan of Libra,37° 26′,"quoted, reduced, or expected value"
+assertion-v11-c9c29aff3a13ea301cf8,tycho-oo-11,358,historical_input,fixed star,northern scale-pan of Libra,55° 36½′,"quoted, reduced, or expected value"
+assertion-v11-cccef2b50c830aeb8f95,tycho-oo-11,358,historical_input,fixed star,northern scale-pan of Libra,51° 2¾′,"quoted, reduced, or expected value"
+assertion-v11-d3293736b328d81d26e9,tycho-oo-11,358,historical_input,fixed star,northern scale-pan of Libra,44° 55′,"quoted, reduced, or expected value"
+assertion-v11-d4c61f0f3dd571f5f824,tycho-oo-11,358,historical_input,fixed star,northern scale-pan of Libra,51° 2¼′,"quoted, reduced, or expected value"
+assertion-v11-d7de0dd7b445ee04f043,tycho-oo-11,358,historical_input,fixed star,northern scale-pan of Libra,43° 18½′,"quoted, reduced, or expected value"
+assertion-v11-d87648e83e6229cbf0a0,tycho-oo-11,358,historical_input,fixed star,northern scale-pan of Libra,54° 59½′,"quoted, reduced, or expected value"
+assertion-v11-000fd09d7afc0cc84bad,tycho-oo-11,359,historical_input,fixed star,northern scale-pan of Libra,21° 43¾′,"quoted, reduced, or expected value"
+assertion-v11-0e8ebd1fc36f218f495d,tycho-oo-11,359,historical_input,fixed star,northern scale-pan of Libra,35° 17½′,"quoted, reduced, or expected value"
+assertion-v11-112cf31e69f2fb94fe2b,tycho-oo-11,359,historical_input,fixed star,northern scale-pan of Libra,34° 36′,"quoted, reduced, or expected value"
+assertion-v11-1ad128f412d7ae25e871,tycho-oo-11,359,historical_input,fixed star,northern scale-pan of Libra,34° 35′,"quoted, reduced, or expected value"
+assertion-v11-1e2da4268cd16a04c46b,tycho-oo-11,359,historical_input,fixed star,northern scale-pan of Libra,33° 15½′,"quoted, reduced, or expected value"
+assertion-v11-2465c73b7a51bacc3d48,tycho-oo-11,359,historical_input,fixed star,northern scale-pan of Libra,25° 39′,"quoted, reduced, or expected value"
+assertion-v11-2d4a8832edeefba1a8ed,tycho-oo-11,359,historical_input,fixed star,northern scale-pan of Libra,26° 57′,"quoted, reduced, or expected value"
+assertion-v11-2e916b36fe865a37a100,tycho-oo-11,359,historical_input,fixed star,northern scale-pan of Libra,25° 40′,"quoted, reduced, or expected value"
+assertion-v11-3b3491dca6a35e5a180c,tycho-oo-11,359,historical_input,fixed star,northern scale-pan of Libra,21° 54¾′,"quoted, reduced, or expected value"
+assertion-v11-74865d803227ff5f59e4,tycho-oo-11,359,historical_input,fixed star,northern scale-pan of Libra,21° 54′,"quoted, reduced, or expected value"
+assertion-v11-77010b0ddedc3de86ea4,tycho-oo-11,359,historical_input,fixed star,northern scale-pan of Libra,28° 45′,"quoted, reduced, or expected value"
+assertion-v11-a24223cad0dca480b56a,tycho-oo-11,359,historical_input,fixed star,northern scale-pan of Libra,41° 52¼′,"quoted, reduced, or expected value"
+assertion-v11-ba7ba44d2fd9b5ab0a44,tycho-oo-11,359,historical_input,fixed star,northern scale-pan of Libra,23° 33′,"quoted, reduced, or expected value"
+assertion-v11-c2a44f2794a6801e21b8,tycho-oo-11,359,historical_input,fixed star,northern scale-pan of Libra,39° 9⅙′,"quoted, reduced, or expected value"
+assertion-v11-c30e4bad5c92ca4d0f26,tycho-oo-11,359,historical_input,fixed star,northern scale-pan of Libra,23° 34′,"quoted, reduced, or expected value"
+assertion-v11-c3bb61001e6d20c67fdf,tycho-oo-11,359,historical_input,fixed star,northern scale-pan of Libra,41° 51½′,"quoted, reduced, or expected value"
+assertion-v11-d877a3a88d82323b2a71,tycho-oo-11,359,historical_input,fixed star,northern scale-pan of Libra,26° 56¾′,"quoted, reduced, or expected value"
+assertion-v11-ea8b705b0ed609dcdf1e,tycho-oo-11,359,historical_input,fixed star,northern scale-pan of Libra,35° 17¾′,"quoted, reduced, or expected value"
+assertion-v11-fa126772c98fe026f638,tycho-oo-11,359,historical_input,fixed star,northern scale-pan of Libra,39° 9′,"quoted, reduced, or expected value"
+assertion-v11-fff820b5962c5bd6d256,tycho-oo-11,359,historical_input,fixed star,northern scale-pan of Libra,33° 16′,"quoted, reduced, or expected value"
+assertion-v11-056d009f6d3887754a35,tycho-oo-11,365,historical_input,fixed star,lower horn of Capricorn,22° 46⅚′,"quoted, reduced, or expected value"
+assertion-v11-1117d6916b8f38b29e8b,tycho-oo-11,365,historical_input,fixed star,lower horn of Capricorn,12° 19′,"quoted, reduced, or expected value"
+assertion-v11-1a0421b6efaac87da5d2,tycho-oo-11,365,historical_input,fixed star,lower horn of Capricorn,15° 29½′,"quoted, reduced, or expected value"
+assertion-v11-1f823ab030d8c3c5f92f,tycho-oo-11,365,historical_input,fixed star,lower horn of Capricorn,28° 14′,"quoted, reduced, or expected value"
+assertion-v11-26d0901fac2766a01342,tycho-oo-11,365,historical_input,fixed star,lower horn of Capricorn,15° 30′,"quoted, reduced, or expected value"
+assertion-v11-334e7c95c18d166bec56,tycho-oo-11,365,historical_input,fixed star,lower horn of Capricorn,29° 13⅔′,"quoted, reduced, or expected value"
+assertion-v11-3c4269c6662f02d34c93,tycho-oo-11,365,historical_input,fixed star,lower horn of Capricorn,20° 49′,"quoted, reduced, or expected value"
+assertion-v11-755ae6cc49a911144de0,tycho-oo-11,365,historical_input,fixed star,lower horn of Capricorn,20° 16⅙′,"quoted, reduced, or expected value"
+assertion-v11-815d338fab184c04d5c0,tycho-oo-11,365,historical_input,fixed star,lower horn of Capricorn,25° 33½′,"quoted, reduced, or expected value"
+assertion-v11-85ece3e5769a419d467a,tycho-oo-11,365,historical_input,fixed star,lower horn of Capricorn,22° 47′,"quoted, reduced, or expected value"
+assertion-v11-95575001aad7b0308c7c,tycho-oo-11,365,historical_input,fixed star,lower horn of Capricorn,12° 18′,"quoted, reduced, or expected value"
+assertion-v11-a6a11579008b2ad942fa,tycho-oo-11,365,historical_input,fixed star,lower horn of Capricorn,20° 15⅚′,"quoted, reduced, or expected value"
+assertion-v11-af1bc2d6b1fce6cf9321,tycho-oo-11,365,historical_input,fixed star,lower horn of Capricorn,20° 3¾′,"quoted, reduced, or expected value"
+assertion-v11-ca4a5aa5864fc9b09970,tycho-oo-11,365,historical_input,fixed star,lower horn of Capricorn,29° 13′,"quoted, reduced, or expected value"
+assertion-v11-d643dabc743e75fb1f8f,tycho-oo-11,365,historical_input,fixed star,lower horn of Capricorn,28° 13½′,"quoted, reduced, or expected value"
+assertion-v11-dc86ad955029b05daee2,tycho-oo-11,365,historical_input,fixed star,lower horn of Capricorn,20° 4⅙′,"quoted, reduced, or expected value"
+assertion-v11-f0dde6b926f4a3b12ccc,tycho-oo-11,365,historical_input,fixed star,lower horn of Capricorn,20° 49¾′,"quoted, reduced, or expected value"
+assertion-v11-fb071acb173326cac4cc,tycho-oo-11,365,historical_input,fixed star,lower horn of Capricorn,25° 34′,"quoted, reduced, or expected value"
+assertion-v12-8193f933bad92e3682ef,tycho-oo-12,143,historical_input,Vulture,head of Ophiuchus,33° 30½′,"quoted, reduced, or expected value"
+assertion-v12-4b8084cf9ef73bbdf4fa,tycho-oo-12,148,reduction,Vulture,northern scale-pan of Libra,70° 27′,"quoted, reduced, or expected value"
+assertion-v12-63d1383df8c159427bc5,tycho-oo-12,148,reduction,Vulture,heart of Scorpio,60 8 53″,"quoted, reduced, or expected value"
+assertion-v12-d7cc6779bee4c2586d79,tycho-oo-12,148,reduction,Vulture,heart of Scorpio,60° 9′,"quoted, reduced, or expected value"
+assertion-v12-1dc9682f1c3d0379cd97,tycho-oo-12,157,recorded_reading,Greater Dog,forefoot of the Greater Dog,5° 35⅙′,star not on the list
+assertion-v12-79454b2dbb3c42654acf,tycho-oo-12,157,recorded_reading,Greater Dog,forefoot of the Greater Dog,5° 35′,star not on the list
+assertion-v12-4bdaf4da7e384e792035,tycho-oo-12,288,calibration,mouth of Pegasus,outermost star in wing of Pegasus,36° 41⅔′,star not on the list
+assertion-v12-50e786861a4db62288d7,tycho-oo-12,288,calibration,mouth of Pegasus,outermost star in wing of Pegasus,36° 42′,star not on the list
+assertion-v12-762856c5d78a44668887,tycho-oo-12,348,reduction,Spica,heart of Scorpio,45° 56⅙′,"quoted, reduced, or expected value"
+assertion-v12-6523212d85f9a2602149,tycho-oo-12,396,recorded_reading,heart of Leo,Lesser Dog,37° 19¾′,star not on the list
+assertion-v12-f9f0aef1b12a03167f5d,tycho-oo-12,396,recorded_reading,heart of Leo,Lesser Dog,37° 19⅓′,star not on the list
+assertion-v12-6f85e5cbb143af065a3a,tycho-oo-12,431,historical_input,mouth of Pegasus,Vulture,28° 1¼′,"quoted, reduced, or expected value"
+assertion-v12-193126a086847cfe2a7b,tycho-oo-12,432,historical_input,mouth of Pegasus,Vulture,28° 1¼′,"quoted, reduced, or expected value"
+assertion-v12-e81a4db4c581ea51110c,tycho-oo-12,432,historical_input,mouth of Pegasus,Vulture,28° 3′ 50″,"quoted, reduced, or expected value"
+assertion-v13-0af0af581bd17ca1eced,tycho-oo-13,106,calibration,northern head of Gemini,southern head of Gemini,4 10,star not on the list
+assertion-v13-75217861f339194a7e65,tycho-oo-13,106,historical_input,left shoulder of Orion,right shoulder of Orion,7 30⅔,"quoted, reduced, or expected value"
+assertion-v13-6ebf076987534cd033f9,tycho-oo-13,111,calibration,one shoulder of Orion,other shoulder of Orion,7 26,star not on the list
+assertion-v13-a3a80460a1196faf439c,tycho-oo-13,112,calibration,one shoulder of Orion,other shoulder of Orion,G. 7 M. 27½,star not on the list
+assertion-v13-452967331963ac7ca7ab,tycho-oo-13,144,calibration,Aldebaran,Canis Minor,46 22¼,star not on the list
+assertion-v13-80a36091c55b33d5e108,tycho-oo-13,144,calibration,Aldebaran,bright star of Aries,0 32⅙,value is not exact
+assertion-v13-bc5af7c1dfa4a6781ab3,tycho-oo-13,144,calibration,Aldebaran,bright star of Aries,0 32¼,value is not exact
+assertion-v13-f9e0c3e76ee3943583b9,tycho-oo-13,144,calibration,Aldebaran,Canis Minor,46 22½,star not on the list
+assertion-v13-3421b6ebdcc3a5173185,tycho-oo-13,145,recorded_reading,second star at arrow tip of Sagittarius,eastern star in head of Sagittarius,15° 30^M^,star not on the list
+assertion-v13-81d6334c4f6fa3924a25,tycho-oo-13,145,source_alternative,first star at arrow tip of Sagittarius,eastern star in head of Sagittarius,30^M^,"quoted, reduced, or expected value"
+assertion-v13-a0cd30503b799bba2138,tycho-oo-13,145,recorded_reading,first star at arrow tip of Sagittarius,eastern star in head of Sagittarius,16° 28^M^,star not on the list
+assertion-v13-a51538cbed48aaa6d92b,tycho-oo-13,220,expected_calibration,heart of Leo,lower head of Gemini,36 59⅔,"quoted, reduced, or expected value"
+assertion-v13-eaf2ffdd66a4574eae0b,tycho-oo-13,220,calibration,heart of Leo,Canis Minor,37 18,star not on the list
+assertion-v13-fdafcd5aed8053c858bb,tycho-oo-13,220,expected_calibration,heart of Leo,Canis Minor,37 19½,"quoted, reduced, or expected value"
+assertion-v13-88a7d82e123276f74a3e,tycho-oo-13,223,expected_calibration,Aldebaran,bright foot of Gemini,29 9,"quoted, reduced, or expected value"
+assertion-v13-f2d5aa7ca1c2e43c4dd5,tycho-oo-13,309,recorded_reading,first star in neck of Pegasus,middle star in neck of Pegasus,7 37,star not on the list

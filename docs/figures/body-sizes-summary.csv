@@ -1,0 +1,27 @@
+quantity,value,unit,basis
+bodies,14,count,"the Sun, the Moon, five planets, six orders of stars, the new star"
+largest printed less recomputed diameter apart from Jupiter,3.5,percent,Mercury
+Jupiter's printed less recomputed diameter,50.4,percent,"12 to 5 beside 2¾′ at 3,990 semidiameters"
+distance at which Jupiter's two diameters agree,6000,semidiameter of the Earth,12 to 5 and 2¾′
+that distance in distances of the Sun,5.218,,"the Sun at 1,150 semidiameters"
+Jupiter's printed distance in distances of the Sun,3.470,,"3,990 over 1,150"
+modern mean distance of Jupiter in distances of the Sun,5.203,,
+Mars in distances of the Sun,1.517,,
+modern mean distance of Mars in distances of the Sun,1.524,,
+Saturn in distances of the Sun,9.174,,
+modern mean distance of Saturn in distances of the Sun,9.537,,
+the Sun's distance,1150,semidiameter of the Earth,printed
+modern distance of the Sun,23454.79,semidiameter of the Earth,
+modern over printed distance of the Sun,20.40,,
+the Moon's distance,60,semidiameter of the Earth,printed
+modern mean distance of the Moon,60.27,semidiameter of the Earth,
+the Moon's modern apparent diameter at 60 semidiameters,1872.9,arcsecond,
+the Sun's diameter in diameters of the Moon,17.99,,from the two printed ratios
+modern diameter of the Sun in diameters of the Moon,400.4,,
+least apparent diameter of a planet over the modern one,4.45,,
+greatest apparent diameter of a planet over the modern one,19.32,,
+least true diameter of a planet over the modern one,0.22,,printed ratios
+greatest true diameter of a planet over the modern one,0.98,,printed ratios
+the Sun's modern apparent diameter at its greatest distance,1886.6,arcsecond,eccentricity 0.0169
+the Sun's modern apparent diameter at its least distance,1951.4,arcsecond,eccentricity 0.0169
+the Sun's modern apparent diameter at its mean distance,1918.5,arcsecond,

@@ -1,0 +1,50 @@
+example,quantity,printed,printed_value,recomputed,difference,unit
+1587,anomaly of the equinox,6 | 15 | 13 | 20,702800,702799,-1,arcsec
+1587,inequality of the equinox,7 | 14,434,430,-4,arcsec
+1587,simple motion of the Sun,10 | 4 | 37 | 27,1096647,1096646,-1,arcsec
+1587,anomaly of the Sun,6 | 29 | 16 | 18,753378,753403,25,arcsec
+1587,equation of the Sun,1 | 1 | 57,3717,3718,1,arcsec
+1587,place of the Sun from the mean equinox,10 | 5 | 39 | 24,1100364,1100364,0,arcsec
+1587,mean longitude of Mars,5 | 4 | 41 | 22,556882,556885,3,arcsec
+1587,anomaly of Mars,0 | 6 | 24 | 20,23060,22608,-452,arcsec
+1587,equation of the eccentric,1 | 4 | 3,3843,3768,-75,arcsec
+1587,distance from the center,1110680,1110680,1110817,137,parts
+1587,place on the eccentric,5 | 3 | 37 | 19,553039,553117,78,arcsec
+1587,anomaly of the annual orb,5 | 2 | 2 | 5,547325,547248,-77,arcsec
+1587,addition to the semidiameter,27263,27263,27402,139,parts
+1587,semidiameter of the annual orb,657538,657538,657677,139,parts
+1587,equation of the annual orb,30°11⅔′,108700,108758,58,arcsec
+1587,longitude from the mean equinox,6s3°48′59″,661739,661874,135,arcsec
+1587,longitude within Libra,3°56′13″,14173,14304,131,arcsec
+1587,northern node,1 | 16 | 41,168060,168058,-2,arcsec
+1587,latitude by his table,3 | 8⅙ N.,11290,11419,129,arcsec
+1587,"observed longitude within Libra, and theory with 630,275",,14400,14304,-96,arcsec
+1587,"observed longitude within Libra, and theory with 631,000",,14400,14511,111,arcsec
+1587,"observed longitude within Libra, and DE441",,14400,14528,128,arcsec
+1587,"observed latitude, and theory",,11580,11419,-161,arcsec
+1587,"observed latitude, and DE441",,11580,11502,-78,arcsec
+1594,mean longitude from the true equinox,0 | 48 | 23 | 30,174210,174183,-27,arcsec
+1594,anomaly of Mars,4 | 19 | 42 | 20,934940,934936,-4,arcsec
+1594,equation of the eccentric,10 | 33 | 30,38010,37975,-35,arcsec
+1594,place on the eccentric,58 | 57 | 0,212220,212158,-62,arcsec
+1594,place of the Sun within Capricorn,23 | 30 | 40,84640,84551,-89,arcsec
+1594,anomaly of the annual orb,3 | 54 | 33 | 40,844420,844393,-27,arcsec
+1594,distance from the center,9969763,9969763,9969565,-198,parts
+1594,"semidiameter from the observation, and by the rule with 630,275",,647380,643826,-3554,parts
+1594,"semidiameter from the observation, and by the rule with 631,000",,647380,644551,-2829,parts
+1594,"observed longitude within Aries, and theory with 630,275",,67080,67915,835,arcsec
+1594,"observed longitude within Aries, and theory with 631,000",,67080,67732,652,arcsec
+1594,"observed longitude within Aries, and DE441",,67080,66989,-91,arcsec
+1613,mean longitude from the true equinox,4 | 7 | 34 | 0,459240,459281,41,arcsec
+1613,anomaly of Mars,11 | 8 | 27 | 40,1218460,1218542,82,arcsec
+1613,place of the Sun,0 | 14 | 31 | 20,52280,52228,-52,arcsec
+1613,true anomaly of the Sun,9 | 8 | 42 | 0,1003320,1002866,-454,arcsec
+1613,equation of the eccentric,3°31½′,12690,12700,10,arcsec
+1613,place on the eccentric,4 sig. 11°5½′,471930,471982,52,arcsec
+1613,distance from the center,"1,105,305",1105305,1105639,334,parts
+1613,semidiameter of the annual orb,669018,669018,668995,-23,parts
+1613,equation of the annual orb,36°35¼′,131715,131681,-34,arcsec
+1613,longitude within Cancer,4°30¼′,16215,16300,85,arcsec
+1613,"observed longitude within Cancer, and theory with 630,275",,16290,16300,10,arcsec
+1613,"observed longitude within Cancer, and theory with 631,000",,16290,16153,-137,arcsec
+1613,"observed longitude within Cancer, and DE441",,16290,16183,-107,arcsec

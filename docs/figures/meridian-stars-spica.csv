@@ -1,0 +1,5 @@
+quantity,tycho_arcsec,log_arcsec,log_rows,modern_arcsec,tycho_minus_modern_arcsec
+meridian altitude of Spica,90535.0,90530.0,6,90553.2,-18.2
+pole altitude,201285.0,,,201268.3,16.7
+refraction taken off,0.0,,,126.4,-126.4
+declination of Spica,-32180.0,,,-32304.9,124.9

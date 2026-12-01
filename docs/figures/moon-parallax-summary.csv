@@ -1,0 +1,10 @@
+set,rows,dates,dates_below_de441,log_minus_de441_median_arcmin,log_minus_de441_mean_arcmin,log_minus_de441_error_arcmin,log_minus_de441_rms_arcmin,horizontal_de441_mean_arcmin,horizontal_log_mean_arcmin,horizontal_log_error_arcmin,ratio_mean,ratio_error
+every kept row,142,17,13,-2.76,-2.13,0.76,4.23,57.05,59.63,1.19,1.0444,0.0155
+upper limb,49,5,5,-2.96,-3.00,0.75,4.40,58.05,62.05,1.88,1.0682,0.0140
+upper terminator,22,3,3,-2.42,-2.03,0.57,2.92,55.16,57.97,1.01,1.0509,0.0157
+upper horn,47,9,7,-3.14,-2.66,0.87,4.54,57.22,60.26,0.75,1.0539,0.0166
+lower limb,11,3,1,1.11,1.39,2.72,5.47,55.16,53.44,3.92,0.9671,0.0565
+lower terminator,1,1,0,0.97,0.97,,0.97,54.45,53.47,,0.9820,
+lower horn,12,2,1,-2.89,-2.89,3.81,3.03,59.06,62.14,4.06,1.0522,0.0700
+east of the meridian,72,9,9,-3.14,-3.69,0.57,4.35,56.94,61.38,1.28,1.0774,0.0099
+west of the meridian,70,9,5,-0.96,-0.64,1.14,4.11,57.57,58.51,1.90,1.0147,0.0239

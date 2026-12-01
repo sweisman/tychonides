@@ -1,0 +1,48 @@
+id,printed_page,role,first,second,first_hip,second_hip,pair,expression,separation_arcseconds_exact
+assertion-sbrahe-progymnasmata-erara-44997c5a0f9a8d652185,195,historical_input,Spica,Flying Vulture,65474,97649,"alf Vir, alf Aql",97 | 50,352200
+assertion-sbrahe-progymnasmata-erara-5c8af69d175e5123aea6,195,historical_input,bright star of Aries,southern head of Gemini,9884,37826,"alf Ari, bet Gem",74° 45 ½′,269130
+assertion-sbrahe-progymnasmata-erara-60d766e08c88d24561d0,195,historical_input,southern head of Gemini,Spica,37826,65474,"bet Gem, alf Vir",90 | 46 ⅓,326780
+assertion-sbrahe-progymnasmata-erara-8cf6b2a65603ede8cb48,195,historical_input,bright star of Aries,Flying Vulture,9884,97649,"alf Ari, alf Aql",90 | 15,324900
+assertion-sbrahe-progymnasmata-erara-ef2df861e84c29bc948a,197,historical_input,Spica,Flying Vulture,65474,97649,"alf Vir, alf Aql",97° 50′,352200
+assertion-sbrahe-progymnasmata-erara-016307024ac4ca11e646,198,historical_input,Regulus,Spica,49669,65474,"alf Leo, alf Vir",54° 2′,194520
+assertion-sbrahe-progymnasmata-erara-0c45bbce77201343f809,198,historical_input,Flying Vulture,first star in wing of Pegasus,97649,113963,"alf Aql, alf Peg",47° 49⅔′,172180
+assertion-sbrahe-progymnasmata-erara-439fd7655d38532196f9,198,historical_input,Spica,Flying Vulture,65474,97649,"alf Vir, alf Aql",97° 50′,352200
+assertion-sbrahe-progymnasmata-erara-5ccb765de95719f28cfa,198,historical_input,bright star of Aries,first star in wing of Pegasus,9884,113963,"alf Ari, alf Peg",34° 37¼′,124635
+assertion-sbrahe-progymnasmata-erara-fe5d87fae554579f2a11,198,historical_input,bright star of Aries,heel of foot of Gemini,9884,30343,"alf Ari, mu Gem",58° 22′,210120
+assertion-sbrahe-progymnasmata-erara-06368b30897115d5d21c,199,historical_input,Spica,Flying Vulture,65474,97649,"alf Vir, alf Aql",97° 50′,352200
+assertion-sbrahe-progymnasmata-erara-0a910af34b861ea324b1,199,historical_input,Flying Vulture,first star in wing of Pegasus,97649,113963,"alf Aql, alf Peg",47° 49′,172140
+assertion-sbrahe-progymnasmata-erara-12e10c9fb59283e87486,199,historical_input,bright star of Aries,first star in wing of Pegasus,9884,113963,"alf Ari, alf Peg",43° 37¼′,157035
+assertion-sbrahe-progymnasmata-erara-5ce25660a555fa304404,199,historical_input,heel of foot of Gemini,Regulus,30343,49669,"mu Gem, alf Leo",54° 33¾′,196425
+assertion-sbrahe-progymnasmata-erara-9a273dd9ddeb2c259f52,199,historical_input,Regulus,Spica,49669,65474,"alf Leo, alf Vir",54° 2′,194520
+assertion-sbrahe-progymnasmata-erara-ed21420ebf24a1c82ebc,199,historical_input,bright star of Aries,heel of foot of Gemini,9884,30343,"alf Ari, mu Gem",58° 22′,210120
+assertion-sbrahe-progymnasmata-erara-7bf8d9a3de565bbd99a3,200,historical_input,bright star of Aries,Aldebaran,9884,21421,"alf Ari, alf Tau",35° 32⅙′,127930
+assertion-sbrahe-progymnasmata-erara-8666bcb65ad5ca1b2cde,200,historical_input,Regulus,Spica,49669,65474,"alf Leo, alf Vir",54° 2′,194520
+assertion-sbrahe-progymnasmata-erara-99550e0a473767e060d9,200,historical_input,Spica,northern star of left hand of Ophiuchus,65474,79593,"alf Vir, del Oph",42° 33½′,153210
+assertion-sbrahe-progymnasmata-erara-9c05e7440fa11e439024,200,historical_input,Flying Vulture,first star in wing of Pegasus,97649,113963,"alf Aql, alf Peg",47° 49⅔′,172180
+assertion-sbrahe-progymnasmata-erara-b617e80062e1ad7b7b4a,200,historical_input,northern star of left hand of Ophiuchus,Flying Vulture,79593,97649,"del Oph, alf Aql",55° 17⅓′,199040
+assertion-sbrahe-progymnasmata-erara-bdc4660ba11cb1901394,200,historical_input,Aldebaran,southern head of Gemini,21421,37826,"alf Tau, bet Gem",45° 5′,162300
+assertion-sbrahe-progymnasmata-erara-e5adf249eb0c46e469fa,200,historical_input,bright star of Aries,first star in wing of Pegasus,9884,113963,"alf Ari, alf Peg",43° 37¼′,157035
+assertion-sbrahe-progymnasmata-erara-fc92052e2e964080e5a4,200,historical_input,southern head of Gemini,Regulus,37826,49669,"bet Gem, alf Leo",36° 59½′,133170
+assertion-sbrahe-progymnasmata-erara-0dc945c18ca232e5c8eb,201,historical_input,Aldebaran,southern head of Gemini,21421,37826,"alf Tau, bet Gem",45° 5′,162300
+assertion-sbrahe-progymnasmata-erara-eb6d381c2e033faa0e2b,201,historical_input,bright star of Aries,Aldebaran,9884,21421,"alf Ari, alf Tau",35° 32⅛′,255855/2
+assertion-sbrahe-progymnasmata-erara-075acd5e2e2fd1342433,202,historical_input,northern star of left hand of Ophiuchus,Flying Vulture,79593,97649,"del Oph, alf Aql",55° 17⅓′,199040
+assertion-sbrahe-progymnasmata-erara-2ac380863e55df69d2b5,202,historical_input,southern head of Gemini,Regulus,37826,49669,"bet Gem, alf Leo",36° 59½′,133170
+assertion-sbrahe-progymnasmata-erara-30a33f5de61379d8a8e2,202,historical_input,bright star of Aries,first star in wing of Pegasus,9884,113963,"alf Ari, alf Peg",43° 37¼′,157035
+assertion-sbrahe-progymnasmata-erara-ad34c9f35dffed8395c6,202,historical_input,Regulus,Spica,49669,65474,"alf Leo, alf Vir",54° 2′,194520
+assertion-sbrahe-progymnasmata-erara-afc70af171b6bb71de00,202,historical_input,Flying Vulture,first star in wing of Pegasus,97649,113963,"alf Aql, alf Peg",47° 49⅔′,172180
+assertion-sbrahe-progymnasmata-erara-d7b89b50d42b722433a0,202,historical_input,Spica,northern star of left hand of Ophiuchus,65474,79593,"alf Vir, del Oph",42° 3½′,151410
+assertion-sbrahe-progymnasmata-erara-b6a647eb61a8ba5f1d8e,212,reduction,heel of foot of Gemini,southern head of Gemini,30343,37826,"mu Gem, bet Gem",19° 27′ 40″,70060
+assertion-sbrahe-progymnasmata-erara-ced951b1c2f394f6833a,212,historical_input,bright star of Aries,heel of foot of Gemini,9884,30343,"alf Ari, mu Gem",58° 21′ 48″,210108
+assertion-sbrahe-progymnasmata-erara-826dcd09a298560c1fd3,213,reduction,southern head of Gemini,Regulus,37826,49669,"bet Gem, alf Leo",36° 59′ 53″,133193
+assertion-sbrahe-progymnasmata-erara-97867a36303d2ce6507f,214,adopted_value,southern head of Gemini,Regulus,37826,49669,"bet Gem, alf Leo",37°,133200
+assertion-sbrahe-progymnasmata-erara-9bfafbeee1e3e0424173,215,adopted_value,Regulus,Spica,49669,65474,"alf Leo, alf Vir",54° 2′,194520
+assertion-sbrahe-progymnasmata-erara-12ec29f2f2db75e93137,216,historical_input,Regulus,Spica,49669,65474,"alf Leo, alf Vir",54° 2′,194520
+assertion-sbrahe-progymnasmata-erara-31234629049276cd3c2e,217,historical_input,southern head of Gemini,Spica,37826,65474,"bet Gem, alf Vir",90° 46¼′,326775
+assertion-sbrahe-progymnasmata-erara-b6430acf016cc739561b,217,adopted_value,southern head of Gemini,Spica,37826,65474,"bet Gem, alf Vir",90° 46¼′,326775
+assertion-sbrahe-progymnasmata-erara-461c7f43195b3adde5ad,229,historical_input,Aldebaran,bright foot of Gemini,21421,31681,"alf Tau, gam Gem",29 9,104940
+assertion-sbrahe-progymnasmata-erara-53d2cecd2a6f06208ce9,229,historical_input,bright foot of Gemini,Regulus,31681,49669,"gam Gem, alf Leo",51 11,184260
+assertion-sbrahe-progymnasmata-erara-11e2d536c6cdf4e72eba,230,historical_input,northern scale-pan of Libra,Antares,74785,80763,"bet Lib, alf Sco",24 10½,87030
+assertion-sbrahe-progymnasmata-erara-34bf9487473a99d0ed3c,230,historical_input,left shoulder of Aquarius,first star in wing of Pegasus,106278,113963,"bet Aqr, alf Peg",31 3¼,111795
+assertion-sbrahe-progymnasmata-erara-36ca1c5e6076895a58ff,230,historical_input,Spica,northern scale-pan of Libra,65474,74785,"alf Vir, bet Lib",27 34,99240
+assertion-sbrahe-progymnasmata-erara-97ea263ceb67c3b3da45,230,historical_input,Flying Vulture,left shoulder of Aquarius,97649,106278,"alf Aql, bet Aqr",29 0½,104430
+assertion-sbrahe-progymnasmata-erara-e1bbb67fbd4bb2d5989b,230,historical_input,northern scale-pan of Libra,Antares,74785,80763,"bet Lib, alf Sco",24 10½,87030

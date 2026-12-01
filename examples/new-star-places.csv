@@ -1,0 +1,9 @@
+kind,number,printed_page,sign,longitude_id,longitude,longitude_arcseconds_exact,latitude_id,latitude,latitude_arcseconds_exact,right_ascension_id,right_ascension,right_ascension_arcseconds_exact,declination_id,declination,declination_arcseconds_exact,lowest_altitude_id,lowest_altitude,lowest_altitude_arcseconds_exact
+determination,1,373,1,assertion-sbrahe-progymnasmata-erara-25686df192a52179b7ed,6° 54′ 4″,24844,assertion-sbrahe-progymnasmata-erara-9dda094282d0acbb8772,53° 44′ 51″,193491,,,,,,,,,
+determination,2,374,1,assertion-sbrahe-progymnasmata-erara-41ba3fe5ba87086a4023,6° 53′ 39″,24819,assertion-sbrahe-progymnasmata-erara-634ce6e226702ab9a910,53° 45′ 5″,193505,,,,,,,,,
+determination,3,375,1,assertion-sbrahe-progymnasmata-erara-60bd4d7fab92e77c0261,6° 53′ 40″,24820,assertion-sbrahe-progymnasmata-erara-539eff3a0e045a95acf2,53° 44′ 50″,193490,,,,,,,,,
+determination,4,377,1,assertion-sbrahe-progymnasmata-erara-0fa741f7609552461164,6° 53′ 56″,24836,assertion-sbrahe-progymnasmata-erara-3f2d7b4a77b451401a58,53° 45′,193500,,,,,,,,,
+determination,5,378,1,assertion-sbrahe-progymnasmata-erara-fdbbbee8bcec52b28284,6° 54′ 16″,24856,assertion-sbrahe-progymnasmata-erara-4aa9d6c7d6e6ddbeedb1,53° 45′ 7″,193507,,,,,,,,,
+determination,6,380,1,assertion-sbrahe-progymnasmata-erara-1abf36d1ef1562dff9b5,6° 54′ 3″,24843,assertion-sbrahe-progymnasmata-erara-dd3c793bdd9947318377,53° 44′ 40″,193480,,,,,,,,,
+adopted,,388,1,assertion-sbrahe-progymnasmata-erara-12d482bc3a0c2aa327ba,6° 54′ ♉,24840,assertion-sbrahe-progymnasmata-erara-27736b85c639f59ffef3,53° 45′ B.,193500,assertion-sbrahe-progymnasmata-erara-3d46f381d94692540405,0° 26⅖′,1584,assertion-sbrahe-progymnasmata-erara-1df9d07a74ad7e96e13a,61° 46¾′ B.,222405,,,
+table input,,429,,,,,,,,assertion-sbrahe-progymnasmata-erara-a4adec9a217205965170,0° 26′ 25″,1585,assertion-sbrahe-progymnasmata-erara-6d791cb4378ba0ed5f5a,61° 46′ 45″,222405,assertion-sbrahe-progymnasmata-erara-d22a3c7e7c2eb8201ec0,27° 45′,99900

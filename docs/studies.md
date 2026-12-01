@@ -16,20 +16,30 @@ observation to measure from, its entry says so. The
 | --- | --- | --- |
 | [Mars reverses direction in 1595](#mars-reverses-direction-in-1595) | Four model geometries against Tycho’s reductions | September to December 1595 |
 | [Mars at the oppositions of 1580 to 1600](#mars-at-the-oppositions-of-1580-to-1600) | A modern ephemeris, three constructions, and printed table predictions against Tycho’s longitudes | 1580 to 1600 |
+| [Longomontanus’s theory of Mars](#longomontanuss-theory-of-mars) | His theory run from its own epochs against the dated longitudes and latitudes of Mars in Tycho’s logs and a modern ephemeris | 1563 to 1613 |
 | [Printed predictions for the Moon and planets](#printed-predictions-for-the-moon-and-planets) | Table and ephemeris positions printed in the logs against Tycho’s own values, with a modern ephemeris held to the same test | 1563 to 1601 |
 | [Tycho’s solar theory](#tychos-solar-theory) | His equinoxes, apogee, and eccentricity against a modern ephemeris and his own altitude corrections | 1584 to 1588 |
 | [The Sun at noon on the solstices](#the-sun-at-noon-on-the-solstices) | The obliquity and the Sun’s parallax from Tycho’s meridian altitudes | 1586 to 1595 |
 | [Tycho’s solar theory from his noon altitudes](#tychos-solar-theory-from-his-noon-altitudes) | His equinoxes, intervals, apogee, and eccentricity rebuilt from the Sun’s logged noon altitudes under his corrections and under modern ones | 1586 to 1595 |
 | [The Sun’s noon altitude through the year](#the-suns-noon-altitude-through-the-year) | Every meridian altitude of the Sun in Tycho’s logs against a modern ephemeris, and the correction that carries the readings to it, beside his and the modern one | 1586 to 1595 |
+| [Longomontanus’s solar theory](#longomontanuss-solar-theory) | His theory run from its own epochs, with Tycho’s tables, against the 36 noon altitudes of the Sun that he prints and a modern ephemeris | 1582 to 1610 |
 | [The Sun’s size and the Earth’s shadow in Tycho’s tables](#the-suns-size-and-the-earths-shadow-in-tychos-tables) | His printed semidiameters, and those of Longomontanus and Riccioli, against the Sun’s distance and the cone of the shadow | 1602 to 1665 |
 | [The Sun’s apparent diameter from Aristarchus to Cassini](#the-suns-apparent-diameter-from-aristarchus-to-cassini) | The Sun’s size by author in Riccioli’s tables, and three measurements at Bologna, against the modern Sun | Antiquity to 1656 |
 | [The Earth’s shadow measured in lunar eclipses](#the-earths-shadow-measured-in-lunar-eclipses) | The shadow from Tycho’s listed eclipse magnitudes and from the timings of the eclipse of 1642, against his table and the modern shadow | 1578–1642 |
 | [The obliquity of the ecliptic from Pytheas to Riccioli](#the-obliquity-of-the-ecliptic-from-pytheas-to-riccioli) | The values in Riccioli’s table against the modern obliquity | 324 BC to 1650 |
 | [Historical refraction tables](#historical-refraction-tables) | The printed tables of Tycho and Riccioli against a modern formula | 1602 and 1665 |
+| [Refraction in Tycho’s series for the Sun and for Spica](#refraction-in-tychos-series-for-the-sun-and-for-spica) | The refraction that his own series show, against his two tables and a modern formula | October 1586 to March 1587 |
 | [Mars, Jupiter, and Saturn corrections](#mars-jupiter-and-saturn-corrections) | Recorded parallax and refraction against modern values | 1582 to 1599 |
 | [Mercury and Venus parallax](#mercury-and-venus-parallax) | Historical reductions and the 1590 Venus test | 1582 to 1610 |
 | [The parallax of Mars in 1587](#the-parallax-of-mars-in-1587) | Mars-to-star distances of two nights against the log’s parallax and a modern one | February and March 1587 |
+| [The parallax of Mars in 1582 and 1583](#the-parallax-of-mars-in-1582-and-1583) | Mars-to-star distances of nine nights against the log’s parallax and a modern one | November 1582 to February 1583 |
 | [Mars from Kassel and from Uraniborg](#mars-from-kassel-and-from-uraniborg) | Distances of Mars from the same stars on the same nights at two observatories | 1593 and 1595 |
+| [The Moon’s parallax in Tycho’s altitudes](#the-moons-parallax-in-tychos-altitudes) | Altitudes of the Moon timed by the azimuth of its limb, against a modern ephemeris and the distances of Tycho’s table | 1586 to 1595 |
+| [The stars on the meridian in Tycho’s logs](#the-stars-on-the-meridian-in-tychos-logs) | Meridian altitudes of 25 named stars against their modern places, beside the Sun’s noon altitudes, Tycho’s latitude, and his place of Spica | 1586 to 1595 |
+| [Distances between fixed stars](#distances-between-fixed-stars) | Sextant distances between named stars in the logs and the printed distances of Tycho’s reference stars against modern distances and the least refraction | 1570 to 1600 |
+| [The zero point of Tycho’s star catalog](#the-zero-point-of-tychos-star-catalog) | His right ascension of the bright star of Aries, the fifteen investigations behind it, the Sun he used in them, and his nine reference stars against modern places | 1582 to 1588 |
+| [The new star of 1572](#the-new-star-of-1572) | Tycho’s distances from the new star to the stars of Cassiopeia against the center of its remnant, the place they give, the parallax that dated altitudes allow, and his table of parallaxes | 1572 to 1573 |
+| [Tycho’s sizes and distances of the heavenly bodies](#tychos-sizes-and-distances-of-the-heavenly-bodies) | His apparent diameters, distances, and true sizes of the Sun, the Moon, the planets, the fixed stars, and the new star against his own inputs and modern values | 1602 |
 
 Every study is computed from the current catalog,
 [release 1.4.6](../resources/catalog/README.md#download).
@@ -107,6 +117,56 @@ Every study is computed from the current catalog,
   `python examples/mars_opposition_table.py --output docs/figures` regenerates
   the [opposition table comparison](figures/mars-opposition-table.csv). Tests
   regenerate the tables.
+
+## Longomontanus’s theory of Mars
+
+[Read the study](longomontanus-mars.md)
+
+- **Question.** Does Longomontanus’s theory of Mars run from its own epochs,
+  and where does it place Mars beside the dated longitudes and latitudes in
+  Tycho’s logs and beside a modern ephemeris?
+- **Result.** Run from his epochs, tabulated motions, two epicycles, and rule
+  for the annual orb, the theory gives his worked example of 1613 within 1½′
+  and that of 1587 within 2¼′. Over the 111 longitudes of 1580 to 1597 that
+  carry a printed hour, the theory less the log has a mean of −0.3′ and a
+  root mean square of 9.0′, and half of the rows stand within 5.1′. JPL DE441
+  less the log has a mean of +0.3′ and a root mean square of 2.8′. Beside
+  DE441 every ten days from 1580 to 1601, the theory stands 2′ to 3′ away in
+  the root mean square within 30° of the Sun, 12′ to 16′ between 90° and 150°
+  from it, and 32′ at most. At his fourteen oppositions the place on the
+  eccentric from the epochs stands within 4.0′ of the observed place, and the
+  place seen from the Earth stands 2.7′ to 13.8′ from it. Over 75 latitudes
+  the theory stands within 3′ of the log in 54 rows and DE441 in 66.
+- **What it means.** Longomontanus’s Mars works as printed: his tables alone
+  lead to his own examples. His statement that the differences stand “within
+  3 minutes either way” describes the place on the eccentric at opposition,
+  which is where his table tests the theory. Away from opposition the place
+  seen from the Earth also depends on the distances of Mars and of the Sun,
+  and there the theory stands about three times as far from Tycho’s logs as
+  the logs stand from the modern ephemeris. His own example of 1594 shows the
+  same thing: that observation gave him an annual orb of 64,738 parts, his
+  finished rule gives 64,455, and the theory stands 11′ from the observation.
+- **Inputs.** 259 dated longitudes of Mars from the logs and 59 printed
+  elements and example values of his theory,
+  [selected from the catalog](../examples/longomontanus-mars-inputs.csv), with
+  his table of oppositions and his solar theory from the earlier studies and
+  cached JPL Horizons positions of Mars.
+- **Limits.** The printed hour is used as it stands. Rows without an hour are
+  placed at noon and kept out of the main figures. The rows of 1599 and 1600
+  are set apart because the catalog records no calendar for them, and DE441
+  stands more than 30′ from 23 of the 29. The longitudes are the log’s own
+  reductions and are taken as printed. The reduction to the ecliptic is
+  passed over, as he directs. The ten-day comparison with DE441 includes
+  instants when Mars could not be observed.
+- **Rerun.** `python examples/longomontanus_mars.py --output docs/figures`
+  regenerates the [examples](figures/longomontanus-mars-examples.csv), the
+  [oppositions](figures/longomontanus-mars-oppositions.csv), the
+  [rows](figures/longomontanus-mars-rows.csv), the
+  [summary](figures/longomontanus-mars-summary.csv), the
+  [ten-day grid](figures/longomontanus-mars-cycle.csv), the
+  [table by elongation](figures/longomontanus-mars-elongation.csv), the
+  [elements](figures/longomontanus-mars-elements.csv), and the figure. A test
+  regenerates the tables.
 
 ## Printed predictions for the Moon and planets
 
@@ -319,6 +379,54 @@ Every study is computed from the current catalog,
   [comparison of the circle with the ellipse](figures/sun-path-shape.csv).
   Tests regenerate the tables.
 
+## Longomontanus’s solar theory
+
+[Read the study](longomontanus-sun.md)
+
+- **Question.** Does Longomontanus’s theory of the Sun run from its own
+  epochs, and where does it place the Sun beside the noon altitudes he
+  prints, beside Tycho’s tables, and beside a modern ephemeris?
+- **Result.** Run from his epochs, tabulated motions, epicycle of 1 in 28,
+  and moving equinox, the theory gives his worked example of 1596 within 5″.
+  In 33 of the 36 rows the printed altitude is 23″ below the JPL DE441 Sun on
+  average, with a scatter of 23″. The places he reduced from the altitudes
+  stand 19″ ± 13″ behind the places he prints from Tycho’s tables: 47″ ± 15″
+  behind at the vernal equinox and 5″ ± 17″ ahead at the autumnal. His own
+  theory stands 68″ ± 11″ behind the reduced places and 1.1′ to 1.75′ behind
+  Tycho’s tables. Against DE441 it is 5.6′ ahead at the vernal equinox and
+  7.3′ behind at the autumnal, where Tycho’s tables are 7.4′ ahead and 6.3′
+  behind.
+- **What it means.** Longomontanus changed Tycho’s Sun in two ways that he
+  states: he lowered the greatest equation by 27″ and took about 1½′ from the
+  longitude. The first follows from the differences he prints, which give 26″.
+  The second is larger than they give, so his theory sits about 1′ from the
+  places he reduced himself, and Tycho’s tables sit closer to them. Both
+  theories keep the same seasonal difference from the modern ephemeris, 6′ to
+  7′ at the equinoxes, because both rest on places reduced with Tycho’s solar
+  parallax and refraction. The altitudes themselves are within ½′ of the
+  modern Sun.
+- **Inputs.** The 36 rows of his tables of noon altitudes and 48 printed
+  elements of his theory and commentary,
+  [selected from the catalog](../examples/longomontanus-sun-inputs.csv), with
+  Tycho’s printed equinoxes, parallax, and solar refraction table from the
+  earlier studies and cached JPL Horizons positions of the Sun.
+- **Limits.** The altitudes are the ones Longomontanus prints and are not
+  matched with Tycho’s logs. Three rows are set aside because their altitude
+  is more than 5′ from the DE441 Sun of the printed date. Six rows of Taurus
+  and three of Leo hold a reduced place. The places from Tycho’s tables are
+  the ones Longomontanus prints. His tables of the two equations are not
+  used, because the catalog holds their cells without the row arguments, and
+  both equations are computed from his geometry. The place of his Copenhagen
+  altitude of 1610 is not stated.
+- **Rerun.** `python examples/longomontanus_sun.py --output docs/figures`
+  regenerates the [rows](figures/longomontanus-sun-rows.csv), the
+  [means by place](figures/longomontanus-sun-places.csv), the
+  [worked example](figures/longomontanus-sun-example.csv), the
+  [equinoxes](figures/longomontanus-sun-equinoxes.csv), the
+  [elements](figures/longomontanus-sun-elements.csv), the
+  [tables by author](figures/longomontanus-sun-authors.csv), and the figure.
+  A test regenerates the tables.
+
 ## The Sun’s size and the Earth’s shadow in Tycho’s tables
 
 [Read the study](semidiameters.md)
@@ -421,27 +529,39 @@ Every study is computed from the current catalog,
   observers give 43′ 32″ with a standard error of 29″, where the modern shadow
   was 43′ 05″, Riccioli’s table gives 43′ 44″, and Tycho’s gives 44′ 42″. The
   length of the partial eclipse and the length of the total phase disagree by
-  2′ 41″.
+  2′ 41″. Tycho’s logs time six eclipses from 1577 to 1588. At his own
+  station four partial eclipses lasted longer than the modern shadow gives,
+  by 9 minutes at the median, and give 44′ 10″ on average, 9″ from his
+  table. Three total phases lasted 1½ to 6 minutes less and give a shadow
+  46″ narrower than the modern one.
 - **What it means.** Tycho’s own listed eclipses contradict his table of the
   shadow by more than 3′ and agree with the modern shadow within their
-  scatter. An eclipse seen by eye fixes the shadow to about 1′ at best. The
+  scatter. The lengths of the partial eclipse in his logs average the shadow
+  of his table, and the digits of his list do not. Timed by eye, the partial
+  eclipse runs longer than a sharp-edged shadow of the modern size gives and
+  the total phase shorter, in his logs and again in 1642, so the two lengths
+  give two different shadows. An eclipse seen by eye fixes the shadow to
+  about 1′ at best. The
   Sun’s parallax enters the shadow arcsecond for arcsecond, and the modern
   account widens the shadow by about 50″ for the atmosphere, so no eclipse of
   that age can show a parallax as small as the modern 8.8″. Tycho’s 3′ would
   need a shadow more than 2′ wider than his four eclipses show.
 - **Inputs.** Four magnitudes from Tycho’s list of eclipses in the
   *Progymnasmata* and 54 contact times in the *Astronomia Reformata*,
-  [selected from the catalog](../examples/eclipse-shadow-inputs.csv), with
+  [selected from the catalog](../examples/eclipse-shadow-inputs.csv), and 28
+  of the [times of a phase](../examples/eclipse-phases-inputs.csv) in Tycho’s
+  logs, with
   [cached positions](../examples/eclipse-shadow-ephemeris.csv) of the Moon and
   the Sun from JPL Horizons.
 - **Limits.** Four eclipses carry the result for Tycho’s table, and one night
-  carries the timings. The list does not say how the digits were found. The
-  Moon’s path and size are modern. Tycho’s logs are not used. The catalog
-  holds the phases of the eclipses he timed, and this study does not yet use
-  them.
+  carries the timings of 1642. The list does not say how the digits were
+  found. The Moon’s path and size are modern. The logs give four lengths of
+  the partial eclipse at his own station and three of the total phase, and
+  the study declares which printed times form one account.
 - **Rerun.** `python examples/eclipse_shadow.py --output docs/figures`
   regenerates the [table of digits](figures/eclipse-shadow-digits.csv), the
   [table of observers](figures/eclipse-shadow-1642.csv), the
+  [table of the logs’ accounts](figures/eclipse-shadow-logs.csv), the
   [summary](figures/eclipse-shadow-summary.csv), and the figure. A test
   regenerates the tables.
 
@@ -449,9 +569,11 @@ Every study is computed from the current catalog,
 
 [Read the study](equation-of-time.md)
 
-- **Question.** Do the hours that Tycho printed for his eclipses of the Moon
-  show the Sun’s uneven time, and does his table of the equation of time match
-  the modern one?
+- **Question.** Do the hours that Tycho printed and logged for his eclipses of
+  the Moon show the Sun’s uneven time, does his table of the equation of time
+  match the modern one, and do the eclipses bear out the rule of his second
+  table, which Longomontanus adopts, that only the slant of the ecliptic
+  makes the days unequal?
 - **Result.** For 15 eclipses timed on Hven from 1576 to 1596, the printed
   hour of the middle less the modern middle rises by 0.92 ± 0.18 minutes for
   each minute of the modern equation of time. Taking the equation of time off
@@ -460,7 +582,15 @@ Every study is computed from the current catalog,
   is worth 50.8. The 179 legible cells of his table stand a constant 7.6
   minutes above the modern equation of time and differ from it otherwise by
   0.44 minutes in the root mean square. Three of the 21 rows of his list match
-  no eclipse as printed and are left out.
+  no eclipse as printed and are left out. The logs time 29 phases of 13
+  eclipses on Hven. Their hours rise by 0.83 ± 0.17 minutes for each minute
+  of the modern equation of time and stand 0.8 ± 2.2 minutes before the
+  modern instants once it and the longitude are taken off. Tycho’s second
+  table, which Longomontanus reprints, gives the part of the equation of
+  time that comes from the slant of the ecliptic to within 2 seconds. With
+  that table taken off, what is left of the eclipse hours rises by
+  0.91 ± 0.32 minutes for each minute of the part it omits in the list and
+  by 0.80 ± 0.29 in the logs.
 - **What it means.** Tycho’s clocks kept the Sun’s time, and his own eclipses
   show the equation of time that his table gives. The table has the modern
   shape to within a minute, and its constant is a choice of starting point.
@@ -469,21 +599,34 @@ Every study is computed from the current catalog,
   one. The equation of time is the same for a Sun that
   circles the Earth and an Earth that circles the Sun, so the test bears on
   his solar theory and his clocks, not on his arrangement of the planets.
-- **Inputs.** 180 cells of the table and 21 hours of the list of eclipses in
-  the *Progymnasmata*,
-  [selected from the catalog](../examples/equation-of-time-inputs.csv), with
-  [cached positions](../examples/equation-of-time-ephemeris.csv) of the Moon
-  and the Sun from JPL Horizons.
-- **Limits.** The hours are those of the printed list, not the beginnings and
-  ends in the logs. The list does not name the place of each hour. The printed
-  middles stand 4.6 minutes before the modern ones, and the study does not
-  explain it. The
-  tables of Origanus, Longomontanus, and Riccioli are not compared.
+  The eclipse hours carry both parts of the equation of time, where the rule
+  of the second table and of Longomontanus keeps one. That rule was made
+  for the Moon’s computed place. By modern values it shifts the Moon by up
+  to 4.2′ with the period of a year, in the direction of the Moon’s annual
+  equation of 11.1′.
+- **Inputs.** 180 cells of the table, 21 hours of the list of eclipses, and
+  the 93 cells of the second table in the *Progymnasmata*, with the 93 cells
+  of Longomontanus’s table in the *Astronomia Danica*,
+  [selected from the catalog](../examples/equation-of-time-inputs.csv); 66
+  [times of a phase](../examples/eclipse-phases-inputs.csv) in Tycho’s logs;
+  and [cached positions](../examples/equation-of-time-ephemeris.csv) of the
+  Moon and the Sun from JPL Horizons.
+- **Limits.** The list does not name the place of each hour, and a time of
+  the logs with no stated place is taken as timed on Hven. The printed
+  middles of the list stand 4.6 minutes before the modern ones, the times of
+  the logs do not, and the study does not explain the difference. The slope
+  for the omitted part is nearly three standard errors from zero, on 15 and
+  13 eclipses that the two samples share. The tables of Origanus and
+  Riccioli are not compared, because the catalog does not yet record the
+  argument of each of their cells.
 - **Rerun.** `python examples/equation_of_time.py --output docs/figures`
   regenerates the [eclipses](figures/equation-of-time-eclipses.csv), the
   [cells of the table](figures/equation-of-time-table.csv), the
-  [summary](figures/equation-of-time-summary.csv), and the figure. A test
-  regenerates the tables.
+  [phases of the logs](figures/equation-of-time-phases.csv), the
+  [middles](figures/equation-of-time-middles.csv), the
+  [cells of the two tables of one part](figures/equation-of-time-oblique.csv),
+  the [summary](figures/equation-of-time-summary.csv), and the three figures.
+  Tests regenerate the tables.
 
 ## The obliquity of the ecliptic from Pytheas to Riccioli
 
@@ -559,6 +702,51 @@ Every study is computed from the current catalog,
 - **Rerun.** `python examples/refraction_tables.py --output docs/figures`
   regenerates the [summary](figures/refraction-tables-summary.csv), the other
   tables, and the figure. A test regenerates the tables.
+
+## Refraction in Tycho’s series for the Sun and for Spica
+
+[Read the study](refraction-logs.md)
+
+- **Question.** Tycho prints a larger refraction for the Sun than for the
+  stars. What refraction do the series show that he observed in order to find
+  it, for Spica in autumn 1586 and for the Sun at the equinox of March 1587?
+- **Result.** From 4° to 18°, 41 readings of Spica lie 0.02′ from his table
+  for the stars and 0.01′ from modern refraction on average, with a scatter of
+  0.55′. The Sun’s 42 readings lie 0.8′ below modern refraction, 0.9′ below
+  his table for the stars, and 5.4′ below his table for the Sun. With his 3′
+  parallax of the Sun they lie 2.6′ below his table for the Sun. Below 4° the
+  Sun’s 31 readings lie 0.1′ below modern refraction. The log’s own table for
+  Spica is within 0.2′ of its readings. Spica’s distance from the heart of Leo
+  is 2.2′ longer than modern places give when measured in the usual way and
+  0.3′ shorter with the instrument fixed, where the log finds a difference of
+  3′ between the two.
+- **What it means.** In these series Tycho’s readings of the Sun show no more
+  refraction than his readings of a star. From 3° to 15° the Sun’s refraction
+  comes out equal to Spica’s or up to 1.6′ smaller, where his printed tables
+  differ by 4½′. The 3′ parallax that he gave the Sun accounts for 2.8′ of
+  that difference. His readings of Spica give the refraction of the table for
+  the stars that he later printed, and that table and the readings lie within
+  about 1′ of modern refraction.
+- **Inputs.** 77 rows of the Sun, 51 rows of Spica, and the 15 rows of the
+  log’s table of refractions,
+  [selected from the catalog](../examples/refraction-logs-sun.csv), with
+  cached JPL Horizons declinations of the Sun and Hipparcos places of Spica
+  and the heart of Leo.
+- **Limits.** Three days of the Sun and six mornings of one star, in air of
+  unknown temperature. The altitude is taken for the Sun’s center. Seven
+  declinations are counted north from the print where the catalog has them
+  south. The Sun’s recorded azimuths lie 10′ to 16′ west of the azimuth that
+  its declinations and altitudes give and are not used for the result. The
+  logs’ derivations for Jupiter and Mercury are not covered.
+- **Rerun.** `python examples/refraction_logs.py --output docs/figures`
+  regenerates the [summary](figures/refraction-logs-summary.csv), the
+  [bands](figures/refraction-logs-bands.csv), the
+  [rows of the Sun](figures/refraction-logs-sun.csv) and
+  [of Spica](figures/refraction-logs-spica.csv), the
+  [log’s table](figures/refraction-logs-table.csv), the
+  [places](figures/refraction-logs-places.csv), the
+  [checks](figures/refraction-logs-checks.csv), and the figure. A test
+  regenerates the tables.
 
 ## Mars, Jupiter, and Saturn corrections
 
@@ -643,12 +831,56 @@ Every study is computed from the current catalog,
   positions of six stars, and cached JPL Horizons positions of Mars.
 - **Limits.** Two nights and six stars. Standard air for both nights. The
   grouping of the fit was settled after a first look at the residuals, so every
-  case is shown. The campaign of 1582 and 1583 is not covered.
+  case is shown. The campaign of 1582 and 1583 has
+  [its own study](mars-parallax-1583.md).
 - **Rerun.** `python examples/mars_parallax_1587.py --output docs/figures`
   regenerates the [distances](figures/mars-parallax-1587-readings.csv), the
   [pairs](figures/mars-parallax-1587-pairs.csv), the
   [fits](figures/mars-parallax-1587-summary.csv), the
   [clock check](figures/mars-parallax-1587-clocks.csv), and the figure. A test
+  regenerates the tables.
+
+## The parallax of Mars in 1582 and 1583
+
+[Read the study](mars-parallax-1583.md)
+
+- **Question.** Around the opposition of December 1582 Tycho measured Mars
+  from the same stars in the evening, late at night, and before dawn. A note
+  of January 17, 1583 gives the reason: “the distance compared morning and
+  evening will show the parallax of ♂”. Do those distances show the 286″
+  horizontal parallax of the log’s computation for December 26, 1582, or the
+  12″ of a modern ephemeris?
+- **Result.** The 101 distances of nine nights, fitted with one free offset
+  for each star on each night, give −12″ ± 16″. They scatter by 45″ about the
+  modern parallax and by 100″ about the log’s. The bright foot of Erichthonius
+  gives 19″ ± 11″ and the heart of Leo 23″ ± 17″. The heads of Gemini, 2½° to
+  8° from Mars, scatter three times as much and give −71″ ± 54″ and
+  −47″ ± 54″. The mean of the 23 pairs of sessions is 33″ ± 36″. The log’s
+  altitudes of Mars put its clocks up to 20 minutes from apparent time, in
+  agreement with its own notes at the following noon. Setting the clocks by
+  them gives −9″ ± 17″.
+- **What it means.** These nights could show a parallax of the size in the
+  log, and they do not show one. Between evening and morning that parallax
+  would change the distance from the foot of Erichthonius by more than 3′. The
+  eight measured changes of that distance follow the motion of Mars and
+  refraction within 5″ to 68″. The distances stand 298″ from the log’s
+  parallax and 24″ from the modern one, and they cannot tell 12″ from zero.
+- **Inputs.** 101 distances with their printed clocks and 88 altitudes of Mars,
+  [selected from the catalog](../examples/mars-parallax-1583-readings.csv),
+  modern positions of four stars, and cached JPL Horizons positions of Mars.
+- **Limits.** Nine nights and four stars with traditional names. A star enters
+  on a night when it was measured in two sessions more than two hours apart.
+  The catalog does not record the instrument for every distance, so sextant
+  and radius are not separated. Distances from the lower head of Gemini taken
+  with the radius stand 9′ below the computed ones on two nights. One
+  selection rule was corrected after the first computation, as the page
+  describes. Standard air for all nights.
+- **Rerun.** `python examples/mars_parallax_1583.py --output docs/figures`
+  regenerates the [distances](figures/mars-parallax-1583-readings.csv), the
+  [pairs](figures/mars-parallax-1583-pairs.csv), the
+  [fits](figures/mars-parallax-1583-summary.csv), the
+  [groups](figures/mars-parallax-1583-groups.csv), the
+  [clock check](figures/mars-parallax-1583-clocks.csv), and the figure. A test
   regenerates the tables.
 
 ## Mars from Kassel and from Uraniborg
@@ -683,4 +915,314 @@ Every study is computed from the current catalog,
   [pairs](figures/mars-kassel-pairs.csv), the
   [summary](figures/mars-kassel-summary.csv), the
   [altitude check](figures/mars-kassel-altitudes.csv), and the figure. A test
+  regenerates the tables.
+
+## The Moon’s parallax in Tycho’s altitudes
+
+[Read the study](moon-parallax.md)
+
+- **Question.** How large a parallax of the Moon do the altitudes in Tycho’s
+  logs show, beside a modern ephemeris and beside the distances of his own
+  table of the Moon?
+- **Result.** Over 142 altitudes on 17 dates of 1586 to 1595, each timed by
+  the azimuth that its row states for a limb of the Moon, the log less JPL
+  DE441 has a mean of −2.1′ ± 0.8′, and 13 of the 17 dates stand below DE441.
+  Read as parallax, the altitudes show a horizontal parallax of 59.6′ ± 1.2′,
+  where DE441 gives 57.1′ at the same instants and the mean distance of
+  Tycho’s table gives 60′ 51″. East of the meridian the rows stand 3.7′ below
+  DE441 and west of it 0.6′ below. On 14 of the 17 dates the clock stands
+  within 5½ minutes of apparent solar time.
+- **What it means.** The Moon’s parallax is about a degree, so the altitudes
+  can show it directly. Read as distance, they put the Moon about 57⅔ Earth
+  radii away, where DE441 has 60¼ at the same instants and the mean distance
+  of Tycho’s table is 56½. The parallax they show lies between the modern one
+  and that of Tycho’s table, 2.6′ from the first and 1.2′ from the second,
+  with an uncertainty of 1.2′. The rows cannot separate a parallax larger than
+  the modern one from an instrument that read 2′ low, and the dates differ
+  from one another by more than their own rows do.
+- **Inputs.** 145 altitudes of the Moon from *Opera Omnia* XI and XII, each in
+  a row with an azimuth and a clock, and twelve cells of Tycho’s table of the
+  Moon, [selected from the catalog](../examples/moon-parallax-altitudes.csv),
+  with cached JPL Horizons positions of the Moon and the Sun.
+- **Limits.** The instrument and its zero are not recorded. Nine of the 17
+  dates fall in the autumn of 1586. A limb is read as the edge of the lit
+  figure of the Moon. Refraction is modern, at standard conditions. Tycho’s
+  lunar theory is not run, so his table is compared through its range. Three
+  altitudes of August 18, 1587 stand 17° to 19° from DE441 and are set aside.
+  Two of the rules were changed after the first run, and neither uses an
+  altitude.
+- **Rerun.** `python examples/moon_parallax.py --output docs/figures`
+  regenerates the [rows](figures/moon-parallax-rows.csv), the
+  [summary](figures/moon-parallax-summary.csv), the
+  [table by date](figures/moon-parallax-nights.csv), the
+  [fits](figures/moon-parallax-fit.csv),
+  [Tycho’s table](figures/moon-parallax-printed.csv), and the figure. A test
+  regenerates the tables.
+
+## The stars on the meridian in Tycho’s logs
+
+[Read the study](meridian-stars.md)
+
+- **Question.** How do the meridian altitudes of named stars in Tycho’s logs
+  stand beside their modern places, do they differ as his noon altitudes of
+  the Sun do, and what do they give for his latitude and his place of Spica?
+- **Result.** Over 178 altitudes of 25 stars from 1586 to 1595, with a star on
+  a night counted once, the log less the modern altitude has a mean of
+  −17″ ± 3″ on 95 nights. Between 25° and 45° the stars stand 31″ ± 6″ low and
+  the Sun at noon 35″ ± 2″ low; between 45° and 60° the stars stand 11″ ± 4″
+  low and the Sun 7″ ± 2″; above 60° the stars stand 0″ ± 5″ from their modern
+  altitudes. From 1587 to 1588 the Sun’s noon altitudes move by −24″ ± 5″ and
+  the stars seen in both years by +1″ ± 5″. Tycho prints the meridian altitude
+  of Spica as 25° 8′ 55″, and six readings of January 1586 in the log average
+  25° 8′ 50″. His declination of Spica is 2′ 5″ north of the modern one, of
+  which 2′ 6″ is refraction that his table for the stars does not hold at 25°.
+- **What it means.** At the same height in the sky Tycho’s instruments read
+  the stars and the Sun alike: about half a minute of arc below modern values
+  in the lower half of the sky, and level with them near the zenith. That
+  difference is therefore common to both kinds of observation. The Sun’s
+  shifts from one year to the next are not in the stars. Tycho’s printed
+  altitude of Spica is the one in his log, within 5″, and his place for the
+  star differs from the modern one by the bending of light in the air, which
+  his table for the stars carries only up to 20°. With modern star places, the
+  stars south of the
+  zenith give the pole altitude he states, 55° 54′ 45″, where the modern
+  latitude is 55° 54′ 28″.
+- **Inputs.** 186 meridian altitudes of 25 named stars from *Opera Omnia* XI
+  and XII and Tycho’s three values for Spica and the pole,
+  [selected from the catalog](../examples/meridian-stars-altitudes.csv), with
+  places and proper motions from the Hipparcos new reduction and the noon
+  altitudes of the study of the [Sun’s year](sun-year.md).
+- **Limits.** Two hundred meridian altitudes stand under shortened names and
+  are not used. The catalog does not yet hold the column of the logs’ tables
+  that names the instrument, so only 34 readings can be set to one. The stars
+  are winter nights and the Sun above 45° is the summer Sun. Refraction is
+  modern, at standard conditions. The latitude from the pole star rests on
+  three readings. Eight readings more than 10′ from the modern altitude are
+  set aside; seven are declinations that the catalog files as altitudes. Three
+  rules of selection were added after the first run, and none reads a value.
+- **Rerun.** `python examples/meridian_stars.py --output docs/figures`
+  regenerates the [rows](figures/meridian-stars-rows.csv), the
+  [summary](figures/meridian-stars-summary.csv), the
+  [table of stars](figures/meridian-stars-stars.csv), the
+  [comparison with the Sun](figures/meridian-stars-sun.csv), the
+  [changes from year to year](figures/meridian-stars-shifts.csv), the
+  [table for Spica](figures/meridian-stars-spica.csv), the
+  [latitudes](figures/meridian-stars-latitude.csv), the
+  [readings below 20°](figures/meridian-stars-low.csv), and the figure. A test
+  regenerates the tables.
+
+## Distances between fixed stars
+
+[Read the study](star-distances.md)
+
+- **Question.** How do Tycho’s distances between named stars, in his logs and
+  as printed for his reference stars in the *Progymnasmata*, stand beside
+  modern distances, and beside the least amount by which refraction shortens
+  them?
+- **Result.** For the 15 pairs of the three circuits of reference stars
+  (*Progymnasmata*, pp. 195–217) the printed distance less the modern one has
+  a mean of −15″ ± 9″ and a scatter of 33″. Modern refraction shortens such
+  distances by at least 20″ to 137″, and all 15 pairs stand above the modern
+  distance so reduced, by 52″ in the mean. The book prints 35° 32⅙′ and
+  35° 32⅛′ for Aldebaran and the bright star of Aries; 29 log readings on 11
+  nights from 1587 to 1595 average 35° 32′ 15″, and the modern distance is
+  35° 32′ 20″. On Hven, 25 nights on which the logs test an instrument have a
+  median of −13″, and five nights of distances read with other work a median
+  of −109″.
+- **What it means.** Tycho’s printed distances between his reference stars are
+  within about half a minute of arc of the modern angles between those stars
+  with no air in the way. Read through the air, by modern refraction, each
+  should have come out shorter than that by more than the difference found.
+  His sextant distances are therefore longer than the modern account of
+  refraction gives, by an amount close to that refraction, and the study does
+  not say whether an instrument or a correction of his is the reason. The
+  distance he used to test a sextant is the same in the book and in the logs
+  within 7″. When he judged a sextant about one minute in excess by it, its
+  reading was 28″ longer than the modern distance.
+- **Inputs.** 65 dated readings of 18 pairs of named stars from *Opera Omnia*
+  X to XIII and 47 printed entries of 21 pairs from the *Progymnasmata*,
+  [selected from the catalog](../examples/star-distances-readings.csv), with
+  places and proper motions of 24 stars from the Hipparcos new reduction.
+- **Limits.** A sextant distance has no clock, so the study gives the least
+  refraction and not its amount. The catalog does not hold the instrument of
+  these readings. It names 24 stars; 126 distances of 1589 whose second star
+  the catalog does not name are not used. The printed distances have no date,
+  and aberration moves them by ±7″ to ±29″ through a year. Two printed values
+  more than 10′ from the modern distance are set aside. Whether the circuits
+  close around the sky is taken up in the
+  [study of the zero point](zero-point.md).
+- **Rerun.** `python examples/star_distances.py --output docs/figures`
+  regenerates the [rows](figures/star-distances-rows.csv), the
+  [printed distances](figures/star-distances-printed.csv), the
+  [summary](figures/star-distances-summary.csv), the
+  [table of pairs](figures/star-distances-pairs.csv), and the figure. A test
+  regenerates the tables.
+
+## The zero point of Tycho’s star catalog
+
+[Read the study](zero-point.md)
+
+- **Question.** How far is the starting point of Tycho’s right ascensions from
+  the modern one, how well do the fifteen investigations behind it agree, and
+  how much of each comes from the place of the Sun he took from his tables?
+- **Result.** Tycho adopts 26° 0′ 30″ for the right ascension of the bright
+  star of Aries at the end of 1585 (*Progymnasmata*, pp. 193–194, 204). The
+  Hipparcos place carried to that date is 26° 0′ 39.5″. His fifteen results
+  have a mean 10.6″ ± 2.9″ below it and a scatter of 11″. At the 26 daytime
+  observations that are kept, his place of the Sun is between 6.7′ behind JPL
+  DE441 and 7.0′ ahead of it: ahead from February to April and behind in
+  August and September. In the eight investigations that join a day of each
+  kind, the Sun’s two parts are 4.7′ to 6.6′ and opposite, and their mean is
+  8″ to 45″. In all 14 investigations that can be accounted for, what remains
+  of the result after the Sun’s part is opposite to that part and equals it
+  within about 36″. The nine reference stars are 12″ ± 10″ below their modern right
+  ascensions in the mean, with a scatter of 30″, and their declinations are
+  52″ above the modern ones, where modern refraction at their meridian
+  altitudes is 30″ to 127″. The three circuits of reference stars close
+  within 9″; built from modern places with each distance shortened by its
+  least refraction, they would fall 7.2′ to 8.6′ short of the circle.
+- **What it means.** The point from which Tycho counts his right ascensions is
+  about 10″ from the one a modern catalog gives for his date. That agreement
+  does not come from a Sun that agrees with the modern one, since his Sun
+  differs from DE441 by up to 7′ on the days he used it. It comes from a
+  balance. His comparisons join a day when his Sun is ahead with a day when it
+  is behind, and in every investigation the distances he measured from the
+  Sun to Venus and on to the star, with his corrections, carry an offset
+  opposite to the Sun’s and nearly equal to it. Tycho says he halves a
+  difference that arises from parallaxes and refractions. The study measures
+  the Sun’s part of that difference and does not resolve the rest. The
+  circuits around the sky then spread this zero point to the other reference
+  stars to about half a minute of arc each, and they close as distances
+  without refraction would.
+- **Inputs.** The table of fifteen results, the Sun’s place at 27 daytime
+  observations of Venus, 18 differences of right ascension with their
+  distances, and the table of nine reference stars,
+  [selected from the catalog](../examples/zero-point-sun.csv); Hipparcos
+  places of the nine stars; cached JPL Horizons positions of the Sun.
+- **Limits.** The remainder of an investigation is not resolved into
+  refraction, parallax, the motion of Venus, and the clock. One investigation
+  is not accounted for, because the date printed with one of its days does not
+  agree with the Sun’s place printed beside it. Modern places are mean places;
+  nutation and aberration move the star by −22″ to +32″ on the days observed
+  and are allowed for in the investigations, not in the table of nine stars.
+  Three of the Sun’s places take their sign from the right ascension printed
+  beside them.
+- **Rerun.** `python examples/zero_point.py --output docs/figures` regenerates
+  the [results](figures/zero-point-results.csv), the
+  [stars](figures/zero-point-stars.csv), the
+  [circuits](figures/zero-point-circuits.csv) and their
+  [sums](figures/zero-point-sums.csv), the
+  [Sun on each day](figures/zero-point-sun.csv), the
+  [accounting of each investigation](figures/zero-point-investigations.csv),
+  the [summary](figures/zero-point-summary.csv), and the figure. A test
+  regenerates the tables.
+
+## The new star of 1572
+
+[Read the study](new-star.md)
+
+- **Question.** How do Tycho’s distances from the new star to the stars of
+  Cassiopeia stand beside the distances from the center of its remnant, what
+  place do they give, and what parallax do the records allow?
+- **Result.** Eight of the nine distances of the *Progymnasmata*, p. 344, are
+  50″ to 198″ longer than the distances from the center of the remnant to the
+  Hipparcos places of the same stars at the close of 1572, and the ninth is
+  95″ shorter. The mean difference is +108″. His distance from the pole star
+  is 13″ shorter. With the stars at their modern places, one point fits the
+  nine distances with a root mean square of 42″. It is 3.1′ from the center
+  of the remnant, 178″ west and 50″ north on the equator. Tycho’s adopted
+  place is 2.7′ from the center on the ecliptic and 4.3′ in his right
+  ascension and declination, which he derives with an obliquity of 23° 31½′
+  where the modern one for that date is 23° 29′ 41″. His six determinations
+  of the place agree to 10″. Nine dated altitudes from Augsburg, four above
+  the pole and five below, give a parallax at the horizon of −83″ ± 24″,
+  where his figure for the Moon’s distance gives 1° 6′ and his figure for the
+  Sun’s 2′ 54½″. The 32 figures of his table of parallaxes follow from his
+  own inputs within 2.4″. The distances of other observers that the book
+  prints differ from the modern ones by a root mean square of 3.2′ for
+  Digges, 3.9′ for Hagecius after his revision, 26′ to 56′ for Gemma, and 43′
+  for Muñoz.
+- **What it means.** Tycho’s argument is that the new star kept the same
+  distances from its neighbors whether it stood high above the pole or low
+  beneath it, where a body as near as the Moon would have shifted by more
+  than half a degree. The book gives one settled figure for each distance and
+  no separate readings at the two positions, so the argument cannot be
+  repeated reading by reading. What the records allow is this. His nine
+  distances fit a single place to 42″, about one-fiftieth of the least shift
+  his own table gives for the Moon’s distance. Altitudes taken at Augsburg on
+  nine dated nights show no shift in the direction of a parallax. The place
+  his distances give is 3′ from the center of the gas cloud the explosion
+  left, which is several times the scatter of the fit. The study does not
+  resolve that difference into the instrument, the unrecorded altitudes of
+  the measures, and the position of the explosion within the remnant.
+- **Inputs.** The nine distances and the pole star’s, 43 further distances of
+  Tycho’s booklet and log and of four other observers, his places of the nine
+  stars and of the new star, nine altitudes, and his table of parallaxes,
+  [selected from the catalog](../examples/new-star-distances.csv); Hipparcos
+  places of twelve stars; the center of the remnant in X-rays.
+- **Limits.** The nine distances carry no dates, hours, or altitudes, so no
+  refraction is applied to them; the least it could be is 2″ to 14″. Eight of
+  the nine stars lie on one side of the new star, so an amount common to all
+  nine distances cannot be told from a shift of the place without the pole
+  star. The parallax from the altitudes rests on nine readings of one
+  quadrant and on standard refraction. The columns of two printed tables are
+  taken from their layout, since the catalog does not mark them. The
+  altitudes taken at Kassel are not used.
+- **Rerun.** `python examples/new_star.py --output docs/figures` regenerates
+  [every distance beside the modern one](figures/new-star-distances.csv), the
+  [summary of each set](figures/new-star-series.csv), the
+  [star places](figures/new-star-stars.csv), the
+  [places of the new star](figures/new-star-places.csv), the
+  [altitudes](figures/new-star-altitudes.csv), the
+  [recomputed table](figures/new-star-table.csv), the
+  [summary](figures/new-star-summary.csv), and the figure. A test regenerates
+  the tables.
+
+## Tycho’s sizes and distances of the heavenly bodies
+
+[Read the study](body-sizes.md)
+
+- **Question.** Do the sizes Tycho prints for the Sun, the Moon, the planets,
+  the fixed stars, and the new star follow from the apparent diameters and
+  distances he prints with them, and how do all three stand beside modern
+  values?
+- **Result.** Thirteen of the fourteen printed ratios of diameters follow from
+  their apparent diameter and distance: twelve within 0.5 percent and
+  Mercury’s within 3.5 percent (*Progymnasmata*, pp. 471–486). Jupiter’s does
+  not. At the printed 3,990 semidiameters of the Earth, 2¾′ is 1.60 diameters
+  of the Earth, and the book prints 12 to 5; the two agree at 6,000
+  semidiameters, 5.22 times his distance of the Sun, where the modern mean
+  distance of Jupiter is 5.20 times the Sun’s. His apparent diameters are 31′
+  for the Sun and 33′ for the Moon, against modern 31′ 58″ and 31′ 5″, and for
+  the planets 1′ 40″ to 3′ 15″, which is 4 to 19 times the modern ones. His
+  distance of the Sun is 1,150 semidiameters against a modern 23,455, with
+  Mars at 1.517 and Saturn at 9.17 times the Sun’s distance against modern
+  1.524 and 9.54. His true diameters, in diameters of the Earth, are 5.2 for
+  the Sun against 109, 0.288 for the Moon against 0.272, 0.375 for Mercury
+  against 0.383, 0.55 for Venus against 0.95, 0.42 for Mars against 0.53, 2.4
+  for Jupiter against 11.0, and 2.8 for Saturn against 9.1.
+- **What it means.** Tycho’s arithmetic is sound: given how large a body
+  looks and how far he puts it, the size he prints is the size that follows,
+  except for Jupiter, where the printed distance and the printed size do not
+  belong together. His two inputs differ from modern ones in opposite
+  directions. A planet seen by eye looks several times larger than its disk
+  in a telescope, and his whole scale of distances is one-twentieth of the
+  modern one. For the planets the two partly cancel, so his Mercury and Mars
+  come out near their modern sizes. For the Sun, whose apparent diameter he
+  has within 3 percent, nothing cancels, and his Sun is 5 diameters of the
+  Earth where the modern figure is 109. The proportions of the planets’
+  orbits to the Sun’s distance are close to the modern ones.
+- **Inputs.** For each of fourteen bodies an apparent diameter, a distance,
+  a ratio of diameters, and a bulk,
+  [selected from the catalog](../examples/body-sizes-bodies.csv); modern mean
+  radii and mean distances.
+- **Limits.** The modern apparent diameter of a planet is its disk at one
+  mean distance; the study does not model what the eye sees of a bright
+  point. Saturn’s rings are not counted. No modern value is set beside the
+  fixed stars or the new star. The catalog does not record the part each
+  figure plays in the computation, so the parts follow the text of the
+  chapter and each figure must be a catalog row of its page and subject.
+- **Rerun.** `python examples/body_sizes.py --output docs/figures` regenerates
+  the [table of bodies](figures/body-sizes-bodies.csv), the
+  [summary](figures/body-sizes-summary.csv), and the figure. A test
   regenerates the tables.

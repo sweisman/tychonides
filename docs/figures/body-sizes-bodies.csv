@@ -1,0 +1,15 @@
+body,group,printed_page,diameter,diameter_arcsec,distance_semidiameters,distance_in_distances_of_the_sun,recomputed_diameter,printed_ratio,printed_diameter,printed_less_recomputed_percent,recomputed_bulk,printed_bulk,ancient_bulk,modern_apparent_arcsec,apparent_over_modern,modern_distance_semidiameters,distance_over_modern,modern_diameter,recomputed_over_modern,printed_over_modern,modern_bulk
+Sun,luminary,472,31′,1860,1150,1.000,5.18506,389/75,5.18667,0.0,139.4,139,,1918.46,0.9695,23454.79,0.04903,109.0757,0.0475,0.0476,1.298e+06
+Moon,luminary,474,33′,1980,60,0.052,0.28798,49/170,0.28824,0.1,0.02388,0.02381,,1864.55,1.0619,60.27,0.99555,0.2724,1.0572,1.0581,0.02021
+Mercury,planet,475,2′ 10″,130,1150,1.000,0.36240,3/8,0.37500,3.5,0.04759,0.05263,,6.73,19.3231,23454.79,0.04903,0.3825,0.9474,0.9804,0.05597
+Venus,planet,475,3′ 15″,195,1150,1.000,0.54360,6/11,0.54545,0.3,0.1606,0.1622,0.02778,16.69,11.6848,23454.79,0.04903,0.9488,0.5729,0.5749,0.8542
+Mars,planet,476,1′ 40″,100,1745,1.517,0.42300,127/300,0.42333,0.1,0.07569,0.07692,,6.13,16.3019,35738.31,0.04883,0.5314,0.7960,0.7966,0.1501
+Jupiter,planet,476,2′ 45″,165,3990,3.470,1.59589,12/5,2.40000,50.4,4.064,14,80,37.05,4.4530,122032.63,0.03270,10.9610,0.1456,0.2190,1317
+Saturn,planet,476,1′ 50″,110,10550,9.174,2.81313,31/11,2.81818,0.2,22.26,22,90,16.84,6.5328,223680.74,0.04717,9.1299,0.3081,0.3087,761
+stars of the first magnitude,fixed stars,481,2′,120,14000,12.174,4.07243,53/13,4.07692,0.1,67.54,68,100,,,,,,,,
+stars of the second magnitude,fixed stars,482,1′ 30″,90,14000,12.174,3.05433,55/18,3.05556,0.0,28.49,28.5,90,,,,,,,,
+stars of the third magnitude,fixed stars,482,1′ 5″,65,14000,12.174,2.20590,11/5,2.20000,-0.3,10.73,11,72,,,,,,,,
+stars of the fourth magnitude,fixed stars,482,45″,45,14000,12.174,1.52716,55/36,1.52778,0.0,3.562,,54,,,,,,,,
+stars of the fifth magnitude,fixed stars,482,30″,30,14000,12.174,1.01811,50/49,1.02041,0.2,1.055,1.056,36,,,,,,,,
+stars of the sixth magnitude,fixed stars,482,20″,20,14000,12.174,0.67874,15/22,0.68182,0.5,0.3127,0.3333,16,,,,,,,,
+New Star of 1572,new star,485,3′ 30″,210,14000,12.174,7.12676,57/8,7.12500,0.0,362,361.5,,,,,,,,,

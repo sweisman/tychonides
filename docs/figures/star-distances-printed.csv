@@ -1,0 +1,30 @@
+pair,first,second,printed,expression,pages,roles,catalog_rows,group,printed_arcsec,modern_arcsec,minus_modern_arcsec,aberration_low_arcsec,aberration_high_arcsec,least_refraction_arcsec,after_least_refraction_arcsec,status
+"alf Vir, alf Aql",Spica,Flying Vulture,97° 50′ 0″,97 | 50,195; 197; 198; 199,historical_input,4,circuits,352200.0,352261.6,-61.6,-29.0,29.0,137.0,75.3,kept
+"alf Ari, bet Gem",bright star of Aries,southern head of Gemini,74° 45′ 30″,74° 45 ½′,195,historical_input,1,circuits,269130.0,269135.5,-5.5,-24.5,24.5,91.2,85.8,kept
+"bet Gem, alf Vir",southern head of Gemini,Spica,90° 46′ 20″,90 | 46 ⅓,195,historical_input,1,circuits,326780.0,326858.2,-78.2,-29.1,29.1,121.0,42.8,kept
+"alf Ari, alf Aql",bright star of Aries,Flying Vulture,90° 15′ 0″,90 | 15,195,historical_input,1,circuits,324900.0,324876.7,23.3,-25.6,25.6,119.9,143.2,kept
+"alf Leo, alf Vir",Regulus,Spica,54° 2′ 0″,54° 2′,198; 199; 200; 202; 215; 216,adopted_value; historical_input,6,circuits,194520.0,194535.4,-15.4,-18.6,18.6,60.9,45.4,kept
+"alf Aql, alf Peg",Flying Vulture,first star in wing of Pegasus,47° 49′ 40″,47° 49⅔′,198; 200; 202,historical_input,3,circuits,172180.0,172148.6,31.4,-14.8,14.8,52.9,84.3,kept
+"alf Ari, alf Peg",bright star of Aries,first star in wing of Pegasus,34° 37′ 15″,34° 37¼′,198,historical_input,1,circuits,124635.0,157032.9,-32397.9,-14.6,14.7,47.8,-32350.2,set aside
+"alf Ari, mu Gem",bright star of Aries,heel of foot of Gemini,58° 22′ 0″,58° 22′,198; 199,historical_input,2,circuits,210120.0,210109.8,10.2,-19.9,19.9,66.7,76.9,kept
+"alf Aql, alf Peg",Flying Vulture,first star in wing of Pegasus,47° 49′ 0″,47° 49′,199,historical_input,1,circuits,172140.0,172148.6,-8.6,-14.8,14.8,52.9,44.3,kept
+"alf Ari, alf Peg",bright star of Aries,first star in wing of Pegasus,43° 37′ 15″,43° 37¼′,199; 200; 202,historical_input,3,circuits,157035.0,157032.9,2.1,-14.6,14.7,47.8,49.8,kept
+"mu Gem, alf Leo",heel of foot of Gemini,Regulus,54° 33′ 45″,54° 33¾′,199,historical_input,1,circuits,196425.0,196468.7,-43.7,-18.8,18.8,61.6,17.9,kept
+"alf Ari, alf Tau",bright star of Aries,Aldebaran,35° 32′ 10″,35° 32⅙′,200,historical_input,1,circuits,127930.0,127940.3,-10.3,-12.5,12.5,38.3,28.0,kept
+"alf Vir, del Oph",Spica,northern star of left hand of Ophiuchus,42° 33′ 30″,42° 33½′,200,historical_input,1,circuits,153210.0,153176.2,33.8,-14.7,14.7,46.5,80.3,kept
+"del Oph, alf Aql",northern star of left hand of Ophiuchus,Flying Vulture,55° 17′ 20″,55° 17⅓′,200; 202,historical_input,2,circuits,199040.0,199098.7,-58.7,-17.0,17.0,62.6,3.9,kept
+"alf Tau, bet Gem",Aldebaran,southern head of Gemini,45° 5′ 0″,45° 5′,200; 201,historical_input,2,circuits,162300.0,162297.3,2.7,-15.7,15.7,49.6,52.3,kept
+"bet Gem, alf Leo",southern head of Gemini,Regulus,36° 59′ 30″,36° 59½′,200; 202,historical_input,2,circuits,133170.0,133220.3,-50.3,-13.0,13.0,40.0,-10.4,kept
+"alf Ari, alf Tau",bright star of Aries,Aldebaran,35° 32′ 7.5″,35° 32⅛′,201,historical_input,1,circuits,127927.5,127940.3,-12.8,-12.5,12.5,38.3,25.5,kept
+"alf Vir, del Oph",Spica,northern star of left hand of Ophiuchus,42° 3′ 30″,42° 3½′,202,historical_input,1,circuits,151410.0,153176.2,-1766.2,-14.7,14.7,46.5,-1719.7,set aside
+"mu Gem, bet Gem",heel of foot of Gemini,southern head of Gemini,19° 27′ 40″,19° 27′ 40″,212,reduction,1,circuits,70060.0,70059.6,0.4,-6.9,6.9,20.5,20.8,kept
+"alf Ari, mu Gem",bright star of Aries,heel of foot of Gemini,58° 21′ 48″,58° 21′ 48″,212,historical_input,1,circuits,210108.0,210109.8,-1.8,-19.9,19.9,66.7,64.9,kept
+"bet Gem, alf Leo",southern head of Gemini,Regulus,36° 59′ 53″,36° 59′ 53″,213,reduction,1,circuits,133193.0,133220.3,-27.3,-13.0,13.0,40.0,12.6,kept
+"bet Gem, alf Leo",southern head of Gemini,Regulus,37° 0′ 0″,37°,214,adopted_value,1,circuits,133200.0,133220.3,-20.3,-13.0,13.0,40.0,19.6,kept
+"bet Gem, alf Vir",southern head of Gemini,Spica,90° 46′ 15″,90° 46¼′,217,adopted_value; historical_input,2,circuits,326775.0,326858.2,-83.2,-29.1,29.1,121.0,37.8,kept
+"alf Tau, gam Gem",Aldebaran,bright foot of Gemini,29° 9′ 0″,29 9,229,historical_input,1,other,104940.0,105034.7,-94.7,-10.3,10.3,31.1,-63.7,kept
+"gam Gem, alf Leo",bright foot of Gemini,Regulus,51° 11′ 0″,51 11,229,historical_input,1,other,184260.0,184135.6,124.4,-17.7,17.6,57.1,181.6,kept
+"bet Lib, alf Sco",northern scale-pan of Libra,Antares,24° 10′ 30″,24 10½,230,historical_input,2,other,87030.0,86988.0,42.0,-8.6,8.6,25.6,67.6,kept
+"bet Aqr, alf Peg",left shoulder of Aquarius,first star in wing of Pegasus,31° 3′ 15″,31 3¼,230,historical_input,1,other,111795.0,111805.9,-10.9,-10.6,10.6,33.2,22.3,kept
+"alf Vir, bet Lib",Spica,northern scale-pan of Libra,27° 34′ 0″,27 34,230,historical_input,1,other,99240.0,99213.4,26.6,-9.7,9.7,29.3,55.9,kept
+"alf Aql, bet Aqr",Flying Vulture,left shoulder of Aquarius,29° 0′ 30″,29 0½,230,historical_input,1,other,104430.0,104403.4,26.6,-9.7,9.7,30.9,57.5,kept

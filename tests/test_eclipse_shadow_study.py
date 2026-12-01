@@ -77,6 +77,17 @@ class EclipseShadowStudyTests(unittest.TestCase):
         inner = eclipse_shadow.shadow_for_duration(seconds, separation, moon, 3600, outer=False)
         self.assertAlmostEqual(inner, np.hypot(1000, 900) + 900, delta=0.05)
 
+    def test_the_two_contacts_of_a_phase_are_found_on_a_straight_track(self):
+        import eclipse_shadow
+        import numpy as np
+
+        seconds = np.arange(-9000.0, 9001.0)
+        edge = np.hypot(0.5 * seconds, 1000.0) - 900.0
+        start, stop = eclipse_shadow.crossings(seconds, edge, np.hypot(1000, 1800) - 900)
+        self.assertAlmostEqual(start, -3600, delta=0.5)
+        self.assertAlmostEqual(stop, 3600, delta=0.5)
+        self.assertIsNone(eclipse_shadow.crossings(seconds, edge, 50.0))
+
     def test_the_moon_is_placed_against_the_axis_of_the_shadow(self):
         import eclipse_shadow
 
@@ -112,6 +123,45 @@ class EclipseShadowStudyTests(unittest.TestCase):
         # 9h 16m after noon of September 6, 1587 (Julian), against a middle six hours after noon.
         lead = eclipse_shadow.clock_lead("1587-09-06", 33360, 2300958.25)
         self.assertAlmostEqual(lead, 196.0, places=3)
+
+    def test_a_length_is_counted_on_a_twelve_hour_dial(self):
+        import eclipse_shadow
+
+        # From 12h 28m after noon to 2h 16m after midnight, and within one count of the hours.
+        self.assertEqual(eclipse_shadow.length(44880, 8160), 6480)
+        self.assertEqual(eclipse_shadow.length(25500, 38700), 13200)
+
+    def test_the_accounts_of_the_logs_give_their_times_in_seconds(self):
+        import eclipse_shadow
+
+        accounts = eclipse_shadow.accounts()
+        self.assertEqual(
+            accounts[("1584-11-07", "first beginning and final end")],
+            {"place": "", "beginning": 40500.0, "end": 54180.0},
+        )
+        self.assertEqual(
+            accounts[("1580-01-31", "report from Iceland")]["place"], "in southern Iceland"
+        )
+
+    def test_an_eclipse_of_the_logs_counts_once_whatever_its_accounts(self):
+        import eclipse_shadow
+
+        _circumstances, _digits, _timed, logged, rows = eclipse_shadow.study()
+        samples = {row["sample"]: int(row["measurements"]) for row in rows}
+        partial = {row["eclipse"] for row in logged if row["partial_minutes"]}
+        total = {row["eclipse"] for row in logged if row["total_minutes"]}
+        self.assertEqual(samples["Tycho's logs, length of the partial eclipse"], len(partial))
+        self.assertEqual(samples["Tycho's logs, length of the total phase"], len(total))
+        self.assertLess(len(partial), sum(bool(row["partial_minutes"]) for row in logged))
+
+    def test_an_account_struck_out_on_the_page_is_listed_and_not_counted(self):
+        import eclipse_shadow
+
+        _circumstances, _digits, _timed, logged, _rows = eclipse_shadow.study()
+        struck = [row for row in logged if row["counted"] != "yes"]
+        self.assertEqual(
+            [(row["eclipse"], row["partial_minutes"]) for row in struck], [("1578-09-15", "108.0")]
+        )
 
     def test_a_table_is_read_by_the_anomaly_on_either_side_of_the_apogee(self):
         import eclipse_shadow

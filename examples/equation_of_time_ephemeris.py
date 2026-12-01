@@ -2,8 +2,9 @@
 
 The study runs offline from equation-of-time-ephemeris.csv. This script
 rebuilds that file from JPL Horizons (DE441) in the way the eclipse-shadow
-study does. For each eclipse of Tycho's list it finds the opposition of the
-Moon and the Sun in longitude within four days of the recorded date, then
+study does. For each eclipse of Tycho's list and of his logs it finds the
+opposition of the Moon and the Sun in longitude within four days of the
+recorded date, then
 stores the apparent geocentric ecliptic longitude, latitude, and distance of
 both bodies every fifteen minutes for four hours on either side.
 
@@ -15,12 +16,12 @@ Only the date of an eclipse enters. No recorded time is used.
 import csv
 
 from eclipse_shadow_ephemeris import FIELDS, HALF, STEP, noon, opposition, positions
-from equation_of_time import HERE, listed
+from equation_of_time import HERE, nights
 
 
 def main():
     rows = []
-    for key in sorted(listed()):
+    for key in nights():
         try:
             centre = round(opposition(noon(key, "Julian") - 1.5) / STEP) * STEP
         except RuntimeError as none:  # The study lists the date as one without a full Moon.

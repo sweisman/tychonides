@@ -1,0 +1,9 @@
+set,rows,nights,latitude_seconds,error_seconds,latitude_tycho_table_seconds
+stars south of the zenith,172,90,44.8,3.4,
+"alf UMi north of the zenith, 1586-09-23, quadrant",1,1,22.9,,59.0
+"alf UMi below the pole, 1589-03-28, steel instrument",1,1,-31.5,,13.6
+"alf UMi north of the zenith, 1589-12-13, steel instrument",1,1,-26.1,,10.0
+"alf Lyr below the pole, 1591-02-18, instrument not named",1,1,49.1,,61.2
+"alf Cyg below the pole, 1591-02-18, steel instrument",1,1,-5.4,,-11.8
+"alf Cyg below the pole, 1591-02-18, revolving quadrant",1,1,4.7,,-1.7
+"alf UMi above and below the pole, 1589, steel instrument",2,2,-28.8,,11.8

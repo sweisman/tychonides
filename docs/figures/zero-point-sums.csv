@@ -1,0 +1,4 @@
+circuit,legs,printed_sum,printed_sum_degrees,printed_minus_circle_arcsec,modern_sum_degrees,shortened_sum_degrees,shortened_minus_circle_arcsec,rms_leg_arcsec
+four,4,359° 59′ 58″,359.9994444,-2.0,360.0000000,359.8558531,-518.9,39.9
+six,6,360° 0′ 9″,360.0025000,9.0,360.0000000,359.8739501,-453.8,30.6
+eight,8,359° 59′ 56″,359.9988889,-4.0,360.0000000,359.8804415,-430.4,34.9

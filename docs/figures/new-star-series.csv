@@ -1,0 +1,12 @@
+series,distances,mean_minus_modern_arcsec,rms_minus_modern_arcsec,largest_minus_modern_arcsec,largest_star,mean_minus_tycho_arcsec,rms_minus_tycho_arcsec
+"Tycho, Progymnasmata",10,96.3,133.5,197.8,del Cas,,
+"Tycho, booklet of 1573",3,165.6,211.9,342.4,alf Cas,110.0,174.1
+"Tycho, log of May 10, 1573, larger figure",3,647.5,682.1,944.9,alf Cas,590.0,626.7
+"Tycho, log of May 10, 1573, smaller figure",3,67.5,105.5,164.9,alf Cas,10.0,93.3
+"Tycho, log of August 14, 1573",1,-305.7,305.7,-305.7,alf UMi,-300.0,300.0
+"Hagecius, first version",6,53.4,529.8,946.6,alf UMi,-25.0,549.5
+"Hagecius, revised",4,-96.0,234.2,-335.3,bet Cas,-172.5,221.0
+"Gemma, first paper",4,-3134.2,3376.0,-5173.4,alf UMi,-3172.5,3398.0
+"Gemma, later account",9,-1381.2,1532.1,-2689.1,zet Cas,-1470.0,1637.4
+Muñoz,4,1455.8,2595.1,5146.6,alf UMi,1417.5,2591.4
+Digges,6,-42.0,190.1,-335.3,bet Cas,-155.0,192.5

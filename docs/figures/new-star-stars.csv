@@ -1,0 +1,10 @@
+star,designation,name,longitude,latitude,modern_longitude,modern_latitude,east_arcsec,north_arcsec,right_ascension,declination,ascension_minus_modern_arcsec,declination_minus_modern_arcsec,repeats
+1,zet Cas,the Head of Cassiopeia [Capite Cassiopeæ],29° 11′ 0″,44° 40′ 30″,29° 8′ 51.7″,44° 41′ 11.6″,91.2,-41.6,3° 26¼′,51° 32½′,15.5,27.0,4
+2,alf Cas,Schedir,31° 53′ 30″,46° 35′ 20″,31° 51′ 53.1″,46° 35′ 29″,66.6,-9.0,4° 12⅔′,54° 11½′,-23.3,37.3,10
+3,eta Cas,the Girdle [Cingulo],34° 14′ 0″,47° 5′ 0″,34° 13′ 51.3″,47° 5′ 48″,5.9,-48.0,5° 58⅓′,55° 31½′,-60.8,-26.1,4
+4,gam Cas,the Bend [Flexura],38° 3′ 30″,48° 46′ 0″,38° 0′ 42″,48° 46′ 31.5″,110.7,-31.5,7° 56⅓′,58° 24′,14.0,61.8,12
+5,del Cas,the Knee [Poplite],41° 57′ 0″,46° 22′ 0″,41° 58′ 7.4″,46° 22′ 59.5″,-46.5,-59.5,14° 36¾′,57° 58′,,-45.8,5
+6,eps Cas,the Leg [Crure],48° 49′ 30″,47° 29′ 0″,48° 49′ 59.6″,47° 30′ 15.2″,-20.0,-75.2,21° 9½′,61° 30⅓′,-63.2,-32.2,3
+7,iot Cas,the Tip of the Foot [Extrema pedis],56° 15′ 0″,48° 54′ 0″,56° 17′ 47.9″,48° 55′ 27.1″,-110.3,-87.1,28° 45⅔′,65° 23′,-118.6,-73.5,2
+11,kap Cas,the Upright of the Seat [Erectione Sedis],36° 42′ 0″,52° 14′ 0″,36° 41′ 26.3″,52° 14′ 23.9″,20.7,-23.9,2° 20⅓′,60° 34′,-64.3,10.2,6
+12,bet Cas,the Bright Star of the Throne [Lucida Cathedræ],29° 11′ 30″,51° 14′ 30″,29° 9′ 24″,51° 14′ 7.8″,78.9,22.2,356° 43⅓′,56° 48½′,-45.4,56.1,12

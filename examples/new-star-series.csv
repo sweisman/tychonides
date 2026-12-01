@@ -1,0 +1,44 @@
+series,star,hip,designation,name,id,printed_page,date,expression,distance_arcseconds_exact
+"Tycho, booklet of 1573",2,3179,alf Cas,Schedir,assertion-sbrahe-progymnasmata-erara-34741b7e0f5e47f08414,585,,7° and 55 minutes,28500
+"Tycho, booklet of 1573",4,4427,gam Cas,bend of Cassiopeia,assertion-sbrahe-progymnasmata-erara-1ce8f90ea545c448aa58,585,,5° 1′,18060
+"Tycho, booklet of 1573",12,746,bet Cas,topmost star of Chair (Brahe early booklet),assertion-sbrahe-progymnasmata-erara-c3b9d07d7cea81137c6b,585,,5° 21′,19260
+"Tycho, log of May 10, 1573, larger figure",2,3179,alf Cas,Schedir,assertion-v10-ca094d80f04ea6223bf8,38,1573-05-10,8 5,29100
+"Tycho, log of May 10, 1573, larger figure",4,4427,gam Cas,bend of Cassiopeia,assertion-v10-2b6467e6845b0057cd25,38,1573-05-10,5^g^ 8′,18480
+"Tycho, log of May 10, 1573, larger figure",12,746,bet Cas,topmost star of the Chair,assertion-v10-8c30319dc66a4c5049c7,38,1573-05-10,5 28,19680
+"Tycho, log of May 10, 1573, smaller figure",2,3179,alf Cas,Schedir,assertion-v10-9124c580fa133d9c73a4,38,1573-05-10,7 52,28320
+"Tycho, log of May 10, 1573, smaller figure",4,4427,gam Cas,bend of Cassiopeia,assertion-v10-21ec0869c76587de5e75,38,1573-05-10,5 0,18000
+"Tycho, log of May 10, 1573, smaller figure",12,746,bet Cas,topmost star of the Chair,assertion-v10-902154486254b3c4fa27,38,1573-05-10,5 20,19200
+"Tycho, log of August 14, 1573",pole star,11767,alf UMi,pole star,assertion-v10-1842779fbdb66c330d5e,38,1573-08-14,25^P^ 9′,90540
+"Hagecius, first version",2,3179,alf Cas,Cassiopeia plate star 2,assertion-sbrahe-progymnasmata-erara-88928f1cb8dfbe767320,508,,7° 47′,28020
+"Hagecius, first version",3,3821,eta Cas,Cassiopeia plate star 3,assertion-sbrahe-progymnasmata-erara-723f69e127a7937777b6,508,,7° 0′,25200
+"Hagecius, first version",4,4427,gam Cas,Cassiopeia plate star 4,assertion-sbrahe-progymnasmata-erara-f24807215ec431c81f47,508,,4° 51′,17460
+"Hagecius, first version",11,2599,kap Cas,Cassiopeia plate star 11,assertion-sbrahe-progymnasmata-erara-ac86d813579624743330,508,,1° 24′,5040
+"Hagecius, first version",12,746,bet Cas,Cassiopeia plate star 12,assertion-sbrahe-progymnasmata-erara-3528a1b389598424fcd8,508,,5° 15′,18900
+"Hagecius, first version",pole star,11767,alf UMi,Pole Star,assertion-sbrahe-progymnasmata-erara-2520cd43f72405d35890,508,,25° 30′,91800
+"Hagecius, revised",2,3179,alf Cas,Cassiopeia plate star 2,assertion-sbrahe-progymnasmata-erara-b95e7cba5b6bb80ea263,507,,7.47,28020
+"Hagecius, revised",4,4427,gam Cas,Cassiopeia plate star 4,assertion-sbrahe-progymnasmata-erara-77b6ecd5cc2248786e0e,509,,5° 3′,18180
+"Hagecius, revised",11,2599,kap Cas,Cassiopeia plate star 11,assertion-sbrahe-progymnasmata-erara-402fa2610ccb9bf400ea,507,,1.26,5160
+"Hagecius, revised",12,746,bet Cas,Cassiopeia plate star 12,assertion-sbrahe-progymnasmata-erara-6aab9cf4b6148bd5fca7,507,,5.15.,18900
+"Gemma, first paper",2,3179,alf Cas,breast of Cassiopeia,assertion-sbrahe-progymnasmata-erara-ea967cdf356abac0c749,554,,6° 58′,25080
+"Gemma, first paper",4,4427,gam Cas,bend of Cassiopeia,assertion-sbrahe-progymnasmata-erara-312613fb5f202de0d229,554,,4° 28′,16080
+"Gemma, first paper",12,746,bet Cas,throne of Cassiopeia,assertion-sbrahe-progymnasmata-erara-ac88d070a4573fa3d5fc,554,,4° 40′,16800
+"Gemma, first paper",pole star,11767,alf UMi,Pole Star,assertion-sbrahe-progymnasmata-erara-3c318b61b0b82e23f3ff,554,,23° 48′,85680
+"Gemma, later account",1,2920,zet Cas,head of Cassiopeia,assertion-sbrahe-progymnasmata-erara-6b2457ca6a1d6295b93e,558,,9° 36′,34560
+"Gemma, later account",2,3179,alf Cas,bright star in back or breast of Cassiopeia,assertion-sbrahe-progymnasmata-erara-94b90b8a08f04b744ee2,558,,7° 24′,26640
+"Gemma, later account",3,3821,eta Cas,third star of Cassiopeia (Gemma),assertion-sbrahe-progymnasmata-erara-155de15f2b4a90aa865d,558,,6° 36′,23760
+"Gemma, later account",4,4427,gam Cas,"bright star in loins of Cassiopeia, no. 4",assertion-sbrahe-progymnasmata-erara-9cefea61ad3382f528de,558,,4° 36′,16560
+"Gemma, later account",11,2599,kap Cas,eleventh star of Cassiopeia (Gemma),assertion-sbrahe-progymnasmata-erara-9a5c08c97c1a6d3792e8,558,,1° 24′,5040
+"Gemma, later account",12,746,bet Cas,bright star in seat of Cassiopeia,assertion-sbrahe-progymnasmata-erara-44505dd0ba51ed01a774,558,,5° 4′,18240
+"Gemma, later account",pole star,11767,alf UMi,Pole Star,assertion-sbrahe-progymnasmata-erara-a65e14fb3854a0af3d55,558,,24° 40′,88800
+"Gemma, later account",Capella,24608,alf Aur,Capella,assertion-sbrahe-progymnasmata-erara-878fc6129380141102aa,558,,42° 4′,151440
+"Gemma, later account",bright star of Perseus,15863,alf Per,bright star of Perseus (later Gemma table),assertion-sbrahe-progymnasmata-erara-221028be9a9d35c78578,558,,27° 7′,97620
+Muñoz,2,3179,alf Cas,Schedir,assertion-sbrahe-progymnasmata-erara-2ac6d1ac1e1b35ac11ab,566,,7° 50′,28200
+Muñoz,4,4427,gam Cas,bend of Cassiopeia,assertion-sbrahe-progymnasmata-erara-f35591dc60509d34d01a,566,,5° 10′,18600
+Muñoz,12,746,bet Cas,bright star in seat of Cassiopeia,assertion-sbrahe-progymnasmata-erara-e1ca299f50cb86e42f9d,566,,5° 20′,19200
+Muñoz,pole star,11767,alf UMi,Pole Star,assertion-sbrahe-progymnasmata-erara-8dc16395dbdc8e84b256,570,,26° 40′,96000
+Digges,2,3179,alf Cas,breast of Cassiopeia,assertion-sbrahe-progymnasmata-erara-8a8327b02ee1c7be280f,654,,7° 47′,28020
+Digges,4,4427,gam Cas,bend of Cassiopeia,assertion-sbrahe-progymnasmata-erara-00413492b5f1675c76e5,654,,4° 58′,17880
+Digges,5,6686,del Cas,star at knees of Cassiopeia,assertion-sbrahe-progymnasmata-erara-9f99998b723da3e9553b,654,,8° 5′,29100
+Digges,6,8886,eps Cas,leg of Cassiopeia (Digges),assertion-sbrahe-progymnasmata-erara-61c6aa3a61156fce9fa9,654,,9° 45′,35100
+Digges,11,2599,kap Cas,foot of seat of Cassiopeia (Digges),assertion-sbrahe-progymnasmata-erara-a1871590556fe3f43a21,654,,1° 28½′,5310
+Digges,12,746,bet Cas,middle ascent of Cassiopeia (Digges),assertion-sbrahe-progymnasmata-erara-ab3e58021ee8f28e7043,654,,5° 15′,18900

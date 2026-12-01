@@ -1,0 +1,296 @@
+# The parallax of Mars in the distances of 1582 and 1583
+
+**In plain terms.** If Mars were as near as Tycho’s log takes it to be, it
+would shift by several arcminutes against the stars between evening and
+morning. Around the opposition of December 1582 Tycho measured Mars against
+the same stars in the evening, late at night, and before dawn, night after
+night. This study asks what shift those measurements show. On nine nights the
+101 distances show a shift of −12″ ± 16″ at the horizon. The log’s computation
+takes 286″, and a modern ephemeris gives 12″. The
+[plain-language guide](plain-language.md) explains the terms.
+
+The log says what these distances were for. A note of January 17 about a star
+in the armpit of the lower Twin reads: “the distance compared morning and
+evening will show the parallax of ♂” (*Opera Omnia* X, p. 244). Another note
+of that night has Mars on the line from the foot of Erichthonius to the heart
+of Leo, measured from the foot “on the preceding evening near rising, and now
+from the heart of ♌ near setting”, so that “the parallax of longitude will be
+obtained from this, once the daily motion is applied” (p. 243). A parallax
+pushes a planet toward the horizon, so it would change the distance of Mars
+from a star through the night. The log’s computation for December 26, 1582
+adopts a distance of 721 Earth radii and a parallax of 3′ 39″ at an altitude
+of 40°, which is 286″ at the horizon (p. 200). The JPL DE441 ephemeris gives
+10.5″ to 13.7″ over these nights. This study computes every selected distance
+from DE441 and modern star positions and asks what parallax the measured
+distances show. It follows the method of the
+[study of the 1587 distances](mars-parallax-1587.md).
+
+![Measured minus computed distance against the parallax factor of each distance](figures/mars-parallax-1583.png)
+
+Each point is one distance. The horizontal axis is the fraction of the
+horizontal parallax by which a parallax would lengthen that distance. The
+vertical axis is the measured distance minus the distance computed without
+parallax. Both are taken from the mean for the same star on the same night. A
+parallax puts the points on a line through the center whose slope is the
+parallax.
+
+## Main results
+
+- **The distances show a parallax of −12″ ± 16″.** The 101 distances are
+  fitted with one free offset for each star on each night. The log’s 286″ is
+  298″ from that value and the 12″ of DE441 is 24″ from it. The scatter about
+  each star’s nightly mean is 45″ with the DE441 parallax and 100″ with the
+  log’s.
+- **The two stars far from Mars give 19″ and 23″.** The bright foot of
+  Erichthonius, 21° to 40° from Mars, gives 19″ ± 11″ from 44 distances on
+  seven nights. The heart of Leo, 44° to 46° away, gives 23″ ± 17″ from 19
+  distances on three nights. Their distances scatter by 20″ and 19″.
+- **The heads of Gemini scatter three times as much.** They stand 2½° to 8°
+  from Mars. The upper head gives −71″ ± 54″ and the lower head −47″ ± 54″,
+  with scatters of 60″ and 74″.
+- **The pairs give 33″ ± 36″.** A star measured in two sessions of one night
+  gives a parallax by itself. The 23 pairs run from −376″ to 436″. The eight
+  pairs of the foot of Erichthonius run from −22″ to 163″, and five of them lie
+  between 7″ and 20″.
+- **The method could show the log’s parallax.** On November 25 the foot of
+  Erichthonius was measured nine times in the evening and four times before
+  dawn. The distance fell by 51″. The motion of Mars and refraction account
+  for 46″ of that. The parallax of DE441 adds 8″, and the parallax in the log
+  would add 193″.
+- **The clocks do not decide it.** The altitudes of Mars in the log put the
+  clocks up to 20 minutes from apparent time, as the log’s own notes at the
+  following noon do. Setting each night’s clock by those altitudes gives
+  −9″ ± 17″. Moving every clock by ten minutes gives −14″ and −9″.
+
+## The nights
+
+| Night | Stars | Distances | Sessions | Implied parallax |
+| --- | --- | ---: | --- | ---: |
+| November 23, 1582 | Foot of Erichthonius | 6 | Evening and morning | 68″ ± 30″ |
+| November 25 | Foot of Erichthonius | 13 | Evening and morning | 6″ ± 11″ |
+| December 26 | Both heads of Gemini | 9 | Evening and morning | 248″ ± 154″ |
+| December 29 | Lower head of Gemini | 4 | Evening and morning | −87″ ± 46″ |
+| January 16, 1583 | Foot, lower head | 7 | Evening, late evening, morning | 79″ ± 61″ |
+| January 17 | All four | 27 | Evening, late evening, morning | 40″ ± 25″ |
+| January 18 | All four | 17 | Evening, late evening, morning | −103″ ± 56″ |
+| February 6 | Foot of Erichthonius | 5 | Evening and late evening | 20″ |
+| February 7 | Foot, heart of Leo | 13 | Evening, late evening, morning | −35″ ± 12″ |
+
+A night is named by the date on which it began. A morning entry of the next
+date belongs to it. The five distances of February 6 are all 21° 0′, so their
+scatter gives no standard error. On January 17 Mars was followed from the east
+through the meridian to near the 90th degree in the west.
+
+## Stars
+
+| Star | Nights | Distances | Measured − computed, by night | Implied parallax | Scatter |
+| --- | ---: | ---: | --- | ---: | ---: |
+| Bright foot of Erichthonius (Beta Tauri) | 7 | 44 | −0.34′ to +0.80′ | 19″ ± 11″ | 20″ |
+| Heart of Leo (Regulus) | 3 | 19 | +1.89′ to +2.55′ | 23″ ± 17″ | 19″ |
+| Upper head of Gemini (Castor) | 3 | 15 | −1.67′ to +0.51′ | −71″ ± 54″ | 60″ |
+| Lower head of Gemini (Pollux) | 5 | 23 | −3.68′ to +1.52′, and −9.44′ and −8.98′ | −47″ ± 54″ | 74″ |
+
+The offsets are the mean of measured minus computed distance for each star on
+each night, before any parallax. The fit leaves each of them free. On
+December 26 and 29 the lower head of Gemini was measured with the radius, and
+those distances of about 2½° stand 9.4′ and 9.0′ below the computed ones. The
+upper head on December 26, measured with the sextant, stands 0.5′ above.
+[Every group](figures/mars-parallax-1583-groups.csv) is published.
+
+On the evening of January 17 the log also gives the heads of Gemini 4° 31½′
+apart and the lower head 30° 34′ from the foot of Erichthonius (p. 243). The
+star positions of this study give 4° 32.2′ and 30° 33.2′. The log has Mars
+cross the meridian that evening 61° 16½′ high by the mural quadrant (p. 243).
+The computation gives 61° 15.9′.
+
+## Pairs of sessions
+
+Each row compares the mean distance of one star in two sessions. The motion of
+Mars and the change of refraction come from the computation. The implied
+parallax is what remains, divided by the change of the parallax factor.
+
+| Night | Star | Sessions | Measured change | Motion of Mars | Refraction | Parallax, DE441 | Parallax, log | Implied parallax |
+| --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| November 23 | Foot of Erichthonius | Evening to morning | −90″ | −90″ | 55″ | −10″ | −232″ | 68″ |
+| November 25 | Foot of Erichthonius | Evening to morning | −51″ | −103″ | 57″ | −8″ | −193″ | 7″ |
+| December 26 | Upper head of Gemini | Evening to morning | −352″ | −330″ | −8″ | −3″ | −65″ | 65″ |
+| December 26 | Lower head of Gemini | Evening to morning | 0″ | −64″ | −19″ | 3″ | 54″ | 436″ |
+| December 29 | Lower head of Gemini | Evening to morning | 150″ | 222″ | −18″ | 9″ | 178″ | −87″ |
+| January 16 | Foot of Erichthonius | Evening to late evening | −180″ | −114″ | 2″ | −5″ | −118″ | 163″ |
+| January 16 | Lower head of Gemini | Evening to late evening | 172″ | 110″ | 0″ | 5″ | 114″ | 156″ |
+| January 16 | Lower head of Gemini | Late evening to morning | 150″ | 183″ | −19″ | 6″ | 139″ | −27″ |
+| January 17 | Foot of Erichthonius | Late evening to morning | −199″ | −150″ | −43″ | −5″ | −111″ | 16″ |
+| January 17 | Upper head of Gemini | Evening to late evening | 144″ | 136″ | −2″ | 5″ | 110″ | 27″ |
+| January 17 | Upper head of Gemini | Late evening to morning | 112″ | 97″ | −27″ | 5″ | 108″ | 113″ |
+| January 17 | Lower head of Gemini | Evening to late evening | 330″ | 130″ | 0″ | 6″ | 138″ | 414″ |
+| January 17 | Lower head of Gemini | Late evening to morning | −15″ | 178″ | −26″ | 6″ | 126″ | −376″ |
+| January 17 | Heart of Leo | Evening to late evening | 270″ | 160″ | 88″ | 8″ | 174″ | 35″ |
+| January 17 | Heart of Leo | Late evening to morning | 145″ | 148″ | −21″ | 3″ | 63″ | 84″ |
+| January 18 | Foot of Erichthonius | Evening to late evening | −210″ | −215″ | 14″ | −9″ | −214″ | 12″ |
+| January 18 | Foot of Erichthonius | Late evening to morning | −180″ | −130″ | −45″ | −4″ | −92″ | 14″ |
+| January 18 | Upper head of Gemini | Evening to morning | 0″ | 229″ | −24″ | 9″ | 217″ | −271″ |
+| January 18 | Lower head of Gemini | Evening to morning | 108″ | 393″ | −157″ | 12″ | 282″ | −130″ |
+| January 18 | Heart of Leo | Evening to morning | 325″ | 272″ | 3″ | 8″ | 187″ | 77″ |
+| February 6 | Foot of Erichthonius | Evening to late evening | 0″ | 11″ | 0″ | −6″ | −160″ | 20″ |
+| February 7 | Foot of Erichthonius | Evening to late evening | 32″ | 19″ | 1″ | −6″ | −162″ | −22″ |
+| February 7 | Heart of Leo | Evening to morning | −12″ | −35″ | 60″ | 8″ | 231″ | −46″ |
+
+[Every distance](figures/mars-parallax-1583-readings.csv) and
+[every pair](figures/mars-parallax-1583-pairs.csv) are published.
+
+## The fit
+
+| Case | Distances | Implied parallax | Standard error |
+| --- | ---: | ---: | ---: |
+| All nine nights | 101 | −12″ | 16″ |
+| Every clock 10 minutes earlier | 101 | −14″ | 16″ |
+| Every clock 10 minutes later | 101 | −9″ | 18″ |
+| Clocks gaining a minute an hour | 101 | −12″ | 15″ |
+| Clocks losing a minute an hour | 101 | −11″ | 20″ |
+| Clocks set by the log’s altitudes of Mars | 101 | −9″ | 17″ |
+| Cold air, −10 °C and 1030 hPa | 101 | −10″ | 17″ |
+| Refractions from the log’s table for the fixed stars | 101 | −26″ | 18″ |
+| Mean of the 23 pairs | | 33″ | 36″ |
+
+The standard errors assume independent errors of one size. The heads of Gemini
+scatter three times as much as the other two stars, and whole sessions share
+errors, so the last row is the fairer measure. The fit and the mean of the
+pairs differ by 45″.
+[Summary file](figures/mars-parallax-1583-summary.csv)
+
+## Clocks
+
+The printed hours are taken as apparent solar time at Uraniborg. The log gives
+88 altitudes of Mars with a clock on these nights. Of one list it says: “From
+these, the altitude of ♂ corresponding to the observations of the distances
+can be derived” (p. 244). The 65 altitudes taken while the altitude changed by
+at least 4′ a minute test the clock against the computed altitude.
+
+| Night | Hours after noon | Altitudes | Recorded − computed | Clock |
+| --- | --- | ---: | ---: | --- |
+| November 23 | 8.9 to 10.5 | 8 | −16.7′ | 2.1 min ahead |
+| November 25 | 8.5 to 10.6 | 14 | −133.6′ | 16.9 min ahead |
+| November 25 | 19.8 to 20.3 | 2 | +171.4′ | 20.4 min ahead |
+| December 26 | 7.5 to 8.4 | 4 | +31.4′ | 3.7 min behind |
+| December 26 | 18.7 to 19.3 | 4 | −14.5′ | 1.9 min behind |
+| December 29 | 7.8 | 1 | −73.9′ | 8.8 min ahead |
+| January 16 | 16.0 to 17.0 | 2 | −123.6′ | 15.5 min behind |
+| January 17 | 5.4 to 6.3 | 3 | +15.7′ | 1.9 min behind |
+| January 17 | 15.0 to 16.9 | 10 | −26.9′ | 3.3 min behind |
+| January 18 | 15.9 to 17.1 | 7 | +14.0′ | 1.9 min ahead |
+| February 6 | 6.1 to 7.5 | 4 | −0.5′ | 0.1 min ahead |
+| February 6 | 13.3 | 1 | +1.7′ | 0.2 min ahead |
+| February 7 | 5.7 to 6.0 | 4 | +3.2′ | 0.4 min behind |
+| February 7 | 13.2 | 1 | −0.2′ | 0.0 min |
+
+Each row is a run of altitudes and gives its median. The log’s own notes agree
+with five of the nights:
+
+- **November 25.** “At the very next noon the greater clock, which we used in
+  these observations, was moving a little more than 23 minutes fast” (p. 175).
+  The altitudes put it 16.9 minutes ahead in the evening and 20.4 before dawn.
+- **December 26.** The clock “had not been corrected for some days”, and that
+  night the index was advanced by 4 minutes at the transit of a star (pp. 176
+  and 177). At the following noon it was 2′ 50″ slow (p. 177). The altitudes
+  put the clock 3.7 minutes behind in the evening and 1.9 before dawn.
+- **January 17.** The clock was 5 minutes slow at the following noon (p. 244).
+  The altitudes put it 1.9 minutes behind in the evening and 3.3 before dawn.
+- **January 18.** The clock was 2′ 20″ fast at the following noon (p. 245).
+  The altitudes put it 1.9 minutes ahead before dawn.
+- **February 6.** The clock was about 44″ slow at the following noon (p. 247).
+  The altitudes put it within 0.2 minutes.
+
+For the case in the fit, each night’s clock takes a straight line through its
+runs, or one constant where there is one run. On December 26 the line spans
+the correction of 4 minutes. On November 25 that line also
+brings the five altitudes near the meridian, which it did not use, within 15′
+of the computation. Three evening altitudes of that night, printed as 17° 37′,
+18° 0′, and 18° 17′, stand 1.4° to 1.9° above the run of their neighbors. The
+median is not moved by them.
+[Clock file](figures/mars-parallax-1583-clocks.csv)
+
+## Distances that stand apart
+
+- **The heads of Gemini on the night of January 18.** In the evening the log
+  gives 7° 34′ and 7° 33½′ from the upper head and 8° 1′ from the lower. Before
+  dawn it gives the same 7° 34′ and 7° 33½′ and then 8° 3′ and 8° 2′, and
+  three hours later 8° 2½′, 8° 3′, and 8° 3½′ with the radius. The computation
+  moves Mars 229″ from the upper head in the ten hours between the two
+  sessions. The foot of Erichthonius and the heart of Leo on the same night
+  follow the computation within 42″.
+- **The lower head of Gemini late on January 17.** The one distance at 11¼
+  hours, 7° 52½′, stands about 3′ above the line between the evening and the
+  morning distances from the same star.
+- **The radius on December 26 and 29.** The distances from the lower head stand
+  9′ below the computed ones on both nights, as the table of stars shows.
+
+The edition prints all of these values as the catalog has them. The study
+keeps them.
+
+## Limits
+
+- **Nine nights and four stars.** A star enters on a night when it was
+  measured in two sessions more than two hours apart.
+  [The 223 other distances](../examples/mars-parallax-1583-excluded.csv) on
+  pages 174 to 178 and 242 to 251 are left out: 86 because their star was
+  measured in one session of its night, 66 because their star is not one of
+  the four, 57 because the page does not fix the origin of the clock, and 14
+  because the clock or its hour is not printed with the reading. The star in
+  the knee of the northern Twin and the star in the armpit of the lower Twin
+  are among those not used. The log gives no coordinates that would settle
+  which stars they are.
+- **Rules.** The selection rules use no computed value. One was corrected
+  after the first computation. On January 17 the clock shows hours between 5
+  and 6 both in the evening and before dawn, and two distances from the heart
+  of Leo before dawn had been counted as evening. The tables of the first run showed it. The rule
+  now tells the two apart by the printed page.
+- **Instruments.** The log names the sextant for some distances and the radius
+  for others. The catalog does not record the instrument for every distance,
+  so the fit does not separate them. Where both instruments measured one star
+  on one night, the free offset is shared between them.
+- **Low altitudes.** Three distances of the morning of January 19, taken with
+  the radius, have Mars 2½° to 5° above the horizon. The stars stand as low as
+  7°. Refraction is least certain there.
+- **The log’s parallax.** The 286″ is the value of a computation in the log
+  for December 26, 1582. This page does not reconstruct how it was reached.
+- **Clocks.** The altitude check takes the altitudes as exact. On January 16
+  it rests on two altitudes given in whole degrees and on December 29 on one.
+- **Refraction.** Modern refraction uses one standard air for all nine nights.
+  The air of those nights is not known.
+- **Computation.** Star places use the proper motions of the modern catalog
+  and the IAU 1976 precession. Annual aberration is applied to Mars and the
+  stars. Nutation and the flattening of the Earth are left out. Their effect on
+  a distance is below 1″. Mars is interpolated between hourly positions.
+
+## Inputs and reproduction
+
+The [selection script](../examples/mars_parallax_1583_select.py) reads
+[Tychonides 1.4.6](https://github.com/sweisman/tychonides/releases/tag/tychonides-1.4.6)
+and writes the [selected distances](../examples/mars-parallax-1583-readings.csv)
+with their clocks and catalog identities, and the
+[altitudes of Mars](../examples/mars-parallax-1583-altitudes.csv). All 101
+distances and their clocks were compared with the text of the edition, *Opera
+Omnia* X pp. 174 to 177 and 242 to 248, and agree with it. The
+[star file](../examples/mars-parallax-1583-stars.csv) holds the positions and
+proper motions of the four stars from the Hipparcos new reduction. The
+[ephemeris script](../examples/mars_parallax_1583_ephemeris.py) caches the
+[JPL Horizons positions](../examples/mars-parallax-1583-ephemeris.csv):
+astrometric right ascension, declination, and distance of Mars from the center
+of the Earth at each hour of each night. The
+[analysis script](../examples/mars_parallax_1583.py) then runs offline and
+writes the tables and the figure. The log’s parallax comes from the
+[inputs of the parallax study](../examples/parallax-inputs.csv), and its
+refractions from the [refraction study](refraction-tables.md).
+
+```sh
+python examples/mars_parallax_1583_select.py downloads/tychonides.sqlite
+python examples/mars_parallax_1583_ephemeris.py
+python examples/mars_parallax_1583.py --output docs/figures
+```
+
+The equation of time follows Meeus, *Astronomical Algorithms* (1998). Modern
+refraction is Bennett’s formula at 10 °C and 1010 hPa. Tests regenerate the
+tables from the committed inputs, check the input files against the catalog,
+recover a parallax placed in the distances, compare the computed meridian
+altitude of Mars and two distances between the stars with the log, and recover
+a clock error placed in the altitudes.

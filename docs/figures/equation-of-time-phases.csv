@@ -1,0 +1,67 @@
+eclipse,phase,account,place,quantity,printed_time,sample,counted,modern_phase_jd_ut,printed_less_modern_minutes,modern_equation_minutes,modern_oblique_part_minutes,tycho_table_minutes,tycho_second_table_minutes,less_equation_and_longitude_minutes
+1573-12-08,middle,,,annotated_time,8h 18m 00s,another place or year,no,2295938.3012,64.3,2.3,1.1,10.1,1.1,11.2
+1577-04-02,beginning,summary of the observations,,unclassified_time,7h 05m 00s,Hven,yes,2297149.2638,45.1,-0.6,6.8,6.3,6.8,-5.1
+1577-04-02,immersion,summary of the observations,,annotated_time,8h 10m 00s,Hven,yes,2297149.3046,51.3,-0.6,6.8,6.3,6.8,1.1
+1577-04-02,immersion,times from the altitudes,,annotated_time,8h 10m 40s,Hven,yes,2297149.3046,52.0,-0.6,6.8,6.3,6.8,1.8
+1577-04-02,middle,,in meridiano Huenenſi,annotated_time,8h 55m 00s,Hven,yes,2297149.3373,49.3,-0.6,6.8,6.3,6.8,-0.9
+1577-04-02,middle,,,unclassified_time,8h 54m 00s,Hven,yes,2297149.3373,48.3,-0.6,6.8,6.3,6.8,-1.9
+1577-04-02,middle,,,unclassified_time,8h 54m 00s,Hven,yes,2297149.3373,48.3,-0.6,6.8,6.3,6.8,-1.9
+1577-04-02,emersion,summary of the observations,,annotated_time,9h 40m 00s,Hven,yes,2297149.3700,47.2,-0.6,6.8,6.3,6.9,-3.0
+1577-04-02,emersion,times from the altitudes,,annotated_time,9h 37m 00s,Hven,yes,2297149.3700,44.2,-0.6,6.8,6.3,6.9,-6.0
+1577-04-02,end,summary of the observations,,annotated_time,10h 45m 00s,Hven,yes,2297149.4109,53.4,-0.6,6.9,6.4,6.9,3.2
+1577-09-26,emersion,,,annotated_time,1h 56m 00s,Hven,yes,2297326.5434,53.5,12.0,4.3,20.0,4.4,-9.3
+1578-09-15,beginning,note on the eclipse,,calculation_epoch,0h 26m 00s,Hven,yes,2297680.4765,59.8,8.5,0.8,16.6,0.8,0.5
+1578-09-15,beginning,"table, by observation",,calculation_epoch,12h 25m 00s,Hven,yes,2297680.4765,58.8,8.5,0.8,16.6,0.8,-0.5
+1578-09-15,beginning,"time rectified by the star, struck out",,calculation_epoch,12h 28m 00s,set aside: struck out on the page,no,2297680.4765,61.8,8.5,0.8,16.6,0.8,2.5
+1578-09-15,middle,,,calculation_epoch,1h 22m 00s,Hven,yes,2297680.5132,63.0,8.5,0.8,16.6,0.8,3.7
+1578-09-15,middle,"table, by observation",,calculation_epoch,13h 17m 00s,Hven,yes,2297680.5132,58.0,8.5,0.8,16.6,0.8,-1.3
+1578-09-15,middle,"time rectified by the star, struck out",,calculation_epoch,1h 22m 00s,set aside: struck out on the page,no,2297680.5132,63.0,8.5,0.8,16.6,0.8,3.7
+1578-09-15,end,note on the eclipse,,calculation_epoch,2h 10m 00s,Hven,yes,2297680.5499,58.1,8.5,0.8,16.6,0.8,-1.2
+1578-09-15,end,"table, by observation",,calculation_epoch,14h 10m 00s,Hven,yes,2297680.5499,58.1,8.5,0.8,16.6,0.8,-1.2
+1578-09-15,end,"time rectified by the star, struck out",,calculation_epoch,2h 16m 00s,set aside: struck out on the page,no,2297680.5499,64.1,8.5,0.8,16.6,0.8,4.8
+1580-01-31,beginning,report from Iceland,in southern Iceland,annotated_time,6h 15m 00s,another place or year,no,2298183.3308,-101.3,-15.1,-9.6,-8.0,-9.6,-137.0
+1580-01-31,end,report from Iceland,in southern Iceland,annotated_time,9h 00m 00s,another place or year,no,2298183.4765,-146.1,-15.1,-9.6,-8.0,-9.6,-181.9
+1581-01-19,beginning,,,recorded_clock,7h 58m 30s,Hven,no,2298537.3115,29.9,-14.1,-9.8,-7.0,-9.8,-6.7
+1581-01-19,beginning,examination of the eclipse,,annotated_time,8h 00m 00s,Hven,yes,2298537.3115,31.4,-14.1,-9.8,-7.0,-9.8,-5.2
+1581-01-19,beginning,table of the phases,,annotated_time,8h 00m 00s,Hven,yes,2298537.3115,31.4,-14.1,-9.8,-7.0,-9.8,-5.2
+1581-01-19,immersion,,,annotated_time,9h 18m 00s,Hven,yes,2298537.3608,38.5,-14.1,-9.8,-7.0,-9.8,1.8
+1581-01-19,immersion,examination of the eclipse,,annotated_time,9h 18m 00s,Hven,yes,2298537.3608,38.5,-14.1,-9.8,-7.0,-9.8,1.8
+1581-01-19,immersion,table of the phases,,annotated_time,9h 17m 00s,Hven,yes,2298537.3608,37.5,-14.1,-9.8,-7.0,-9.8,0.8
+1581-01-19,emersion,,,annotated_time,10h 40m 00s,Hven,yes,2298537.4206,34.4,-14.1,-9.8,-7.0,-9.9,-2.3
+1581-01-19,emersion,examination of the eclipse,,annotated_time,10h 40m 00s,Hven,yes,2298537.4206,34.4,-14.1,-9.8,-7.0,-9.9,-2.3
+1581-01-19,emersion,table of the phases,,annotated_time,10h 43m 00s,Hven,yes,2298537.4206,37.4,-14.1,-9.8,-7.0,-9.9,0.7
+1581-01-19,end,examination of the eclipse,,annotated_time,11h 57m 00s,Hven,yes,2298537.4698,40.4,-14.2,-9.8,-7.0,-9.9,3.8
+1581-01-19,end,table of the phases,,annotated_time,11h 57m 00s,Hven,yes,2298537.4698,40.4,-14.2,-9.8,-7.0,-9.9,3.8
+1584-11-07,beginning,,,annotated_time,11h 15m 00s,Hven,yes,2299925.4271,59.9,14.3,9.4,22.1,9.4,-5.2
+1584-11-07,beginning,first beginning and final end,,annotated_time,11h 15m 00s,Hven,yes,2299925.4271,59.9,14.3,9.4,22.1,9.4,-5.2
+1584-11-07,middle,,,annotated_time,13h 11m 00s,Hven,yes,2299925.5015,68.8,14.3,9.3,22.1,9.4,3.8
+1584-11-07,middle,,,annotated_time,13h 11m 00s,Hven,yes,2299925.5015,68.8,14.3,9.3,22.1,9.4,3.8
+1584-11-07,end,,,annotated_time,15h 03m 00s,Hven,yes,2299925.5758,73.8,14.2,9.3,22.0,9.4,8.8
+1584-11-07,end,first beginning and final end,,annotated_time,15h 03m 00s,Hven,yes,2299925.5758,73.8,14.2,9.3,22.0,9.4,8.8
+1588-03-02,beginning,,,annotated_time,1h 12m 00s,set aside: inferred afterwards,no,2301136.5243,37.0,-9.9,-2.4,-2.8,-2.4,-3.9
+1588-03-02,beginning,,,annotated_time,13h 17m 00s,Hven,yes,2301136.5243,42.0,-9.9,-2.4,-2.8,-2.4,1.1
+1588-03-02,immersion,clock,,recorded_clock,2h 20m 50s,Hven,no,2301136.5691,41.3,-9.9,-2.4,-2.8,-2.4,0.4
+1588-03-02,immersion,corrected time,,annotated_time,2h 21m 25s,Hven,yes,2301136.5691,41.9,-9.9,-2.4,-2.8,-2.4,1.0
+1588-03-02,middle,,,annotated_time,3h 05m 00s,Hven,yes,2301136.5982,43.6,-9.9,-2.4,-2.8,-2.4,2.7
+1588-03-02,emersion,clock,,recorded_clock,3h 43m 00s,Hven,no,2301136.6272,39.8,-9.9,-2.4,-2.8,-2.4,-1.1
+1588-03-02,emersion,corrected time,,annotated_time,3h 43m 45s,Hven,yes,2301136.6272,40.5,-9.9,-2.4,-2.8,-2.4,-0.4
+1590-12-30,end,,,annotated_time,8h 42m 40s,Hven,yes,2302169.3276,50.9,-8.1,-6.4,-0.6,-6.4,8.2
+1590-12-30,end,,,annotated_time,8h 44m 00s,Hven,yes,2302169.3276,52.2,-8.1,-6.4,-0.6,-6.4,9.6
+1590-12-30,end,,,annotated_time,8h 45m 00s,Hven,yes,2302169.3276,53.2,-8.1,-6.4,-0.6,-6.4,10.6
+1592-06-14,end,,,annotated_time,11h 58m 00s,Hven,yes,2302701.4660,46.9,-1.6,-1.2,6.0,-1.2,-2.3
+1592-12-08,middle,,,annotated_time,7h 48m 00s,Hven,yes,2302878.2812,63.1,2.2,1.0,9.9,1.0,10.1
+1592-12-08,end,,,annotated_time,9h 02m 30s,Hven,yes,2302878.3256,73.6,2.1,1.0,9.9,1.0,20.6
+1592-12-08,end,,At Sorø in Zealand,annotated_time,8h 50m 00s,another place or year,no,2302878.3256,61.1,2.1,1.0,9.9,1.0,8.1
+1594-10-19,beginning,,,annotated_time,5h 56m 10s,Hven,yes,2303557.6994,69.1,15.9,9.2,24.0,9.3,2.4
+1594-10-19,beginning,,,recorded_clock,5h 54m 30s,Hven,no,2303557.6994,67.4,15.9,9.2,24.0,9.3,0.7
+1595-04-13,immersion,,,annotated_time,3h 47m 15s,Hven,yes,2303734.6291,41.3,2.0,8.9,9.3,9.0,-11.5
+1595-10-08,beginning,,,annotated_time,6h 35m 00s,Hven,yes,2303911.7369,53.9,14.5,7.2,23.0,7.2,-11.4
+1595-10-08,beginning,,,annotated_time,6h 27m 00s,Hven,yes,2303911.7369,45.9,14.5,7.2,23.0,7.2,-19.4
+1595-10-08,beginning,,,annotated_time,6h 31m 00s,Hven,yes,2303911.7369,49.9,14.5,7.2,23.0,7.2,-15.4
+1595-10-08,middle,,,annotated_time,8h 34m 00s,Hven,yes,2303911.8181,55.9,14.6,7.2,23.0,7.3,-9.5
+1595-10-08,middle,,,annotated_time,8h 26m 00s,Hven,yes,2303911.8181,47.9,14.6,7.2,23.0,7.3,-17.5
+1595-10-08,middle,,,annotated_time,8h 11m 20s,set aside: given in even time,no,2303911.8181,33.2,14.6,7.2,23.0,7.3,-32.1
+1596-04-02,beginning,,,recorded_clock,8h 18m 00s,Hven,yes,2304089.3127,47.7,-0.5,6.9,6.5,6.9,-2.6
+1598-02-10,beginning,,OBSERUATIONES IN WANDESBURG,annotated_time,4h 14m 00s,another place or year,no,2304768.6595,24.3,-14.3,-7.9,-7.0,-8.0,-12.1
+1598-02-10,middle,,observed at Rostock,annotated_time,6h 04m 00s,another place or year,no,2304768.7316,30.5,-14.3,-7.9,-7.0,-7.9,-6.0
+1598-08-06,emersion,,AT WANDSBEK,annotated_time,7h 55m 00s,another place or year,no,2304945.3015,40.9,-3.6,-9.4,4.0,-9.4,-6.3

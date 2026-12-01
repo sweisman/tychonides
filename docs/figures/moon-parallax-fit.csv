@@ -1,0 +1,11 @@
+model,term,value,error,rows,dates,residual_rms_arcmin
+parallax alone,parallax_ratio,1.0449,0.0162,142,17,3.84
+parallax and the limb,parallax_ratio,1.0293,0.0278,142,17,3.63
+parallax and the limb,limb_excess_arcmin,-1.5135,1.2731,142,17,3.63
+"parallax, the limb, and the zero of the azimuths",parallax_ratio,1.0328,0.0198,142,17,3.10
+"parallax, the limb, and the zero of the azimuths",limb_excess_arcmin,-0.8531,0.9514,142,17,3.10
+"parallax, the limb, and the zero of the azimuths",azimuth_zero_arcmin,7.2448,3.1710,142,17,3.10
+all four,altitude_zero_arcmin,2.7715,5.8239,142,17,3.07
+all four,parallax_ratio,1.0872,0.1183,142,17,3.07
+all four,limb_excess_arcmin,-1.0734,1.2552,142,17,3.07
+all four,azimuth_zero_arcmin,7.0115,3.5162,142,17,3.07

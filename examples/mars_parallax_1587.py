@@ -240,19 +240,28 @@ def angle(first, second):
 class Sky:
     """Computed distances of Mars from the stars at cached instants."""
 
-    def __init__(self):
+    def __init__(
+        self,
+        ephemeris="mars-parallax-ephemeris.csv",
+        stars="mars-parallax-stars.csv",
+        opposition="mars_1587",
+    ):
         self.mars = {
             row["jd_ut"]: (
                 unit(np.deg2rad(float(row["ra_degrees"])), np.deg2rad(float(row["dec_degrees"]))),
                 float(row["distance_au"]) * AU_IN_EARTH_RADII,
             )
-            for row in read("mars-parallax-ephemeris.csv")
+            for row in read(ephemeris)
         }
-        self.stars = {row["hip"]: row for row in read("mars-parallax-stars.csv")}
+        self.stars = {row["hip"]: row for row in read(stars)}
         inputs = load_inputs()
         self.tycho_parallax = float(
-            inputs["mars_1587_parallax"] / np.cos(np.deg2rad(inputs["mars_1587_altitude"]))
+            inputs[opposition + "_parallax"] / np.cos(np.deg2rad(inputs[opposition + "_altitude"]))
         )
+
+    def planet(self, jd):
+        """Geocentric direction of Mars in the ICRF and its distance in Earth radii."""
+        return self.mars[f"{jd:.6f}"]
 
     def distance(self, jd, hip, parallax=0.0, air=STANDARD):
         """Distance in arcseconds, for a horizontal parallax of Mars in arcseconds.
@@ -260,7 +269,7 @@ class Sky:
         `air` is None for no refraction. A parallax of None takes the DE441 distance.
         """
         planet, star = (
-            of_date(self.mars[f"{jd:.6f}"][0], jd),
+            of_date(self.planet(jd)[0], jd),
             of_date(star_direction(self.stars[hip], jd), jd),
         )
         if parallax is None:
@@ -273,23 +282,30 @@ class Sky:
         return angle(planet, star)
 
     def modern_parallax(self, jd):
-        return float(np.arcsin(1 / self.mars[f"{jd:.6f}"][1]) * ARCSECONDS)
+        return float(np.arcsin(1 / self.planet(jd)[1]) * ARCSECONDS)
 
     def altitudes(self, jd, hip, air=STANDARD):
         """Apparent altitudes of Mars, with its modern parallax, and of the star, in degrees."""
-        planet, radii = self.mars[f"{jd:.6f}"]
+        planet, radii = self.planet(jd)
         planet = of_date(planet, jd) * radii - zenith(jd)
         planet /= np.linalg.norm(planet)
         star = of_date(star_direction(self.stars[hip], jd), jd)
         return altitude(lifted(planet, jd, air), jd), altitude(lifted(star, jd, air), jd)
 
 
-def evaluate(sky, rows, shift=None, air=STANDARD):
-    """One record per reading. `shift` gives minutes added to the clock, by session."""
+def evaluate(sky, rows, shift=None, air=STANDARD, when=None, phase=None, night="julian_date"):
+    """One record per reading.
+
+    `shift` gives minutes added to the clock: a table by night and session, or a
+    function of the reading and that key. `when` and `phase` replace the instant
+    and the session of a reading, and `night` names the field that holds its night.
+    """
+    when, phase = when or instant, phase or session
     records = []
     for row in rows:
-        key = (row["julian_date"], session(row))
-        jd = instant(row) + (shift or {}).get(key, 0.0) / 1440
+        key = (row[night], phase(row))
+        minutes = shift(row, key) if callable(shift) else (shift or {}).get(key, 0.0)
+        jd = when(row) + minutes / 1440
         hip = row["hip"]
         observed = float(Fraction(row["separation_arcseconds_exact"]))
         geocentric = sky.distance(jd, hip, air=None)
@@ -298,12 +314,12 @@ def evaluate(sky, rows, shift=None, air=STANDARD):
         modern = sky.modern_parallax(jd) * factor
         tycho = sky.tycho_parallax * factor
         mars_altitude, star_altitude = sky.altitudes(jd, hip, air)
-        recorded = row["altitude_arcseconds_exact"]
+        recorded = row.get("altitude_arcseconds_exact")
         records.append(
             {
                 "row": row,
                 "key": key,
-                "group": (row["julian_date"], hip),
+                "group": (row[night], hip),
                 "jd": jd,
                 "observed": observed,
                 "geocentric": geocentric,
@@ -384,10 +400,12 @@ def pairs(records):
     sessions = defaultdict(list)
     for record in records:
         sessions[(*record["group"], record["key"][1])].append(record)
-    order = [name for _, name in SESSIONS]
     rows = []
     for night, star in sorted({key[:2] for key in sessions}):
-        held = [name for name in order if (night, star, name) in sessions]
+        held = sorted(
+            (key[2] for key in sessions if key[:2] == (night, star)),
+            key=lambda name: np.mean([r["jd"] for r in sessions[(night, star, name)]]),
+        )
         for first, second in pairwise(held):
             before, after = sessions[(night, star, first)], sessions[(night, star, second)]
 
