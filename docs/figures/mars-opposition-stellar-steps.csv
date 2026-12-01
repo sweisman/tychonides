@@ -1,0 +1,22 @@
+case,step,computed_arcseconds,printed_arcseconds,computed_minus_printed_arcseconds
+1582,RA difference from lower foot of Erichthonius,118694.269,118694.000,0.269
+1582,Mars RA from that distance,388646.269,388646.000,0.269
+1582,longitude from adopted RA at 23°31′,381747.098,381765.000,-17.902
+1582,latitude from adopted RA at 23°31′,14781.242,14787.000,-5.758
+1582,longitude from adopted RA at 23°31½′,381746.503,381765.000,-18.497
+1582,latitude from adopted RA at 23°31½′,14752.410,14787.000,-34.590
+1595,Mars RA from first aries,166993.298,166975.000,18.298
+1595,Mars RA from bright aries,167061.447,167054.000,7.447
+1595,Mars RA from aldebaran,167157.095,167110.000,47.095
+1595,Mars RA from gemini foot,166977.311,166980.000,-2.689
+1595,longitude from adopted RA at 23°31′,175865.284,175875.000,-9.716
+1595,longitude from adopted RA at 23°31½′,175865.252,175875.000,-9.748
+1595,longitude after stated one-arcminute addition,175935.000,175935.000,0.000
+1600,"adopted minus first measured distance, foot",-180.000,,
+1600,"adopted minus first measured distance, regulus",-120.000,,
+1600,"adopted minus first measured distance, pollux",-200.000,,
+1600,"adopted minus first measured distance, wing",-230.000,,
+1600,longitude from adopted RA at 23°31′,470249.954,470326.000,-76.046
+1600,latitude from adopted RA at 23°31′,16134.090,16120.000,14.090
+1600,longitude from adopted RA at 23°31½′,470248.424,470326.000,-77.576
+1600,latitude from adopted RA at 23°31½′,16111.321,16120.000,-8.679

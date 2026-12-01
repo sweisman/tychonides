@@ -1,0 +1,14 @@
+case,opposition,mars_sign,sun_sign,start_julian_date,start_from_noon,end_julian_date,end_from_noon,reported_julian_date,reported_from_noon,basis
+1580,I,Gemini,,1580-11-12,10:50,1580-11-17,10:00,,,Two timed reductions including the brass-globe mean on November 17
+1582,II,Cancer,Capricorn,1582-12-26,12:00,1582-12-30,12:00,1582-12-28,11:04,About midnight at both endpoints and the linear reduction before the unequal-motion adjustment
+1582 inserted leaf,II,Cancer,Capricorn,1582-12-26,12:00,1582-12-30,12:00,1582-12-28,11:39:15,Inserted calculation in another hand with its own corrected positions
+1585,III,Leo,Aquarius,1585-01-31,12:00,1585-02-03,06:15,1585-01-31,20:14:10,Second calculation from two dated reductions
+1585 stated rates,III,Leo,Aquarius,1585-01-31,12:00,,,1585-01-31,20:14:41,First calculation from stated daily motions
+1587,IV,Virgo,Pisces,1587-03-04,13:30,,,1587-03-07,19:10,March 4 calculation with the printed mean solar and retrograde Mars rates
+1589,V,Scorpio,Taurus,1589-04-14,00:00,,,1589-04-14,06:22:50,Repeated calculation from the two noon places using the printed daily rates
+1591,VI,Sagittarius,Gemini,1591-06-06,12:10,,,1591-06-08,13:18,June 8 in the calculation and its check; the closing sentence also gives June 7
+1593,VII,Pisces,Virgo,1593-08-24,10:30,,,1593-08-24,05:04,Use the stated Mars rate and the mean solar rate printed in the 1587 calculation
+1595,VIII,Taurus,,1595-10-28,12:15,,,1595-10-29,21:46,Apply the revised daily Mars rate to the October 28 reduction; the passage gives no starting solar place
+1597,IX,Cancer,Sagittarius,1597-12-10,12:36,,,1597-12-13,13:35,Second calculation from Fabricius at the Uraniborg meridian; use the mean solar rate printed in 1587
+1600,X,Leo,Aquarius,1600-01-13,11:40,1600-01-24,11:40,1600-01-19,09:40,Refined calculation using January 23 and February 3 New Style reduced to Old Style
+1600 provisional,X,Leo,Aquarius,1600-01-13,11:40,,,1600-01-19,09:32,First extrapolation from the January 23 New Style observation

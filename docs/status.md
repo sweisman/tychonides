@@ -12,10 +12,10 @@ Last updated December 1, 2026.
 | Objective | Status | Done so far | Next step |
 | --- | --- | --- | --- |
 | Observation catalog | Available, [audited](#audit-of-the-tycho-log-records) | [Release 1.4.8](../resources/catalog/README.md#download) holds 711,480 quantities from Tycho’s four logs, seven supplementary books, and modern optical collections. The records of the four logs are audited and corrected. The [other works](#audit-of-the-other-works) have had three audit passes. The open lists of both audits are closed. Printed predictions and comparisons carry the name of their table or ephemeris. | Types and values for the [log entries that have none](#state-of-the-catalog-rows), then the [planned acquisitions](data-sources.md#planned-ingestions) |
-| Mars apparent motion and geometry | Ten oppositions compared | [The 1595 retrograde passage](mars-apparent-motion.md) and [the oppositions of 1580 to 1600](mars-oppositions.md) compare Tycho’s reductions with four constructions and the JPL DE441 ephemeris. [Longomontanus’s theory of Mars](longomontanus-mars.md), run from its own epochs, stands 9′ from the timed longitudes of 1580 to 1597, where DE441 stands 3′. The [1600 calendar study](mars-1600.md) identifies the Bohemian and Frisian dates. | Reconstruct the reductions from individual readings to opposition. |
+| Mars apparent motion and geometry | Ten oppositions compared | [The 1595 retrograde passage](mars-apparent-motion.md) and [the oppositions of 1580 to 1600](mars-oppositions.md) compare Tycho’s reductions with four constructions and the JPL DE441 ephemeris. [Longomontanus’s theory of Mars](longomontanus-mars.md), run from its own epochs, stands 9′ from the timed longitudes of 1580 to 1597, where DE441 stands 3′. The [1600 calendar study](mars-1600.md) identifies the Bohemian and Frisian dates. | The [reconstruction from the observing logs](mars-opposition-reductions.md) follows three stellar reductions and ten opposition entries. |
 | Historical model comparison | Printed predictions compared | The [printed predictions study](printed-predictions.md) compares every table and ephemeris position the logs print for the five planets with the log and DE441. The [four planetary theories](longomontanus-planets.md) compare Longomontanus’s calculations with 404 coordinates in the logs. The [lunar variation study](lunar-inequalities.md) follows his lunar calculation through ten dated places. The [lunar epoch comparison](lunar-predictions.md) accounts for all 107 predictions. | Study Ursus’s formulation where the sources permit. |
-| Mars, Jupiter, and Saturn parallax | Two campaigns tested | [Recorded and modern corrections](planetary-parallax-comparisons.md) are compared. The Mars-to-star distances of [1582 and 1583](mars-parallax-1583.md) and of [1587](mars-parallax-1587.md) are tested for a parallax. | Parallax feasibility |
-| Mercury and Venus parallax | Initial calculations | [Historical reductions and the 1590 Venus experiment](mercury-venus-parallax.md) are recomputed under historical and modern assumptions. | Parallax feasibility |
+| Mars, Jupiter, and Saturn parallax | Two Mars campaigns tested | [Six printed Mars reductions](mars-parallax-worksheets.md) and [recovery at the recorded epochs](planetary-parallax-recovery.md) accompany the [Jupiter and Saturn corrections](planetary-parallax-comparisons.md). | Independent measurements would be needed to extend recovery to Jupiter or Saturn. |
+| Mercury and Venus parallax | Venus recovery tested | [Historical reductions](mercury-venus-parallax.md) and [the seven Venus pairs](planetary-parallax-recovery.md) quantify the effect of the relative instrument zero. | An independent Venus distance would require calibration of that zero. |
 | Accuracy and refraction | Tables compared | The [refraction comparison](refraction-tables.md) follows 583 printed values through Tycho, Longomontanus, and Riccioli. The [June 1589 solar experiment](refraction-solstice.md) reconstructs 132 estimates from 59 altitudes. The [series that Tycho observed for refraction](refraction-logs.md) give for Spica the refraction of his table for the stars and for the Sun no more than that. The [planetary comparisons](planetary-parallax-comparisons.md) vary distance and refraction independently. In 1595 Tycho’s Mars longitudes agree with DE441 to about one arcminute where the log prints a usable hour. On seven nights of 1593 and 1595 his distances of Mars from the stars agree with [those measured at Kassel](mars-kassel.md) within a median of 1.7′. His [noon altitudes of the Sun at the solstices](solstice-altitudes.md) lie 1″ from DE441 on average over 81 days. | Extend the instrument and atmospheric comparisons to calibrated observing sessions. |
 | Kepler and opposition tables | Table checked | Longomontanus’s fourteen oppositions [reproduce from DE441](mars-oppositions.md#the-opposition-table-against-de441) within 4′ in longitude. Tycho’s [solar theory](solar-theory.md) reproduces from his printed intervals, and his altitude corrections account for the seasonal pattern in the table’s instants. | The steps from the log’s readings to each tabulated opposition |
 | Interactive visualization | Planned | [Visualization plan](visualization-plan.md) | Catalog explorer |
@@ -817,13 +817,15 @@ The research program gives each milestone’s
 | First astronomical subset | Open. The 1595 inputs are a date-level selection. Observing times, sites, instruments, and correction states are not yet established for them. |
 | Historical calculation reconstruction | Worked examples are available for [Longomontanus’s five planets](longomontanus-planets.md), including the [annual orb and latitude of Mars](longomontanus-mars.md#the-four-observations-behind-the-annual-orb), and for [Tycho’s precession calculation](precession.md). Each gives its inputs, reconstruction method and differences from the printed numbers. |
 | First observation–prediction comparison | A date-level comparison is published for 1595. A measurement-level comparison is open. |
-| Parallax feasibility | Open. The published correction comparisons are groundwork, not recovery experiments. |
+| Parallax feasibility | [Completed for two Mars campaigns and seven Venus pairs](planetary-parallax-recovery.md), with detection thresholds, false positives, interval coverage, and sensitivity to clocks, refraction, and calibration. |
 | Scientific visualization | Open. |
 
 ## Done to date
 
 | Date | Result |
 | --- | --- |
+| December 1, 2026 | [Six reductions in the Mars worksheets](mars-parallax-worksheets.md) recover the printed vertical corrections to within 0.3″. [Recovery experiments for Mars and Venus](planetary-parallax-recovery.md) give 80% detection thresholds of 65″ and 119″ in the two Mars campaigns and 666″ for Venus with a calibrated zero, under the stated errors. |
+| December 1, 2026 | The [Mars opposition reductions](mars-opposition-reductions.md) trace 99 catalog quantities and ten entries from 1580 to 1600. Applying the log’s Mars rates and Longomontanus’s true Sun gives longitudes from 0.4′ west to 3.6′ east of his table. |
 | December 1, 2026 | The [refraction tables](refraction-tables.md) now include the lunar table and both later printings. The [1589 solstice study](refraction-solstice.md) compares the log with Tycho’s method, Riccioli’s fourteen morning azimuths, and Cassini’s June 11 calculations. |
 | December 1, 2026 | The [lunar predictions](lunar-predictions.md) give 90 common-epoch comparisons among 107 predictions. The [1600 opposition](mars-1600.md) distinguishes twelve Mars observations from an extrapolated position and four repeated rows. The three [Kassel readings](edition-findings.md#suspected-readings-met-in-the-kassel-study-xii-pp443446) were checked against the scans and remain as printed. |
 | December 1, 2026 | Catalog 1.4.8 accompanies [nine studies and nine extensions](research-plan.md#new-studies), from the later comets and four planetary theories to the star and place catalogs, the clock tests, and the tables of coordinates. The studies report what can be reconstructed from the records and give the unresolved readings with their consequences. |
@@ -893,12 +895,6 @@ The [catalog release notes](../CHANGELOG.md) describe each release.
 
 ## Next up
 
-1. **Printed calculations.** Reproduce selected historical results at their
-   stated epochs from the documented parameters, beginning with the steps from
-   the log’s readings to each tabulated opposition and the parallax campaign
-   of 1582 and 1583.
-2. **Parallax feasibility.** Test what diurnal parallax the observations could
-   recover at their actual cadence under declared error assumptions.
-3. **Catalog explorer.** Build the first interactive view of the catalog.
+**Catalog explorer.** Build the first interactive view of the catalog.
 
 The [research program](research-plan.md) records the 18 completed comparisons and the wider scientific objectives.

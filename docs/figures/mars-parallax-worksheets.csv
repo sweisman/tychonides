@@ -1,0 +1,53 @@
+case,step,unit,computed,printed,computed_minus_printed
+dec_orbit,triangle side,orbital_part,4153.7246,4154.0000,-0.2754
+dec_orbit,distance on solar scale,earth_radius,720.9048,721.0000,-0.0952
+jan_orbit,triangle side,orbital_part,4485.9845,4485.0000,0.9845
+jan_orbit,distance on solar scale,earth_radius,778.5706,778.0000,0.5706
+dec26,longitude within Cancer,arcsecond,63522.8315,63521.0000,1.8315
+dec26,north latitude,arcsecond,14470.4311,14480.0000,-9.5689
+dec26,alternative north latitude,arcsecond,14400.9349,14400.0000,0.9349
+dec26,angle from ecliptic polar circle,arcsecond,163749.5582,163770.0000,-20.4418
+dec26,altitude parallax,arcsecond,219.1512,219.0000,0.1512
+dec26,along ecliptic parallel,arcsecond,156.2721,156.0000,0.2721
+dec26,across ecliptic parallel,arcsecond,153.6433,154.0000,-0.3567
+dec27,longitude within Cancer,arcsecond,62831.7112,62832.0000,-0.2888
+dec27,north latitude,arcsecond,14521.5825,14520.0000,1.5825
+dec27,angle from ecliptic polar circle,arcsecond,92851.4481,92856.0000,-4.5519
+dec27,altitude parallax,arcsecond,278.7494,279.0000,-0.2506
+dec27,along ecliptic parallel,arcsecond,121.2857,121.0000,0.2857
+dec27,across ecliptic parallel,arcsecond,250.9801,251.0000,-0.0199
+jan_orbit,equator to Regulus,arcsecond,109672.3280,109680.0000,-7.6720
+jan_orbit,equator to foot,arcsecond,352102.3280,352110.0000,-7.6720
+jan_foot_pm,equator to Mars,arcsecond,268350.0000,268350.0000,0.0000
+jan_foot_pm,angle to star circle,arcsecond,153995.5834,154020.0000,-24.4166
+jan_foot_pm,altitude parallax,arcsecond,221.0814,221.0000,0.0814
+jan_foot_pm,along star circle,arcsecond,162.2755,162.0000,0.2755
+jan_foot_pm,across star circle,arcsecond,150.1454,150.0000,0.1454
+jan_heart_pm,equator to Mars,arcsecond,268470.0000,268470.0000,0.0000
+jan_heart_pm,angle to star circle,arcsecond,173434.3109,173400.0000,34.3109
+jan_heart_pm,altitude parallax,arcsecond,172.1829,172.0000,0.1829
+jan_heart_pm,along star circle,arcsecond,114.8188,115.0000,-0.1812
+jan_heart_pm,across star circle,arcsecond,128.3105,130.0000,-1.6895
+jan_foot_am,equator to Mars,arcsecond,268770.0000,268770.0000,0.0000
+jan_foot_am,angle to star circle,arcsecond,213862.0519,213840.0000,22.0519
+jan_foot_am,altitude parallax,arcsecond,232.9937,233.0000,-0.0063
+jan_foot_am,along star circle,arcsecond,118.5820,119.0000,-0.4180
+jan_foot_am,across star circle,arcsecond,200.5601,201.0000,-0.4399
+jan_heart_am,equator to Mars,arcsecond,268920.0000,268920.0000,0.0000
+jan_heart_am,angle to star circle,arcsecond,229632.6520,229620.0000,12.6520
+jan_heart_am,altitude parallax,arcsecond,256.0881,256.0000,0.0881
+jan_heart_am,along star circle,arcsecond,113.1171,113.0000,0.1171
+jan_heart_am,across star circle,arcsecond,229.7512,230.0000,-0.2488
+dec_night,apparent westward motion,arcsecond,689.0000,,
+dec_night,westward motion with printed corrections,arcsecond,412.0000,,
+dec_night,westward motion with parallel to longitude conversion,arcsecond,411.3144,,
+dec_night,motion from four_day_arc,arcsecond,671.8750,,
+dec_night,motion from worksheet_arc,arcsecond,642.3125,,
+jan_foot_night,apparent westward motion,arcsecond,420.0000,,
+jan_foot_night,westward motion with printed corrections,arcsecond,139.0000,,
+jan_foot_night,motion from bracketing log days,arcsecond,346.4352,,
+jan_heart_night,apparent westward motion,arcsecond,450.0000,,
+jan_heart_night,westward motion with printed corrections,arcsecond,222.0000,,
+jan_heart_night,motion from bracketing log days,arcsecond,350.3125,,
+jan_other,change in shoulder distance,arcsecond,480.0000,,
+jan_other,log minus worksheet evening Regulus clock,second_of_time,900.0000,,

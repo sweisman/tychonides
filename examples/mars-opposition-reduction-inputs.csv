@@ -1,0 +1,100 @@
+case,field,quantity_id,volume,printed_page,quantity,expression,value_exact,unit
+1580,mars,assertion-v10-0caacbebc0486fab9d13,10,84,ecliptic_longitude,8.36¼ ♊,30975,arcsecond
+1580,mars_end,assertion-v10-c6a9066c35fbd715334c,10,85,ecliptic_longitude,6.47 ♊,24420,arcsecond
+1582,mars,assertion-v10-049be4902b58bd0c9e7d,10,198,ecliptic_longitude,17°34′57″` ♋,63297,arcsecond
+1582,sun,assertion-v10-6e3462ff013041f4693f,10,198,ecliptic_longitude,14°52′ 4` ♑,53524,arcsecond
+1582,mars_end,assertion-v10-c04e566114cd01844087,10,198,ecliptic_longitude,15 59 21` ♋,57561,arcsecond
+1582,sun_end,assertion-v10-5dbe177d20e47afce360,10,198,ecliptic_longitude,18 48 37` ♑,67717,arcsecond
+1582,reported,assertion-v10-540bd983c8e5c9b33bc3,10,199,ecliptic_longitude,16 47 53` ♋,60473,arcsecond
+1582 inserted leaf,mars,assertion-v10-1f32eb7fc22c73226934,10,199,ecliptic_longitude,17°36′57″` ♋,63417,arcsecond
+1582 inserted leaf,sun,assertion-v10-58d09b15d2973916844d,10,199,ecliptic_longitude,14°52′ 4″` ♑,53524,arcsecond
+1582 inserted leaf,mars_end,assertion-v10-fbbf46fd8cbee02e09c3,10,199,ecliptic_longitude,16 1 21` ♋,57681,arcsecond
+1582 inserted leaf,sun_end,assertion-v10-1b5bb25b030792f35e78,10,199,ecliptic_longitude,18 48 37` ♑,67717,arcsecond
+1582 inserted leaf,reported,assertion-v10-ede656f5a822029865f9,10,199,ecliptic_longitude,16° 49′ 32` ♋,60572,arcsecond
+1585,mars,assertion-v10-80a9c3780489f848e78b,10,390,ecliptic_longitude,21 20 11 ♌,76811,arcsecond
+1585,sun,assertion-v10-90b66196b4a1f8c3bfa8,10,390,ecliptic_longitude,20 51 34 ♒,75094,arcsecond
+1585,mars_end,assertion-v10-c08ac48bb334c5f2a02c,10,390,ecliptic_longitude,20 13 13 ♌,72793,arcsecond
+1585,sun_end,assertion-v10-b6a9429b221c79784d7a,10,390,ecliptic_longitude,23 34 49 ♒,84889,arcsecond
+1585,reported,assertion-v10-2fe3d6ce50bf49d076ea,10,390,ecliptic_longitude,21° 11′ 52″ ♌,76312,arcsecond
+1585 stated rates,mars,assertion-v10-073f59a6e0389f924e7b,10,390,ecliptic_longitude,21° 20′ 11″ ♌,76811,arcsecond
+1585 stated rates,sun,assertion-v10-f4c1952cdcd47c642f9e,10,390,ecliptic_longitude,20 51 34 ♒,75094,arcsecond
+1585 stated rates,mars_rate,assertion-v10-66e694e9df4a12dcd8d3,10,390,angular_daily_motion,24 15,1455,arcsecond_per_source_day
+1585 stated rates,sun_rate,assertion-v10-174ccae6ac92b6740dd1,10,390,angular_daily_motion,59′ 8″,3548,arcsecond_per_source_day
+1587,mars,assertion-v11-16f3fe8bb92971eb5cfa,11,184,ecliptic_longitude,26° 28′ ♍,95280,arcsecond
+1587,sun,assertion-v11-e8a79dd8fe52c3211af4,11,184,ecliptic_longitude,21° 59′ ♓,79140,arcsecond
+1587,mars_rate,assertion-v11-c29eb7a1fea1813ec0a3,11,184,angular_daily_motion,0° 24′,1440,arcsecond_per_source_day
+1587,sun_rate,assertion-v11-1f7a77a2733eb669867e,11,184,angular_daily_motion,0° 59′ 8″,3548,arcsecond_per_source_day
+1587,reported,assertion-v11-24118b269c619c507788,11,184,ecliptic_longitude,25° 10′ 20″ ♍,90620,arcsecond
+1589,mars,assertion-v11-bcd7c333371803d2d751,11,334,ecliptic_longitude,4° 30′ 49″ ♏,16249,arcsecond
+1589,sun,assertion-v11-4b08c9fed2c77e9ac4a9,11,334,ecliptic_longitude,4° 9′ 6″ ♉,14946,arcsecond
+1589,mars_rate,assertion-v11-a319bf0017825effed18,11,334,angular_daily_motion,23′ 45″,1425,arcsecond_per_source_day
+1589,sun_rate,assertion-v11-120bbf35809328562dc4,11,334,angular_daily_motion,58′ 8″,3488,arcsecond_per_source_day
+1589,reported,assertion-v11-dc23fcb8183e14ccfb4c,11,334,ecliptic_longitude,4° 24′ 33″ ♏,15873,arcsecond
+1591,mars,assertion-v12-2be260fe6df709f331fe,12,150,ecliptic_longitude,27° 15′ ♐,98100,arcsecond
+1591,sun,assertion-v12-b40f76ccd32c1c210fb2,12,150,ecliptic_longitude,24° 36′ 39″ ♊,88599,arcsecond
+1591,mars_rate,assertion-v12-e347349e268b464f6bae,12,150,angular_daily_motion,18′ 13″,1093,arcsecond_per_source_day
+1591,sun_rate,assertion-v12-444d5bae7e5a34e770af,12,150,angular_daily_motion,59′ 8″,3548,arcsecond_per_source_day
+1591,reported,assertion-v12-0378a570b318339ac30e,12,150,ecliptic_longitude,26° 37′ 42″ ♐,95862,arcsecond
+1593,mars,assertion-v12-fa731c5862a4068b2228,12,291,ecliptic_longitude,♓ 12° 37′ 50″,45470,arcsecond
+1593,sun,assertion-v12-d7b68a8506c42667d11b,12,291,ecliptic_longitude,♍ 12° 55′ 0″,46500,arcsecond
+1593,mars_rate,assertion-v12-9d2f0f45d92bd202ae6c,12,291,angular_daily_motion,16′ 45″,1005,arcsecond_per_source_day
+1593,reported,assertion-v12-7cb6c93380539df4ed35,12,291,ecliptic_longitude,12° 41⅔′ ♓,45700,arcsecond
+1595,mars,assertion-v12-9199afb16a40d87b57cd,12,453,ecliptic_longitude,18° 29′ 20″ ♉,66560,arcsecond
+1595,mars_rate,assertion-v12-a68a86198164e1905033,12,455,angular_daily_motion,23′ 10″,1390,arcsecond_per_source_day
+1595,reported,assertion-v12-dd8eae8af843ce0ec9d4,12,455,ecliptic_longitude,17° 56′ 5″ ♉,64565,arcsecond
+1597,mars,assertion-v13-b801f27d4d0ecc5c16b3,13,154,ecliptic_longitude,3 40 15 ♋,13215,arcsecond
+1597,sun,assertion-v13-8b7057fed595f2b7bc28,13,154,ecliptic_longitude,29 29 0 ♐,106140,arcsecond
+1597,mars_rate,assertion-v13-3173d4ccc1652b001bf1,13,154,angular_daily_motion,23′ 27″,1407,arcsecond_per_source_day
+1597,reported,assertion-v13-268177fcc6839bc50269,13,154,ecliptic_longitude,2° 29′ ♋,8940,arcsecond
+1600,mars,assertion-v13-c2f419e23def81ad9b9e,13,221,ecliptic_longitude,10 39 0,38340,arcsecond
+1600,sun,assertion-v13-54805e508be46df6f543,13,221,ecliptic_longitude,2°28′48″♒,8928,arcsecond
+1600,mars_end,assertion-v13-b27dbf8af1f5aea7d53a,13,221,ecliptic_longitude,6 18 0,22680,arcsecond
+1600,mars_rate,assertion-v13-6c4c47464045e10696ef,13,221,angular_daily_motion,23′44″,1424,arcsecond_per_source_day
+1600,joint_rate,assertion-v13-388064058350250f9a69,13,221,angular_daily_motion,1 22 52,4972,arcsecond_per_source_day
+1600,reported,assertion-v13-20f9c7a69c66780b61fe,13,221,ecliptic_longitude,8° 18¾′ ♌,29925,arcsecond
+1600 provisional,mars,assertion-v13-d0eeb490f9ccd2162723,13,221,ecliptic_longitude,10 38 46 ♌,38326,arcsecond
+1600 provisional,sun,assertion-v13-8ee0809b311f1f36cf7b,13,221,ecliptic_longitude,2° 28′ 48″ ♒,8928,arcsecond
+1600 provisional,mars_rate,assertion-v13-3f783b4c673699a75454,13,221,angular_daily_motion,23′45″,1425,arcsecond_per_source_day
+1600 provisional,joint_rate,assertion-v13-14153ca0a7f7c539b820,13,221,calculation_angle,1° 22′ 53″,4973,arcsecond
+1600 provisional,reported,assertion-v13-81404eccf46bd48c1999,13,221,ecliptic_longitude,8°18⅖′ ♌,29904,arcsecond
+1582 stellar reduction,star_distance,assertion-v10-7f29509700d6ab2f112e,10,198,angular_separation,29 13½,105210,arcsecond
+1582 stellar reduction,star_declination,assertion-v10-2fc97323470fd7ed93be,10,198,declination,28 9 30,101370,arcsecond
+1582 stellar reduction,star_ra,assertion-v10-ff58a95fdda45a0a6b03,10,198,right_ascension,74°59′12″,269952,arcsecond
+1582 stellar reduction,mars_declination,assertion-v10-b954af76306d03518187,10,198,declination,26 37½,95850,arcsecond
+1582 stellar reduction,ra_difference,assertion-v10-331fd75f6c7253e63060,10,198,right_ascension_difference,32°58′14″,118694,arcsecond
+1582 stellar reduction,mars_ra,assertion-v10-ed3a6bbff902f74f0d93,10,198,right_ascension,107° 57′ 26″,388646,arcsecond
+1582 stellar reduction,obliquity,assertion-v10-06402b29e91d74f81d71,10,199,calculation_angle,23 31,84660,arcsecond
+1582 stellar reduction,longitude,assertion-v10-011ce04ab82d73eeb140,10,198,ecliptic_longitude,16 2 45` ♋,57765,arcsecond
+1582 stellar reduction,latitude,assertion-v10-4e6111382ebaf03857ca,10,198,ecliptic_latitude,4 6 27,14787,arcsecond
+1595 stellar reduction,first_aries_ra,assertion-v12-52b1ac0e1c4d06bded75,12,453,right_ascension,22° 52′ 15″,82335,arcsecond
+1595 stellar reduction,first_aries_declination,assertion-v12-84886e22e10e52fff461,12,453,declination,17° 17′,62220,arcsecond
+1595 stellar reduction,first_aries_distance,assertion-v12-a8b6850ec424d916d1da,12,453,angular_separation,22° 26′ 0″,80760,arcsecond
+1595 stellar reduction,bright_aries_ra,assertion-v12-3dad23204067bf9e4fbd,12,453,right_ascension,26° 8′ 50″,94130,arcsecond
+1595 stellar reduction,bright_aries_declination,assertion-v12-2d537a0f7375c3b0f6f1,12,453,declination,21° 31′ 30″,77490,arcsecond
+1595 stellar reduction,bright_aries_distance,assertion-v12-d11ec4b7177a99b1ce22,12,453,angular_separation,19° 31½′,70290,arcsecond
+1595 stellar reduction,aldebaran_ra,assertion-v12-69b3938c976446546c36,12,453,right_ascension,63° 12′ 10″,227530,arcsecond
+1595 stellar reduction,aldebaran_declination,assertion-v12-31dad006bcf9ad5cd726,12,453,declination,15° 37½′,56250,arcsecond
+1595 stellar reduction,aldebaran_distance,assertion-v12-d5fad2547bed8418aaa4,12,453,angular_separation,16° 10′ 15″,58215,arcsecond
+1595 stellar reduction,gemini_foot_ra,assertion-v12-02519184e8df8bca87dd,12,453,right_ascension,93° 33′ 20″,336800,arcsecond
+1595 stellar reduction,gemini_foot_declination,assertion-v12-fb42803c3036e3f17fb2,12,453,declination,16° 40½′,60030,arcsecond
+1595 stellar reduction,gemini_foot_distance,assertion-v12-eb600daf192a75277603,12,453,angular_separation,44° 59½′,161970,arcsecond
+1595 stellar reduction,mars_declination,assertion-v12-9f01872fb22fe35292de,12,453,declination,17° 24′,62640,arcsecond
+1595 stellar reduction,mars_ra,assertion-v12-b24bd6b4415e90b4b276,12,453,right_ascension,46° 24¼′,167055,arcsecond
+1595 stellar reduction,longitude,assertion-v12-f9acb381e9dd52684f3f,12,453,ecliptic_longitude,18° 51¼′ ♉,67875,arcsecond
+1595 stellar reduction,corrected_longitude,assertion-v12-f4f95893cb28d701b270,12,453,ecliptic_longitude,18° 52′ 15″ ♉,67935,arcsecond
+1595 stellar reduction,first_aries_result,assertion-v12-611d60a408acc1989ba4,12,453,right_ascension,46° 22′ 55″,166975,arcsecond
+1595 stellar reduction,bright_aries_result,assertion-v12-7f6609d831be9d126a11,12,453,right_ascension,46° 24′ 14″,167054,arcsecond
+1595 stellar reduction,aldebaran_result,assertion-v12-b15f4657d6599f749e83,12,453,right_ascension,46° 25′ 10″,167110,arcsecond
+1595 stellar reduction,gemini_foot_result,assertion-v12-c795c3cdeeb641789a9c,12,453,right_ascension,46° 23′ 0″,166980,arcsecond
+1600 stellar reduction,mars_declination,assertion-v13-cba917e57a6e14000b4e,13,221,declination,21°56′10″B.,78970,arcsecond
+1600 stellar reduction,mars_ra,assertion-v13-1593451da4bb24f036d1,13,221,right_ascension,134 24 33,483873,arcsecond
+1600 stellar reduction,longitude,assertion-v13-d0eeb490f9ccd2162723,13,221,ecliptic_longitude,10 38 46 ♌,38326,arcsecond
+1600 stellar reduction,latitude,assertion-v13-5e87f51c379e54921a98,13,221,ecliptic_latitude,4 28 40 B.,16120,arcsecond
+1600 stellar reduction,foot_reading,assertion-v13-d75e7221e3da21e66af7,13,220,angular_separation,38 48,139680,arcsecond
+1600 stellar reduction,foot_adopted,assertion-v13-5a400007eb4b4da7aefc,13,220,angular_separation,38 45,139500,arcsecond
+1600 stellar reduction,regulus_reading,assertion-v13-b7176640f10095843d3a,13,220,angular_separation,14 12½,51150,arcsecond
+1600 stellar reduction,regulus_adopted,assertion-v13-9c3590150f8c01b39e9d,13,220,angular_separation,14 10½,51030,arcsecond
+1600 stellar reduction,pollux_reading,assertion-v13-696aec1cbf81023faa73,13,220,angular_separation,22 57⅓,82640,arcsecond
+1600 stellar reduction,pollux_adopted,assertion-v13-6691c7075de061267d5b,13,220,angular_separation,22 54,82440,arcsecond
+1600 stellar reduction,wing_reading,assertion-v13-63358a791fbf92965fa4,13,220,angular_separation,53 49⅚,193790,arcsecond
+1600 stellar reduction,wing_adopted,assertion-v13-c375ea4af0feca183a91,13,220,angular_separation,53 46,193560,arcsecond

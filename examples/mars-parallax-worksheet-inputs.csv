@@ -1,0 +1,95 @@
+case,field,printed_page,id,expression,quantity,unit,value_exact
+common,colat,200,assertion-v10-68445d432fa4431cca81,34 5½,calculation_angle,arcsecond,122730
+common,tilt,199,assertion-v10-06402b29e91d74f81d71,23 31,calculation_angle,arcsecond,84660
+common,castor_lon,196,assertion-v10-53ceb6f7784288261f6d,14 25 13` ♋,ecliptic_longitude,arcsecond,51913
+common,castor_lat,196,assertion-v10-cf5e8880f87594f238d6,10 2 20,ecliptic_latitude,arcsecond,36140
+common,star_arc,286,assertion-v10-65e5b8bc4a88f5f6baec,67 20½,angular_separation,arcsecond,242430
+common,foot_dec,286,assertion-v10-e81cb61fffa88a1fad6c,28 9½,declination,arcsecond,101370
+common,heart_dec,286,assertion-v10-499627ecbf39bcc230f2,13 58½,declination,arcsecond,50310
+common,mars_dec,287,assertion-v10-511b3a0eac1babc7fbe2,27 11,declination,arcsecond,97860
+common,sun_radii,201,assertion-v10-7e0758df451334a13571,1142,distance_in_semidiameters,source_semidiameter,1142
+common,sun_parts,201,assertion-v10-58307ba331e2ad78b7a0,6580,source_scalar,source_scalar,6580
+dec26,anchor_lon,196,assertion-v10-69bc1d261afcc3dd24f2,3°56′ 4″`♊,ecliptic_longitude,arcsecond,14164
+dec26,anchor_lat,196,assertion-v10-76c30f33afba8871c579,5 30 25,ecliptic_latitude,arcsecond,19825
+dec26,anchor_dist,196,assertion-v10-a98649c24aa08579fcde,44 41,angular_separation,arcsecond,160860
+dec26,castor_dist,196,assertion-v10-092a83c4988f0c5fa55b,6 49,angular_separation,arcsecond,24540
+dec26,longitude,196,assertion-v10-e9e994b277f7663215d0,17° 38′ 41″` ♋,ecliptic_longitude,arcsecond,63521
+dec26,latitude,196,assertion-v10-8b58371a9f4df2cd86ea,4° 1′ 20″,ecliptic_latitude,arcsecond,14480
+dec26,clock,196,assertion-v10-77db7be258351070ecee,8½,recorded_clock,second_of_time,30600
+dec26,altitude,199,assertion-v10-2cb365c8595621d7d7fb,40° 0′,altitude,arcsecond,144000
+dec26,alt_par,200,assertion-v10-81351313a23572f0df4e,0 3′ 39″,parallax_angle,arcsecond,219
+dec26,along_par,200,assertion-v10-eb18569f85229432e290,0 2 36,parallax_angle,arcsecond,156
+dec26,across_par,200,assertion-v10-37ba523f28134b408396,0 2 34,parallax_angle,arcsecond,154
+dec26,vertical_angle,200,assertion-v10-4b082696f5536f1c5df3,45 29½,calculation_angle,arcsecond,163770
+dec26,revised_distance,196,assertion-v10-8236994d93bb5521f4cf,6° 49½,angular_separation,arcsecond,24570
+dec26,revised_lon_diff,196,assertion-v10-04dd6832688662e1f86c,3° 13′,longitude_difference,arcsecond,11580
+dec26,revised_polar_dist,196,assertion-v10-5a0f667f89e7da91f49c,79° 58′,calculation_angle,arcsecond,287880
+dec26,revised_latitude,196,assertion-v10-5d44b310578f5b87adc0,4° 0′ 0″,ecliptic_latitude,arcsecond,14400
+dec27,anchor_lon,196,assertion-v10-ec87edaa8c8f4ffdb427,24 1 45` ♌,ecliptic_longitude,arcsecond,86505
+dec27,anchor_lat,196,assertion-v10-ee5082951964e21e5dc9,0 26 45,ecliptic_latitude,arcsecond,1605
+dec27,anchor_dist,196,assertion-v10-5858f82d759ae1e311f5,36 43,angular_separation,arcsecond,132180
+dec27,castor_dist,196,assertion-v10-c8246c51ad358e57a648,6 43,angular_separation,arcsecond,24180
+dec27,longitude,197,assertion-v10-efa589a4f3e156ef59a4,17° 27′ 12″` ♋,ecliptic_longitude,arcsecond,62832
+dec27,latitude,197,assertion-v10-c5872455079811473707,4° 2′ 0″,ecliptic_latitude,arcsecond,14520
+dec27,clock,196,assertion-v10-6107f6638cdeab627357,7¼,calculation_epoch,second_of_time,26100
+dec27,altitude,200,assertion-v10-07130de55d9693afa7bf,13° 0′,altitude,arcsecond,46800
+dec27,alt_par,201,assertion-v10-e599dc89f56450168cb4,0ᴾ 4′ 39″,parallax_angle,arcsecond,279
+dec27,along_par,201,assertion-v10-c59966b0751fc7ab73f6,0 2 1,parallax_angle,arcsecond,121
+dec27,across_par,201,assertion-v10-95a159f58a6c27aed7f6,0 4 11,parallax_angle,arcsecond,251
+dec27,vertical_angle,201,assertion-v10-1551ba4d2cbf747a6f76,25 47⅗,calculation_angle,arcsecond,92856
+dec_orbit,adjacent,203,assertion-v10-bf652d1aac347f5ffa75,4148,source_scalar,source_scalar,4148
+dec_orbit,opposite,203,assertion-v10-0fc6f1274a32611ab92c,218,source_scalar,source_scalar,218
+dec_orbit,hypotenuse,203,assertion-v10-756b589708a99590469e,4154,source_scalar,source_scalar,4154
+dec_orbit,radii,203,assertion-v10-7f4006a3b1bb5d27772a,721,distance_in_semidiameters,source_semidiameter,721
+dec_orbit,four_day_arc,197,assertion-v10-58befa2dfcdd861d4db3,1ᵍ 40ᵐ,longitude_difference,arcsecond,6000
+dec_orbit,four_day_interval,197,assertion-v10-a4ae3cfe3c1dacc2e0e7,four whole days,clock_elapsed_time,second_of_time,345600
+dec_orbit,worksheet_arc,198,assertion-v10-4273baaf3dee3a90c6ac,1 35 36,longitude_difference,arcsecond,5736
+jan_orbit,adjacent,285,assertion-v10-6406a9c0563077b86edc,4342½,source_scalar,source_scalar,8685/2
+jan_orbit,opposite,285,assertion-v10-0b64aee71e711f10c0b8,1125½,source_scalar,source_scalar,2251/2
+jan_orbit,hypotenuse,285,assertion-v10-9dd2dd9e24710b10bb24,4485,source_scalar,source_scalar,4485
+jan_orbit,radii,286,assertion-v10-4b9c7344327d174e103c,778,distance_in_semidiameters,source_semidiameter,778
+jan_orbit,foot_node,286,assertion-v10-f6441d3e72e969cc9edd,97 48½,calculation_angle,arcsecond,352110
+jan_orbit,heart_node,286,assertion-v10-c068d11394a47f8c3895,30 28,calculation_angle,arcsecond,109680
+jan_foot_pm,distance,286,assertion-v10-22345f23852becfbb3cb,23 16,angular_separation,arcsecond,83760
+jan_foot_pm,clock,286,assertion-v10-a47b670aabd701cba2d4,5½,recorded_clock,second_of_time,19800
+jan_foot_pm,altitude,286,assertion-v10-7550af4d706210b2741b,33½ ᵖ,altitude,arcsecond,120600
+jan_foot_pm,node_arc,287,assertion-v10-922cb8558433b5fe0a29,74 32½,calculation_angle,arcsecond,268350
+jan_foot_pm,vertical_angle,287,assertion-v10-186e6207d1d35f8bc0db,42 47 0,calculation_angle,arcsecond,154020
+jan_foot_pm,alt_par,287,assertion-v10-991b68d92284ea29ad45,0 3 41,parallax_angle,arcsecond,221
+jan_foot_pm,along_par,287,assertion-v10-ad35fb578b69c3cd81ba,0 2 42,parallax_angle,arcsecond,162
+jan_foot_pm,across_par,287,assertion-v10-d51974cfd6c75a280cae,0 2 30,parallax_angle,arcsecond,150
+jan_heart_pm,distance,286,assertion-v10-1cd1bb0184a8df39fee0,44 6½,angular_separation,arcsecond,158790
+jan_heart_pm,clock,286,assertion-v10-da0e9c7a00f1403bed0b,7½,recorded_clock,second_of_time,27000
+jan_heart_pm,altitude,286,assertion-v10-75207ea0ea628a3254f2,49½ᵖ,altitude,arcsecond,178200
+jan_heart_pm,node_arc,287,assertion-v10-cf9f6c7049a9607b6f33,74 34½,calculation_angle,arcsecond,268470
+jan_heart_pm,vertical_angle,287,assertion-v10-2a73296c26a6bcd29828,48 10 0,calculation_angle,arcsecond,173400
+jan_heart_pm,alt_par,287,assertion-v10-4007e821d55743d30f98,0 2 52,parallax_angle,arcsecond,172
+jan_heart_pm,along_par,287,assertion-v10-63d39cb1925770dc3f98,0 1 55,parallax_angle,arcsecond,115
+jan_heart_pm,across_par,287,assertion-v10-e5dda97e79af53a2496c,0 2 10,parallax_angle,arcsecond,130
+jan_foot_am,distance,286,assertion-v10-609c4a0269387fede94e,23 9,angular_separation,arcsecond,83340
+jan_foot_am,clock,286,assertion-v10-968dfbb104e7a665b10e,3¼,recorded_clock,second_of_time,11700
+jan_foot_am,altitude,286,assertion-v10-9e1979010fde78ea71c8,28½ᵖ,altitude,arcsecond,102600
+jan_foot_am,node_arc,288,assertion-v10-5c82eda3c36d0f310179,74 39½,calculation_angle,arcsecond,268770
+jan_foot_am,vertical_angle,288,assertion-v10-51ff00613508c3c4cf33,59 24,calculation_angle,arcsecond,213840
+jan_foot_am,alt_par,288,assertion-v10-203f5a8552df7dd5017c,0 3 53,parallax_angle,arcsecond,233
+jan_foot_am,along_par,288,assertion-v10-94aa8af3fca5b3b7b215,0 1 59,parallax_angle,arcsecond,119
+jan_foot_am,across_par,288,assertion-v10-0a571342a852c84f698d,0 3 21,parallax_angle,arcsecond,201
+jan_heart_am,distance,286,assertion-v10-352eccd2b8966c5f1020,44 14,angular_separation,arcsecond,159240
+jan_heart_am,clock,286,assertion-v10-365242d2455aad85280a,5.0,recorded_clock,second_of_time,18000
+jan_heart_am,altitude,286,assertion-v10-b68bdb78fbc7066476b5,15ᵖ.0,altitude,arcsecond,54000
+jan_heart_am,node_arc,288,assertion-v10-78f9290e85e069285c93,74 42,calculation_angle,arcsecond,268920
+jan_heart_am,vertical_angle,288,assertion-v10-d356db1e4a601ba57a04,63 47,calculation_angle,arcsecond,229620
+jan_heart_am,alt_par,288,assertion-v10-4538edfa2b4e8673cab5,0°4′16″,parallax_angle,arcsecond,256
+jan_heart_am,along_par,288,assertion-v10-7f0a79548998c03f9e7f,0 1 53,parallax_angle,arcsecond,113
+jan_heart_am,across_par,288,assertion-v10-2c62c7b7cff6e156a95b,0 3 50,parallax_angle,arcsecond,230
+rate_foot,start_distance,242,assertion-v10-2a97deee6c6649c8d870,23 M. 29,angular_separation,arcsecond,84540
+rate_foot,start_clock,242,assertion-v10-5a66fd72868da6da14d6,7½,recorded_clock,second_of_time,27000
+rate_foot,end_distance,245,assertion-v10-ed0013357ea111c2b7a6,22 46½,angular_separation,arcsecond,81990
+rate_foot,end_clock,245,assertion-v10-b9fdd4dfb0be5df3419b,7 16,recorded_clock,second_of_time,26160
+rate_heart,start_distance,243,assertion-v10-dde938ff9463ede11bab,43^g^ 58′,angular_separation,arcsecond,158280
+rate_heart,start_clock,243,assertion-v10-98bdcfb1dcc4b3deb459,5 M. 0,recorded_clock,second_of_time,18000
+rate_heart,end_distance,245,assertion-v10-e274f4cb6bcf4261b81f,44 27½,angular_separation,arcsecond,160050
+rate_heart,end_clock,245,assertion-v10-3e88a23e125e0ab8e253,5 0,recorded_clock,second_of_time,18000
+jan_other,shoulder_evening,286,assertion-v10-5171931e5127ac677180,7 51,angular_separation,arcsecond,28260
+jan_other,armpit_morning,286,assertion-v10-b5a5e19621dcdea167f9,7 59,angular_separation,arcsecond,28740
+jan_other,log_heart_clock,243,assertion-v10-db7e19e3fcfde28b5b6b,7¾,recorded_clock,second_of_time,27900

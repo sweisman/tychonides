@@ -20,7 +20,7 @@ assumptions and uncertainty, without passing judgment on the author or model.
 | Mars apparent motion and geometry | [The 1595 retrograde passage](mars-apparent-motion.md) compares 21 reductions on 16 dates with four model geometries and a modern ephemeris, including station dates, retrograde span, and model-relative distances. [The oppositions of 1580 to 1600](mars-oppositions.md) repeat the comparison under the same rules. |
 | Historical model comparison | The 1595 study includes a geometry comparison at a common opposition longitude. [Every table and ephemeris prediction printed in the logs](printed-predictions.md) is compared with the log and a modern ephemeris. Extend to independently reconstructed historical ephemerides and Ursus’s formulation where the sources permit. |
 | Interactive visualization | Linked views of planetary geometry, observed directions, predictions and residuals. |
-| Kepler and opposition tables | The passage from readings through reductions to constructed opposition tables. |
+| Kepler and opposition tables | [Three stellar reductions and ten oppositions](mars-opposition-reductions.md) trace measured star distances, the log’s mean Sun, and the true Sun in Longomontanus’s table. |
 | Mars, Jupiter, and Saturn parallax | [Historically recorded and modern corrections](planetary-parallax-comparisons.md), with diurnal-parallax sensitivity and orbital triangulation as separate research questions. |
 | Mercury and Venus parallax | [Historical reductions and the 1590 Venus experiment](mercury-venus-parallax.md), with historical and modern distance and refraction assumptions. |
 | Accuracy and refraction | [The printed refraction tables](refraction-tables.md) of Tycho, Longomontanus, and Riccioli are compared at their stated altitudes. The [1589 solstice study](refraction-solstice.md) repeats Tycho’s procedure on the log and compares Riccioli’s and Cassini’s reductions. [Planetary correction comparisons](planetary-parallax-comparisons.md) vary distance and refraction independently. Extend to calibrated observing sessions and quantify instrument, timing, and atmospheric effects. |
@@ -36,7 +36,7 @@ The [status page](status.md) records where each objective and milestone stands.
 | First astronomical subset | Versioned selection with measurement roles, signs, timing, sites, instruments, reference objects and correction states | Each selected value and epoch or interval has traceable evidence; exclusions, dependencies and supported alternatives are listed. |
 | Historical calculation reconstruction | Selected printed examples and parameter tables implemented | Examples reproduce within declared tolerances; discrepancies and edition choices are documented. |
 | First observation–prediction comparison | Predictions, residual table, plot and run configuration | An independent run reproduces the numbers; plotted points match the export and resolve to source records. |
-| Parallax feasibility | Recovery experiments at the actual cadence under declared error assumptions | Report zero-signal false positives, recovery bias, uncertainty coverage, detectable range and confounding effects. A useful bound or sensitivity limit completes this milestone; a positive detection is not required. |
+| Parallax feasibility | [Recovery experiments for Mars and Venus at the recorded epochs](planetary-parallax-recovery.md) | Report zero-signal false positives, recovery bias, uncertainty coverage, detectable range and confounding effects. A useful bound or sensitivity limit completes this milestone; a positive detection is not required. |
 | Scientific visualization | Interactive views of the accepted calculations | A selected point resolves to the same observation, interpretation, prediction and residual as the analysis export. |
 
 The 1595 study provides a reproducible date-level comparison with source-linked
@@ -45,12 +45,12 @@ justified observing times, instrument and site evidence, and correction states.
 Historical reconstruction and targeted source extraction can proceed alongside
 that work.
 
-For Mars, the next steps move from repeating the date-level comparison at
-additional oppositions to reproducing published calculations at their stated
-epochs. Predictive comparisons will use documented historical parameters and
-reserve whole apparitions for evaluating refitted models. Parallax feasibility
-and interactive views can build on the validated observation and prediction
-records.
+For Mars, the [opposition reconstructions](mars-opposition-reductions.md) and
+[six parallax reductions](mars-parallax-worksheets.md) follow the calculations
+at their stated epochs. Predictive comparisons will use documented historical
+parameters and reserve whole apparitions for evaluating refitted models.
+The [recovery experiments](planetary-parallax-recovery.md) quantify which shifts
+the observing times could resolve under declared error assumptions.
 
 The first four studies that required additional typing now have their own
 analyses. The [comet of 1577](comet-1577.md) uses timed distances from stars.

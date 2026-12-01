@@ -151,6 +151,10 @@ for 1591 at +48′.
 
 ## The opposition table against DE441
 
+The [reconstruction from the historical readings](mars-opposition-reductions.md)
+compares the log’s Mars and Longomontanus’s solar tables with his ten
+opposition entries through 1600.
+
 Each row of Longomontanus’s table gives the instant at which Mars stood
 opposite the Sun and the longitude of Mars at that instant. Both can be
 recomputed from DE441: the instant at which the apparent longitude of Mars is

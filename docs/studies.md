@@ -46,6 +46,8 @@ Where a study has no observation to measure from, its entry says so. The
 | [Mercury and Venus parallax](#mercury-and-venus-parallax) | Historical reductions and the 1590 Venus test | 1582 to 1610 |
 | [The parallax of Mars in 1587](#the-parallax-of-mars-in-1587) | Mars-to-star distances of two nights against the log’s parallax and a modern one | February and March 1587 |
 | [The parallax of Mars in 1582 and 1583](#the-parallax-of-mars-in-1582-and-1583) | Mars-to-star distances of nine nights against the log’s parallax and a modern one | November 1582 to February 1583 |
+| [How the log calculated the parallax of Mars](mars-parallax-worksheets.md) | Six reductions from the measured star distances to the expected shift, with the motion over each night | December 1582 and January 1583 |
+| [What planetary parallax could the observations detect?](planetary-parallax-recovery.md) | Signal recovery at the recorded Mars and Venus epochs, including shared instrument errors | 1582–83, 1587, and 1590 |
 | [Mars from Kassel and from Uraniborg](#mars-from-kassel-and-from-uraniborg) | Distances of Mars from the same stars on the same nights at two observatories | 1593 and 1595 |
 | [The Moon’s parallax in Tycho’s altitudes](#the-moons-parallax-in-tychos-altitudes) | Altitudes of the Moon timed by the azimuth of its limb, against a modern ephemeris and the distances of Tycho’s table | 1586 to 1595 |
 | [The stars on the meridian in Tycho’s logs](#the-stars-on-the-meridian-in-tychos-logs) | Meridian altitudes of 25 named stars against their modern places, beside the Sun’s noon altitudes, Tycho’s latitude, and his place of Spica | 1586 to 1595 |
@@ -95,6 +97,11 @@ The [catalog download](../resources/catalog/README.md#download) includes the rel
 ## Mars at the oppositions of 1580 to 1600
 
 [Read the study](mars-oppositions.md)
+
+The [reconstruction from the observing logs](mars-opposition-reductions.md)
+follows three stellar reductions and the ten oppositions through 1600. At the
+crossings found with Longomontanus’s own solar theory, Mars falls between
+0.4′ west and 3.6′ east of his printed longitudes.
 
 - **Question.** Across the oppositions Tycho’s logs cover, how close does a
   modern ephemeris come to his reduced longitudes, how do the historical

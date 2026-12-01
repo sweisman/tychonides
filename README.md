@@ -23,7 +23,7 @@ The first question is what the observations show about the claims Tycho and
 other astronomers made from them. Each study starts with the author's question,
 returns to the recorded measurements, and reconstructs the calculation where
 the evidence permits. A study may also compare those same observations with
-the predictions of a modern heliocentric model. We report the differences,
+the predictions of the modern heliocentric model. We report the differences,
 their uncertainty, and the assumptions behind them without passing judgment
 on the astronomers or their models.
 
@@ -48,13 +48,13 @@ row per quantity, with its source expression, interpretation, and units.
 
 ### Explore the studies
 
-| Historical question | What you can follow |
-| --- | --- |
-| [How did Tycho obtain 51″ of annual precession?](docs/precession.md) | Reconstruct the rate from his comparisons of Spica and Regulus with earlier observations, then compare it with the rate calculated for his time. |
-| [Where did Longomontanus’s tables put the planets?](docs/longomontanus-planets.md) | Run his theories of Saturn, Jupiter, Venus, and Mercury from their printed epochs and compare them with 404 coordinates in the logs. |
-| [How wide did the Moon appear during an eclipse?](docs/lunar-diameter.md) | Follow two measurements of the Moon during the same eclipse, 25′ with a sextant and 29′ with a radius, back to the same printed page. |
-| [Which lunar predictions share an observing hour?](docs/lunar-predictions.md) | Follow the local and reduced hours Tycho gives beside his lunar positions. |
-| [Which night did the observers mean at the 1600 Mars opposition?](docs/mars-1600.md) | Read the same event in two calendars, then compare the recorded longitudes. |
+| Historical question                                                                  | What you can follow                                                                                                                              |
+| ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| [How did Tycho obtain 51″ of annual precession?](docs/precession.md)                 | Reconstruct the rate from his comparisons of Spica and Regulus with earlier observations, then compare it with the rate calculated for his time. |
+| [Where did Longomontanus’s tables put the planets?](docs/longomontanus-planets.md)   | Run his theories of Saturn, Jupiter, Venus, and Mercury from their printed epochs and compare them with 404 coordinates in the logs.             |
+| [How wide did the Moon appear during an eclipse?](docs/lunar-diameter.md)            | Follow two measurements of the Moon during the same eclipse, 25′ with a sextant and 29′ with a radius, back to the same printed page.            |
+| [Which lunar predictions share an observing hour?](docs/lunar-predictions.md)        | Follow the local and reduced hours Tycho gives beside his lunar positions.                                                                       |
+| [Which night did the observers mean at the 1600 Mars opposition?](docs/mars-1600.md) | Read the same event in two calendars, then compare the recorded longitudes.                                                                      |
 
 The studies give their source selections, calculations, and uncertainties.
 The research program collects the nine new studies and nine extensions, and
@@ -100,10 +100,10 @@ unpublished review inputs. [Verification workflow](docs/data-workflow.md) · [Wo
 
 ## Why Tychonides?
 
-*Tychonides* means “son of Tycho.” At Stjerneborg, Tycho placed a figure of
+_Tychonides_ means “son of Tycho.” At Stjerneborg, Tycho placed a figure of
 that name after Copernicus and himself. Its verse addresses Tycho as father and
 asks to carry on his work. Accounts differ on whether the figure represented
-his son or a future heir. In the *Mechanica*, Tycho invites future astronomers
-to adapt and improve his work. [Tycho’s account, pp. 279–280](https://books.arsastronomica.com/Tycho_Brahe_Epistolarum_Astronomicarum_Libri.pdf#page=279) · [Ann Blair](https://dash.harvard.edu/bitstreams/7312037c-7b4b-6bd4-e053-0100007fdf3b/download) · [J. L. E. Dreyer](https://en.wikisource.org/wiki/Page:Tycho_brahe.djvu/130) · [*Mechanica*, p. 144](https://books.arsastronomica.com/Tycho_Brahe_Astronomiae_Instauratae_Mechanica.pdf#page=144)
+his son or a future heir. In the _Mechanica_, Tycho invites future astronomers
+to adapt and improve his work. [Tycho’s account, pp. 279–280](https://books.arsastronomica.com/Tycho_Brahe_Epistolarum_Astronomicarum_Libri.pdf#page=279) · [Ann Blair](https://dash.harvard.edu/bitstreams/7312037c-7b4b-6bd4-e053-0100007fdf3b/download) · [J. L. E. Dreyer](https://en.wikisource.org/wiki/Page:Tycho_brahe.djvu/130) · [_Mechanica_, p. 144](https://books.arsastronomica.com/Tycho_Brahe_Astronomiae_Instauratae_Mechanica.pdf#page=144)
 
 An [Ars Astronomica](https://arsastronomica.com/) project. [Code license](LICENSE) · [Data license and source terms](DATA_LICENSE.md)

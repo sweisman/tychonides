@@ -56,6 +56,7 @@ the extraction pipeline.
 | [Longomontanus’s 778 stars](longomontanus-stars.md) | Match the entries in both historical catalogs and compare the directions and magnitude classes. |
 | [Mars reverses direction in 1595](mars-apparent-motion.md) | Four orbital geometries, Tycho’s Mars reductions, and reproducible figures and residuals. |
 | [Mars at the oppositions of 1580 to 1600](mars-oppositions.md) | A modern ephemeris, three historical constructions, and the table predictions printed in the logs, each measured from Tycho’s longitudes. |
+| [From star distances to the oppositions of Mars](mars-opposition-reductions.md) | Three stellar reductions and ten oppositions reconstructed from the logs and Longomontanus’s solar theory. |
 | [The Mars opposition of 1600](mars-1600.md) | Read the Bohemian and Frisian date headings and compare the observations with the printed predictions. |
 | [Longomontanus’s theory of Mars](longomontanus-mars.md) | His theory of Mars run from its own epochs, beside the dated longitudes and latitudes of Mars in Tycho’s logs and a modern ephemeris. |
 | [Printed predictions for the Moon and planets](printed-predictions.md) | Every table and ephemeris position printed in Tycho’s logs, measured from the log, with a modern ephemeris held to the same test. |

@@ -251,7 +251,8 @@ keeps them.
   the radius, have Mars 2½° to 5° above the horizon. The stars stand as low as
   7°. Refraction is least certain there.
 - **The log’s parallax.** The 286″ is the value of a computation in the log
-  for December 26, 1582. This page does not reconstruct how it was reached.
+  for December 26, 1582. The [worksheet reconstruction](mars-parallax-worksheets.md)
+  follows that calculation and the January worksheet’s separate distance of 778 Earth radii.
 - **Clocks.** The altitude check takes the altitudes as exact. On January 16
   it rests on two altitudes given in whole degrees and on December 29 on one.
 - **Refraction.** Modern refraction uses one standard air for all nine nights.
