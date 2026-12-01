@@ -1,0 +1,14 @@
+longitude_id,repeat_id,calendar,calendar_evidence,meridian,day_offset,start_hour,end_hour,epoch_basis,source_basis
+assertion-v13-09fe614b2129fb982808,,Gregorian,weekday in December Mars series,Benátky,0,0,12,morning window,XIII p. 181 gives the morning reductions and marks December 14 as the day of Mars (Tuesday).
+assertion-v13-c46241ff6066c62cd2b6,,Gregorian,weekday in December Mars series,Benátky,0,0,12,morning window,XIII p. 181 gives the morning reductions and marks December 14 as the day of Mars (Tuesday).
+assertion-v13-4e98d2b8c99b6bcaa0a9,,Gregorian,paired dates in January Mars series,Benátky,0,-12,12,preceding night window,Two hours after transit; no civil clock.
+assertion-v13-f5a7a6bb7fb86c4b3527,,Gregorian,paired dates in January Mars series,Benátky,0,0,12,morning window,"Morning, one hour before transit."
+assertion-v13-f1e7fff86d63e17476bc,,Gregorian,paired dates in January Mars series,Benátky,0,-12,12,preceding night window,Relative transits on the night before the heading.
+assertion-v13-0368d5f685ecd8f2097b,,Gregorian,paired dates in January Mars series,Benátky,0,1.5,1.75,component clocks,Pollux and Regulus measured at about 1:30 and 1:45 on the mirror clock; the adopted reduction combines them.
+assertion-v13-d0eeb490f9ccd2162723,,Gregorian,paired dates in January Mars series,Uraniborg,-1,71/3,71/3,printed hour,"The reduction for the preceding night is dated January 23, or 13 Old Style, at 11:40 PM equated at Uraniborg."
+assertion-v13-4964e4f607dbd7636300,,Julian,Old Style opposition calculation,Uraniborg,0,65/3,65/3,derived opposition,"A position carried forward to opposition with the simple Sun, at 9:40 PM, XIII pp. 221–222."
+assertion-v13-556bc24afd0e3e2e3fae,,Julian,weekday in Fabricius appendix,Resterhafe,0,23,23,printed hour,"The Mars distances at 11 PM and the Saturday January 12 heading for Jupiter are in the same account, XIII pp. 243–245."
+assertion-v13-30de45bb0b854ad2e134,assertion-v13-a500730c99507183f0eb,Gregorian,inherited Benátky series,Benátky,0,22,22,printed hour,The evening headings and calculation hours on XIII pp. 223–224 identify the observations repeated in the summary.
+assertion-v13-0bd62806ae0693f606ff,assertion-v13-2750cf22560f51d2fbad,Gregorian,inherited Benátky series,Benátky,0,43/2,43/2,printed hour,The evening headings and calculation hours on XIII pp. 223–224 identify the observations repeated in the summary.
+assertion-v13-d073dfbd63c59da358b3,assertion-v13-ffd14d480c836a0b7126,Gregorian,inherited Benátky series,Benátky,0,64/3,64/3,printed hour,The evening headings and calculation hours on XIII pp. 223–224 identify the observations repeated in the summary.
+assertion-v13-28445d5692941516b812,assertion-v13-0f13396c0aec379a48af,Gregorian,inherited Benátky series,Benátky,0,85/4,85/4,printed hour,The evening headings and calculation hours on XIII pp. 223–224 identify the observations repeated in the summary.

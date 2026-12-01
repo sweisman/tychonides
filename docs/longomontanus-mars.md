@@ -225,7 +225,7 @@ of the rows stand. The column for 630,275 gives the first two. The
   from five of them.
 - **1599 and 1600.** DE441 stands more than 30′ from 23 of the 29 rows, by 175′
   in the middle row. The catalog records no calendar for these rows, and the
-  [oppositions study](mars-oppositions.md) found both calendars in the log of
+  [calendar study](mars-1600.md) identifies both calendars in the opposition records of
   1600. At the instants assigned to these rows the theory stands 9.7′ from
   DE441 in the root mean square.
 

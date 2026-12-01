@@ -59,7 +59,7 @@ in words. [The Moon’s variation](lunar-inequalities.md) uses a worked
 longitude and a series of ten timed places. The [remaining refraction
 derivations](refraction-logs.md#jupiter-mercury-and-the-northern-stars) use
 the components printed for Jupiter, Mercury, and northern stars. Each study
-records the readings or assumptions that still limit the comparison.
+records the readings or assumptions that still limit the comparison. The [lunar predictions](lunar-predictions.md) extend the ten-date table to the full selection, and the [1600 Mars study](mars-1600.md) identifies the dates and hours of the tenth opposition.
 
 <a id="planned-studies"></a>
 

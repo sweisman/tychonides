@@ -1,0 +1,9 @@
+printed_date,julian_date,model,prediction_id,observation_id,prediction_minus_log_arcmin
+1600-03-02,1600-02-21,Alphonsine,assertion-v13-627777acfee17388fdc0,assertion-v13-a500730c99507183f0eb,-5393/30
+1600-03-02,1600-02-21,Copernicus,assertion-v13-a80396f42b8edfd73373,assertion-v13-a500730c99507183f0eb,2557/30
+1600-03-09,1600-02-28,Alphonsine,assertion-v13-48b3eeb8425806f0ec2f,assertion-v13-2750cf22560f51d2fbad,-2566/15
+1600-03-09,1600-02-28,Copernicus,assertion-v13-d01b4406b24318351a29,assertion-v13-2750cf22560f51d2fbad,1094/15
+1600-03-15,1600-03-05,Alphonsine,assertion-v13-c9355015affa16fd846b,assertion-v13-ffd14d480c836a0b7126,-339/2
+1600-03-15,1600-03-05,Copernicus,assertion-v13-cc2774c7430b939cda78,assertion-v13-ffd14d480c836a0b7126,115/2
+1600-03-16,1600-03-06,Alphonsine,assertion-v13-e0b039797f51d55b92c5,assertion-v13-0f13396c0aec379a48af,-10073/60
+1600-03-16,1600-03-06,Copernicus,assertion-v13-aafae7585a25c1108a22,assertion-v13-0f13396c0aec379a48af,3367/60

@@ -239,7 +239,7 @@ for those comparisons. Since the Moon moves 6° to 7° in longitude in twelve
 hours and an observed place can include up to a degree of parallax, the
 lunar differences in this study’s original export are blank.
 
-The [study of the Moon’s variation](lunar-inequalities.md) uses the hours
+The [lunar epoch comparison](lunar-predictions.md) traces all 107 predictions to their observing passages. It gives signed differences for 90 predictions with a common epoch and identifies the evidence for the other seventeen. The [study of the Moon’s variation](lunar-inequalities.md) uses the hours
 printed alongside the December 1594 positions to compare all ten dated pairs
 of ephemeris predictions with the log and the observed positions with DE441.
 It also reproduces Tycho’s variation calculation for August 18, 1587.
@@ -268,7 +268,7 @@ It also reproduces Tycho’s variation calculation for August 18, 1587.
   Julian, the log’s own longitudes of Mars in October 1599 lie 4.3° to 4.7°
   from DE441, the pattern of a ten-day calendar shift. Its longitude of
   Mercury for April 29, 1601 lies 3.1° from DE441. These predictions are
-  reported as a separate set in the summary file.
+  reported as a separate set in the original summary. The [1600 Mars study](mars-1600.md) compares the eight March longitudes in their printed rows.
 - **One Copernican entry for Mars in 1591** is printed as 4 sexagenae 7° 42′.
   The catalog records it as a mean longitude counted from the first star of
   Aries. It is not a place in the zodiac and is left out.

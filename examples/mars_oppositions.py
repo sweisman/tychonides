@@ -14,7 +14,7 @@ import mars_model as mm
 import numpy as np
 
 MAIN_SET_DATES = 11  # An opposition with fewer dated nights is reported as sparse.
-# The catalog records no calendar for these entries, and their dates read as Gregorian.
+# The catalog-only baseline precedes the row-specific calendar review in mars_1600.py.
 CALENDAR_UNRECORDED = {"X"}
 FLAG_ARCMIN = 30  # Rows this far from the ephemeris are counted for review, not removed.
 VARIANTS = (

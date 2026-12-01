@@ -53,6 +53,8 @@ row per quantity, with its source expression, interpretation, and units.
 | [How did Tycho obtain 51″ of annual precession?](docs/precession.md) | Reconstruct the rate from his comparisons of Spica and Regulus with earlier observations, then compare it with the rate calculated for his time. |
 | [Where did Longomontanus’s tables put the planets?](docs/longomontanus-planets.md) | Run his theories of Saturn, Jupiter, Venus, and Mercury from their printed epochs and compare them with 404 coordinates in the logs. |
 | [How wide did the Moon appear during an eclipse?](docs/lunar-diameter.md) | Follow two measurements of the Moon during the same eclipse, 25′ with a sextant and 29′ with a radius, back to the same printed page. |
+| [Which lunar predictions share an observing hour?](docs/lunar-predictions.md) | Follow the local and reduced hours Tycho gives beside his lunar positions. |
+| [Which night did the observers mean at the 1600 Mars opposition?](docs/mars-1600.md) | Read the same event in two calendars, then compare the recorded longitudes. |
 
 The studies give their source selections, calculations, and uncertainties.
 The research program collects the nine new studies and nine extensions, and

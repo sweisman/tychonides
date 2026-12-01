@@ -2,7 +2,7 @@
 
 **In plain terms.** About every two years Mars stands opposite the Sun and is
 at its brightest. This study takes the places Tycho recorded for Mars around
-nine of those dates and measures how far each account of its motion, old or
+ten of those dates and measures how far each account of its motion, old or
 modern, falls from them. The [plain-language guide](plain-language.md) explains
 the terms.
 
@@ -23,7 +23,7 @@ at local noon. The vertical scale differs between panels.
 
 ## A modern ephemeris against Tycho’s longitudes
 
-At nine oppositions, where the log prints a usable hour, the JPL DE441
+At the nine oppositions from 1580 through 1597, where the log prints a usable hour, the JPL DE441
 ephemeris lies 0.5′ to 4.6′ RMS from Tycho’s reduced longitudes. The mean
 difference stays within 1.7′ at every one of them. DE441 is fitted to modern
 measurements and uses none of Tycho’s, so his logs test it independently.
@@ -39,6 +39,12 @@ measurements and uses none of Tycho’s, so his logs test it independently.
 | 1593 Aug 25 | 17 | 26 | 25 | 1.4′ | +0.1′ | 2.0′ |
 | 1595 Oct 31 | 16 | 21 | 12 | 1.0′ | +0.5′ | 2.4′ |
 | 1597 Dec 13 | 4 | 6 | 3 | 0.5′ | +0.1′ | 5.3′ |
+| [1600 Jan 18](mars-1600.md) | 12 source labels | 12 | 6 | 2.7′ | +2.5′ | — |
+
+For 1600 the counts use distinct observing reductions. Two sites share one
+Julian date. Four repeated rows and Tycho’s extrapolation to opposition are
+identified separately, and the six observations with a time window appear with
+their individual results. [Observing nights and calendars](mars-1600.md)
 
 The last column includes rows evaluated at local noon, where Mars can move
 several arcminutes between noon and the unrecorded hour. It also includes two
@@ -209,16 +215,18 @@ offset by 0.3 hours and the implied Sun by 0.7′. The
 of Mars and the Sun every six hours and writes the
 [full comparison](figures/mars-opposition-table.csv).
 
-## The 1600 opposition is set aside
+<a id="the-1600-opposition-is-set-aside"></a>
 
-By count, 1600 belongs with the main set: 17 rows on 13 dates. Read as
-catalogued, 11 of those rows lie more than half a degree from the ephemeris,
-by up to 4°. The pattern is that of a ten-day calendar shift. Tycho was then in
-Bohemia, where the Gregorian calendar was in use. Reading every date as
-Gregorian lowers the RMS from 2.3° to 1.5° but does not remove it, which
-suggests that these pages mix the two calendars, as the 1591 pages do. The
-catalog records no calendar for these entries. The opposition is set aside
-until it does, and its rows remain in the output files.
+## The 1600 opposition
+
+The [calendar and observing-night study](mars-1600.md) accounts for all 17
+selected rows. Twelve are distinct observing reductions, four repeat March
+reductions, and one gives Tycho’s calculated opposition with the mean Sun.
+The Bohemian series uses New Style and Fabricius’s report uses Old Style.
+The March dates inherit the Bohemian convention. For six observations with
+a single printed hour, DE441 minus the log is +2.5′ in the mean and 2.7′ RMS.
+The earlier catalog-only export retains its original dates as a baseline.
+[Reviewed results for the tenth opposition](figures/mars-1600.csv)
 
 ## What was fixed in advance and what changed
 
@@ -242,7 +250,6 @@ made after seeing residuals, so they are listed here.
 | Left out | Count | Reason |
 | --- | ---: | --- |
 | Oppositions of 1602, 1604, 1608, and 1610 | 4 | Tycho’s logs end in 1601. No reduction falls in their windows. |
-| The 1600 opposition | 1 | The calendar of its entries is not recorded. |
 | Trial reductions | 38 | The log prints an adopted value for the same date. |
 | Reductions without a printed zodiac sign | 21 | A sign is never supplied from neighboring entries. |
 | Reductions without one complete date | 15 | The date claim is missing, partial, or multiple. |

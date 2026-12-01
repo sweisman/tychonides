@@ -120,8 +120,7 @@ The [catalog download](../resources/catalog/README.md#download) includes the rel
 - **Inputs.** 149 longitude reductions and 125 printed predictions from
   *Opera Omnia* X–XIII, selected from the catalog by the rule written for 1595,
   with Longomontanus’s opposition table and cached JPL Horizons positions.
-- **Limits.** The 1600 opposition is set aside because the catalog does not
-  record the calendar of its entries. Sixty rows have no usable hour. Two rows
+- **Limits.** The [1600 observing nights](mars-1600.md) require both calendars. Six reductions have a single printed hour and give 2.7′ RMS against DE441. Sixty rows in the original selection have no usable catalog hour. Two rows
   far from the ephemeris are kept and listed for review. Nothing is refitted
   or withheld, so this is not a predictive test.
 - **Rerun.** `python examples/mars_oppositions.py --output docs/figures`
@@ -207,8 +206,7 @@ The [catalog download](../resources/catalog/README.md#download) includes the rel
   log on the same dates, [selected from the catalog](../examples/printed-predictions.csv),
   with cached JPL Horizons positions.
 - **Limits.** The log prints an hour for 232 of the 505 comparisons. The other
-  273 use local noon. The 107 predictions of the Moon are listed and
-  not compared. Forty-two predictions of 1599 to 1601 are set aside because
+  273 use local noon. The [lunar epoch study](lunar-predictions.md) compares 90 of the 107 lunar predictions at a common observing epoch. Forty-two predictions of 1599 to 1601 are set aside because
   their calendar is not recorded. Samples for Mercury, Venus, and Jupiter are
   small. Seventeen more predictions carry a label that names no table, 76
   have no single complete date, and 64 latitudes have no printed direction,

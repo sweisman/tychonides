@@ -1,0 +1,6 @@
+model,observations,mean_arcmin,rms_arcmin
+ptolemaic,6,-11.89,14.70
+copernican,6,-13.76,16.87
+tychonic,6,-1.24,2.29
+modern,6,0.18,1.16
+de441,6,2.46,2.69

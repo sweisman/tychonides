@@ -105,7 +105,7 @@ ephemeris can count from noon on the preceding day or refer to another
 meridian. For the December comparison the common hour is explicit in each
 row. Other passages give relative hours, leave the hour of a calculation
 open, or have readings whose existing source location does not support the
-proposed link.
+proposed link. The [comparison of all 107 lunar predictions](lunar-predictions.md) follows these passages through their observing and calculation hours.
 
 The [worked example](../examples/lunar-inequalities-worked.csv) gives the
 eight catalog readings from the *Progymnasmata* and the log that reproduce
