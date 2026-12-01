@@ -370,7 +370,7 @@ Every study is computed from the current catalog,
   every figure by 17″. Standard air. Each reading is placed at apparent noon.
   The cause of the departures is not identified. Sixteen days stand more than
   3′ from DE441 and are kept as cataloged; on ten of them the gap is the Sun’s
-  motion in one or two whole days. Another 1,495 altitudes are left out by
+  motion in one or two whole days. Another 1,496 altitudes are left out by
   their labels.
 - **Rerun.** `python examples/sun_year.py --output docs/figures` regenerates
   the [days](figures/sun-year-days.csv), the

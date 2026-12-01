@@ -118,6 +118,7 @@ Readings were left out for these reasons:
 | --- | ---: |
 | The heading gives a shortened name, such as “the bright” or “the second” | 200 |
 | The star is not on the list | 23 |
+| Values used as inputs in the refraction calculation | 9 |
 | No single complete date | 8 |
 | Dated after 1596 | 5 |
 | The heading times one star by another | 4 |
@@ -314,7 +315,7 @@ which is about the amount by which the stars between 25° and 45° stand low.
 ## Inputs and reproduction
 
 The [selection script](../examples/meridian_stars_select.py) reads
-[Tychonides 1.4.6](https://github.com/sweisman/tychonides/releases/tag/tychonides-1.4.6)
+[Tychonides 1.4.7](https://github.com/sweisman/tychonides/releases/tag/tychonides-1.4.7)
 and writes the [186 readings](../examples/meridian-stars-altitudes.csv), the
 [readings left out](../examples/meridian-stars-excluded.csv) with the reason
 for each, and

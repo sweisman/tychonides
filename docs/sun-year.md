@@ -293,11 +293,11 @@ give each entry as printed, with what its own page has beside it.
 - **The errors of the medians understate the uncertainty.** They come from the
   scatter of the days and do not include a shift shared by a year or an
   instrument.
-- **Only labeled meridian readings are taken.** Another 1,495 dated altitudes
+- **Only labeled meridian readings are taken.** Another 1,496 dated altitudes
   of the Sun are
   [listed with the reason](../examples/sun-year-altitudes-excluded.csv) they
   are left out: 1,294 carry no label that names the meridian, 179 are not
-  instrument readings, and 22 have no single label. Altitudes dated after 1596
+  instrument readings, and 23 have no single label. These include the [Sun’s altitude at moonset in Tübingen](maestlin-eclipse.md). Altitudes dated after 1596
   are outside the study, because Tycho left Hven in 1597.
 - **Tycho’s correction is one printed set.** The parallax and the table of
   solar refraction come from the *Progymnasmata*. The table is read by linear
@@ -306,7 +306,7 @@ give each entry as printed, with what its own page has beside it.
 ## Inputs and reproduction
 
 The [selection script](../examples/sun_year_select.py) reads
-[Tychonides 1.4.6](https://github.com/sweisman/tychonides/releases/tag/tychonides-1.4.6)
+[Tychonides 1.4.7](https://github.com/sweisman/tychonides/releases/tag/tychonides-1.4.7)
 and writes the 1,838 [readings](../examples/sun-year-altitudes.csv) by a rule
 that consults no value: an exact altitude of the Sun in the logs, dated no
 later than 1596, whose label names the meridian. The

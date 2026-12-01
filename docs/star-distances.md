@@ -12,7 +12,7 @@ lifts both stars and draws them together. The
 [plain-language guide](plain-language.md) explains the terms.
 
 The study uses two bodies of numbers in
-[Tychonides 1.4.6](https://github.com/sweisman/tychonides/releases/tag/tychonides-1.4.6).
+[Tychonides 1.4.7](https://github.com/sweisman/tychonides/releases/tag/tychonides-1.4.7).
 The logs, volumes
 [X](https://arsastronomica.com/works/tycho-brahe-thesaurus-observationum-tomus-primus/),
 [XI](https://arsastronomica.com/works/tycho-brahe-thesaurus-observationum-tomus-secundus/),
@@ -77,14 +77,14 @@ stars fall into three kinds, and the catalog’s roles follow them.
 | --- | ---: | --- |
 | Reading taken to test an instrument | 54 with both stars named | Yes |
 | Reading taken in the course of other work | 11 with both stars named | Yes |
-| Quoted, reduced, or expected value | 154 | No |
-| Reading with a star whose name is not on the list | 45 | No |
+| Quoted, reduced, or expected value | 155 | No |
+| Reading with a star whose name is not on the list | 47 | No |
 | Reading without one complete date, or without an exact value | 4 | No |
 
-The 154 values left out as quoted include 126 on pp. 341–365 of volume XI,
+The 155 values left out as quoted include 126 on pp. 341–365 of volume XI,
 dated 1589, where one end is a named reference star and the catalog gives the
-other only as “fixed star”. The 45 readings left out for a name include six
-to Procyon and two to Sirius, whose modern proper motions carry orbital motion,
+other only as “fixed star”. The 47 readings left out for a name include observations
+of Procyon and Sirius, whose modern proper motions carry orbital motion,
 and stars named by a number within a figure, such as the second star of
 Aries.
 

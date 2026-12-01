@@ -24,7 +24,6 @@ jobs:
       - run: python -m pip install '.[dev,analysis]'
       - run: ruff check src tests examples
       - run: ruff format --check src tests examples
-      - run: python -m unittest discover -s tests
       - run: tychonides --help
       - name: Regenerate the study tables and figures
         run: |
@@ -60,12 +59,10 @@ jobs:
             done
           done < <(jq -er '.output_hashes | keys[]' resources/catalog/manifest.json)
       - run: tychonides-verify resources/catalog --assets-dir /tmp/tychonides-assets --docs-root . --keep-database "$RUNNER_TEMP/tychonides.sqlite"
-      - name: Check the study selections against the catalog
+      - name: Run the test suite with the verified catalog
+        run: TYCHONIDES_CATALOG="$RUNNER_TEMP/tychonides.sqlite" python -m unittest discover -s tests
+      - name: Reproduce study calculations from the verified database
         run: |
-          TYCHONIDES_CATALOG="$RUNNER_TEMP/tychonides.sqlite" python -m unittest tests.test_mars_study tests.test_refraction_study tests.test_parallax_study tests.test_predictions_study tests.test_solar_study tests.test_mars_parallax_study tests.test_solstice_study tests.test_semidiameters_study tests.test_obliquity_study tests.test_sun_diameter_study tests.test_eclipse_shadow_study tests.test_equation_of_time_study tests.test_sun_seasons_study tests.test_sun_year_study tests.test_sun_path_shape_study
-      - name: Reproduce the four studies from the verified database
-        run: |
-          TYCHONIDES_CATALOG="$RUNNER_TEMP/tychonides.sqlite" python -m unittest tests.test_comet_1577_study
           python examples/maestlin_eclipse.py "$RUNNER_TEMP/tychonides.sqlite"
           python examples/refraction_components.py "$RUNNER_TEMP/tychonides.sqlite"
           python examples/lunar_inequalities.py --select "$RUNNER_TEMP/tychonides.sqlite"

@@ -201,8 +201,9 @@ terms. Each error comes from leaving out one date at a time.
   stood 10° high, where refraction is 5′ and a tenth of it is ½′.
 - Tycho’s lunar theory is not run. His table is compared through the range of
   its distances, not at the instants of the rows.
-- The 908 altitudes of the Moon that stand in no row with a single azimuth
-  rest on the clock for their instant. A minute of time changes the Moon’s
+- The selection excludes 909 lunar altitudes without a single azimuth. One is
+  [Mästlin’s report from Tübingen](maestlin-eclipse.md). For the 908 other
+  altitudes, timing depends on the clock. A minute of time changes the Moon’s
   altitude by as much as 8′, so they are not used. The declinations of the
   Moon in the logs are not used either.
 - DE441’s place of the Moon in these years depends on the adopted difference
@@ -212,7 +213,7 @@ terms. Each error comes from leaving out one date at a time.
 ## Inputs and reproduction
 
 The [selection script](../examples/moon_parallax_select.py) reads
-[Tychonides 1.4.6](https://github.com/sweisman/tychonides/releases/tag/tychonides-1.4.6)
+[Tychonides 1.4.7](https://github.com/sweisman/tychonides/releases/tag/tychonides-1.4.7)
 and writes the [145 rows](../examples/moon-parallax-altitudes.csv), the
 [altitudes left out](../examples/moon-parallax-excluded.csv) with the reason
 for each, and the
