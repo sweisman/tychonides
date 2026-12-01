@@ -321,6 +321,10 @@ def validate_release(directory, assets_dir=None, keep_database=None):
                     raise ValueError("Source bibliography is incomplete")
             if schema >= 6:
                 recomputed = validate_marked_values(db)
+            if schema >= 7:
+                from .timed_readings import validate_timed_readings
+
+                validate_timed_readings(db)
             columns = public_columns(schema) if schema >= 4 else CSV_COLUMNS
             for key, table in (
                 ("groups", "groups"),

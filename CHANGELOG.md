@@ -1,5 +1,27 @@
 # Catalog releases
 
+## 1.4.7
+
+The catalog adds Mästlin’s two reported altitudes at the eclipse of July 7,
+1590. The lunar altitude retains its approximate upper bound and both rows
+identify the opposite contact and the mountain horizons at Tübingen.
+
+The 1577 comet review types 139 stellar distances, 100 clocks, 27 azimuths,
+and 26 altitudes. It binds 223 readings and reductions to printed clocks and
+supplies the printed dates for 23 previously undated readings. The lunar
+review binds 142 places to their observing or calculation times. Seven
+proposed lunar associations remain open because their source locations
+conflict. Clock readings preserve their historical conventions.
+
+For the remaining refraction series the review types 61 readings and revises
+82 interpretations. Historical components, including the corrections to
+Mercury in two different reductions, retain their roles. The four
+[studies](docs/studies.md) include the source selections, calculations, and
+limits on what can be inferred.
+
+**711,479 quantities and 115,972 source groups**. The public catalog uses
+schema 7.
+
 ## 1.4.6
 
 This release adds 1,263 values that the pages of Tycho’s logs print and the

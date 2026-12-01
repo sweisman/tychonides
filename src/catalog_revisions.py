@@ -321,6 +321,7 @@ def apply_reading_revisions(db, decisions: Iterable[dict], editions: Mapping):
             if model is None:
                 raise ValueError("Model attribution differs from its frozen reading: " + identifier)
         signed, normalized = current["signed_value_exact"], current["normalized_json"]
+        flags = json.loads(current["flags_json"])
         if revised["quantity"] != previous["quantity"] or turn is not None:
             if not {previous["quantity"], revised["quantity"]} <= PLAIN_ANGLES:
                 raise ValueError(
@@ -331,6 +332,7 @@ def apply_reading_revisions(db, decisions: Iterable[dict], editions: Mapping):
                     original,
                     source_expression=current["expression"],
                     components=json.loads(current["components_json"]),
+                    flags=flags,
                     quantity=revised["quantity"],
                     subject=revised["subject"],
                     reference=revised["reference"],
@@ -371,7 +373,6 @@ def apply_reading_revisions(db, decisions: Iterable[dict], editions: Mapping):
                 total += term["sign"] * Fraction(other["value_exact"])
             if current["status"] != "exact" or total != Fraction(current["value_exact"]):
                 raise ValueError("Printed reckoning does not close on the reading: " + identifier)
-        flags = json.loads(current["flags_json"])
         withdrawn = list(decision.get("withdrawn_flags", ()))
         if any(flag not in flags for flag in withdrawn):
             raise ValueError("Withdrawn flag is not on the reading: " + identifier)
@@ -1116,14 +1117,35 @@ def apply_date_revisions(db, decisions: Iterable[dict], editions: Mapping):
         groups = list(dict.fromkeys(decision.get("group_ids", ())))
         stored = db.execute("SELECT data_json FROM dates WHERE id=?", (old,)).fetchone()
         label = None if components is None else components.get("daypart_original")
+        first = old is None
         if (
-            stored is None
+            (stored is None and not first)
+            or (first and (components is None or groups))
             or not readings
             or set(readings) & set(moved)
             or (components is not None and not printed_date(components, label))
         ):
             raise ValueError("Date revision needs one prior claim and complete printed components")
-        prior = json.loads(stored[0])
+        if first:
+            # A previously undated, ungrouped log entry can acquire its printed date.
+            from .event_phases import printed_eclipse
+
+            source = decision["source_id"]
+            volume = next((v for v in range(10, 14) if source == f"tycho-oo-{v}"), None)
+            if volume is None or components.get("daypart_original") is not None:
+                raise ValueError("An initial date requires an explicit log date")
+            evidence = decision["date_heading"] | {
+                k: components[k] for k in ("year", "month", "day")
+            }
+            lines = editions[source]["lines"]
+            if not printed_eclipse(
+                evidence, [flat(lines[i - 1]) for i in decision["basis"]["lines"]]
+            ):
+                raise ValueError("Date components must occur in the cited date heading")
+            prior = dict.fromkeys(CLAIM_FIELDS)
+            prior.update(id=f"context-v{volume}-undated", volume=volume)
+        else:
+            prior = json.loads(stored[0])
         stated = components and dict(
             {key: components.get(key) for key in ("year", "month", "day")},
             daypart=None if label is None else DAYPARTS[flat(label).upper()],
@@ -1148,7 +1170,7 @@ def apply_date_revisions(db, decisions: Iterable[dict], editions: Mapping):
             ]
             if (
                 current["source_id"] != decision["source_id"]
-                or claims != [old]
+                or claims != ([] if first else [old])
                 or (current["event_id"] is not None and current["event_id"] not in groups)
             ):
                 raise ValueError("Date revision differs from its frozen reading: " + identifier)
@@ -1175,6 +1197,14 @@ def apply_date_revisions(db, decisions: Iterable[dict], editions: Mapping):
                 f"SELECT scope_id FROM {table} WHERE id=? AND context_id=?", (identifier, old)
             )
         }
+        if first:
+            scopes = {
+                scope
+                for identifier in readings
+                for (scope,) in db.execute(
+                    "SELECT DISTINCT scope_id FROM quantity_contexts WHERE id=?", (identifier,)
+                )
+            }
         if not scopes:
             raise ValueError("Prior date claim has no context to revise: " + old)
         if new is None:
@@ -1211,6 +1241,14 @@ def apply_date_revisions(db, decisions: Iterable[dict], editions: Mapping):
                     ),
                 )
             for identifier in readings:
+                if first:
+                    db.execute("INSERT INTO quantity_dates VALUES (?,?)", (identifier, new))
+                    db.execute(
+                        "INSERT INTO quantity_contexts SELECT DISTINCT id,?,scope_id "
+                        "FROM quantity_contexts WHERE id=?",
+                        (new, identifier),
+                    )
+                    continue
                 db.execute(
                     "UPDATE quantity_dates SET date_id=? WHERE quantity_id=? AND date_id=?",
                     (new, identifier, old),
@@ -1239,6 +1277,12 @@ def apply_date_revisions(db, decisions: Iterable[dict], editions: Mapping):
                     "SELECT 1 FROM locus_contexts WHERE locus_id=? AND context_id=? AND scope_id=?",
                     (locus, old, scope),
                 ).fetchone()
+                if first:
+                    held = db.execute(
+                        "SELECT 1 FROM locus_quantities l JOIN quantity_contexts q "
+                        "ON q.id=l.quantity_id WHERE l.locus_id=? AND q.scope_id=? AND q.context_id=?",
+                        (locus, scope, new),
+                    ).fetchone()
                 if not held:
                     continue
                 if new is not None:
@@ -1247,7 +1291,7 @@ def apply_date_revisions(db, decisions: Iterable[dict], editions: Mapping):
                     )
                     if dict(context_id=new, scope_id=scope) not in links:
                         links.append(dict(context_id=new, scope_id=scope))
-                if not remaining:
+                if not first and not remaining:
                     db.execute(
                         "DELETE FROM locus_contexts WHERE locus_id=? AND context_id=? AND scope_id=?",
                         (locus, old, scope),
@@ -1265,7 +1309,7 @@ def apply_date_revisions(db, decisions: Iterable[dict], editions: Mapping):
                 carried(current),
                 kind=DATE_REVISION,
                 role=current["role"],
-                previous_date_claim_ids=[old],
+                previous_date_claim_ids=[] if first else [old],
                 date_claim_ids=[] if new is None else [new],
                 basis=basis,
             )

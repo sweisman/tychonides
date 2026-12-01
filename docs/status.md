@@ -11,7 +11,7 @@ Last updated November 30, 2026.
 
 | Objective | Status | Done so far | Next step |
 | --- | --- | --- | --- |
-| Observation catalog | Available, [audited](#audit-of-the-tycho-log-records) | [Release 1.4.6](../resources/catalog/README.md#download) holds 711,477 quantities from Tycho’s four logs, seven supplementary books, and modern optical collections. The records of the four logs are audited and corrected. The [other works](#audit-of-the-other-works) have had three audit passes. The open lists of both audits are closed. Printed predictions and comparisons carry the name of their table or ephemeris. | Types and values for the [log entries that have none](#state-of-the-catalog-rows), then the [planned acquisitions](data-sources.md#planned-ingestions) |
+| Observation catalog | Available, [audited](#audit-of-the-tycho-log-records) | [Release 1.4.7](../resources/catalog/README.md#download) holds 711,479 quantities from Tycho’s four logs, seven supplementary books, and modern optical collections. The records of the four logs are audited and corrected. The [other works](#audit-of-the-other-works) have had three audit passes. The open lists of both audits are closed. Printed predictions and comparisons carry the name of their table or ephemeris. | Types and values for the [log entries that have none](#state-of-the-catalog-rows), then the [planned acquisitions](data-sources.md#planned-ingestions) |
 | Mars apparent motion and geometry | Nine oppositions compared | [The 1595 retrograde passage](mars-apparent-motion.md) and [the oppositions of 1580 to 1600](mars-oppositions.md) compare Tycho’s reductions with four constructions and the JPL DE441 ephemeris. [Longomontanus’s theory of Mars](longomontanus-mars.md), run from its own epochs, stands 9′ from the timed longitudes of 1580 to 1597, where DE441 stands 3′. | The 1600 opposition, once the calendar of its entries is recorded |
 | Historical model comparison | Printed predictions compared | The [printed predictions study](printed-predictions.md) compares every table and ephemeris position the logs print for the five planets with the log and DE441. The opposition study covers Mars near opposition. | The Moon, once the hours of its entries are recorded, then independently reconstructed tables and Ursus’s formulation where the sources permit |
 | Mars, Jupiter, and Saturn parallax | Two campaigns tested | [Recorded and modern corrections](planetary-parallax-comparisons.md) are compared. The Mars-to-star distances of [1582 and 1583](mars-parallax-1583.md) and of [1587](mars-parallax-1587.md) are tested for a parallax. | Parallax feasibility |
@@ -24,14 +24,16 @@ Last updated November 30, 2026.
 
 ## State of the catalog rows
 
-Of the 151,542 quantities from Tycho’s four logs in release 1.4.6:
+Release 1.4.7 adds the two reported altitudes of July 7, 1590, and supplies types, dates, and clock relationships for the [four priority studies](research-plan.md#next-research-milestones).
+
+Tycho’s four logs contribute 151,544 quantities in release 1.4.7.
 
 | State | Quantities | Share |
 | --- | ---: | ---: |
-| Exact value with an assigned type, subject, and role | 58,901 | 39% |
-| Exact value with a type, no subject | 113 | under 1% |
-| Exact value, type not yet assigned | 36,309 | 24% |
-| Printed expression kept, no numerical interpretation yet | 56,208 | 37% |
+| Exact value with an assigned type, subject, and role | 59,323 | 39% |
+| Exact value with a type, no subject | 101 | under 1% |
+| Exact value, type not yet assigned | 36,254 | 24% |
+| Printed expression kept, no numerical interpretation yet | 55,855 | 37% |
 | Incomplete value | 11 | under 1% |
 
 Release 1.4.6 added 1,263 values that the pages print and the catalog did
@@ -821,6 +823,7 @@ The research program gives each milestone’s
 
 | Date | Result |
 | --- | --- |
+| December 1, 2026 | Catalog 1.4.7 adds two eclipse altitudes, 365 reviewed clock associations, and the comet and refraction interpretations. The [comet study](comet-1577.md) repeats Tycho’s within-evening test. The [eclipse study](maestlin-eclipse.md) separates the reported altitudes from the unknown skyline elevations. The [lunar study](lunar-inequalities.md) reconstructs the variation and compares ten timed places. The [refraction study](refraction-logs.md#jupiter-mercury-and-the-northern-stars) reproduces the reductions for Jupiter, Mercury, and northern stars. |
 | December 1, 2026 | Study: [Tycho’s sizes and distances of the heavenly bodies](body-sizes.md). Thirteen of the fourteen sizes that the *Progymnasmata* prints follow from the apparent diameter and distance printed with them, twelve within 0.5 percent. Jupiter’s does not: 2¾′ at the printed 3,990 semidiameters is 1.60 diameters of the Earth where the book prints 12 to 5, and the two agree at 6,000 semidiameters. His apparent diameters of the Sun and Moon are within about 6 percent of the modern ones and those of the planets 4 to 19 times the modern ones; his distance of the Sun is one-twentieth of the modern one; and his true diameters of Mercury and Mars are 0.98 and 0.80 of the modern ones, where his Sun is 5.2 diameters of the Earth against 109. |
 | December 1, 2026 | Study: [The new star of 1572](new-star.md). Eight of Tycho’s nine distances from the new star to the stars of Cassiopeia are 50″ to 198″ longer than the distances from the center of its remnant, and the ninth is 95″ shorter. One point fits the nine with a root mean square of 42″; it is 3.1′ from the center of the remnant, and his adopted place is 2.7′ from it on the ecliptic. Nine dated altitudes from Augsburg give a parallax at the horizon of −83″ ± 24″, where his figures for the distances of the Moon and the Sun give 1° 6′ and 2′ 54½″. The 32 figures of his table of parallaxes follow from his own inputs within 2.4″. The distances of Hagecius, Gemma, Muñoz, and Digges that the book prints differ from the modern ones by a root mean square of 3.2′ to 56′. |
 | December 1, 2026 | Study: [The zero point of Tycho’s star catalog](zero-point.md). Tycho’s right ascension of the bright star of Aries at the end of 1585, 26° 0′ 30″, is 9.5″ below the Hipparcos place carried to that date; his fifteen results have a mean 10.6″ ± 2.9″ below it and a scatter of 11″. At the 26 daytime observations that are kept, his place of the Sun is between 6.7′ behind DE441 and 7.0′ ahead of it, and in each of the 14 investigations accounted for the rest of the result is opposite to the Sun’s part and equals it within about 36″. The nine reference stars are 12″ ± 10″ below their modern right ascensions with a scatter of 30″, and the three circuits close within 9″ where circuits of distances shortened by their least refraction would fall 7.2′ to 8.6′ short. One investigation is not accounted for, because the date printed with one of its days does not agree with the Sun’s place printed beside it. |
@@ -890,9 +893,7 @@ The [catalog release notes](../CHANGELOG.md) describe each release.
    the distances from Aldebaran on XII pp. 443 and 444 and for the clock on
    p. 446, which the [Kassel study](mars-kassel.md#values-set-aside) sets
    aside.
-2. **Printed predictions of the Moon.** Record the hours of the 59 lunar
-   predictions and of the log’s values beside them, then add the Moon to the
-   [published comparison](printed-predictions.md).
+2. **Printed predictions of the Moon.** Resolve the remaining time associations and calendar or clock conventions for the broader [printed predictions comparison](printed-predictions.md). The [variation study](lunar-inequalities.md) uses the ten-date comparison in volume XII.
 3. **The 1600 opposition.** Establish the calendar of the 1599 to 1601 entries
    from the printed pages, then add that opposition.
 4. **Refraction tables.** Record the altitude of each entry in Tycho’s lunar
@@ -908,5 +909,4 @@ The [catalog release notes](../CHANGELOG.md) describe each release.
 7. **Catalog explorer.** Build the first interactive view of the catalog.
 
 The research plan lists [further planned studies](research-plan.md#planned-studies)
-that follow from statements of Tycho and Longomontanus. They are not yet
-placed in this order.
+that follow from statements of Tycho and Longomontanus. The other proposed studies follow these priorities.

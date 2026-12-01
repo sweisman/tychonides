@@ -1480,6 +1480,16 @@ have the role `historical_prediction`. The record does not say that two
 times of one eclipse were kept by the same clock, and it does not turn a time
 into an instant on a modern scale.
 
+### Printed clocks associated with readings
+
+A quantity may carry a `source_observation_context` with
+`review=reviewed_timed_reading`. Its `clock_quantity_id` identifies the
+catalog row for the printed time. The `clock_use` field distinguishes an
+observing clock (`observing_clock`) from the time of a calculation
+(`calculation_epoch`). Join through both the context identity and scope.
+Converting a printed hour into an absolute time also requires its date,
+site, day origin, and clock convention.
+
 ### Values added by review
 
 A value of Tycho’s logs that a review added after the first intake carries a

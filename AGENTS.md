@@ -55,6 +55,13 @@ eligibility. The [research plan](docs/research-plan.md) defines future work.
 
 ## Public catalog and website
 
+- Begin a study with the historical author's claim or question and use the
+  recorded observations to establish what they can resolve. A modern
+  heliocentric calculation may supply a reference for the same observable.
+  Report differences, assumptions, units, and uncertainty without passing
+  judgment on the author or model, including in figures and captions.
+- Increment the third catalog version number for data ingestion. For a schema
+  update, increment the second number and reset the third to zero.
 - Serve one self-contained SQLite catalog and a matching CSV. Follow the
   [workflow](docs/data-workflow.md) for verification and versioned releases.
   Keep the current working bundle and release assets, plus unique evidence and

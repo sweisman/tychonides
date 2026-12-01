@@ -390,6 +390,15 @@ with the reason. A revision that states a model gives `model_name`,
 in `previous_model`. The decisions and edition fingerprints stay in working
 storage.
 
+A timed-reading review names the quantity and clock identities, their printed
+pages, and each expression's line and physical column in the bound edition.
+Use a null column for prose. Cite the connecting label or heading and state
+whether the time belongs to observation or calculation. If the catalog has
+source loci from an earlier edition binding, supply its fingerprint so the
+line identities can be checked. Preserve instrument and clock qualifications
+in the review statement. The [clock context](catalog-data-dictionary.md#printed-clocks-associated-with-readings)
+connects the rows in the public database.
+
 A reviewed phase of an eclipse adds a context to an existing exact time. It
 adds no interpretation version and changes no reading. The decision freezes
 the reading’s source, printed page, expression, and version. It names the

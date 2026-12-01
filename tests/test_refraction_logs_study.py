@@ -48,6 +48,25 @@ class RefractionLogsSelectionTests(unittest.TestCase):
                 selection.write(Path(scratch) / name, fields, rows)
                 self.assertEqual(table(Path(scratch) / name), table(EXAMPLES / name), name)
 
+    def test_components_reproduce_the_distinct_printed_reductions(self):
+        import refraction_components as study
+
+        rows = list(study.comparisons(study.inputs()))
+        stars = [values for name, _, *values in rows if name == "Meridian stars"]
+        self.assertEqual(len(stars), 7)
+        for _, reconstructed, printed, *_ in stars:
+            self.assertEqual(reconstructed, printed)
+        mercury = {
+            case: (dist, dec)
+            for name, case, dist, dec, *_ in rows
+            if name == "Mercury distance and declination"
+        }
+        self.assertEqual(len(mercury), 7)
+        self.assertEqual(
+            {case: v for case, v in mercury.items() if any(v)},
+            {"Mercury, January 15, pair 1": (-1, 0)},
+        )
+
     def test_declinations_after_the_printed_divider_are_north(self):
         import refraction_logs_select as selection
 

@@ -1,0 +1,11 @@
+julian_date,clock_id,clock_expression,seconds,daypart,observed_id,observed_degrees,magini_id,magini_degrees,cyprian_id,cyprian_degrees
+1594-12-10,assertion-v12-e720b51ae568de2cb466,4^h^ 0^m^,14400,PM,assertion-v12-5c43c41293b119723f34,1631/240,assertion-v12-9c77b5c1fac4ad37a72a,106/15,assertion-v12-d94657e7440c515aed9f,15/2
+1594-12-11,assertion-v12-1e4713053829a1c27b4d,5^h^ 5¾^m^,18345,PM,assertion-v12-db062d9cb40297d49d06,1741/90,assertion-v12-c3481f5a6ce394177738,299/15,assertion-v12-0fe7f2e653167f6df88c,247/12
+1594-12-14,assertion-v12-a1700542d962d908c42e,8^h^ 34^m^,30840,PM,assertion-v12-a50ba8d5557105d4212a,2659/45,assertion-v12-16edbc1fb35587c72a93,3589/60,assertion-v12-06785e0a80e7bdce7db9,1801/30
+1594-12-15,assertion-v12-54e3f0b4d8c79f25b2d9,9^h^ 55½^m^,35730,PM,assertion-v12-6a0dc52f5732ac245871,26363/360,assertion-v12-261f416b803c4956f610,737/10,assertion-v12-9805ad6cb3040c314e90,4433/60
+1594-12-20,assertion-v12-76428e58efa5c13bce34,3^h^ 50^m^,13800,AM,assertion-v12-b54a87bcf60f5c5211f8,5353/40,assertion-v12-93c7e8de30cb2715262c,7969/60,assertion-v12-07db89b8070b983bb2c7,531/4
+1594-12-21,assertion-v12-531c44d2a54fb34a04c0,6^h^ 0^m^,21600,AM,assertion-v12-c3399ea6ad3c4d3ba41e,17969/120,assertion-v12-f282a7cb140ff1b786b4,8921/60,assertion-v12-f0f22841740ea56d14a2,149
+1594-12-22,assertion-v12-09dd36a59f8639c01875,6^h^ 30^m^,23400,AM,assertion-v12-ee2d8e98e1ae23ffb679,7895/48,assertion-v12-8d639b6ef672533c55d5,1963/12,assertion-v12-f531a7bdece248ec77b4,4927/30
+1594-12-23,assertion-v12-584ddb4c4e32beb264cd,7^h^ 36^m^,27360,AM,assertion-v12-acaee34388cc3afd3734,64607/360,assertion-v12-05a9ec076e81c19f6bf6,3577/20,assertion-v12-356151d4a321700cec53,3589/20
+1594-12-26,assertion-v12-2f45b062ef55e6b3bdce,9^h^ 40^m^,34800,AM,assertion-v12-2f8bdd84e7ba95c0a565,3997/18,assertion-v12-e190b8e600742ab585ff,6679/30,assertion-v12-7983fd883eb642e3601b,6667/30
+1594-12-27,assertion-v12-825445b6811a78b81f0d,10^h^ 2^m^,36120,AM,assertion-v12-e414777aa2763ccb5802,7063/30,assertion-v12-657d08de4419910555d8,14183/60,assertion-v12-360332c7e5352b80e58b,7073/30

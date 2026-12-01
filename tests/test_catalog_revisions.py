@@ -323,6 +323,24 @@ class ProjectionTests(DatabaseCase):
 
 
 class ReadingRevisionTests(DatabaseCase):
+    def test_retyping_uses_the_flags_of_the_selected_interpretation(self):
+        db = self.database()
+        identifier = reading("result")
+        db.execute(
+            """UPDATE quantities SET original_json=json_set(original_json,
+                   '$.flags',json('["source_notation_unresolved"]')) WHERE id=?""",
+            (identifier,),
+        )
+        db.execute(
+            """INSERT INTO interpretations
+               SELECT quantity_id,1,quantity,subject,reference_object,status,unit,
+                      value_exact,signed_value_exact,normalized_json,components_json,
+                      flags_json,'{"kind":"log_reading_interpretation"}'
+               FROM interpretations WHERE quantity_id=?""",
+            (identifier,),
+        )
+        self.assertEqual(apply_reading_revisions(db, [retyping(version=1)], EDITIONS), [identifier])
+
     def test_retyped_reading_keeps_its_value_and_its_earlier_interpretation(self):
         db = self.database()
         before = db.execute("SELECT * FROM quantities ORDER BY id").fetchall()

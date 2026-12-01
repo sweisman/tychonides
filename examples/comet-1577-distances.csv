@@ -1,0 +1,37 @@
+id,printed_page,julian_date,star,instrument,separation_arcsec,clock_id,clock_seconds
+assertion-v13-00ac8e064cb8a4690190,291,1577-11-21,bright star of the Vulture,,38700,assertion-v13-43e26ec657d3686c8dcc,23400
+assertion-v13-1e5fac9af09ef09114f8,291,1577-11-21,mouth of Pegasus,,90900,assertion-v13-ddecfad98067b9292abc,24000
+assertion-v13-fed9356f56335db791b5,291,1577-11-21,bright star of the Vulture,,38760,assertion-v13-e5dcb64d3130da41fd8c,24480
+assertion-v13-04d9cd3247fccccb931b,291,1577-11-21,mouth of Pegasus,,90780,assertion-v13-0b32fcbee772285de71c,24780
+assertion-v13-a33363314c154cadf75a,291,1577-11-23,bright star of the Vulture,radius,39720,assertion-v13-0803f39dcdad932d47b6,17760
+assertion-v13-fc354a548d9f3e21ced1,291,1577-11-23,mouth of Pegasus,radius,75660,assertion-v13-3786c7d1f958a4ff9003,18180
+assertion-v13-d1be61fe2ab7a2f024d8,291,1577-11-23,the hand of Antinous,radius,16320,assertion-v13-da015cefe6912b26288a,18540
+assertion-v13-ae61966457bb9147904c,292,1577-11-23,mouth of Pegasus,sextant,75480,assertion-v13-45b709e85e14b53c2b36,19800
+assertion-v13-65bc839a609baa7bb53a,292,1577-11-23,bright star of the Vulture,sextant,39420,assertion-v13-5c1ea8fa2cd9feaca288,20220
+assertion-v13-c52915d732d1c38e223b,292,1577-11-23,the hand of Antinous,sextant,16500,assertion-v13-f2f9ad02b363e3fd7015,20700
+assertion-v13-a2cd0a6b87ed1cbf2526,292,1577-11-23,mouth of Pegasus,sextant,75240,assertion-v13-bc011dc2ed4c870421c4,22500
+assertion-v13-ee0ce42b4ebb8b01dde1,292,1577-11-23,the hand of Antinous,sextant,16620,assertion-v13-6dd5e206992e3c6a6c34,23520
+assertion-v13-2e88980cedfaa9b9583c,291,1577-11-23,the left shoulder of Aquarius,radius,64800,assertion-v13-87821d5a70cd23a6eb34,25200
+assertion-v13-f3a06ec46c2f9a9b136e,291,1577-11-23,bright star of the Vulture,radius,39780,assertion-v13-33e966d3a1f1a4d30cf3,25800
+assertion-v13-efd0491caff6d2a9d168,291,1577-11-23,mouth of Pegasus,radius,74640,assertion-v13-59c759e9691d68b2d33c,26400
+assertion-v13-523dd49e670505b5a38e,291,1577-11-23,mouth of Pegasus,radius,74700,assertion-v13-720addf31f6a90d960d1,26700
+assertion-v13-3a724dd552bd3094543c,292,1577-11-23,mouth of Pegasus,sextant,75000,assertion-v13-edbc411389ae9c6f9428,28560
+assertion-v13-c245ab8e60dbe0ff0f95,292,1577-11-23,mouth of Pegasus,sextant,74880,assertion-v13-62239946e151b51b3820,30180
+assertion-v13-464e28e4c4dd27329212,292,1577-11-23,mouth of Pegasus,sextant,74760,assertion-v13-6496e56f5057ba7f960f,30900
+assertion-v13-3f7b0474edab97a98d85,292,1577-11-23,bright star of the Vulture,sextant,40920,assertion-v13-f4cef2cbe1cfe7dbb048,31500
+assertion-v13-b6899217dee3b01e9c54,293,1577-11-25,mouth of Pegasus,,62550,assertion-v13-2c84f3f307f918d83cb5,20400
+assertion-v13-ecd400cecf3ba309b713,293,1577-11-25,the hand of Antinous,,29880,assertion-v13-72d3e78a44d73952d037,21120
+assertion-v13-8c65c953249bd48539ab,293,1577-11-25,bright star of the Vulture,,45360,assertion-v13-824bd42338d3823731dc,21600
+assertion-v13-5ef95ed4078bd0fe90a9,296,1577-12-13,Scheat of Pegasus,,81540,assertion-v13-662aa1c9954ee41d39aa,20400
+assertion-v13-8ed95feeb61f8dfcf3fe,296,1577-12-13,Scheat of Pegasus,,80760,assertion-v13-5c4f92c37dc260fbf8cf,26280
+assertion-v13-3a19cc47bb2355f2e084,297,1577-12-13,Scheat of Pegasus,,79680,assertion-v13-90b93107e39228fee8cb,27600
+assertion-v13-2ef69484ba77ef58207a,297,1577-12-13,Scheat of Pegasus,,79800,assertion-v13-fac989ec57aa6fa36af1,27900
+assertion-v13-9e70f8c31c67632506fe,297,1577-12-13,Scheat of Pegasus,,79680,assertion-v13-0211b8352b9d69766595,30300
+assertion-v13-26788189f34336f9635a,297,1577-12-13,Scheat of Pegasus,,79500,assertion-v13-5fd3ddfba7711cfa96f9,32280
+assertion-v13-ba5c781b563fcaf7a1ee,297,1577-12-13,Scheat of Pegasus,,79200,assertion-v13-1ea2ab3561bca718f97f,33900
+assertion-v13-a06ae45eb2b29200e149,300,1577-12-31,Scheat of Pegasus,,44580,assertion-v13-55fab5f925c75621e5ac,19800
+assertion-v13-007091fdd454940d9da0,300,1577-12-31,Scheat of Pegasus,,44700,assertion-v13-e2cb9739a02e8d89b136,26100
+assertion-v13-0d9f3c0f6834290eec9f,300,1577-12-31,Scheat of Pegasus,,44160,assertion-v13-ebe233e74a94c39fa08d,29700
+assertion-v13-0597614d4d3bc070a8fd,300,1577-12-31,Scheat of Pegasus,,44280,assertion-v13-f5385157744a480d4357,31200
+assertion-v13-0aa813b1c1f59b3d1c9e,301,1578-01-02,Scheat of Pegasus,,40200,assertion-v13-ac7e3fd83cf5427e8d4b,23700
+assertion-v13-c81d1ef4919065fbf87c,301,1578-01-02,Scheat of Pegasus,,40020,assertion-v13-b71f328fa291ffec4aa6,32100

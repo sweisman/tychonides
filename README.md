@@ -13,16 +13,25 @@ An astronomical model must explain that whole path and its timing. Tycho Brahe�
 measurements made the problem precise; Kepler used them to develop his account of
 planetary motion.
 
+The first question is what the observations show about the claims Tycho and
+other astronomers made from them. Each study starts with the author's question,
+returns to the recorded measurements, and reconstructs the calculation where
+the evidence permits. A study may also compare those same observations with
+the predictions of a modern heliocentric model. We report the differences,
+their uncertainty, and the assumptions behind them without passing judgment
+on the astronomers or their models.
+
 Tychonides returns to the recorded evidence, bringing historical angles, clock
 readings, observing notes and calculations together with modern optical
 observations in one source-linked catalog. Tycho Brahe’s observations anchor a
 growing collection spanning many authors, works and observing programs, with planets, the Sun and
 Moon, comets and stars all contributing to the investigation.
 
-The program connects data acquisition to historical model reconstruction,
-comparisons of contemporary and modern corrections, distance investigations and
-an interactive sky-and-orbit explorer. Further works and datasets will extend
-the same common catalog. See the [research plan](docs/research-plan.md).
+Tycho’s [comet observations of 1577](docs/comet-1577.md) show how this works.
+He measured the comet from the same star five times in one evening. It moved
+12′ closer. How much of that change was the comet’s own motion, and how much
+could the observer’s changing position on Earth explain? The study repeats
+his calculation with both daily motions printed in the log.
 
 ## Available now
 
@@ -34,9 +43,7 @@ evidence, compare source accounts and develop analyses. The
 historical and modern collections already available, with coverage and
 interpretation limits.
 
-The studies take what Tycho recorded as the reference and measure every
-account of the motion from it, old or modern. The
-[plain-language guide](docs/plain-language.md) explains the terms. The
+The [plain-language guide](docs/plain-language.md) explains the terms. The
 [1595 Mars comparison](docs/mars-apparent-motion.md) follows a retrograde
 passage through four models. The [opposition study](docs/mars-oppositions.md)
 measures the tables of his day and a modern ephemeris from Tycho’s Mars

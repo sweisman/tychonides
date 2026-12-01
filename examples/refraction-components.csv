@@ -1,0 +1,177 @@
+case,field,id,printed_page,quantity,subject,role,arcseconds,expression
+"Jupiter, January 15",distance 1,assertion-v11-873cfdd9278d07b0766c,173,angular_separation,Jupiter,recorded_reading,42330,11° 45½′
+"Jupiter, January 15",altitude 1,assertion-v11-f0fea6c54a4aee3b29f2,173,altitude,Jupiter,recorded_reading,10800,3° 0′
+"Jupiter, January 15",declination 1,assertion-v11-d215e45ce6f07c66cef1,173,declination,Jupiter,recorded_coordinate,85410,23° 43½′
+"Jupiter, January 15",distance 2,assertion-v11-00ec7337a88550cbdb64,173,angular_separation,Jupiter,recorded_reading,42240,11° 44′
+"Jupiter, January 15",altitude 2,assertion-v11-dd22079497b594a9c0e4,173,altitude,Jupiter,recorded_reading,9600,2° 40′
+"Jupiter, January 15",declination 2,assertion-v11-32344eaed9701a59a2da,173,declination,Jupiter,recorded_coordinate,85440,23° 44′
+"Jupiter, January 15",adopted distance,assertion-v11-0e29f83a179abbf712d6,173,angular_separation,Jupiter,historical_input,43620,12° 7′
+"Jupiter, January 15",adopted declination,assertion-v11-ee53e5af9de31ad4cbd8,173,declination,Jupiter,historical_input,84420,23° 27′
+"Jupiter, January 15",distance correction,assertion-v11-c9fe4e4cc5e60729c1a8,173,refraction_angle,Jupiter,historical_correction,1350,22½′
+"Jupiter, January 15",declination correction,assertion-v11-909e70f43a6996402ac0,173,refraction_angle,Jupiter,historical_correction,990,16½′
+Canis Minor table 1,altitude,assertion-v11-2ceb81a6a02fbb7fab77,204,altitude,Canis Minor,historical_input,16500,4° 35′
+Canis Minor table 1,distance correction,assertion-v11-ebac146003202ed12501,204,refraction_angle,Canis Minor,historical_correction,345,5′ 45″
+Canis Minor table 1,declination correction,assertion-v11-04a87d3d7b8000ffef1e,204,refraction_angle,Canis Minor,historical_correction,495,8′ 15″
+Canis Minor table 2,altitude,assertion-v11-d0de52ab5567122f7dcf,204,altitude,Canis Minor,historical_input,14400,4° 0′
+Canis Minor table 2,distance correction,assertion-v11-fcfe34b006ad8b65bc78,204,refraction_angle,Canis Minor,historical_correction,420,7′ 0″
+Canis Minor table 2,declination correction,assertion-v11-210e245dee9d00ff1703,204,refraction_angle,Canis Minor,historical_correction,590,9′ 50″
+Canis Minor table 3,altitude,assertion-v11-5cbc6be8bb405c27e4e8,204,altitude,Canis Minor,historical_input,12300,3° 25′
+Canis Minor table 3,distance correction,assertion-v11-68339e432c0bdd08cd4e,204,refraction_angle,Canis Minor,historical_correction,450,7′ 30″
+Canis Minor table 3,declination correction,assertion-v11-48b1ac19ccc578c28bca,204,refraction_angle,Canis Minor,historical_correction,675,11′ 15″
+Canis Minor table 4,altitude,assertion-v11-21633b82f239c830380a,204,altitude,Canis Minor,historical_input,10800,3° 0′
+Canis Minor table 4,distance correction,assertion-v11-6c37331b3b7907e98eda,204,refraction_angle,Canis Minor,historical_correction,510,8′ 30″
+Canis Minor table 4,declination correction,assertion-v11-ad9cdc05500d83225bf7,204,refraction_angle,Canis Minor,historical_correction,720,12′ 0″
+Canis Minor table 5,altitude,assertion-v11-394f6ae02268bd043fc1,204,altitude,Canis Minor,historical_input,7200,2° 0′
+Canis Minor table 5,distance correction,assertion-v11-8c48535f38da4af542ed,204,refraction_angle,Canis Minor,historical_correction,540,9′ 0″
+Canis Minor table 5,declination correction,assertion-v11-844fd96205567add0f30,204,refraction_angle,Canis Minor,historical_correction,810,13′ 30″
+Venus table 1,altitude,assertion-v11-46779443b98318a3a220,204,altitude,Venus,historical_input,19800,5° 30′
+Venus table 1,declination correction,assertion-v11-affab35cd0044b488e2e,204,refraction_angle,Venus,historical_correction,420,7′ 0″
+Venus table 2,altitude,assertion-v11-2536b7d3c6f7128ef319,204,altitude,Venus,historical_input,18600,5° 10′
+Venus table 3,altitude,assertion-v11-3a1753d2ff01bc3201fd,204,altitude,Venus,historical_input,17100,4° 45′
+Venus table 3,distance correction,assertion-v11-6388a573ef7dd67935a5,204,refraction_angle,Venus,historical_correction,460,7′ 40″
+Venus table 4,altitude,assertion-v11-199f149e3675f2f752a4,204,altitude,Venus,historical_input,15600,4° 20′
+Venus table 4,distance correction,assertion-v11-e83180be119917c08312,204,refraction_angle,Venus,historical_correction,510,8′ 30″
+Venus table 4,declination correction,assertion-v11-3158cf6fb1949aebeb1c,204,refraction_angle,Venus,historical_correction,450,7′ 30″
+Venus table 5,altitude,assertion-v11-dd62c800a1c2a5526814,204,altitude,Venus,historical_input,14400,4° 0′
+Venus table 5,distance correction,assertion-v11-054ef461b005cd35e6d7,204,refraction_angle,Venus,historical_correction,570,9′ 30″
+Venus table 5,declination correction,assertion-v11-ab313ba9297dfb4db477,204,refraction_angle,Venus,historical_correction,490,8′ 10″
+Venus table 6,altitude,assertion-v11-1a450e139af8bec84bdf,204,altitude,Venus,historical_input,10800,3° 0′
+Venus table 6,distance correction,assertion-v11-ac2351040dbe0c69b588,204,refraction_angle,Venus,historical_correction,640,10′ 40″
+Venus table 6,declination correction,assertion-v11-92759ac8572932fbf6dc,204,refraction_angle,Venus,historical_correction,605,10′ 5″
+Venus table 7,altitude,assertion-v11-cbce8f91492e33fc10e3,204,altitude,Venus,historical_input,9000,2° 30′
+Venus table 7,distance correction,assertion-v11-ba0c56288ff16473619c,204,refraction_angle,Venus,historical_correction,795,13′ 15″
+Venus table 8,altitude,assertion-v11-4df800db539de958a13b,204,altitude,Venus,historical_input,8400,2° 20′
+Venus table 8,distance correction,assertion-v11-fec3a4350ef2d2fd1d9e,204,refraction_angle,Venus,historical_correction,870,14′ 30″
+Venus table 9,altitude,assertion-v11-8a782ae75ac2d59f1fe7,204,altitude,Venus,historical_input,7200,2° 0′
+Venus table 9,distance correction,assertion-v11-e7958b29fa1890398910,204,refraction_angle,Venus,historical_correction,975,16′ 15″
+Venus table 9,declination correction,assertion-v11-8bd2685f6bbb91665a38,204,refraction_angle,Venus,historical_correction,850,14′ 10″
+Saturn table 1,altitude,assertion-v11-6893a5473e4e7cf9de36,204,altitude,Saturn,historical_input,9300,2° 35′
+Saturn table 1,distance correction,assertion-v11-8e6e0f6015f791bc9704,204,refraction_angle,Saturn,historical_correction,600,10′ 0″
+Saturn table 1,declination correction,assertion-v11-113614f4edcf733a8e26,204,refraction_angle,Saturn,historical_correction,810,13′ 30″
+Saturn table 2,altitude,assertion-v11-ef2e8044ab876f6dddad,204,altitude,Saturn,historical_input,7800,2° 10′
+Saturn table 2,distance correction,assertion-v11-e52a29923a5e95a44897,204,refraction_angle,Saturn,historical_correction,690,11′ 30″
+Saturn table 2,declination correction,assertion-v11-d8c243b5fb825f46b344,204,refraction_angle,Saturn,historical_correction,870,14′ 30″
+Dog and foot of Orion,measured distance 1,assertion-v11-748160f9e80c2fd01de0,204,angular_separation,Canis Minor,recorded_reading,138345,38° 25¾′
+Dog and foot of Orion,distance correction 1,assertion-v11-b5c3d2ef55c58ac58e56,204,refraction_angle,Canis Minor,historical_correction,705,11¾′
+Dog and foot of Orion,adopted distance,assertion-v11-b0a3382f7a2f2327f84c,204,angular_separation,Canis Minor,historical_input,139050,38° 37½′
+Dog and foot of Orion,measured distance 2,assertion-v11-267e415e78e28111a91a,204,angular_separation,Canis Minor,recorded_reading,138300,38° 25′
+Dog and foot of Orion,distance correction 2,assertion-v11-2db0993bf1464f611167,204,refraction_angle,Canis Minor,historical_correction,750,12½′
+"Mercury, January 9, pair 1",observed distance,assertion-v11-70104c7c6583dd9bd778,205,angular_separation,Mercury,recorded_reading,90960,25° 16′
+"Mercury, January 9, pair 1",observed declination,assertion-v11-87db3ad862d61b9143ed,205,declination,Mercury,recorded_coordinate,55650,15° 27½′
+"Mercury, January 9, pair 1",distance correction,assertion-v11-dad6fda3d554d21608d9,205,refraction_angle,Mercury,historical_correction,300,5′
+"Mercury, January 9, pair 1",declination correction,assertion-v11-d12f413c4f3c1e8832e6,205,refraction_angle,Mercury,historical_correction,420,7′
+"Mercury, January 9, pair 1",reduced distance,assertion-v11-02a95587161da30fee27,205,angular_separation,Mercury,reduction,91260,25° 21′
+"Mercury, January 9, pair 1",reduced declination,assertion-v11-0279fdda5f77dd04bc4d,205,declination,Mercury,reduction,56070,15° 34½′
+"Mercury, January 9, pair 1",altitude,assertion-v11-aac488bbd8d4d592875d,205,altitude,Mercury,recorded_reading,21000,5° 50′
+"Mercury, January 9, pair 2",observed distance,assertion-v11-3f8ed2fe007a862d9e59,205,angular_separation,Mercury,recorded_reading,90690,25° 11½′
+"Mercury, January 9, pair 2",observed declination,assertion-v11-2541aba0ca2344bd8387,205,declination,Mercury,recorded_coordinate,55335,15° 22¼′
+"Mercury, January 9, pair 2",distance correction,assertion-v11-f0a2d4d119b77fe75d40,205,refraction_angle,Mercury,historical_correction,600,10′
+"Mercury, January 9, pair 2",declination correction,assertion-v11-497cfe63170fb4ddff1d,205,refraction_angle,Mercury,historical_correction,720,12′
+"Mercury, January 9, pair 2",reduced distance,assertion-v11-adb9b7d676658e35a39a,205,angular_separation,Mercury,reduction,91290,25° 21½′
+"Mercury, January 9, pair 2",reduced declination,assertion-v11-cbadf11a67847b2e06f6,205,declination,Mercury,reduction,56055,15° 34¼′
+"Mercury, January 9, pair 2",altitude,assertion-v11-113cb89edea085a446cf,205,altitude,Mercury,recorded_reading,9600,2° 40′
+"Mercury, January 14, pair 1",observed distance,assertion-v11-31a3042d3dc0d83703e3,205,angular_separation,Mercury,recorded_reading,90600,25° 10′
+"Mercury, January 14, pair 1",observed declination,assertion-v11-b98a6532a82beab836b8,205,declination,Mercury,recorded_coordinate,47250,13° 7½′
+"Mercury, January 14, pair 1",distance correction,assertion-v11-16e757b23128b940a296,205,refraction_angle,Mercury,historical_correction,480,8′
+"Mercury, January 14, pair 1",declination correction,assertion-v11-58335e596e40d2cc4c68,205,refraction_angle,Mercury,historical_correction,510,8½′
+"Mercury, January 14, pair 1",reduced distance,assertion-v11-8e9656384ce0a9ae2ed0,205,angular_separation,Mercury,reduction,91080,25° 18′
+"Mercury, January 14, pair 1",reduced declination,assertion-v11-f4a76677856d36fcd310,205,declination,Mercury,reduction,47760,13° 16′
+"Mercury, January 14, pair 1",altitude,assertion-v11-ec7e8b38361938145834,205,altitude,Mercury,recorded_reading,13500,3° 45′
+"Mercury, January 14, pair 2",observed distance,assertion-v11-9ceb069e123dc3336930,205,angular_separation,Mercury,recorded_reading,90420,25° 7′
+"Mercury, January 14, pair 2",observed declination,assertion-v11-d955311f84277027af5d,205,declination,Mercury,recorded_coordinate,47160,13° 6′
+"Mercury, January 14, pair 2",distance correction,assertion-v11-5e065b9d1418ae460edd,205,refraction_angle,Mercury,historical_correction,600,10′
+"Mercury, January 14, pair 2",declination correction,assertion-v11-2c398ebf16f7c42dbf84,205,refraction_angle,Mercury,historical_correction,630,10½′
+"Mercury, January 14, pair 2",reduced distance,assertion-v11-79970effa97dc8465dfc,205,angular_separation,Mercury,reduction,91020,25° 17′
+"Mercury, January 14, pair 2",reduced declination,assertion-v11-82307372cda3a969b76a,205,declination,Mercury,reduction,47790,13° 16½′
+"Mercury, January 14, pair 2",altitude,assertion-v11-7881ef29d649e011f8dc,205,altitude,Mercury,recorded_reading,10800,3°
+"Mercury, January 14, pair 3",observed distance,assertion-v11-d75cf3d83138ac008115,205,angular_separation,Mercury,recorded_reading,90360,25° 6′
+"Mercury, January 14, pair 3",observed declination,assertion-v11-95c97be5c34e3f89e48b,205,declination,Mercury,recorded_coordinate,47100,13° 5′
+"Mercury, January 14, pair 3",distance correction,assertion-v11-1bc97a532d2e93f1abf3,205,refraction_angle,Mercury,historical_correction,690,11½′
+"Mercury, January 14, pair 3",declination correction,assertion-v11-c1487aa5fe17ca60cedc,205,refraction_angle,Mercury,historical_correction,720,12′
+"Mercury, January 14, pair 3",reduced distance,assertion-v11-bb82e0d7742869801f9d,205,angular_separation,Mercury,reduction,91050,25° 17½′
+"Mercury, January 14, pair 3",reduced declination,assertion-v11-430c13caa2e57f63052a,205,declination,Mercury,reduction,47820,13° 17′
+"Mercury, January 14, pair 3",altitude,assertion-v11-efe1274531d10c07d3ad,205,altitude,Mercury,recorded_reading,9000,2° 30′
+"Mercury, January 15, pair 1",observed distance,assertion-v11-a573be2d509af634c893,205,angular_separation,Mercury,recorded_reading,91830,25° 30½′
+"Mercury, January 15, pair 1",observed declination,assertion-v11-ca9b7859221181ba17c3,205,declination,Mercury,recorded_coordinate,45690,12° 41½′
+"Mercury, January 15, pair 1",distance correction,assertion-v11-ef5d0d00bc0f0f37785a,205,refraction_angle,Mercury,historical_correction,750,12½′
+"Mercury, January 15, pair 1",declination correction,assertion-v11-5d838ab951cad680f83a,205,refraction_angle,Mercury,historical_correction,750,12½′
+"Mercury, January 15, pair 1",reduced distance,assertion-v11-c9ef4cc503c85fd4bfc4,205,angular_separation,Mercury,reduction,92520,25° 42′
+"Mercury, January 15, pair 1",reduced declination,assertion-v11-9609dd9cef805125efe2,205,declination,Mercury,reduction,46440,12° 54′
+"Mercury, January 15, pair 1",altitude,assertion-v11-e847940a95b78b012afb,205,altitude,Mercury,recorded_reading,9000,2½°
+"Mercury, January 15, pair 2",observed distance,assertion-v11-721a9d6c2f15a7e5737d,205,angular_separation,Mercury,recorded_reading,91740,25° 29′
+"Mercury, January 15, pair 2",observed declination,assertion-v11-72b379c3a1e0025f83f1,205,declination,Mercury,recorded_coordinate,45570,12° 39½′
+"Mercury, January 15, pair 2",distance correction,assertion-v11-72307aa55989c294d007,205,refraction_angle,Mercury,historical_correction,780,13′
+"Mercury, January 15, pair 2",declination correction,assertion-v11-1d42144891d612ab5643,205,refraction_angle,Mercury,historical_correction,840,14′
+"Mercury, January 15, pair 2",reduced distance,assertion-v11-efe0d57e2f3e7968f0aa,205,angular_separation,Mercury,reduction,92520,25° 42′
+"Mercury, January 15, pair 2",reduced declination,assertion-v11-abfd0aad4956ea950ad8,205,declination,Mercury,reduction,46410,12° 53½′
+"Mercury, January 15, pair 2",altitude,assertion-v11-4293eb6fe093d5f73298,205,altitude,Mercury,recorded_reading,8100,2¼°
+"Mercury, January 9, ecliptic reduction",altitude,assertion-v11-4db6d62d8f15161f0e90,206,altitude,Mercury,historical_input,21000,5⅚°
+"Mercury, January 9, ecliptic reduction",refraction,assertion-v11-0692443f5f883173b97c,206,refraction_angle,Mercury,historical_correction,560,9′ 20″
+"Mercury, January 9, ecliptic reduction",parallax,assertion-v11-651dd465c703fcfa17b4,206,parallax_angle,Mercury,historical_correction,200,3′ 20″
+"Mercury, January 9, ecliptic reduction",net correction,assertion-v11-830c249f227ede963999,206,calculation_angle,Mercury,reduction,360,6′ 0″
+"Mercury, January 9, ecliptic reduction",longitude component,assertion-v11-5353f644aff27f4e0bde,206,longitude_correction,Mercury,historical_correction,230,3′ 50″ s.
+"Mercury, January 9, ecliptic reduction",latitude component,assertion-v11-0ad71132ef9365b111c4,206,latitude_correction,Mercury,historical_correction,270,4′ 30″ s.
+"Mercury, January 9, ecliptic reduction",apparent longitude,assertion-v11-dafaefefb1d313a4919f,206,ecliptic_longitude,Mercury,reduction,64180,17° 49⅔′ ♒
+"Mercury, January 9, ecliptic reduction",apparent latitude,assertion-v11-206607f4ca548fb2aedb,206,ecliptic_latitude,Mercury,reduction,345,0° 5¾′
+"Mercury, January 9, ecliptic reduction",true longitude,assertion-v11-cb59a57c5b90312f3e1a,206,ecliptic_longitude,Mercury,reduction,63950,17° 45⅚′ ♒
+"Mercury, January 9, ecliptic reduction",true latitude,assertion-v11-98beffde79068d80803a,206,ecliptic_latitude,Mercury,reduction,75,0° 1¼′
+"Mercury, January 14, ecliptic reduction",altitude,assertion-v11-3df64a48c28522b27d21,206,altitude,Mercury,historical_input,13500,3¾°
+"Mercury, January 14, ecliptic reduction",refraction,assertion-v11-45a2b2d2b692ed13f3a8,206,refraction_angle,Mercury,historical_correction,680,11′ 20″
+"Mercury, January 14, ecliptic reduction",parallax,assertion-v11-681c89d8760a6dfb9bc0,206,parallax_angle,Mercury,historical_correction,240,4′ 0″
+"Mercury, January 14, ecliptic reduction",net correction,assertion-v11-0a9aad72606c80a40efb,206,calculation_angle,Mercury,reduction,440,7′ 20″
+"Mercury, January 14, ecliptic reduction",longitude component,assertion-v11-dbcf3aaf619a14b26be5,206,longitude_correction,Mercury,historical_correction,323,5′ 23″ s.
+"Mercury, January 14, ecliptic reduction",latitude component,assertion-v11-4751a0d0919717113582,206,latitude_correction,Mercury,historical_correction,293,4′ 53″ s.
+"Mercury, January 14, ecliptic reduction",apparent longitude,assertion-v11-f1493793dfea2b452a4d,206,ecliptic_longitude,Mercury,reduction,76255,21° 10′ 55″ ♒
+"Mercury, January 14, ecliptic reduction",apparent latitude,assertion-v11-6a645340264e95531cf1,206,ecliptic_latitude,Mercury,reduction,5190,1° 26½′
+"Mercury, January 14, ecliptic reduction",true longitude,assertion-v11-84844a78258cf9e444e6,206,ecliptic_longitude,Mercury,reduction,75930,21° 5½′ ♒
+"Mercury, January 14, ecliptic reduction",true latitude,assertion-v11-f68eb3660283256593d0,206,ecliptic_latitude,Mercury,reduction,4896,1° 21⅗′
+"Mercury, January 15, ecliptic reduction",altitude,assertion-v11-0c8883a55dce1ed5912e,206,altitude,Mercury,historical_input,9000,2½°
+"Mercury, January 15, ecliptic reduction",refraction,assertion-v11-ca9dc0938d19ae401c54,206,refraction_angle,Mercury,historical_correction,855,14¼′
+"Mercury, January 15, ecliptic reduction",parallax,assertion-v11-c7bbaa25eb071cdb6f26,206,parallax_angle,Mercury,historical_correction,240,4′
+"Mercury, January 15, ecliptic reduction",net correction,assertion-v11-aeed2acdd0ff53509ad1,206,calculation_angle,Mercury,reduction,615,10¼′
+"Mercury, January 15, ecliptic reduction",longitude component,assertion-v11-2eaef5ffd1114e3026c3,206,longitude_correction,Mercury,historical_correction,450,7½′ s.
+"Mercury, January 15, ecliptic reduction",latitude component,assertion-v11-5f2fc5a3c58e8f42e64f,206,latitude_correction,Mercury,historical_correction,400,6′ 40″ s.
+"Mercury, January 15, ecliptic reduction",apparent longitude,assertion-v11-4d52b960362050a80f45,206,ecliptic_longitude,Mercury,reduction,77250,21° 27½′ ♒
+"Mercury, January 15, ecliptic reduction",apparent latitude,assertion-v11-4f51f5c09b916a5d6dcb,206,ecliptic_latitude,Mercury,reduction,6640,1° 50⅔′
+"Mercury, January 15, ecliptic reduction",true longitude,assertion-v11-81f0edc4d6bbf0511134,206,ecliptic_longitude,Mercury,reduction,76800,21° 20′ ♒
+"Mercury, January 15, ecliptic reduction",true latitude,assertion-v11-12dab3f1fa68604c045a,206,ecliptic_latitude,Mercury,reduction,6250,1° 44⅙′
+"right shoulder of Perseus, reduction 1",upper altitude,assertion-v11-15395030d6ef33994f85,222,altitude,Perseus: On the right shoulder,historical_input,309260,85° 54′ 20″
+"right shoulder of Perseus, reduction 1",lower altitude,assertion-v11-285ef2887afd3513dc9a,222,altitude,Perseus: On the right shoulder,historical_input,63930,17° 45′ 30″
+"right shoulder of Perseus, reduction 1",refraction,assertion-v11-4560aab1f7db5e60c8fa,222,refraction_angle,Perseus: On the right shoulder,historical_correction,110,1′ 50″
+"right shoulder of Perseus, reduction 1",tabulated altitude,assertion-v11-07adbed64ae1b63045c4,223,altitude,Perseus: On the right shoulder,historical_input,63930,17° 45½′
+"right shoulder of Perseus, reduction 1",tabulated refraction,assertion-v11-ff2154d1308d6fce67cb,223,refraction_angle,Perseus: On the right shoulder,historical_correction,110,1′ 50″
+"bright star of the side of Perseus, reduction 1",upper altitude,assertion-v11-ae51294e69eed8560b89,222,altitude,bright side of Perseus,historical_input,296650,82° 24′ 10″
+"bright star of the side of Perseus, reduction 1",lower altitude,assertion-v11-7c0d2c2abbde3425dce0,222,altitude,bright side of Perseus,historical_input,51360,14° 16′ 0″
+"bright star of the side of Perseus, reduction 1",refraction,assertion-v11-ee240410d8ede5e752b5,222,refraction_angle,bright side of Perseus,historical_correction,150,2′ 30″
+"bright star of the side of Perseus, reduction 1",tabulated altitude,assertion-v11-a3547168ec5dcafe975e,223,altitude,bright side of Perseus,historical_input,51360,14° 16′
+"bright star of the side of Perseus, reduction 1",tabulated refraction,assertion-v11-f1adb0439613eea107f6,223,refraction_angle,bright side of Perseus,historical_correction,150,2′ 30″
+"head of Medusa, reduction 1",upper altitude,assertion-v11-9d0d9e63bf866b860e23,223,altitude,head of Medusa,historical_input,264170,73° 22′ 50″
+"head of Medusa, reduction 1",lower altitude,assertion-v11-d968c1f0e9ae25262498,223,altitude,head of Medusa,historical_input,19290,5° 21′ 30″
+"head of Medusa, reduction 1",refraction,assertion-v11-8f250cac658caa55cc57,223,refraction_angle,head of Medusa,historical_correction,560,9′ 20″
+"head of Medusa, reduction 1",tabulated altitude,assertion-v11-6b388d6a7d375387512e,223,altitude,head of Medusa,historical_input,19290,5° 21½′
+"head of Medusa, reduction 1",tabulated refraction,assertion-v11-488fabb81b57ef892f49,223,refraction_angle,head of Medusa,historical_correction,560,9′ 20″
+"Pole altitude, reduction 1",latitude,assertion-v11-025f0fbe6c5f48760e4e,222,altitude,celestial pole,historical_input,201280,55° 54′ 40″
+"right shoulder of Perseus, reduction 2",upper altitude,assertion-v11-c3b7050aaddd8fd24789,223,altitude,Perseus: On the right shoulder,historical_input,309270,85° 54′ 30″
+"right shoulder of Perseus, reduction 2",lower altitude,assertion-v11-ff7791dc5000de92fa2c,223,altitude,Perseus: On the right shoulder,historical_input,63930,17° 45′ 30″
+"right shoulder of Perseus, reduction 2",refraction,assertion-v11-652fe0172ff5c8208710,223,refraction_angle,Perseus: On the right shoulder,historical_correction,90,1′ 30″
+"right shoulder of Perseus, reduction 2",tabulated altitude,assertion-v11-ba64d784dc61d1cd46ae,223,altitude,Perseus: On the right shoulder,historical_input,63930,17° 45½′
+"right shoulder of Perseus, reduction 2",tabulated refraction,assertion-v11-dc056de06cdd50172e20,223,refraction_angle,Perseus: On the right shoulder,historical_correction,90,1′ 30″
+"bright star of the side of Perseus, reduction 2",upper altitude,assertion-v11-fc5497f117336a8fd3e9,223,altitude,bright side of Perseus,historical_input,296640,82° 24′ 0″
+"bright star of the side of Perseus, reduction 2",lower altitude,assertion-v11-2dfc3399b6f61e58f66d,223,altitude,bright side of Perseus,historical_input,51360,14° 16′ 0″
+"bright star of the side of Perseus, reduction 2",refraction,assertion-v11-cfffd46400e91f621262,223,refraction_angle,bright side of Perseus,historical_correction,150,2′ 30″
+"bright star of the side of Perseus, reduction 2",tabulated altitude,assertion-v11-2b61ea1c40b1a7d9d4d2,223,altitude,bright side of Perseus,historical_input,51360,14° 16′
+"bright star of the side of Perseus, reduction 2",tabulated refraction,assertion-v11-557cf399edd442363bc4,223,refraction_angle,bright side of Perseus,historical_correction,150,2′ 30″
+"head of Medusa, reduction 2",upper altitude,assertion-v11-383fde329bf68e2404e3,223,altitude,head of Medusa,historical_input,264180,73° 23′
+"head of Medusa, reduction 2",lower altitude,assertion-v11-b3a80d35a319ea95d412,223,altitude,head of Medusa,historical_input,19290,5° 21′ 30″
+"head of Medusa, reduction 2",refraction,assertion-v11-38fb5aa2e6f1f4664e36,223,refraction_angle,head of Medusa,historical_correction,540,9′ 0″
+"head of Medusa, reduction 2",tabulated altitude,assertion-v11-31784f4511a2a47d04fe,223,altitude,head of Medusa,historical_input,19290,5° 21½′
+"head of Medusa, reduction 2",tabulated refraction,assertion-v11-3f9a4426362a1b88cbe1,223,refraction_angle,head of Medusa,historical_correction,540,9′ 0″
+"bright star of Lyra, reduction 2",upper altitude,assertion-v11-bbce3debd177eea9a8b3,223,altitude,bright star of Lyra,historical_input,261180,72° 33′
+"bright star of Lyra, reduction 2",lower altitude,assertion-v11-12c29359fd01a559d1f0,223,altitude,bright star of Lyra,historical_input,16380,4° 33′
+"bright star of Lyra, reduction 2",refraction,assertion-v11-b43e2d991e196fbbf5f7,223,refraction_angle,bright star of Lyra,historical_correction,630,10′ 30″
+"bright star of Lyra, reduction 2",tabulated altitude,assertion-v11-7f0051fa80870888da3c,223,altitude,bright star of Lyra,historical_input,16380,4° 33′
+"bright star of Lyra, reduction 2",tabulated refraction,assertion-v11-ccf5f1bbd4df586414dd,223,refraction_angle,bright star of Lyra,historical_correction,630,10′ 30″
+"Pole altitude, reduction 2",latitude,assertion-v11-4efbf23e2e0dbea457a7,223,altitude,celestial pole,historical_input,201285,55° 54′ 45″
+"Cygnus, 1591",lower altitude,assertion-v11-f305bf89147afb4294de,223,altitude,tail of Cygnus,recorded_reading,35445,9° 50¾′
+"Cygnus, 1591","refraction, expressly doubtful",assertion-v11-102c72097be6ae416391,223,refraction_angle,tail of Cygnus,historical_correction,195,3¼′
+Stellar and solar refraction,approximate shortfall of stellar refraction,assertion-v11-6400d031edaf5d0bb9e5,223,calculation_angle,fixed stars,reduction,240,4′

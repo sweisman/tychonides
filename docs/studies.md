@@ -27,6 +27,9 @@ observation to measure from, its entry says so. The
 | [The Sun’s apparent diameter from Aristarchus to Cassini](#the-suns-apparent-diameter-from-aristarchus-to-cassini) | The Sun’s size by author in Riccioli’s tables, and three measurements at Bologna, against the modern Sun | Antiquity to 1656 |
 | [The Earth’s shadow measured in lunar eclipses](#the-earths-shadow-measured-in-lunar-eclipses) | The shadow from Tycho’s listed eclipse magnitudes and from the timings of the eclipse of 1642, against his table and the modern shadow | 1578–1642 |
 | [The obliquity of the ecliptic from Pytheas to Riccioli](#the-obliquity-of-the-ecliptic-from-pytheas-to-riccioli) | The values in Riccioli’s table against the modern obliquity | 324 BC to 1650 |
+| [The comet of 1577](#the-comet-of-1577) | Changes in comet–star distance within an evening | November 1577 |
+| [The Moon’s variation](#the-moons-variation) | Tycho’s worked lunar longitude and his timed comparisons | 1587 and 1594 |
+| [The two horizons in Mästlin’s eclipse](#the-two-horizons-in-mästlins-eclipse) | Reported altitudes of the eclipsed Moon and rising Sun at Tübingen | July 7, 1590 |
 | [Historical refraction tables](#historical-refraction-tables) | The printed tables of Tycho and Riccioli against a modern formula | 1602 and 1665 |
 | [Refraction in Tycho’s series for the Sun and for Spica](#refraction-in-tychos-series-for-the-sun-and-for-spica) | The refraction that his own series show, against his two tables and a modern formula | October 1586 to March 1587 |
 | [Mars, Jupiter, and Saturn corrections](#mars-jupiter-and-saturn-corrections) | Recorded parallax and refraction against modern values | 1582 to 1599 |
@@ -674,6 +677,32 @@ Every study is computed from the current catalog,
   [values that both tables give](figures/obliquity-history-both.csv), and the
   figure. A test regenerates the tables.
 
+## The comet of 1577
+
+On November 23 the sextant distances closed by 12′ in 185 minutes. Tycho’s
+first allowance for the comet’s own motion leaves 11.1′ to explain. His
+revised allowance leaves 3.4′. The alternative first distance printed in
+the log and the separate measurements with the radius matter to the inferred
+parallax. [Study and reproduction](comet-1577.md)
+
+## The Moon’s variation
+
+For August 18, 1587, Tycho’s rule gives a lunar variation of −29′ 36.32″.
+His final longitude differs by 39″ from the log’s reduction of the same
+observation. Ten timed places of December 1594 give a separate comparison
+with two printed ephemerides over part of a lunation. [Study, inputs, and reproduction](lunar-inequalities.md)
+
+## The two horizons in Mästlin’s eclipse
+
+Mästlin saw the partly eclipsed Moon almost two degrees high when the Sun’s
+center rose, and the Sun two degrees high when the Moon’s center set. The
+mountains he mentions enter both observations. Under a center-to-skyline
+reading of the solar altitude, the combined refraction at moonset less the
+two skyline elevations ranges from 2.31° to 2.56° on the comparison time
+grid. The observer supplies neither skyline elevation. The lunar observation
+also leaves the shortfall from two degrees open.
+[Study, catalog rows, and reproduction](maestlin-eclipse.md)
+
 ## Historical refraction tables
 
 [Read the study](refraction-tables.md)
@@ -736,8 +765,13 @@ Every study is computed from the current catalog,
   unknown temperature. The altitude is taken for the Sun’s center. Seven
   declinations are counted north from the print where the catalog has them
   south. The Sun’s recorded azimuths lie 10′ to 16′ west of the azimuth that
-  its declinations and altitudes give and are not used for the result. The
-  logs’ derivations for Jupiter and Mercury are not covered.
+  its declinations and altitudes give and are not used for the result.
+- **Further derivations.** Jupiter’s two winter readings give lifts of 18.7′
+  and 19.2′. The log supplies no matched equinox series for its seasonal
+  comparison. The seven stellar reductions reproduce, as do all seven of
+  Mercury’s declinations and six of its seven separations. One printed
+  separation falls 1′ below the sum of the recorded components.
+  [Calculations and inputs](refraction-logs.md#jupiter-mercury-and-the-northern-stars)
 - **Rerun.** `python examples/refraction_logs.py --output docs/figures`
   regenerates the [summary](figures/refraction-logs-summary.csv), the
   [bands](figures/refraction-logs-bands.csv), the

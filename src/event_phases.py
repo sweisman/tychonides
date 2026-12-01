@@ -123,49 +123,52 @@ def apply_event_phases(db, decisions: Iterable[dict], editions: Mapping):
         if place:
             # The page's own words for the place whose time this is, where it is not the log's own.
             value["stated_place"] = place
-        scopes = sorted(
-            scope
-            for (scope,) in db.execute(
-                "SELECT DISTINCT scope_id FROM quantity_contexts WHERE id=?", (identifier,)
-            )
-        )
-        if not scopes:
-            raise ValueError("Reading has no scope for a reviewed context: " + identifier)
-        scope = scopes[0]
-        loci = sorted(
-            locus
-            for (locus,) in db.execute(
-                "SELECT locus_id FROM locus_quantities WHERE quantity_id=?", (identifier,)
-            )
-        )
-        digest = hashlib.sha256(encoded([EVENT_PHASE, identifier, value]).encode()).hexdigest()
-        stem = identifier.rsplit("-", 1)[0]
-        context = "context-" + stem.removeprefix("assertion-") + "-" + digest[:20]
-        locator = dict(role="source_evidence_pages", source_locus_ids=loci)
-        db.execute(
-            "INSERT INTO contexts VALUES (?,?,?,?,?,?)",
-            (
-                context,
-                scope,
-                "source_observation_context",
-                encoded(value),
-                decision["source_id"],
-                encoded(locator),
-            ),
-        )
-        db.execute("INSERT INTO quantity_contexts VALUES (?,?,?)", (identifier, context, scope))
-        for locus in loci:
-            db.execute("INSERT INTO locus_contexts VALUES (?,?,?)", (locus, context, scope))
-            record = json.loads(
-                db.execute("SELECT data_json FROM source_loci WHERE id=?", (locus,)).fetchone()[0]
-            )
-            if "context_ids" in record:
-                record["context_ids"] = sorted(
-                    [*record["context_ids"], dict(context_id=context, scope_id=scope)],
-                    key=lambda link: (link["context_id"], link["scope_id"]),
-                )
-                db.execute(
-                    "UPDATE source_loci SET data_json=? WHERE id=?", (encoded(record), locus)
-                )
+        attach_reviewed_context(db, identifier, decision["source_id"], value)
         done.append(identifier)
     return done
+
+
+def attach_reviewed_context(db, identifier, source_id, value):
+    """Attach a source review to the reading and its existing public loci."""
+    scopes = sorted(
+        scope
+        for (scope,) in db.execute(
+            "SELECT DISTINCT scope_id FROM quantity_contexts WHERE id=?", (identifier,)
+        )
+    )
+    if not scopes:
+        raise ValueError("Reading has no scope for a reviewed context: " + identifier)
+    scope = scopes[0]
+    loci = sorted(
+        locus
+        for (locus,) in db.execute(
+            "SELECT locus_id FROM locus_quantities WHERE quantity_id=?", (identifier,)
+        )
+    )
+    digest = hashlib.sha256(encoded([value["review"], identifier, value]).encode()).hexdigest()
+    stem = identifier.rsplit("-", 1)[0]
+    context = "context-" + stem.removeprefix("assertion-") + "-" + digest[:20]
+    locator = dict(role="source_evidence_pages", source_locus_ids=loci)
+    db.execute(
+        "INSERT INTO contexts VALUES (?,?,?,?,?,?)",
+        (
+            context,
+            scope,
+            "source_observation_context",
+            encoded(value),
+            source_id,
+            encoded(locator),
+        ),
+    )
+    db.execute("INSERT INTO quantity_contexts VALUES (?,?,?)", (identifier, context, scope))
+    for locus in loci:
+        db.execute("INSERT INTO locus_contexts VALUES (?,?,?)", (locus, context, scope))
+        record = json.loads(
+            db.execute("SELECT data_json FROM source_loci WHERE id=?", (locus,)).fetchone()[0]
+        )
+        if "context_ids" in record:
+            record["context_ids"] = sorted(
+                [*record["context_ids"], dict(context_id=context, scope_id=scope)],
+                key=lambda link: (link["context_id"], link["scope_id"]),
+            )
+            db.execute("UPDATE source_loci SET data_json=? WHERE id=?", (encoded(record), locus))

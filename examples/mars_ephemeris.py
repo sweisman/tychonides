@@ -46,7 +46,7 @@ def numbers(line):
     return values
 
 
-def fetch(epochs, target="4", quantities="31"):
+def fetch(epochs, target="4", quantities="31", *, site=None, source=None):
     """The last two angles Horizons prints for a target at each UT Julian date, in the order given.
 
     Quantity 31 gives the ecliptic longitude and latitude of date, and quantity 2 the apparent
@@ -61,6 +61,8 @@ def fetch(epochs, target="4", quantities="31"):
             "QUANTITIES": f"'{quantities}'",
             "TLIST": "'" + " ".join(f"{jd:.6f}" for jd in part) + "'",
         }
+        if site is not None:
+            query.update(CENTER="'coord@399'", COORD_TYPE="'GEODETIC'", SITE_COORD=f"'{site}'")
         request = urllib.request.Request(
             API + "?" + urllib.parse.urlencode(query), headers={"User-Agent": "ephemeris-cache"}
         )
@@ -68,6 +70,11 @@ def fetch(epochs, target="4", quantities="31"):
             text = response.read().decode("utf-8")
         if "$$SOE" not in text:
             raise RuntimeError("Horizons returned no table:\n" + text[-600:])
+        if source and not any(
+            line.startswith("Target body name:") and "{source: " + source + "}" in line
+            for line in text.splitlines()
+        ):
+            raise RuntimeError(f"Horizons did not identify {source} as its target ephemeris")
         table = [numbers(line) for line in text.split("$$SOE")[1].split("$$EOE")[0].splitlines()]
         table = [row for row in table if len(row) >= 3]
         for jd in part:

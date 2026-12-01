@@ -290,6 +290,91 @@ refraction on March 3 and 35′ to 36′ above it on March 11, as a clock four
 minutes from apparent time produces. On March 10 it is 0.2′ below modern
 refraction below 4° and 1.5′ above it from 4° to 18°.
 
+## Jupiter, Mercury, and the northern stars
+
+On January 15, 1587 the log compares Jupiter near setting with the place it
+should have occupied and concludes that refraction is greater around the
+solstice than around the equinoxes (*Opera Omnia* XI, p. 173). At altitudes
+of 3° and 2° 40′, Jupiter stood 16½′ and 17′ north of the adopted declination
+of 23° 27′. Its distances from the lower head of Gemini were 21½′ and 23′
+shorter than the adopted 12° 7′. The log summarizes the two effects as 16½′
+in declination and 22½′ in distance. The separation depends on the apparent
+places of both bodies.
+
+Using the declinations and the geometry of the Sun and Spica study above,
+the two readings imply vertical lifts of 18.7′ and 19.2′. At the same
+altitudes Tycho’s stellar table gives 12.5′ and 13.5′, and the modern
+formula gives 14.3′ and 15.5′ at 10 °C and 1010 hPa. These are two readings
+from one winter morning. The printed passage supplies no corresponding
+equinox series for Jupiter at those altitudes. Temperature, pressure, and
+uncertainty in the adopted declination also enter a seasonal comparison.
+
+### The two reductions of Mercury
+
+For Mercury in January 1587 the log first works in distance from Venus and
+in southern declination (pp. 204–205). The supporting tables give the
+altitude in degrees and minutes and the two corrections in arcminutes and
+arcseconds. Their geometry matters. At an altitude of 3° the Canis Minor
+table gives 8′ 30″ in distance and 12′ in declination. The Venus table at
+the same altitude gives 10′ 40″ and 10′ 5″. Blanks in the Venus table
+remain open. In a separate check the log adopts 38° 37½′ between the Dog
+and the left foot of Orion. Subtracting its two measured distances gives
+the printed corrections of 11¾′ and 12½′.
+
+The log adds its chosen correction to the observed separation and to the
+magnitude of Mercury’s southern declination. Across seven pairs on January
+9, 14, and 15, all seven declinations and six distances reproduce exactly.
+At the first January 15 reading, 25° 30½′ plus 12½′ gives 25° 43′. The
+edition confirms the reduced distance as printed, 25° 42′.
+
+The second reduction subtracts the adopted parallax from the refraction,
+then resolves the difference in ecliptic longitude and latitude (p. 206).
+The final two columns below give vertical refraction at the same apparent
+altitude. The modern column uses the atmospheric conditions stated above.
+
+| January day | Altitude | Printed refraction | Adopted parallax | Difference | Tycho’s stellar table | Modern |
+| --- | --- | --- | --- | --- | --- | --- |
+| 9 | 5° 50′ | 9′ 20″ | 3′ 20″ | 6′ | 9.2′ | 8.7′ |
+| 14 | 3° 45′ | 11′ 20″ | 4′ | 7′ 20″ | 11.4′ | 12.3′ |
+| 15 | 2° 30′ | 14′ 15″ | 4′ | 10′ 15″ | 14.0′ | 16.1′ |
+
+Subtracting the printed longitude and latitude components from the apparent
+coordinates reproduces both true coordinates on January 9. On January 14
+the printed longitude and latitude are 2″ and 1″ below the sums. On January
+15 the longitude agrees and the printed latitude is 10″ above the sum.
+
+### Meridian altitudes of northern stars
+
+On pp. 222–223 Tycho uses the upper and lower culminations of a star to
+calculate its declination twice. For the stars in these tables, the lower
+altitude less the upper altitude plus 180° less twice the pole altitude
+gives the excess of the lower culmination’s refraction over the upper one.
+The first calculation uses a pole altitude of 55° 54′ 40″, the second
+55° 54′ 45″. Both calculations below use their own printed altitudes. The
+modern difference evaluates the formula at both culminations in the second
+calculation.
+
+| Star | Lower altitude | First calculation | Second calculation | Modern difference |
+| --- | --- | --- | --- | --- |
+| Right shoulder of Perseus | 17° 45½′ | 1′ 50″ | 1′ 30″ | 3.0′ |
+| Bright star in the side of Perseus | 14° 16′ | 2′ 30″ | 2′ 30″ | 3.7′ |
+| Head of Medusa | 5° 21½′ | 9′ 20″ | 9′ | 9.0′ |
+| Bright star of Lyra | 4° 33′ | | 10′ 30″ | 10.3′ |
+
+All seven values reproduce the printed reductions and their summary tables.
+Beside the second table the log says the stellar refractions fall short of
+the solar ones by about 4′. Tycho’s printed solar table, interpolated at
+the four lower altitudes, exceeds these four results by 4.4′ to 5.4′.
+Three stars recur in both tables with slightly different adopted inputs.
+Those reductions share observations. The separate estimate from the tail of
+Cygnus in 1591 is expressly marked doubtful.
+
+[Catalog release 1.4.7](https://github.com/sweisman/tychonides/releases/tag/tychonides-1.4.7) supplies the reviewed component readings. The [input table](../examples/refraction-components.csv) gives the catalog
+identity and exact angle of each selected value. The
+[calculation](../examples/refraction_components.py) reproduces the component
+tables and differences offline. Passing the corresponding catalog file also
+checks each input’s identity, page, expression, type, role, and value.
+
 ## Limits
 
 - **Three days and six mornings.** The series cover one equinox and one star.
@@ -318,9 +403,6 @@ refraction below 4° and 1.5′ above it from 4° to 18°.
 - **The distances.** The equatorial distance is taken as the difference of
   right ascension, as the heading of the log’s table calls it. The times of
   November 8 are printed as corrected times and are not carried.
-- **Other derivations.** The logs also derive refractions for Jupiter (p. 173)
-  and for Mercury (pp. 204 to 206), and set estimates for the stars beside
-  estimates for the Sun (pp. 222 and 223). Those are not covered here.
 
 ## Inputs and reproduction
 

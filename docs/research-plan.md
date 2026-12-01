@@ -4,9 +4,11 @@ Tychonides investigates celestial motion through Tycho Brahe’s observations an
 astronomical theories used to interpret them. Mars provides a common thread through
 orbital geometry, historical model comparison, observational accuracy and distance.
 
-The catalog provides recorded quantities and source context. The milestones below
-guide historical reconstructions, correction comparisons, and tests of what the
-observations can resolve.
+Each study starts with a question Tycho or another astronomer asked, or a claim
+they made, and examines what their recorded observations can resolve. A modern
+heliocentric calculation may provide a comparison for the same observable.
+The text, tables, and figures report differences in stated units, with the
+assumptions and uncertainty, without passing judgment on the author or model.
 
 <a id="research-strands"></a>
 
@@ -50,6 +52,15 @@ reserve whole apparitions for evaluating refitted models. Parallax feasibility
 and interactive views can build on the validated observation and prediction
 records.
 
+The first four studies that required additional typing now have their own
+analyses. The [comet of 1577](comet-1577.md) uses timed distances from stars.
+[Mästlin’s eclipse](maestlin-eclipse.md) retains the two altitudes reported
+in words. [The Moon’s variation](lunar-inequalities.md) uses a worked
+longitude and a series of ten timed places. The [remaining refraction
+derivations](refraction-logs.md#jupiter-mercury-and-the-northern-stars) use
+the components printed for Jupiter, Mercury, and northern stars. Each study
+records the readings or assumptions that still limit the comparison.
+
 ## Planned studies
 
 These studies follow from statements that Tycho and Longomontanus print, or
@@ -58,12 +69,14 @@ list when its results are on the [studies page](studies.md). Each will report
 what the records show and the size of any difference from the printed
 statement and from modern values.
 
+Counts of catalog pages, rows, and dates in these proposals come from queries
+of release 1.4.6. The “Needed first” column gives preliminary estimates of the work.
+
 ### Extensions of published studies
 
 | Study | Statement or record, and its place | What it would measure | Needed first |
 | --- | --- | --- | --- |
 | [The equation of time in Tycho’s eclipses of the Moon](equation-of-time.md) | Origanus prints tables of the equation of time under the Prutenic and the Tychonic motion of the Sun, and Riccioli prints one in two parts with his own obliquity. | Their tables beside the modern equation of time and beside Tycho’s two tables. | Record the degree of each cell in Origanus’s tables and the sign and operation of each column in Riccioli’s. |
-| [Refraction in Tycho’s series for the Sun and for Spica](refraction-logs.md) | The logs also derive refractions for Jupiter with a statement about the seasons (*Opera Omnia* XI, p. 173) and for Mercury (pp. 204–206), and they set stellar estimates beside solar ones (pp. 222–223). | The refraction that those observations give, beside his two tables and modern refraction. | Resolve the units and the geometry of each table of components. |
 | [Longomontanus’s theory of Mars](longomontanus-mars.md) | Longomontanus lists the observations, drawn from Kepler, from which he finds the changes of the annual orb (*Astronomia Danica*, p. 345), and he takes the latitude of his example of 1587 from a table (p. 401). | The semidiameter of the annual orb that each listed observation gives, beside his rule, and the latitudes from his table beside those from his geometry. | Type the cells of both tables with their row arguments. |
 | [The Moon’s parallax in Tycho’s altitudes](moon-parallax.md) | The logs hold 908 further altitudes of the Moon in rows with no single azimuth, and declinations of the Moon from the armillaries. The rows name no instrument in the catalog. | The parallax that those readings show, by instrument, with the clock of each night set from the rows that carry an azimuth. | Record the instrument of each row and the count of hours of each clock. |
 | [The stars on the meridian in Tycho’s logs](meridian-stars.md) | The logs hold 200 further meridian altitudes under shortened star names. They name the instrument of most readings in a column that the catalog does not yet hold, and they give declinations of the same stars by the armillae. | The difference from modern places by instrument and year, and the declinations by the armillae beside those that the meridian altitudes give. | Carry the star of each section and the instrument column of the three-column tables to each row, and type the declination lines as declinations. |
@@ -77,13 +90,10 @@ statement and from modern values.
 
 | Study | Statement or record, and its place | What it would measure | Needed first |
 | --- | --- | --- | --- |
-| The comet of 1577 | The log takes the comet’s distance from one star at several hours of an evening and sets the change beside the comet’s daily motion, and it records altitudes and azimuths of the comet with the clock (*Opera Omnia* XIII, pp. 288–304). It also proposes comparisons with Hájek and Gemma. | The parallax that distances taken at different hours of one evening show, with the comet’s own motion within the evening taken out. | Type the distances of pp. 288–304 with their stars and hours, join the rows of the tables of altitudes and azimuths that carry no row label, and record the sense and stated correction of each azimuth and each correction of the clock. A first pass over the 22 complete pairs of altitude and azimuth that the catalog already types leaves an uncertainty of about half a degree in the parallax, so the study waits for the distances. |
-| Refraction at the horizon in the eclipse of July 7, 1590 | Mästlin reports from Tübingen the eclipsed Moon nearly two degrees high as the Sun’s center rose, and the Sun two degrees high as the Moon’s center set (*Opera Omnia* XIII, pp. 246–247). | The refraction at the horizon that the report implies, with the mountain horizons it states. | Record the two altitudes, which the log gives in words, as catalog values, and establish both horizons. |
-| The Moon’s inequalities in the logs | Tycho restores the lunar hypothesis in the *Progymnasmata* and prints lunar predictions in the logs. | The Moon’s observed places against DE441 by its distance from the Sun, beside his hypothesis. | The hours of the lunar entries, as for the [printed predictions](printed-predictions.md). |
 | The comets of 1580, 1585, and 1590 | The log reduces its observations of three comets to right ascensions, declinations, longitudes, and latitudes, and it tabulates the comet of 1585 day by day from October 18 to November 15 (*Opera Omnia* XIII, pp. 306–387). | His places of each comet beside a modern orbit, and the scatter of the places about a smooth path. | Join each cell of the tables of pp. 330–331 and 370 to its column, and establish which observations each published orbit rests on. Where an orbit rests on Tycho’s own places, the comparison measures their scatter and not their difference from an independent path. |
-| The comets of 1607 and 1618 in Longomontanus | Longomontanus traces the path of the comet of 1607, which is Halley’s comet, “from my own observations,” and treats “its small parallaxes”; he then gives the parallaxes, distance, and size of the comet of 1618 (*Astronomia Danica*, appendix on new stars and comets, chapters 9 and 10). The catalog holds 98 longitudes of the head of a comet from the work, with latitudes, declinations, daily motions, and distances from stars. | His places beside the modern orbit of each comet, which for 1607 rests on the comet’s other returns, and the parallax that his own figures allow. | Carry the date and hour to each row of the tables; few rows carry one now. |
+| The comets of 1607 and 1618 in Longomontanus | Longomontanus traces the path of the comet of 1607 “from my own observations,” and treats “its small parallaxes”; he then gives the parallaxes, distance, and size of the comet of 1618 (*Astronomia Danica*, appendix on new stars and comets, chapters 9 and 10). The catalog holds 98 longitudes of the head of a comet from the work, with latitudes, declinations, daily motions, and distances from stars. | His places beside the modern orbit of each comet, and the parallax that his own figures allow. | Carry the dates and hours to the rows. Determine which returns supply observations for the chosen orbit. NASA identifies the comet of 1607 as a return of Halley’s comet. [NASA on 1P/Halley](https://science.nasa.gov/solar-system/comets/1p-halley/) |
 | Longomontanus’s theories of the other planets | Longomontanus gives theories of Saturn and Jupiter with that of Mars, and theories of Venus and Mercury, each with tables (*Astronomia Danica*, pp. 357–399 and 426–457). He prints his own distances of Venus from the Sun on December 12 to 16, 1610 (p. 185). | Each theory run from its own epochs, beside the planet’s longitudes and latitudes in Tycho’s logs and a modern ephemeris, as for [Mars](longomontanus-mars.md). | Select the elements and epochs of each theory and confirm them against their pages. The logs hold 52 longitudes of Jupiter, 45 of Saturn, 36 of Mercury, and 30 of Venus that carry a date. |
-| The precession of the fixed stars | Tycho finds that the fixed stars advance “precisely 51 seconds” a year, from Spica over the 70 years since Copernicus and from a star of Leo over 1,713 years since Hipparchus (*Progymnasmata*, chapter 2). | His rate beside the modern rate of his time, and each older place he uses beside the modern place of its star at that date. | Carry the page to the rows of this passage, which have none, and record the star, the observer, and the year of each place. |
+| The precession of the fixed stars | Tycho finds that the fixed stars advance “precisely 51 seconds” a year, from Spica over the 70 years since Copernicus and from Regulus over 1,713 years since Hipparchus (*Progymnasmata*, chapter 2, “On the Proper Motion of the Fixed Stars, as it Corresponds to These Centuries”). | His rate beside the modern rate of his time, and each older place he uses beside the modern place of its star at that date. | Supply the printed page for its unpaged catalog rows and record the star, the observer, and the year of each place. |
 | The azimuth circles and the observing clocks | The logs record azimuths with altitudes and the clock for the Sun, Venus, the Moon, and stars, and they carry notes on the errors of the clocks. | The zero of each azimuth circle by year and the error of the clock night by night, and then the refraction of the Sun and of Venus at every altitude at which they were taken. | Record the instrument and the sense of each azimuth. |
 | The Moon’s apparent diameter in the logs | The logs hold nine apparent diameters of the Moon, and the *Progymnasmata* takes 33′ at the Moon’s mean distance (p. 474). | Each measured diameter beside the modern diameter of that hour and beside his printed semidiameters. | Read the nine entries against their pages for the hour and the method of each. |
 | The star catalog of the *Astronomia Danica* | Longomontanus prints the longitude, latitude, and magnitude of 778 fixed stars (*Astronomia Danica*, pp. 202–217). | Longomontanus’s places beside Tycho’s for the same stars and beside modern ones, and his magnitudes beside modern ones. | Identify each star with a modern star, as for the stars of the [*Progymnasmata*](zero-point.md). |

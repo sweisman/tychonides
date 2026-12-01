@@ -229,17 +229,20 @@ longitudes for Venus, Mars, Jupiter, and Saturn are whole degrees, and all
 four lie 91′ to 107′ east of DE441. This study does not explain that shared
 offset. It is recorded as a question for the reading of that page.
 
-## The Moon is listed and not compared
+## Hours of the lunar predictions
 
 The logs print 107 predictions of the Moon on 39 dates. Ten are from Magini’s
 ephemerides for December 1594 (*Opera Omnia* XII, p. 330). One is given to
 Peurbach and one to Tycho’s own calculation. The log has values of its own on
-35 of those dates, but none carries a usable printed hour. The
-Moon moves 6° to 7° in longitude in twelve hours, and an observed place of the
-Moon can include up to a degree of parallax. Without the hour the comparison
-has no meaning, so the differences are left blank. Several dates carry two or
-three values from one table that differ by up to 1.75°, which suggests
-calculations for different hours.
+35 of those dates. The catalog selection used here supplied no usable hour
+for those comparisons. Since the Moon moves 6° to 7° in longitude in twelve
+hours and an observed place can include up to a degree of parallax, the
+lunar differences in this study’s original export are blank.
+
+The [study of the Moon’s variation](lunar-inequalities.md) uses the hours
+printed alongside the December 1594 positions to compare all ten dated pairs
+of ephemeris predictions with the log and the observed positions with DE441.
+It also reproduces Tycho’s variation calculation for August 18, 1587.
 
 ## Rows flagged or set aside
 

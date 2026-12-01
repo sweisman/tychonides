@@ -56,6 +56,9 @@ the extraction pipeline.
 | [Longomontanus’s solar theory](longomontanus-sun.md) | His theory of the Sun run from its own epochs, beside the 36 noon altitudes he prints, the places from Tycho’s tables, and a modern ephemeris. |
 | [The Sun’s size and the Earth’s shadow in Tycho’s tables](semidiameters.md) | His printed semidiameters, and those of Longomontanus and Riccioli, against the Sun’s distance and against the cone of the Earth’s shadow. |
 | [The Sun’s apparent diameter from Aristarchus to Cassini](sun-diameter.md) | The Sun’s size by author in Riccioli’s tables and three measurements at Bologna, beside the modern Sun of the same days. |
+| [The comet of 1577](comet-1577.md) | Repeat Tycho’s parallax test using the change in distance from a star during one evening. |
+| [The two horizons in Mästlin’s eclipse](maestlin-eclipse.md) | Compare the two reported altitudes with the airless sky at Tübingen and account for the mountain skylines. |
+| [The Moon’s variation](lunar-inequalities.md) | Reconstruct Tycho’s lunar longitude for August 1587 and compare ten timed places in December 1594. |
 | [The Earth’s shadow measured in lunar eclipses](eclipse-shadow.md) | The shadow from Tycho’s listed eclipse magnitudes, from the eclipses timed in his logs, and from the timings of the eclipse of 1642, beside his table and the modern shadow. |
 | [The equation of time in Tycho’s eclipses of the Moon](equation-of-time.md) | The hours Tycho printed for 21 eclipses of the Moon and the phases timed in his logs beside the modern moments, his table of the equation of time beside the modern one, and the rule of his second table, which Longomontanus adopts, tested on the eclipses. |
 | [The obliquity of the ecliptic from Pytheas to Riccioli](obliquity-history.md) | The obliquities in Riccioli’s table of authors beside the modern obliquity of each year, with his corrections. |
