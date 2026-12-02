@@ -22,7 +22,8 @@
   let data, cases, records, selected, shown, svg, charts, dates, playing;
   const fields = ["view", "date", "star", "series"];
   const campaignFields = ["campaign","model","quantity","timing"];
-  const parallaxFields = ["night","hip","motion"];
+  const parallaxFields = ["night","hip"];
+  const airRadios = [...document.querySelectorAll('#air-control input[name="air"]')];
   const form = Object.fromEntries(fields.map(key => [key, byId(key)]));
   function fraction(value) {
     const [numerator, denominator = 1] = String(value).split("/").map(Number);
@@ -66,12 +67,25 @@
   function href(view, id) {
     return "?" + new URLSearchParams({view, id});
   }
+  function parallaxSettings() {
+    return {motion:byId("motion").checked,original:byId("original").checked,
+      air:byId("refraction").checked?airRadios.find(r=>r.checked).value:"none"};
+  }
+  function restoreParallax(p) {
+    const mode=p.get("motion"), air=airRadios.find(r=>r.value===p.get("air"));
+    byId("motion").checked=!["raw","off"].includes(mode);
+    byId("original").checked=p.has("original")?p.get("original")!=="off":mode!=="corrected";
+    byId("refraction").checked=Boolean(air);
+    for (const radio of airRadios) radio.checked=air?radio===air:radio.value==="standard";
+  }
   function setLocation(replace = false) {
     const p = new URLSearchParams({view:form.view.value});
     if (form.view.value==="oppositions") {
       campaignFields.forEach(key=>p.set(key,byId(key).value));
     } else if (form.view.value==="parallax") {
       parallaxFields.forEach(key=>{if(byId(key).value) p.set(key,byId(key).value);});
+      const {motion,original,air}=parallaxSettings();
+      p.set("motion",motion?"on":"off");p.set("original",original?"on":"off");p.set("air",air);
     } else {
       for (const key of fields.slice(1)) if (form[key].value) p.set(key, form[key].value);
     }
@@ -99,7 +113,7 @@
       key=>data.parallax[key].readings.some(r=>r.id===p.get("id")));
     byId("night").value=data.parallax[parallaxNight]?parallaxNight:"1582-12-26";
     parallaxStars(p.get("hip"));
-    byId("motion").value=["raw","corrected"].includes(p.get("motion"))?p.get("motion"):"both";
+    restoreParallax(p);
     render(p.get("id"), false);
   }
   function parallaxStars(hip) {
@@ -115,6 +129,9 @@
     const parallax=view==="parallax";
     byId("date-control").hidden=opposition || parallax;
     parallaxFields.forEach(key=>byId(key+"-control").hidden=!parallax);
+    byId("corrections-control").hidden=!parallax;
+    byId("air-control").hidden=!parallax || !byId("refraction").checked;
+    byId("original").disabled=!byId("motion").checked && !byId("refraction").checked;
     campaignFields.forEach(key=>byId(key+"-control").hidden=!opposition);
     byId("sky-model-control").hidden = byId("geometry-control").hidden = byId("night-controls").hidden = !sky;
     form.date.options[0].disabled = sky;
@@ -150,8 +167,19 @@
     byId("pick").disabled = !selected;
     byId("download").disabled = !shown.length;
     if (parallax) {
+      const {motion,air}=parallaxSettings();
       byId("plot-title").textContent="Mars parallax · night of "+selected.night+" (Julian)";
-      byId("plot-note").textContent="Each star’s zero is its calculated distance from Mars at the first reading of the night. Removing motion subtracts the change in that geocentric distance since the first reading. Atmospheric refraction, diurnal parallax, and reading or clock errors remain. The close view shows the directions allowed by one measured distance. The blue marks locate DE441 Mars at the reading (open) and reference (filled) epochs.";
+      const note=["Each star’s zero is its calculated airless distance from Mars at the first reading of the night."];
+      if (motion) note.push("The motion correction brings the separation back to that first epoch.");
+      if (air!=="none") {
+        note.push(marsAirModels[air]+" gives the bending of both sight lines at the reading’s hour. The plot subtracts the resulting change in separation.");
+        if (air==="tycho") note.push("The study interpolates Tycho’s table and uses zero above 20° apparent altitude.");
+        else note.push("The air pressure and temperature are assumptions for these nights.");
+      }
+      note.push("Each arc shows directions consistent with one distance. Blue markers locate DE441 Mars at the epoch of the corresponding arc.");
+      if (air!=="none" && data.parallax[selected.night].worksheets)
+        note.push("The worksheet panels use their own printed positions and historical motion rates.");
+      byId("plot-note").textContent=note.join(" ");
     } else if (opposition) {
       const date=data.campaigns[byId("campaign").value].date, diff=byId("quantity").value==="difference";
       const model=byId("model").value, name=byId("model").selectedOptions[0].text;
@@ -229,7 +257,7 @@
     chart.replaceChildren();
     if (view==="parallax") {
       const night=data.parallax[selected.night];
-      svg=charts.parallax(chart,night,shown,selected,byId("motion").value);
+      svg=charts.parallax(chart,night,shown,selected,parallaxSettings());
       byId("count").textContent=shown.length+" timed readings · "+new Set(shown.map(r=>r.hip)).size+" measured stars in view";
       byId("save-chart").disabled=false;
       return;
@@ -388,6 +416,8 @@
     const view = form.view.value;
     if (view==="parallax") {
       const night=data.parallax[r.night], first=night.readings[0], star=night.stars[r.hip];
+      const settings=parallaxSettings();
+      const distance=marsParallaxDistance(r,fraction(r.observed_exact_arcsec),settings);
       element("h3",r.star+" · "+clockLabel(r.hours)+" local apparent time",parent);
       info(parent,[["Star in the log",r.printed_star+" · HIP "+r.hip],
         ["Measured distance",r.reading+" ("+r.observed_exact_arcsec+"″)"],
@@ -396,14 +426,16 @@
         ["Night’s reference",clockLabel(first.hours)+" · JD "+night.jd_ut+" UT"],
         ["Geocentric distance at reference",star.reference_arcsec.toFixed(1)+"″"],
         ["Change due to motion",r.motion_arcsec.toFixed(1)+"″"],
-        ["Distance with motion removed",r.corrected_arcsec.toFixed(1)+"″"],
-        ["Estimated refraction in the distance",r.refraction_arcsec.toFixed(1)+"″"],
-        ["Projected parallax in this distance",r.historical_projected_arcsec.toFixed(1)+"″ using the campaign study’s "+Math.round(night.historical_horizontal_arcsec)+"″ horizontal parallax · "+r.modern_projected_arcsec.toFixed(1)+"″ using the DE441 distance"]]);
+        ["Refraction model",marsAirModels[settings.air]],
+        ["Modeled minus airless separation",settings.air==="none"?null:distance.bend.toFixed(1)+"″"],
+        ["Distance after selected corrections",settings.motion || settings.air!=="none"?distance.adjusted.toFixed(1)+"″":null],
+        ["Projected parallax in the published standard-air study",r.historical_projected_arcsec.toFixed(1)+"″ using the campaign study’s "+Math.round(night.historical_horizontal_arcsec)+"″ horizontal parallax · "+r.modern_projected_arcsec.toFixed(1)+"″ using the DE441 distance"]]);
       if (r.use==="alignment") element("p","The January 17 dawn reading belongs to the ruler alignment begun on January 16.",parent);
       const p=element("p",null,parent);
       link(p,"Opera Omnia "+(r.source==="tycho-oo-10"?"X":"XI")+", printed p. "+r.page,r.url);
       p.append(" · ");link(p,"Catalog record","../resources/catalog/search.html?"+new URLSearchParams({source:r.source,id:r.id}));
       p.append(" · ");link(p,"Parallax assumptions and uncertainty",r.night.startsWith("1587")?"mars-parallax-1587.html":"mars-parallax-1583.html");
+      if (settings.air!=="none") {p.append(" · ");link(p,"Refraction tables and formulas","refraction-tables.html");}
       if (night.worksheets) {
         element("h3","Worksheet positions and motion inferred from the log",parent);
         element("p",r.night==="1582-12-26"?
@@ -535,7 +567,7 @@
     const title=byId("plot-title").textContent;
     const subtitle=view==="oppositions"?byId("model").selectedOptions[0].text:
       view==="sky"?byId("sky-model").selectedOptions[0].text:
-      view==="parallax"?byId("motion").selectedOptions[0].text:"1595 observing campaign";
+      view==="parallax"?marsAirModels[parallaxSettings().air]:"1595 observing campaign";
     const label=subtitle+" · "+data.release.replace("tychonides-","Catalog ");
     plot.setAttribute("viewBox",`0 -52 ${width} ${height+52}`);
     shape("rect",{x:0,y:-52,width,height:52,fill:"white"},plot);
@@ -565,6 +597,8 @@
         if (key==="night") parallaxStars("");
         render(selected?.id,true);
       });
+      for (const control of [byId("motion"),byId("refraction"),byId("original"),...airRadios])
+        control.addEventListener("change",()=>render(selected?.id,true));
       campaignFields.forEach(key=>byId(key).addEventListener("change",()=>render(selected?.id,true)));
       fields.forEach(key=>form[key].addEventListener("change",()=>{stop(); render(selected?.id,true);}));
       byId("sky-model").addEventListener("change",()=>{stop(); render(selected?.id,true);});
@@ -581,17 +615,21 @@
       byId("reset").addEventListener("click",()=>{
         stop();
         fields.forEach(k=>form[k].selectedIndex=0);
-        [...campaignFields,"sky-model","geometry","motion"].forEach(k=>byId(k).selectedIndex=0);
+        [...campaignFields,"sky-model","geometry"].forEach(k=>byId(k).selectedIndex=0);
+        restoreParallax(new URLSearchParams());
         byId("night").value="1582-12-26"; parallaxStars("");
         render(null,true);
       });
       byId("download").addEventListener("click",()=>{
         if (form.view.value==="parallax") {
-          const night=data.parallax[selected.night], mode=byId("motion").value;
+          const night=data.parallax[selected.night], settings=parallaxSettings();
           const rows=shown.map(r=>{
             const star=night.stars[r.hip], base=star.reference_arcsec;
+            const distance=marsParallaxDistance(r,fraction(r.observed_exact_arcsec),settings);
             return {kind:"timed star distance",...r,reference_arcsec:base,
-              raw_offset_arcsec:fraction(r.observed_exact_arcsec)-base,corrected_offset_arcsec:r.corrected_arcsec-base,
+              raw_offset_arcsec:distance.recorded-base,corrected_offset_arcsec:r.corrected_arcsec-base,
+              applied_refraction_arcsec:distance.bend,selected_separation_arcsec:distance.adjusted,
+              selected_offset_arcsec:distance.adjusted-base,
               historical_horizontal_arcsec:night.historical_horizontal_arcsec,
               star_reference_ra_dec_deg:star.direction,mars_reference_ra_dec_deg:night.mars_direction};
           });
@@ -606,7 +644,9 @@
               remaining_westward_arcsec:w.apparent-value,after_printed_parallax_arcsec:w.printed_corrected});
           }
           saveRows("mars-parallax-"+selected.night,rows.map(p=>({release:data.release,night:selected.night,calendar:"Julian",
-            mode,reference_jd_ut:night.jd_ut,direction_units:"RA and declination in degrees of date",...p})));
+            mode:settings.motion?(settings.original?"both":"corrected"):"raw",
+            remove_motion:settings.motion,overlay_original:settings.original,timed_distance_refraction:marsAirModels[settings.air],
+            reference_jd_ut:night.jd_ut,direction_units:"RA and declination in degrees of date",...p})));
           return;
         }
         if (form.view.value==="oppositions") {

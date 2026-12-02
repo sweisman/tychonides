@@ -34,7 +34,20 @@ function marsWorksheetPositions(w) {
   return [...printed,...corrected];
 }
 
-function drawMarsParallax({canvas, axes, dot, text, shape, fraction},chart,night,readings,r,mode) {
+const marsAirModels={
+  none:"No refraction correction", standard:"Bennett (10 °C, 1010 hPa)",
+  cold:"Bennett (−10 °C, 1030 hPa)", tycho:"Tycho’s fixed-star table"
+};
+
+function marsParallaxDistance(r,recorded,{motion,air}) {
+  const bend={none:0,standard:r.refraction_arcsec,cold:r.cold_refraction_arcsec,tycho:r.tycho_refraction_arcsec}[air];
+  return {recorded,bend,adjusted:(motion?r.corrected_arcsec:recorded)-bend};
+}
+
+function drawMarsParallax({canvas, axes, dot, text, shape, fraction},chart,night,readings,r,settings) {
+  const {motion,air,original}=settings;
+  const correctedOn=motion || air!=="none", rawOn=original || !correctedOn;
+  const correction=motion && air!=="none"?"motion and refraction removed":motion?"motion removed":"refraction removed";
   const raw="#9b421f", corrected="#176b78", blue="#185c89", ink="#253c4c";
   const width=Math.max(300,chart.clientWidth || 800), split=width>=710;
   const stars=Object.entries(night.stars);
@@ -45,14 +58,14 @@ function drawMarsParallax({canvas, axes, dot, text, shape, fraction},chart,night
   const height=worksheetTop+intervals.length*271;
   const svg=canvas(chart,height,"Mars parallax · night of "+r.night,
     "Timed angular distances, the selected distance arc, and the reference stars on the mean equator of date.",
-    {view:"parallax",night:r.night,id:r.id,mode,hips:[...new Set(readings.map(p=>p.hip))],reference_jd_ut:night.jd_ut});
-  const distance=p=>fraction(p.observed_exact_arcsec);
-  const rawOn=mode!=="corrected", correctedOn=mode!=="raw";
+    {view:"parallax",night:r.night,id:r.id,...settings,hips:[...new Set(readings.map(p=>p.hip))],reference_jd_ut:night.jd_ut});
+  const distances=p=>marsParallaxDistance(p,fraction(p.observed_exact_arcsec),settings);
   const points=readings.flatMap(p=>{
     const base=night.stars[p.hip].reference_arcsec;
-    const rawPoint={r:p,value:distance(p)-base,as:"raw"};
-    const reduced={r:p,value:p.corrected_arcsec-base,as:"corrected"};
-    return mode==="both"?[rawPoint,reduced]:[rawOn?rawPoint:reduced];
+    const {recorded,adjusted}=distances(p);
+    const rawPoint={r:p,value:recorded-base,as:"raw"};
+    const reduced={r:p,value:adjusted-base,as:correction};
+    return rawOn && correctedOn?[rawPoint,reduced]:[rawOn?rawPoint:reduced];
   });
   function extent(values,minimum) {
     const a=Math.min(...values), b=Math.max(...values), margin=Math.max(minimum,(b-a)*.12);
@@ -70,8 +83,8 @@ function drawMarsParallax({canvas, axes, dot, text, shape, fraction},chart,night
     dot(svg,ts.x(p.r.hours),ts.y(p.value),radius,{stroke:color,fill:isRaw?"white":color,"stroke-width":p.r===r?2.5:1.4},
       p.r.star+" · "+p.r.clock+" · "+p.as+" "+p.value.toFixed(1)+"″",p.r.id);
   }
-  text(svg,18,268,mode==="both"?"Open rust circles = raw   ·   Solid teal = motion removed":
-    rawOn?"Open rust circles = raw":"Solid teal = motion removed");
+  text(svg,18,260,rawOn?"Open circles · recorded distance":"Solid teal · "+correction);
+  if (rawOn && correctedOn) text(svg,18,276,"Solid teal · "+correction);
 
   const origin=night.mars_direction, rad=Math.PI/180;
   // Gnomonic east/north offsets, in arcminutes at the tangent point.
@@ -81,8 +94,10 @@ function drawMarsParallax({canvas, axes, dot, text, shape, fraction},chart,night
     return [Math.cos(b)*Math.sin(a)/den*60/rad,
       (Math.cos(d)*Math.sin(b)-Math.sin(d)*Math.cos(b)*Math.cos(a))/den*60/rad];
   }
+  const {recorded,adjusted,bend}=distances(r);
+  const diff=recorded-r.geocentric_arcsec;
   const span=Math.max(3,Math.hypot(...project(r.mars_direction))+
-    Math.abs(distance(r)-r.geocentric_arcsec)/60+1)*1.25;
+    Math.max(rawOn?Math.abs(diff):0,correctedOn?Math.abs(diff-bend):0)/60+1)*1.25;
   const closeRight=split?width/2-14:width-23;
   const closeLeft=56, closeBottom=closeTop+183;
   const halfX=span*(closeRight-closeLeft)/(closeBottom-closeTop);
@@ -93,17 +108,18 @@ function drawMarsParallax({canvas, axes, dot, text, shape, fraction},chart,night
   shape("rect",{x:closeLeft,y:closeTop,width:closeRight-closeLeft,height:closeBottom-closeTop},clip);
   const group=shape("g",{"clip-path":"url(#parallax-close)"},svg);
   for (const [visible,s,m,d,color,dash,series] of [
-    [rawOn,r.star_direction,r.mars_direction,distance(r),raw,"","raw"],
-    [correctedOn,night.stars[r.hip].direction,origin,r.corrected_arcsec,corrected,"6 3","corrected"]
+    [rawOn,r.star_direction,r.mars_direction,recorded,raw,"","raw"],
+    [correctedOn,motion?night.stars[r.hip].direction:r.star_direction,
+      motion?origin:r.mars_direction,adjusted,corrected,"6 3","corrected"]
   ]) {
     if (!visible) continue;
     const coords=marsDistanceArc(s,m,d,3*Math.max(halfX,span)).map(project);
     const arc=shape("polyline",{points:coords.map(([a,b])=>close.x(a)+","+close.y(b)).join(" "),
       fill:"none",stroke:color,"stroke-width":2.4,"stroke-dasharray":dash,"data-arc":series},group);
-    shape("title",{},arc,r.star+" · "+series+" distance "+d.toFixed(1)+"″");
+    shape("title",{},arc,r.star+" · "+(series==="raw"?"recorded":correction)+" · "+d.toFixed(1)+"″");
     const [a,b]=project(m);
     const mark=dot(group,close.x(a),close.y(b),series==="raw"?4.7:2.4,
-      {fill:series==="raw"?"white":blue,stroke:blue,"stroke-width":1.5},"DE441 · "+(series==="raw"?"reading epoch":"reference epoch"));
+      {fill:series==="raw"?"white":blue,stroke:blue,"stroke-width":1.5},"DE441 · "+(series==="corrected" && motion?"reference epoch":"reading epoch"));
     mark.setAttribute("data-epoch",series);
   }
   const left=split?width/2+50:56;
@@ -133,8 +149,8 @@ function drawMarsParallax({canvas, axes, dot, text, shape, fraction},chart,night
         ylabel:ecliptic?"North latitude (°)":"",
         xtick:v=>v.toFixed(3),ytick:v=>ecliptic?v.toFixed(3):v===0?"Evening":v===1?"Dawn":""});
     positions.forEach((p,i)=>{
-      if (p.series==="printed" && !rawOn && p.epoch!==0) return;
-      if (p.series!=="printed" && !correctedOn) return;
+      if (p.series==="printed" && motion && !original && p.epoch!==0) return;
+      if (p.series!=="printed" && !motion) return;
       const x=field.x(p.degrees), y=field.y(ecliptic?p.latitude_deg:p.epoch);
       const label=p.clock+" · "+(p.basis || p.series)+" · "+p.degrees.toFixed(5)+"°";
       if (p.series==="printed") {
@@ -146,9 +162,9 @@ function drawMarsParallax({canvas, axes, dot, text, shape, fraction},chart,night
         shape("title",{},mark,label);
       }
     });
-    text(svg,18,top+230,rawOn?"Circles · printed evening and dawn positions":"Open circle · printed evening reference");
-    if (correctedOn) text(svg,18,top+247,ecliptic?"Square · four-day rate    Diamond · worksheet rate":"Square · dawn after subtracting the bracketing rate");
-    if (ecliptic && correctedOn) text(svg,18,top+263,"Only longitude is adjusted for motion.");
+    text(svg,18,top+230,original || !motion?"Circles · printed evening and dawn positions":"Open circle · printed evening reference");
+    if (motion) text(svg,18,top+247,ecliptic?"Square · four-day rate    Diamond · worksheet rate":"Square · dawn after subtracting the bracketing rate");
+    if (ecliptic && motion) text(svg,18,top+263,"Only longitude is adjusted for motion.");
     top+=271;
   }
   return svg;

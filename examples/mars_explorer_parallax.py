@@ -8,6 +8,7 @@ import mars_parallax_1583 as early
 import mars_parallax_1587 as late
 from mars_parallax_1583_extension import extend_sky
 from mars_select import clean
+from refraction_tables import COLD
 
 
 STAR_NAMES = {
@@ -93,6 +94,7 @@ def worksheet_intervals(db, results):
 
 def parallax_dataset(db, worksheet_results):
     nights = {}
+    stellar_refraction = late.tycho_table()
     first = late.read("mars-parallax-1583-readings.csv") + late.read(
         "mars-parallax-1583-extension.csv"
     )
@@ -140,6 +142,12 @@ def parallax_dataset(db, worksheet_results):
                         geocentric_arcsec=geo,
                         corrected_arcsec=round(float(Fraction(exact)) - motion, 4),
                         refraction_arcsec=round(item["refraction"], 3),
+                        cold_refraction_arcsec=round(
+                            sky.distance(jd, hip, air=COLD) - item["geocentric"], 3
+                        ),
+                        tycho_refraction_arcsec=round(
+                            sky.distance(jd, hip, air=stellar_refraction) - item["geocentric"], 3
+                        ),
                         modern_projected_arcsec=round(item["modern"], 3),
                         historical_projected_arcsec=round(item["tycho"], 3),
                         mars_direction=direction(sky.planet(jd)[0], jd),

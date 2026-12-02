@@ -53,6 +53,23 @@ class MarsExplorerTests(unittest.TestCase):
                 <= timed
             )
 
+    def test_refraction_presets_match_the_1587_study_at_a_low_altitude(self):
+        import mars_explorer as explorer
+        import mars_parallax_1587 as study
+        from refraction_tables import COLD, STANDARD
+
+        sky = study.Sky()
+        source = study.read("mars-parallax-readings.csv")[0]
+        night = json.loads(explorer.OUTPUT.read_text())["parallax"][source["julian_date"]]
+        row = next(r for r in night["readings"] if r["id"] == source["id"])
+        for column, air in (
+            ("refraction_arcsec", STANDARD),
+            ("cold_refraction_arcsec", COLD),
+            ("tycho_refraction_arcsec", study.tycho_table()),
+        ):
+            reference = study.evaluate(sky, [source], air=air)[0]["refraction"]
+            self.assertAlmostEqual(row[column], reference, delta=0.00051)
+
     def test_motion_removed_from_same_star_at_common_nightly_epoch(self):
         import mars_explorer as explorer
 
@@ -106,6 +123,18 @@ class MarsExplorerTests(unittest.TestCase):
                     delta=0.0001,
                 )
                 if r["id"] in published:
+                    source = published[r["id"]]
+                    self.assertAlmostEqual(
+                        r["refraction_arcsec"], float(source["refraction_arcsec"]), delta=0.501
+                    )
+                    if (
+                        min(
+                            float(source[k])
+                            for k in ("computed_altitude_degrees", "star_altitude_degrees")
+                        )
+                        > 21
+                    ):
+                        self.assertEqual(r["tycho_refraction_arcsec"], 0)
                     self.assertAlmostEqual(
                         r["geocentric_arcsec"],
                         float(published[r["id"]]["geocentric_arcmin"]) * 60,

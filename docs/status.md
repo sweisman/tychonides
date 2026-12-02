@@ -902,6 +902,6 @@ The [catalog release notes](../CHANGELOG.md) describe each release.
 
 ## Next up
 
-The Mars explorer now links the [1595 orbital geometry](mars-explorer.html?view=sky&geometry=native), [withheld opposition predictions](mars-explorer.html?view=oppositions&model=withheld&quantity=difference), and [diurnal star-distance measurements](mars-explorer.html?view=parallax) to the source records. Observing-site geometry and clock sensitivity are further steps in the [visualization plan](visualization-plan.md).
+The [Mars parallax explorer](mars-explorer.html?view=parallax) lets readers compare Tycho’s fixed-star refractions and two Bennett atmospheres at each recorded hour. Next, compare the evening and dawn means for the same star, starting with Elnath on November 25, 1582. Show the measured change, Mars’s motion, differential refraction, and the remaining shift alongside the expected parallax for each adopted distance. The published pair tables and clock checks supply the comparison. [1582–83 measurements](mars-parallax-1583.md) · [1587 session pairs](mars-parallax-1587.md#pairs-of-sessions) · [Visualization plan](visualization-plan.md)
 
 The [research program](research-plan.md) records the original 18 comparisons, the follow-up studies, and the wider scientific objectives.

@@ -37,10 +37,18 @@ title: Mars catalog explorer
       <label id="date-control">Julian date<select id="date"></select></label>
       <label id="night-control" hidden>Night beginning (Julian)<select id="night"></select></label>
       <label id="hip-control" hidden>Reference star<select id="hip"></select></label>
-      <label id="motion-control" hidden>Star distances<select id="motion">
-        <option value="both">Raw and motion removed</option><option value="raw">Raw</option>
-        <option value="corrected">Motion removed</option>
-      </select></label>
+      <fieldset class="mx-checks" id="corrections-control" hidden>
+        <legend>Timed star distances</legend>
+        <label><input id="motion" type="checkbox" checked> Remove Mars’s motion</label>
+        <label><input id="refraction" type="checkbox"> Remove atmospheric refraction</label>
+        <label><input id="original" type="checkbox" checked> Overlay original readings</label>
+      </fieldset>
+      <fieldset class="mx-checks" id="air-control" hidden>
+        <legend>Refraction model</legend>
+        <label><input name="air" type="radio" value="tycho"> Tycho’s fixed-star table</label>
+        <label><input name="air" type="radio" value="standard" checked> Bennett · 10 °C, 1010 hPa</label>
+        <label><input name="air" type="radio" value="cold"> Bennett · −10 °C, 1030 hPa</label>
+      </fieldset>
       <label id="sky-model-control" hidden>Sky overlay<select id="sky-model">
         <option value="both">Keplerian path and JPL DE441</option><option value="modern">Keplerian path</option>
         <option value="de441">JPL DE441 at study epochs</option><option value="log">Log positions only</option>

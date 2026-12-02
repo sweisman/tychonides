@@ -277,8 +277,8 @@ function marsCharts({shape, fraction, dateLabel, data, pick}) {
     }
     return svg;
   }
-  function parallax(chart,night,readings,selected,mode) {
-    return drawMarsParallax({canvas,axes,dot,text,shape,fraction},chart,night,readings,selected,mode);
+  function parallax(chart,night,readings,selected,settings) {
+    return drawMarsParallax({canvas,axes,dot,text,shape,fraction},chart,night,readings,selected,settings);
   }
   return {sky,skyRows,orbitRows,campaign,campaignRows,parallax};
 }

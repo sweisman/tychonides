@@ -42,3 +42,24 @@ test("Dawn moves back toward the evening coordinate under each historical rate",
     }
   }
 });
+
+test("Motion and differential refraction can be removed independently at the recorded epoch", () => {
+  for (const night of Object.values(parallax)) for (const r of night.readings) {
+    const [n,d=1]=r.observed_exact_arcsec.split("/").map(Number), recorded=n/d;
+    for (const motion of [false,true]) for (const air of ["none","standard","cold","tycho"]) {
+      const bend={none:0,standard:r.refraction_arcsec,cold:r.cold_refraction_arcsec,tycho:r.tycho_refraction_arcsec}[air];
+      const result=context.marsParallaxDistance(r,recorded,{motion,air});
+      assert.equal(result.bend,bend);
+      assert.ok(Math.abs(result.adjusted-(recorded-(motion?r.motion_arcsec:0)-bend))<=0.000051,r.id);
+    }
+  }
+});
+
+test("The November 25 Elnath sessions reproduce the published +57″ change of refraction", () => {
+  const readings=parallax["1582-11-25"].readings;
+  const mean=session=>{
+    const rows=readings.filter(r=>r.session===session);
+    return rows.reduce((s,r)=>s+r.refraction_arcsec,0)/rows.length;
+  };
+  assert.equal(Math.round(mean("second")-mean("first")),57);
+});
