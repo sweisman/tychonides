@@ -12,6 +12,8 @@ the Sun, Moon, other planets, comets, fixed stars, and the new star of 1572,
 along with the calculations and instrument records that give them context.
 [Full log coverage](../../docs/data-sources.md#full-log-coverage)
 
+The [Mars explorer](../../docs/mars-explorer.html) opens a selection from 1595 in the browser. Select a declination, a star distance, or a reduced longitude to see its catalog record and printed page.
+
 ## Download
 
 Release **tychonides-1.4.8** provides the verified catalog as GitHub Release

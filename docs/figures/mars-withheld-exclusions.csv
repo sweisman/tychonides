@@ -1,0 +1,85 @@
+opposition,source_id,printed_page,longitude_id,longitude_expression,longitude_degrees_exact,role,epoch_id,epoch_expression,selection_date,reason
+I,tycho-oo-10,85,assertion-v10-9d0671470bb160f7823c,6.47 ♊,4007/60,reduction,,,1580-11-17,nominal noon
+I,tycho-oo-10,86,assertion-v10-99dffa47f462bca4ea21,0.2 ♊,1801/30,reduction,,,1580-12-10,nominal noon
+I,tycho-oo-10,85,assertion-v10-ae8decf44e9e76b2b299,0.5 ♊,721/12,reduction,,,1580-12-10,nominal noon
+I,tycho-oo-10,85,assertion-v10-f0e003c85866a1a530fb,0.15 ♊,241/4,reduction,,,1580-12-10,nominal noon
+I,tycho-oo-10,88,assertion-v10-812291e91e08939c9b31,1.20′ ♊,184/3,reduction,,,1580-12-24,nominal noon
+II,tycho-oo-10,197,assertion-v10-efa589a4f3e156ef59a4,17° 27′ 12″` ♋,8059/75,reduction,assertion-v10-6107f6638cdeab627357,7¼,1582-12-27,"nominal noon, hour label open"
+II,tycho-oo-10,198,assertion-v10-0442a61ec47acfcb5e8c,16 47` ♋,6407/60,reduction,assertion-v10-f029b6b257ff135b1287,11½,1582-12-28,date of a calculated mean opposition
+II,tycho-oo-10,199,assertion-v10-ede656f5a822029865f9,16° 49′ 32` ♋,96143/900,reduction,assertion-v10-1148847d6674deb90f41,H. 11 M. `39¼,1582-12-28,date of a calculated mean opposition
+II,tycho-oo-10,199,assertion-v10-f3894f19db8512d09a2f,16 47 56` ♋,96119/900,reduction,assertion-v10-ed89658150112f988304,11.1′,1582-12-28,date of a calculated mean opposition
+II,tycho-oo-10,197,assertion-v10-b2b03bef8868767e4b23,16 0½` ♋,12721/120,reduction,,,1582-12-30,nominal noon
+III,tycho-oo-10,384,assertion-v10-bae21bed003bf65012de,27 30 11 ♌,531011/3600,reduction,,,1585-01-14,nominal noon
+III,tycho-oo-10,388,assertion-v10-78cdc31e97b4ab0728c5,24 47¼ ♌,11583/80,reduction,,,1585-01-22,nominal noon
+III,tycho-oo-10,388,assertion-v10-cb010f1c8848c748a8d1,24° 47′ 16″ ♌,130309/900,reduction,,,1585-01-22,nominal noon
+III,tycho-oo-10,388,assertion-v10-7d96dbed7d8f79f831f9,24 7¼ ♌,34589/240,reduction,,,1585-01-24,nominal noon
+III,tycho-oo-10,387,assertion-v10-e87fcb3b778a44df39dd,24° 7′ 34″ ♌,259427/1800,reduction,,,1585-01-24,nominal noon
+III,tycho-oo-10,390,assertion-v10-f429946947b84dc75d8d,23 34 ♌,4307/30,adopted_value,,,1585-01-31,date of a calculated mean opposition
+IV,tycho-oo-11,181,assertion-v11-2562d51b2c6fea94e901,3° 5′ 57″ ♎,219719/1200,reduction,,,1587-01-10,nominal noon
+IV,tycho-oo-11,184,assertion-v11-24118b269c619c507788,25° 10′ 20″ ♍,31531/180,reduction,assertion-v11-b0759f7ff5c4b2300d48,19^h^ 10^m^,1587-03-07,date of a calculated mean opposition
+V,tycho-oo-11,333,assertion-v11-28b813949581cbf2c2ef,4° 43′ 19″ ♏,772999/3600,reduction,,,1589-04-13,nominal noon
+V,tycho-oo-11,334,assertion-v11-bcd7c333371803d2d751,4° 30′ 49″ ♏,772249/3600,reduction,,,1589-04-14,date of a calculated mean opposition
+V,tycho-oo-11,334,assertion-v11-dc23fcb8183e14ccfb4c,4° 24′ 33″ ♏,257291/1200,reduction,,,1589-04-14,date of a calculated mean opposition
+V,tycho-oo-11,334,assertion-v11-f4d41da404b7c19ed1a2,4° 24½′ ♏,25729/120,reduction,assertion-v11-a1edeea9a8c045f3904c,6^h^ 22⅚^m^,1589-04-14,date of a calculated mean opposition
+V,tycho-oo-11,333,assertion-v11-c26ccc74b1b80543dfd4,3° 58′ 21″ ♏,85589/400,reduction,,,1589-04-15,nominal noon
+V,tycho-oo-11,333,assertion-v11-1fd06477cb62bdc904a0,2° 10′ 5″ ♏,152761/720,reduction,,,1589-04-20,nominal noon
+V,tycho-oo-11,335,assertion-v11-68051812399fda78840a,27° 7⅓′ ♎,18641/90,reduction,,,1589-05-06,nominal noon
+VI,tycho-oo-12,140,assertion-v12-26a82b99670d2d524349,2° 15⅙′ ♑,98011/360,reduction,,,1591-04-29,nominal noon
+VI,tycho-oo-12,140,assertion-v12-6665d149c230bae9695d,2° 24′ 27″ ♑,108963/400,reduction,,,1591-05-12,nominal noon
+VI,tycho-oo-12,140,assertion-v12-6a505cbb4a9a1b26918e,2° 20′ ♑,817/3,reduction,,,1591-05-14,nominal noon
+VI,tycho-oo-12,141,assertion-v12-5b8535643caac637abd2,1° 34¾′ ♑,65179/240,reduction,,,1591-05-19,nominal noon
+VI,tycho-oo-12,141,assertion-v12-98f3996e7476fc9f25fa,1° 15′ 48″ ♑,81379/300,reduction,,,1591-05-21,nominal noon
+VI,tycho-oo-12,142,assertion-v12-ef2d3f1c264a8c329347,0° 40⅓′ ♑,48721/180,reduction,,,1591-05-24,nominal noon
+VI,tycho-oo-12,142,assertion-v12-3122dfe293a768234e36,29° 30⅓′ ♐,48511/180,reduction,,,1591-05-29,nominal noon
+VI,tycho-oo-12,150,assertion-v12-0378a570b318339ac30e,26° 37′ 42″ ♐,159977/600,reduction,,,1591-06-08,date of a calculated mean opposition
+VI,tycho-oo-12,151,assertion-v12-b7bd2546d74f84f0c799,26° 37′ 42″ ♐,159977/600,reduction,assertion-v12-115d36490f275bfb1bdc,13^h^ 18^m^,1591-06-08,date of a calculated mean opposition
+VI,tycho-oo-12,143,assertion-v12-280826c7d08520c32778,25° 43½′ ♐,10629/40,reduction,,,1591-06-11,nominal noon
+VI,tycho-oo-12,148,assertion-v12-392531748407e9c9797e,25° 38′ ♐,7969/30,reduction,,,1591-06-11,nominal noon
+VI,tycho-oo-12,149,assertion-v12-8cf99e1043567b05427b,25° 39′ ♐,5313/20,reduction,,,1591-06-11,nominal noon
+VI,tycho-oo-12,143,assertion-v12-013a7e92602f82519fa2,25° 25⅔′ ♐,47777/180,reduction,,,1591-06-12,nominal noon
+VI,tycho-oo-12,144,assertion-v12-245732594e8836e6f0da,21° 12⅓′ ♐,47017/180,reduction,,,1591-06-28,nominal noon
+VI,tycho-oo-12,149,assertion-v12-58195a88f63bc32a5d26,21° 9′ 48″ ♐,78349/300,reduction,,,1591-06-28,nominal noon
+VI,tycho-oo-12,144,assertion-v12-6760c5fd2ab17c2525e2,20° 8′ ♐,3902/15,reduction,,,1591-07-16,nominal noon
+VII,tycho-oo-12,291,assertion-v12-5c5b778a6db75d556ca1,17° 45¾′ ♓,27821/80,reduction,assertion-v12-364dd1fbbf7922a38cbe,14^h^ 0^m^,1593-07-21,1593 collected positions with separate date and clock conventions
+VII,tycho-oo-12,291,assertion-v12-b7c104bbbe82b2afbc83,17° 51⅓′,31307/90,reduction,assertion-v12-4ad6e83831b168a2d1f3,13 40,1593-07-24,1593 collected positions with separate date and clock conventions
+VII,tycho-oo-12,291,assertion-v12-40755103ef48662a8a87,17° 39½′,41719/120,reduction,assertion-v12-fe845c49bc1f5b042cc1,13 45,1593-07-30,1593 collected positions with separate date and clock conventions
+VII,tycho-oo-12,291,assertion-v12-ff74ce13b52b463e68fe,16° 7½′,2769/8,reduction,assertion-v12-ee4af4820ae1f0b70760,13 45,1593-08-10,1593 collected positions with separate date and clock conventions
+VII,tycho-oo-12,291,assertion-v12-095c99f5e5894f825eba,14° 29′ 5″,248029/720,reduction,assertion-v12-e6ab719b2edd248ee6e1,13 0,1593-08-17,1593 collected positions with separate date and clock conventions
+VII,tycho-oo-12,291,assertion-v12-3ce9cb463e1fc5672a9c,13° 44′ 0″,5156/15,reduction,assertion-v12-9dcd0b2a5216280408c6,13 0,1593-08-20,1593 collected positions with separate date and clock conventions
+VII,tycho-oo-12,291,assertion-v12-29ea0a79b64a6671b08b,13° 26′ 30″,41213/120,reduction,assertion-v12-f16bd831d876211119d0,12 30,1593-08-21,1593 collected positions with separate date and clock conventions
+VII,tycho-oo-12,291,assertion-v12-0fec23284c77d1b68084,13° 10′ 15″,82361/240,reduction,assertion-v12-13cbeec5de384dac72af,12 20,1593-08-22,1593 collected positions with separate date and clock conventions
+VII,tycho-oo-12,289,assertion-v12-5d4b721c9e5cc799a1ce,13° 10¼′ ♓,82361/240,reduction,assertion-v12-4f5828f11caafa80f461,0⅓^h^,1593-08-22,"nominal noon, hour label open"
+VII,tycho-oo-12,291,assertion-v12-786ce100e0ed1e13b90e,12° 54′ 20″,61723/180,reduction,assertion-v12-5ab807975418bc910977,11 0,1593-08-23,1593 collected positions with separate date and clock conventions
+VII,tycho-oo-12,291,assertion-v12-7cb6c93380539df4ed35,12° 41⅔′ ♓,12337/36,reduction,assertion-v12-a43181d6ed5ae807eed7,5^h^ 4^m^,1593-08-24,date of a calculated mean opposition
+VII,tycho-oo-12,290,assertion-v12-a31fd62a20afc5980f4e,12° 37′ 50″ ♓,123347/360,reduction,assertion-v12-d2c9e674983cb800ccea,10½^h^,1593-08-24,date of a calculated mean opposition
+VII,tycho-oo-12,291,assertion-v12-c2b87ea71b2371907177,12° 37′ 50″,123347/360,reduction,assertion-v12-6b6b65d7c2449822e8ab,10 30,1593-08-24,date of a calculated mean opposition
+VII,tycho-oo-12,290,assertion-v12-dd354b6b06d00dbfd2e3,12° 40′ 15″ ♓,82241/240,reduction,assertion-v12-2b0554bd4ecf800ce630,11^h^ 0^m^,1593-08-24,date of a calculated mean opposition
+VII,tycho-oo-12,291,assertion-v12-0a647639f401e3a9b80d,11° 15′ 25″,49141/144,reduction,assertion-v12-40c0492645067dff6685,10 20,1593-08-29,1593 collected positions with separate date and clock conventions
+VIII,tycho-oo-12,443,assertion-v12-20db458f540ce93400c1,24⅓° ♉,163/3,reduction,,,1595-09-07,nominal noon
+VIII,tycho-oo-12,443,assertion-v12-e804babe099a9bca3e7c,24½° ♉,109/2,reduction,,,1595-09-07,nominal noon
+VIII,tycho-oo-12,444,assertion-v12-0e7a226dafa92c0715fd,26° 7′ 13″ ♉,202033/3600,reduction,,,1595-09-18,nominal noon
+VIII,tycho-oo-12,445,assertion-v12-059112b0c0b9680ae17c,26° 6½′ ♉,6733/120,reduction,assertion-v12-a34dc2b7c78cca0e06f2,4^h^,1595-09-30,"nominal noon, hour label open"
+VIII,tycho-oo-12,446,assertion-v12-f9c426621027d177597c,23° 52½′ ♉,431/8,reduction,,,1595-10-12,nominal noon
+VIII,tycho-oo-12,447,assertion-v12-e12465198fe70aae5c47,19° 52′ 0″ ♉,748/15,reduction,,,1595-10-25,nominal noon
+VIII,tycho-oo-12,453,assertion-v12-f9acb381e9dd52684f3f,18° 51¼′ ♉,2345/48,reduction,assertion-v12-8a4ed212c7235b343ee0,12⅓^h^,1595-10-27,apparent intermediate before the printed parallax correction
+VIII,tycho-oo-12,455,assertion-v12-dd8eae8af843ce0ec9d4,17° 56′ 5″ ♉,34513/720,reduction,assertion-v12-5dfc4826bb47c15f72a9,21^h^ 46^m^,1595-10-29,date of a calculated mean opposition
+VIII,tycho-oo-12,453,assertion-v12-f886040087c54dd7a9b1,17° 56½′ ♉,5753/120,reduction,assertion-v12-c6883a568e5b87ca1314,21^h^ 50^m^,1595-10-29,date of a calculated mean opposition
+VIII,tycho-oo-12,457,assertion-v12-7942d36656cb182ba466,10° 26′ 16″ ♉,18197/450,reduction,,,1595-12-06,nominal noon
+VIII,tycho-oo-12,457,assertion-v12-f97d7c000c8cfd6baaee,10° 25′ 35″ ♉,29107/720,reduction,,,1595-12-06,nominal noon
+VIII,tycho-oo-12,460,assertion-v12-e00be0eb9c39612baf0e,12° 39′ 45″ ♉,3413/80,reduction,,,1595-12-23,nominal noon
+IX,tycho-oo-13,111,assertion-v13-e833f80e3399a4880dfe,5° 24 M. of ♋,477/5,reduction,,,1597-12-06,nominal noon
+IX,tycho-oo-13,112,assertion-v13-387a93f1fec92debbd3f,3 49 ♋³,5629/60,adopted_value,,,1597-12-10,nominal noon
+IX,tycho-oo-13,154,assertion-v13-268177fcc6839bc50269,2° 29′ ♋,5549/60,reduction,assertion-v13-e866513996709b82f114,H. 13 M. 35 p.m.,1597-12-13,date of a calculated mean opposition
+IX,tycho-oo-13,151,assertion-v13-55e2b8c5e402cbc1f461,2 Gr. 28 Mi. ♋,1387/15,reduction,assertion-v13-a0368c4afffaf6856f89,13 hours Mi. 26 p. M.,1597-12-13,date of a calculated mean opposition
+IX,tycho-oo-13,151,assertion-v13-b7e8a3655b368fa99508,0° 31½′ ♋,3621/40,reduction,,,1597-12-18,nominal noon
+X,tycho-oo-13,181,assertion-v13-09fe614b2129fb982808,18° 9′ 12″ ♌,20723/150,reduction,,,1599-12-13,morning window
+X,tycho-oo-13,181,assertion-v13-c46241ff6066c62cd2b6,18 14 39,165893/1200,reduction,,,1599-12-14,morning window
+X,tycho-oo-13,219,assertion-v13-4e98d2b8c99b6bcaa0a9,17 29 47 ♌,494987/3600,reduction,,,1600-01-01,preceding night window
+X,tycho-oo-13,219,assertion-v13-f5a7a6bb7fb86c4b3527,16 43 3 ♌,54687/400,reduction,,,1600-01-05,morning window
+X,tycho-oo-13,221,assertion-v13-4964e4f607dbd7636300,8° 19′ ♌,7699/60,adopted_value,assertion-v13-6f975038eb8c93666501,H. 9 M. 40 P.M.,1600-01-19,derived opposition
+X,tycho-oo-13,220,assertion-v13-f1e7fff86d63e17476bc,12 5 25 ♌,19021/144,reduction,,,1600-01-20,preceding night window
+X,tycho-oo-13,221,assertion-v13-0368d5f685ecd8f2097b,11 24 30 ♌,15769/120,adopted_value,,,1600-01-22,component clocks
+X,tycho-oo-13,224,assertion-v13-a500730c99507183f0eb,♋ 29° 14′ 46″,214643/1800,reduction,,,1600-03-02,repeated in the March summary
+X,tycho-oo-13,224,assertion-v13-2750cf22560f51d2fbad,28 57 4,26764/225,reduction,,,1600-03-09,repeated in the March summary
+X,tycho-oo-13,224,assertion-v13-ffd14d480c836a0b7126,29 12 30,2861/24,reduction,,,1600-03-15,repeated in the March summary
+X,tycho-oo-13,224,assertion-v13-0f13396c0aec379a48af,29 17 53,429473/3600,reduction,,,1600-03-16,repeated in the March summary

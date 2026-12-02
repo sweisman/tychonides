@@ -1,0 +1,41 @@
+---
+layout: default
+title: Mars catalog explorer
+---
+<link rel="stylesheet" href="../assets/mars-explorer.css">
+<main id="mars-explorer" class="mars-explorer">
+  <h1>Mars catalog explorer</h1>
+  <p>Explore 16 dates from Tycho’s 1595 campaign in the <span id="catalog-version">Tychonides catalog</span>. Select a point to see what the observers recorded, how they used it, and where it appears in the log.
+    <a id="october" href="?view=longitudes&amp;id=assertion-v12-8fad832b40a7dee4ed8d">Open the October 25 two-star calculation</a>.</p>
+  <p id="loading" role="status">Loading the observations…</p>
+  <noscript><p>Enable JavaScript to use the interactive plot. The <a href="mars-1595-measurements.html">measurement study</a> includes the same observations and calculations.</p></noscript>
+  <section id="workspace" hidden aria-label="Explore the observations">
+    <div class="mx-controls">
+      <label>Plot<select id="view">
+        <option value="declinations">Mars declination</option>
+        <option value="distances">Star-distance differences</option>
+        <option value="longitudes">Reduced Mars longitude</option>
+      </select></label>
+      <label>Julian date<select id="date"></select></label>
+      <label id="star-control">Reference star<select id="star"></select></label>
+      <label id="series-control">Readings<select id="series">
+        <option value="">All timed distances</option><option value="linked">Longitude series</option>
+        <option value="other">Other series</option><option value="qualified">Qualified readings</option>
+      </select></label>
+      <button id="reset" type="button">Reset view</button>
+    </div>
+    <h2 id="plot-title"></h2>
+    <p class="mx-caption" id="plot-note"></p>
+    <div id="chart"></div>
+    <div class="mx-plot-footer"><span id="count" role="status"></span>
+      <span><button type="button" id="download">Download rows</button> <button type="button" id="save-chart">Save plot</button></span>
+    </div>
+    <label id="pick-label">Selected record<select id="pick"></select></label>
+    <div id="detail"></div>
+  </section>
+  <p class="mx-sources"><a href="mars-1595-measurements.html">Measurement study</a> ·
+    <a href="mars-apparent-motion.html">1595 longitude track</a> ·
+    <a href="../resources/catalog/">Full catalog download</a> ·
+    <a href="figures/mars-explorer.json">Explorer data</a></p>
+</main>
+<script defer src="../assets/mars-explorer.js"></script>

@@ -1,0 +1,31 @@
+.mars-explorer { --ink: #253c4c; --sea: #176b78; --line: #cbd5d9; }
+.mars-explorer [hidden] { display: none !important; }
+.mars-explorer h2 { margin-top: 1.5rem; }
+.mx-controls, .mx-plot-footer { display: flex; flex-wrap: wrap; align-items: end; gap: .65rem 1rem; }
+.mx-controls { margin: 1.4rem 0; padding: 1rem; background: #f3f6f6; border: 1px solid var(--line); border-radius: 4px; }
+.mars-explorer label { display: grid; gap: .3rem; font-weight: 600; color: var(--ink); font-size: .92rem; }
+.mars-explorer select, .mars-explorer button { font: inherit; color: var(--ink); border: 1px solid #99a9af; border-radius: 4px; background: white; padding: .4rem .55rem; min-height: 2.35rem; max-width: 100%; }
+.mars-explorer button { cursor: pointer; }
+.mars-explorer button:hover, .mars-explorer button:focus-visible { background: #eaf3f3; border-color: var(--sea); }
+.mars-explorer button:disabled { opacity: .5; cursor: default; }
+.mx-caption, .mx-plot-footer, .mx-sources { font-size: .9rem; }
+.mx-plot-footer { justify-content: space-between; align-items: center; margin: .4rem 0 1.2rem; }
+#chart svg { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 4px; }
+#chart circle { cursor: pointer; }
+#pick-label { margin: 1rem 0; }
+#pick { width: 100%; }
+#detail { border-left: 3px solid var(--sea); padding: .25rem 0 .25rem 1rem; overflow-wrap: anywhere; }
+#detail h3:first-child { margin-top: .3rem; }
+#detail dl { display: grid; grid-template-columns: minmax(7rem, max-content) minmax(0, 1fr); column-gap: 1rem; row-gap: .3rem; margin: .6rem 0; }
+#detail dl dt, #detail dl dd { margin: 0; padding: 0; font-style: normal; }
+#detail summary { cursor: pointer; font-weight: 600; }
+#detail details { margin: .65rem 0; }
+.mx-sources { border-top: 1px solid var(--line); padding-top: .85rem; margin-top: 1.5rem; }
+@media (max-width: 580px) {
+  .mx-controls { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); padding: .65rem; }
+  .mx-controls label { min-width: 0; }
+  .mx-controls label:first-child, #series-control { grid-column: 1 / -1; }
+  .mx-controls select { width: 100%; min-width: 0; }
+  #detail dl { display: block; }
+  #detail dl dt { margin-top: .5rem; }
+}

@@ -19,7 +19,7 @@ assumptions and uncertainty, without passing judgment on the author or model.
 | Observation catalog | Source-linked measurements and calculations from [Tycho’s four logs](data-sources.md#full-log-coverage), seven supplementary historical books, and modern optical collections. |
 | Mars apparent motion and geometry | [The 1595 retrograde passage](mars-apparent-motion.md) compares 21 reductions on 16 dates with four model geometries and a modern ephemeris, including station dates, retrograde span, and model-relative distances. [The oppositions of 1580 to 1600](mars-oppositions.md) repeat the comparison under the same rules. |
 | Historical model comparison | The 1595 study includes a geometry comparison at a common opposition longitude. [Every table and ephemeris prediction printed in the logs](printed-predictions.md) is compared with the log and a modern ephemeris. [Ursus’s construction](ursus.md) examines which quantities his text and instrument supply for a dated prediction. |
-| Interactive visualization | Linked views of planetary geometry, observed directions, predictions and residuals. |
+| Interactive visualization | The [1595 Mars explorer](mars-explorer.html) links observed directions, predictions, and differences to the dated source records. Orbital geometry and sky views are planned. |
 | Kepler and opposition tables | [Three stellar reductions and ten oppositions](mars-opposition-reductions.md) trace measured star distances, the log’s mean Sun, and the true Sun in Longomontanus’s table. |
 | Mars, Jupiter, and Saturn parallax | [Historically recorded and modern corrections](planetary-parallax-comparisons.md), with diurnal-parallax sensitivity and orbital triangulation as separate research questions. |
 | Mercury and Venus parallax | [Historical reductions and the 1590 Venus experiment](mercury-venus-parallax.md), with historical and modern distance and refraction assumptions. |
@@ -47,8 +47,9 @@ logs and Riccioli’s table to put the effect of solar parallax in seconds.
 
 For Mars, the [opposition reconstructions](mars-opposition-reductions.md) and
 [six parallax reductions](mars-parallax-worksheets.md) follow the calculations
-at their stated epochs. Predictive comparisons will use documented historical
-parameters and reserve whole apparitions for evaluating refitted models.
+at their stated epochs. The [withheld-opposition study](mars-withheld.md) refits
+two epoch parameters from the other campaigns, then predicts the longitudes
+in the campaign held out.
 The [recovery experiments](planetary-parallax-recovery.md) quantify which shifts
 the observing times could resolve under declared error assumptions.
 
@@ -209,9 +210,10 @@ not establish suitability for astrometry or an independent observing event.
 
 ## Interactive planetary visualization
 
-A navigable sky-and-orbit explorer will link recorded observations, model
-geometry, predictions, and residuals, so that a selected point resolves to the
-same records as the analysis export. The [visualization plan](visualization-plan.md)
+The [catalog explorer](mars-explorer.html) links Mars’s 1595 declinations,
+star-distance comparisons, and reduced longitudes to the records behind the
+exported values. Orbital geometry and an observer’s sky view are the next
+stages. The [visualization plan](visualization-plan.md)
 gives its design references, views and controls, integrity requirements, and
 development order. Visualization work follows the data and model dependencies.
 

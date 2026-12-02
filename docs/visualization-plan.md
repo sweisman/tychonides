@@ -1,8 +1,15 @@
 # Interactive planetary visualization
 
-The interactive explorer is planned. This page sets out its references, views,
-and acceptance requirements. The [research program](research-plan.md) places it
-among the other milestones, and the [status page](status.md) records progress.
+The [Mars explorer](mars-explorer.html) opens the reviewed 1595 campaign. It plots
+worksheet declinations, reduced longitudes, and differences between timed star distances
+and modern apparent separations. A selected point leads to the source record, printed
+page, and related calculations. Dates and filters can be shared in the address bar.
+Each view downloads as a plot and as a table. The following plan covers broader views.
+
+The explorer uses the [measurement study’s records](mars-1595-measurements.md),
+the [published longitude comparisons](figures/mars-1595-results.csv), and source
+page links and clocks from the SQLite release. To regenerate the browser data,
+run `python examples/mars_explorer.py --catalog downloads/tychonides.sqlite`.
 
 Use [the Tychosium](https://ts.tychos.space/) as an interaction reference for a navigable astronomical simulation. Tychonides will connect that style of exploration to its own independently specified models and validated observations. Implementation technology and detailed screen design remain open.
 

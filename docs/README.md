@@ -1,10 +1,8 @@
 # Documentation
 
-Tychonides provides a downloadable research catalog and its first studies: a
-model comparison for the 1595 Mars retrograde passage and comparisons of
-historical and modern planetary parallax and refraction corrections. Historical
-prediction engines, parallax feasibility tests, the aberration study, and the
-interactive explorer are planned. Start with the route that matches your purpose.
+Tychonides connects historical observations with the calculations made from them.
+Browse the [Mars explorer](mars-explorer.html) to follow individual readings to the
+printed pages, or use the study directory to find a historical question.
 
 ## Where the Project Stands
 
@@ -56,6 +54,7 @@ the extraction pipeline.
 | [Longomontanus’s 778 stars](longomontanus-stars.md) | Match the entries in both historical catalogs and compare the directions and magnitude classes. |
 | [Mars reverses direction in 1595](mars-apparent-motion.md) | Four orbital geometries, Tycho’s Mars reductions, and reproducible figures and residuals. |
 | [The measurements behind Mars’s 1595 track](mars-1595-measurements.md) | Trace the dated longitudes back to the star distances, clocks, and instruments in the observing log. |
+| [Withholding a Mars opposition](mars-withheld.md) | Compare Longomontanus’s published theory and epoch settings fitted on the other campaigns with the longitudes of the omitted campaign. |
 | [Ursus’s astronomical construction](ursus.md) | Follow a worked calculation and examine what his text and diagram specify for Mars. |
 | [Mars at the oppositions of 1580 to 1600](mars-oppositions.md) | A modern ephemeris, three historical constructions, and the table predictions printed in the logs, each measured from Tycho’s longitudes. |
 | [From star distances to the oppositions of Mars](mars-opposition-reductions.md) | Three stellar reductions and ten oppositions reconstructed from the logs and Longomontanus’s solar theory. |

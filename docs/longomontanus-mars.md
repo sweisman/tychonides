@@ -196,6 +196,10 @@ least semidiameter 631,000.
 
 ## The theory beside the logs
 
+The [withheld-opposition study](mars-withheld.md) repeats the longitude comparison
+after adjusting the mean longitude and apogee on nine observing campaigns at a
+time. It reports the differences on the tenth campaign separately.
+
 The rows fall in four sets that were fixed before any difference was computed.
 Rows of one date share a weight of one.
 
