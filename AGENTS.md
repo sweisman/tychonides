@@ -74,5 +74,8 @@ eligibility. The [research plan](docs/research-plan.md) defines future work.
   Explain the name Tychonides there only. Put coverage and planned acquisitions
   in the source inventory and scientific milestones in the research plan.
   State verification scope and interpretation limits plainly.
+- Group the study directory by historical question. Keep results and reproduction
+  details with each study, current priorities on the status page, dated updates
+  in the project history, and source audit evidence in the catalog record audits.
 - Code is AGPL-3.0-or-later. Project data contributions are CC0-1.0. Third-party
   source terms remain separate.

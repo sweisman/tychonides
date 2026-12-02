@@ -40,67 +40,19 @@ comparable longitudes decrease by either 1′ or 1½′.
 
 ## Available now
 
-The catalog brings together Tycho’s four observing logs, seven other historical
-books, and modern optical observations. Release 1.4.9 contains **711,480 quantities**.
-The SQLite download preserves the relationships among them. The CSV gives one
-row per quantity, with its source expression, interpretation, and units.
-[Search the catalog](resources/catalog/search.html) · [Explore Mars, 1580–1600](docs/mars-explorer.html) · [Download the catalog](resources/catalog/README.md#download) · [Sources and coverage](docs/data-sources.md)
-
-In the Mars explorer, follow four orbital constructions through the same night in 1595, compare predictions with one opposition withheld, or step through Tycho’s star distances to see how Earth’s rotation changes the direction of Mars from Uraniborg. [Orbital geometry](docs/mars-explorer.html?view=sky&geometry=native) · [Withheld oppositions](docs/mars-explorer.html?view=oppositions&model=withheld&quantity=difference) · [Diurnal parallax geometry](docs/mars-explorer.html?view=diurnal) · [Recorded star distances](docs/mars-explorer.html?view=parallax)
+Release 1.4.9 contains **711,480 quantities** from Tycho’s four observing logs, seven other historical books, and modern optical observations. Look up a printed reading, or download the SQLite database to follow its relationships. The CSV gives one row per quantity. [Catalog](resources/catalog/) · [Search the catalog](resources/catalog/search.html) · [Sources and coverage](docs/data-sources.md)
 
 ### Explore the studies
 
-| Historical question                                                                  | What you can follow                                                                                                                              |
-| ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
-| [How did Tycho obtain 51″ of annual precession?](docs/precession.md)                 | Reconstruct the rate from his comparisons of Spica and Regulus with earlier observations, then compare it with the rate calculated for his time. |
-| [Where did Longomontanus’s tables put the planets?](docs/longomontanus-planets.md)   | Run his theories of Saturn, Jupiter, Venus, and Mercury from their printed epochs and compare them with 404 coordinates in the logs.             |
-| [How wide did the Moon appear during an eclipse?](docs/lunar-diameter.md)            | Follow two measurements of the Moon during the same eclipse, 25′ with a sextant and 29′ with a radius, back to the same printed page.            |
-| [Which lunar predictions share an observing hour?](docs/lunar-predictions.md)        | Follow the local and reduced hours Tycho gives beside his lunar positions.                                                                       |
-| [Which night did the observers mean at the 1600 Mars opposition?](docs/mars-1600.md) | Read the same event in two calendars, then compare the recorded longitudes.                                                                      |
-| [How much of Mars’s overnight shift did Tycho attribute to parallax?](docs/mars-parallax-worksheets.md) | Reconstruct the December and January worksheets, then compare the shifts and scatter across [36 same-star intervals](docs/mars-explorer.html?view=intervals). |
-| [Could Tycho see Venus shift as it descended?](docs/venus-explorer.html) | Explore seven pairs from Tycho’s recap and four reconstructed afternoons. See [what shift all eleven could reveal](docs/venus-parallax-recovery-1590.md) under different instrument assumptions. |
-
-The studies give their source selections, calculations, and uncertainties.
-The research program collects the nine new studies and nine extensions, and
-the status page records what remains open.
-[All studies](docs/studies.md) · [Research program](docs/research-plan.md#new-studies) · [Project status](docs/status.md) · [Astronomical terms](docs/plain-language.md)
+Follow Mars against the same stars from evening to dawn in 1582–83 and 1587, or compare eleven afternoons of Venus readings from March 1590 under different instrument and refraction assumptions. The study directory also covers the Sun, Moon, eclipses, stars, comets, and observing instruments. [Mars explorer](docs/mars-explorer.html?view=parallax) · [Venus explorer](docs/venus-explorer.html) · [Studies by question](docs/studies.md)
 
 ## Quick start
 
-From a source checkout, use Python 3.11 or newer, Bash, curl, jq, and SQLite.
-These commands download and verify the version pinned by the checkout, then
-show the three lunar diameters in volume X on p. 61. The first two were measured during the eclipse and the third afterward.
-
-```sh
-python -m pip install .
-./scripts/download-catalog downloads
-sqlite3 downloads/tychonides.sqlite "
-  SELECT printed_page, expression, value_exact AS arcseconds
-  FROM catalogue
-  WHERE source_id = 'tycho-oo-10' AND printed_page = 61
-    AND subject = 'Moon' AND quantity = 'angular_diameter'
-  ORDER BY expression;"
-```
+The [catalog quick start](resources/catalog/README.md#quick-start) shows how to download the verified database and find three lunar diameter readings on one printed page.
 
 ## Check a reading
 
-Each historical reading cites its work and, where established, its printed
-page. The catalog keeps measured angles, reductions, adopted values, and table
-predictions under separate roles. Historical clock readings retain their own
-conventions. Each study explains how it gets from a printed hour to an instant
-used for comparison. [Editions and printed witnesses](docs/sources.md) · [Data dictionary](docs/catalog-data-dictionary.md)
-
-Wayne Pafko independently transcribed Mars records from the same printed logs.
-All **923 workbook rows** are linked to source entries. The unsigned magnitudes
-agree in **906** cases, including **125** with matching hemisphere. Sixteen
-values differ and one is incomplete. **685** rows received no source check.
-The workbook also informed parser development. These figures describe the
-workbook comparison. The full catalog has no numerical accuracy estimate. [Pafko’s workbook and project](https://www.pafko.com/tycho/) · [Reconciliation and limits](docs/pafko-validation-status.md)
-
-The release verifier checks the downloads and their agreement with the manifest.
-The public worked example traces a source passage through extraction and
-verification. A full rebuild of the historical catalog also requires the
-unpublished review inputs. [Verification workflow](docs/data-workflow.md) · [Worked example](docs/worked-example.md) · [Documentation index](docs/README.md)
+Each historical reading cites its work and, where established, its printed page. Wayne Pafko independently transcribed Mars records from the same logs. Of his **923 workbook rows**, **906** agree in unsigned magnitude, including **125** with matching hemisphere. Sixteen differ and one is incomplete. **685** rows received no source check, and the workbook informed parser development. These counts apply to the workbook comparison. [Reconciliation and limits](docs/pafko-validation-status.md) · [Verification workflow](docs/data-workflow.md#what-verification-checks)
 
 ## Why Tychonides?
 

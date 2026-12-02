@@ -186,7 +186,7 @@ tables from the [refraction study](refraction-tables.md). The
 [JPL Horizons positions](../examples/solstice-ephemeris.csv): the apparent
 geocentric longitude and declination of date for the Sun at apparent noon at
 Uraniborg on each day. The [analysis script](../examples/solstice_altitudes.py)
-then runs offline and writes the tables and the figure.
+then runs offline and writes the tables and the figure, including the [obliquity estimates](figures/solstice-altitudes-obliquity.csv).
 
 ```sh
 python examples/solstice_select.py downloads/tychonides.sqlite

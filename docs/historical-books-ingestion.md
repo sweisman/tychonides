@@ -5,7 +5,7 @@ covering all celestial bodies and relevant supporting material in the selected
 editions. All **4,078 selected source regions** have recorded review decisions.
 The acquisition added 303,175 quantities. Release 1.3.4 merged 50 records
 that held a part of a printed value into the
-[readings they belong to](status.md#audit-of-the-other-works). Release 1.4.1
+[readings they belong to](catalog-record-audits.md#audit-of-the-other-works). Release 1.4.1
 added 20 readings of the *Astronomia Danica* that its rebuilt edition prints
 and merged two more records. Release 1.4.2 withdrew ten records, six of the
 *Progymnasmata* and four of the *Astronomia Danica*. Each held a second

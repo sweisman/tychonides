@@ -171,41 +171,7 @@ labels. Most of the remainder need evidence for the unit places or the
 purpose of a standalone number. Dates, clock origins, and observational
 roles retain their source qualifications. [Catalog terminology](catalog-terms.md)
 
-An [audit](status.md#audit-of-the-tycho-log-records) of release 1.3.1 found
-one family of fault in the records for bodies other than Mars: a date, a
-subject, or a quantity type kept past the place where the page replaces it.
-Release 1.3.2 corrects 9,127 values from the printed label or date line and
-keeps each earlier interpretation. It leaves 261 dates and 598 labels
-open.
-
-A [first audit of the supplementary books and the modern collections](status.md#audit-of-the-other-works)
-followed. Release 1.3.3 gives 98 longitudes of an apogee, a perigee, or a
-node in the books their printed subject, and marks 350 whole-minute
-coordinates in the JPL series Washington 6b and 6c as placeholders.
-
-Release 1.3.4 closes the open lists of both audits. In the logs, 2,720 more
-values take the day that the page prints for them, 182 give up a carried
-date, and 4,807 take the type, subject, reference star, or role that their
-label prints. In the books, 1,629 places computed from tables become
-predictions or comparisons, and 556 readings take the expression that their
-line prints. The status page states
-[what the audits did not test](status.md#audit-of-the-tycho-log-records).
-
-Release 1.4.0 records the table or ephemeris behind the printed predictions
-and comparisons. 5,017 take the name that their page prints, and 482 are
-recorded with the wording of a page that names none. The count of quantities
-is unchanged.
-
-Release 1.4.1 types 1,292 log values that print a sign of the zodiac and that
-the catalog had kept as expressions only. Each becomes a longitude within its
-sign, from the label, heading, or sentence that names it: 879 reductions, 240
-predictions, 103 inputs of a reckoning, and 70 recorded coordinates. 536 such
-values stay untyped, among them star designations and forms that the catalog
-does not yet read. In the *Astronomia Danica* and the *Progymnasmata*, 281
-readings take the expression that the rebuilt editions print, 20 readings are
-added, and two records are merged into their reading. The
-[edition findings](edition-findings.md#astronomia-danica-the-edition-rebuilt-on-november-27-2026)
-give the details.
+The audits traced dates and labels past changes of subject, identified the tables behind predictions, and checked recorded expressions against the printed editions. The reports give the affected releases, corrections, and limits. [Audit of the four logs](catalog-record-audits.md#audit-of-the-tycho-log-records) · [Audit of the other collections](catalog-record-audits.md#audit-of-the-other-works) · [Edition findings](edition-findings.md)
 
 ## Modern observing programs
 
@@ -242,6 +208,8 @@ original names are retained, including spelling variants, separately from satell
 identities. Tokyo phase corrections remain already-applied source quantities and
 are not applied again. Native JPL station codes are preserved, including `9501`
 in the La Palma file.
+
+Three qualifications matter when selecting JPL coordinates. The catalog flags 803 all-zero fields as missing placeholders. It retains the unsigned magnitudes of 192 zero-degree declinations with an uncertain sign. Of 350 whole-minute coordinates in Washington 6b and 6c, 338 have a USNO counterpart that omits the seconds. The other 12 have no USNO counterpart in the catalog. Seven of the 350 also carry the uncertain-sign flag. The preserved fields and flags distinguish these cases when querying derived coordinates. [Release notes](../CHANGELOG.md) · [Modern record audit](catalog-record-audits.md#audit-of-the-other-works)
 
 Washington 6a also contains 832 pairs of printed residual fields. Their native
 expressions are preserved in SQLite’s `source_lines`; they are supporting source

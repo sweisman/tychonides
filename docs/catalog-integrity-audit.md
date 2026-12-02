@@ -1,10 +1,12 @@
 # Numerical Integrity and Verification
 
-The current release uses schema 6. Verification covers the complete downloaded
+The [release manifest](../resources/catalog/manifest.json) identifies the schema. Verification covers the complete downloaded
 catalog, including its historical and modern records. The
 [catalog guide](../resources/catalog/README.md) identifies the release and totals;
 the [verification contract](data-workflow.md#what-verification-checks) enumerates
 the checks.
+
+For the tests performed on the source records and the corrections they produced, see the [catalog record audits](catalog-record-audits.md).
 
 ## Safeguards
 
