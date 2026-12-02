@@ -52,6 +52,10 @@ run `python examples/mars_explorer.py --catalog downloads/tychonides.sqlite`.
 
 Use [the Tychosium](https://ts.tychos.space/) as an interaction reference for a navigable astronomical simulation. Tychonides will connect that style of exploration to its own independently specified models and validated observations. Implementation technology and detailed screen design remain open.
 
+## Venus in March 1590
+
+The [Venus explorer](venus-explorer.html) follows seven meridian-to-evening pairs in March 1590. Each of the two measured changes can be compared with the declination shift predicted for Longomontanus’s 850-Earth-radius example and the dated DE441 distance. March 4 also has the log’s local motion rate and a near-elongation distance estimate. The refraction controls apply the selected change to both methods. Download the selected comparison or open any of its eight catalog readings. Rebuild its data with `python examples/venus_explorer.py --catalog downloads/tychonides.sqlite`. [Source assumptions and calculations](mercury-venus-parallax.md#the-march-1590-venus-test)
+
 ## Visualization references
 
 | Reference | Ideas to carry into Tychonides |

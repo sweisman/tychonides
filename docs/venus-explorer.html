@@ -1,0 +1,52 @@
+---
+layout: default
+title: Venus parallax explorer
+---
+<link rel="stylesheet" href="../assets/mars-explorer.css">
+<main class="mars-explorer" id="venus-explorer">
+  <h1>Venus parallax in March 1590</h1>
+  <p>Could Tycho see Venus shift as it descended from the meridian toward the western horizon? His recap gives seven complete pairs. Each records declination in two ways, derived from altitude and read from the astronomical rings called armillae.</p>
+  <p id="loading" role="status">Loading the seven observing pairs…</p>
+  <noscript><p>The <a href="mercury-venus-parallax.html#the-march-1590-venus-test">study table</a> gives all seven comparisons.</p></noscript>
+  <section id="workspace" aria-label="Compare Venus observations" hidden>
+    <div class="mx-controls">
+      <label>Julian date<select id="date"></select></label>
+      <fieldset class="mx-checks">
+        <legend>Motion in declination</legend>
+        <label><input type="checkbox" id="motion" checked> Subtract Venus’s own motion</label>
+        <label><input type="radio" name="basis" value="de441" checked> DE441 ephemeris</label>
+        <label><input type="radio" name="basis" value="log"> March 3–4 log rate (March 4 only)</label>
+      </fieldset>
+      <fieldset class="mx-checks">
+        <legend>Refraction</legend>
+        <label><input type="checkbox" id="refraction"> Subtract modeled refraction</label>
+        <div id="refraction-options" hidden>
+          <label><input type="radio" name="air" value="tycho_stellar" checked> Tycho’s fixed-star table</label>
+          <label><input type="radio" name="air" value="longomontanus_mean"> Longomontanus’s mean of Tycho’s Sun and star tables</label>
+          <label><input type="radio" name="air" value="bennett"> Bennett at 10 °C and 1010 hPa</label>
+          <label><input type="radio" name="air" value="tangent_law"> 58″ × tangent of zenith distance</label>
+        </div>
+      </fieldset>
+      <fieldset class="mx-checks">
+        <legend>Historical distance comparison</legend>
+        <label><input type="radio" name="scale" value="850" checked> 850 Earth radii · Longomontanus’s 1610 example</label>
+        <label><input type="radio" name="scale" value="tangent"> 796 Earth radii · near-elongation estimate (March 4 only)</label>
+      </fieldset>
+    </div>
+    <h2 id="plot-title"></h2>
+    <div id="chart"></div>
+    <p class="mx-caption" id="plot-note"></p>
+    <div class="mx-plot-footer"><span id="version"></span>
+      <span><button type="button" id="download">Download comparison</button> <button type="button" id="save-chart">Save plot</button></span>
+    </div>
+    <div id="detail" aria-live="polite"></div>
+    <h2>Changes recorded in March</h2>
+    <table class="mx-clock-table">
+      <thead><tr><th scope="col">Julian day</th><th scope="col">From altitude (″)</th><th scope="col">By armillae (″)</th></tr></thead>
+      <tbody id="all-dates"></tbody>
+    </table>
+    <p>Four later rows in the recap lack a meridian altitude. The recap does not specify how much refraction had already been allowed for. The <a href="venus-nightly-1590.html">nightly log comparison</a> gives the instrument readings and corrected clocks at the fourteen crossings.</p>
+  </section>
+  <p class="mx-sources"><a href="mercury-venus-parallax.html#the-march-1590-venus-test">Venus study and source assumptions</a> · <a href="planetary-parallax-comparisons.html#all-seven-venus-pairs">Seven-pair scenarios</a> · <a href="planetary-parallax-recovery.html">Detection limits</a> · <a href="figures/parallax-venus-pairs.csv">All published terms (CSV)</a> · <a href="mars-explorer.html?view=intervals">Mars intervals</a></p>
+</main>
+<script defer src="../assets/venus-explorer.js"></script>

@@ -47,8 +47,11 @@ printed altitude.
 
 The p. 463 Venus example also gives sides 1,112 and 822 with included angle
 10° in the triangle used to find the distance. The cosine rule gives 334.5
-Earth radii, compared with the printed 343. Even retaining 343 gives 9′48.2″
-in the second triangle, 28.2″ above the printed 9′20″. The printed net correction
+Earth radii, compared with the printed 343. Retaining 343 gives 9′48.6″
+from the marked angle at Earth’s center, or 9′48.2″ if 12° is the observed
+altitude as in the table above. [Reconstruction of both diagrams](venus-triangles-1595.md)
+
+The printed net correction
 does reproduce as 9′20″ minus 6′00″ of refraction, or 3′20″. The cause of the
 triangle discrepancies remains open. [Progymnasmata](https://arsastronomica.com/works/tycho-brahe-astronomiae-instauratae-progymnasmata/) · [Thesaurus Observationum III](https://arsastronomica.com/works/tycho-brahe-thesaurus-observationum-tomus-tertius/) · [Astronomia Danica](https://arsastronomica.com/works/longomontanus-astronomia-danica/)
 
@@ -82,6 +85,8 @@ can occur at elongations that make observation difficult. Riccioli’s table
 covers ten authorities, and [all of them are listed](figures/parallax-model-ranges.csv). [Almagestum Novum I, p. 700](https://arsastronomica.com/works/giovanni-battista-riccioli-almagestum-novum-tomus-primus-pars-prior/) · [NASA Venus distances](https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html) · [NASA Mercury distances](https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html)
 
 ## The March 1590 Venus test
+
+Select a date to inspect the two clocks and both methods on the printed page. The explorer shows how much of each change remains after allowing for Venus’s motion and the chosen refraction. March 4 also has a motion estimate from the preceding day’s log. [Explore the seven Venus pairs](venus-explorer.html)
 
 The recap on *Opera Omnia* XII, p. 69, gives seven complete meridian-to-evening
 pairs. For each pair there is a declination derived from altitude and another
@@ -149,6 +154,8 @@ near-elongation geometry. It supplies no distance measurement independent of
 the adopted solar scale. [Thesaurus Observationum III, *Opera Omnia* XII, pp. 51–52](https://arsastronomica.com/works/tycho-brahe-thesaurus-observationum-tomus-tertius/) · [Progymnasmata, solar and stellar refraction tables](https://arsastronomica.com/works/tycho-brahe-astronomiae-instauratae-progymnasmata/) · [Astronomia Danica, p. 185](https://arsastronomica.com/works/longomontanus-astronomia-danica/)
 
 ### What the pairs resolve
+
+The [nightly log comparison](venus-nightly-1590.md) traces all fourteen crossings to the instruments, corrected clocks, and alternate readings, including the missing ring value on March 21.
 
 The two recorded declination methods disagree on the evening-minus-meridian
 change by **65–165″**. In the modern comparison the signal in that observable is

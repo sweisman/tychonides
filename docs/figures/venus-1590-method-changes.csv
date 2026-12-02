@@ -1,0 +1,8 @@
+day,meridian_ring_minus_altitude_arcsec,evening_ring_minus_altitude_arcsec,recap_difference_of_changes_arcsec,nightly_difference_min_arcsec,nightly_difference_max_arcsec
+4,10,75,65,3.4,123.4
+11,40,205,165,95.6,175.6
+15,55,150,95,-50.1,118.8
+18,50,-90,-140,-208.7,-110.7
+19,75,-10,-85,-187.0,-81.1
+21,75,-60,-135,,
+26,5,-60,-65,-206.6,-72.7

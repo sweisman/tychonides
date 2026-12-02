@@ -1,0 +1,15 @@
+day,phase,page,raw_clock,corrected_clock,altitude_instruments,altitudes,ring_declinations,source_note
+4,meridian,52,02:46:30,,revolving|steel,51:59:20|51:59:50,17:55:00|17:54:00,Opposite pinnules. Noon clock reported 40 seconds fast.
+4,evening,54,07:54:50,,unspecified,21:55:10,18:01:30|18:02:00,Separate summary gives corrected armillae 18 degrees 2 minutes.
+11,meridian,55,02:48:30,02:45:00,steel|revolving,54:29:10|54:30:00,20:25:00|20:25:15,At the meridian.
+11,evening,56,07:54:25,07:50:30,steel,24:58:50,20:31:15|20:31:30,Footnote marks corrected time struck through. Further clock checks follow.
+15,meridian,57,02:44:40,02:43:15,steel|revolving,55:43:40|55:44:50,21:40:30|21:41:00|21:41:30|21:41:10,Last two ring readings marked as repeated.
+15,evening,57,07:44:10,07:40:30,revolving|steel,26:33:00|26:33:30,21:46:30|21:46:15,At the 90-degree crossing.
+18,meridian,58,02:43:10,02:41:22,revolving|steel,56:36:10|56:35:40,22:31:45|22:32:15,At the meridian.
+18,evening,59,07:45:00,07:31:45,revolving|steel,27:39:00|27:38:50,22:34:30|22:35:00,At the 90-degree crossing.
+19,meridian,59,02:43:30,,revolving|steel,56:52:00|56:51:30,22:48:30|22:48:00,No corrected clock beside the transit.
+19,evening,59,07:40:30,07:30:30,revolving|steel,27:58:10|27:57:50,22:50:30|22:51:00,At the 90-degree crossing.
+21,meridian,60,02:48:10,02:39:15,steel|revolving,57:22:45|57:23:20,23:19:30|23:19:15,An intermittent clock is noted later in the session.
+21,evening,60,07:18:05,07:30:40,unspecified|unspecified,28:37:15|28:37:30,,The crossing gives heights only. A ring reading at 7h13m10s precedes it.
+26,meridian,62,02:33:40,,steel|revolving|mural|unlabeled continuation,58:29:30|58:29:40|58:30:05|58:30:15,24:24:30|24:25:10,Clock reset earlier in session.
+26,evening,62,07:15:10,07:21:30,revolving|steel,30:01:20|30:01:15,24:26:15|24:27:00,The next row is at azimuth 91 degrees.

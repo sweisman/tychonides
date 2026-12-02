@@ -1,0 +1,507 @@
+{
+  "release": "tychonides-1.4.8",
+  "source_url": "https://archive.org/details/operaomniaedidit12brahuoft/page/n82/mode/1up",
+  "incomplete": 4,
+  "pairs": [
+    {
+      "terms": {
+        "interval_minutes": 309.0,
+        "change_from_altitudes": 370.0,
+        "change_by_armillae": 435.0,
+        "parallax_850": -32.407464,
+        "modern_motion": 295.02216,
+        "modern_parallax": -1.879831,
+        "modern_horizontal_parallax": 13.858593,
+        "refraction_tycho_stellar": 0.0,
+        "refraction_longomontanus_mean": 85.799551,
+        "refraction_bennett": 72.123083,
+        "refraction_tangent_law": 71.118485,
+        "motion_change_clocks_minus_15_minutes": 0.05544,
+        "motion_change_clocks_plus_15_minutes": -0.05364,
+        "meridian_altitude_minus_ephemeris": 15.5958,
+        "altitude_minus_armillae_change": -65.0
+      },
+      "readings": {
+        "meridian_clock": {
+          "id": "assertion-v12-72fa2e1db816f7ef5144",
+          "expression": "2^h^ 46½^m^",
+          "exact": "9990",
+          "unit": "second_of_time"
+        },
+        "evening_clock": {
+          "id": "assertion-v12-5ce1cafa04782ecb94bb",
+          "expression": "7^h^ 55½^m^",
+          "exact": "28530",
+          "unit": "second_of_time"
+        },
+        "meridian_altitude": {
+          "id": "assertion-v12-2061603f95799d77a99c",
+          "expression": "51° 59′ 35″",
+          "exact": "187175",
+          "unit": "arcsecond"
+        },
+        "evening_altitude": {
+          "id": "assertion-v12-d0f1baa68872ff501191",
+          "expression": "21° 55⅙′",
+          "exact": "78910",
+          "unit": "arcsecond"
+        },
+        "meridian_declination_from_altitude": {
+          "id": "assertion-v12-cc2bdad931ba3ae1982b",
+          "expression": "17° 54⅓′",
+          "exact": "64460",
+          "unit": "arcsecond"
+        },
+        "evening_declination_from_altitude": {
+          "id": "assertion-v12-2a40a873661747c85daa",
+          "expression": "18° 0½′",
+          "exact": "64830",
+          "unit": "arcsecond"
+        },
+        "meridian_declination_armillae": {
+          "id": "assertion-v12-189f23c4464f9852e50f",
+          "expression": "17° 54½′",
+          "exact": "64470",
+          "unit": "arcsecond"
+        },
+        "evening_declination_armillae": {
+          "id": "assertion-v12-fe8cbd7d79194533002b",
+          "expression": "18° 1¾′",
+          "exact": "64905",
+          "unit": "arcsecond"
+        }
+      },
+      "date": "1590-03-04",
+      "event": "event-v12-bc951d2542de2386a076",
+      "local_motion": 310.180618,
+      "tangent_distance": 796.078493,
+      "tangent_parallax": -34.59929
+    },
+    {
+      "terms": {
+        "interval_minutes": 305.5,
+        "change_from_altitudes": 215.0,
+        "change_by_armillae": 380.0,
+        "parallax_850": -35.300726,
+        "modern_motion": 252.19944,
+        "modern_parallax": -2.232738,
+        "modern_horizontal_parallax": 15.13375,
+        "refraction_tycho_stellar": 0.0,
+        "refraction_longomontanus_mean": 60.29648,
+        "refraction_bennett": 59.449214,
+        "refraction_tangent_law": 58.40008,
+        "motion_change_clocks_minus_15_minutes": 0.06264,
+        "motion_change_clocks_plus_15_minutes": -0.06408,
+        "meridian_altitude_minus_ephemeris": 9.4974,
+        "altitude_minus_armillae_change": -165.0
+      },
+      "readings": {
+        "meridian_clock": {
+          "id": "assertion-v12-b455b1098fb9212d57ad",
+          "expression": "2^h^ 45^m^",
+          "exact": "9900",
+          "unit": "second_of_time"
+        },
+        "evening_clock": {
+          "id": "assertion-v12-901ea7d7787ce53c0e61",
+          "expression": "7^h^ 50½^m^",
+          "exact": "28230",
+          "unit": "second_of_time"
+        },
+        "meridian_altitude": {
+          "id": "assertion-v12-4c76c267eae890e03a2b",
+          "expression": "54° 29′ 35″",
+          "exact": "196175",
+          "unit": "arcsecond"
+        },
+        "evening_altitude": {
+          "id": "assertion-v12-8aa1c56fdbad1ad0d5fd",
+          "expression": "24° 58½′",
+          "exact": "89910",
+          "unit": "arcsecond"
+        },
+        "meridian_declination_from_altitude": {
+          "id": "assertion-v12-8aae63ca1516d8d7f3fa",
+          "expression": "20° 24⅓′",
+          "exact": "73460",
+          "unit": "arcsecond"
+        },
+        "evening_declination_from_altitude": {
+          "id": "assertion-v12-fd6aec77a87c3746d6a7",
+          "expression": "20° 27′ 55″",
+          "exact": "73675",
+          "unit": "arcsecond"
+        },
+        "meridian_declination_armillae": {
+          "id": "assertion-v12-2204fdda5d9dcd101bbd",
+          "expression": "20° 25′",
+          "exact": "73500",
+          "unit": "arcsecond"
+        },
+        "evening_declination_armillae": {
+          "id": "assertion-v12-efb17534c52e6b5f1908",
+          "expression": "20° 31⅓′",
+          "exact": "73880",
+          "unit": "arcsecond"
+        }
+      },
+      "date": "1590-03-11",
+      "event": "event-v12-c7716bea2d238783f797"
+    },
+    {
+      "terms": {
+        "interval_minutes": 297.25,
+        "change_from_altitudes": 255.0,
+        "change_by_armillae": 350.0,
+        "parallax_850": -36.500084,
+        "modern_motion": 221.1984,
+        "modern_parallax": -2.43556,
+        "modern_horizontal_parallax": 15.966288,
+        "refraction_tycho_stellar": 0.0,
+        "refraction_longomontanus_mean": 50.512455,
+        "refraction_bennett": 54.091559,
+        "refraction_tangent_law": 53.054799,
+        "motion_change_clocks_minus_15_minutes": 0.06624,
+        "motion_change_clocks_plus_15_minutes": -0.06372,
+        "meridian_altitude_minus_ephemeris": -9.56796,
+        "altitude_minus_armillae_change": -95.0
+      },
+      "readings": {
+        "meridian_clock": {
+          "id": "assertion-v12-4131904bd75a311b7e3c",
+          "expression": "2^h^ 43¼^m^",
+          "exact": "9795",
+          "unit": "second_of_time"
+        },
+        "evening_clock": {
+          "id": "assertion-v12-d91b447be17cb745baee",
+          "expression": "7^h^ 40½^m^",
+          "exact": "27630",
+          "unit": "second_of_time"
+        },
+        "meridian_altitude": {
+          "id": "assertion-v12-d97617da8e6298555e21",
+          "expression": "55° 44⅚′",
+          "exact": "200690",
+          "unit": "arcsecond"
+        },
+        "evening_altitude": {
+          "id": "assertion-v12-440d6d3ddf6712a4192f",
+          "expression": "26° 33¼′",
+          "exact": "95595",
+          "unit": "arcsecond"
+        },
+        "meridian_declination_from_altitude": {
+          "id": "assertion-v12-17f743b6eb801c9b1258",
+          "expression": "21° 39′ 35″",
+          "exact": "77975",
+          "unit": "arcsecond"
+        },
+        "evening_declination_from_altitude": {
+          "id": "assertion-v12-60f47de2c691f7d62caf",
+          "expression": "21° 43⅚′",
+          "exact": "78230",
+          "unit": "arcsecond"
+        },
+        "meridian_declination_armillae": {
+          "id": "assertion-v12-5afbec5f66aac905fd22",
+          "expression": "21° 40½′",
+          "exact": "78030",
+          "unit": "arcsecond"
+        },
+        "evening_declination_armillae": {
+          "id": "assertion-v12-7703c4620f466d2b7131",
+          "expression": "21° 46⅓′",
+          "exact": "78380",
+          "unit": "arcsecond"
+        }
+      },
+      "date": "1590-03-15",
+      "event": "event-v12-3e715f515b076363993c"
+    },
+    {
+      "terms": {
+        "interval_minutes": 291.3,
+        "change_from_altitudes": 335.0,
+        "change_by_armillae": 195.0,
+        "parallax_850": -37.211089,
+        "modern_motion": 198.018,
+        "modern_parallax": -2.589367,
+        "modern_horizontal_parallax": 16.646468,
+        "refraction_tycho_stellar": 0.0,
+        "refraction_longomontanus_mean": 43.800151,
+        "refraction_bennett": 50.747944,
+        "refraction_tangent_law": 49.727985,
+        "motion_change_clocks_minus_15_minutes": 0.0666,
+        "motion_change_clocks_plus_15_minutes": -0.06804,
+        "meridian_altitude_minus_ephemeris": -14.40292,
+        "altitude_minus_armillae_change": 140.0
+      },
+      "readings": {
+        "meridian_clock": {
+          "id": "assertion-v12-ac4242ff8ed3bbea1a4d",
+          "expression": "2^h^ 41^m^ 22^s^",
+          "exact": "9682",
+          "unit": "second_of_time"
+        },
+        "evening_clock": {
+          "id": "assertion-v12-9d6a6645031a876724e6",
+          "expression": "7^h^ 32⅔^m^",
+          "exact": "27160",
+          "unit": "second_of_time"
+        },
+        "meridian_altitude": {
+          "id": "assertion-v12-9819d786722c4fbbf621",
+          "expression": "56° 36⅙′",
+          "exact": "203770",
+          "unit": "arcsecond"
+        },
+        "evening_altitude": {
+          "id": "assertion-v12-cf10c73858e016920bee",
+          "expression": "27° 39′",
+          "exact": "99540",
+          "unit": "arcsecond"
+        },
+        "meridian_declination_from_altitude": {
+          "id": "assertion-v12-f17b00c02bf2f9483fcf",
+          "expression": "22° 30′ 55″",
+          "exact": "81055",
+          "unit": "arcsecond"
+        },
+        "evening_declination_from_altitude": {
+          "id": "assertion-v12-e2d3cd9ec383fe024f86",
+          "expression": "22° 36½′",
+          "exact": "81390",
+          "unit": "arcsecond"
+        },
+        "meridian_declination_armillae": {
+          "id": "assertion-v12-6a1fcd4e803646453226",
+          "expression": "22° 31¾′",
+          "exact": "81105",
+          "unit": "arcsecond"
+        },
+        "evening_declination_armillae": {
+          "id": "assertion-v12-a39f701c9c5cf80efede",
+          "expression": "22° 35′",
+          "exact": "81300",
+          "unit": "arcsecond"
+        }
+      },
+      "date": "1590-03-18",
+      "event": "event-v12-d24cecd77dee0f2e1671"
+    },
+    {
+      "terms": {
+        "interval_minutes": 290.433333,
+        "change_from_altitudes": 265.0,
+        "change_by_armillae": 180.0,
+        "parallax_850": -37.471626,
+        "modern_motion": 191.00556,
+        "modern_parallax": -2.644262,
+        "modern_horizontal_parallax": 16.884597,
+        "refraction_tycho_stellar": 0.0,
+        "refraction_longomontanus_mean": 41.869222,
+        "refraction_bennett": 49.863978,
+        "refraction_tangent_law": 48.848923,
+        "motion_change_clocks_minus_15_minutes": 0.0684,
+        "motion_change_clocks_plus_15_minutes": -0.06696,
+        "meridian_altitude_minus_ephemeris": -30.40712,
+        "altitude_minus_armillae_change": 85.0
+      },
+      "readings": {
+        "meridian_clock": {
+          "id": "assertion-v12-a16593df734899274c9e",
+          "expression": "2^h^ 41^m^ 4^s^",
+          "exact": "9664",
+          "unit": "second_of_time"
+        },
+        "evening_clock": {
+          "id": "assertion-v12-88ddd046915edee9f737",
+          "expression": "7^h^ 31½^m^",
+          "exact": "27090",
+          "unit": "second_of_time"
+        },
+        "meridian_altitude": {
+          "id": "assertion-v12-8393e91031cc1322adbb",
+          "expression": "56° 52′",
+          "exact": "204720",
+          "unit": "arcsecond"
+        },
+        "evening_altitude": {
+          "id": "assertion-v12-fc0f51c5b9f9b91b8ee8",
+          "expression": "27° 58′",
+          "exact": "100680",
+          "unit": "arcsecond"
+        },
+        "meridian_declination_from_altitude": {
+          "id": "assertion-v12-7bdcc57373738b69e649",
+          "expression": "22° 46¾′",
+          "exact": "82005",
+          "unit": "arcsecond"
+        },
+        "evening_declination_from_altitude": {
+          "id": "assertion-v12-85ffc33a39c7c6dbc3af",
+          "expression": "22° 51⅙′",
+          "exact": "82270",
+          "unit": "arcsecond"
+        },
+        "meridian_declination_armillae": {
+          "id": "assertion-v12-34c311f7b9a834b2736c",
+          "expression": "22° 48′",
+          "exact": "82080",
+          "unit": "arcsecond"
+        },
+        "evening_declination_armillae": {
+          "id": "assertion-v12-969226f4b154a94e123f",
+          "expression": "22° 51′",
+          "exact": "82260",
+          "unit": "arcsecond"
+        }
+      },
+      "date": "1590-03-19",
+      "event": "event-v12-99196c606eeb17023eaf"
+    },
+    {
+      "terms": {
+        "interval_minutes": 291.083333,
+        "change_from_altitudes": 255.0,
+        "change_by_armillae": 120.0,
+        "parallax_850": -37.901212,
+        "modern_motion": 178.27056,
+        "modern_parallax": -2.751108,
+        "modern_horizontal_parallax": 17.378478,
+        "refraction_tycho_stellar": 0.0,
+        "refraction_longomontanus_mean": 39.111879,
+        "refraction_bennett": 48.063798,
+        "refraction_tangent_law": 47.061026,
+        "motion_change_clocks_minus_15_minutes": 0.0702,
+        "motion_change_clocks_plus_15_minutes": -0.06948,
+        "meridian_altitude_minus_ephemeris": 14.9112,
+        "altitude_minus_armillae_change": 135.0
+      },
+      "readings": {
+        "meridian_clock": {
+          "id": "assertion-v12-e093a572325cf97d099c",
+          "expression": "2^h^ 39¼^m^",
+          "exact": "9555",
+          "unit": "second_of_time"
+        },
+        "evening_clock": {
+          "id": "assertion-v12-fd02ce735fe4a7efa640",
+          "expression": "7^h^ 30⅓^m^",
+          "exact": "27020",
+          "unit": "second_of_time"
+        },
+        "meridian_altitude": {
+          "id": "assertion-v12-64f4cb4412569708156c",
+          "expression": "57° 23⅓′",
+          "exact": "206600",
+          "unit": "arcsecond"
+        },
+        "evening_altitude": {
+          "id": "assertion-v12-0218aa5f74940da741c7",
+          "expression": "28° 37⅓′",
+          "exact": "103040",
+          "unit": "arcsecond"
+        },
+        "meridian_declination_from_altitude": {
+          "id": "assertion-v12-e451513aaeb2a3950a82",
+          "expression": "23° 18 1/12′",
+          "exact": "83885",
+          "unit": "arcsecond"
+        },
+        "evening_declination_from_altitude": {
+          "id": "assertion-v12-b8b3ced59a6f1508668e",
+          "expression": "23° 22⅓′",
+          "exact": "84140",
+          "unit": "arcsecond"
+        },
+        "meridian_declination_armillae": {
+          "id": "assertion-v12-5744d3f509f047721979",
+          "expression": "23° 19⅓′",
+          "exact": "83960",
+          "unit": "arcsecond"
+        },
+        "evening_declination_armillae": {
+          "id": "assertion-v12-9db12471313db0aa98c1",
+          "expression": "23° 21⅓′",
+          "exact": "84080",
+          "unit": "arcsecond"
+        }
+      },
+      "date": "1590-03-21",
+      "event": "event-v12-0874900866302bd79878"
+    },
+    {
+      "terms": {
+        "interval_minutes": 287.833333,
+        "change_from_altitudes": 235.0,
+        "change_by_armillae": 170.0,
+        "parallax_850": -38.741626,
+        "modern_motion": 141.90372,
+        "modern_parallax": -3.02935,
+        "modern_horizontal_parallax": 18.722945,
+        "refraction_tycho_stellar": 0.0,
+        "refraction_longomontanus_mean": 33.401154,
+        "refraction_bennett": 44.513208,
+        "refraction_tangent_law": 43.54015,
+        "motion_change_clocks_minus_15_minutes": 0.07488,
+        "motion_change_clocks_plus_15_minutes": -0.07416,
+        "meridian_altitude_minus_ephemeris": 15.2068,
+        "altitude_minus_armillae_change": 65.0
+      },
+      "readings": {
+        "meridian_clock": {
+          "id": "assertion-v12-27fa2f256cf3b76bf40e",
+          "expression": "2^h^ 33⅔^m^",
+          "exact": "9220",
+          "unit": "second_of_time"
+        },
+        "evening_clock": {
+          "id": "assertion-v12-c7e6b0a9035c9e062857",
+          "expression": "7^h^ 21½^m^",
+          "exact": "26490",
+          "unit": "second_of_time"
+        },
+        "meridian_altitude": {
+          "id": "assertion-v12-c8b79e1f4501a68b0f45",
+          "expression": "58° 30′",
+          "exact": "210600",
+          "unit": "arcsecond"
+        },
+        "evening_altitude": {
+          "id": "assertion-v12-672e144454ae57a2ef99",
+          "expression": "30° 1¼′",
+          "exact": "108075",
+          "unit": "arcsecond"
+        },
+        "meridian_declination_from_altitude": {
+          "id": "assertion-v12-f35cab6060caee71946f",
+          "expression": "24° 24¾′",
+          "exact": "87885",
+          "unit": "arcsecond"
+        },
+        "evening_declination_from_altitude": {
+          "id": "assertion-v12-a071f2fc137c58f6e291",
+          "expression": "24° 28⅔′",
+          "exact": "88120",
+          "unit": "arcsecond"
+        },
+        "meridian_declination_armillae": {
+          "id": "assertion-v12-ecc59081fdc9044987dc",
+          "expression": "24° 24⅚′",
+          "exact": "87890",
+          "unit": "arcsecond"
+        },
+        "evening_declination_armillae": {
+          "id": "assertion-v12-0ce6dd9cc22ac4be90bf",
+          "expression": "24° 27⅔′",
+          "exact": "88060",
+          "unit": "arcsecond"
+        }
+      },
+      "date": "1590-03-26",
+      "event": "event-v12-74d10f081bb4cb2dd597"
+    }
+  ]
+}

@@ -45,4 +45,6 @@ At Copenhagen Longomontanus used a sextant to compare Venus with the low afterno
 | 15 | 46°59′ | +8.5′ | +1.3′ |
 | 16 | 46°55′ | +7.2′ | +0.9′ |
 
+Applying Tycho’s solar refraction and Longomontanus’s mean refraction for Venus shortens the modeled sextant angle by 3.50′ to 3.94′ at the nominal times. The December 12 reduction also preserves the steps from the measured angle to a solar longitude ⅔′ above Tycho’s table. [Copenhagen refraction, clock sensitivity, and the perigee calculation](venus-copenhagen-1610.md)
+
 Run `python examples/four_planets_select.py downloads/tychonides.sqlite` with the repaired catalog to select the readings. Run `python examples/four_planets.py --output differences.csv` for the offline comparison, the worked examples, and the four separations. The optional `--refresh` requests fresh ephemerides. [Selection script](../examples/four_planets_select.py) · [Theory and comparisons](../examples/four_planets.py)

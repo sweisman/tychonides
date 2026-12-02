@@ -59,6 +59,18 @@ class ParallaxSelectionTests(unittest.TestCase):
 
 @unittest.skipUnless(importlib.util.find_spec("numpy"), "the study scripts need NumPy")
 class ParallaxStudyTests(unittest.TestCase):
+    @unittest.skipUnless(CATALOG, "needs the released SQLite catalog")
+    def test_venus_explorer_matches_the_release(self):
+        import json
+
+        import venus_explorer
+
+        with closing(sqlite3.connect(f"file:{CATALOG}?mode=ro", uri=True)) as db:
+            fresh = venus_explorer.dataset(db)
+        self.assertEqual(fresh, json.loads(venus_explorer.OUTPUT.read_text()))
+        self.assertEqual((len(fresh["pairs"]), fresh["incomplete"]), (7, 4))
+        self.assertEqual(sum(len(p["readings"]) for p in fresh["pairs"]), 56)
+
     def assert_tables_close(self, produced, committed, name):
         self.assertEqual(len(produced), len(committed), name)
         for made, kept in zip(produced, committed, strict=True):

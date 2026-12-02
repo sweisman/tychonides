@@ -49,6 +49,9 @@ Where a study has no observation to measure from, its entry says so. The
 | [Refraction in Tycho’s series for the Sun and for Spica](#refraction-in-tychos-series-for-the-sun-and-for-spica) | The refraction that his own series show, against his two tables and a modern formula | October 1586 to March 1587 |
 | [Mars, Jupiter, and Saturn corrections](#mars-jupiter-and-saturn-corrections) | Recorded parallax and refraction against modern values | 1582 to 1599 |
 | [Mercury and Venus parallax](#mercury-and-venus-parallax) | Historical reductions and the 1590 Venus test | 1582 to 1610 |
+| [Tycho’s nightly Venus readings](venus-nightly-1590.md) | The March recap traced to individual instruments and clocks | 1590 |
+| [Two triangles for Venus](venus-triangles-1595.md) | The printed distance construction and its parallax angle | 1595 |
+| [The Copenhagen sextant and solar perigee](venus-copenhagen-1610.md) | Differential refraction across four Sun–Venus distances | 1610 |
 | [The parallax of Mars in 1587](#the-parallax-of-mars-in-1587) | Mars-to-star distances of two nights against the log’s parallax and a modern one | February and March 1587 |
 | [The parallax of Mars in 1582 and 1583](#the-parallax-of-mars-in-1582-and-1583) | Mars-to-star distances of nine nights against the log’s parallax and a modern one | November 1582 to February 1583 |
 | [How the log calculated the parallax of Mars](mars-parallax-worksheets.md) | Six reductions from the measured star distances to the expected shift, with the motion over each night | December 1582 and January 1583 |

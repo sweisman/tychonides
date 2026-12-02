@@ -58,6 +58,7 @@ In the Mars explorer, follow four orbital constructions through the same night i
 | [Which lunar predictions share an observing hour?](docs/lunar-predictions.md)        | Follow the local and reduced hours Tycho gives beside his lunar positions.                                                                       |
 | [Which night did the observers mean at the 1600 Mars opposition?](docs/mars-1600.md) | Read the same event in two calendars, then compare the recorded longitudes.                                                                      |
 | [How much of Mars’s overnight shift did Tycho attribute to parallax?](docs/mars-parallax-worksheets.md) | Reconstruct the December and January worksheets, then compare the shifts and scatter across [36 same-star intervals](docs/mars-explorer.html?view=intervals). |
+| [Could Tycho see Venus shift as it descended?](docs/venus-explorer.html) | Compare seven afternoons in March 1590, change the motion and refraction assumptions, and trace the differences to the [nightly readings](docs/venus-nightly-1590.md). |
 
 The studies give their source selections, calculations, and uncertainties.
 The research program collects the nine new studies and nine extensions, and

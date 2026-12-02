@@ -1,0 +1,10 @@
+page,calculation,unit,calculated,printed,calculated_minus_printed
+463,BC from BA 1112 and CA 822 at 10 degrees,Earth radii,334.474771,343.0,-8.525229
+463,angle BAC required for BC 343,degree,10.993615,,
+463,angle CBA from the second diagram at CAB 78 degrees,arcsecond,588.569237,560.0,28.569237
+463,angle CBA carrying forward the recomputed BC,arcsecond,603.580176,,
+463,parallax using 12 degrees as observed altitude,arcsecond,588.214865,560.0,28.214865
+463,parallax less refraction from printed terms,arcsecond,200.0,200,0.0
+463,magnitude of longitude and latitude components,arcsecond,200.0,200,0.0
+468,parallax at observed altitude 3 degrees and 348 Earth radii,arcsecond,591.903478,592.0,-0.096522
+468,refraction less parallax from printed terms,arcsecond,158.0,158,0.0
