@@ -81,6 +81,46 @@ class MarsExplorerTests(unittest.TestCase):
         self.assertAlmostEqual(airless["modern"], factor * sky.modern_parallax(jd), delta=0.00051)
         self.assertAlmostEqual(airless["historical"], factor * sky.tycho_parallax, delta=0.00051)
 
+    def test_observer_geometry_matches_the_study_at_both_distances_and_clocks(self):
+        import mars_explorer as explorer
+        import mars_parallax_1583 as early
+        import mars_parallax_1587 as late
+        from refraction_tables import COLD, STANDARD
+
+        nights = json.loads(explorer.OUTPUT.read_text())["parallax"]
+        for night in ("1582-11-25", "1587-02-23"):
+            printed = early.Sky() if night.startswith("1582") else late.Sky()
+            adjusted = (
+                printed
+                if night.startswith("1582")
+                else late.Sky("mars-parallax-clock-ephemeris.csv")
+            )
+            readings = nights[night]["readings"]
+            for row in (readings[0], readings[-1]):
+                for epoch, sky in ((row, printed), (row["clock_adjusted"], adjusted)):
+                    jd, geometry = epoch["jd_ut"], epoch["geometry"]
+                    self.assertAlmostEqual(math.hypot(*geometry["observer"]), 1, places=9)
+                    self.assertLess(math.dist(geometry["observer"], late.zenith(jd)), 4e-8)
+                    for name, air in (
+                        ("none", None),
+                        ("standard", STANDARD),
+                        ("cold", COLD),
+                        ("tycho", late.tycho_table()),
+                    ):
+                        rays = {
+                            key: late.unit(math.radians(ra), math.radians(dec))
+                            for key, (ra, dec) in geometry["frames"][name].items()
+                        }
+                        for key, parallax in (
+                            ("center", 0),
+                            ("historical", sky.tycho_parallax),
+                            ("modern", None),
+                        ):
+                            expected = sky.distance(jd, row["hip"], parallax, air)
+                            self.assertAlmostEqual(
+                                late.angle(rays[key], rays["star"]), expected, delta=0.0001
+                            )
+
     def test_altitude_adjustments_use_published_checks_and_supported_epochs(self):
         import mars_explorer as explorer
         import mars_parallax_1583 as early

@@ -65,6 +65,39 @@ test("The November 25 Elnath sessions reproduce the published +57″ change of r
 });
 
 const fraction=s=>{const [n,d=1]=s.split("/").map(Number);return n/d;};
+test("Observer geometry preserves the measured axis, finite-distance angles and nightly baseline",()=>{
+  vm.runInContext(readFileSync(resolve(root,"assets/mars-diurnal.js"),"utf8"),context);
+  const calculate=vm.runInContext("marsDiurnal.reading",context);
+  let printed=0, adjusted=0;
+  for (const night of Object.values(parallax)) for (const r of night.readings) {
+    const first=night.readings.find(p=>p.hip===r.hip);
+    for (const clock of [false,true]) for (const air of ["none","tycho","standard","cold"]) {
+      const g=calculate(r,first,{clock,air});
+      const epoch=clock?r.clock_adjusted:r;
+      if (!epoch) {assert.equal(g,null);continue;}
+      if (air==="none") clock?adjusted++:printed++;
+      const frame=epoch.geometry.frames[air];
+      assert.ok(Math.abs(separation(frame.center,frame.star)-g.separation)<1e-6);
+      if (g.chord!==null) {
+        assert.ok(g.chord<=2 && g.transverse<=g.chord+1e-9);
+        if (r===first) assert.equal(g.chord,0);
+      }
+      for (const key of ["historical","modern"]) {
+        const m=g[key];
+        assert.ok(Math.abs(separation(frame.center,frame[key])-Math.hypot(m.along,m.across))<1e-6);
+        assert.ok(Math.abs(separation(frame.star,frame[key])-g.separation-m.change)<1e-6);
+        if (first===r) assert.equal(m.sinceFirst,0);
+      }
+    }
+  }
+  assert.equal(printed,166);assert.equal(adjusted,154);
+  // An equatorial reference makes the signs and axis orientation independently checkable.
+  const frame={center:[0,0],star:[350,0],historical:[1/3600,0],modern:[0,-2/3600]};
+  const row={geometry:{frames:{none:frame},observer:[0,0,1]}};
+  const known=calculate(row,row,{clock:false,air:"none"});
+  assert.ok(Math.abs(known.historical.along-1)<1e-9 && Math.abs(known.historical.across)<1e-9);
+  assert.ok(Math.abs(known.modern.along)<1e-9 && Math.abs(known.modern.across+2)<1e-9);
+});
 test("Clock comparisons use the same recorded distances and require both session offsets",()=>{
   const compare=night=>context.marsSessionPairs(parallax[night].readings,{motion:true,air:"standard",clock:true},fraction);
   const [elnath]=compare("1582-11-25");

@@ -70,7 +70,9 @@ Credit these as design references. Produce project-specific views from documente
 
 ## Parallax and scale
 
-When suitable data and forward calculations exist, add geocentric versus topocentric directions, observing-site and baseline controls, and a labeled magnification of the angular difference. Display the actual signal in angular units alongside any visual exaggeration. Keep diurnal parallax and orbital triangulation distinct, and state the assumed distance scale.
+The [observer geometry view](mars-explorer.html?view=diurnal) opens on the 13 Elnath distances on November 25, 1582. For each star and night the first reading anchors a chord between Uraniborg’s two positions on a spherical Earth. The details give the full chord and its component perpendicular to the selected airless Mars sight line, in Earth radii. Stepping between readings changes both diagrams. The altitude-adjusted clock is available for 154 of the 166 readings.
+
+The upper sky ruler gives the modeled angular distance from the star to the zero-parallax Mars direction. Below it, both arrows share one arcsecond scale. Their horizontal components point along the measured separation, positive away from the star. Each Mars direction is computed from the same geocentric ephemeris, once at the distance implied by the campaign’s historical horizontal parallax and once at the DE441 distance. With refraction enabled, the same atmosphere bends both trial directions and the star at Uraniborg. The details and CSV give the exact spherical change in separation and how it changes since the first reading. The published session means use the study’s linear response to a 100″ trial parallax. [Campaign assumptions](mars-parallax-1583.md) · [1587 geometry](mars-explorer.html?view=diurnal&night=1587-02-23)
 
 ## Research integrity and reproducibility
 

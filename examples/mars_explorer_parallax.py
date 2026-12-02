@@ -32,6 +32,33 @@ def direction(vector, jd):
     return [round(math.degrees(math.atan2(y, x)) % 360, 7), round(math.degrees(math.asin(z)), 7)]
 
 
+def observer_geometry(sky, jd, hip, atmospheres):
+    """Finite-distance sight lines on the study's spherical Earth and equator of date."""
+    planet, modern = sky.planet(jd)
+    center = late.of_date(planet, jd)
+    observer = late.zenith(jd)
+    radii = dict(historical=1 / math.sin(sky.tycho_parallax / late.ARCSECONDS), modern=modern)
+    directions = dict(center=center, star=late.of_date(late.star_direction(sky.stars[hip], jd), jd))
+    for model, distance in radii.items():
+        ray = distance * center - observer
+        directions[model] = ray / math.hypot(*ray)
+    frames = {}
+    for name, air in atmospheres:
+        frame = {}
+        for key, ray in directions.items():
+            x, y, z = late.raised(ray, observer, air) if air is not None else ray
+            frame[key] = [
+                round(math.degrees(math.atan2(y, x)) % 360, 9),
+                round(math.degrees(math.atan2(z, math.hypot(x, y))), 9),
+            ]
+        frames[name] = frame
+    return dict(
+        observer=[round(float(v), 10) for v in observer],
+        radii={model: round(float(value), 6) for model, value in radii.items()},
+        frames=frames,
+    )
+
+
 def citation(db, row, exact):
     found = db.execute(
         "SELECT source_id, printed_page, source_page_url, value_exact FROM catalogue WHERE id=?",
@@ -96,12 +123,13 @@ def session_terms(sky, jd, hip, stellar_refraction, printed=None):
     """Terms for one actual computation epoch, in arcseconds."""
     geo = sky.distance(jd, hip, air=None) if printed is None else printed["geocentric"]
     bends, projections = {}, {}
-    for name, air in (
+    atmospheres = (
         ("none", None),
         ("cold", COLD),
         ("tycho", stellar_refraction),
         ("standard", STANDARD),
-    ):
+    )
+    for name, air in atmospheres:
         if name == "standard" and printed is not None:
             bend, modern, historical = printed["refraction"], printed["modern"], printed["tycho"]
         else:
@@ -120,6 +148,7 @@ def session_terms(sky, jd, hip, stellar_refraction, printed=None):
         modern_projected_arcsec=standard["modern"],
         historical_projected_arcsec=standard["historical"],
         alternate_projections=projections,
+        geometry=observer_geometry(sky, jd, hip, atmospheres),
     )
 
 

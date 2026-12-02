@@ -46,7 +46,7 @@ The SQLite download preserves the relationships among them. The CSV gives one
 row per quantity, with its source expression, interpretation, and units.
 [Search the catalog](resources/catalog/search.html) · [Explore Mars, 1580–1600](docs/mars-explorer.html) · [Download the catalog](resources/catalog/README.md#download) · [Sources and coverage](docs/data-sources.md)
 
-In the Mars explorer, follow four orbital constructions through the same night in 1595, compare predictions with one opposition withheld, or see how Mars moved relative to each star during Tycho’s parallax observations. [Orbital geometry](docs/mars-explorer.html?view=sky&geometry=native) · [Withheld oppositions](docs/mars-explorer.html?view=oppositions&model=withheld&quantity=difference) · [Diurnal parallax](docs/mars-explorer.html?view=parallax)
+In the Mars explorer, follow four orbital constructions through the same night in 1595, compare predictions with one opposition withheld, or step through Tycho’s star distances to see how Earth’s rotation changes the direction of Mars from Uraniborg. [Orbital geometry](docs/mars-explorer.html?view=sky&geometry=native) · [Withheld oppositions](docs/mars-explorer.html?view=oppositions&model=withheld&quantity=difference) · [Diurnal parallax geometry](docs/mars-explorer.html?view=diurnal) · [Recorded star distances](docs/mars-explorer.html?view=parallax)
 
 ### Explore the studies
 

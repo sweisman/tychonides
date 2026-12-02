@@ -15,7 +15,7 @@
 .mars-explorer button:hover, .mars-explorer button:focus-visible { background: #eaf3f3; border-color: var(--sea); }
 .mars-explorer button:disabled { opacity: .5; cursor: default; }
 .mx-caption, .mx-plot-footer, .mx-sources { font-size: .9rem; }
-#night-controls { display: flex; flex-wrap: wrap; gap: .4rem; margin-bottom: .7rem; }
+#night-controls, #reading-controls { display: flex; flex-wrap: wrap; gap: .4rem; margin-bottom: .7rem; }
 #play-nights { color: white; background: var(--sea); border-color: var(--sea); min-width: 6.5rem; }
 #play-nights:hover, #play-nights:focus-visible { background: #125460; }
 .mx-plot-footer { justify-content: space-between; align-items: center; margin: .4rem 0 1.2rem; }

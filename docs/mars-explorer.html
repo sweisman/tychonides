@@ -15,6 +15,7 @@ title: Mars catalog explorer
         <option value="sky">1595 · Mars against the stars</option>
         <option value="oppositions">1580–1600 · Opposition comparisons</option>
         <option value="parallax">1582–1587 · Diurnal parallax</option>
+        <option value="diurnal">1582–1587 · Observer and parallax geometry</option>
         <option value="sessions">1582–1587 · Same-star session means</option>
         <option value="declinations">Mars declination</option>
         <option value="distances">Star-distance differences</option>
@@ -40,9 +41,9 @@ title: Mars catalog explorer
       <label id="hip-control" hidden>Reference star<select id="hip"></select></label>
       <fieldset class="mx-checks" id="corrections-control" hidden>
         <legend>Timed star distances</legend>
-        <label><input id="motion" type="checkbox" checked> Remove Mars’s motion</label>
-        <label><input id="refraction" type="checkbox"> Remove atmospheric refraction</label>
-        <label id="clock-control" hidden><input id="compare-clock" type="checkbox"> Compare altitude-adjusted clocks</label>
+        <label id="motion-control"><input id="motion" type="checkbox" checked> Remove Mars’s motion</label>
+        <label><input id="refraction" type="checkbox"> <span id="refraction-label">Remove atmospheric refraction</span></label>
+        <label id="clock-control" hidden><input id="compare-clock" type="checkbox"> <span id="clock-label">Compare altitude-adjusted clocks</span></label>
         <label id="original-control"><input id="original" type="checkbox" checked> Overlay original readings</label>
       </fieldset>
       <fieldset class="mx-checks" id="air-control" hidden>
@@ -67,6 +68,10 @@ title: Mars catalog explorer
       <button id="reset" type="button">Reset view</button>
     </div>
     <h2 id="plot-title"></h2>
+    <div id="reading-controls" hidden>
+      <button type="button" id="prev-reading">Previous reading</button>
+      <button type="button" id="next-reading">Next reading</button>
+    </div>
     <div id="night-controls" hidden>
       <button type="button" id="prev-night" aria-label="Previous observing night">Previous night</button>
       <button type="button" id="play-nights">Play nights</button>
@@ -89,5 +94,6 @@ title: Mars catalog explorer
     <a href="figures/mars-explorer.json">Explorer data</a></p>
 </main>
 <script defer src="../assets/mars-parallax-chart.js"></script>
+<script defer src="../assets/mars-diurnal.js"></script>
 <script defer src="../assets/mars-charts.js"></script>
 <script defer src="../assets/mars-explorer.js"></script>

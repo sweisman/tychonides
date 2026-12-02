@@ -38,6 +38,8 @@ parallax.
 
 Select a night and star to see each distance at its recorded clock, then remove Mars’s motion to compare readings at a common epoch. [Explore the November 25 Elnath readings](mars-explorer.html?view=parallax&night=1582-11-25&hip=25428)
 
+Between the first and last Elnath readings that night, the printed clocks put Uraniborg’s two positions 0.902 Earth radii apart. At the last reading, the airless calculation displaces Mars by 157.37″ at the distance implied by the campaign’s historical parallax. Only +10.35″ of that shift points along the distance from Elnath. At the DE441 distance the corresponding values are 6.69″ and +0.44″. [Step through the 13 readings](mars-explorer.html?view=diurnal&night=1582-11-25&hip=25428)
+
 - **The distances show a parallax of −12″ ± 16″.** The 101 distances are
   fitted with one free offset for each star on each night. The log’s 286″ is
   298″ from that value and the 12″ of DE441 is 24″ from it. The scatter about
