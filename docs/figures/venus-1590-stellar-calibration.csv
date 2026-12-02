@@ -1,0 +1,29 @@
+day,page,setting,star,aspect,altitude,azimuth_from_meridian,rings,meridian_declination,reference_day,printed_difference_arcsec,ring_spread_arcsec,ring_minus_meridian_min_arcsec,ring_minus_meridian_max_arcsec,ring_minus_meridian_mean_arcsec
+1,85,explicit comparison,head of Medusa,unspecified,,,39:20:00,39:19:00,1,60,0,60,60,60
+6,86,before adjustment,right shoulder of Erichthonius,west,56:20:00,92:35:00,44:50:00|44:49:50,,,,10,,,
+6,86,before adjustment,right shoulder of Erichthonius,west,55:40:00,93:36:00,44:50:00|44:49:50,,,,10,,,
+6,86,before adjustment,Capella,west,51:00:00,101:18:00,45:31:00|45:30:45,45:29:30,6,80,15,75,90,82.5
+6,86,before adjustment,right shoulder of Erichthonius,west,46:15:00,105:40:00,44:50:00|44:49:45,,,,15,,,
+6,86,before adjustment,bright star of Perseus,west,41:00:00,118:32:00,48:22:20|48:22:00,48:19:40,6,150,20,140,160,150
+6,86,before adjustment,Capella,west,40:45:00,113:53:00,45:30:30|45:30:15,45:29:30,6,50,15,45,60,52.5
+6,86,before adjustment,bright star of Perseus,west,40:00:00,119:43:00,48:22:20|48:22:00,48:19:40,6,150,20,140,160,150
+6,86,before adjustment,head of Medusa,west,33:20:00,112:11:00,39:21:00|39:20:45,39:18:30,6,140,15,135,150,142.5
+6,86,before adjustment,bright star of Perseus,west,32:50:00,129:00:00,48:21:20|48:21:15,48:19:40,6,100,5,95,100,97.5
+6,86,before adjustment,head of Medusa,west,31:00:00,115:21:00,39:21:00|39:20:50,39:18:30,6,150,10,140,150,145
+6,86,before adjustment,bright star of the Triangle,west,29:00:00,106:44:00,33:03:00|33:03:15,,,,15,,,
+6,86,before adjustment,head of Medusa,west,24:20:00,124:43:00,39:21:15,39:18:30,6,165,0,165,165,165
+6,86,before adjustment,Aldebaran,west,22:30:00,82:54:00,15:39:50|15:39:45,15:37:00,6,165,5,165,170,167.5
+6,86,before adjustment,Arcturus,east,28:00:00,87:07:00,21:20:15|21:21:00,21:22:00,6,90,45,-105,-60,-82.5
+6,86,repeat,Arcturus,east,,,21:20:30|21:21:30,,,,60,,,
+15,87,before adjustment,bright star in square of Lesser Bear,unspecified,,,75:49:50|75:49:45,75:49:50,15,,5,-5,0,-2.5
+15,87,before adjustment,head of Medusa,unspecified,,,39:21:00|39:21:30|39:21:00|39:21:10,39:18:30,15,150,30,150,180,160
+15,87,before adjustment,bright star of Perseus,unspecified,,,48:22:30,48:19:40,15,170,0,170,170,170
+15,87,before adjustment,Capella,unspecified,,,45:29:30|45:30:00,45:29:30,15,,30,0,30,15
+16,87,alignment target,bright star of Perseus,meridian,82:24:45,,48:19:30,48:19:30,16,,0,0,0,0
+16,87,after adjustment,bright star in right hip of Perseus,meridian,80:28:30,,46:23:30|46:22:45,46:23:15,16,,45,-30,15,-7.5
+16,87,after adjustment,Capella,meridian,79:34:45,,45:27:45,45:29:30,16,,0,-105,-105,-105
+16,87,after adjustment,Arcturus,meridian,55:27:15,,21:22:45|21:23:30,21:22:00,16,,45,45,90,67.5
+17,87,before second alignment,head of Medusa,unspecified,,,39:16:30|39:17:00,39:18:30,15,,30,-120,-90,-105
+17,88,after second alignment,head of Medusa,unspecified,,,39:19:00|39:18:45,39:18:30,15,,15,15,30,22.5
+17,88,after second alignment,Arcturus,east,,,21:22:00|21:22:15,21:22:00,16,,15,0,15,7.5
+17,88,after second alignment,bright star in right hip of Perseus,unspecified,,,46:23:30|46:23:45,46:23:15,16,,15,15,30,22.5

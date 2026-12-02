@@ -1,0 +1,16 @@
+julian_date,edition_page,opera_page,clock,corrected_clock,reference,distance,venus_dec_1,venus_dec_2,altitude,distance_note,distance_id
+1595-03-25,1294,472,05:02:10,,Altair,45:51:50,-05:25:30,,05:10:00,both sights give the same declination,assertion-v12-f3affc56213b2be9a175
+1595-03-25,1294,472,05:07:10,,Altair,45:53:20,,,05:45:00,,assertion-v12-b908f6451c52c8f55c35
+1595-03-25,1294,472,05:11:20,,Altair,45:52:00,-05:27:00,-05:26:30,06:15:00,doubtful in dawn,assertion-v12-0dde9edc9e76fc29bba2
+1595-04-03,1295,472,04:47:50,,Altair,50:25:00,-05:14:30,-05:15:10,05:10:00,,assertion-v12-02d9f803031aadebff03
+1595-04-03,1295,472,04:52:20,,Altair,50:25:00,,,05:50:00,,assertion-v12-ab3c1d997513e2ed80b4
+1595-04-03,1295,472,04:53:00,,Altair,50:25:15,-05:14:40,-05:15:00,05:55:00,,assertion-v12-b3c0b21f26067f571e72
+1595-04-03,1295,472,04:57:20,,Altair,50:25:30,,,06:25:00,,assertion-v12-ab55882f0e338c431e54
+1595-05-16,1295,472,,,none,,,,,Venus seen rising but clouds prevent an angular reading,
+1595-05-21,1296,472,02:32:10,,Altair,89:03:30,07:30:00,07:28:00,01:55:00,doubtful distance and second declination marked better,assertion-v12-d6a205af89950b7523bd
+1595-05-21,1296,472,02:39:00,,Altair,89:05:00,,,02:50:00,good,assertion-v12-32b18c85c1f8c3d6e108
+1595-05-21,1296,472,02:41:20,,Altair,89:06:00,07:23:00,07:24:00,03:05:00,good,assertion-v12-b5fd79f700ef1451e179
+1595-05-21,1296,473,02:53:20,02:54:00,Altair,89:06:00,07:20:30,07:21:00,05:00:00,doubtful,assertion-v12-8fc29c8cdb5a1475e1fe
+1595-05-26,1296,473,03:06:00,,Jupiter,29:01:30,09:08:00,,06:25:00,one sight for Venus declination,assertion-v12-1c86bd97f0d331106285
+1595-05-26,1296,473,03:15:40,,Jupiter,29:01:20,,,07:27:00,,assertion-v12-42e69486624e47cedd7d
+1595-05-26,1296,473,03:20:40,,Jupiter,29:03:00,09:06:15,09:06:00,08:05:00,,assertion-v12-56e436ba12a5afb431f2

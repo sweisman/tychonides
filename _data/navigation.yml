@@ -11,6 +11,8 @@
   url: /resources/catalog/search.html
 - title: Mars explorer
   url: /docs/mars-explorer.html
+- title: Venus explorer
+  url: /docs/venus-explorer.html
 - title: Sources
   url: /docs/data-sources.html
 - title: Docs

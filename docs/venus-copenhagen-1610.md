@@ -19,6 +19,8 @@ On December 12 the nominal airless altitudes are 5.35° for the Sun and 16.27° 
 
 ## What Longomontanus calculated on December 12
 
+Solving the two evening star distances independently places Venus south of the ecliptic. The printed reduction gives north. The altitude identifies which of the two intersections was visible. [Venus from Altair and Markab](venus-two-stars-1610.md)
+
 At 16:40 he measured Venus 37°08½′ from Altair and 36°13¼′ from Markab, at altitude 15½°. From the fixed stars he obtained an apparent longitude of 17°56½′ Aquarius and a latitude of 1°29′ north. His adopted distance of about 850 Earth radii gave about 4′ of parallax against about 5′ of refraction. He projected the difference into longitude and allowed for Venus’s motion back to the sextant observation. [Printed reduction](https://books.arsastronomica.com/Longomontanus_Astronomia_Danica.pdf#page=303)
 
 | Step | Longitude after the step |

@@ -1,0 +1,17 @@
+day,instruments,meridian_altitude_arcsec,evening_altitude_arcsec,altitude_change_in_declination_arcsec,ring_change_in_declination_arcsec,difference_of_changes_arcsec,modeled_geocentric_change_arcsec,modeled_topocentric_change_arcsec,modeled_diurnal_parallax_change_arcsec,recap_minus_nightly_modeled_motion_arcsec,reconstructed_evening_minus_recap_altitude_declination_arcsec,nightly_evening_ring_mean_minus_recap_arcsec
+27,steel,211200,108720,145.69,75,-70.69,134.49,131.47,-3.02,-0.57,0.69,0
+27,revolving,211230,108710,107.82,75,-32.82,134.49,131.47,-3.02,-0.57,-7.18,0
+27,portable mean,211215,108715,126.75,75,-51.75,134.49,131.47,-3.02,-0.57,-3.25,0
+27,mural meridian and portable evening,211365,108715,-23.25,75,98.25,134.49,131.47,-3.02,-0.57,-3.25,0
+28,steel,211890,109750,266.21,100,-166.21,126.84,123.8,-3.04,0.0,-3.79,-15
+28,revolving,211860,109760,304.08,100,-204.08,126.84,123.8,-3.04,0.0,4.08,-15
+28,portable mean,211875,109755,285.15,100,-185.15,126.84,123.8,-3.04,0.0,0.15,-15
+28,mural meridian and portable evening,211967.5,109755,192.65,100,-92.65,126.84,123.8,-3.04,0.0,0.15,-15
+29,steel,212520,110520,241.55,97.5,-144.05,119.61,116.48,-3.13,-0.45,1.55,-15
+29,revolving,212520,110510,233.69,97.5,-136.19,119.61,116.48,-3.13,-0.45,-6.31,-15
+29,portable mean,212520,110515,237.62,97.5,-140.12,119.61,116.48,-3.13,-0.45,-2.38,-15
+29,mural meridian and portable evening,212615,110515,142.62,97.5,-45.12,119.61,116.48,-3.13,-0.45,-2.38,-15
+30,steel,213100,111240,227.11,105,-122.11,110.99,107.82,-3.17,0.23,2.11,-30
+30,revolving,213110,111195,181.77,105,-76.77,110.99,107.82,-3.17,0.23,-33.23,-30
+30,portable mean,213105,111217.5,204.44,105,-99.44,110.99,107.82,-3.17,0.23,-15.56,-30
+30,mural meridian and portable evening,213175,111217.5,134.44,105,-29.44,110.99,107.82,-3.17,0.23,-15.56,-30

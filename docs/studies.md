@@ -52,6 +52,12 @@ Where a study has no observation to measure from, its entry says so. The
 | [Tycho’s nightly Venus readings](venus-nightly-1590.md) | The March recap traced to individual instruments and clocks | 1590 |
 | [Two triangles for Venus](venus-triangles-1595.md) | The printed distance construction and its parallax angle | 1595 |
 | [The Copenhagen sextant and solar perigee](venus-copenhagen-1610.md) | Differential refraction across four Sun–Venus distances | 1610 |
+| [Four more nights of Venus](venus-four-nights-1590.md) | Reconstruct the March 27–30 parallax pairs from the daily instruments | 1590 |
+| [The independent stellar calibration](venus-stellar-calibration-1590.md) | Measure how the ring readings changed with direction and adjustment | 1590 |
+| [Venus rising beside Jupiter](venus-jupiter-dawn-1590.md) | Test Tycho’s refraction explanation against six dawn measurements | 1590 |
+| [The morning station of Venus](venus-station-1595.md) | Use the Altair observations to bracket the reversal in longitude | 1595 |
+| [The greatest western elongation of Venus](venus-elongation-1595.md) | Follow the change in latitude and the measured arc around the May observing gap | 1595 |
+| [Venus from Altair and Markab](venus-two-stars-1610.md) | Solve for both possible positions and carry the altitude-selected result into the solar longitude | 1610 |
 | [The parallax of Mars in 1587](#the-parallax-of-mars-in-1587) | Mars-to-star distances of two nights against the log’s parallax and a modern one | February and March 1587 |
 | [The parallax of Mars in 1582 and 1583](#the-parallax-of-mars-in-1582-and-1583) | Mars-to-star distances of nine nights against the log’s parallax and a modern one | November 1582 to February 1583 |
 | [How the log calculated the parallax of Mars](mars-parallax-worksheets.md) | Six reductions from the measured star distances to the expected shift, with the motion over each night | December 1582 and January 1583 |

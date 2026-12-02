@@ -1,0 +1,6 @@
+case,days,julian_march_day,longitude_deg,max_absolute_residual_arcmin
+five mornings,7 16 17 18 20,14.1876,334.269883,1.132
+earlier March 7 reading,7 16 17 18 20,14.1638,334.268278,1.118
+revised March 7 reading,7 16 17 18 20,14.0646,334.261542,1.06
+first three sampled mornings,7 16 17,13.896,334.211195,0.0
+"first, lowest sampled, and last mornings",7 16 20,14.2001,334.250557,0.0
