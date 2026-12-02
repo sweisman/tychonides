@@ -1,13 +1,30 @@
 # Interactive planetary visualization
 
-The [Mars explorer](mars-explorer.html) opens the reviewed 1595 campaign. It plots
+The [Mars explorer](mars-explorer.html) opens the 1595 sky. Step through 16 dates
+to see the paired ecliptic positions and their reference stars. The close view
+enlarges Mars’s path. The wider field places the stars using Hipparcos proper
+motions, precession and annual aberration at the October opposition. Its dashed
+lines identify linked series. The measurement study gives the angles at the
+individual clocks and sites. Four reductions have longitude alone. The sky overlays
+are a daily sample of the anchored Keplerian model and the cached DE441 positions
+at the study epochs. The historical reconstructions supply longitude only.
+
+The [opposition comparison](mars-explorer.html?view=oppositions) covers the ten
+campaigns from 1580 through 1600. Switch between longitude and signed differences
+for the four anchored reconstructions, DE441 or the tables printed in the log.
+Model longitudes in this view combine the exact recorded longitude with the
+published, rounded difference. The 1600 comparison uses the reviewed calendars,
+shows the endpoint samples of the observing windows, and links repeated entries.
+[Ten-opposition study](mars-oppositions.md) · [1600 observing nights](mars-1600.md)
+
+The explorer also plots
 worksheet declinations, reduced longitudes, and differences between timed star distances
 and modern apparent separations. A selected point leads to the source record, printed
 page, and related calculations. Dates and filters can be shared in the address bar.
 Each view downloads as a plot and as a table. The following plan covers broader views.
 
 The explorer uses the [measurement study’s records](mars-1595-measurements.md),
-the [published longitude comparisons](figures/mars-1595-results.csv), and source
+the [published longitude comparisons](figures/mars-1595-results.csv), the opposition studies, and source
 page links and clocks from the SQLite release. To regenerate the browser data,
 run `python examples/mars_explorer.py --catalog downloads/tychonides.sqlite`.
 

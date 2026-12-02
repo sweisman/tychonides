@@ -49,7 +49,7 @@
   }
 
   async function marsLink(row, parent) {
-    if (row.source_id !== "tycho-oo-12") return;
+    if (!/^tycho-oo-(10|11|12|13)$/.test(row.source_id)) return;
     if (!marsViews) {
       marsViews = fetch("../../docs/figures/mars-explorer.json")
         .then(response => {
@@ -58,15 +58,23 @@
         })
         .then(data => {
           const byId = new Map();
+          for (const [campaign, rows] of Object.entries(data.campaigns)) {
+            for (const r of rows.reductions) {
+              const target={view:"oppositions",campaign,id:r.id};
+              byId.set(r.id,target);
+              if (r.repeat_id) byId.set(r.repeat_id,target);
+            }
+            for (const r of rows.predictions) byId.set(r.id,{view:"oppositions",campaign,model:"printed",id:r.id});
+          }
           for (const view of ["distances", "declinations", "longitudes"])
-            for (const record of data[view]) byId.set(record.id, view);
+            for (const r of data[view]) byId.set(r.id, {view,id:r.id});
           return byId;
         }).catch(() => new Map());
     }
-    const view = (await marsViews).get(row.id);
-    if (view) {
+    const target = (await marsViews).get(row.id);
+    if (target) {
       parent.append(" · ");
-      const params = new URLSearchParams({view, id:row.id});
+      const params = new URLSearchParams(target);
       anchor(parent, "See this point in the Mars explorer", "../../docs/mars-explorer.html?" + params);
     }
   }

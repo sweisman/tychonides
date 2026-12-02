@@ -14,7 +14,7 @@ the Sun, Moon, other planets, comets, fixed stars, and the new star of 1572,
 along with the calculations and instrument records that give them context.
 [Full log coverage](../../docs/data-sources.md#full-log-coverage)
 
-The [Mars explorer](../../docs/mars-explorer.html) opens a selection from 1595 in the browser. Select a declination, a star distance, or a reduced longitude to see its catalog record and printed page.
+The [Mars explorer](../../docs/mars-explorer.html) follows the 1595 retrograde passage among the reference stars and compares the recorded longitudes at ten oppositions from 1580 to 1600. Select a position to open its catalog record and printed page.
 
 ## Download
 

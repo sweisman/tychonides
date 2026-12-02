@@ -5,18 +5,38 @@ title: Mars catalog explorer
 <link rel="stylesheet" href="../assets/mars-explorer.css">
 <main id="mars-explorer" class="mars-explorer">
   <h1>Mars catalog explorer</h1>
-  <p>Explore 16 dates from Tycho’s 1595 campaign in the <span id="catalog-version">Tychonides catalog</span>. Select a point to see what the observers recorded, how they used it, and where it appears in the log.
+  <p>Follow Mars across the sky in 1595 or <a href="?view=oppositions">compare ten oppositions from 1580 to 1600</a> in the <span id="catalog-version">Tychonides catalog</span>. Select a reduction to see its recorded position and printed page.
     <a id="october" href="?view=longitudes&amp;id=assertion-v12-8fad832b40a7dee4ed8d">Open the October 25 two-star calculation</a>.</p>
   <p id="loading" role="status">Loading the observations…</p>
   <noscript><p>Enable JavaScript to use the interactive plot. The <a href="mars-1595-measurements.html">measurement study</a> includes the same observations and calculations.</p></noscript>
   <section id="workspace" hidden aria-label="Explore the observations">
     <div class="mx-controls">
       <label>Plot<select id="view">
+        <option value="sky">1595 · Mars against the stars</option>
+        <option value="oppositions">1580–1600 · Opposition comparisons</option>
         <option value="declinations">Mars declination</option>
         <option value="distances">Star-distance differences</option>
         <option value="longitudes">Reduced Mars longitude</option>
       </select></label>
-      <label>Julian date<select id="date"></select></label>
+      <label id="campaign-control" hidden>Opposition<select id="campaign"></select></label>
+      <label id="model-control" hidden>Comparison<select id="model">
+        <option value="de441">JPL DE441 ephemeris</option><option value="printed">Tables printed in the log</option>
+        <option value="ptolemaic">Ptolemaic equant</option><option value="copernican">Copernican circles</option>
+        <option value="tychonic">Tychonic (Longomontanus)</option><option value="modern">Modern Keplerian</option>
+      </select></label>
+      <label id="quantity-control" hidden>Show<select id="quantity">
+        <option value="longitude">Ecliptic longitude</option><option value="difference">Comparison minus log</option>
+      </select></label>
+      <label id="timing-control" hidden>Reduction times<select id="timing">
+        <option value="all">All times</option><option value="printed">Usable printed hour</option>
+        <option value="assumed">Assumed noon</option><option value="window">Window or component clocks</option>
+        <option value="calculated">Calculated opposition time</option>
+      </select></label>
+      <label id="date-control">Julian date<select id="date"></select></label>
+      <label id="sky-model-control" hidden>Sky overlay<select id="sky-model">
+        <option value="both">Keplerian path and JPL DE441</option><option value="modern">Keplerian path</option>
+        <option value="de441">JPL DE441 at study epochs</option><option value="log">Log positions only</option>
+      </select></label>
       <label id="star-control">Reference star<select id="star"></select></label>
       <label id="series-control">Readings<select id="series">
         <option value="">All timed distances</option><option value="linked">Longitude series</option>
@@ -25,18 +45,25 @@ title: Mars catalog explorer
       <button id="reset" type="button">Reset view</button>
     </div>
     <h2 id="plot-title"></h2>
-    <p class="mx-caption" id="plot-note"></p>
+    <div id="night-controls" hidden>
+      <button type="button" id="prev-night" aria-label="Previous observing night">Previous night</button>
+      <button type="button" id="play-nights">Play nights</button>
+      <button type="button" id="next-night" aria-label="Next observing night">Next night</button>
+    </div>
     <div id="chart"></div>
+    <p class="mx-caption" id="plot-note"></p>
     <div class="mx-plot-footer"><span id="count" role="status"></span>
       <span><button type="button" id="download">Download rows</button> <button type="button" id="save-chart">Save plot</button></span>
     </div>
     <label id="pick-label">Selected record<select id="pick"></select></label>
     <div id="detail"></div>
   </section>
-  <p class="mx-sources"><a href="mars-1595-measurements.html">Measurement study</a> ·
+  <p class="mx-sources"><a href="mars-oppositions.html">Ten oppositions</a> · <a href="mars-1600.html">1600 dates and clocks</a> ·
+    <a href="mars-1595-measurements.html">Measurement study</a> ·
     <a href="mars-apparent-motion.html">1595 longitude track</a> ·
     <a href="../resources/catalog/search.html">Search the full catalog</a> ·
     <a href="../resources/catalog/">Catalog download</a> ·
     <a href="figures/mars-explorer.json">Explorer data</a></p>
 </main>
+<script defer src="../assets/mars-charts.js"></script>
 <script defer src="../assets/mars-explorer.js"></script>

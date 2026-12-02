@@ -19,8 +19,9 @@
       value: r => fraction(r.degrees)
     }
   };
-  let data, cases, records, selected, shown, svg;
+  let data, cases, records, selected, shown, svg, charts, dates, playing;
   const fields = ["view", "date", "star", "series"];
+  const campaignFields = ["campaign","model","quantity","timing"];
   const form = Object.fromEntries(fields.map(key => [key, byId(key)]));
   function fraction(value) {
     const [numerator, denominator = 1] = String(value).split("/").map(Number);
@@ -58,29 +59,59 @@
     else control.selectedIndex = 0;
   }
   function rowLabel(r) {
-    return [dateLabel(r.date), r.star || r.kind || human(r.role), r.clock || "", r.reading].filter(Boolean).join(" · ");
+    return [dateLabel(r.date), r.model || r.star || r.kind || human(r.role), r.clock || "", r.reading].filter(Boolean).join(" · ");
   }
   function href(view, id) {
     return "?" + new URLSearchParams({view, id});
   }
-  function setLocation() {
+  function setLocation(replace = false) {
     const p = new URLSearchParams({view:form.view.value});
-    for (const key of fields.slice(1)) if (form[key].value) p.set(key, form[key].value);
+    if (form.view.value==="oppositions") {
+      campaignFields.forEach(key=>p.set(key,byId(key).value));
+    } else {
+      for (const key of fields.slice(1)) if (form[key].value) p.set(key, form[key].value);
+    }
     if (selected) p.set("id", selected.id);
-    if (location.search !== "?" + p) history.pushState(null, "", "?" + p);
+    if (form.view.value === "sky") p.set("overlay", byId("sky-model").value);
+    if (location.search !== "?" + p) history[replace ? "replaceState" : "pushState"](null, "", "?" + p);
   }
   function fromLocation() {
     const p = new URLSearchParams(location.search);
-    selectValue("view", p.get("view") || "declinations");
+    stop();
+    selectValue("view", p.get("view") || "sky");
     for (const key of fields.slice(1)) selectValue(key, p.get(key) || "");
+    byId("sky-model").value = p.get("overlay") || "both";
+    if (!byId("sky-model").value) byId("sky-model").selectedIndex=0;
+    for (const key of campaignFields) {
+      byId(key).value=p.get(key) || "";
+      if (!byId(key).value) byId(key).selectedIndex=0;
+    }
     render(p.get("id"), false);
   }
   function render(preferred, save) {
     const view = form.view.value;
     const distances = view === "distances";
+    const sky = view === "sky";
+    const opposition = view === "oppositions";
+    byId("date-control").hidden=opposition;
+    campaignFields.forEach(key=>byId(key+"-control").hidden=!opposition);
+    byId("sky-model-control").hidden = byId("night-controls").hidden = !sky;
+    form.date.options[0].disabled = sky;
+    if (sky && !form.date.value)
+      form.date.value = cases.get(preferred)?.date || "1595-10-25";
     byId("star-control").hidden = byId("series-control").hidden = !distances;
     if (!distances) form.star.value = form.series.value = "";
-    shown = data[view].filter(r => {
+    if (opposition) {
+      const c=data.campaigns[byId("campaign").value], printed=byId("model").value==="printed";
+      // A printed table typically gives a date without an observation clock.
+      byId("timing").disabled=printed;
+      if (printed) byId("timing").value="all";
+      shown=c.reductions.filter(r=>byId("timing").value==="all" || r.timing===byId("timing").value);
+      if (printed) {
+        shown=byId("quantity").value==="difference"?[...c.predictions]:[...shown,...c.predictions];
+        shown.sort((a,b)=>a.date.localeCompare(b.date));
+      }
+    } else shown = (sky ? data.longitudes : data[view]).filter(r => {
       if (form.date.value && r.date !== form.date.value) return false;
       if (!distances) return true;
       return (!form.star.value || r.star === form.star.value) &&
@@ -92,19 +123,63 @@
     if (selected) byId("pick").value = selected.id;
     byId("pick").disabled = !selected;
     byId("download").disabled = !shown.length;
-    byId("plot-title").textContent = modes[view].title;
-    byId("plot-note").textContent = modes[view].note;
+    if (opposition) {
+      const date=data.campaigns[byId("campaign").value].date, diff=byId("quantity").value==="difference";
+      const model=byId("model").value, name=byId("model").selectedOptions[0].text;
+      byId("plot-title").textContent="Opposition of "+date+" · "+(diff?"difference from the log":"Mars longitude");
+      let note=diff?"Positive values lie east of the log. ":"Rust circles show the recorded longitudes. ";
+      if (model==="printed") note+="Crosses identify the printed tables. Alphonsine is ocher, Copernicus blue and Prutenic purple. Where a zodiac sign is missing, the difference is measured within the sign.";
+      else {
+        note+=(diff?"Blue circles show ":"Blue crosses show ")+name+". ";
+        note+="Solid circles have a usable printed hour. Open circles have another time basis. ";
+        note+=model==="de441"?"DE441 is evaluated independently. ":"The construction uses Longomontanus’s printed opposition as its anchor. ";
+        if (model==="de441" && byId("campaign").value==="X") note+="Capped lines join the start, midpoint and end samples of an observing window.";
+      }
+      byId("plot-note").textContent=note;
+    } else {
+      byId("plot-title").textContent = sky ? "Mars against the stars · "+dateLabel(selected.date)+", 1595" : modes[view].title;
+      if (sky) {
+        const overlay=byId("sky-model").value;
+        const notes=["Rust circles show paired positions. Open circles mark globe estimates and calculated oppositions."];
+        if (overlay==="both" || overlay==="modern") notes.push("The green curve follows the anchored Keplerian model.");
+        if (overlay==="both" || overlay==="de441") notes.push("Blue crosses show JPL DE441 at the study epochs.");
+        notes.push(selected.latitude_id?"Dashed lines identify linked stellar series.":"The triangle above the path marks the selected longitude. Its latitude is unknown.");
+        byId("plot-note").textContent=notes.join(" ");
+      } else byId("plot-note").textContent=modes[view].note;
+    }
+    if (sky) {
+      byId("prev-night").disabled=selected.date===dates[0];
+      byId("next-night").disabled=selected.date===dates.at(-1);
+    }
     draw();
     details();
-    if (save) setLocation();
+    if (save) setLocation(Boolean(playing));
   }
   function pick(id) {
+    if (form.view.value === "sky") {
+      stop();
+      form.date.value = cases.get(id).date;
+      render(id,true);
+      return;
+    }
     selected = shown.find(r => r.id === id);
     if (!selected) return;
     byId("pick").value = id;
     draw();
     details();
     setLocation();
+  }
+  function stop() {
+    clearInterval(playing);
+    playing = null;
+    byId("play-nights").textContent="Play nights";
+  }
+  function stepNight(direction) {
+    const index = dates.indexOf(form.date.value) + direction;
+    if (index<0 || index>=dates.length) {stop(); return;}
+    form.date.value=dates[index];
+    render(null,true);
+    if (index===dates.length-1) stop();
   }
   const ns = "http://www.w3.org/2000/svg";
   function shape(tag, attrs, parent, text) {
@@ -117,6 +192,22 @@
   function draw() {
     const view = form.view.value, mode = modes[view], chart = byId("chart");
     chart.replaceChildren();
+    if (view==="oppositions") {
+      const settings=Object.fromEntries(campaignFields.map(key=>[key,byId(key).value]));
+      const points=charts.campaignRows(shown,settings.model,settings.quantity);
+      svg=charts.campaign(chart,points,selected,{...settings,view,id:selected?.id,title:byId("plot-title").textContent});
+      const ids=new Set(points.filter(p=>p.value!==null).map(p=>p.id));
+      byId("count").textContent=ids.size+" plotted · "+shown.length+" source records in view";
+      byId("save-chart").disabled=!ids.size;
+      return;
+    }
+    if (view === "sky") {
+      svg=charts.sky(chart,selected,byId("sky-model").value);
+      byId("count").textContent=data.longitudes.filter(r=>r.latitude_id).length+
+        " paired positions · 16 dates · "+data.sky.stars.length+" reference stars";
+      byId("save-chart").disabled=false;
+      return;
+    }
     const points = shown.filter(r => mode.value(r) !== null);
     byId("count").textContent = points.length + " plotted · " + shown.length + " records in view";
     byId("save-chart").disabled = !points.length;
@@ -253,11 +344,53 @@
     parent.replaceChildren();
     if (!r) return;
     const view = form.view.value;
+    if (view==="oppositions") {
+      const name=byId("model").selectedOptions[0].text, model=byId("model").value;
+      element("h3",r.date+" (Julian) · "+(r.model || human(r.role)),parent);
+      info(parent,[["Printed reading",r.reading],["Source role",human(r.role)],["Printed date",r.printed_date && r.printed_date+" ("+r.calendar_label+")"],
+        ["Recorded clock",r.clock],["Epoch basis",r.basis],["Meridian",r.meridian],["Calendar evidence",r.evidence],
+        ["Comparison window (UT JD)",r.jd_mid && [r.jd_start,r.jd_mid,r.jd_end].join(" · ")]]);
+      const p=element("p",null,parent);
+      const volume={10:"X",11:"XI",12:"XII",13:"XIII"}[r.source.split("-").at(-1)];
+      link(p,"Opera Omnia "+volume+", printed p. "+r.page,r.url);
+      const catalog=id=>"../resources/catalog/search.html?"+new URLSearchParams({source:r.source,id});
+      p.append(" · ");link(p,"Catalog record",catalog(r.id));
+      if (r.repeat_id) {p.append(" · "); link(p,"Repeated entry",catalog(r.repeat_id));}
+      if (r.reference_id) {p.append(" · ");link(p,"Printed observation",catalog(r.reference_id));}
+      if (cases.has(r.id)) {p.append(" · ");link(p,"Open this reduction on the 1595 sky map",href("sky",r.id));}
+      if (r.model) {
+        info(parent,[["Printed table",r.model],["Zodiac sign",r.sign],["Reference",r.reference],
+          ["Table minus log",r.delta!==""?fraction(r.delta).toFixed(2)+"′":"No selected reduction on this date"]]);
+      } else if (model!=="printed") {
+        info(parent,[[name+" minus log",r.delta[model]+"′"],
+          [name+" longitude",(fraction(r.degrees)+Number(r.delta[model])/60).toFixed(5)+"°"],
+          ["DE441 at window endpoints",r.timing==="window"?r.de441_start+"′ and "+r.de441_end+"′ (minus log)":null]]);
+      }
+      return;
+    }
     element("h3",dateLabel(r.date)+", 1595 · "+(r.star || r.kind || "Mars declination"),parent);
     info(parent,[["Printed reading",r.reading],["Catalog role",human(r.role)],
-      ["Site",view==="longitudes"?r.site:view==="distances"?"Uraniborg (Hven)":"Uraniborg worksheet"]]);
+      ["Site",r.site || (view==="distances"?"Uraniborg (Hven)":"Uraniborg worksheet")]]);
     citation(parent,r);
-    if (view === "longitudes") { caseDetails(parent,r); return; }
+    if (view === "sky") {
+      const p=element("p",null,parent);
+      if (r.latitude_id) {
+        p.append("Paired ecliptic latitude "+(fraction(r.latitude_arcsec)/3600).toFixed(4)+"° · ");
+        link(p,"Latitude record","../resources/catalog/search.html?"+new URLSearchParams({source:"tycho-oo-12",id:r.latitude_id}));
+      } else p.textContent="This reduction gives longitude alone. Its latitude is unknown.";
+      const list=element("details",null,parent);
+      element("summary","Reference stars and recorded angles for this date",list);
+      const readings=data.distances.filter(d=>d.date===r.date);
+      if (!readings.length) element("p","This date has no timed star-distance series in the selection.",list);
+      for (const s of data.sky.stars) {
+        const same=readings.filter(d=>d.hip===s.hip);
+        if (!same.length) continue;
+        const p=element("p",null,list);
+        link(p,s.code+" · "+s.name+" · "+same.length+" readings","?"+new URLSearchParams({view:"distances",date:r.date,star:s.name}));
+        p.append(same.some(d=>d.cases.includes(r.id))?" · linked to this reduction":" · other series on this date");
+      }
+    }
+    if (view === "longitudes" || view === "sky") { caseDetails(parent,r); return; }
     if (view === "distances") {
       info(parent,[["Reference in the log", r.printed_star],["Hipparcos star", r.hip],
         ["Printed clock",r.clock+(r.daypart ? " · "+human(r.daypart) : "")],["Corrected clock",r.corrected_clock],
@@ -295,10 +428,28 @@
       }
       return row;
     });
-    const keys=Object.keys(rows[0]);
+    saveRows("mars-1595-"+view,rows);
+  }
+  function saveRows(name,rows) {
+    const keys=[...new Set(rows.flatMap(r=>Object.keys(r)))];
     const cell=v=>'"'+String(Array.isArray(v)?v.join(" "):v??"").replaceAll('"','""')+'"';
     const lines=[keys.map(cell).join(","),...rows.map(r=>keys.map(k=>cell(r[k])).join(","))];
-    download("mars-1595-"+view+".csv",new Blob([lines.join("\r\n")+"\r\n"],{type:"text/csv;charset=utf-8"}));
+    download(name+".csv",new Blob([lines.join("\r\n")+"\r\n"],{type:"text/csv;charset=utf-8"}));
+  }
+  function saveChart() {
+    const view=form.view.value, plot=svg.cloneNode(true);
+    const {width,height}=svg.viewBox.baseVal;
+    const title=byId("plot-title").textContent;
+    const subtitle=view==="oppositions"?byId("model").selectedOptions[0].text:
+      view==="sky"?byId("sky-model").selectedOptions[0].text:"1595 observing campaign";
+    const label=subtitle+" · "+data.release.replace("tychonides-","Catalog ");
+    plot.setAttribute("viewBox",`0 -52 ${width} ${height+52}`);
+    shape("rect",{x:0,y:-52,width,height:52,fill:"white"},plot);
+    shape("text",{x:8,y:-30,"font-size":width<450?12:15,fill:"#253c4c"},plot,title);
+    shape("text",{x:8,y:-10,"font-size":11,fill:"#253c4c"},plot,label);
+    shape("desc",{},plot,byId("plot-note").textContent);
+    const name=view==="oppositions"?"mars-opposition-"+byId("campaign").value:"mars-1595-"+view;
+    download(name+".svg",new Blob([new XMLSerializer().serializeToString(plot)],{type:"image/svg+xml"}));
   }
   async function start() {
     try {
@@ -308,16 +459,38 @@
       byId("catalog-version").textContent = "Tychonides catalog " + data.release.replace(/^tychonides-/, "");
       cases=new Map(data.longitudes.map(r=>[r.id,r]));
       records=new Map(data.distances.map(r=>[r.id,r]));
-      const dates=[...new Set(data.longitudes.map(r=>r.date))].sort();
+      charts=marsCharts({shape,fraction,dateLabel,data,pick});
+      dates=[...new Set(data.longitudes.map(r=>r.date))].sort();
       options(form.date,dates.map(d=>[d,dateLabel(d)]),"All dates");
       const stars=[...new Set(data.distances.map(r=>r.star))].sort();
       options(form.star,stars.map(s=>[s,s]),"All stars");
-      fields.forEach(key=>form[key].addEventListener("change",()=>render(selected?.id,true)));
+      options(byId("campaign"),Object.entries(data.campaigns).map(([id,c])=>[id,c.date+" · "+id]));
+      campaignFields.forEach(key=>byId(key).addEventListener("change",()=>render(selected?.id,true)));
+      fields.forEach(key=>form[key].addEventListener("change",()=>{stop(); render(selected?.id,true);}));
+      byId("sky-model").addEventListener("change",()=>{stop(); render(selected?.id,true);});
+      byId("prev-night").addEventListener("click",()=>{stop(); stepNight(-1);});
+      byId("next-night").addEventListener("click",()=>{stop(); stepNight(1);});
+      byId("play-nights").addEventListener("click",()=>{
+        if (playing) { stop(); return; }
+        if (form.date.value===dates.at(-1)) { form.date.value=dates[0]; render(null,true); }
+        byId("play-nights").textContent="Pause";
+        playing=setInterval(()=>stepNight(1),1300);
+      });
       byId("pick").addEventListener("change",e=>pick(e.target.value));
-      byId("reset").addEventListener("click",()=>{ fields.forEach(k=>form[k].selectedIndex=0); render(null,true); });
-      byId("download").addEventListener("click",exportRows);
-      byId("save-chart").addEventListener("click",()=>download("mars-1595-"+form.view.value+".svg",
-        new Blob([new XMLSerializer().serializeToString(svg)],{type:"image/svg+xml"})));
+      byId("reset").addEventListener("click",()=>{stop(); fields.forEach(k=>form[k].selectedIndex=0); campaignFields.forEach(k=>byId(k).selectedIndex=0); byId("sky-model").selectedIndex=0; render(null,true); });
+      byId("download").addEventListener("click",()=>{
+        if (form.view.value==="oppositions") {
+          const settings=Object.fromEntries(campaignFields.map(key=>[key,byId(key).value]));
+          saveRows("mars-opposition-"+settings.campaign,charts.campaignRows(shown,settings.model,settings.quantity)
+            .map(p=>({release:data.release,...settings,calendar:"Julian",units:settings.quantity==="longitude"?"degrees":"arcminutes",...p})));
+          return;
+        }
+        if (form.view.value !== "sky") {exportRows(); return;}
+        const overlay=byId("sky-model").value;
+        saveRows("mars-1595-sky",charts.skyRows(selected,overlay).map(row=>({release:data.release,
+          selected_id:selected.id,overlay,coordinate_units:"degrees",calendar:"Julian",...row})));
+      });
+      byId("save-chart").addEventListener("click",saveChart);
       window.addEventListener("popstate",fromLocation);
       byId("loading").hidden=true;
       byId("workspace").hidden=false;

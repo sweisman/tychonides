@@ -1,8 +1,9 @@
-"""Prepare the 1595 explorer from the published comparisons and their catalog citations."""
+"""Build the Mars explorer from the released catalog and the published study inputs."""
 
 import argparse
 import csv
 import json
+import math
 import sqlite3
 from contextlib import closing
 from fractions import Fraction
@@ -18,6 +19,139 @@ OUTPUT = FIGURES / "mars-explorer.json"
 def read(path):
     with path.open(encoding="utf-8", newline="") as handle:
         return list(csv.DictReader(handle))
+
+
+def sky_field(distances):
+    """The 1595 reference field at opposition and the daily anchored Keplerian path."""
+    from mars_1595_measurements import STARS, sky_model
+    from mars_model import load_oppositions, models
+    from mars_opposition_reductions import ecliptic
+    from mars_parallax_1587 import of_date, star_direction
+    from solar_theory import mean_elements
+
+    opposition = load_oppositions()["VIII"]
+    jd = opposition.jd
+    stars = sky_model().stars
+    obliquity = mean_elements(jd)[2]
+    field = []
+    for hip, name in sorted({(r["hip"], r["star"]) for r in distances}):
+        x, y, z = of_date(star_direction(stars[hip], jd), jd)
+        lon, lat = ecliptic(math.degrees(math.atan2(y, x)), math.degrees(math.asin(z)), obliquity)
+        field.append(
+            dict(hip=hip, name=name, code=STARS[name][0], lon=round(lon, 6), lat=round(lat, 6))
+        )
+    days = range(-57, 57)
+    track = models(days, opposition)[-1]
+    path = [
+        dict(jd=round(jd + day, 6), lon=round(float(lon), 6), lat=round(float(lat), 6))
+        for day, lon, lat in zip(days, track.longitude, track.latitude, strict=True)
+    ]
+    return dict(star_jd=round(jd, 6), stars=field, path=path)
+
+
+def campaigns(db, cases):
+    from mars_model import KEYS
+
+    dated = read(FIGURES / "mars-oppositions-summary.csv")
+    result = {
+        r["opposition"]: dict(date=r["opposition_date"], reductions=[], predictions=[])
+        for r in dated
+    }
+    raw = {r["longitude_id"]: r for r in read(HERE / "mars-observations.csv")}
+    printed = {r["longitude_id"]: r for r in read(HERE / "mars-predictions.csv")}
+    tenth = {
+        r["longitude_id"]: r
+        for r in read(FIGURES / "mars-1600.csv")
+        if r["scenario"] == "source reading"
+    }
+    tables = {r["prediction_id"]: r for r in read(FIGURES / "mars-1600-predictions.csv")}
+    derived = {case["id"] for case in cases if case["kind"] == "computed opposition"}
+
+    def citation(item):
+        key = item["longitude_id"]
+        source, page, url, role = db.execute(
+            "SELECT source_id,printed_page,source_page_url,role FROM catalogue WHERE id=?", (key,)
+        ).fetchone()
+        if (source, str(page)) != (item["source_id"], item["printed_page"]) or not url:
+            raise ValueError(f"Missing or mismatched catalog citation for {key}")
+        return dict(
+            id=key,
+            source=source,
+            page=str(page),
+            url=url,
+            role=role,
+            reading=clean(item["longitude_expression"]),
+            degrees=item["longitude_degrees_exact"],
+        )
+
+    for r in read(FIGURES / "mars-oppositions-results.csv"):
+        key, number = r["longitude_id"], r["opposition"]
+        if number == "X" and key not in tenth:
+            continue  # The four repeated rows are linked from the March observations.
+        item = citation(raw[key])
+        basis = r["time_basis"]
+        delta = {model: r[f"{model}_minus_log_arcmin"] for model in (*KEYS, "de441")}
+        item.update(
+            date=r["julian_date"],
+            basis=basis,
+            timing="printed" if basis.startswith("printed") else "assumed",
+            clock=clean(r["epoch_expression"]),
+            calendar_label=raw[key]["calendar_label"],
+        )
+        if key in derived:
+            item.update(timing="calculated", basis=f"Calculated opposition, {basis}")
+        if number == "X":
+            t = tenth[key]
+            basis = t["epoch_basis"]
+            item.update(
+                date=t["julian_epoch_date"],
+                basis=basis,
+                timing={
+                    "printed hour": "printed",
+                    "derived opposition": "calculated",
+                    "component clocks": "window",
+                    "morning window": "window",
+                    "preceding night window": "window",
+                }[basis],
+                printed_date=t["printed_date"],
+                calendar_label=t["calendar"],
+                meridian=t["meridian"],
+                evidence=t["source_basis"],
+                repeat_id=t["repeat_id"],
+                jd_start=t["jd_start"],
+                jd_mid=t["jd_mid"],
+                jd_end=t["jd_end"],
+                hour_start=t["start_hour"],
+                hour_end=t["end_hour"],
+                de441_start=t["de441_minus_log_start_arcmin"],
+                de441_end=t["de441_minus_log_end_arcmin"],
+            )
+            delta = {model: t[f"{model}_minus_log_arcmin"] for model in KEYS}
+            delta["de441"] = t["de441_minus_log_mid_arcmin"]
+        item["delta"] = delta
+        result[number]["reductions"].append(item)
+    for r in read(FIGURES / "mars-oppositions-predictions.csv"):
+        key, number = r["longitude_id"], r["opposition"]
+        item = citation(printed[key])
+        item.update(
+            date=r["julian_date"],
+            model=r["model"],
+            sign=r["sign_basis"],
+            delta=r["prediction_minus_log_arcmin"],
+            reference="Mean of selected reductions on the date",
+        )
+        if number == "X":
+            t = tables[key]
+            item.update(
+                date=t["julian_date"],
+                printed_date=t["printed_date"],
+                calendar_label="Gregorian",
+                delta=t["prediction_minus_log_arcmin"],
+                reference="Observed column on the printed row",
+                reference_id=t["observation_id"],
+            )
+        result[number]["predictions"].append(item)
+    return result
 
 
 def dataset(db):
@@ -79,9 +213,13 @@ def dataset(db):
         )
 
     tracks = {r["longitude_id"]: r for r in read(FIGURES / "mars-1595-results.csv")}
+    ephemeris = {r["key"]: r for r in read(HERE / "mars-ephemeris.csv")}
     for r in read(FIGURES / "mars-1595-measurement-trace.csv"):
         item = evidence(r["longitude_id"])
         track = tracks.pop(item["id"])
+        cached = ephemeris[item["id"]]
+        if cached["jd_ut"] != track["jd_ut"]:
+            raise ValueError(f"Sky comparison epoch mismatch for {item['id']}")
         longitudes.append(
             item
             | {
@@ -100,6 +238,11 @@ def dataset(db):
                 "difference": track["de441_minus_log_arcmin"],
                 "time_basis": track["time_basis"],
                 "jd_ut": track["jd_ut"],
+                "latitude_id": track["latitude_id"],
+                "latitude_arcsec": track["latitude_arcseconds_exact"],
+                "de441_lat": cached["latitude_degrees"],
+                "kepler_lon": track["modern_longitude_degrees"],
+                "kepler_lat": track["modern_latitude_degrees"],
             }
         )
     if tracks:
@@ -151,6 +294,8 @@ def dataset(db):
         "premises": premises,
         "clocks": clocks,
         "steps": steps,
+        "sky": sky_field(distances),
+        "campaigns": campaigns(db, longitudes),
     }
 
 
