@@ -902,6 +902,6 @@ The [catalog release notes](../CHANGELOG.md) describe each release.
 
 ## Next up
 
-**Planetary geometry.** Extend the [Mars sky view](mars-explorer.html) with linked orbital geometry. The [visualization plan](visualization-plan.md) gives the sequence and the evidence each view needs.
+The Mars explorer now links the [1595 orbital geometry](mars-explorer.html?view=sky&geometry=native), [withheld opposition predictions](mars-explorer.html?view=oppositions&model=withheld&quantity=difference), and [diurnal star-distance measurements](mars-explorer.html?view=parallax) to the source records. Observing-site geometry and clock sensitivity are further steps in the [visualization plan](visualization-plan.md).
 
 The [research program](research-plan.md) records the original 18 comparisons, the follow-up studies, and the wider scientific objectives.

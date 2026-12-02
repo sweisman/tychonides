@@ -6,6 +6,8 @@ the places Tycho recorded for Mars through one such loop and measures how far
 four accounts of its motion, and the tables of his day, fall from them. The
 [plain-language guide](plain-language.md) explains the terms.
 
+Step through the observing nights to see the Earth-to-Mars sight line in all four constructions beside the recorded sky positions. [Open the linked orbital diagrams](mars-explorer.html?view=sky&geometry=native)
+
 In the autumn of 1595, Tycho’s reductions place Mars in Taurus. Its longitude
 peaks near 26°07′ on September 18 and falls to about 10°26′ on December 6, a
 westward movement of about **15°41′**. By December 18 it is moving eastward

@@ -10,6 +10,7 @@ from fractions import Fraction
 from pathlib import Path
 
 from mars_select import clean
+from mars_explorer_parallax import parallax_dataset
 
 HERE = Path(__file__).resolve().parent
 FIGURES = HERE.parent / "docs" / "figures"
@@ -47,6 +48,29 @@ def sky_field(distances):
         for day, lon, lat in zip(days, track.longitude, track.latitude, strict=True)
     ]
     return dict(star_jd=round(jd, 6), stars=field, path=path)
+
+
+def orbital_geometry(longitudes):
+    """Trails and sight lines in the native plane of each published construction."""
+    from mars_model import load_oppositions, models
+
+    opposition = load_oppositions()["VIII"]
+    days = list(range(-140, 161, 3))
+    offsets = days + [float(r["jd_ut"]) - opposition.jd for r in longitudes]
+    result = {}
+    for track in models(offsets, opposition):
+        points = []
+        for earth, mars, guide in zip(track.earth, track.mars, track.guide, strict=True):
+            points.append(
+                [round(float(v), 8) for z in (earth, mars, guide) for v in (z.real, z.imag)]
+            )
+        result[track.key] = dict(
+            name=track.name,
+            guide="Epicycle center" if track.key == "ptolemaic" else "Sun",
+            trail=points[: len(days)],
+            epochs={r["id"]: p for r, p in zip(longitudes, points[len(days) :], strict=True)},
+        )
+    return dict(trail_jd=[round(opposition.jd + d, 6) for d in days], models=result)
 
 
 def campaigns(db, cases):
@@ -151,6 +175,17 @@ def campaigns(db, cases):
                 reference_id=t["observation_id"],
             )
         result[number]["predictions"].append(item)
+    reductions = {r["id"]: r for c in result.values() for r in c["reductions"]}
+    for r in read(FIGURES / "mars-withheld-predictions.csv"):
+        target = reductions[r["longitude_id"]]
+        if target["date"] != r["julian_date"] or target["degrees"] != r["longitude_degrees_exact"]:
+            raise ValueError(f"Withheld selection disagrees with {r['longitude_id']}")
+        target["withheld"] = r
+    for fold in read(FIGURES / "mars-withheld-folds.csv"):
+        c = result[fold["opposition"]]
+        if int(fold["withheld_rows"]) != sum("withheld" in r for r in c["reductions"]):
+            raise ValueError("Withheld campaign count disagrees with scored reductions")
+        c["fold"] = fold
     return result
 
 
@@ -295,7 +330,9 @@ def dataset(db):
         "clocks": clocks,
         "steps": steps,
         "sky": sky_field(distances),
+        "orbits": orbital_geometry(longitudes),
         "campaigns": campaigns(db, longitudes),
+        "parallax": parallax_dataset(db, read(FIGURES / "mars-parallax-worksheets.csv")),
     }
 
 

@@ -68,6 +68,8 @@
           }
           for (const view of ["distances", "declinations", "longitudes"])
             for (const r of data[view]) byId.set(r.id, {view,id:r.id});
+          for (const [night,group] of Object.entries(data.parallax))
+            for (const r of group.readings) byId.set(r.id,{view:"parallax",night,id:r.id});
           return byId;
         }).catch(() => new Map());
     }

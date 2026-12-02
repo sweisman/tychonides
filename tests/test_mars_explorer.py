@@ -1,6 +1,7 @@
 """Check explorer identities and the October 25 path through the printed calculation."""
 
 import json
+import math
 import os
 import sqlite3
 import sys
@@ -14,6 +15,114 @@ sys.path.insert(0, str(ROOT / "examples"))
 
 
 class MarsExplorerTests(unittest.TestCase):
+    def test_orbital_sightlines_at_every_selected_epoch(self):
+        import mars_explorer as explorer
+
+        data = json.loads(explorer.OUTPUT.read_text())["orbits"]
+        results = explorer.read(explorer.FIGURES / "mars-1595-results.csv")
+        self.assertEqual(set(data["models"]), {"ptolemaic", "copernican", "tychonic", "modern"})
+        for key, model in data["models"].items():
+            self.assertEqual(len(model["trail"]), len(data["trail_jd"]))
+            self.assertEqual(set(model["epochs"]), {r["longitude_id"] for r in results})
+            for r in results:
+                ex, ey, mx, my, gx, gy = model["epochs"][r["longitude_id"]]
+                self.assertEqual((ex, ey) if key in ("ptolemaic", "tychonic") else (gx, gy), (0, 0))
+                lon = math.degrees(math.atan2(my - ey, mx - ex))
+                diff = (lon - float(r[f"{key}_longitude_degrees"]) + 180) % 360 - 180
+                self.assertLess(abs(diff), 0.000002)
+
+    def test_withheld_rows_and_folds_match_the_published_fit(self):
+        import mars_explorer as explorer
+
+        campaigns = json.loads(explorer.OUTPUT.read_text())["campaigns"]
+        predictions = explorer.read(explorer.FIGURES / "mars-withheld-predictions.csv")
+        scored = {
+            r["id"]: r["withheld"]
+            for c in campaigns.values()
+            for r in c["reductions"]
+            if "withheld" in r
+        }
+        self.assertEqual(len(scored), 65)
+        self.assertEqual(scored, {r["longitude_id"]: r for r in predictions})
+        for fold in explorer.read(explorer.FIGURES / "mars-withheld-folds.csv"):
+            campaign = campaigns[fold["opposition"]]
+            self.assertEqual(campaign["fold"], fold)
+            timed = {r["id"] for r in campaign["reductions"] if r["timing"] == "printed"}
+            self.assertTrue(
+                {r["longitude_id"] for r in predictions if r["opposition"] == fold["opposition"]}
+                <= timed
+            )
+
+    def test_motion_removed_from_same_star_at_common_nightly_epoch(self):
+        import mars_explorer as explorer
+
+        nights = json.loads(explorer.OUTPUT.read_text())["parallax"]
+        published = {
+            r["id"]: r
+            for year in (1583, 1587)
+            for r in explorer.read(explorer.FIGURES / f"mars-parallax-{year}-readings.csv")
+        }
+        inputs = {
+            r["id"]: r
+            for name in (
+                "mars-parallax-1583-readings",
+                "mars-parallax-1583-extension",
+                "mars-parallax-readings",
+            )
+            for r in explorer.read(explorer.HERE / f"{name}.csv")
+        }
+        self.assertEqual(len(nights), 11)
+        rows = [r for night in nights.values() for r in night["readings"]]
+        self.assertEqual(len(rows), 166)
+        self.assertEqual({r["id"] for r in rows}, set(inputs))
+        for n, night in nights.items():
+            readings = night["readings"]
+            self.assertEqual(night["jd_ut"], min(r["jd_ut"] for r in readings))
+            self.assertEqual(readings[0]["motion_arcsec"], 0)
+            for r in readings:
+                orig = inputs[r["id"]]
+                self.assertEqual(
+                    (r["night"], r["observed_exact_arcsec"], r["hip"]),
+                    (n, orig["separation_arcseconds_exact"], orig["hip"]),
+                )
+                star = night["stars"][r["hip"]]
+                a, b = map(math.radians, star["direction"])
+                c, d = map(math.radians, night["mars_direction"])
+                sep = (
+                    math.degrees(
+                        math.acos(
+                            math.sin(b) * math.sin(d) + math.cos(b) * math.cos(d) * math.cos(a - c)
+                        )
+                    )
+                    * 3600
+                )
+                self.assertAlmostEqual(sep, star["reference_arcsec"], delta=0.001)
+                self.assertAlmostEqual(
+                    r["motion_arcsec"], r["geocentric_arcsec"] - sep, delta=0.001
+                )
+                self.assertAlmostEqual(
+                    r["corrected_arcsec"] + r["motion_arcsec"],
+                    float(Fraction(r["observed_exact_arcsec"])),
+                    delta=0.0001,
+                )
+                if r["id"] in published:
+                    self.assertAlmostEqual(
+                        r["geocentric_arcsec"],
+                        float(published[r["id"]]["geocentric_arcmin"]) * 60,
+                        delta=0.301,
+                    )
+        self.assertTrue(any(r["hours"] > 12 for r in nights["1587-03-10"]["readings"]))
+        self.assertEqual([r["night"] for r in rows if r["use"] == "alignment"], ["1583-01-16"])
+        (dec,) = nights["1582-12-26"]["worksheets"]
+        jan = nights["1583-01-17"]["worksheets"]
+        self.assertEqual(set(dec["rates"].values()), {671.875, 642.3125})
+        self.assertEqual([w["apparent"] for w in [dec, *jan]], [689, 420, 450])
+        for w in [dec, *jan]:
+            self.assertEqual(
+                w["apparent"] - sum(int(e["coords"]["along_par"]["arcsec"]) for e in w["epochs"]),
+                w["printed_corrected"],
+            )
+
     def test_sky_coordinates_keep_missing_latitudes_and_epochs(self):
         import mars_explorer as explorer
 

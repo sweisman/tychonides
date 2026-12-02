@@ -36,6 +36,8 @@ parallax.
 
 ## Main results
 
+Select a night and star to see each distance at its recorded clock, then remove Mars’s motion to compare readings at a common epoch. [Explore the November 25 Elnath readings](mars-explorer.html?view=parallax&night=1582-11-25&hip=25428)
+
 - **The distances show a parallax of −12″ ± 16″.** The 101 distances are
   fitted with one free offset for each star on each night. The log’s 286″ is
   298″ from that value and the 12″ of DE441 is 24″ from it. The scatter about

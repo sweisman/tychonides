@@ -1,5 +1,7 @@
 # Predicting Mars with one opposition withheld
 
+Choose an opposition to inspect the three predictions at each recorded hour and follow the longitude back to the printed log. [Explore the withheld campaigns](mars-explorer.html?view=oppositions&model=withheld&quantity=difference)
+
 Longomontanus used fourteen oppositions to establish his theory of Mars. Could the starting positions inferred from the other campaigns predict the longitudes in a campaign set aside? The first ten oppositions in his table, from 1580 to 1600, overlap Tycho’s observing logs. They supply **65 timed reductions on 55 dates** for this test. At each turn we set aside a whole campaign, fit two starting angles using the other nine, and run the theory at the hours recorded for the missing campaign. [*Astronomia Danica*, Theorics II, pp. 341–361](https://arsastronomica.com/works/longomontanus-astronomia-danica/) · [Tycho’s four observing volumes](sources.md#thesaurus-observationum)
 
 Giving each campaign equal weight, the root mean square (RMS) difference in longitude is **9.32′ with the printed starting angles and 9.02′ with the refitted angles**. The signed mean moves from **−3.30′ to −0.29′**. The fixed modern reference gives **2.43′ RMS** at the same hours. Positive differences place the calculated Mars east of the recorded longitude. The small change in the pooled RMS conceals changes of several arcminutes in individual campaigns. [Every withheld prediction and source identifier](figures/mars-withheld-predictions.csv)

@@ -8,6 +8,8 @@ settle it: three whole sessions of measurements are offset by one to four
 arcminutes, as much as the shift he sought. The
 [plain-language guide](plain-language.md) explains the terms.
 
+Select a star to follow the measured distance from evening through dawn. The explorer displays the raw angular separation and the same reading after removing Mars’s calculated motion. [February 23](mars-explorer.html?view=parallax&night=1587-02-23) · [March 10](mars-explorer.html?view=parallax&night=1587-03-10)
+
 On two nights around the opposition of March 1587, Tycho measured the distance
 of Mars from fixed stars with Mars low in the east, near the meridian, and low
 in the west. A parallax pushes a planet toward the horizon, so it would change

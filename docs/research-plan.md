@@ -212,7 +212,10 @@ not establish suitability for astrometry or an independent observing event.
 
 The [Mars explorer](mars-explorer.html) links the 1595 sky path to its reference
 stars, worksheets, and readings. Its campaign comparison covers ten oppositions
-from 1580 to 1600. Orbital geometry is the next stage. The [visualization plan](visualization-plan.md)
+from 1580 to 1600, including the predictions for each withheld opposition.
+The [orbital view](mars-explorer.html?view=sky&geometry=native) links four constructions
+to the selected 1595 epoch. The [diurnal parallax view](mars-explorer.html?view=parallax)
+shows the dated star distances and the historical worksheet intervals. The [visualization plan](visualization-plan.md)
 gives its design references, views and controls, integrity requirements, and
 development order. Visualization work follows the data and model dependencies.
 

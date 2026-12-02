@@ -1,0 +1,155 @@
+"use strict";
+
+// The circle of directions with the measured distance to the star. Sample the
+// portion near the predicted Mars direction, then project it onto the sky plane.
+function marsDistanceArc(star, planet, distance, halfSpan) {
+  const rad=Math.PI/180;
+  const vector=([a,b])=>[Math.cos(a*rad)*Math.cos(b*rad),Math.sin(a*rad)*Math.cos(b*rad),Math.sin(b*rad)];
+  const s=vector(star), m=vector(planet);
+  const sm=s.reduce((v,a,i)=>v+a*m[i],0);
+  const u=m.map((a,i)=>a-sm*s[i]), norm=Math.hypot(...u);
+  u.forEach((a,i)=>u[i]=a/norm);
+  const v=[s[1]*u[2]-s[2]*u[1],s[2]*u[0]-s[0]*u[2],s[0]*u[1]-s[1]*u[0]];
+  const angle=distance*rad/3600;
+  return Array.from({length:41},(_,i)=>{
+    const phi=(i/20-1)*halfSpan*rad/60/Math.sin(angle);
+    const w=s.map((a,j)=>Math.cos(angle)*a+Math.sin(angle)*(Math.cos(phi)*u[j]+Math.sin(phi)*v[j]));
+    return [Math.atan2(w[1],w[0])/rad,Math.asin(w[2])/rad];
+  });
+}
+
+function marsWorksheetPositions(w) {
+  const ecliptic=Boolean(w.epochs[0].coords.longitude);
+  const coordinate=ecliptic?"longitude within Cancer":"arc from equator crossing";
+  const printed=w.epochs.map((e,i)=>({
+    series:"printed",clock:e.clock,epoch:i,coordinate,
+    degrees:Number((e.coords.longitude || e.coords.node_arc).arcsec)/3600,
+    latitude_deg:ecliptic?Number(e.coords.latitude.arcsec)/3600:null,
+    id:(e.coords.longitude || e.coords.node_arc).id,source_url:(e.coords.longitude || e.coords.node_arc).url,
+  }));
+  const corrected=Object.entries(w.rates).map(([basis,shift])=>({
+    ...printed[1],series:"motion removed",basis,removed_westward_arcsec:shift,
+    degrees:printed[1].degrees+(ecliptic?1:-1)*shift/3600,
+  }));
+  return [...printed,...corrected];
+}
+
+function drawMarsParallax({canvas, axes, dot, text, shape, fraction},chart,night,readings,r,mode) {
+  const raw="#9b421f", corrected="#176b78", blue="#185c89", ink="#253c4c";
+  const width=Math.max(300,chart.clientWidth || 800), split=width>=710;
+  const stars=Object.entries(night.stars);
+  const legendHeight=stars.length*17+15;
+  const wideTop=split?306:560, closeTop=306, panelBottom=wideTop+183;
+  const worksheetTop=panelBottom+46+legendHeight;
+  const intervals=night.worksheets || [];
+  const height=worksheetTop+intervals.length*271;
+  const svg=canvas(chart,height,"Mars parallax · night of "+r.night,
+    "Timed angular distances, the selected distance arc, and the reference stars on the mean equator of date.",
+    {view:"parallax",night:r.night,id:r.id,mode,hips:[...new Set(readings.map(p=>p.hip))],reference_jd_ut:night.jd_ut});
+  const distance=p=>fraction(p.observed_exact_arcsec);
+  const rawOn=mode!=="corrected", correctedOn=mode!=="raw";
+  const points=readings.flatMap(p=>{
+    const base=night.stars[p.hip].reference_arcsec;
+    const rawPoint={r:p,value:distance(p)-base,as:"raw"};
+    const reduced={r:p,value:p.corrected_arcsec-base,as:"corrected"};
+    return mode==="both"?[rawPoint,reduced]:[rawOn?rawPoint:reduced];
+  });
+  function extent(values,minimum) {
+    const a=Math.min(...values), b=Math.max(...values), margin=Math.max(minimum,(b-a)*.12);
+    return [a-margin,b+margin];
+  }
+  const title=(x,y,label)=>text(svg,x,y,label,{"font-size":14,"font-weight":600});
+  title(52,20,"Distance from each star through the night");
+  const ts=axes(svg,[56,41,width-23,213],extent(readings.map(p=>p.hours),.15),
+    extent(points.map(p=>p.value),4),{xlabel:"Local apparent time at Uraniborg",ylabel:"Offset (arcseconds)",
+    xtick:h=>{const m=Math.round((h+12)*60);return String(Math.floor(m/60)%24).padStart(2,"0")+":"+String(m%60).padStart(2,"0");},
+    ytick:v=>v.toFixed(0)});
+  points.sort((a,b)=>Number(a.r===r)-Number(b.r===r));
+  for (const p of points) {
+    const isRaw=p.as==="raw", radius=(isRaw?4.3:2.7)+(p.r===r?2:0), color=isRaw?raw:corrected;
+    dot(svg,ts.x(p.r.hours),ts.y(p.value),radius,{stroke:color,fill:isRaw?"white":color,"stroke-width":p.r===r?2.5:1.4},
+      p.r.star+" · "+p.r.clock+" · "+p.as+" "+p.value.toFixed(1)+"″",p.r.id);
+  }
+  text(svg,18,268,mode==="both"?"Open rust circles = raw   ·   Solid teal = motion removed":
+    rawOn?"Open rust circles = raw":"Solid teal = motion removed");
+
+  const origin=night.mars_direction, rad=Math.PI/180;
+  // Gnomonic east/north offsets, in arcminutes at the tangent point.
+  function project([ra,dec]) {
+    const a=(ra-origin[0])*rad, b=dec*rad, d=origin[1]*rad;
+    const den=Math.sin(d)*Math.sin(b)+Math.cos(d)*Math.cos(b)*Math.cos(a);
+    return [Math.cos(b)*Math.sin(a)/den*60/rad,
+      (Math.cos(d)*Math.sin(b)-Math.sin(d)*Math.cos(b)*Math.cos(a))/den*60/rad];
+  }
+  const span=Math.max(3,Math.hypot(...project(r.mars_direction))+
+    Math.abs(distance(r)-r.geocentric_arcsec)/60+1)*1.25;
+  const closeRight=split?width/2-14:width-23;
+  const closeLeft=56, closeBottom=closeTop+183;
+  const halfX=span*(closeRight-closeLeft)/(closeBottom-closeTop);
+  const close=axes(svg,[closeLeft,closeTop,closeRight,closeBottom],[-halfX,halfX],[-span,span],
+    {reverse:true,xlabel:"East offset (arcminutes)",ylabel:"North offset (′)",xtick:v=>v.toFixed(1),ytick:v=>v.toFixed(1)});
+  title(closeLeft,closeTop-12,"Selected distance arc");
+  const clip=shape("clipPath",{id:"parallax-close"},svg);
+  shape("rect",{x:closeLeft,y:closeTop,width:closeRight-closeLeft,height:closeBottom-closeTop},clip);
+  const group=shape("g",{"clip-path":"url(#parallax-close)"},svg);
+  for (const [visible,s,m,d,color,dash,series] of [
+    [rawOn,r.star_direction,r.mars_direction,distance(r),raw,"","raw"],
+    [correctedOn,night.stars[r.hip].direction,origin,r.corrected_arcsec,corrected,"6 3","corrected"]
+  ]) {
+    if (!visible) continue;
+    const coords=marsDistanceArc(s,m,d,3*Math.max(halfX,span)).map(project);
+    const arc=shape("polyline",{points:coords.map(([a,b])=>close.x(a)+","+close.y(b)).join(" "),
+      fill:"none",stroke:color,"stroke-width":2.4,"stroke-dasharray":dash,"data-arc":series},group);
+    shape("title",{},arc,r.star+" · "+series+" distance "+d.toFixed(1)+"″");
+    const [a,b]=project(m);
+    const mark=dot(group,close.x(a),close.y(b),series==="raw"?4.7:2.4,
+      {fill:series==="raw"?"white":blue,stroke:blue,"stroke-width":1.5},"DE441 · "+(series==="raw"?"reading epoch":"reference epoch"));
+    mark.setAttribute("data-epoch",series);
+  }
+  const left=split?width/2+50:56;
+  const dirs=[origin,...stars.map(([,s])=>s.direction)];
+  const wide=axes(svg,[left,wideTop,width-23,panelBottom],extent(dirs.map(p=>p[0]),2),
+    extent(dirs.map(p=>p[1]),2),{reverse:true,xlabel:"Right ascension (°) · east to the left",
+    ylabel:"Declination (°)",xtick:v=>v.toFixed(0),ytick:v=>v.toFixed(0)});
+  title(left,wideTop-12,"Stars at the reference epoch");
+  const [mx,my]=[wide.x(origin[0]),wide.y(origin[1])];
+  const active=night.stars[r.hip].direction;
+  shape("line",{x1:mx,y1:my,x2:wide.x(active[0]),y2:wide.y(active[1]),stroke:"#8b8277","stroke-dasharray":"3 3"},svg);
+  dot(svg,mx,my,4,{fill:blue},"DE441 Mars at the first reading");
+  stars.forEach(([hip,s],i)=>{
+    const x=wide.x(s.direction[0]), y=wide.y(s.direction[1]);
+    dot(svg,x,y,hip===r.hip?4:2.6,{fill:hip===r.hip?raw:ink},s.name+" · HIP "+hip);
+    text(svg,x+4,y-4,String(i+1));
+    text(svg,18,panelBottom+52+i*17,(i+1)+" · "+s.name+(s.worksheet_only?" (worksheet)":"")+(hip===r.hip?" · selected":""));
+  });
+  let top=worksheetTop;
+  for (const w of intervals) {
+    const positions=marsWorksheetPositions(w), ecliptic=positions[0].latitude_deg!==null;
+    title(18,top+18,"Worksheet · "+w.epochs.map(e=>e.clock).join(" to "));
+    text(svg,18,top+36,w.stars);
+    const field=axes(svg,[68,top+53,width-23,top+178],extent(positions.map(p=>p.degrees),.01),
+      ecliptic?extent(positions.map(p=>p.latitude_deg),.003):[-.5,1.5],{
+        reverse:ecliptic,xlabel:ecliptic?"Longitude within Cancer (°)":"Distance along the star circle from its node (°)",
+        ylabel:ecliptic?"North latitude (°)":"",
+        xtick:v=>v.toFixed(3),ytick:v=>ecliptic?v.toFixed(3):v===0?"Evening":v===1?"Dawn":""});
+    positions.forEach((p,i)=>{
+      if (p.series==="printed" && !rawOn && p.epoch!==0) return;
+      if (p.series!=="printed" && !correctedOn) return;
+      const x=field.x(p.degrees), y=field.y(ecliptic?p.latitude_deg:p.epoch);
+      const label=p.clock+" · "+(p.basis || p.series)+" · "+p.degrees.toFixed(5)+"°";
+      if (p.series==="printed") {
+        dot(svg,x,y,4.6,{fill:"white",stroke:raw,"stroke-width":2},label);
+      } else {
+        const d=i===2?"M-4 -4h8v8h-8z":"M0 -5l5 5-5 5-5-5z";
+        const mark=shape("path",{d,transform:"translate("+x+" "+y+")",fill:"none",
+          stroke:corrected,"stroke-width":2,"data-worksheet-rate":p.basis},svg);
+        shape("title",{},mark,label);
+      }
+    });
+    text(svg,18,top+230,rawOn?"Circles · printed evening and dawn positions":"Open circle · printed evening reference");
+    if (correctedOn) text(svg,18,top+247,ecliptic?"Square · four-day rate    Diamond · worksheet rate":"Square · dawn after subtracting the bracketing rate");
+    if (ecliptic && correctedOn) text(svg,18,top+263,"Only longitude is adjusted for motion.");
+    top+=271;
+  }
+  return svg;
+}

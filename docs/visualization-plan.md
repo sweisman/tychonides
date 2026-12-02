@@ -9,6 +9,8 @@ individual clocks and sites. Four reductions have longitude alone. The sky overl
 are a daily sample of the anchored Keplerian model and the cached DE441 positions
 at the study epochs. The historical reconstructions supply longitude only.
 
+The [four orbital constructions](mars-explorer.html?view=sky&geometry=native) show the Earth-to-Mars sight line at the selected reduction’s epoch. Step through nights or play the sequence. The native view preserves each construction’s origin. The Earth-centered view translates all three bodies together at each epoch. Both views use the same scale and the same 1595 opposition anchor.
+
 The [opposition comparison](mars-explorer.html?view=oppositions) covers the ten
 campaigns from 1580 through 1600. Switch between longitude and signed differences
 for the four anchored reconstructions, DE441 or the tables printed in the log.
@@ -16,6 +18,10 @@ Model longitudes in this view combine the exact recorded longitude with the
 published, rounded difference. The 1600 comparison uses the reviewed calendars,
 shows the endpoint samples of the observing windows, and links repeated entries.
 [Ten-opposition study](mars-oppositions.md) · [1600 observing nights](mars-1600.md)
+
+The [withheld comparison](mars-explorer.html?view=oppositions&model=withheld&quantity=difference) plots the 65 timed reductions from the published fits. Withhold one campaign and compare the printed starting angles, the two angles estimated from the other nine campaigns, and DE441 at the same epochs. Longomontanus’s fixed geometry draws on historical oppositions, including years represented here. [Fit and selection](mars-withheld.md)
+
+The [diurnal parallax view](mars-explorer.html?view=parallax) covers 166 timed star distances on 11 nights, including the January 16–17 alignment. For each reference star, the time plot uses its geocentric separation from Mars at the first reading of the night as zero. The raw distance retains the planet’s motion. The second series subtracts the change in that star’s geocentric separation calculated from DE441 and stellar astrometry. Refraction, projected diurnal parallax, clock uncertainty, and instrument offsets remain. The enlarged sky view draws the arc allowed by each measured distance. A separate field locates the named stars. On December 26–27 and January 17–18 the worksheets also supply a historical comparison from the multi-day rates in the log. [1582–83 readings](mars-parallax-1583.md) · [1587 readings](mars-parallax-1587.md) · [Six worksheet epochs](mars-parallax-worksheets.md)
 
 The explorer also plots
 worksheet declinations, reduced longitudes, and differences between timed star distances

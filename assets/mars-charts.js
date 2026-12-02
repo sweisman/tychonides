@@ -77,14 +77,59 @@ function marsCharts({shape, fraction, dateLabel, data, pick}) {
     return points;
   }
 
-  function sky(chart, selected, overlay) {
+  function orbitRows(selected, frame) {
+    const rows=[];
+    for (const [key,model] of Object.entries(data.orbits.models)) {
+      function row(p,jd,series) {
+        const [ex,ey,mx,my,gx,gy]=p;
+        const dx=frame==="earth"?ex:0, dy=frame==="earth"?ey:0;
+        return {series,model:key,frame,jd_ut:jd,guide:model.guide,units:"mean annual radius",
+          earth_x:ex-dx,earth_y:ey-dy,mars_x:mx-dx,mars_y:my-dy,guide_x:gx-dx,guide_y:gy-dy,
+          sightline_longitude_deg:(Math.atan2(my-ey,mx-ex)*180/Math.PI+360)%360};
+      }
+      model.trail.forEach((p,i)=>rows.push(row(p,data.orbits.trail_jd[i],"orbital trail")));
+      rows.push({...row(model.epochs[selected.id], selected.jd_ut,"orbital sight line"),
+        id:selected.id,source_url:data.pages[selected.page],time_basis:selected.time_basis});
+    }
+    return rows;
+  }
+
+  function drawOrbits(svg, width, top, cols, panelHeight, selected, frame) {
+    const rows=orbitRows(selected,frame), panelWidth=width/cols;
+    text(svg,12,top+21,"Orbital geometry · "+dateLabel(selected.date),{"font-size":15,"font-weight":600});
+    text(svg,12,top+41,"Blue Earth · rust Mars · gold Sun or epicycle center");
+    Object.entries(data.orbits.models).forEach(([key,model],i)=>{
+      const left=(i%cols)*panelWidth, y0=top+53+Math.floor(i/cols)*panelHeight;
+      const cx=left+panelWidth/2, cy=y0+panelHeight/2;
+      const scale=Math.min(panelWidth-24,panelHeight-50)/5.5;
+      const x=v=>cx+v*scale, y=v=>cy-v*scale;
+      const points=rows.filter(p=>p.model===key), snapshot=points.pop();
+      text(svg,cx,y0+13,model.name,{"text-anchor":"middle","font-weight":600});
+      for (const [body,color,label] of [["guide","#ac751d",model.guide],["earth",blue,"Earth"],["mars",mars,"Mars"]]) {
+        shape("polyline",{fill:"none",stroke:color,"stroke-width":1.2,
+          points:points.map(p=>[x(p[body+"_x"]),y(p[body+"_y"])].join(",")).join(" ")},svg);
+        dot(svg,x(snapshot[body+"_x"]),y(snapshot[body+"_y"]),4,{fill:color},label);
+      }
+      shape("line",{x1:x(snapshot.earth_x),y1:y(snapshot.earth_y),x2:x(snapshot.mars_x),y2:y(snapshot.mars_y),
+        stroke:ink,"stroke-width":2,"data-sightline":key},svg);
+      const scaleY=y0+panelHeight-29;
+      shape("path",{d:`M${left+10},${scaleY-3}v6m0,-3h${scale}m0,-3v6`,stroke:ink,fill:"none"},svg);
+      text(svg,left+15+scale,scaleY+4,"1 radius",{"font-size":10});
+      text(svg,cx,y0+panelHeight-8,"Sight line "+snapshot.sightline_longitude_deg.toFixed(3)+"°",
+        {"text-anchor":"middle"});
+    });
+  }
+
+  function sky(chart, selected, overlay, frame) {
     const rows = skyRows(selected, overlay);
     const width = Math.max(300, chart.clientWidth || 800), split = width >= 710;
-    const height = split ? 308 : 495;
+    const height = split ? 308 : 495, cols=width>=760?4:2;
+    const panelHeight=Math.min(255,width/cols+25);
+    const total=height+(frame==="off"?0:58+Math.ceil(4/cols)*panelHeight);
     const title = "Mars against the stars · " + dateLabel(selected.date) + ", 1595";
-    const svg = canvas(chart, height, title,
+    const svg = canvas(chart, total, title,
       "The enlarged path and wider reference field have separate angular scales. East is left.",
-      {view:"sky", id:selected.id, date:selected.date, overlay, coordinate_units:"degrees"});
+      {view:"sky", id:selected.id, date:selected.date, overlay, frame, coordinate_units:"degrees",orbital_units:"mean annual radius"});
     const end = split ? Math.floor(width*.56) : width;
     const close = axes(svg, [47,49,end-19,split ? 256 : 204], [38,59], [-2.4,2.2], {
       reverse:true, xlabel:"Ecliptic longitude (°) · east to the left", ylabel:"Latitude (°)",
@@ -137,6 +182,7 @@ function marsCharts({shape, fraction, dateLabel, data, pick}) {
         }
       }
     }
+    if (frame!=="off") drawOrbits(svg,width,height,cols,panelHeight,selected,frame);
     return svg;
   }
   function campaignRows(records, model, quantity) {
@@ -154,6 +200,14 @@ function marsCharts({shape, fraction, dateLabel, data, pick}) {
       }
       const longitude=fraction(r.degrees);
       if (quantity==="longitude") points.push({...base,series:"Log",value:longitude});
+      if (model==="withheld") {
+        const w=r.withheld;
+        for (const series of ["printed","refitted","de441"]) {
+          points.push({...base,series,epoch_basis:w.time_basis,jd_ut:w.jd_ut,weight:w.campaign_weight,
+            value:Number(w[series+(quantity==="longitude"?"_longitude_deg":"_minus_log_arcmin")])});
+        }
+        continue;
+      }
       if (model==="printed") continue;
       const delta=Number(r.delta[model]);
       const value=quantity==="longitude"?longitude+delta/60:delta;
@@ -199,6 +253,15 @@ function marsCharts({shape, fraction, dateLabel, data, pick}) {
         const middle=points.find(m=>m.id===p.id && m.series==="de441");
         shape("line",{x1:px,x2:px,y1:y(middle.value),y2:py,stroke:blue},svg);
         shape("path",{d:`M${px-3},${py}h6`,stroke:blue},svg);
+      } else if (model==="withheld" && p.series!=="Log") {
+        const color={printed:"#956313",refitted:green,de441:blue}[p.series];
+        const size=active?5:3.5;
+        const d=p.series==="printed"?`M${px},${py-size}l${size},${size*2}h${-2*size}z`:
+          p.series==="refitted"?`M${px},${py-size}l${size},${size}l${-size},${size}l${-size},${-size}z`:
+          `M${px-size},${py}h${2*size}M${px},${py-size}v${2*size}`;
+        const mark=shape("path",{d,fill:"none",stroke:color,"stroke-width":2,"data-record":p.id},svg);
+        shape("title",{},mark,label);
+        mark.addEventListener("click",()=>pick(p.id));
       } else if (p.series==="Log" || (diff && model!=="printed")) {
         const color=p.series==="Log"?mars:blue;
         dot(svg,px,py,radius,{fill:p.timing==="printed"?color:"white",stroke:color,
@@ -214,5 +277,8 @@ function marsCharts({shape, fraction, dateLabel, data, pick}) {
     }
     return svg;
   }
-  return {sky,skyRows,campaign,campaignRows};
+  function parallax(chart,night,readings,selected,mode) {
+    return drawMarsParallax({canvas,axes,dot,text,shape,fraction},chart,night,readings,selected,mode);
+  }
+  return {sky,skyRows,orbitRows,campaign,campaignRows,parallax};
 }

@@ -4,6 +4,8 @@ Tycho wanted to know how far Mars shifted against the stars between rising and s
 
 ## December 26–27, 1582
 
+Open a worksheet night to compare the raw readings, the reference stars, and the displacement left after subtracting each estimate of Mars’s motion. [December 26–27](mars-explorer.html?view=parallax&night=1582-12-26) · [January 17–18](mars-explorer.html?view=parallax&night=1583-01-17)
+
 On December 26 four sextant readings from Aldebaran range from 44°40′ to 44°41½′. The observer adopts **44°41′ at 8:30 p.m.** The first worksheet pairs it with 6°49′ from the northern head of Gemini, Castor. On December 27 at 7:15 a.m. it pairs **36°43′ from Regulus** with **6°43′ from Castor**. The stars in a pair were observed at different times. Each worksheet treats them as one position at its stated hour. [December observing log, pp. 176–177](https://archive.org/details/operaomniaedidit10brahuoft/page/n217/mode/1up) · [Stellar triangles, pp. 196–197](https://archive.org/details/operaomniaedidit10brahuoft/page/n237/mode/1up)
 
 | Epoch | Longitude within Cancer, computed | Printed | North latitude, computed | Printed |
