@@ -117,7 +117,14 @@ class MarsStudyTests(unittest.TestCase):
             mars_1595.write_tables(Path(scratch))
             produced = sorted(path.name for path in Path(scratch).iterdir())
             self.assertEqual(
-                produced, sorted(path.name for path in FIGURES.glob("mars-1595-*.csv"))
+                produced,
+                [
+                    "mars-1595-predictions.csv",
+                    "mars-1595-results.csv",
+                    "mars-1595-sensitivity.csv",
+                    "mars-1595-summary.csv",
+                    "mars-1595-validation.csv",
+                ],
             )
             for name in produced:
                 self.assert_tables_close(table(Path(scratch) / name), table(FIGURES / name), name)
