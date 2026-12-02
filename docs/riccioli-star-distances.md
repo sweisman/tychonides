@@ -73,7 +73,5 @@ mark remains with the entry. [Hipparcos new reduction, VizieR I/311](https://cds
 
 Run `python examples/riccioli_star_distances.py --catalog downloads/tychonides.sqlite`.
 Add `--rows` for all occurrences, both reference epochs, Tycho’s comparisons
-and the unresolved endpoints. The catalog check verifies Riccioli’s readings,
-the Tycho positions and printed distances used for comparison, and, from
-release 1.4.8, the reviewed endpoint identifiers.
+and the unresolved endpoints. With release 1.4.9 the catalog check verifies Riccioli’s readings, the Tycho positions and printed distances used for comparison, and the reviewed endpoint identifiers.
 [Calculation](../examples/riccioli_star_distances.py)

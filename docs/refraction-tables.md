@@ -107,7 +107,7 @@ and the final edition give it. [Sequence check](figures/refraction-tables-sequen
 ## Inputs and reproduction
 
 The [selection script](../examples/refraction_select.py) reads
-[Tychonides 1.4.8](https://github.com/sweisman/tychonides/releases/tag/tychonides-1.4.8)
+[Tychonides 1.4.9](https://github.com/sweisman/tychonides/releases/tag/tychonides-1.4.9)
 and writes the [table entries](../examples/refraction-tables.csv) with their
 catalog identities. The [analysis script](../examples/refraction_tables.py)
 writes the [entry-by-entry comparison](figures/refraction-tables-comparison.csv),

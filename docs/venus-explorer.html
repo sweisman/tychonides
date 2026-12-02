@@ -5,12 +5,19 @@ title: Venus parallax explorer
 <link rel="stylesheet" href="../assets/mars-explorer.css">
 <main class="mars-explorer" id="venus-explorer">
   <h1>Venus parallax in March 1590</h1>
-  <p>Could Tycho see Venus shift as it descended from the meridian toward the western horizon? His recap gives seven complete pairs. Each records declination in two ways, derived from altitude and read from the astronomical rings called armillae.</p>
-  <p id="loading" role="status">Loading the seven observing pairs…</p>
-  <noscript><p>The <a href="mercury-venus-parallax.html#the-march-1590-venus-test">study table</a> gives all seven comparisons.</p></noscript>
+  <p>Could Tycho see Venus shift as it descended from the meridian toward the western horizon? Compare declinations derived from quadrant altitudes with those read from his astronomical rings (armillae). Seven afternoons come from Tycho’s recap. Four more, March 27–30, can be reconstructed from the daily log.</p>
+  <p id="loading" role="status">Loading eleven observing pairs…</p>
+  <noscript><p>Read the <a href="mercury-venus-parallax.html#the-march-1590-venus-test">seven recap pairs</a> and <a href="venus-four-nights-1590.html">four daily-log comparisons</a>.</p></noscript>
   <section id="workspace" aria-label="Compare Venus observations" hidden>
     <div class="mx-controls">
       <label>Julian date<select id="date"></select></label>
+      <fieldset id="quadrants" class="mx-checks" hidden>
+        <legend>Quadrant used for the daily-log reduction</legend>
+        <label><input type="radio" name="quadrant" value="mean" checked> Mean of steel and revolving</label>
+        <label><input type="radio" name="quadrant" value="steel"> Steel at both crossings</label>
+        <label><input type="radio" name="quadrant" value="revolving"> Revolving at both crossings</label>
+        <label><input type="radio" name="quadrant" value="mural"> Mural at meridian, mean of steel and revolving in evening</label>
+      </fieldset>
       <fieldset class="mx-checks">
         <legend>Motion in declination</legend>
         <label><input type="checkbox" id="motion" checked> Subtract Venus’s own motion</label>
@@ -36,18 +43,19 @@ title: Venus parallax explorer
     <h2 id="plot-title"></h2>
     <div id="chart"></div>
     <p class="mx-caption" id="plot-note"></p>
-    <div class="mx-plot-footer"><span id="version"></span>
+    <div class="mx-plot-footer"><span id="version"></span> <a href="#detail">Readings and clocks for this plot</a>
       <span><button type="button" id="download">Download comparison</button> <button type="button" id="save-chart">Save plot</button></span>
     </div>
     <div id="detail" aria-live="polite"></div>
-    <h2>Changes recorded in March</h2>
+    <h2>Declination changes over all eleven afternoons</h2>
+    <p id="summary-basis"></p>
     <table class="mx-clock-table">
-      <thead><tr><th scope="col">Julian day</th><th scope="col">From altitude (″)</th><th scope="col">By armillae (″)</th></tr></thead>
+      <thead><tr><th scope="col">March day</th><th scope="col">Source</th><th scope="col">From altitude (″)</th><th scope="col">By armillae (″)</th></tr></thead>
       <tbody id="all-dates"></tbody>
     </table>
     <p>The <a href="venus-nightly-1590.html">nightly log comparison</a> gives the instrument readings and clocks behind these seven pairs. The <a href="venus-four-nights-1590.html">March 27–30 study</a> reconstructs four more afternoons from daily entries where the recap leaves the meridian columns blank. The <a href="venus-stellar-calibration-1590.html">fixed-star checks</a> record how the observers adjusted the rings.</p>
   </section>
-  <p class="mx-sources"><a href="mercury-venus-parallax.html#the-march-1590-venus-test">Venus study and source assumptions</a> · <a href="planetary-parallax-comparisons.html#all-seven-venus-pairs">Seven-pair scenarios</a> · <a href="planetary-parallax-recovery.html">Detection limits</a> · <a href="figures/parallax-venus-pairs.csv">All published terms (CSV)</a> · <a href="mars-explorer.html?view=intervals">Mars intervals</a></p>
+  <p class="mx-sources"><a href="mercury-venus-parallax.html#the-march-1590-venus-test">Venus study and source assumptions</a> · <a href="planetary-parallax-comparisons.html#all-seven-venus-pairs">Seven-pair scenarios</a> · <a href="venus-parallax-recovery-1590.html">Eleven-afternoon detection limits</a> · <a href="figures/parallax-venus-pairs.csv">Recap terms (CSV)</a> · <a href="figures/venus-1590-late-crossings.csv">Nightly reductions (CSV)</a> · <a href="mars-explorer.html?view=intervals">Mars intervals</a></p>
   <h2>Other Venus observations</h2>
   <p><a href="venus-jupiter-dawn-1590.html">Refraction at dawn</a> · <a href="venus-station-1595.html">Morning station</a> · <a href="venus-elongation-1595.html">Western elongation</a> · <a href="venus-two-stars-1610.html">Venus from Altair and Markab</a></p>
 </main>

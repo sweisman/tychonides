@@ -1,9 +1,10 @@
 {
-  "release": "tychonides-1.4.8",
+  "release": "tychonides-1.4.9",
   "source_url": "https://archive.org/details/operaomniaedidit12brahuoft/page/n82/mode/1up",
   "incomplete": 4,
   "pairs": [
     {
+      "source_kind": "recap",
       "terms": {
         "interval_minutes": 309.0,
         "change_from_altitudes": 370.0,
@@ -78,6 +79,7 @@
       "tangent_parallax": -34.59929
     },
     {
+      "source_kind": "recap",
       "terms": {
         "interval_minutes": 305.5,
         "change_from_altitudes": 215.0,
@@ -149,6 +151,7 @@
       "event": "event-v12-c7716bea2d238783f797"
     },
     {
+      "source_kind": "recap",
       "terms": {
         "interval_minutes": 297.25,
         "change_from_altitudes": 255.0,
@@ -220,6 +223,7 @@
       "event": "event-v12-3e715f515b076363993c"
     },
     {
+      "source_kind": "recap",
       "terms": {
         "interval_minutes": 291.3,
         "change_from_altitudes": 335.0,
@@ -291,6 +295,7 @@
       "event": "event-v12-d24cecd77dee0f2e1671"
     },
     {
+      "source_kind": "recap",
       "terms": {
         "interval_minutes": 290.433333,
         "change_from_altitudes": 265.0,
@@ -362,6 +367,7 @@
       "event": "event-v12-99196c606eeb17023eaf"
     },
     {
+      "source_kind": "recap",
       "terms": {
         "interval_minutes": 291.083333,
         "change_from_altitudes": 255.0,
@@ -433,6 +439,7 @@
       "event": "event-v12-0874900866302bd79878"
     },
     {
+      "source_kind": "recap",
       "terms": {
         "interval_minutes": 287.833333,
         "change_from_altitudes": 235.0,
@@ -502,6 +509,438 @@
       },
       "date": "1590-03-26",
       "event": "event-v12-74d10f081bb4cb2dd597"
+    },
+    {
+      "date": "1590-03-27",
+      "source_kind": "daily_log",
+      "nightly": {
+        "meridian": {
+          "page": 62,
+          "url": "https://archive.org/details/operaomniaedidit12brahuoft/page/n75/mode/1up",
+          "raw_clock": "02:35:10",
+          "corrected_clock": "",
+          "recap_clock": "02:32:30",
+          "steel": "58:40:00",
+          "revolving": "58:40:30",
+          "mural": "58:42:50|58:42:40",
+          "declinations": "24:37:30|24:37:00",
+          "recap_altitude": "",
+          "recap_altitude_declination": "",
+          "recap_ring_declination": ""
+        },
+        "evening": {
+          "page": 62,
+          "url": "https://archive.org/details/operaomniaedidit12brahuoft/page/n75/mode/1up",
+          "raw_clock": "07:22:40",
+          "corrected_clock": "",
+          "recap_clock": "07:18:45",
+          "steel": "30:12:00",
+          "revolving": "30:11:50",
+          "mural": "",
+          "declinations": "24:38:40|24:38:20",
+          "recap_altitude": "30:12:00",
+          "recap_altitude_declination": "24:37:10",
+          "recap_ring_declination": "24:38:30"
+        }
+      },
+      "instruments": {
+        "mean": {
+          "meridian_altitude_arcsec": 211215,
+          "evening_altitude_arcsec": 108715,
+          "meridian_jd_ut": 2301891.07248,
+          "evening_jd_ut": 2301891.272133,
+          "interval_minutes": 287.500032,
+          "change_from_altitudes": 126.754257,
+          "change_by_armillae": 75,
+          "altitude_minus_armillae_change": 51.754257,
+          "modern_motion": 134.493883,
+          "modern_parallax": -3.024342,
+          "factor": -0.160643,
+          "parallax_850": -38.948824,
+          "refraction_tycho_stellar": 0.0,
+          "refraction_longomontanus_mean": 32.678394,
+          "refraction_bennett": 44.130535,
+          "refraction_tangent_law": 43.160278
+        },
+        "steel": {
+          "meridian_altitude_arcsec": 211200,
+          "evening_altitude_arcsec": 108720,
+          "meridian_jd_ut": 2301891.07248,
+          "evening_jd_ut": 2301891.272133,
+          "interval_minutes": 287.500032,
+          "change_from_altitudes": 145.691032,
+          "change_by_armillae": 75,
+          "altitude_minus_armillae_change": 70.691032,
+          "modern_motion": 134.493883,
+          "modern_parallax": -3.024342,
+          "factor": -0.160616,
+          "parallax_850": -38.930528,
+          "refraction_tycho_stellar": 0.0,
+          "refraction_longomontanus_mean": 32.672751,
+          "refraction_bennett": 44.119707,
+          "refraction_tangent_law": 43.149702
+        },
+        "revolving": {
+          "meridian_altitude_arcsec": 211230,
+          "evening_altitude_arcsec": 108710,
+          "meridian_jd_ut": 2301891.07248,
+          "evening_jd_ut": 2301891.272133,
+          "interval_minutes": 287.500032,
+          "change_from_altitudes": 107.81746,
+          "change_by_armillae": 75,
+          "altitude_minus_armillae_change": 32.81746,
+          "modern_motion": 134.493883,
+          "modern_parallax": -3.024342,
+          "factor": -0.16067,
+          "parallax_850": -38.96712,
+          "refraction_tycho_stellar": 0.0,
+          "refraction_longomontanus_mean": 32.684037,
+          "refraction_bennett": 44.141363,
+          "refraction_tangent_law": 43.170855
+        },
+        "mural": {
+          "meridian_altitude_arcsec": 211365,
+          "evening_altitude_arcsec": 108715,
+          "meridian_jd_ut": 2301891.07248,
+          "evening_jd_ut": 2301891.272133,
+          "interval_minutes": 287.500032,
+          "change_from_altitudes": -23.245743,
+          "change_by_armillae": 75,
+          "altitude_minus_armillae_change": -98.245743,
+          "modern_motion": 134.493883,
+          "modern_parallax": -3.024342,
+          "factor": -0.160816,
+          "parallax_850": -39.099697,
+          "refraction_tycho_stellar": 0.0,
+          "refraction_longomontanus_mean": 32.678394,
+          "refraction_bennett": 44.190053,
+          "refraction_tangent_law": 43.218059
+        }
+      }
+    },
+    {
+      "date": "1590-03-28",
+      "source_kind": "daily_log",
+      "nightly": {
+        "meridian": {
+          "page": 63,
+          "url": "https://archive.org/details/operaomniaedidit12brahuoft/page/n76/mode/1up",
+          "raw_clock": "02:31:30",
+          "corrected_clock": "",
+          "recap_clock": "02:31:30",
+          "steel": "58:51:30",
+          "revolving": "58:51:00",
+          "mural": "58:52:50|58:52:45",
+          "declinations": "24:48:10|24:48:00",
+          "recap_altitude": "",
+          "recap_altitude_declination": "",
+          "recap_ring_declination": ""
+        },
+        "evening": {
+          "page": 63,
+          "url": "https://archive.org/details/operaomniaedidit12brahuoft/page/n76/mode/1up",
+          "raw_clock": "07:10:50",
+          "corrected_clock": "07:18:20",
+          "recap_clock": "07:18:20",
+          "steel": "30:29:10",
+          "revolving": "30:29:20",
+          "mural": "",
+          "declinations": "24:50:00|24:49:30",
+          "recap_altitude": "30:29:15",
+          "recap_altitude_declination": "24:50:45",
+          "recap_ring_declination": "24:50:00"
+        }
+      },
+      "instruments": {
+        "mean": {
+          "meridian_altitude_arcsec": 211875,
+          "evening_altitude_arcsec": 109755,
+          "meridian_jd_ut": 2301892.069934,
+          "evening_jd_ut": 2301892.269124,
+          "interval_minutes": 286.833312,
+          "change_from_altitudes": 285.146958,
+          "change_by_armillae": 100,
+          "altitude_minus_armillae_change": 185.146958,
+          "modern_motion": 126.83943,
+          "modern_parallax": -3.043883,
+          "factor": -0.160761,
+          "parallax_850": -38.942152,
+          "refraction_tycho_stellar": 0.0,
+          "refraction_longomontanus_mean": 31.505744,
+          "refraction_bennett": 43.38649,
+          "refraction_tangent_law": 42.424795
+        },
+        "steel": {
+          "meridian_altitude_arcsec": 211890,
+          "evening_altitude_arcsec": 109750,
+          "meridian_jd_ut": 2301892.069934,
+          "evening_jd_ut": 2301892.269124,
+          "interval_minutes": 286.833312,
+          "change_from_altitudes": 266.214583,
+          "change_by_armillae": 100,
+          "altitude_minus_armillae_change": 166.214583,
+          "modern_motion": 126.83943,
+          "modern_parallax": -3.043883,
+          "factor": -0.160788,
+          "parallax_850": -38.960505,
+          "refraction_tycho_stellar": 0.0,
+          "refraction_longomontanus_mean": 31.511377,
+          "refraction_bennett": 43.397217,
+          "refraction_tangent_law": 42.435271
+        },
+        "revolving": {
+          "meridian_altitude_arcsec": 211860,
+          "evening_altitude_arcsec": 109760,
+          "meridian_jd_ut": 2301892.069934,
+          "evening_jd_ut": 2301892.269124,
+          "interval_minutes": 286.833312,
+          "change_from_altitudes": 304.079312,
+          "change_by_armillae": 100,
+          "altitude_minus_armillae_change": 204.079312,
+          "modern_motion": 126.83943,
+          "modern_parallax": -3.043883,
+          "factor": -0.160734,
+          "parallax_850": -38.923799,
+          "refraction_tycho_stellar": 0.0,
+          "refraction_longomontanus_mean": 31.500111,
+          "refraction_bennett": 43.375763,
+          "refraction_tangent_law": 42.414319
+        },
+        "mural": {
+          "meridian_altitude_arcsec": 211967.5,
+          "evening_altitude_arcsec": 109755,
+          "meridian_jd_ut": 2301892.069934,
+          "evening_jd_ut": 2301892.269124,
+          "interval_minutes": 286.833312,
+          "change_from_altitudes": 192.646958,
+          "change_by_armillae": 100,
+          "altitude_minus_armillae_change": 92.646958,
+          "modern_motion": 126.83943,
+          "modern_parallax": -3.043883,
+          "factor": -0.160868,
+          "parallax_850": -39.035364,
+          "refraction_tycho_stellar": 0.0,
+          "refraction_longomontanus_mean": 31.505744,
+          "refraction_bennett": 43.423058,
+          "refraction_tangent_law": 42.460295
+        }
+      }
+    },
+    {
+      "date": "1590-03-29",
+      "source_kind": "daily_log",
+      "nightly": {
+        "meridian": {
+          "page": 63,
+          "url": "https://archive.org/details/operaomniaedidit12brahuoft/page/n76/mode/1up",
+          "raw_clock": "02:30:15",
+          "corrected_clock": "02:29:50",
+          "recap_clock": "02:29:50",
+          "steel": "59:02:00",
+          "revolving": "59:02:00",
+          "mural": "59:03:30|59:03:40",
+          "declinations": "24:58:15|24:58:00",
+          "recap_altitude": "",
+          "recap_altitude_declination": "",
+          "recap_ring_declination": ""
+        },
+        "evening": {
+          "page": 64,
+          "url": "https://archive.org/details/operaomniaedidit12brahuoft/page/n77/mode/1up",
+          "raw_clock": "07:17:20",
+          "corrected_clock": "",
+          "recap_clock": "07:16:15",
+          "steel": "30:42:00",
+          "revolving": "30:41:50",
+          "mural": "",
+          "declinations": "25:00:00|24:59:30",
+          "recap_altitude": "30:42:00",
+          "recap_altitude_declination": "25:00:45",
+          "recap_ring_declination": "25:00:00"
+        }
+      },
+      "instruments": {
+        "mean": {
+          "meridian_altitude_arcsec": 212520,
+          "evening_altitude_arcsec": 110515,
+          "meridian_jd_ut": 2301893.068777,
+          "evening_jd_ut": 2301893.268429,
+          "interval_minutes": 287.500032,
+          "change_from_altitudes": 237.618169,
+          "change_by_armillae": 97.5,
+          "altitude_minus_armillae_change": 140.118169,
+          "modern_motion": 119.609935,
+          "modern_parallax": -3.128904,
+          "factor": -0.161316,
+          "parallax_850": -39.098673,
+          "refraction_tycho_stellar": 0.0,
+          "refraction_longomontanus_mean": 30.650114,
+          "refraction_bennett": 42.916412,
+          "refraction_tangent_law": 41.95916
+        },
+        "steel": {
+          "meridian_altitude_arcsec": 212520,
+          "evening_altitude_arcsec": 110520,
+          "meridian_jd_ut": 2301893.068777,
+          "evening_jd_ut": 2301893.268429,
+          "interval_minutes": 287.500032,
+          "change_from_altitudes": 241.547252,
+          "change_by_armillae": 97.5,
+          "altitude_minus_armillae_change": 144.047252,
+          "modern_motion": 119.609935,
+          "modern_parallax": -3.128904,
+          "factor": -0.161307,
+          "parallax_850": -39.095413,
+          "refraction_tycho_stellar": 0.0,
+          "refraction_longomontanus_mean": 30.644489,
+          "refraction_bennett": 42.911673,
+          "refraction_tangent_law": 41.954499
+        },
+        "revolving": {
+          "meridian_altitude_arcsec": 212520,
+          "evening_altitude_arcsec": 110510,
+          "meridian_jd_ut": 2301893.068777,
+          "evening_jd_ut": 2301893.268429,
+          "interval_minutes": 287.500032,
+          "change_from_altitudes": 233.689065,
+          "change_by_armillae": 97.5,
+          "altitude_minus_armillae_change": 136.189065,
+          "modern_motion": 119.609935,
+          "modern_parallax": -3.128904,
+          "factor": -0.161326,
+          "parallax_850": -39.101933,
+          "refraction_tycho_stellar": 0.0,
+          "refraction_longomontanus_mean": 30.65574,
+          "refraction_bennett": 42.921152,
+          "refraction_tangent_law": 41.963822
+        },
+        "mural": {
+          "meridian_altitude_arcsec": 212615,
+          "evening_altitude_arcsec": 110515,
+          "meridian_jd_ut": 2301893.068777,
+          "evening_jd_ut": 2301893.268429,
+          "interval_minutes": 287.500032,
+          "change_from_altitudes": 142.618169,
+          "change_by_armillae": 97.5,
+          "altitude_minus_armillae_change": 45.118169,
+          "modern_motion": 119.609935,
+          "modern_parallax": -3.128904,
+          "factor": -0.161427,
+          "parallax_850": -39.194585,
+          "refraction_tycho_stellar": 0.0,
+          "refraction_longomontanus_mean": 30.650114,
+          "refraction_bennett": 42.953828,
+          "refraction_tangent_law": 41.995482
+        }
+      }
+    },
+    {
+      "date": "1590-03-30",
+      "source_kind": "daily_log",
+      "nightly": {
+        "meridian": {
+          "page": 64,
+          "url": "https://archive.org/details/operaomniaedidit12brahuoft/page/n77/mode/1up",
+          "raw_clock": "02:28:45",
+          "corrected_clock": "",
+          "recap_clock": "02:28:10",
+          "steel": "59:11:40",
+          "revolving": "59:11:50",
+          "mural": "59:13:00|59:12:50",
+          "declinations": "25:07:30|25:08:00",
+          "recap_altitude": "",
+          "recap_altitude_declination": "",
+          "recap_ring_declination": ""
+        },
+        "evening": {
+          "page": 64,
+          "url": "https://archive.org/details/operaomniaedidit12brahuoft/page/n77/mode/1up",
+          "raw_clock": "07:19:20",
+          "corrected_clock": "07:13:50",
+          "recap_clock": "07:13:50",
+          "steel": "30:54:00",
+          "revolving": "30:53:15",
+          "mural": "",
+          "declinations": "25:10:00|25:09:00",
+          "recap_altitude": "30:54:00",
+          "recap_altitude_declination": "25:10:10",
+          "recap_ring_declination": "25:10:00"
+        }
+      },
+      "instruments": {
+        "mean": {
+          "meridian_altitude_arcsec": 213105,
+          "evening_altitude_arcsec": 111217.5,
+          "meridian_jd_ut": 2301894.068024,
+          "evening_jd_ut": 2301894.265999,
+          "interval_minutes": 285.08328,
+          "change_from_altitudes": 204.441639,
+          "change_by_armillae": 105,
+          "altitude_minus_armillae_change": 99.441639,
+          "modern_motion": 110.990642,
+          "modern_parallax": -3.168018,
+          "factor": -0.16183,
+          "parallax_850": -39.230412,
+          "refraction_tycho_stellar": 0.0,
+          "refraction_longomontanus_mean": 29.86022,
+          "refraction_bennett": 42.48412,
+          "refraction_tangent_law": 41.531151
+        },
+        "steel": {
+          "meridian_altitude_arcsec": 213100,
+          "evening_altitude_arcsec": 111240,
+          "meridian_jd_ut": 2301894.068024,
+          "evening_jd_ut": 2301894.265999,
+          "interval_minutes": 285.08328,
+          "change_from_altitudes": 227.108598,
+          "change_by_armillae": 105,
+          "altitude_minus_armillae_change": 122.108598,
+          "modern_motion": 110.990642,
+          "modern_parallax": -3.168018,
+          "factor": -0.16178,
+          "parallax_850": -39.210603,
+          "refraction_tycho_stellar": 0.0,
+          "refraction_longomontanus_mean": 29.834937,
+          "refraction_bennett": 42.461058,
+          "refraction_tangent_law": 41.5085
+        },
+        "revolving": {
+          "meridian_altitude_arcsec": 213110,
+          "evening_altitude_arcsec": 111195,
+          "meridian_jd_ut": 2301894.068024,
+          "evening_jd_ut": 2301894.265999,
+          "interval_minutes": 285.08328,
+          "change_from_altitudes": 181.774237,
+          "change_by_armillae": 105,
+          "altitude_minus_armillae_change": 76.774237,
+          "modern_motion": 110.990642,
+          "modern_parallax": -3.168018,
+          "factor": -0.16188,
+          "parallax_850": -39.250219,
+          "refraction_tycho_stellar": 0.0,
+          "refraction_longomontanus_mean": 29.885504,
+          "refraction_bennett": 42.507188,
+          "refraction_tangent_law": 41.553808
+        },
+        "mural": {
+          "meridian_altitude_arcsec": 213175,
+          "evening_altitude_arcsec": 111217.5,
+          "meridian_jd_ut": 2301894.068024,
+          "evening_jd_ut": 2301894.265999,
+          "interval_minutes": 285.08328,
+          "change_from_altitudes": 134.441639,
+          "change_by_armillae": 105,
+          "altitude_minus_armillae_change": 29.441639,
+          "modern_motion": 110.990642,
+          "modern_parallax": -3.168018,
+          "factor": -0.161912,
+          "parallax_850": -39.301202,
+          "refraction_tycho_stellar": 0.0,
+          "refraction_longomontanus_mean": 29.86022,
+          "refraction_bennett": 42.511599,
+          "refraction_tangent_law": 41.557826
+        }
+      }
     }
   ]
 }

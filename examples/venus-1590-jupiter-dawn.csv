@@ -1,7 +1,7 @@
-clock,venus_altitude,venus_jupiter_distance,distance_quantity_id
-08:23:55,02:23:00,39:09:50,assertion-v12-070a0f8ed998c2c78696
-08:26:00,02:35:00,39:09:50,assertion-v12-658082fc819c5a436e01
-08:29:50,02:51:00,39:10:15,assertion-v12-f652ba0837526c04bc6a
-08:33:50,03:12:00,39:11:15,assertion-v12-f794f28579b4653dca3d
-08:37:30,04:00:00,39:12:40,assertion-v12-e3fdfcede7227a45d465
-08:55:15,05:05:00,39:13:15,assertion-v12-ee29ea934b6c5844b1b3
+clock,venus_altitude,venus_jupiter_distance,distance_quantity_id,clock_quantity_id
+08:23:55,02:23:00,39:09:50,assertion-v12-070a0f8ed998c2c78696,assertion-v12-7abc09a03a18b8ff8524
+08:26:00,02:35:00,39:09:50,assertion-v12-658082fc819c5a436e01,assertion-v12-a9130ac4fa42416a95b4
+08:29:50,02:51:00,39:10:15,assertion-v12-f652ba0837526c04bc6a,assertion-v12-d44f299df8ea6521df38
+08:33:50,03:12:00,39:11:15,assertion-v12-f794f28579b4653dca3d,assertion-v12-bb09e84d2eee39059aa2
+08:37:30,04:00:00,39:12:40,assertion-v12-e3fdfcede7227a45d465,assertion-v12-56692325ca261927104f
+08:55:15,05:05:00,39:13:15,assertion-v12-ee29ea934b6c5844b1b3,assertion-v12-c2ef896363f89fd162f9

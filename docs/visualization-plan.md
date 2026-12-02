@@ -54,7 +54,7 @@ Use [the Tychosium](https://ts.tychos.space/) as an interaction reference for a 
 
 ## Venus in March 1590
 
-The [Venus explorer](venus-explorer.html) follows seven meridian-to-evening pairs in March 1590. Each of the two measured changes can be compared with the declination shift predicted for Longomontanus’s 850-Earth-radius example and the dated DE441 distance. March 4 also has the log’s local motion rate and a near-elongation distance estimate. The refraction controls apply the selected change to both methods. Download the selected comparison or open any of its eight catalog readings. Rebuild its data with `python examples/venus_explorer.py --catalog downloads/tychonides.sqlite`. [Source assumptions and calculations](mercury-venus-parallax.md#the-march-1590-venus-test)
+The [Venus explorer](venus-explorer.html) follows eleven meridian-to-evening pairs in March 1590. Seven use Tycho’s recap. On March 27–30 the daily logs supply the meridian readings. Compare the steel and revolving quadrants individually, their mean, or the mural meridian height with the portable evening mean. Each choice can be traced to the readings and the clocks used. The motion and refraction controls apply to the selected pair, and the plotted comparison can be exported. March 4 also has the log’s local motion rate and a near-elongation distance estimate. Rebuild the data with `python examples/venus_explorer.py --catalog downloads/tychonides.sqlite`. [Four daily reductions](venus-four-nights-1590.md) · [Eleven-afternoon recovery test](venus-parallax-recovery-1590.md)
 
 ## Visualization references
 

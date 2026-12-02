@@ -41,7 +41,7 @@ comparable longitudes decrease by either 1′ or 1½′.
 ## Available now
 
 The catalog brings together Tycho’s four observing logs, seven other historical
-books, and modern optical observations. Release 1.4.8 contains **711,480 quantities**.
+books, and modern optical observations. Release 1.4.9 contains **711,480 quantities**.
 The SQLite download preserves the relationships among them. The CSV gives one
 row per quantity, with its source expression, interpretation, and units.
 [Search the catalog](resources/catalog/search.html) · [Explore Mars, 1580–1600](docs/mars-explorer.html) · [Download the catalog](resources/catalog/README.md#download) · [Sources and coverage](docs/data-sources.md)
@@ -58,7 +58,7 @@ In the Mars explorer, follow four orbital constructions through the same night i
 | [Which lunar predictions share an observing hour?](docs/lunar-predictions.md)        | Follow the local and reduced hours Tycho gives beside his lunar positions.                                                                       |
 | [Which night did the observers mean at the 1600 Mars opposition?](docs/mars-1600.md) | Read the same event in two calendars, then compare the recorded longitudes.                                                                      |
 | [How much of Mars’s overnight shift did Tycho attribute to parallax?](docs/mars-parallax-worksheets.md) | Reconstruct the December and January worksheets, then compare the shifts and scatter across [36 same-star intervals](docs/mars-explorer.html?view=intervals). |
-| [Could Tycho see Venus shift as it descended?](docs/venus-explorer.html) | Explore seven pairs from Tycho’s recap, then follow [four more afternoons](docs/venus-four-nights-1590.md) and the [fixed-star checks](docs/venus-stellar-calibration-1590.md) in his observing logs. |
+| [Could Tycho see Venus shift as it descended?](docs/venus-explorer.html) | Explore seven pairs from Tycho’s recap and four reconstructed afternoons. See [what shift all eleven could reveal](docs/venus-parallax-recovery-1590.md) under different instrument assumptions. |
 
 The studies give their source selections, calculations, and uncertainties.
 The research program collects the nine new studies and nine extensions, and

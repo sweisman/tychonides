@@ -6,14 +6,16 @@ Tycho attributed a change in the angular distance between Venus and Jupiter befo
 
 | Clock in the log | Height of Venus | Measured separation | Growth from first reading | Modeled growth, Tycho stellar |
 | --- | ---: | ---: | ---: | ---: |
-| 8:23:55 | 2°23′ | 39°09′50″ | 0″ | 0″ |
-| 8:26:00 | 2°35′ | 39°09′50″ | 0″ | 16″ |
-| 8:29:50 | 2°51′ | 39°10′15″ | 25″ | 45″ |
-| 8:33:50 | 3°12′ | 39°11′15″ | 85″ | 74″ |
-| 8:37:30 | 4°00′ | 39°12′40″ | 170″ | 98″ |
-| 8:55:15 | 5°05′ | 39°13′15″ | 205″ | 203″ |
+| [8:23:55](../resources/catalog/search.html?source=tycho-oo-12&id=assertion-v12-7abc09a03a18b8ff8524) | 2°23′ | [39°09′50″](../resources/catalog/search.html?source=tycho-oo-12&id=assertion-v12-070a0f8ed998c2c78696) | 0″ | 0″ |
+| [8:26:00](../resources/catalog/search.html?source=tycho-oo-12&id=assertion-v12-a9130ac4fa42416a95b4) | 2°35′ | [39°09′50″](../resources/catalog/search.html?source=tycho-oo-12&id=assertion-v12-658082fc819c5a436e01) | 0″ | 16″ |
+| [8:29:50](../resources/catalog/search.html?source=tycho-oo-12&id=assertion-v12-d44f299df8ea6521df38) | 2°51′ | [39°10′15″](../resources/catalog/search.html?source=tycho-oo-12&id=assertion-v12-f652ba0837526c04bc6a) | 25″ | 45″ |
+| [8:33:50](../resources/catalog/search.html?source=tycho-oo-12&id=assertion-v12-bb09e84d2eee39059aa2) | 3°12′ | [39°11′15″](../resources/catalog/search.html?source=tycho-oo-12&id=assertion-v12-f794f28579b4653dca3d) | 85″ | 74″ |
+| [8:37:30](../resources/catalog/search.html?source=tycho-oo-12&id=assertion-v12-56692325ca261927104f) | 4°00′ | [39°12′40″](../resources/catalog/search.html?source=tycho-oo-12&id=assertion-v12-e3fdfcede7227a45d465) | 170″ | 98″ |
+| [8:55:15](../resources/catalog/search.html?source=tycho-oo-12&id=assertion-v12-c2ef896363f89fd162f9) | 5°05′ | [39°13′15″](../resources/catalog/search.html?source=tycho-oo-12&id=assertion-v12-ee29ea934b6c5844b1b3) | 205″ | 203″ |
 
 At 8:37:30 the measured growth exceeds the stellar-table result by 72″. The absolute calculated separations exceed the first and last readings by 98″ and 96″ respectively. Comparing the change cancels any constant offset common to the interval. It preserves departures within it. [Six observations and catalog IDs](../examples/venus-1590-jupiter-dawn.csv) · [All modeled separations and differences](figures/venus-1590-jupiter-dawn.csv)
+
+Catalog 1.4.9 identifies each angle as a measured separation of Venus from Jupiter and associates it with the observing clock on the same printed row. The times and separations in the table link to their individual catalog records.
 
 ## Clock, geometry, and atmosphere
 

@@ -12,7 +12,7 @@ lifts both stars and draws them together. The
 [plain-language guide](plain-language.md) explains the terms.
 
 The study uses two bodies of numbers in
-[Tychonides 1.4.8](https://github.com/sweisman/tychonides/releases/tag/tychonides-1.4.8).
+[Tychonides 1.4.9](https://github.com/sweisman/tychonides/releases/tag/tychonides-1.4.9).
 The logs, volumes
 [X](https://arsastronomica.com/works/tycho-brahe-thesaurus-observationum-tomus-primus/),
 [XI](https://arsastronomica.com/works/tycho-brahe-thesaurus-observationum-tomus-secundus/),

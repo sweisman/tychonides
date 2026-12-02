@@ -142,7 +142,7 @@ quantities to dates, series, reductions, alternatives and contextual evidence.
 Context identities include their source scope, so different qualifications
 attached to the same passage remain distinct.
 
-Release 1.4.8 attaches the arguments of historical tables, stellar
+In release 1.4.9, study contexts link the arguments of historical tables, stellar
 identifications, and observing circumstances to the individual quantities
 used in a study. These SQLite contexts carry `review=study_context` and
 the study name in `value_json`. For example, the following query returns

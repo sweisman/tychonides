@@ -8,8 +8,39 @@ from pathlib import Path
 
 import parallax_select
 import planetary_parallax as study
+from venus_1590_campaign import late_pair_terms
 
 OUTPUT = study.HERE.parent / "docs/figures/venus-explorer.json"
+QUADRANTS = {
+    "mean": "portable mean",
+    "steel": "steel",
+    "revolving": "revolving",
+    "mural": "mural meridian and portable evening",
+}
+
+
+def nightly_pairs(db):
+    """Attach the reviewed daily-log fields to their cited printed pages."""
+    days = {}
+    variants = late_pair_terms()
+    for row in study.read("venus-1590-late-crossings.csv"):
+        day, phase, page = int(row.pop("day")), row.pop("phase"), int(row.pop("page"))
+        if day not in days:
+            days[day] = dict(
+                date=f"1590-03-{day:02d}",
+                source_kind="daily_log",
+                nightly={},
+                instruments={
+                    key: {k: round(v, 6) for k, v in variants[day][label].items()}
+                    for key, label in QUADRANTS.items()
+                },
+            )
+        ((source_url,),) = db.execute(
+            "SELECT DISTINCT source_page_url FROM catalogue WHERE source_id=? AND printed_page=?",
+            ("tycho-oo-12", page),
+        ).fetchall()
+        days[day]["nightly"][phase] = dict(page=page, url=source_url, **row)
+    return days
 
 
 def dataset(db):
@@ -26,6 +57,7 @@ def dataset(db):
     for row in terms:
         day = row["day"]
         dates[day] = dict(
+            source_kind="recap",
             terms={k: round(v, 6) for k, v in row.items() if k != "day"},
             readings={},
         )
@@ -45,6 +77,7 @@ def dataset(db):
     dates[4]["tangent_parallax"] = round(
         extras["March 4 parallax shift at that distance (arcseconds)"], 6
     )
+    dates.update(nightly_pairs(db))
     release = db.execute("SELECT value_json FROM metadata WHERE key='release_id'").fetchone()[0]
     return dict(
         release=json.loads(release),

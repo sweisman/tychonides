@@ -45,7 +45,7 @@ def mars_design(rows, sky, evaluate):
     return design
 
 
-def venus_design():
+def venus_design_and_reductions():
     pairs, ephem = planets.load_pairs(), planets.load_ephemeris()
     tables = planets.load_refraction()
     reductions = planets.venus_pairs(
@@ -68,11 +68,6 @@ def venus_design():
         high, low = (pairs[day][f"{t}_altitude"] for t in ("meridian", "evening"))
         noon, dusk = (ephem[f"{key}-{t}"][0] for t in ("meridian", "evening"))
 
-        # Derivative of the spherical declination shift at zero horizontal parallax.
-        def factor(dec, height):
-            d, h = np.deg2rad([dec, height])
-            return (np.sin(d) * np.sin(h) - np.sin(planets.LATITUDE)) / np.cos(d)
-
         design.append(
             dict(
                 id=ids[day],
@@ -81,14 +76,19 @@ def venus_design():
                 second_jd_ut=instants[key + "-evening"],
                 offset="evening minus meridian",
                 setup=str(day),
-                factor=factor(dusk, low) - factor(noon, high),
+                factor=planets.declination_parallax_factor(dusk, low)
+                - planets.declination_parallax_factor(noon, high),
                 refraction=r["refraction_bennett"],
                 clock_error=r["motion_change_clocks_plus_15_minutes"],
                 dated_modern=r["modern_parallax"],
                 historical_reference=r["parallax_850"],
             )
         )
-    return design
+    return design, reductions
+
+
+def venus_design():
+    return venus_design_and_reductions()[0]
 
 
 def weights(factors, offsets):

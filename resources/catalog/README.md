@@ -18,21 +18,23 @@ The [Mars explorer](../../docs/mars-explorer.html) follows the 1595 retrograde p
 
 ## Download
 
-Release **tychonides-1.4.8** provides the verified catalog as GitHub Release
+Release **tychonides-1.4.9** provides the verified catalog as GitHub Release
 assets. Data files are retained by release version, with their checksums in Git.
 No separate storage service is required.
 
-- **[Complete SQLite database](https://github.com/sweisman/tychonides/releases/download/tychonides-1.4.8/tychonides.sqlite.gz)** — decompress once to obtain
+- **[Complete SQLite database](https://github.com/sweisman/tychonides/releases/download/tychonides-1.4.9/tychonides.sqlite.gz)** — decompress once to obtain
   `tychonides.sqlite`. All numerical records, source identities, contextual relationships
   and interpretation versions are in this one database.
-- **[CSV](https://github.com/sweisman/tychonides/releases/download/tychonides-1.4.8/tychonides.csv.gz)** — one row per quantity, with exact values, decimal
+- **[CSV](https://github.com/sweisman/tychonides/releases/download/tychonides-1.4.9/tychonides.csv.gz)** — one row per quantity, with exact values, decimal
   conveniences and scientific qualifications. It is compressed with gzip.
 
 The repository keeps the [manifest](manifest.json) with the checksums of each
 download and of its uncompressed content. Compression reduces download size
 without changing the contents.
 
-Release 1.4.8 adds the distance from the new star of 1572 to the pole star that Tycho adopts on p. 344 of the
+Release 1.4.9 identifies the six [Venus–Jupiter separations of December 19, 1590](../../docs/venus-jupiter-dawn-1590.md) and links each to its observing clock on the same printed row. The six separations and six clocks retain their original expressions, values, and identifiers.
+
+The current catalog also includes the distance from the new star of 1572 to the pole star that Tycho adopts on p. 344 of the
 *Progymnasmata*. It identifies stars, places, instruments, clock readings,
 and table arguments for the [nine studies and nine extensions](../../docs/research-plan.md#new-studies).
 

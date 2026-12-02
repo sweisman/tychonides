@@ -64,6 +64,12 @@ def declination_shift(declination, altitude, distance):
     return float((np.arcsin(shifted) - delta) * ARCSECONDS)
 
 
+def declination_parallax_factor(declination, altitude):
+    """Declination shift per unit horizontal parallax at infinite distance."""
+    delta, height = np.deg2rad([declination, altitude])
+    return (np.sin(delta) * np.sin(height) - np.sin(LATITUDE)) / np.cos(delta)
+
+
 def projection(altitude, declination):
     """Share of a vertical change that falls in declination."""
     height, delta = np.deg2rad(altitude), np.deg2rad(declination)
@@ -250,6 +256,21 @@ def mercury(inputs, ephemeris, stars):
     return lines
 
 
+def venus_pair_corrections(high, low, first, second, sun, stars):
+    """Evening minus meridian corrections in arcseconds, at the recorded heights."""
+    mean_table = [(tycho(stars, h) + tycho(sun, h)) / 2 for h in (high, low)]
+    evening, meridian = projection(low, second), projection(high, first)
+    return {
+        "parallax_850": declination_shift(second, low, LONGOMONTANUS_DISTANCE)
+        - declination_shift(first, high, LONGOMONTANUS_DISTANCE),
+        "refraction_tycho_stellar": tycho(stars, low) * evening - tycho(stars, high) * meridian,
+        "refraction_longomontanus_mean": mean_table[1] * evening - mean_table[0] * meridian,
+        "refraction_bennett": modern(low) * evening - modern(high) * meridian,
+        "refraction_tangent_law": 58
+        * (evening / np.tan(np.deg2rad(low)) - meridian / np.tan(np.deg2rad(high))),
+    }
+
+
 def venus_pairs(inputs, pairs, ephemeris, sun, stars):
     """One row per complete pair, with every term in arcseconds."""
     rows = []
@@ -270,7 +291,7 @@ def venus_pairs(inputs, pairs, ephemeris, sun, stars):
             - motion
             for shift in CLOCK_SHIFTS
         ]
-        mean = [(tycho(stars, height) + tycho(sun, height)) / 2 for height in (high, low)]
+        corrections = venus_pair_corrections(high, low, first, second, sun, stars)
         rows.append(
             {
                 "day": day,
@@ -280,23 +301,12 @@ def venus_pairs(inputs, pairs, ephemeris, sun, stars):
                     pair["evening_declination_armillae"] - pair["meridian_declination_armillae"]
                 )
                 * 3600,
-                "parallax_850": declination_shift(second, low, LONGOMONTANUS_DISTANCE)
-                - declination_shift(first, high, LONGOMONTANUS_DISTANCE),
+                "parallax_850": corrections.pop("parallax_850"),
                 "modern_motion": motion,
                 "modern_parallax": declination_shift(dusk[0], low, dusk[1] * AU_IN_EARTH_RADII)
                 - declination_shift(noon[0], high, noon[1] * AU_IN_EARTH_RADII),
                 "modern_horizontal_parallax": ARCSECONDS / (noon[1] * AU_IN_EARTH_RADII),
-                "refraction_tycho_stellar": tycho(stars, low) * projection(low, second)
-                - tycho(stars, high) * projection(high, first),
-                "refraction_longomontanus_mean": mean[1] * projection(low, second)
-                - mean[0] * projection(high, first),
-                "refraction_bennett": modern(low) * projection(low, second)
-                - modern(high) * projection(high, first),
-                "refraction_tangent_law": 58
-                * (
-                    projection(low, second) / np.tan(np.deg2rad(low))
-                    - projection(high, first) / np.tan(np.deg2rad(high))
-                ),
+                **corrections,
                 "motion_change_clocks_minus_15_minutes": shifted[0],
                 "motion_change_clocks_plus_15_minutes": shifted[1],
                 "meridian_altitude_minus_ephemeris": (high - (90 - np.rad2deg(LATITUDE) + noon[0]))

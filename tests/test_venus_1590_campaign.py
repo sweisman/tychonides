@@ -92,17 +92,34 @@ class VenusCampaignTests(unittest.TestCase):
         with closing(sqlite3.connect(path.as_uri() + "?mode=ro", uri=True)) as db:
             for r in read(DAWN):
                 distance = db.execute(
-                    "SELECT printed_page,unit,value_exact FROM catalogue WHERE id=?",
+                    "SELECT printed_page,quantity,subject,reference_object,role,unit,value_exact "
+                    "FROM catalogue WHERE id=?",
                     (r["distance_quantity_id"],),
                 ).fetchone()
                 self.assertEqual(
-                    (distance[0], distance[1], Fraction(distance[2])),
-                    (69, "arcsecond", seconds(r["venus_jupiter_distance"])),
+                    (*distance[:-1], Fraction(distance[-1])),
+                    (
+                        69,
+                        "angular_separation",
+                        "Venus",
+                        "Jupiter",
+                        "recorded_reading",
+                        "arcsecond",
+                        seconds(r["venus_jupiter_distance"]),
+                    ),
                 )
                 times = db.execute(
-                    """SELECT c.value_exact FROM locus_quantities l
-                    JOIN locus_quantities other ON other.locus_id=l.locus_id JOIN catalogue c ON c.id=other.quantity_id
-                    WHERE l.quantity_id=? AND c.unit='second_of_time'""",
-                    (r["distance_quantity_id"],),
+                    """SELECT c.id,c.value_exact FROM quantity_contexts qc
+                    JOIN contexts x USING (context_id,scope_id)
+                    JOIN catalogue c ON c.id=json_extract(x.value_json,'$.clock_quantity_id')
+                    WHERE qc.id=? AND json_extract(x.value_json,'$.review')='reviewed_timed_reading'
+                    AND json_extract(x.value_json,'$.clock_use')='observing_clock'
+                    AND c.quantity='recorded_clock' AND c.unit='second_of_time'
+                    AND c.id IN (SELECT b.quantity_id FROM locus_quantities a
+                                 JOIN locus_quantities b USING (locus_id) WHERE a.quantity_id=?)""",
+                    (r["distance_quantity_id"], r["distance_quantity_id"]),
+                ).fetchall()
+                self.assertEqual(
+                    [(key, Fraction(t)) for key, t in times],
+                    [(r["clock_quantity_id"], seconds(r["clock"]))],
                 )
-                self.assertIn(seconds(r["clock"]), [Fraction(t) for (t,) in times])

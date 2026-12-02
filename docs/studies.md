@@ -53,6 +53,7 @@ Where a study has no observation to measure from, its entry says so. The
 | [Two triangles for Venus](venus-triangles-1595.md) | The printed distance construction and its parallax angle | 1595 |
 | [The Copenhagen sextant and solar perigee](venus-copenhagen-1610.md) | Differential refraction across four Sun–Venus distances | 1610 |
 | [Four more nights of Venus](venus-four-nights-1590.md) | Reconstruct the March 27–30 parallax pairs from the daily instruments | 1590 |
+| [Venus parallax across eleven afternoons](venus-parallax-recovery-1590.md) | What shift could the observations reveal when the meridian quadrant or the alignment of the instruments changes? | March 1590 |
 | [The independent stellar calibration](venus-stellar-calibration-1590.md) | Measure how the ring readings changed with direction and adjustment | 1590 |
 | [Venus rising beside Jupiter](venus-jupiter-dawn-1590.md) | Test Tycho’s refraction explanation against six dawn measurements | 1590 |
 | [The morning station of Venus](venus-station-1595.md) | Use the Altair observations to bracket the reversal in longitude | 1595 |

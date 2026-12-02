@@ -111,6 +111,52 @@ class ParallaxResearchTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             rec.weights([0.1, 0.1, -0.3, -0.3], ["a", "a", "b", "b"])
 
+    def test_eleven_venus_pairs_preserve_alternatives_and_recover_injected_signal(self):
+        import numpy as np
+        import venus_parallax_recovery_1590 as venus
+
+        data, results = venus.study()
+        seven = [r for r in data if r["basis"] == "printed recap"]
+        daily = [r for r in data if r["basis"] == "daily log"]
+        self.assertEqual([r["day"] for r in seven], [4, 11, 15, 18, 19, 21, 26])
+        self.assertEqual(Counter(r["day"] for r in daily), dict.fromkeys(range(27, 31), 4))
+        lookup = {(r["late_instruments"], r["fitted_offsets"]): r for r in results}
+        self.assertEqual(len(lookup), 15)
+        self.assertAlmostEqual(
+            lookup["recap only", 0]["linear_horizontal_power80"], 666.31, delta=0.01
+        )
+        self.assertAlmostEqual(
+            lookup["recap only", 1]["linear_horizontal_power80"], 12517.74, delta=0.02
+        )
+        for r in results:
+            self.assertAlmostEqual(r["trial_power_at_linear_power80"], 0.8, delta=0.013)
+            self.assertAlmostEqual(r["trial_coverage"], 0.95, delta=0.013)
+            for field in ("dated_modern", "historical_850"):
+                self.assertAlmostEqual(
+                    r[field + "_trial_detection"], r[field + "_gaussian_detection"], delta=0.013
+                )
+        # Independent simultaneous least-squares fit with a separate zero on each side
+        # of the adjustment, allowing the four late heights to change independently.
+        for instrument in {r["instruments"] for r in daily}:
+            rows = seven + [r for r in daily if r["instruments"] == instrument]
+            x = np.asarray([[r["factor"], int(r["day"] < 16), int(r["day"] > 17)] for r in rows])
+            y = np.asarray([r["altitude_change"] - r["motion"] - r["refraction"] for r in rows])
+            fit, _, rank, _ = np.linalg.lstsq(x, y, rcond=None)
+            self.assertEqual(rank, 3)
+            record = lookup[instrument, 2]
+            self.assertEqual(record["nights"], 11)
+            self.assertAlmostEqual(fit[0], record["altitude_horizontal_fit"], delta=1e-6)
+            formal_se = venus.PAIR_SD * np.sqrt(np.linalg.inv(x.T @ x)[0, 0])
+            self.assertAlmostEqual(formal_se, record["horizontal_se"], delta=1e-6)
+        self.assertLess(lookup["portable mean", 0]["altitude_horizontal_fit"], 0)
+        self.assertGreater(
+            lookup["mural meridian and portable evening", 0]["altitude_horizontal_fit"], 0
+        )
+        self.compare_table(data, "venus-1590-parallax-design.csv", {"basis", "instruments"})
+        self.compare_table(
+            results, "venus-1590-parallax-recovery.csv", {"late_instruments", "calibration"}
+        )
+
     @unittest.skipUnless(CATALOG, "set TYCHONIDES_CATALOG to verify the source rows")
     def test_worksheet_inputs_against_catalog(self):
         import mars_parallax_worksheets as ws

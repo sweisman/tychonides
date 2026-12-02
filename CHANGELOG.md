@@ -1,5 +1,13 @@
 # Catalog releases
 
+## 1.4.9
+
+Volume XII, page 69 gives six angular separations of Venus from Jupiter on
+December 19, 1590. Each now identifies the two planets and links to the
+observing clock in the first column of its own row. The twelve entries retain
+their identifiers, printed expressions, exact values, and earlier interpretations.
+The catalog holds 711,480 quantities. [Source readings and clocks](docs/venus-jupiter-dawn-1590.md)
+
 ## 1.4.8
 
 This release supports [nine new studies and nine extensions](docs/research-plan.md#new-studies).

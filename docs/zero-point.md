@@ -166,7 +166,7 @@ table retains that date and its identification in the investigation.
 
 Run `python examples/zero_point_days.py` to reproduce both tables offline.
 Use `--select downloads/tychonides.sqlite` to extract the daily results and
-declinations from release 1.4.8. [Calculation](../examples/zero_point_days.py)
+declinations from release 1.4.9. [Calculation](../examples/zero_point_days.py)
 
 ### The nine reference stars
 

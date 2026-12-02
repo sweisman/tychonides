@@ -6,7 +6,7 @@ from pathlib import Path
 from statistics import mean
 
 from later_comets import read, separation, unit, write
-from planetary_parallax import modern, tycho
+from planetary_parallax import declination_parallax_factor, modern, tycho, venus_pair_corrections
 from refraction_tables import load
 from venus_1590_ephemeris import DAWN, HERE, MARCH, dawn_epochs, march_epochs
 from venus_copenhagen import apparent
@@ -33,11 +33,12 @@ def verify_epochs(records, expected):
                 raise ValueError(f"Venus cache key mismatch for {key}")
 
 
-def crossings():
+def crossings(cached=None):
     observations = defaultdict(dict)
     for r in read(MARCH):
         observations[r["day"]][r["phase"]] = r
-    cached = read(HERE / "venus-1590-late-ephemeris.csv")
+    if cached is None:
+        cached = read(HERE / "venus-1590-late-ephemeris.csv")
     verify_epochs(cached, march_epochs())
     coords = {(r["day"], r["phase"], r["basis"]): r for r in cached}
     result = []
@@ -94,6 +95,47 @@ def crossings():
                 )
             )
     return result
+
+
+def late_pair_terms():
+    """Return the four nightly reductions per date, using each crossing's own clock."""
+    cached = read(HERE / "venus-1590-late-ephemeris.csv")
+    nightly = {(r["day"], r["phase"]): r for r in cached if r["basis"] == "nightly"}
+    tables = load()
+    dates = defaultdict(dict)
+    for r in crossings(cached):
+        day = r["day"]
+        noon, dusk = (nightly[day, phase] for phase in ("meridian", "evening"))
+        first_jd, last_jd = float(noon["jd_ut"]), float(dusk["jd_ut"])
+        geo_high, geo_low = float(noon["geocentric_dec"]), float(dusk["geocentric_dec"])
+        topo_high, topo_low = float(noon["topocentric_dec"]), float(dusk["topocentric_dec"])
+        high, low = r["meridian_altitude_arcsec"], r["evening_altitude_arcsec"]
+        first = sphere_declination(high, "meridian", COLATITUDE)
+        second = sphere_declination(low, "evening", COLATITUDE)
+        alt_change, ring_change = second - first, r["ring_change_in_declination_arcsec"]
+        dates[int(day)][r["instruments"]] = dict(
+            meridian_altitude_arcsec=high,
+            evening_altitude_arcsec=low,
+            meridian_jd_ut=first_jd,
+            evening_jd_ut=last_jd,
+            interval_minutes=(last_jd - first_jd) * 1440,
+            change_from_altitudes=alt_change,
+            change_by_armillae=ring_change,
+            altitude_minus_armillae_change=alt_change - ring_change,
+            modern_motion=(geo_low - geo_high) * 3600,
+            modern_parallax=((topo_low - geo_low) - (topo_high - geo_high)) * 3600,
+            factor=declination_parallax_factor(geo_low, low / 3600)
+            - declination_parallax_factor(geo_high, high / 3600),
+            **venus_pair_corrections(
+                high / 3600,
+                low / 3600,
+                first / 3600,
+                second / 3600,
+                tables["Tycho", "Sun", ""],
+                tables["Tycho", "fixed stars", ""],
+            ),
+        )
+    return dict(dates)
 
 
 def calibration():

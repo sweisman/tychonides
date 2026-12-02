@@ -27,7 +27,7 @@ class ReviewedTableStudies(unittest.TestCase):
                 "CREATE TABLE metadata(key TEXT,value_json TEXT);"
                 "CREATE TABLE contexts(context_id TEXT,scope_id TEXT,value_json TEXT);"
                 "CREATE TABLE quantity_contexts(id TEXT,context_id TEXT,scope_id TEXT);"
-                """INSERT INTO metadata VALUES ('release_id','"tychonides-1.4.8"');"""
+                """INSERT INTO metadata VALUES ('release_id','"tychonides-1.4.9"');"""
                 "INSERT INTO quantity_contexts VALUES ('q','c','s');"
             )
             context = {

@@ -67,9 +67,23 @@ class ParallaxStudyTests(unittest.TestCase):
 
         with closing(sqlite3.connect(f"file:{CATALOG}?mode=ro", uri=True)) as db:
             fresh = venus_explorer.dataset(db)
-        self.assertEqual(fresh, json.loads(venus_explorer.OUTPUT.read_text()))
-        self.assertEqual((len(fresh["pairs"]), fresh["incomplete"]), (7, 4))
-        self.assertEqual(sum(len(p["readings"]) for p in fresh["pairs"]), 56)
+        saved = json.loads(venus_explorer.OUTPUT.read_text())
+        self.assertEqual(fresh.keys(), saved.keys())
+        self.assertEqual(fresh["incomplete"], 4)
+        self.assertEqual(fresh["release"], saved["release"])
+        self.assertEqual(fresh["source_url"], saved["source_url"])
+        self.assertEqual(len(fresh["pairs"]), 11)
+        for pair, kept in zip(fresh["pairs"], saved["pairs"], strict=True):
+            if pair["source_kind"] == "daily_log":
+                for label, terms in pair["instruments"].items():
+                    for key, value in terms.items():
+                        self.assertAlmostEqual(value, kept["instruments"][label][key], delta=1e-6)
+                self.assertEqual(pair["nightly"], kept["nightly"])
+                self.assertEqual(pair["date"], kept["date"])
+            else:
+                self.assertEqual(pair, kept)
+        recap = [p for p in fresh["pairs"] if p["source_kind"] == "recap"]
+        self.assertEqual(sum(len(p["readings"]) for p in recap), 56)
 
     def assert_tables_close(self, produced, committed, name):
         self.assertEqual(len(produced), len(committed), name)

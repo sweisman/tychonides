@@ -367,7 +367,7 @@ python examples/star_log_extensions.py --catalog downloads/tychonides.sqlite --o
 ## Inputs and reproduction
 
 The [selection script](../examples/meridian_stars_select.py) reads
-[Tychonides 1.4.8](https://github.com/sweisman/tychonides/releases/tag/tychonides-1.4.8)
+[Tychonides 1.4.9](https://github.com/sweisman/tychonides/releases/tag/tychonides-1.4.9)
 and writes the [178 readings](../examples/meridian-stars-altitudes.csv), the
 [readings left out](../examples/meridian-stars-excluded.csv) with the reason
 for each, and

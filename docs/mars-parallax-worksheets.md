@@ -67,6 +67,6 @@ For Regulus the recorded distance stays fixed at 44°06½′. Moving its evening
 
 ## Reproduction
 
-Run `python examples/mars_parallax_worksheets.py` from the repository root. Add `--catalog downloads/tychonides.sqlite` to verify the 94 inputs against catalog 1.4.8. The output preserves each printed comparison and its difference at higher precision than the display tables. [Source-linked inputs](../examples/mars-parallax-worksheet-inputs.csv) · [Calculation](../examples/mars_parallax_worksheets.py) · [Numerical results](figures/mars-parallax-worksheets.csv)
+Run `python examples/mars_parallax_worksheets.py` from the repository root. Add `--catalog downloads/tychonides.sqlite` to verify the 94 inputs against catalog 1.4.9. The output preserves each printed comparison and its difference at higher precision than the display tables. [Source-linked inputs](../examples/mars-parallax-worksheet-inputs.csv) · [Calculation](../examples/mars_parallax_worksheets.py) · [Numerical results](figures/mars-parallax-worksheets.csv)
 
 Run `python examples/mars_explorer.py --catalog downloads/tychonides.sqlite` to reproduce the three intervals and the alternative Regulus epoch from the cached hourly ephemeris. [Comparison calculation](../examples/mars_explorer_parallax.py)
