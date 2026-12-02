@@ -15,6 +15,10 @@ a modern ephemeris, and the table predictions Tycho printed next to them. The
 the logs.
 [*Thesaurus Observationum* III, *Opera Omnia* XII, pp. 443–460](https://arsastronomica.com/works/tycho-brahe-thesaurus-observationum-tomus-tertius/)
 
+The [measurement study](mars-1595-measurements.md) traces the plotted entries
+to the observing records, including the September 7 globe estimates and the
+October 29 calculations of opposition.
+
 ![The 1595 longitude curve and model-minus-log differences](figures/mars-1595-motion.png)
 
 The plot uses 21 longitude reductions on 16 dates, chosen from the catalog by a

@@ -1,0 +1,44 @@
+eclipse,site_or_observer,account,status,interval,input_ids,measured_seconds_exact,observed_minus_zero_s,observed_minus_modern_s,observed_minus_tycho_s
+1577-04-02,Hven,summary of the observations,included,whole,assertion-v10-654b50d7db9c0fd91157 assertion-v10-07d3b3bda15b2e39c94e,13200,528.19,496.91,-114.74
+1577-04-02,Hven,summary of the observations,included,total,assertion-v10-58b282feb5e24cfa5833 assertion-v10-b49ef9d0995de71702b1,5400,-214.60,-247.63,-889.33
+1577-04-02,Hven,times from the altitudes,included,total,assertion-v10-67a26a28a9faccca385a assertion-v10-b5204695ebcfbc0f9fa2,5180,-434.60,-467.63,-1109.33
+1578-09-15,Hven,note on the eclipse,included,whole,assertion-v10-bf848f66a6374736cb64 assertion-v10-464678bda4709b8f8148,6240,-18.01,-103.35,-1619.76
+1578-09-15,Hven,"table, by observation",included,whole,assertion-v10-b743cb55996b32c19470 assertion-v10-efb9989ec7c33a4cf39e,6300,41.99,-43.35,-1559.76
+1578-09-15,Hven,"time rectified by the star, struck out",struck out,whole,assertion-v10-2fdc73acd53ab4fbce1a assertion-v10-65e36e8142dad1a679b0,6480,221.99,136.65,-1379.76
+1580-01-31,in southern Iceland,report from Iceland,included,whole,assertion-v10-90566b344feef06a220c assertion-v10-fc1259e1dc8b556a3a56,9900,-2647.79,-2690.76,-3511.71
+1581-01-19,Hven,examination of the eclipse,included,whole,assertion-v10-904e88741df7324b3ddd assertion-v10-02bc74ad4eee2e33a450,14220,583.06,541.35,-257.09
+1581-01-19,Hven,examination of the eclipse,included,total,assertion-v10-0a786f5db5e0cf7a597e assertion-v10-da6c59e2d1493ab0eb15,4920,-197.29,-246.93,-1172.31
+1581-01-19,Hven,table of the phases,included,whole,assertion-v10-b530503fe4c3d9e507ac assertion-v10-95d2bebc220e7e7d1803,14220,583.06,541.35,-257.09
+1581-01-19,Hven,table of the phases,included,total,assertion-v10-bdab568c110c485ece5c assertion-v10-5901b2e8d2e1e686e729,5160,42.71,-6.93,-932.31
+1584-11-07,Hven,estimated interval from the observed limb,additional reduction,total,assertion-v10-8fcc18638060e6d62d06,6120,452.63,418.31,-236.63
+1584-11-07,Hven,first beginning and final end,included,whole,assertion-v10-6d75f84b3df4f8ed26bd assertion-v10-8e9ecb20f8d135e2e1ca,13680,868.07,835.31,206.62
+1584-11-07,Rostock,Brucaeus's derived times,additional reduction,whole,assertion-v10-e733f5ac931c7ed67522 assertion-v10-20ea6d861717542f9a74,13592,780.07,747.31,118.62
+1584-11-07,Rostock,Brucaeus's derived times,additional reduction,total,assertion-v10-4cf9ca4a5af06f60d3e4 assertion-v10-2031627519bf9c89adab,6008,340.63,306.31,-348.63
+1588-03-02,Hven,clock,included,total,assertion-v11-56a44f4d0f7a23b32cd3 assertion-v11-a76805f0e036158d143d,4930,-50.25,-91.10,-864.06
+1588-03-02,Hven,corrected time,included,total,assertion-v11-c7e72311075e7b0cdf04 assertion-v11-d0f416da31fdda4fa72a,4940,-40.25,-81.10,-854.06
+1642-04-14,"Boulliau, Paris",Riccioli's table,included,whole,assertion-sriccioli-astronomia-reformata-3ee268368aa1b731478d assertion-sriccioli-astronomia-reformata-5bb8cba50abbb237a0a1,13260,75.14,41.03,-626.09
+1642-04-14,"Boulliau, Paris",Riccioli's table,included,total,assertion-sriccioli-astronomia-reformata-ce945da118482a2c2ab6 assertion-sriccioli-astronomia-reformata-d6042937d21f11b3e7e6,5760,-84.39,-119.91,-811.34
+1642-04-14,"Eichstadt, Stettin",Riccioli's table,included,whole,assertion-sriccioli-astronomia-reformata-1faf47e74e529ae8f8ec assertion-sriccioli-astronomia-reformata-007e0dc6307ad299671e,13200,15.14,-18.97,-686.09
+1642-04-14,"Eichstadt, Stettin",Riccioli's table,included,total,assertion-sriccioli-astronomia-reformata-c441828a0cd2766fb0a9 assertion-sriccioli-astronomia-reformata-05bb24c68deac1aeb036,6240,395.61,360.09,-331.34
+1642-04-14,"Father Marcellus, Würzburg",Riccioli's table,included,whole,assertion-sriccioli-astronomia-reformata-7ec77e4f10955ee9f1c8 assertion-sriccioli-astronomia-reformata-3d818a8c86d70a2ebf99,14340,1155.14,1121.03,453.91
+1642-04-14,"Father Marcellus, Würzburg",Riccioli's table,included,total,assertion-sriccioli-astronomia-reformata-7a5a19477a7aa5b17309 assertion-sriccioli-astronomia-reformata-ee6b0d86a1415cd52d19,4800,-1044.39,-1079.91,-1771.34
+1642-04-14,"Father Viva, Ingolstadt",Riccioli's table,included,whole,assertion-sriccioli-astronomia-reformata-6c694cbd43b0fc15d062 assertion-sriccioli-astronomia-reformata-349beee595e5c359165e,13440,255.14,221.03,-446.09
+1642-04-14,"Father Viva, Ingolstadt",Riccioli's table,included,total,assertion-sriccioli-astronomia-reformata-cf64679eb0e017205c13 assertion-sriccioli-astronomia-reformata-c903372ced0eeaacc76d,5880,35.61,0.09,-691.34
+1642-04-14,"Fathers Curtz and Arzet, Eichstätt",Riccioli's table,included,whole,assertion-sriccioli-astronomia-reformata-665573ff64ed925ebe85 assertion-sriccioli-astronomia-reformata-97b31d40892325bdb3df,13680,495.14,461.03,-206.09
+1642-04-14,"Fathers Curtz and Arzet, Eichstätt",Riccioli's table,included,total,assertion-sriccioli-astronomia-reformata-9563323fbc8ffc03d8f0 assertion-sriccioli-astronomia-reformata-3c0257e23cb410f13c28,5460,-384.39,-419.91,-1111.34
+1642-04-14,"Fournier, Paris",Riccioli's table,included,whole,assertion-sriccioli-astronomia-reformata-a785b73578d7997c04e0 assertion-sriccioli-astronomia-reformata-e7ae5f6e9eb6b589c1e9,13320,135.14,101.03,-566.09
+1642-04-14,"Fournier, Paris",Riccioli's table,included,total,assertion-sriccioli-astronomia-reformata-39ba355a5e7de06ad85c assertion-sriccioli-astronomia-reformata-713e51a91b2c38238faf,5760,-84.39,-119.91,-811.34
+1642-04-14,"Gassendi, Paris",Riccioli's table,included,whole,assertion-sriccioli-astronomia-reformata-1c5085e3cbf7e2f4d9ae assertion-sriccioli-astronomia-reformata-4f6a84d3a15e5e40d1b9,13080,-104.86,-138.97,-806.09
+1642-04-14,"Gassendi, Paris",Riccioli's table,included,total,assertion-sriccioli-astronomia-reformata-060930073ed596a58510 assertion-sriccioli-astronomia-reformata-185ecf7a4bea98983ee1,5760,-84.39,-119.91,-811.34
+1642-04-14,"Hevelius, Danzig",Riccioli's table,included,whole,assertion-sriccioli-astronomia-reformata-bf005a6bb32e1b3e2d9d assertion-sriccioli-astronomia-reformata-5074199bab76043cf351,13310,125.14,91.03,-576.09
+1642-04-14,"Hevelius, Danzig",Riccioli's table,included,total,assertion-sriccioli-astronomia-reformata-ceed576d70e4b2753636 assertion-sriccioli-astronomia-reformata-4a8b83636d620e0dfdee,5480,-364.39,-399.91,-1091.34
+1642-04-14,"Jesuit fathers, Paderborn",Riccioli's table,included,whole,assertion-sriccioli-astronomia-reformata-b0d0ffc9afa63635bf7a assertion-sriccioli-astronomia-reformata-e5cd6b9089e489862b40,14220,1035.14,1001.03,333.91
+1642-04-14,"Jesuit fathers, Paderborn",Riccioli's table,included,total,assertion-sriccioli-astronomia-reformata-cfd53c5645bee874ce84 assertion-sriccioli-astronomia-reformata-a9c1a852ba6ba1e80a40,6000,155.61,120.09,-571.34
+1642-04-14,"Renieri, Pisa",Riccioli's table,queried end,whole,assertion-sriccioli-astronomia-reformata-9ad657237cde07216ba8 assertion-sriccioli-astronomia-reformata-5482c23124ccbf2895a2,10094,-3090.86,-3124.97,-3792.09
+1642-04-14,"Riccioli and Grimaldi, Bologna",Riccioli's table,included,whole,assertion-sriccioli-astronomia-reformata-ff3fcc1d4484cfdb759b assertion-sriccioli-astronomia-reformata-755d11b3f35d9b01f7e4,13950,765.14,731.03,63.91
+1642-04-14,"Riccioli and Grimaldi, Bologna",Riccioli's table,included,total,assertion-sriccioli-astronomia-reformata-77b8cf57b1a06bd7c780 assertion-sriccioli-astronomia-reformata-ea458308b5e963378cbd,6260,415.61,380.09,-311.34
+1642-04-14,"Unnamed observer, Leiden",Riccioli's table,included,whole,assertion-sriccioli-astronomia-reformata-27cf2fcea690f43b8a45 assertion-sriccioli-astronomia-reformata-b348f04437020c9c326e,14538,1353.14,1319.03,651.91
+1642-04-14,"V. M. Grimaldi, Mantua",Riccioli's table,included,whole,assertion-sriccioli-astronomia-reformata-791f4f58296858d1550d assertion-sriccioli-astronomia-reformata-75e9cb23f51a5415ce1d,13590,405.14,371.03,-296.09
+1642-04-14,"V. M. Grimaldi, Mantua",Riccioli's table,included,total,assertion-sriccioli-astronomia-reformata-1721ff884ece073b1219 assertion-sriccioli-astronomia-reformata-c5dcb3c1939160710bee,10785/2,-451.89,-487.41,-1178.84
+1642-04-14,"Wendelin, Herk",Riccioli's table,included,whole,assertion-sriccioli-astronomia-reformata-abd7adb378ca74ea3bcf assertion-sriccioli-astronomia-reformata-57b086d49f4b8cc8b9d0,13080,-104.86,-138.97,-806.09
+1642-04-14,"Wendelin, Herk",Riccioli's table,included,total,assertion-sriccioli-astronomia-reformata-039313683a11cbf25604 assertion-sriccioli-astronomia-reformata-9d4c2e035199be2285cb,5040,-804.39,-839.91,-1531.34

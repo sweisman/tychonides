@@ -1,0 +1,10 @@
+start_row,end_row,start_quantity_id,end_quantity_id,end_date_basis,tabulated_interval_days,gear_interval_days,table_minus_gear_days
+I,II,assertion-slongomontanus-astronomia-danica-e8fbf701a9aab3e0b896,assertion-slongomontanus-astronomia-danica-566f16ce96bc9acc9b8d,printed date,770.104167,780.518219,-10.414053
+II,III,assertion-slongomontanus-astronomia-danica-566f16ce96bc9acc9b8d,assertion-slongomontanus-astronomia-danica-73d95e680b5db4a4d0db,printed date,764.635417,780.518219,-15.882803
+III,IV,assertion-slongomontanus-astronomia-danica-73d95e680b5db4a4d0db,assertion-slongomontanus-astronomia-danica-bdce9fceee3429048644,printed date,764.503472,780.518219,-16.014747
+IV,V,assertion-slongomontanus-astronomia-danica-bdce9fceee3429048644,assertion-slongomontanus-astronomia-danica-ef676426fcf8344b6577,printed date,769.958333,780.518219,-10.559886
+V,VI,assertion-slongomontanus-astronomia-danica-ef676426fcf8344b6577,assertion-slongomontanus-astronomia-danica-712560d5b87cf35eec26,printed date,785.059028,780.518219,4.540809
+VI,VII,assertion-slongomontanus-astronomia-danica-712560d5b87cf35eec26,assertion-slongomontanus-astronomia-danica-c7630523e7133d26f25f,printed date,809.406250,780.518219,28.888031
+VII,VIII,assertion-slongomontanus-astronomia-danica-c7630523e7133d26f25f,assertion-slongomontanus-astronomia-danica-2c7bb844ada08d4199bb,printed date,796.298611,780.518219,15.780392
+VIII,IX,assertion-slongomontanus-astronomia-danica-2c7bb844ada08d4199bb,assertion-slongomontanus-astronomia-danica-9c436c9be4542f7db165,printed date,774.638889,780.518219,-5.879330
+IX,X,assertion-slongomontanus-astronomia-danica-9c436c9be4542f7db165,assertion-slongomontanus-astronomia-danica-962767f29c705c6ebe0c,month from the mean-longitude column,765.916667,780.518219,-14.601553

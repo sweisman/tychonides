@@ -15,6 +15,10 @@ Where a study has no observation to measure from, its entry says so. The
 
 | Study | Subject | Period |
 | --- | --- | --- |
+| [Solar parallax and lunar eclipse duration](eclipse-contact-times.md) | How the solar angle changes the contacts on ten nights, compared with the recorded durations | 1577–1642 |
+| [Mars’s individual measurements in 1595](mars-1595-measurements.md) | Which star distances, clocks, and reductions underlie the published longitude track? | 1595 |
+| [Ursus’s astronomical construction](ursus.md) | Worked calculations and the information needed to predict a dated position of Mars | 1588 |
+| [Annual aberration in the meridian readings](stellar-aberration.md) | What seasonal shift can the same stars and instruments distinguish? | Tycho’s Hven observations |
 | [Tycho’s 51″ annual precession](precession.md) | The advance of Spica and Regulus between the observers Tycho cites | Antiquity to 1585 |
 | [The Moon’s apparent diameter](lunar-diameter.md) | Instrument readings, horn declinations, and published diameters | 1570–1587 |
 | [Longomontanus’s table of places](geographical-places.md) | Geographical latitude, longitude, and time relative to Copenhagen for 184 places | 1622 |

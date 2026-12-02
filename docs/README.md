@@ -55,6 +55,8 @@ the extraction pipeline.
 | [Azimuth circles and clocks](azimuth-clocks.md) | Solar, lunar, stellar, and planetary measurements that constrain instrument zeros and observing times. |
 | [Longomontanus’s 778 stars](longomontanus-stars.md) | Match the entries in both historical catalogs and compare the directions and magnitude classes. |
 | [Mars reverses direction in 1595](mars-apparent-motion.md) | Four orbital geometries, Tycho’s Mars reductions, and reproducible figures and residuals. |
+| [The measurements behind Mars’s 1595 track](mars-1595-measurements.md) | Trace the dated longitudes back to the star distances, clocks, and instruments in the observing log. |
+| [Ursus’s astronomical construction](ursus.md) | Follow a worked calculation and examine what his text and diagram specify for Mars. |
 | [Mars at the oppositions of 1580 to 1600](mars-oppositions.md) | A modern ephemeris, three historical constructions, and the table predictions printed in the logs, each measured from Tycho’s longitudes. |
 | [From star distances to the oppositions of Mars](mars-opposition-reductions.md) | Three stellar reductions and ten oppositions reconstructed from the logs and Longomontanus’s solar theory. |
 | [The Mars opposition of 1600](mars-1600.md) | Read the Bohemian and Frisian date headings and compare the observations with the printed predictions. |
@@ -72,6 +74,7 @@ the extraction pipeline.
 | [The two horizons in Mästlin’s eclipse](maestlin-eclipse.md) | Compare the two reported altitudes with the airless sky at Tübingen and account for the mountain skylines. |
 | [The Moon’s variation](lunar-inequalities.md) | Reconstruct Tycho’s lunar longitude for August 1587 and compare ten timed places in December 1594. |
 | [The Earth’s shadow measured in lunar eclipses](eclipse-shadow.md) | The shadow from Tycho’s listed eclipse magnitudes, from the eclipses timed in his logs, and from the timings of the eclipse of 1642, beside his table and the modern shadow. |
+| [Solar parallax and lunar eclipse duration](eclipse-contact-times.md) | Vary the solar distance on ten lunar tracks and compare the changes in contact time with the observers’ durations. |
 | [The equation of time in Tycho’s eclipses of the Moon](equation-of-time.md) | The hours Tycho printed for 21 eclipses of the Moon and the phases timed in his logs beside the modern moments, his table of the equation of time beside the modern one, and the rule of his second table, which Longomontanus adopts, tested on the eclipses. |
 | [The obliquity of the ecliptic from Pytheas to Riccioli](obliquity-history.md) | The obliquities in Riccioli’s table of authors beside the modern obliquity of each year, with his corrections. |
 | [Historical refraction tables against modern refraction](refraction-tables.md) | Tycho’s solar, lunar, and stellar tables in three books, and Riccioli’s seasonal tables beside a modern formula. |
@@ -84,6 +87,7 @@ the extraction pipeline.
 | [Mars from Kassel and from Uraniborg](mars-kassel.md) | Jost Bürgi’s distances of Mars from fixed stars at Kassel beside Tycho’s on the same nights of 1593 and 1595. |
 | [The Moon’s parallax in Tycho’s altitudes](moon-parallax.md) | The altitudes of the Moon that Tycho’s logs take at a stated azimuth, the parallax they show, and the distances of his table of the Moon beside a modern ephemeris. |
 | [The stars on the meridian in Tycho’s logs](meridian-stars.md) | The meridian altitudes of named stars in Tycho’s logs beside their modern places and beside the Sun’s noon altitudes, with the latitude they give and Tycho’s place of Spica. |
+| [Annual aberration in the meridian readings](stellar-aberration.md) | Compare seasonal changes for the same star and instrument and measure the effect of calibration on the result. |
 | [Distances between fixed stars](star-distances.md) | Tycho’s sextant distances between named stars, in his logs and as printed for his reference stars, beside modern distances and the least refraction. |
 | [The zero point of Tycho’s star catalog](zero-point.md) | His right ascension of the bright star of Aries, the fifteen investigations behind it, the Sun he used in them, and his nine reference stars and their circuits, beside modern places. |
 | [The new star of 1572](new-star.md) | Tycho’s distances from the new star to the stars of Cassiopeia beside the center of its remnant, the place they give, the parallax that dated altitudes allow, and his table of parallaxes. |

@@ -192,13 +192,15 @@ def nutation(jd):
     return float(longitude), float(obliquity)
 
 
-def declination(star, jd):
+def declination(star, jd, *, aberration=True):
     """Apparent declination of a star in degrees on the equator of a date.
 
     The place is carried by its proper motion, precessed, and displaced by
-    annual aberration and by nutation.
+    annual aberration and by nutation. Disable aberration to isolate its
+    contribution while keeping the other corrections identical.
     """
-    seen = base.of_date(base.star_direction(star, jd), jd)
+    direction = base.star_direction(star, jd)
+    seen = base.of_date(direction, jd) if aberration else base.precession(jd) @ direction
     ascension = np.arctan2(seen[1], seen[0])
     longitude, obliquity = nutation(jd)
     tilt = np.deg2rad(23.4392911 - 0.0130042 * (jd - J2000) / 36525)

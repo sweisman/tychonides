@@ -1,0 +1,16 @@
+date,hip,first_instrument,second_instrument,first_ids,second_ids,difference_arcsec
+1586-11-08,49669,mural quadrant,revolving quadrant,assertion-v11-ae1c86ab89e8fa5bacd5,assertion-v11-4a5ac41881049796263a,-75.0391533
+1587-01-27,65474,Tychonic quadrant,revolving quadrant,assertion-v11-63a60eb0820b6da5d65b,assertion-v11-49def68e779657d05c62,-35.0549472
+1587-05-05,65474,Tychonic quadrant,revolving quadrant,assertion-v11-9336e3a05ed9d4fb27ab,assertion-v11-8fe4fdcbc31d22b35ccf,-5.0078472
+1587-05-06,65474,Tychonic quadrant,revolving quadrant,assertion-v11-a8440cb5c3de8bea5021,assertion-v11-494164bc1b8b65cc22bb,-10.0156953
+1588-02-20,65474,revolving quadrant,steel quadrant,assertion-v11-4684229683f4b93e3fe2,assertion-v11-7602e4b5b56e25f92b04,-5.0078504
+1588-02-25,49669,mural quadrant,revolving quadrant,assertion-v11-f4a4af512a7041711c81,assertion-v11-2ea5367746eb3c538d73,0.0000000
+1588-12-18,65474,revolving quadrant,steel quadrant,assertion-v11-2007bd8b92efb14b0171,assertion-v11-3008ed53ec0b9673137b,-45.0706464
+1589-01-07,65474,revolving quadrant,steel quadrant,assertion-v11-44f7a03689319bbb8f14,assertion-v11-9194d2b7e319de86bf90,-10.0157016
+1589-02-12,65474,revolving quadrant,steel quadrant,assertion-v11-f840b7726596eb0530a4,assertion-v11-11e73c6cb19bdb4512f8,-45.0706606
+1589-03-15,49669,mural quadrant,revolving quadrant,assertion-v11-7a9ac0cf5a767f02ebe7,assertion-v11-c08cc116f787421902f0,30.0156725
+1589-04-23,65474,revolving quadrant,steel quadrant,assertion-v11-7c2084d507af611d7b7c,assertion-v11-8e2aeba646389cd3df52,-10.0157047
+1590-01-05,65474,revolving quadrant,steel quadrant,assertion-v12-f0596da227e61aee9f8d,assertion-v12-8ae4d6f23315410fd85a,-20.0314000
+1591-04-27,65474,revolving quadrant,steel quadrant,assertion-v12-9c2f65c14439d6d9483d,assertion-v12-f00a08ad4219fb41f4fd,30.0471806
+1591-04-29,65474,revolving quadrant,steel quadrant,assertion-v12-aa26dd3aff363fa2bc6b,assertion-v12-b9f2e0e63acb8bc12194,-10.0157205
+1591-04-30,65474,revolving quadrant,steel quadrant,assertion-v12-a4046f40748f016f7a68,assertion-v12-58d7b4610d7248521005,-40.0628442

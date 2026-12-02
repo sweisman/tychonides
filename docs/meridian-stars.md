@@ -11,6 +11,10 @@ ones that Tycho’s noon heights of the Sun show, and what they do to his
 latitude and to his place for Spica. The
 [plain-language guide](plain-language.md) explains the terms.
 
+The [annual aberration study](stellar-aberration.md) follows the same stars on
+the same instruments across seasons and tests how a change in the instrument
+zero affects the inferred shift.
+
 The study starts from the altitudes of fixed stars in the logs, volumes X to
 XIII of the *Opera Omnia*. Of 1,509 exact altitudes under fixed-star subjects,
 428 stand under a heading that puts the star on the meridian. The Hven sample

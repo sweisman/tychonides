@@ -18,13 +18,13 @@ assumptions and uncertainty, without passing judgment on the author or model.
 | --- | --- |
 | Observation catalog | Source-linked measurements and calculations from [Tycho’s four logs](data-sources.md#full-log-coverage), seven supplementary historical books, and modern optical collections. |
 | Mars apparent motion and geometry | [The 1595 retrograde passage](mars-apparent-motion.md) compares 21 reductions on 16 dates with four model geometries and a modern ephemeris, including station dates, retrograde span, and model-relative distances. [The oppositions of 1580 to 1600](mars-oppositions.md) repeat the comparison under the same rules. |
-| Historical model comparison | The 1595 study includes a geometry comparison at a common opposition longitude. [Every table and ephemeris prediction printed in the logs](printed-predictions.md) is compared with the log and a modern ephemeris. Extend to independently reconstructed historical ephemerides and Ursus’s formulation where the sources permit. |
+| Historical model comparison | The 1595 study includes a geometry comparison at a common opposition longitude. [Every table and ephemeris prediction printed in the logs](printed-predictions.md) is compared with the log and a modern ephemeris. [Ursus’s construction](ursus.md) examines which quantities his text and instrument supply for a dated prediction. |
 | Interactive visualization | Linked views of planetary geometry, observed directions, predictions and residuals. |
 | Kepler and opposition tables | [Three stellar reductions and ten oppositions](mars-opposition-reductions.md) trace measured star distances, the log’s mean Sun, and the true Sun in Longomontanus’s table. |
 | Mars, Jupiter, and Saturn parallax | [Historically recorded and modern corrections](planetary-parallax-comparisons.md), with diurnal-parallax sensitivity and orbital triangulation as separate research questions. |
 | Mercury and Venus parallax | [Historical reductions and the 1590 Venus experiment](mercury-venus-parallax.md), with historical and modern distance and refraction assumptions. |
 | Accuracy and refraction | [The printed refraction tables](refraction-tables.md) of Tycho, Longomontanus, and Riccioli are compared at their stated altitudes. The [1589 solstice study](refraction-solstice.md) repeats Tycho’s procedure on the log and compares Riccioli’s and Cassini’s reductions. [Planetary correction comparisons](planetary-parallax-comparisons.md) vary distance and refraction independently. Extend to calibrated observing sessions and quantify instrument, timing, and atmospheric effects. |
-| Stellar aberration | Test whether dated terrestrial stellar observations and their calibration records permit an independent determination of annual aberration, with refraction, instrument and seasonal effects evaluated separately. Mean catalog positions and corrections already applied retain their distinct roles. |
+| Stellar aberration | [Meridian observations on different dates](stellar-aberration.md) test how much of the annual shift can be distinguished from a seasonal change in calibration when the star and instrument are held fixed. |
 | Other planets and records | Planetary, lunar, cometary and stellar observations within the same source-based approach. |
 
 The [status page](status.md) records where each objective and milestone stands.
@@ -39,11 +39,11 @@ The [status page](status.md) records where each objective and milestone stands.
 | Parallax feasibility | [Recovery experiments for Mars and Venus at the recorded epochs](planetary-parallax-recovery.md) | Report zero-signal false positives, recovery bias, uncertainty coverage, detectable range and confounding effects. A useful bound or sensitivity limit completes this milestone; a positive detection is not required. |
 | Scientific visualization | Interactive views of the accepted calculations | A selected point resolves to the same observation, interpretation, prediction and residual as the analysis export. |
 
-The 1595 study provides a reproducible date-level comparison with source-linked
-inputs, figures, and numerical residuals. Measurement-level comparisons require
-justified observing times, instrument and site evidence, and correction states.
-Historical reconstruction and targeted source extraction can proceed alongside
-that work.
+The original 1595 study compares the reduced longitudes by date. The
+[measurement study](mars-1595-measurements.md) follows the 21 entries back
+to the distances and clocks given in the logs. The
+[eclipse contact study](eclipse-contact-times.md) uses the timings in Tycho’s
+logs and Riccioli’s table to put the effect of solar parallax in seconds.
 
 For Mars, the [opposition reconstructions](mars-opposition-reductions.md) and
 [six parallax reductions](mars-parallax-worksheets.md) follow the calculations

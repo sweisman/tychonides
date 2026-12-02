@@ -1,0 +1,26 @@
+field,quantity_id,printed_page,quantity,expression,unit,value_exact
+year,assertion-sursus-fundamentum-astronomicum-a8cc3494446a50adc879,38,clock_elapsed_time,365 97/400 days,second_of_time,31556952
+mars_156,assertion-sursus-fundamentum-astronomicum-ea04b3ba5db7740e8b9b,40,source_scalar,156,source_scalar,156
+mars_73,assertion-sursus-fundamentum-astronomicum-900401cb62adbb90b385,40,source_scalar,73,source_scalar,73
+hesse_numerals,assertion-sursus-fundamentum-astronomicum-6cc0c197284a41ce8fa2,35,right_ascension,63° 1[?]′,arcsecond,
+hesse_words,assertion-sursus-fundamentum-astronomicum-94ae7bb3ddaf2999aab5,35,right_ascension,"sixty-three degrees, with a sixth",arcsecond,227400
+sun_ra,assertion-sbrahe-progymnasmata-erara-61dc2cf9891f51f9158c,157,right_ascension,348° 47′ 30″,arcsecond,1255650
+sun_south_dec,assertion-sbrahe-progymnasmata-erara-542a46ee260b1948bde6,157,declination,4° 52¼′,arcsecond,17535
+venus_day_dec,assertion-sbrahe-progymnasmata-erara-d346d42f8b1c84aa1691,157,declination,15° 21⅔′,arcsecond,55300
+sun_venus_distance,assertion-sbrahe-progymnasmata-erara-821e71a636824893ad00,157,angular_separation,46° 10½′,arcsecond,166230
+day_difference,assertion-sbrahe-progymnasmata-erara-bbbf14f10c288b322725,158,right_ascension_difference,41° 54′ 58″,arcsecond,150898
+day_parallax,assertion-sbrahe-progymnasmata-erara-aee9dbf96730847dccf3,159,parallax_angle,0° 0′ 32″,arcsecond,32
+day_refraction,assertion-sbrahe-progymnasmata-erara-e31476f0316d56d3b147,159,refraction_angle,0° 0′ 30″,arcsecond,30
+venus_motion,assertion-sbrahe-progymnasmata-erara-970f021aa15dc6ff1457,159,calculation_angle,0° 8′ 18″,arcsecond,498
+night_parallax,assertion-sbrahe-progymnasmata-erara-d26a11ffa9a54740c52d,159,parallax_angle,0° 2′ 7″,arcsecond,127
+venus_day_apparent,assertion-sbrahe-progymnasmata-erara-08ce3a3c3015040e7e69,159,right_ascension,30° 42′ 28″,arcsecond,110548
+venus_day_true,assertion-sbrahe-progymnasmata-erara-aab8da3e02f0e11cff5a,159,right_ascension,30° 43′ 30″,arcsecond,110610
+venus_night_true,assertion-sbrahe-progymnasmata-erara-5118ffbff1bdd3d51802,159,right_ascension,30° 51′ 48″,arcsecond,111108
+venus_night_apparent,assertion-sbrahe-progymnasmata-erara-e23a4fe524c66194c9c6,159,right_ascension,30° 49′ 41″,arcsecond,110981
+venus_night_polar_distance,assertion-sbrahe-progymnasmata-erara-d5cfbf1b0c66261a3dfa,159,calculation_angle,74° 34⅚′,arcsecond,268490
+venus_night_dec_prose,assertion-sbrahe-progymnasmata-erara-22f56276db8fc5f2be54,159,declination,15° 25⅛′,arcsecond,
+venus_star_distance,assertion-sbrahe-progymnasmata-erara-918beb71adba044aa2c5,159,angular_separation,30° 59′,arcsecond,111540
+star_dec,assertion-sbrahe-progymnasmata-erara-5e395890604dbae37232,159,declination,15° 36′,arcsecond,56160
+night_difference,assertion-sbrahe-progymnasmata-erara-fa560ad890ecdc464103,159,right_ascension_difference,32° 11′ 6″,arcsecond,115866
+star_1582,assertion-sbrahe-progymnasmata-erara-34157f899a998d387995,159,right_ascension,63° 0′ 47″,arcsecond,226847
+star_end1585,assertion-sbrahe-progymnasmata-erara-c858750efd688afd0a64,204,right_ascension,63° 3¾′,arcsecond,227025

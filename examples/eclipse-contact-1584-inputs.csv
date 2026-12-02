@@ -1,0 +1,6 @@
+site,series,phase,id,printed_page,expression,hours,minutes,seconds
+Hven,estimated interval from the observed limb,total_duration,assertion-v10-8fcc18638060e6d62d06,310,H. 1 M. 42,1,42,0
+Rostock,Brucaeus's derived times,beginning,assertion-v10-e733f5ac931c7ed67522,313,11 8′32″,11,8,32
+Rostock,Brucaeus's derived times,immersion,assertion-v10-4cf9ca4a5af06f60d3e4,313,H. 12 11 44,12,11,44
+Rostock,Brucaeus's derived times,emersion,assertion-v10-2031627519bf9c89adab,313,1 51 52,1,51,52
+Rostock,Brucaeus's derived times,end,assertion-v10-20ea6d861717542f9a74,313,2 55 4,2,55,4

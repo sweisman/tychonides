@@ -25,11 +25,12 @@ aberration was already applied or entered through calibration before selecting a
 analysis subset. The availability of a book does not establish that its reductions
 permit an independent determination.
 
-Published mean stellar positions do not supply an individual seasonal observing
-sequence. Planetary positions and mean stellar catalogs retain their own uses and
-reduction dependencies. The [research plan](research-plan.md) places the study
-alongside the other planned analyses; the [ingestion queue](data-sources.md#planned-ingestions)
-lists the source acquisitions it may draw on.
+At Hven, 41 dated altitudes of Spica and Regulus allow a seasonal comparison
+with the same star and quadrant. The expected variation in altitude across
+the available dates ranges from 5.7″ to 9.6″ per series. A seasonal change in
+instrument zero can account for a shift of this size. The [aberration study](stellar-aberration.md)
+gives the readings and calibration tests. The [ingestion queue](data-sources.md#planned-ingestions)
+lists the later observing books.
 
 ## Mars parallax and stellar refraction experiments, 1587
 
@@ -460,11 +461,10 @@ values and inferred distances are not modern reference values or new detections.
 
 Chapter V, *On the Observation of the Motions of the Planets*, its astronomical
 theses and the *Explanation of the Diagram of the Hypotheses* define a separate
-model-comparison source. The text explicitly combines a stationary terrestrial
-location with daily terrestrial rotation. Record that formulation, its diagram,
-motions and scale assumptions rather than treating “Ursine” as an interchangeable
-label for every Tychonic construction. Establish whether the available parameters
-fully specify numerical Mars predictions before implementing a model.
+model-comparison source. The text combines a fixed terrestrial location with
+daily terrestrial rotation. The [Ursus study](ursus.md) reconstructs the Mars
+gear ratio and its opposition interval. Dated longitudes also require initial
+settings and an arm length that the text leaves unspecified.
 
 Chapters II–IV supply sine construction, spherical and plane triangle solutions,
 and stellar coordinate reductions. These support reconstruction of historical

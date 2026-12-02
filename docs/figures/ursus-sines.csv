@@ -1,0 +1,4 @@
+target_degrees,left_degrees,operation,right_degrees,reconstructed_sine,direct_sine
+27,87,-,33,0.453990499740,0.453990499740
+54,66,-,6,0.809016994375,0.809016994375
+66,54,+,6,0.913545457643,0.913545457643

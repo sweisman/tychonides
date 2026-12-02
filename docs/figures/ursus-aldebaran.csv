@@ -1,0 +1,8 @@
+field,computed_arcseconds,tycho_printed_arcseconds,computed_minus_printed_arcseconds
+day_difference,150897.4124,150898,-0.5876
+venus_day_apparent,110547.4124,110548,-0.5876
+venus_day_true,110609.4124,110610,-0.5876
+venus_night_true,111107.4124,111108,-0.5876
+venus_night_apparent,110980.4124,110981,-0.5876
+night_difference,115865.4879,115866,-0.5121
+star_1582,226845.9003,226847,-1.0997

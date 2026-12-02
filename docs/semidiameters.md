@@ -254,16 +254,16 @@ would otherwise read as solar parallax. An eclipse in which the Moon misses the 
 no edge and cannot serve.
 
 The [study of the shadow in observed eclipses](eclipse-shadow.md) measures
-the radius from the digits that Tycho lists for four eclipses and from the
-timings of the eclipse of 1642. Tycho’s logs also record lunar eclipses, and
-the catalog holds the phases of those he timed. That study does not yet use
-them.
+the radius from the digits Tycho lists, from the phases timed in his logs,
+and from the observations Riccioli collected for 1642. The [contact-time
+study](eclipse-contact-times.md) holds each lunar track fixed to show how
+many seconds of the passage depend on the adopted solar parallax.
 
 ## Limits
 
 - **Printed values only.** This study shows what the tables assume. The
-  [study of observed eclipses](eclipse-shadow.md) measures the shadow in four
-  eclipses that Tycho lists and in one that Riccioli reports.
+  [study of observed eclipses](eclipse-shadow.md) measures the shadow from
+  historical magnitudes and timings.
 - **The Moon’s parallaxes are computed from the printed distances.** The same
   table prints parallaxes, which the catalog holds without a unit. They agree
   with the computed ones at the most remote and mean distances. At the nearest

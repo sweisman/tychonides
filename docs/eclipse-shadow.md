@@ -238,6 +238,10 @@ shadow gives 3 hours 48 minutes and 1 hour 26.
 
 ## What the shadow says about the Sun’s parallax
 
+The [contact-time study](eclipse-contact-times.md) holds each of the ten lunar
+tracks fixed and changes only the solar parallax. It gives the resulting
+change in seconds at the beginning and end of each eclipse and of totality.
+
 The radius of the shadow’s cone at the Moon is the Moon’s horizontal parallax,
 plus the Sun’s, less the Sun’s semidiameter. With the Moon and the Sun taken
 from the modern ephemeris, a measured shadow gives the Sun’s parallax
@@ -295,9 +299,10 @@ atmosphere. The digits give 39′ 43″.
   account is read from the page and declared in the selection script.
 - **The report from Iceland.** Its length is 45 minutes shorter than the
   modern one. The study has not examined how the report was made.
-- **Phases not yet recorded.** A second account of the eclipse of 1584 times
-  its total phase (*Opera Omnia* X, p. 313). The catalog holds those times as
-  printed expressions with no phase, and the study does not use them.
+- **Additional 1584 reductions.** The figures above use the original phase
+  selection. The [contact-time comparison](eclipse-contact-times.md#what-could-an-observer-time)
+  follows the separately printed Hven duration and Brucaeus’s Rostock times
+  on pp. 310 and 313.
 
 ## Inputs and reproduction
 

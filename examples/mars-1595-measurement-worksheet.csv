@@ -1,0 +1,183 @@
+longitude_id,field,quantity_id,printed_page,quantity,subject,reference_object,role,expression,value_exact,unit
+assertion-v12-0e7a226dafa92c0715fd,dec_low,assertion-v12-38a7ed338c9f8d288d7f,444,declination,Mars,,recorded_coordinate,17° 31½′,63090,arcsecond
+assertion-v12-0e7a226dafa92c0715fd,dec_high,assertion-v12-e77a4f5f710012397a12,444,declination,Mars,,repeated_reading,17° 31⅔′,63100,arcsecond
+assertion-v12-0e7a226dafa92c0715fd,Ari.ra,assertion-v12-3dad23204067bf9e4fbd,453,right_ascension,bright star of Aries,,historical_input,26° 8′ 50″,94130,arcsecond
+assertion-v12-0e7a226dafa92c0715fd,Ari.dec,assertion-v12-2d537a0f7375c3b0f6f1,453,declination,bright star of Aries,,historical_input,21° 31′ 30″,77490,arcsecond
+assertion-v12-0e7a226dafa92c0715fd,Gem.ra,assertion-v12-02519184e8df8bca87dd,453,right_ascension,bright foot of Gemini,,historical_input,93° 33′ 20″,336800,arcsecond
+assertion-v12-0e7a226dafa92c0715fd,Gem.dec,assertion-v12-fb42803c3036e3f17fb2,453,declination,bright foot of Gemini,,historical_input,16° 40½′,60030,arcsecond
+assertion-v12-059112b0c0b9680ae17c,ra,assertion-v12-1d4baac8590d24c80156,445,right_ascension,Mars,,historical_input,54° 8′,194880,arcsecond
+assertion-v12-059112b0c0b9680ae17c,dec,assertion-v12-043e1c522f90cb380253,445,declination,Mars,,historical_input,17 57,64620,arcsecond
+assertion-v12-059112b0c0b9680ae17c,co_mars,assertion-v12-e3abb86afaf340f00316,445,calculation_angle,Mars calculation,,historical_input,72 2½,259350,arcsecond
+assertion-v12-059112b0c0b9680ae17c,Ori.co,assertion-v12-d4cf5b8eadef77697943,445,calculation_angle,Mars calculation,,historical_input,82 45,297900,arcsecond
+assertion-v12-059112b0c0b9680ae17c,Ori.ra,assertion-v12-6cbc69a73ffb17d59bff,445,right_ascension,bright shoulder of Orion,,historical_input,83° 22′,300120,arcsecond
+assertion-v12-059112b0c0b9680ae17c,Ori.distance,assertion-v12-2ed38a71833f2d5f7dac,445,calculation_angle,Mars calculation,,historical_input,30 19½,109170,arcsecond
+assertion-v12-059112b0c0b9680ae17c,Ori.result,assertion-v12-0dacc079c22a1f7d8bc4,445,right_ascension,Mars,,reduction,54° 14′,195240,arcsecond
+assertion-v12-059112b0c0b9680ae17c,Ari.co,assertion-v12-de055aae816f2538ae0a,445,calculation_angle,Mars calculation,,historical_input,68 29,246540,arcsecond
+assertion-v12-059112b0c0b9680ae17c,Ari.ra,assertion-v12-728e6e0a3bb223033abf,445,right_ascension,bright star of Aries,,historical_input,26° 9′,94140,arcsecond
+assertion-v12-059112b0c0b9680ae17c,Ari.distance,assertion-v12-c4a709852638861a9b1f,445,calculation_angle,Mars calculation,,historical_input,26 30,95400,arcsecond
+assertion-v12-059112b0c0b9680ae17c,Ari.result,assertion-v12-688dc9deff915e7f1029,445,right_ascension,Mars,,reduction,54 5,194700,arcsecond
+assertion-v12-f9c426621027d177597c,dec_low,assertion-v12-2d49fac1954b3867bdc6,445,declination,Mars,,recorded_coordinate,17° 59′,64740,arcsecond
+assertion-v12-f9c426621027d177597c,dec_high,assertion-v12-0aef6b086321ecf3ab3b,445,declination,Mars,,repeated_reading,18° 0′,64800,arcsecond
+assertion-v12-f9c426621027d177597c,Ari.ra,assertion-v12-442e262b26a964514fcc,446,right_ascension,bright star of Aries,,historical_input,26° 9′,94140,arcsecond
+assertion-v12-f9c426621027d177597c,Ari.dec,assertion-v12-f4de99774b4a136c35fa,446,declination,bright star of Aries,,historical_input,21° 31′,77460,arcsecond
+assertion-v12-f9c426621027d177597c,Tau.ra,assertion-v12-c6a7ed64487cd00c49aa,446,right_ascension,Aldebaran,,historical_input,63° 12′,227520,arcsecond
+assertion-v12-f9c426621027d177597c,Tau.dec,assertion-v12-2c6b72e18ffe1f5ca261,446,declination,Aldebaran,,historical_input,15° 38′,56280,arcsecond
+assertion-v12-1eb4b7b5b0f47732a503,ra,assertion-v12-f339f3123d4f51240790,446,right_ascension,Mars,,adopted_value,50° 42⅓′,182540,arcsecond
+assertion-v12-1eb4b7b5b0f47732a503,dec,assertion-v12-6ccfdf5ab72a1473ba83,446,declination,Mars,,historical_input,17° 52′,64320,arcsecond
+assertion-v12-1eb4b7b5b0f47732a503,Tau.ra,assertion-v12-c6a7ed64487cd00c49aa,446,right_ascension,Aldebaran,,historical_input,63° 12′,227520,arcsecond
+assertion-v12-1eb4b7b5b0f47732a503,Tau.dec,assertion-v12-2c6b72e18ffe1f5ca261,446,declination,Aldebaran,,historical_input,15° 38′,56280,arcsecond
+assertion-v12-1eb4b7b5b0f47732a503,Tau.distance,assertion-v12-128389ab8abb728103a5,446,angular_separation,Mars,Aldebaran,historical_input,12° 9¾′,43785,arcsecond
+assertion-v12-1eb4b7b5b0f47732a503,Tau.result,assertion-v12-85a5e06588abd1d1df5e,446,right_ascension,Mars,,reduction,50° 42′ 40″,182560,arcsecond
+assertion-v12-1eb4b7b5b0f47732a503,Ari.ra,assertion-v12-442e262b26a964514fcc,446,right_ascension,bright star of Aries,,historical_input,26° 9′,94140,arcsecond
+assertion-v12-1eb4b7b5b0f47732a503,Ari.dec,assertion-v12-f4de99774b4a136c35fa,446,declination,bright star of Aries,,historical_input,21° 31′,77460,arcsecond
+assertion-v12-1eb4b7b5b0f47732a503,Ari.distance,assertion-v12-935099ee927acd8ff24d,446,angular_separation,Mars,bright star of Aries,historical_input,23° 22¼′,84135,arcsecond
+assertion-v12-1eb4b7b5b0f47732a503,Ari.result,assertion-v12-0e7c751bcdf8b6dc5389,446,right_ascension,Mars,,reduction,50° 42′ 0″,182520,arcsecond
+assertion-v12-8fad832b40a7dee4ed8d,Tau.lon,assertion-v12-729cf0c301a3f6175a46,447,ecliptic_longitude,Aldebaran,,historical_input,4° 8′ 20″ ♊,14900,arcsecond
+assertion-v12-8fad832b40a7dee4ed8d,Tau.lat,assertion-v12-7c9cd2c4a7d05f53774b,447,ecliptic_latitude,Aldebaran,,historical_input,5° 31′ 0″ south,19860,arcsecond
+assertion-v12-8fad832b40a7dee4ed8d,Per.lon,assertion-v12-fe28c9262162ea63de94,447,ecliptic_longitude,bright side of Perseus,,historical_input,26° 12⅚′ ♉,94370,arcsecond
+assertion-v12-8fad832b40a7dee4ed8d,Per.lat,assertion-v12-1e9953513b0d11c7ce44,447,ecliptic_latitude,bright side of Perseus,,historical_input,30° 5′ 30″ north,108330,arcsecond
+assertion-v12-8fad832b40a7dee4ed8d,Tau.distance,assertion-v12-b7ef295de00ab4c96734,447,angular_separation,Mars,Aldebaran,historical_input,15° 11′,54660,arcsecond
+assertion-v12-8fad832b40a7dee4ed8d,Per.distance,assertion-v12-25d9f35e44b33992ccd3,447,angular_separation,Mars,bright side of Perseus,historical_input,30° 55′,111300,arcsecond
+assertion-v12-e12465198fe70aae5c47,ra,assertion-v12-41ec3c45fdf46fb7ced8,447,right_ascension,Mars,,reduction,47° 28′ 25″,170905,arcsecond
+assertion-v12-e12465198fe70aae5c47,dec,assertion-v12-c23097d7b22c6ba64f06,447,declination,Mars,,historical_input,17° 33½′,63210,arcsecond
+assertion-v12-e12465198fe70aae5c47,Tau.ra,assertion-v12-efad75ae717d043c918e,447,right_ascension,Aldebaran,,historical_input,63° 12′ 8″,227528,arcsecond
+assertion-v12-e12465198fe70aae5c47,Tau.dec,assertion-v12-b817a3451c5d0899986b,447,declination,Aldebaran,,historical_input,15° 37¾′,56265,arcsecond
+assertion-v12-e12465198fe70aae5c47,Tau.distance,assertion-v12-fb9de8f6831ceb1efee3,447,angular_separation,Mars,Aldebaran,historical_input,15° 11′ 30″,54690,arcsecond
+assertion-v12-e12465198fe70aae5c47,Tau.result,assertion-v12-41ec3c45fdf46fb7ced8,447,right_ascension,Mars,,reduction,47° 28′ 25″,170905,arcsecond
+assertion-v12-7085805d3baffaffb868,ra,assertion-v12-cd5d80ed746cc43f64e0,449,right_ascension,Mars,,adopted_value,46° 47′ 25″,168445,arcsecond
+assertion-v12-7085805d3baffaffb868,dec,assertion-v12-062adb862bd94b863592,449,declination,Mars,,historical_input,17° 27¾′,62865,arcsecond
+assertion-v12-7085805d3baffaffb868,Tau.ra,assertion-v12-acfb7fc91ee4d135fdad,449,right_ascension,Aldebaran,,historical_input,63° 12′,227520,arcsecond
+assertion-v12-7085805d3baffaffb868,Tau.dec,assertion-v12-4360aca5c7939d3be445,449,declination,Aldebaran,,historical_input,15° 37½′,56250,arcsecond
+assertion-v12-7085805d3baffaffb868,Tau.distance,assertion-v12-2bd5aed5886229448382,449,angular_separation,Mars,Aldebaran,historical_input,15° 50¾′,57045,arcsecond
+assertion-v12-7085805d3baffaffb868,Tau.result,assertion-v12-bac93b34b87918059163,449,right_ascension,Mars,,reduction,46° 46′ 35″,168395,arcsecond
+assertion-v12-7085805d3baffaffb868,Ari.ra,assertion-v12-d4da77d29c2c2f928801,449,right_ascension,bright star of Aries,,historical_input,26° 9′ 0″,94140,arcsecond
+assertion-v12-7085805d3baffaffb868,Ari.dec,assertion-v12-01e8addb590125c6c06b,449,declination,bright star of Aries,,historical_input,21° 31½′,77490,arcsecond
+assertion-v12-7085805d3baffaffb868,Ari.distance,assertion-v12-131f8bfbf1d16f457b65,449,angular_separation,Mars,bright star of Aries,historical_input,19° 52⅓′,71540,arcsecond
+assertion-v12-7085805d3baffaffb868,Ari.result,assertion-v12-15bd0e0c13221af0751b,449,right_ascension,Mars,,reduction,46° 48′ 15″,168495,arcsecond
+assertion-v12-f9acb381e9dd52684f3f,ra,assertion-v12-b24bd6b4415e90b4b276,453,right_ascension,Mars,,adopted_value,46° 24¼′,167055,arcsecond
+assertion-v12-f9acb381e9dd52684f3f,dec,assertion-v12-9f01872fb22fe35292de,453,declination,Mars,,historical_input,17° 24′,62640,arcsecond
+assertion-v12-f9acb381e9dd52684f3f,I.distance,assertion-v12-a8b6850ec424d916d1da,453,angular_separation,Mars,first of Aries,historical_input,22° 26′ 0″,80760,arcsecond
+assertion-v12-f9acb381e9dd52684f3f,Ari.distance,assertion-v12-d11ec4b7177a99b1ce22,453,angular_separation,Mars,bright star of Aries,historical_input,19° 31½′,70290,arcsecond
+assertion-v12-f9acb381e9dd52684f3f,Tau.distance,assertion-v12-d5fad2547bed8418aaa4,453,angular_separation,Mars,Aldebaran,historical_input,16° 10′ 15″,58215,arcsecond
+assertion-v12-f9acb381e9dd52684f3f,Gem.distance,assertion-v12-eb600daf192a75277603,453,angular_separation,Mars,bright foot of Gemini,historical_input,44° 59½′,161970,arcsecond
+assertion-v12-f9acb381e9dd52684f3f,I.ra,assertion-v12-52b1ac0e1c4d06bded75,453,right_ascension,first of Aries,,historical_input,22° 52′ 15″,82335,arcsecond
+assertion-v12-f9acb381e9dd52684f3f,I.dec,assertion-v12-84886e22e10e52fff461,453,declination,first of Aries,,historical_input,17° 17′,62220,arcsecond
+assertion-v12-f9acb381e9dd52684f3f,I.result,assertion-v12-611d60a408acc1989ba4,453,right_ascension,Mars,,reduction,46° 22′ 55″,166975,arcsecond
+assertion-v12-f9acb381e9dd52684f3f,Ari.ra,assertion-v12-3dad23204067bf9e4fbd,453,right_ascension,bright star of Aries,,historical_input,26° 8′ 50″,94130,arcsecond
+assertion-v12-f9acb381e9dd52684f3f,Ari.dec,assertion-v12-2d537a0f7375c3b0f6f1,453,declination,bright star of Aries,,historical_input,21° 31′ 30″,77490,arcsecond
+assertion-v12-f9acb381e9dd52684f3f,Ari.result,assertion-v12-7f6609d831be9d126a11,453,right_ascension,Mars,,reduction,46° 24′ 14″,167054,arcsecond
+assertion-v12-f9acb381e9dd52684f3f,Tau.ra,assertion-v12-69b3938c976446546c36,453,right_ascension,Aldebaran,,historical_input,63° 12′ 10″,227530,arcsecond
+assertion-v12-f9acb381e9dd52684f3f,Tau.dec,assertion-v12-31dad006bcf9ad5cd726,453,declination,Aldebaran,,historical_input,15° 37½′,56250,arcsecond
+assertion-v12-f9acb381e9dd52684f3f,Tau.result,assertion-v12-b15f4657d6599f749e83,453,right_ascension,Mars,,reduction,46° 25′ 10″,167110,arcsecond
+assertion-v12-f9acb381e9dd52684f3f,Gem.ra,assertion-v12-02519184e8df8bca87dd,453,right_ascension,bright foot of Gemini,,historical_input,93° 33′ 20″,336800,arcsecond
+assertion-v12-f9acb381e9dd52684f3f,Gem.dec,assertion-v12-fb42803c3036e3f17fb2,453,declination,bright foot of Gemini,,historical_input,16° 40½′,60030,arcsecond
+assertion-v12-f9acb381e9dd52684f3f,Gem.result,assertion-v12-c795c3cdeeb641789a9c,453,right_ascension,Mars,,reduction,46° 23′ 0″,166980,arcsecond
+assertion-v12-f4f95893cb28d701b270,ra,assertion-v12-b24bd6b4415e90b4b276,453,right_ascension,Mars,,adopted_value,46° 24¼′,167055,arcsecond
+assertion-v12-f4f95893cb28d701b270,dec,assertion-v12-9f01872fb22fe35292de,453,declination,Mars,,historical_input,17° 24′,62640,arcsecond
+assertion-v12-f4f95893cb28d701b270,parallax,assertion-v12-790d7cbdef9e2290d073,453,longitude_correction,Mars,,historical_correction,1′ 0″,60,arcsecond
+assertion-v12-f4f95893cb28d701b270,apparent,assertion-v12-f9acb381e9dd52684f3f,453,ecliptic_longitude,Mars,,reduction,18° 51¼′ ♉,67875,arcsecond
+assertion-v12-f4f95893cb28d701b270,I.distance,assertion-v12-a8b6850ec424d916d1da,453,angular_separation,Mars,first of Aries,historical_input,22° 26′ 0″,80760,arcsecond
+assertion-v12-f4f95893cb28d701b270,Ari.distance,assertion-v12-d11ec4b7177a99b1ce22,453,angular_separation,Mars,bright star of Aries,historical_input,19° 31½′,70290,arcsecond
+assertion-v12-f4f95893cb28d701b270,Tau.distance,assertion-v12-d5fad2547bed8418aaa4,453,angular_separation,Mars,Aldebaran,historical_input,16° 10′ 15″,58215,arcsecond
+assertion-v12-f4f95893cb28d701b270,Gem.distance,assertion-v12-eb600daf192a75277603,453,angular_separation,Mars,bright foot of Gemini,historical_input,44° 59½′,161970,arcsecond
+assertion-v12-1781ddd8f4beda09ed96,ra,assertion-v12-1f7a80e1aa00a6de075a,453,right_ascension,Mars,,adopted_value,46° 0′ 40″,165640,arcsecond
+assertion-v12-1781ddd8f4beda09ed96,dec,assertion-v12-98cb6394ac4e38835a9c,453,declination,Mars,,historical_input,17° 20½′,62430,arcsecond
+assertion-v12-1781ddd8f4beda09ed96,I.distance,assertion-v12-fcef22f78c8823adc9b7,453,angular_separation,Mars,first of Aries,historical_input,22° 6′,79560,arcsecond
+assertion-v12-1781ddd8f4beda09ed96,Gem.distance,assertion-v12-0d774cb0ee7d5465db89,453,angular_separation,Mars,bright foot of Gemini,historical_input,45° 20′,163200,arcsecond
+assertion-v12-1781ddd8f4beda09ed96,Ari.distance,assertion-v12-23c79b1fc5a8acc5a44d,453,angular_separation,Mars,bright star of Aries,historical_input,19° 10′ 30″,69030,arcsecond
+assertion-v12-1781ddd8f4beda09ed96,Tau.distance,assertion-v12-642db6020cdbf0738a0c,453,angular_separation,Mars,Aldebaran,historical_input,16° 34′ 0″,59640,arcsecond
+assertion-v12-1781ddd8f4beda09ed96,I.ra,assertion-v12-52b1ac0e1c4d06bded75,453,right_ascension,first of Aries,,historical_input,22° 52′ 15″,82335,arcsecond
+assertion-v12-1781ddd8f4beda09ed96,I.dec,assertion-v12-84886e22e10e52fff461,453,declination,first of Aries,,historical_input,17° 17′,62220,arcsecond
+assertion-v12-1781ddd8f4beda09ed96,I.result,assertion-v12-1b55f08ca6775d711076,453,right_ascension,Mars,,reduction,46° 2′ 0″,165720,arcsecond
+assertion-v12-1781ddd8f4beda09ed96,Ari.ra,assertion-v12-3dad23204067bf9e4fbd,453,right_ascension,bright star of Aries,,historical_input,26° 8′ 50″,94130,arcsecond
+assertion-v12-1781ddd8f4beda09ed96,Ari.dec,assertion-v12-2d537a0f7375c3b0f6f1,453,declination,bright star of Aries,,historical_input,21° 31′ 30″,77490,arcsecond
+assertion-v12-1781ddd8f4beda09ed96,Ari.result,assertion-v12-89338242bac0252f90e9,453,right_ascension,Mars,,reduction,46° 0′ 30″,165630,arcsecond
+assertion-v12-1781ddd8f4beda09ed96,Tau.ra,assertion-v12-69b3938c976446546c36,453,right_ascension,Aldebaran,,historical_input,63° 12′ 10″,227530,arcsecond
+assertion-v12-1781ddd8f4beda09ed96,Tau.dec,assertion-v12-31dad006bcf9ad5cd726,453,declination,Aldebaran,,historical_input,15° 37½′,56250,arcsecond
+assertion-v12-1781ddd8f4beda09ed96,Tau.result,assertion-v12-039fd01c7f13a37d83ea,453,right_ascension,Mars,,reduction,46° 0′ 47″,165647,arcsecond
+assertion-v12-2369dee87ecbbd5b113c,ra,assertion-v12-2cd5dcbd77f264c42018,453,right_ascension,Mars,,adopted_value,45° 18½′,163110,arcsecond
+assertion-v12-2369dee87ecbbd5b113c,dec,assertion-v12-6bad55997b0442ef62d5,453,declination,Mars,,historical_input,17° 16′,62160,arcsecond
+assertion-v12-2369dee87ecbbd5b113c,Ari.distance,assertion-v12-516b7ae8fef951b06a6b,453,angular_separation,Mars,bright star of Aries,historical_input,18° 32′,66720,arcsecond
+assertion-v12-2369dee87ecbbd5b113c,Tau.distance,assertion-v12-96859733f25bae115f07,453,angular_separation,Mars,Aldebaran,historical_input,17° 12′ 40″,61960,arcsecond
+assertion-v12-2369dee87ecbbd5b113c,cap_measured,assertion-v12-580df70cb64ab70f1d5e,454,angular_separation,Mars,Capella,historical_input,35° 47½′ limited,128850,arcsecond
+assertion-v12-2369dee87ecbbd5b113c,cap_calculated,assertion-v12-4da81c0298e468e19c3b,454,angular_separation,Mars,Capella,reduction,35° 47⅗′,128856,arcsecond
+assertion-v12-2369dee87ecbbd5b113c,Ari.ra,assertion-v12-3dad23204067bf9e4fbd,453,right_ascension,bright star of Aries,,historical_input,26° 8′ 50″,94130,arcsecond
+assertion-v12-2369dee87ecbbd5b113c,Ari.dec,assertion-v12-2d537a0f7375c3b0f6f1,453,declination,bright star of Aries,,historical_input,21° 31′ 30″,77490,arcsecond
+assertion-v12-2369dee87ecbbd5b113c,Ari.result,assertion-v12-39827c9fb06d78df37a6,453,right_ascension,Mars,,reduction,45° 17′ 23″,163043,arcsecond
+assertion-v12-2369dee87ecbbd5b113c,Tau.ra,assertion-v12-69b3938c976446546c36,453,right_ascension,Aldebaran,,historical_input,63° 12′ 10″,227530,arcsecond
+assertion-v12-2369dee87ecbbd5b113c,Tau.dec,assertion-v12-31dad006bcf9ad5cd726,453,declination,Aldebaran,,historical_input,15° 37½′,56250,arcsecond
+assertion-v12-2369dee87ecbbd5b113c,Tau.result,assertion-v12-37417c6e4a03cc30c1cc,453,right_ascension,Mars,,reduction,45° 19′ 22″,163162,arcsecond
+assertion-v12-cbb6b8fd20a433092ac0,ra,assertion-v12-cbe2918b882e273ce31e,454,right_ascension,Mars,,reduction,43° 43′ 50″,157430,arcsecond
+assertion-v12-cbb6b8fd20a433092ac0,dec,assertion-v12-22e3cda6596b85c6f803,454,declination,Mars,,adopted_value,17° 2¼′,61335,arcsecond
+assertion-v12-cbb6b8fd20a433092ac0,Ari.distance,assertion-v12-e1341f3c7c05203540f6,454,angular_separation,Mars,bright star of Aries,historical_input,17° 10′ 50″,61850,arcsecond
+assertion-v12-cbb6b8fd20a433092ac0,Tau.distance,assertion-v12-785b6eaa17a9c98de149,454,angular_separation,Mars,Aldebaran,historical_input,18° 42′ 0″,67320,arcsecond
+assertion-v12-cbb6b8fd20a433092ac0,Gem.distance,assertion-v12-1530dcb9fd012b7a4d19,454,angular_separation,Mars,bright foot of Gemini,historical_input,47° 33′,171180,arcsecond
+assertion-v12-cbb6b8fd20a433092ac0,Ari.ra,assertion-v12-3dad23204067bf9e4fbd,453,right_ascension,bright star of Aries,,historical_input,26° 8′ 50″,94130,arcsecond
+assertion-v12-cbb6b8fd20a433092ac0,Ari.dec,assertion-v12-2d537a0f7375c3b0f6f1,453,declination,bright star of Aries,,historical_input,21° 31′ 30″,77490,arcsecond
+assertion-v12-cbb6b8fd20a433092ac0,Ari.result,assertion-v12-231bd54649017a1f7c09,454,right_ascension,Mars,,reduction,43° 44′ 0″,157440,arcsecond
+assertion-v12-cbb6b8fd20a433092ac0,Tau.ra,assertion-v12-69b3938c976446546c36,453,right_ascension,Aldebaran,,historical_input,63° 12′ 10″,227530,arcsecond
+assertion-v12-cbb6b8fd20a433092ac0,Tau.dec,assertion-v12-31dad006bcf9ad5cd726,453,declination,Aldebaran,,historical_input,15° 37½′,56250,arcsecond
+assertion-v12-cbb6b8fd20a433092ac0,Tau.result,assertion-v12-4be27e640569d252c06f,454,right_ascension,Mars,,reduction,43° 45′ 40″,157540,arcsecond
+assertion-v12-cbb6b8fd20a433092ac0,Gem.ra,assertion-v12-02519184e8df8bca87dd,453,right_ascension,bright foot of Gemini,,historical_input,93° 33′ 20″,336800,arcsecond
+assertion-v12-cbb6b8fd20a433092ac0,Gem.dec,assertion-v12-fb42803c3036e3f17fb2,453,declination,bright foot of Gemini,,historical_input,16° 40½′,60030,arcsecond
+assertion-v12-cbb6b8fd20a433092ac0,Gem.result,assertion-v12-cbe2918b882e273ce31e,454,right_ascension,Mars,,reduction,43° 43′ 50″,157430,arcsecond
+assertion-v12-71c83e720e8a7ff588a2,ra,assertion-v12-fc73137301c801be2e5e,456,right_ascension,Mars,,adopted_value,38° 18′,137880,arcsecond
+assertion-v12-71c83e720e8a7ff588a2,dec,assertion-v12-fe0cbee0e59ac3347013,456,declination,Mars,,historical_input,16° 17½′ north,58650,arcsecond
+assertion-v12-71c83e720e8a7ff588a2,Tau.distance,assertion-v12-720031f9701fded7abe5,456,angular_separation,Mars,Aldebaran,historical_input,23° 54′ 20″,86060,arcsecond
+assertion-v12-71c83e720e8a7ff588a2,Ari.distance,assertion-v12-98b5b43ecc90b3c8e7db,456,angular_separation,Mars,bright star of Aries,historical_input,12° 34′ 45″,45285,arcsecond
+assertion-v12-71c83e720e8a7ff588a2,Ari.ra,assertion-v12-3dad23204067bf9e4fbd,453,right_ascension,bright star of Aries,,historical_input,26° 8′ 50″,94130,arcsecond
+assertion-v12-71c83e720e8a7ff588a2,Ari.dec,assertion-v12-2d537a0f7375c3b0f6f1,453,declination,bright star of Aries,,historical_input,21° 31′ 30″,77490,arcsecond
+assertion-v12-71c83e720e8a7ff588a2,Ari.result,assertion-v12-fc73137301c801be2e5e,456,right_ascension,Mars,,adopted_value,38° 18′,137880,arcsecond
+assertion-v12-71c83e720e8a7ff588a2,Tau.ra,assertion-v12-69b3938c976446546c36,453,right_ascension,Aldebaran,,historical_input,63° 12′ 10″,227530,arcsecond
+assertion-v12-71c83e720e8a7ff588a2,Tau.dec,assertion-v12-31dad006bcf9ad5cd726,453,declination,Aldebaran,,historical_input,15° 37½′,56250,arcsecond
+assertion-v12-71c83e720e8a7ff588a2,Tau.result,assertion-v12-fc73137301c801be2e5e,456,right_ascension,Mars,,adopted_value,38° 18′,137880,arcsecond
+assertion-v12-f97d7c000c8cfd6baaee,ra,assertion-v12-ec677013bd660374af60,457,right_ascension,Mars,,adopted_value,37° 30′ 13″¹,135013,arcsecond
+assertion-v12-f97d7c000c8cfd6baaee,dec,assertion-v12-87e53b1aa332451e1d6a,457,declination,Mars,,historical_input,16° 25′ north,59100,arcsecond
+assertion-v12-f97d7c000c8cfd6baaee,Peg.distance,assertion-v12-df0f7f2d22d337b8001f,457,angular_separation,Mars,first star in wing of Pegasus,historical_input,54° 25′,195900,arcsecond
+assertion-v12-f97d7c000c8cfd6baaee,Peg.ra,assertion-v12-1857814d8610d5edaaa1,457,right_ascension,first star in wing of Pegasus,,historical_input,341° 10′,1228200,arcsecond
+assertion-v12-f97d7c000c8cfd6baaee,Peg.dec,assertion-v12-fb1d4454bf6585eb7733,457,declination,first star in wing of Pegasus,,historical_input,13° 3′ 42″,47022,arcsecond
+assertion-v12-f97d7c000c8cfd6baaee,Peg.result,assertion-v12-703c08b25341fb23c4a3,457,right_ascension,Mars,,reduction,37° 29′ 55″,134995,arcsecond
+assertion-v12-f97d7c000c8cfd6baaee,Tau.distance,assertion-v12-e974b1ebd7a13797e23c,457,angular_separation,Mars,Aldebaran,historical_input,24° 39¼′,88755,arcsecond
+assertion-v12-f97d7c000c8cfd6baaee,Tau.ra,assertion-v12-c93f82128ee8814c18f5,457,right_ascension,Aldebaran,,historical_input,63° 12′,227520,arcsecond
+assertion-v12-f97d7c000c8cfd6baaee,Tau.dec,assertion-v12-bdba30249465242adb4a,457,declination,Aldebaran,,historical_input,15° 37′ 30″,56250,arcsecond
+assertion-v12-f97d7c000c8cfd6baaee,Tau.result,assertion-v12-56456eb8061044686ac9,457,right_ascension,Mars,,reduction,37° 32′ 30″,135150,arcsecond
+assertion-v12-7942d36656cb182ba466,ra,assertion-v12-13d734ac8684ffe3f96c,457,right_ascension,Mars,,adopted_value,37° 31⅓′,135080,arcsecond
+assertion-v12-7942d36656cb182ba466,dec,assertion-v12-9735197e907022a41548,457,declination,Mars,,historical_input,16° 24½′,59070,arcsecond
+assertion-v12-7942d36656cb182ba466,Cet.distance,assertion-v12-dae61f09f628bb2052d5,457,angular_separation,Mars,bright star of jaw of Cetus,historical_input,54° 25′,195900,arcsecond
+assertion-v12-7942d36656cb182ba466,Tau.distance,assertion-v12-7a1ef79623c7d8481091,457,angular_separation,Mars,Aldebaran,historical_input,24° 39⅓′,88760,arcsecond
+assertion-v12-7942d36656cb182ba466,Tau.ra,assertion-v12-c93f82128ee8814c18f5,457,right_ascension,Aldebaran,,historical_input,63° 12′,227520,arcsecond
+assertion-v12-7942d36656cb182ba466,Tau.dec,assertion-v12-bdba30249465242adb4a,457,declination,Aldebaran,,historical_input,15° 37′ 30″,56250,arcsecond
+assertion-v12-7942d36656cb182ba466,Tau.result,assertion-v12-c0d579e495b6a55b82a7,457,right_ascension,Mars,,reduction,37° 32′ 40″,135160,arcsecond
+assertion-v12-fcdc4a8659cf3089bb43,old1.ra,assertion-v12-ba93fe10235d41cb20be,459,right_ascension,Mars,,adopted_value,38° 42′ 15″,139335,arcsecond
+assertion-v12-fcdc4a8659cf3089bb43,old1.dec,assertion-v12-4e2f83620b1e3f58c63d,459,declination,Mars,,historical_input,16° 58½′ north,61110,arcsecond
+assertion-v12-fcdc4a8659cf3089bb43,old1.Peg.distance,assertion-v12-42ccad6b42d151ef9ddd,459,angular_separation,Mars,first star in wing of Pegasus,historical_input,55° 30¼′,199815,arcsecond
+assertion-v12-fcdc4a8659cf3089bb43,old1.Tau.distance,assertion-v12-fdcb53c92e70dcc8d4aa,459,angular_separation,Mars,Aldebaran,historical_input,23° 30⅚′,84650,arcsecond
+assertion-v12-fcdc4a8659cf3089bb43,new.ra,assertion-v12-8e4904bda5d74e44add0,460,right_ascension,Mars,,adopted_value,38° 41′ 55″,139315,arcsecond
+assertion-v12-fcdc4a8659cf3089bb43,new.dec,assertion-v12-0d0fb7932ecbf6d09c64,459,declination,Mars,,adopted_value,16° 59½′,61170,arcsecond
+assertion-v12-fcdc4a8659cf3089bb43,new.Ari.distance,assertion-v12-a46e94748e2d3c622a68,459,angular_separation,Mars,bright star of Aries,historical_input,12° 42′,45720,arcsecond
+assertion-v12-fcdc4a8659cf3089bb43,new.Tau.distance,assertion-v12-429cc5f79b76a8e3c9bc,459,angular_separation,Mars,Aldebaran,adopted_value,23° 32½′,84750,arcsecond
+assertion-v12-fcdc4a8659cf3089bb43,mixed.ra,assertion-v12-29ba4f7805f0366607bc,460,right_ascension,Mars,,adopted_value,38° 42′ 5″,139325,arcsecond
+assertion-v12-fcdc4a8659cf3089bb43,old2.ra,assertion-v12-30b7ceac76216419932d,460,right_ascension,Mars,,adopted_value,38° 40′ 19″,139219,arcsecond
+assertion-v12-fcdc4a8659cf3089bb43,old2.Ari.distance,assertion-v12-774c0c127056cfb7898f,460,angular_separation,Mars,bright star of Aries,historical_input,12° 39′,45540,arcsecond
+assertion-v12-fcdc4a8659cf3089bb43,old2.Gem.distance,assertion-v12-3d8aeb7b7189803824c3,460,angular_separation,Mars,bright foot of Gemini,historical_input,52° 20′ 20″,188420,arcsecond
+assertion-v12-fcdc4a8659cf3089bb43,old1.Peg.ra,assertion-v12-1c34aa1c36eca9159e55,459,right_ascension,first star in wing of Pegasus,,historical_input,341° 10′,1228200,arcsecond
+assertion-v12-fcdc4a8659cf3089bb43,old1.Peg.dec,assertion-v12-e02376398c1492188fb7,459,declination,first star in wing of Pegasus,,historical_input,13° 3′ 42″,47022,arcsecond
+assertion-v12-fcdc4a8659cf3089bb43,old1.Peg.result,assertion-v12-7318bc7f01a01f9de46a,459,right_ascension,Mars,,reduction,38° 41′ 1″,139261,arcsecond
+assertion-v12-fcdc4a8659cf3089bb43,old1.Tau.ra,assertion-v12-d4094beebd4dda212fe5,459,right_ascension,Aldebaran,,historical_input,63° 12′,227520,arcsecond
+assertion-v12-fcdc4a8659cf3089bb43,old1.Tau.dec,assertion-v12-46d298f822fcc5e5c396,459,declination,Aldebaran,,historical_input,15° 37′ 30″,56250,arcsecond
+assertion-v12-fcdc4a8659cf3089bb43,old1.Tau.result,assertion-v12-20b7447d1159ad2da4c1,459,right_ascension,Mars,,reduction,38° 43′ 29″,139409,arcsecond
+assertion-v12-fcdc4a8659cf3089bb43,new.Ari.ra,assertion-v12-cfecad15ccccc562f751,459,right_ascension,bright star of Aries,,historical_input,26° 9′,94140,arcsecond
+assertion-v12-fcdc4a8659cf3089bb43,new.Ari.dec,assertion-v12-e95714e890dc4c1ec0a6,459,declination,bright star of Aries,,historical_input,21° 31′ 33″,77493,arcsecond
+assertion-v12-fcdc4a8659cf3089bb43,new.Ari.result,assertion-v12-f4787ecd8c8f38454598,459,right_ascension,Mars,,reduction,38° 42′ 58″,139378,arcsecond
+assertion-v12-fcdc4a8659cf3089bb43,new.Tau.ra,assertion-v12-d4094beebd4dda212fe5,459,right_ascension,Aldebaran,,historical_input,63° 12′,227520,arcsecond
+assertion-v12-fcdc4a8659cf3089bb43,new.Tau.dec,assertion-v12-46d298f822fcc5e5c396,459,declination,Aldebaran,,historical_input,15° 37′ 30″,56250,arcsecond
+assertion-v12-fcdc4a8659cf3089bb43,new.Tau.result,assertion-v12-2c3ef5cadf1fe88b501d,459,right_ascension,Mars,,reduction,38° 41′ 7″,139267,arcsecond
+assertion-v12-e00be0eb9c39612baf0e,ra,assertion-v12-8d1730a2607ab1609170,460,right_ascension,Mars,,adopted_value,39° 38′ 34″,142714,arcsecond
+assertion-v12-e00be0eb9c39612baf0e,dec_low,assertion-v12-e3970be6b152720ba1a5,460,declination,Mars,,repeated_reading,17° 21⅙′,62470,arcsecond
+assertion-v12-e00be0eb9c39612baf0e,dec_high,assertion-v12-0f89c22cc84dbbc4c6fe,460,declination,Mars,,recorded_coordinate,17° 21⅚′,62510,arcsecond
+assertion-v12-e00be0eb9c39612baf0e,Tau.distance,assertion-v12-993863a0997d68f9cb30,460,angular_separation,Mars,Aldebaran,historical_input,22° 38½′,81510,arcsecond
+assertion-v12-e00be0eb9c39612baf0e,Ari.distance,assertion-v12-3c69637629f599874796,460,angular_separation,Mars,bright star of Aries,historical_input,13° 23⅙′,48190,arcsecond
+assertion-v12-e00be0eb9c39612baf0e,Tau.ra,assertion-v12-d4094beebd4dda212fe5,459,right_ascension,Aldebaran,,historical_input,63° 12′,227520,arcsecond
+assertion-v12-e00be0eb9c39612baf0e,Tau.dec,assertion-v12-46d298f822fcc5e5c396,459,declination,Aldebaran,,historical_input,15° 37′ 30″,56250,arcsecond
+assertion-v12-e00be0eb9c39612baf0e,Tau.delta,assertion-v12-4143e0c239263ea10fe6,460,right_ascension_difference,Mars,,reduction,13° 33′ 32″,48812,arcsecond
+assertion-v12-e00be0eb9c39612baf0e,Tau.result,assertion-v12-c80b629dfb8a5b8ec6f2,460,right_ascension,Mars,,reduction,39° 38′ 28″,142708,arcsecond
