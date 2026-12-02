@@ -902,6 +902,6 @@ The [catalog release notes](../CHANGELOG.md) describe each release.
 
 ## Next up
 
-The [Mars parallax explorer](mars-explorer.html?view=parallax) lets readers compare Tycho’s fixed-star refractions and two Bennett atmospheres at each recorded hour. Next, compare the evening and dawn means for the same star, starting with Elnath on November 25, 1582. Show the measured change, Mars’s motion, differential refraction, and the remaining shift alongside the expected parallax for each adopted distance. The published pair tables and clock checks supply the comparison. [1582–83 measurements](mars-parallax-1583.md) · [1587 session pairs](mars-parallax-1587.md#pairs-of-sessions) · [Visualization plan](visualization-plan.md)
+The [same-star session comparison](mars-explorer.html?view=sessions) now links 36 intervals to the timed readings, including Elnath on November 25, 1582. The next step is to show how the clock offsets inferred from recorded altitudes change each comparison where the logs support an offset. [1582–83 measurements](mars-parallax-1583.md) · [1587 session pairs](mars-parallax-1587.md#pairs-of-sessions) · [Visualization plan](visualization-plan.md)
 
 The [research program](research-plan.md) records the original 18 comparisons, the follow-up studies, and the wider scientific objectives.

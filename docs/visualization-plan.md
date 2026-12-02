@@ -27,6 +27,10 @@ The remaining separation can include diurnal parallax, clock and instrument erro
 
 In the downloaded rows, `observed_exact_arcsec` preserves the recorded distance and `corrected_arcsec` removes Mars’s motion alone. The selected settings give `selected_separation_arcsec` for the angular distance and `selected_offset_arcsec` for its value on the time plot. The signed `applied_refraction_arcsec` is modeled separation in air minus airless separation.
 
+The [same-star session comparison](mars-explorer.html?view=sessions) opens with the nine evening and four dawn distances to Elnath on November 25, 1582. It subtracts the earlier session mean from the later mean for the same star. The bars show the measured change, Mars’s motion, the selected differential refraction, the remainder, and the projected change expected at the historical and DE441 distances. Each reading has equal weight within its session. The expected shifts use the selected atmosphere at each reading’s own hour. The default uses both corrections and Bennett standard air.
+
+The 36 comparisons include the 28 consecutive-session pairs in the original two studies, three pairs from the additional Gemini stars, and five first-to-last comparisons spanning an intervening session. Intervals sharing a session reuse its observations. Open either session to inspect the readings and printed pages. The CSV identifies every contributing catalog record. [1582–83 pair table](figures/mars-parallax-1583-pairs.csv) · [1587 pair table](figures/mars-parallax-1587-pairs.csv)
+
 The explorer also plots
 worksheet declinations, reduced longitudes, and differences between timed star distances
 and modern apparent separations. A selected point leads to the source record, printed

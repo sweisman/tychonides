@@ -120,6 +120,15 @@ def parallax_dataset(db, worksheet_results):
                     )
                 geo = round(item["geocentric"], 4)
                 motion = round(geo - field[hip]["reference_arcsec"], 4)
+                bends, projections = {}, {}
+                for name, air in (("none", None), ("cold", COLD), ("tycho", stellar_refraction)):
+                    separation = sky.distance(jd, hip, air=air) if air else item["geocentric"]
+                    bends[name] = round(separation - item["geocentric"], 3)
+                    factor = sky.parallax_factor(jd, hip, air, separation)
+                    projections[name] = dict(
+                        historical=round(sky.tycho_parallax * factor, 3),
+                        modern=round(sky.modern_parallax(jd) * factor, 3),
+                    )
                 rows.append(
                     citation(db, r, exact)
                     | dict(
@@ -142,12 +151,9 @@ def parallax_dataset(db, worksheet_results):
                         geocentric_arcsec=geo,
                         corrected_arcsec=round(float(Fraction(exact)) - motion, 4),
                         refraction_arcsec=round(item["refraction"], 3),
-                        cold_refraction_arcsec=round(
-                            sky.distance(jd, hip, air=COLD) - item["geocentric"], 3
-                        ),
-                        tycho_refraction_arcsec=round(
-                            sky.distance(jd, hip, air=stellar_refraction) - item["geocentric"], 3
-                        ),
+                        cold_refraction_arcsec=bends["cold"],
+                        tycho_refraction_arcsec=bends["tycho"],
+                        alternate_projections=projections,
                         modern_projected_arcsec=round(item["modern"], 3),
                         historical_projected_arcsec=round(item["tycho"], 3),
                         mars_direction=direction(sky.planet(jd)[0], jd),

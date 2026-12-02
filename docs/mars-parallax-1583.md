@@ -107,6 +107,8 @@ The computation gives 61° 15.9′.
 
 ## Pairs of sessions
 
+The nine evening and four dawn readings of Elnath on November 25 give a change of −51.1″. Removing Mars’s motion (−103.3″) and the change in standard-air refraction (+56.8″) leaves −4.7″. Change the assumed atmosphere or open either session to inspect its clocks and distances. [Compare the two Elnath sessions](mars-explorer.html?view=sessions&night=1582-11-25&hip=25428)
+
 Each row compares the mean distance of one star in two sessions. The motion of
 Mars and the change of refraction come from the computation. The implied
 parallax is what remains, divided by the change of the parallax factor.

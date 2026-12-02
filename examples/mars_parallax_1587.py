@@ -281,6 +281,10 @@ class Sky:
             planet, star = lifted(planet, jd, air), lifted(star, jd, air)
         return angle(planet, star)
 
+    def parallax_factor(self, jd, hip, air, separation):
+        """Change in star distance per arcsecond of horizontal parallax in this atmosphere."""
+        return (self.distance(jd, hip, PROBE, air) - separation) / PROBE
+
     def modern_parallax(self, jd):
         return float(np.arcsin(1 / self.planet(jd)[1]) * ARCSECONDS)
 
@@ -310,7 +314,7 @@ def evaluate(sky, rows, shift=None, air=STANDARD, when=None, phase=None, night="
         observed = float(Fraction(row["separation_arcseconds_exact"]))
         geocentric = sky.distance(jd, hip, air=None)
         refracted = sky.distance(jd, hip, air=air)
-        factor = (sky.distance(jd, hip, PROBE, air) - refracted) / PROBE
+        factor = sky.parallax_factor(jd, hip, air, refracted)
         modern = sky.modern_parallax(jd) * factor
         tycho = sky.tycho_parallax * factor
         mars_altitude, star_altitude = sky.altitudes(jd, hip, air)

@@ -63,3 +63,38 @@ test("The November 25 Elnath sessions reproduce the published +57″ change of r
   };
   assert.equal(Math.round(mean("second")-mean("first")),57);
 });
+
+const fraction=s=>{const [n,d=1]=s.split("/").map(Number);return n/d;};
+test("Same-star session means reproduce each published pair at its printed precision",()=>{
+  let checked=0, count=0, longer=0;
+  for (const night of Object.values(parallax)) {
+    const pairs=context.marsSessionPairs(night.readings,{motion:true,air:"standard"},fraction);
+    count+=pairs.length;
+    longer+=pairs.filter(p=>p.interval==="First to last across intervening sessions").length;
+    assert.equal(new Set(pairs.map(p=>p.id)).size,pairs.length);
+  }
+  assert.equal(count,36);assert.equal(longer,5);
+  for (const year of [1583,1587]) {
+    const table=readFileSync(resolve(root,"docs/figures/mars-parallax-"+year+"-pairs.csv"),"utf8").trim().split(/\r?\n/);
+    const headers=table.shift().split(",");
+    for (const line of table) {
+      const row=Object.fromEntries(line.split(",").map((v,i)=>[headers[i],v]));
+      const readings=parallax[row.night || row.julian_date].readings;
+      const pairs=context.marsSessionPairs(readings,{motion:true,air:"standard"},fraction);
+      const aliases={"bright foot of Erichthonius":"25428","upper head of Gemini":"36850",
+        "lower head of Gemini":"37826","heart of Leo":"49669"};
+      const pair=pairs.find(p=>p.before.name===row.first_session && p.after.name===row.second_session &&
+        (p.hip===aliases[row.star] || p.before.rows.some(r=>r.printed_star===row.star)));
+      assert.ok(pair,line);
+      assert.equal(pair.before.rows.length+" and "+pair.after.rows.length,row.readings);
+      for (const [field,value] of [["observed_change_arcsec",pair.observed],["motion_arcsec",pair.motion],
+        ["refraction_arcsec",pair.refraction],["modern_parallax_arcsec",pair.modern],
+        ["tycho_parallax_arcsec",pair.historical],["observed_minus_tycho_arcsec",pair.remaining-pair.historical],
+        ["observed_minus_modern_arcsec",pair.remaining-pair.modern]]) {
+        assert.ok(Math.abs(Number(row[field])-value)<=.501,line+" "+field);
+      }
+      checked++;
+    }
+  }
+  assert.equal(checked,28);
+});

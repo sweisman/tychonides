@@ -62,13 +62,24 @@ class MarsExplorerTests(unittest.TestCase):
         source = study.read("mars-parallax-readings.csv")[0]
         night = json.loads(explorer.OUTPUT.read_text())["parallax"][source["julian_date"]]
         row = next(r for r in night["readings"] if r["id"] == source["id"])
-        for column, air in (
-            ("refraction_arcsec", STANDARD),
-            ("cold_refraction_arcsec", COLD),
-            ("tycho_refraction_arcsec", study.tycho_table()),
+        for model, column, air in (
+            ("standard", "refraction_arcsec", STANDARD),
+            ("cold", "cold_refraction_arcsec", COLD),
+            ("tycho", "tycho_refraction_arcsec", study.tycho_table()),
         ):
-            reference = study.evaluate(sky, [source], air=air)[0]["refraction"]
-            self.assertAlmostEqual(row[column], reference, delta=0.00051)
+            reference = study.evaluate(sky, [source], air=air)[0]
+            self.assertAlmostEqual(row[column], reference["refraction"], delta=0.00051)
+            if model != "standard":
+                projections = row["alternate_projections"][model]
+                self.assertAlmostEqual(projections["modern"], reference["modern"], delta=0.00051)
+                self.assertAlmostEqual(projections["historical"], reference["tycho"], delta=0.00051)
+        jd, hip = study.instant(source), source["hip"]
+        factor = (
+            sky.distance(jd, hip, study.PROBE, None) - sky.distance(jd, hip, air=None)
+        ) / study.PROBE
+        airless = row["alternate_projections"]["none"]
+        self.assertAlmostEqual(airless["modern"], factor * sky.modern_parallax(jd), delta=0.00051)
+        self.assertAlmostEqual(airless["historical"], factor * sky.tycho_parallax, delta=0.00051)
 
     def test_motion_removed_from_same_star_at_common_nightly_epoch(self):
         import mars_explorer as explorer

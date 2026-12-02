@@ -54,6 +54,8 @@ parallax.
 
 ## Pairs of sessions
 
+The explorer follows each session mean back to its timed readings. Select a star and refraction model to compare the remaining shift with the projected parallax at the historical and DE441 distances. [February 23 session comparison](mars-explorer.html?view=sessions&night=1587-02-23) · [March 10 session comparisons](mars-explorer.html?view=sessions&night=1587-03-10)
+
 Each row compares the mean distance of one star in two sessions. The motion of
 Mars and the change of refraction come from the computation. The implied
 parallax is what remains, divided by the change of the parallax factor.

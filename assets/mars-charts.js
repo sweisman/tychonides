@@ -280,5 +280,6 @@ function marsCharts({shape, fraction, dateLabel, data, pick}) {
   function parallax(chart,night,readings,selected,settings) {
     return drawMarsParallax({canvas,axes,dot,text,shape,fraction},chart,night,readings,selected,settings);
   }
-  return {sky,skyRows,orbitRows,campaign,campaignRows,parallax};
+  const sessions=(chart,p,settings)=>drawMarsSessions({canvas,shape,text},chart,p,settings);
+  return {sky,skyRows,orbitRows,campaign,campaignRows,parallax,sessions};
 }
