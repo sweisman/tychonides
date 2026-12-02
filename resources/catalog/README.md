@@ -7,6 +7,8 @@ The catalog also includes source references, historical calculations and
 metadata for 1,963 image versions from Las Cumbres Observatory.
 Some quantities have no group, and some groups contain no quantity.
 
+[Search all 711,480 quantities](search.html) by source, subject, reference object, date claim, printed expression, or catalog ID. Quantity type and role can be filtered separately. Each result has a stable link and shows its exact values, units, qualifications, and available citations. A group link lists the quantities that share its catalog group.
+
 Mars is the first research target. Tycho’s logs also preserve observations of
 the Sun, Moon, other planets, comets, fixed stars, and the new star of 1572,
 along with the calculations and instrument records that give them context.

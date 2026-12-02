@@ -32,6 +32,16 @@ Alternatively, place the matching manifest beside the files and run
 `tychonides --help` and `python -m tychonides --help` expose its commands.
 From a checkout, `python -m src` provides the same entry point.
 
+## Building the website search
+
+The website search uses a compact projection of the release CSV. Run
+`python examples/catalog_search.py --csv downloads/tychonides.csv.gz` to
+regenerate it after a release. The builder checks the input checksum, unique
+quantity IDs, total and per-source counts, and reads each compressed search
+file back before replacing the search manifest. The SQLite download includes
+the complete interpretation history. The release CSV gives one row per
+quantity. [Catalog guide](../resources/catalog/README.md)
+
 ## What Verification Checks
 
 For schema 7 releases, the verifier checks:

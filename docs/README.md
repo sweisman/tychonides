@@ -1,6 +1,7 @@
 # Documentation
 
 Tychonides connects historical observations with the calculations made from them.
+Use the [catalog search](../resources/catalog/search.html) to find records across the released sources.
 Browse the [Mars explorer](mars-explorer.html) to follow individual readings to the
 printed pages, or use the study directory to find a historical question.
 

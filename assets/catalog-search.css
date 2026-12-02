@@ -1,0 +1,29 @@
+.catalog-search { --edge: #cbd5d9; --ink: #263e4c; --accent: #176b78; }
+.catalog-search [hidden] { display: none !important; }
+.catalog-search form { padding: 1rem; margin: 1rem 0 .55rem; background: #f3f6f6; border: 1px solid var(--edge); border-radius: 4px; }
+.catalog-search label { display: block; color: var(--ink); font-weight: 600; }
+.catalog-search input, .catalog-search select, .catalog-search button { min-height: 2.4rem; padding: .4rem .6rem; font: inherit; color: var(--ink); background: white; border: 1px solid #99a9af; border-radius: 4px; }
+.catalog-search input, .catalog-search select { min-width: 0; width: 100%; }
+.catalog-search button { cursor: pointer; }
+.catalog-search button:disabled { opacity: .55; cursor: default; }
+.catalog-search button:focus-visible, .catalog-search button:hover:enabled { border-color: var(--accent); }
+.catalog-query { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: .5rem; margin: .3rem 0 .8rem; }
+.catalog-query button { background: #165a66; color: white; border-color: #165a66; padding-inline: 1rem; font-weight: 600; }
+.catalog-filters { display: grid; grid-template-columns: minmax(0,2fr) repeat(2,minmax(0,1fr)); gap: .65rem; }
+.catalog-filters select { margin-top: .25rem; font-weight: 400; }
+.catalog-help, .catalog-examples, .catalog-footer, #search-status, .catalog-meta { font-size: .92rem; }
+.catalog-result { border-top: 1px solid var(--edge); padding: .7rem 0; overflow-wrap: anywhere; }
+.catalog-result summary { cursor: pointer; color: var(--ink); }
+.catalog-result summary strong { margin-right: .5rem; }
+.catalog-meta { color: #425862; margin-top: .2rem; }
+.catalog-result dl { display:grid; grid-template-columns:minmax(7rem,max-content) minmax(0,1fr); gap:.3rem 1rem; margin:.8rem 0; }
+.catalog-result dl dt, .catalog-result dl dd { padding:0; margin:0; font-style:normal; }
+.catalog-result dd, .catalog-result code { white-space:pre-wrap; }
+.catalog-pages {display:flex; gap:.6rem; margin:1rem 0;}
+.catalog-footer {border-top:1px solid var(--edge); padding-top:1rem; margin-top:1.5rem;}
+@media(max-width:650px){
+  .catalog-filters {grid-template-columns:repeat(2,minmax(0,1fr));}
+  .catalog-filters label:first-child {grid-column:1/-1;}
+  .catalog-result dl {display:block;}
+  .catalog-result dl dt {margin-top:.55rem;}
+}

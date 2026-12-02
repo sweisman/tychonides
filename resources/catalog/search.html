@@ -1,0 +1,31 @@
+---
+layout: default
+title: Search the Tychonides catalog
+---
+<link rel="stylesheet" href="../../assets/catalog-search.css">
+<main class="catalog-search">
+  <h1>Search the Tychonides catalog</h1>
+  <p id="coverage">Search recorded readings, reductions, corrections, and predictions in the released catalog.</p>
+  <form id="search-form" role="search">
+    <label for="terms">Search terms or catalog ID</label>
+    <div class="catalog-query">
+      <input id="terms" name="q" type="search" placeholder="Mars, Aldebaran, 1595-10-25…" autocomplete="off">
+      <button type="submit" id="submit-search" disabled>Search</button>
+    </div>
+    <div class="catalog-filters">
+      <label>Source<select id="source"><option value="">All sources</option></select></label>
+      <label>Quantity type<select id="type"><option value="">All types</option></select></label>
+      <label>Role<select id="role"><option value="">All roles</option></select></label>
+    </div>
+  </form>
+  <p class="catalog-help">Words can occur in different fields of the same record. Leave the terms blank to browse. Dates retain the conventions of their sources.</p>
+  <p class="catalog-examples">Try <a href="?source=tycho-oo-12&amp;q=Mars+1595">Mars in Tycho’s third log in 1595</a> or <a href="?q=Aldebaran">Aldebaran across sources</a>.</p>
+  <p id="search-status" role="status" aria-live="polite">Loading search options…</p>
+  <noscript><p>Enable JavaScript to search here, or use the <a href="./#download">SQLite and CSV downloads</a>.</p></noscript>
+  <section id="results" aria-label="Search results"></section>
+  <nav class="catalog-pages" id="pagination" aria-label="Result pages" hidden>
+    <button type="button" id="previous">Previous</button><button type="button" id="next">Next</button>
+  </nav>
+  <p class="catalog-footer"><a href="./#download">Download the complete catalog</a> · <a href="../../docs/catalog-data-dictionary.html">Data dictionary</a> · <a href="../../docs/mars-explorer.html">1595 Mars explorer</a></p>
+</main>
+<script defer src="../../assets/catalog-search.js"></script>

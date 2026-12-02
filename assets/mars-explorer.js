@@ -193,7 +193,7 @@
       link(p, "Ars Astronomica edition", "https://books.arsastronomica.com/Tycho_Brahe_Thesaurus_Observationum_Tomus_Tertius.pdf#page=1222");
     }
     p.append(" · ");
-    element("code", r.id, p);
+    link(p, r.id, "../resources/catalog/search.html?" + new URLSearchParams({source:"tycho-oo-12", id:r.id}));
   }
   function caseLinks(parent, ids) {
     if (!ids.length) return;

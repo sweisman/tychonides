@@ -44,7 +44,7 @@ The catalog brings together Tycho’s four observing logs, seven other historica
 books, and modern optical observations. Release 1.4.8 contains **711,480 quantities**.
 The SQLite download preserves the relationships among them. The CSV gives one
 row per quantity, with its source expression, interpretation, and units.
-[Explore the 1595 Mars observations](docs/mars-explorer.html) · [Download the catalog](resources/catalog/README.md#download) · [Sources and coverage](docs/data-sources.md)
+[Search the catalog](resources/catalog/search.html) · [Explore Mars in 1595](docs/mars-explorer.html) · [Download the catalog](resources/catalog/README.md#download) · [Sources and coverage](docs/data-sources.md)
 
 ### Explore the studies
 

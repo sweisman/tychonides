@@ -824,6 +824,7 @@ The research program gives each milestone’s
 
 | Date | Result |
 | --- | --- |
+| December 2, 2026 | The [catalog search](../resources/catalog/search.html) covers all 711,480 quantities in release 1.4.8. Each result links to its source and can be shared by catalog ID. |
 | December 2, 2026 | The [withheld-opposition study](mars-withheld.md) tests 65 Mars longitudes on 55 dates. Giving each of ten campaigns equal weight, the root mean square difference is 9.32′ with the printed epochs and 9.02′ when the other nine campaigns supply the two epoch adjustments. The fixed DE441 reference gives 2.43′. |
 | December 2, 2026 | The [first catalog explorer](mars-explorer.html) opens 248 timed star distances, 19 worksheet declinations, and 21 Mars longitudes from 1595. Its source links distinguish individual readings from the distances adopted in the worksheets. |
 | December 2, 2026 | The [1595 Mars measurements](mars-1595-measurements.md) trace two Copenhagen globe estimates, seventeen Hven stellar reductions, and two calculated oppositions. The October 25 triangle from Aldebaran and Perseus gives a longitude 4.6″ below the printed result. Across 138 comparable distances on fourteen dates, the median absolute difference from the modern apparent separation is 0.91′. |
