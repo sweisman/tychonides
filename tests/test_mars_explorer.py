@@ -287,6 +287,47 @@ class MarsExplorerTests(unittest.TestCase):
         )
         self.assertEqual(len(data["sky"]["path"]), 114)
 
+    def test_worksheet_signals_use_each_worksheets_distance_axis_and_clock(self):
+        import mars_explorer as explorer
+        import mars_parallax_1583 as early
+        import mars_parallax_1587 as late
+        import numpy as np
+
+        nights = json.loads(explorer.OUTPUT.read_text())["parallax"]
+        sky = early.Sky()
+        for night in ("1582-12-26", "1583-01-17"):
+            for w in nights[night]["worksheets"]:
+                self.assertEqual(w["radii"], 721 if night.startswith("1582") else 778)
+                for s in w["scenarios"]:
+                    epochs = []
+                    for jd in (s["start_jd"], s["end_jd"]):
+                        planet, radii = sky.planet(jd)
+                        center = late.of_date(planet, jd)
+                        up = late.zenith(jd)
+                        rays = (center, center - up / w["radii"], center - up / radii)
+                        if w["id"] == "dec_night":
+                            tilt = math.radians(late.mean_elements(jd)[2])
+                            east = np.array([0, math.cos(tilt), math.sin(tilt)])
+                            epochs.append(
+                                [-math.atan2(v @ east, v[0]) * late.ARCSECONDS for v in rays]
+                            )
+                        else:
+                            foot = w["id"] == "jan_foot_night"
+                            star = late.of_date(
+                                late.star_direction(sky.stars["25428" if foot else "49669"], jd), jd
+                            )
+                            epochs.append([(-1 if foot else 1) * late.angle(v, star) for v in rays])
+                    geo, historical, modern = np.subtract(*reversed(epochs))
+                    for key, value in (
+                        ("geocentric_motion", geo),
+                        ("historical_signal", historical - geo),
+                        ("de441_signal", modern - geo),
+                    ):
+                        self.assertAlmostEqual(s[key], value, delta=0.00015)
+                    self.assertAlmostEqual(
+                        (s["end_jd"] - s["start_jd"]) * 86400, s["elapsed_seconds"], delta=20
+                    )
+
     def test_campaigns_use_published_differences_and_reviewed_tenth_opposition(self):
         import mars_explorer as explorer
 

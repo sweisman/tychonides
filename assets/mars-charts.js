@@ -283,5 +283,7 @@ function marsCharts({shape, fraction, dateLabel, data, pick}) {
   const sessions=(chart,p,settings)=>drawMarsSessions({canvas,shape,text},chart,p,settings);
   const diurnal=(chart,rows,selected,settings,clockLabel)=>
     drawMarsDiurnal({canvas,shape,text,dot},chart,rows,selected,settings,clockLabel);
-  return {sky,skyRows,orbitRows,campaign,campaignRows,parallax,sessions,diurnal};
+  const overview=(chart,rows,r,settings,order)=>drawMarsOverview({canvas,shape,text,pick},chart,rows,r,settings,order);
+  const worksheet=(chart,w)=>drawMarsWorksheet({canvas,text,shape},chart,w);
+  return {sky,skyRows,orbitRows,campaign,campaignRows,parallax,sessions,diurnal,overview,worksheet};
 }

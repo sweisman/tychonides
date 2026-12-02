@@ -62,7 +62,8 @@
     else control.selectedIndex = 0;
   }
   function rowLabel(r) {
-    if (r.before) return r.star+" · "+clockLabel(r.before.hours)+" → "+clockLabel(r.after.hours)+" · "+r.before.name+" to "+r.after.name;
+    if (r.scenarios) return r.night+" · "+r.stars;
+    if (r.before) return (form.view.value==="intervals"?r.night+" · ":"")+r.star+" · "+clockLabel(r.before.hours)+" → "+clockLabel(r.after.hours)+" · "+r.before.name+" to "+r.after.name;
     if (r.observed_exact_arcsec) return [clockLabel(r.hours),r.star,r.reading].join(" · ");
     return [dateLabel(r.date), r.model || r.star || r.kind || human(r.role), r.clock || "", r.reading].filter(Boolean).join(" · ");
   }
@@ -71,11 +72,11 @@
   }
   function parallaxSettings() {
     return {motion:byId("motion").checked,original:byId("original").checked,
-      clock:["sessions","diurnal"].includes(form.view.value) && byId("compare-clock").checked,
+      clock:["sessions","diurnal","intervals"].includes(form.view.value) && byId("compare-clock").checked,
       air:byId("refraction").checked?airRadios.find(r=>r.checked).value:"none"};
   }
   function restoreParallax(p) {
-    const mode=p.get("motion"), model=p.get("air") || (p.get("view")==="sessions"?"standard":"none");
+    const mode=p.get("motion"), model=p.get("air") || (["sessions","intervals"].includes(p.get("view"))?"standard":"none");
     const air=airRadios.find(r=>r.value===model);
     byId("motion").checked=!["raw","off"].includes(mode);
     byId("original").checked=p.has("original")?p.get("original")!=="off":mode!=="corrected";
@@ -87,13 +88,15 @@
     const p = new URLSearchParams({view:form.view.value});
     if (form.view.value==="oppositions") {
       campaignFields.forEach(key=>p.set(key,byId(key).value));
-    } else if (timedViews.includes(form.view.value)) {
-      parallaxFields.forEach(key=>{if(byId(key).value) p.set(key,byId(key).value);});
+    } else if (timedViews.includes(form.view.value) || form.view.value==="intervals") {
+      if (form.view.value==="intervals") p.set("order",byId("interval-order").value);
+      else parallaxFields.forEach(key=>{if(byId(key).value) p.set(key,byId(key).value);});
       const {motion,original,air,clock}=parallaxSettings();
-      if (form.view.value!=="diurnal") {p.set("motion",motion?"on":"off");p.set("original",original?"on":"off");}
+      if (form.view.value!=="diurnal") p.set("motion",motion?"on":"off");
+      if (form.view.value==="parallax" || form.view.value==="sessions") p.set("original",original?"on":"off");
       p.set("air",air);
       if (clock) p.set("clock","altitudes");
-    } else {
+    } else if (form.view.value!=="worksheets") {
       for (const key of fields.slice(1)) if (form[key].value) p.set(key, form[key].value);
     }
     if (selected) p.set("id", selected.id);
@@ -107,6 +110,8 @@
     const p = new URLSearchParams(location.search);
     stop();
     selectValue("view", p.get("view") || "sky");
+    byId("interval-order").value=p.get("order") || "historical";
+    if (!byId("interval-order").value) byId("interval-order").selectedIndex=0;
     for (const key of fields.slice(1)) selectValue(key, p.get(key) || "");
     byId("sky-model").value = p.get("overlay") || "both";
     if (!byId("sky-model").value) byId("sky-model").selectedIndex=0;
@@ -137,9 +142,16 @@
     const sky = view === "sky";
     const opposition = view === "oppositions";
     const parallax=view==="parallax";
+    const overview=view==="intervals", worksheets=view==="worksheets";
     const sessions=view==="sessions", diurnal=view==="diurnal", parallaxControls=timedViews.includes(view);
+    if (save && overview && !timedViews.includes(previousView) && previousView!==view)
+      restoreParallax(new URLSearchParams({view}));
+    if (save && previousView==="intervals" && parallaxControls && selected) {
+      byId("night").value=selected.night;
+      parallaxStars(selected.hip);
+    }
     if (save && view!==previousView && parallaxControls) {
-      if ((sessions || diurnal) && !timedViews.includes(previousView)) {
+      if ((sessions || diurnal) && !timedViews.includes(previousView) && previousView!=="intervals") {
         byId("night").value="1582-11-25";
         parallaxStars("");
         restoreParallax(new URLSearchParams({view}));
@@ -149,15 +161,17 @@
       }
     }
     previousView=view;
-    byId("date-control").hidden=opposition || parallaxControls;
+    byId("date-control").hidden=opposition || parallaxControls || worksheets || overview;
+    byId("interval-order-control").hidden=!overview;
+    byId("interval-selection").hidden=!overview;
     parallaxFields.forEach(key=>byId(key+"-control").hidden=!parallaxControls);
-    byId("corrections-control").hidden=!parallaxControls;
-    byId("air-control").hidden=!parallaxControls || !byId("refraction").checked;
-    byId("original-control").hidden=sessions || diurnal;
-    byId("clock-control").hidden=!sessions && !diurnal;
+    byId("corrections-control").hidden=!parallaxControls && !overview;
+    byId("air-control").hidden=(!parallaxControls && !overview) || !byId("refraction").checked;
+    byId("original-control").hidden=sessions || diurnal || overview;
+    byId("clock-control").hidden=!sessions && !diurnal && !overview;
     byId("motion-control").hidden=diurnal;
     byId("reading-controls").hidden=!diurnal;
-    byId("clock-label").textContent=diurnal?"Use altitude-adjusted times":"Compare altitude-adjusted clocks";
+    byId("clock-label").textContent=diurnal || overview?"Use altitude-adjusted times":"Compare altitude-adjusted clocks";
     byId("refraction-label").textContent=diurnal?"Apply refraction to the sight lines":"Remove atmospheric refraction";
     byId("original").disabled=!byId("motion").checked && !byId("refraction").checked;
     campaignFields.forEach(key=>byId(key+"-control").hidden=!opposition);
@@ -180,6 +194,10 @@
         shown=byId("quantity").value==="difference"?[...c.predictions]:[...shown,...c.predictions];
         shown.sort((a,b)=>a.date.localeCompare(b.date));
       }
+    } else if (worksheets) {
+      shown=Object.values(data.parallax).flatMap(n=>n.worksheets||[]);
+    } else if (overview) {
+      shown=marsOverview(data.parallax,parallaxSettings(),fraction,byId("interval-order").value);
     } else if (parallaxControls) {
       shown=data.parallax[byId("night").value].readings.filter(r=>!byId("hip").value || r.hip===byId("hip").value);
       if (sessions) shown=marsSessionPairs(shown,parallaxSettings(),fraction);
@@ -191,14 +209,20 @@
           form.series.value === "linked" ? r.cases.length > 0 : r.cases.length === 0));
     });
     selected = shown.find(r => r.id === preferred) || (parallax || diurnal ? shown.at(-1) : shown[0]);
-    const pickLabel=byId("pick-label"), next=sessions || diurnal?byId("plot-title"):byId("detail");
+    const pickLabel=byId("pick-label"), next=sessions || diurnal || overview || worksheets?byId("plot-title"):byId("detail");
     if (pickLabel.nextElementSibling!==next) next.before(pickLabel);
-    byId("pick-title").textContent=sessions?"Star and observing sessions":"Selected record";
+    byId("pick-title").textContent=worksheets?"Worksheet interval":sessions || overview?"Star and observing sessions":"Selected record";
     options(byId("pick"), shown.map(r => [r.id, rowLabel(r)]));
     if (selected) byId("pick").value = selected.id;
     byId("pick").disabled = !selected;
     byId("download").disabled = !shown.length;
-    if (diurnal) {
+    if (worksheets) {
+      byId("plot-title").textContent="Tycho’s evening-to-dawn worksheets";
+      byId("plot-note").textContent="Subtracting the log’s estimated motion from its apparent displacement gives the remainder. The projections use the same airless DE441 directions at each epoch and the two indicated distances. The printed triangles use their own recorded altitudes and geometry.";
+    } else if (overview) {
+      byId("plot-title").textContent="All same-star intervals";
+      byId("plot-note").textContent="Each row compares the later and earlier means of one star. SD is the sample standard deviation of readings within each session after the selected corrections. A dash marks a single reading or an unavailable clock. Shared setup and clock errors can move an entire session together.";
+    } else if (diurnal) {
       byId("plot-title").textContent="Diurnal parallax geometry · "+selected.night+" (Julian)";
       byId("plot-note").textContent="Each dot on Earth places Uraniborg at a reading of this star. The chord starts at its first reading that night. Both sky predictions use the same DE441 direction at the selected hour. Changing the assumed distance changes the shift seen from Uraniborg. The dashed lines project that shift onto the measured star distance.";
     } else if (sessions) {
@@ -297,6 +321,15 @@
   function draw() {
     const view = form.view.value, mode = modes[view], chart = byId("chart");
     chart.replaceChildren();
+    if (view==="worksheets" || view==="intervals") {
+      const worksheet=view==="worksheets";
+      svg=worksheet?charts.worksheet(chart,selected):charts.overview(chart,shown,selected,parallaxSettings(),byId("interval-order").value);
+      if (!worksheet) byId("interval-selection-text").textContent=selected.night+" · "+selected.star+" · "+selected.before.name+" to "+selected.after.name;
+      byId("count").textContent=worksheet?"Two nights · three intervals · six worksheet epochs":
+        shown.filter(p=>p.display).length+" of "+shown.length+" intervals with both times · "+selected.shared.length+" other intervals share readings with this selection";
+      byId("save-chart").disabled=false;
+      return;
+    }
     if (view==="diurnal") {
       const index=shown.indexOf(selected);
       svg=charts.diurnal(chart,shown,selected,parallaxSettings(),clockLabel);
@@ -529,6 +562,75 @@
     parent.replaceChildren();
     if (!r) return;
     const view = form.view.value;
+    if (view==="worksheets") {
+      element("h3",r.night+" · "+r.stars,parent);
+      const fmt=v=>v.toFixed(2)+"″";
+      info(parent,[["Coordinate",r.axis],["Adopted distance",r.radii+" Earth radii"],
+        ["Apparent westward shift from printed positions",fmt(r.apparent)],["From reconstructed positions",fmt(r.recomputed_apparent)],
+        ["Evening and morning corrections in print",r.epochs.map(e=>e.coords.along_par.arcsec+"″").join(" + ")],
+        ["Recomputed components",r.recomputed_components.map(fmt).join(" + ")],
+        ["Apparent shift after printed corrections",fmt(r.printed_corrected)]]);
+      for (const s of r.scenarios) {
+        element("h4",marsWorksheetClock(s.evening_seconds,false)+" to "+marsWorksheetClock(s.morning_seconds,true)+" · "+s.clock,parent);
+        const lines=[["Elapsed local time",s.elapsed_seconds/3600+" hours"]];
+        for (const [rate,v] of Object.entries(s.log_motion)) {
+          lines.push([marsRateLabels[rate],fmt(v)+" of motion · "+fmt(r.apparent-v)+" remains"]);
+        }
+        lines.push(["DE441 geocentric westward motion",fmt(s.geocentric_motion)],
+          ["DE441 westward motion from Uraniborg",fmt(s.geocentric_motion+s.de441_signal)],
+          ["Parallax at "+r.radii+" Earth radii",fmt(s.historical_signal)],["Parallax at DE441 distance",fmt(s.de441_signal)]);
+        info(parent,lines);
+        const p=element("p",null,parent);
+        link(p,"Evening clock · p. "+s.start_clock.page,s.start_clock.url);p.append(" · ");
+        link(p,"Morning clock · p. "+s.end_clock.page,s.end_clock.url);
+      }
+      if (r.scenarios.length===2) {
+        const [a,b]=r.scenarios;
+        const key="motion from bracketing log days";
+        element("p","Using the observing log’s 19:45 time shortens the interval by 15 minutes. With the same measured distance, the remainder increases by "+fmt(a.log_motion[key]-b.log_motion[key])+
+          ". The projected westward shift decreases by "+fmt(a.historical_signal-b.historical_signal)+" at 778 Earth radii and "+fmt(a.de441_signal-b.de441_signal)+" at the DE441 distance.",parent);
+      }
+      element("p",r.id==="dec_night"?
+        "The worksheet uses its along-parallel components directly as longitude corrections. The ephemeris comparison uses coordinate longitude. December 26 also contributes to the two four-day rates.":
+        "The worksheet adds the Regulus distance to its fixed node arc or subtracts the Elnath distance from its node arc. The predictions apply that same operation to each calculated star distance. Atmospheric effects and errors in the log’s multi-day rate can enter the observed remainder.",parent);
+      const ul=element("ul",null,parent);
+      for (const e of r.epochs) {
+        const c=e.coords.longitude||e.coords.node_arc, li=element("li",null,ul);
+        li.append(e.clock+" · ");link(li,"Printed position "+c.reading+" · p. "+c.page,c.url);
+        li.append(" · ");link(li,"Along-axis correction "+e.coords.along_par.arcsec+"″ · p. "+e.coords.along_par.page,e.coords.along_par.url);
+      }
+      const p=element("p",null,parent);
+      link(p,"Worksheet reconstruction and source tables","mars-parallax-worksheets.html");
+      p.append(" · ");link(p,"Individual star readings","?"+new URLSearchParams({view:"parallax",night:r.night}));
+      return;
+    }
+    if (view==="intervals") {
+      const settings=parallaxSettings(), p=r.display;
+      const value=v=>v==null?"Unavailable":v.toFixed(1)+"″";
+      element("h3",r.night+" · "+r.star+" · "+r.before.name+" to "+r.after.name,parent);
+      info(parent,[["Recorded change",value(r.observed)],["Remaining shift",value(p?.remaining)],
+        ["Predicted at the historical distance",value(p?.historical)],["Predicted at the DE441 distance",value(p?.modern)],
+        ["Earlier session",r.before.rows.length+" readings · SD "+value(r.scatterBefore)],
+        ["Later session",r.after.rows.length+" readings · SD "+value(r.scatterAfter)]]);
+      if (!p) element("p","One session lacks an altitude-based time. The printed clocks give the interval in the session comparison.",parent);
+      const params=new URLSearchParams({view:"sessions",night:r.night,hip:r.hip,id:r.id,motion:settings.motion?"on":"off",air:settings.air});
+      if (settings.clock) params.set("clock","altitudes");
+      link(parent,"Inspect both sessions, their clocks, and the printed readings","?"+params);
+      if (r.shared.length) {
+        element("h4","Intervals reusing these readings",parent);
+        const ul=element("ul",null,parent);
+        for (const id of r.shared) {
+          const q=shown.find(v=>v.id===id), li=element("li",null,ul);
+          const query=new URLSearchParams({view:"intervals",id,order:byId("interval-order").value,
+            air:settings.air,motion:settings.motion?"on":"off"});
+          if (settings.clock) query.set("clock","altitudes");
+          link(li,q.before.name+" to "+q.after.name,"?"+query);
+          const common=[r.before,r.after].filter(g=>g===q.before||g===q.after);
+          li.append(" · "+common.map(g=>g.name+" ("+g.rows.length+" readings)").join(", "));
+        }
+      } else element("p","This interval shares no catalog readings with another interval in the overview.",parent);
+      return;
+    }
     if (view==="diurnal") {
       const settings=parallaxSettings(), first=shown[0], epoch=marsDiurnal.epoch(r,settings.clock);
       const g=marsDiurnal.reading(r,first,settings);
@@ -589,6 +691,9 @@
       }
       const study=r.night.startsWith("1587")?"mars-parallax-1587":"mars-parallax-1583";
       link(parent,"Published session means and uncertainty",study+".html#pairs-of-sessions");
+      const all=new URLSearchParams({view:"intervals",id:r.id,air,motion:motion?"on":"off"});
+      if (clock) all.set("clock","altitudes");
+      parent.append(" · ");link(parent,"Compare all 36 intervals","?"+all);
       return;
     }
     if (view==="parallax") {
@@ -622,6 +727,7 @@
           "The January worksheet adopts 778 Earth radii. The study estimates motion from readings on bracketing days. The evening Regulus worksheet uses 7:30 p.m. The observing entry gives 7:45 p.m.",parent);
         for (const w of night.worksheets) {
           element("h4",w.stars,parent);
+          link(parent,"Compare the printed worksheet and predictions","?"+new URLSearchParams({view:"worksheets",id:w.id}));
           for (const e of w.epochs) {
             const p=element("p",e.clock+" · ",parent);
             for (const [key,name] of [["longitude","Longitude in Cancer"],["latitude","North latitude"],["node_arc","Arc from the equator crossing"]]) {
@@ -746,7 +852,8 @@
     const title=byId("plot-title").textContent;
     const subtitle=view==="oppositions"?byId("model").selectedOptions[0].text:
       view==="sky"?byId("sky-model").selectedOptions[0].text:
-      timedViews.includes(view)?marsAirModels[parallaxSettings().air]:"1595 observing campaign";
+      view==="worksheets"?selected.night+" · airless ephemeris":
+      timedViews.includes(view) || view==="intervals"?marsAirModels[parallaxSettings().air]:"1595 observing campaign";
     const label=subtitle+" · "+data.release.replace("tychonides-","Catalog ");
     plot.setAttribute("viewBox",`0 -52 ${width} ${height+52}`);
     shape("rect",{x:0,y:-52,width,height:52,fill:"white"},plot);
@@ -754,6 +861,7 @@
     shape("text",{x:8,y:-10,"font-size":11,fill:"#253c4c"},plot,label);
     shape("desc",{},plot,byId("plot-note").textContent);
     const name=view==="oppositions"?"mars-opposition-"+byId("campaign").value:
+      view==="worksheets"?"mars-worksheet-"+selected.id:view==="intervals"?"mars-same-star-intervals":
       timedViews.includes(view)?"mars-"+view+"-"+selected.night:"mars-1595-"+view;
     download(name+".svg",new Blob([new XMLSerializer().serializeToString(plot)],{type:"image/svg+xml"}));
   }
@@ -782,6 +890,7 @@
       fields.forEach(key=>form[key].addEventListener("change",()=>{stop(); render(selected?.id,true);}));
       byId("sky-model").addEventListener("change",()=>{stop(); render(selected?.id,true);});
       byId("geometry").addEventListener("change",()=>{stop(); render(selected?.id,true);});
+      byId("interval-order").addEventListener("change",()=>render(selected?.id,true));
       byId("prev-night").addEventListener("click",()=>{stop(); stepNight(-1);});
       byId("next-night").addEventListener("click",()=>{stop(); stepNight(1);});
       byId("play-nights").addEventListener("click",()=>{
@@ -803,6 +912,15 @@
         render(null,true);
       });
       byId("download").addEventListener("click",()=>{
+        if (form.view.value==="worksheets") {
+          saveRows("mars-parallax-worksheets",shown.flatMap(marsWorksheetRows).map(r=>({release:data.release,calendar:"Julian",...r})));
+          return;
+        }
+        if (form.view.value==="intervals") {
+          const settings=parallaxSettings();
+          saveRows("mars-same-star-intervals",shown.map(r=>({release:data.release,calendar:"Julian",...marsOverviewRow(r,settings)})));
+          return;
+        }
         if (form.view.value==="diurnal") {
           const settings=parallaxSettings();
           saveRows("mars-diurnal-"+selected.night,shown.map(r=>({release:data.release,calendar:"Julian",

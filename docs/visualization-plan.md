@@ -35,6 +35,10 @@ Select **Compare altitude-adjusted clocks** to see the printed and adjusted mean
 
 For 1582–83 the calculation uses the study’s hourly DE441 positions. For 1587 it uses 36 additional geocentric Mars positions at the supported adjusted epochs. The explorer rebuilds offline. Regenerate those 36 reference positions with `python examples/mars_parallax_ephemeris.py --clock-adjusted`. [Adjusted-epoch reference positions](../examples/mars-parallax-clock-ephemeris.csv)
 
+The [worksheet comparison](mars-explorer.html?view=worksheets) shows the printed and reconstructed components beside the remainder inferred from each historical motion rate and the airless predictions on the same axis. The [Regulus calculation](mars-explorer.html?view=worksheets&id=jan_heart_night) carries the 19:30 worksheet and 19:45 observing clocks separately. [Methods and numerical comparison](mars-parallax-worksheets.md#comparing-the-same-displacement-at-two-distances)
+
+The [overview of all 36 intervals](mars-explorer.html?view=intervals) orders them by the magnitude of either prediction or by observing date. Selecting an interval identifies the other intervals that use any of the same readings. Fifteen intervals overlap another interval this way. Each row reports the sample standard deviation of the individually corrected readings in its earlier and later sessions. A single reading supplies no estimate of scatter, and repeated readings may share a common error. For Elnath on November 25 the two standard deviations are 13.4″ and 6.7″ with the printed clock, motion removed, and Bennett standard air. [Elnath interval](mars-explorer.html?view=intervals&id=1582-11-25_25428_first_second)
+
 The explorer also plots
 worksheet declinations, reduced longitudes, and differences between timed star distances
 and modern apparent separations. A selected point leads to the source record, printed

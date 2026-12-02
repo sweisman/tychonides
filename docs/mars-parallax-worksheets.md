@@ -50,6 +50,23 @@ The two December rates use the log’s 1°40′ and its later 1°35′36″ over
 
 For the January rate, the foot distance fell from 23°29′ on January 16 at 7:30 p.m. to 22°46½′ on January 19 at 7:16 p.m. Regulus increased from 43°58′ to 44°27½′ between 5 a.m. on January 17 and January 19. These bracketing readings give a local rate independently of the four worksheet distances. They retain their own refraction and instrument errors. The January appendix asks how much the fixed stars refract and supplies no measured correction for these four distances. The difference between columns therefore includes atmospheric effects, clock choices, and the approximation of steady motion. [Bracketing log readings, pp. 242–245](https://archive.org/details/operaomniaedidit10brahuoft/page/n283/mode/1up) · [Recovery at the actual observing times](planetary-parallax-recovery.md)
 
+### Comparing the same displacement at two distances
+
+How much apparent westward motion remains after subtracting the motion estimated from other log entries? The third column below gives that remainder. The printed corrections come from the worksheet triangles. The last two columns use the same airless DE441 direction at each epoch and change only the distance to Mars. All shifts are in arcseconds. [Interactive worksheet comparison and CSV](mars-explorer.html?view=worksheets)
+
+| Interval | Evening clock | Apparent motion less the log’s motion estimate | Sum of printed corrections | Predicted at the adopted distance | Predicted at the DE441 distance |
+| --- | --- | ---: | ---: | ---: | ---: |
+| December, longitude | 20:30 | 17.1 or 46.7 | 277 | 277.5 | 13.3 |
+| January, Elnath | 17:30 | 73.6 | 281 | 279.5 | 13.2 |
+| January, Regulus | 19:30 | 99.7 | 228 | 226.1 | 10.7 |
+| January, Regulus | 19:45 | 108.9 | — | 218.0 | 10.3 |
+
+In December, westward motion is a decrease in ecliptic longitude. In January the printed construction adds the Regulus distance or subtracts the Elnath distance from a fixed stellar arc. Applying the same signs to the predicted star distances preserves the worksheet observable. The parallax prediction is the evening-to-dawn change seen from Uraniborg minus the change seen from Earth’s center. Refraction and errors in the multi-day rates can contribute to the observed remainder.
+
+For Regulus the recorded distance stays fixed at 44°06½′. Moving its evening time to 19:45 shortens the interval from 9½ hours to 9¼. The interpolated motion falls by 9.22″ and the remainder increases by that amount. At 778 Earth radii the predicted shift falls by 8.09″, and at the DE441 distance it falls by 0.38″. The printed triangles use 19:30. [Compare the two Regulus clocks](mars-explorer.html?view=worksheets&id=jan_heart_night)
+
 ## Reproduction
 
 Run `python examples/mars_parallax_worksheets.py` from the repository root. Add `--catalog downloads/tychonides.sqlite` to verify the 94 inputs against catalog 1.4.8. The output preserves each printed comparison and its difference at higher precision than the display tables. [Source-linked inputs](../examples/mars-parallax-worksheet-inputs.csv) · [Calculation](../examples/mars_parallax_worksheets.py) · [Numerical results](figures/mars-parallax-worksheets.csv)
+
+Run `python examples/mars_explorer.py --catalog downloads/tychonides.sqlite` to reproduce the three intervals and the alternative Regulus epoch from the cached hourly ephemeris. [Comparison calculation](../examples/mars_explorer_parallax.py)

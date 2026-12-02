@@ -57,6 +57,7 @@ In the Mars explorer, follow four orbital constructions through the same night i
 | [How wide did the Moon appear during an eclipse?](docs/lunar-diameter.md)            | Follow two measurements of the Moon during the same eclipse, 25′ with a sextant and 29′ with a radius, back to the same printed page.            |
 | [Which lunar predictions share an observing hour?](docs/lunar-predictions.md)        | Follow the local and reduced hours Tycho gives beside his lunar positions.                                                                       |
 | [Which night did the observers mean at the 1600 Mars opposition?](docs/mars-1600.md) | Read the same event in two calendars, then compare the recorded longitudes.                                                                      |
+| [How much of Mars’s overnight shift did Tycho attribute to parallax?](docs/mars-parallax-worksheets.md) | Reconstruct the December and January worksheets, then compare the shifts and scatter across [36 same-star intervals](docs/mars-explorer.html?view=intervals). |
 
 The studies give their source selections, calculations, and uncertainties.
 The research program collects the nine new studies and nine extensions, and

@@ -7,6 +7,7 @@ from fractions import Fraction
 import mars_parallax_1583 as early
 import mars_parallax_1587 as late
 from mars_parallax_1583_extension import extend_sky
+from mars_opposition_reductions import ecliptic
 from mars_select import clean
 from refraction_tables import COLD, STANDARD
 
@@ -69,8 +70,38 @@ def citation(db, row, exact):
     return dict(id=row["id"], source=found[0], page=str(found[1]), url=found[2])
 
 
+def worksheet_epoch(sky, night, seconds, morning, hip, radii):
+    """Signed westward coordinate, at the local apparent time carried by the worksheet."""
+    jd = late.instant(
+        dict(
+            julian_date=night, clock_seconds=seconds, clock_origin="midnight" if morning else "noon"
+        )
+    )
+    if hip:
+        # The worksheet adds the Regulus distance to its node arc and subtracts Elnath's.
+        sign = -1 if hip == "25428" else 1
+        coordinates = [
+            sign * sky.distance(jd, hip, parallax, air=None)
+            for parallax in (0, math.asin(1 / radii) * late.ARCSECONDS, None)
+        ]
+    else:
+        planet, distance = sky.planet(jd)
+        center = late.of_date(planet, jd)
+        up = late.zenith(jd)
+        tilt = late.mean_elements(jd)[2]
+        coordinates = []
+        for ray in (center, radii * center - up, distance * center - up):
+            x, y, z = ray
+            ra = math.degrees(math.atan2(y, x))
+            dec = math.degrees(math.atan2(z, math.hypot(x, y)))
+            coordinates.append(-3600 * ecliptic(ra, dec, tilt)[0])
+    return jd, coordinates
+
+
 def worksheet_intervals(db, results):
     inputs = {(r["case"], r["field"]): r for r in late.read("mars-parallax-worksheet-inputs.csv")}
+    sky = early.Sky()
+    computed = {(r["case"], r["step"]): float(r["computed"]) for r in results}
     intervals = defaultdict(list)
     for night, case, stars, cases, clocks in [
         (
@@ -107,13 +138,66 @@ def worksheet_intervals(db, results):
                         arcsec=r["value_exact"],
                     )
             epochs.append(dict(clock=clock, coords=coords))
+        december = case == "dec_night"
+        hip = None if december else ("25428" if case == "jan_foot_night" else "49669")
+        orbit = "dec_orbit" if december else "jan_orbit"
+        radii = int(inputs[orbit, "radii"]["value_exact"])
+        rates = {s: v for s, v in steps.items() if s.startswith("motion from ")}
+        pm_clock, am_clock = (inputs[k, "clock"] for k in cases)
+        am_seconds = int(am_clock["value_exact"])
+        worksheet_seconds = int(pm_clock["value_exact"])
+        am_jd, dawn = worksheet_epoch(sky, night, am_seconds, True, hip, radii)
+        clock_cases = [("worksheet", pm_clock)]
+        if hip == "49669":
+            clock_cases.append(("observing log", inputs["jan_other", "log_heart_clock"]))
+        scenarios = []
+        for basis, start in clock_cases:
+            pm_seconds = int(start["value_exact"])
+            pm_jd, evening = worksheet_epoch(sky, night, pm_seconds, False, hip, radii)
+            geo, historical, modern = [
+                end - begin for begin, end in zip(evening, dawn, strict=True)
+            ]
+            elapsed = 43200 + am_seconds - pm_seconds
+            worksheet_elapsed = 43200 + am_seconds - worksheet_seconds
+            scenarios.append(
+                dict(
+                    clock=basis,
+                    evening_seconds=pm_seconds,
+                    morning_seconds=am_seconds,
+                    elapsed_seconds=elapsed,
+                    start_jd=round(pm_jd, 8),
+                    end_jd=round(am_jd, 8),
+                    geocentric_motion=round(geo, 4),
+                    historical_signal=round(historical - geo, 4),
+                    de441_signal=round(modern - geo, 4),
+                    log_motion={
+                        s: round(v * elapsed / worksheet_elapsed, 4) for s, v in rates.items()
+                    },
+                    start_clock=citation(db, start, start["value_exact"]),
+                    end_clock=citation(db, am_clock, am_clock["value_exact"]),
+                )
+            )
+        along = "along ecliptic parallel" if december else "along star circle"
+        position = "longitude within Cancer" if december else "equator to Mars"
+        pm, am = (computed[k, position] for k in cases)
         intervals[night].append(
             dict(
+                id=case,
+                night=night,
+                radii=radii,
+                axis="Ecliptic longitude"
+                if december
+                else "Star-circle arc from "
+                + ("Elnath" if hip == "25428" else "Regulus")
+                + " distance",
+                recomputed_apparent=round(pm - am if december else am - pm, 4),
+                recomputed_components=[computed[k, along] for k in cases],
+                scenarios=scenarios,
                 stars=stars,
                 epochs=epochs,
                 apparent=steps["apparent westward motion"],
                 printed_corrected=steps["westward motion with printed corrections"],
-                rates={s: v for s, v in steps.items() if s.startswith("motion from ")},
+                rates=rates,
             )
         )
     return intervals

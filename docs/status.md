@@ -905,3 +905,5 @@ The [catalog release notes](../CHANGELOG.md) describe each release.
 The [same-star clock comparison](mars-explorer.html?view=sessions&clock=altitudes) shows results at both printed and altitude-adjusted times for 34 of 36 intervals, including Elnath on November 25, 1582. The other two intervals include a March 1587 meridian session without an altitude-based clock estimate. The [observer geometry view](mars-explorer.html?view=diurnal) shows the site-to-site chord and the parallax along each star distance. [1582–83 clock evidence](mars-parallax-1583.md#clocks) · [1587 clock evidence](mars-parallax-1587.md#clocks)
 
 The [research program](research-plan.md) records the original 18 comparisons, the follow-up studies, and the wider scientific objectives.
+
+The [worksheet comparison](mars-explorer.html?view=worksheets) follows the December and January calculations at their adopted distances of 721 and 778 Earth radii. The [campaign overview](mars-explorer.html?view=intervals) shows the remaining shift, both projections, within-session scatter, and shared observations for all 36 same-star intervals.

@@ -7,6 +7,7 @@ const vm = require("node:vm");
 const root = resolve(__dirname, "..");
 const context = vm.createContext({});
 vm.runInContext(readFileSync(resolve(root, "assets/mars-parallax-chart.js"), "utf8"), context);
+vm.runInContext(readFileSync(resolve(root, "assets/mars-comparisons.js"), "utf8"), context);
 const {parallax} = JSON.parse(readFileSync(resolve(root, "docs/figures/mars-explorer.json")));
 
 function separation([a,b],[c,d]) {
@@ -65,6 +66,44 @@ test("The November 25 Elnath sessions reproduce the published +57″ change of r
 });
 
 const fraction=s=>{const [n,d=1]=s.split("/").map(Number);return n/d;};
+test("Overview preserves interval identities, shared readings and within-session scatter",()=>{
+  for (const clock of [false,true]) for (const air of ["none","tycho","standard","cold"]) {
+    const settings={clock,air,motion:true}, pairs=context.marsOverview(parallax,settings,fraction,"historical");
+    assert.equal(pairs.length,36);assert.equal(pairs.filter(p=>p.display).length,clock?34:36);
+    let last=Infinity;
+    for (const p of pairs) {
+      if (p.display) {assert.ok(Math.abs(p.display.historical)<=last);last=Math.abs(p.display.historical);}
+      const ids=pair=>[...pair.before.rows,...pair.after.rows].map(r=>r.id);
+      const shared=pairs.filter(q=>q!==p && ids(q).some(id=>ids(p).includes(id))).map(q=>q.id);
+      assert.deepEqual([...p.shared].sort(),[...shared].sort());
+      const row=context.marsOverviewRow(p,settings);
+      assert.equal(row.clock_available,Boolean(p.display));assert.equal(row.earlier_ids.length,p.before.rows.length);
+      for (const [g,sd] of [[p.before,p.scatterBefore],[p.after,p.scatterAfter]]) {
+        if (g.rows.length<2 || (clock&&!g.adjusted)) {assert.equal(sd,null);continue;}
+        const vals=g.rows.map(r=>{
+          const e=clock?r.clock_adjusted:r;
+          const bend={none:0,standard:e.refraction_arcsec,cold:e.cold_refraction_arcsec,tycho:e.tycho_refraction_arcsec}[air];
+          return fraction(r.observed_exact_arcsec)-e.geocentric_arcsec-bend;
+        });
+        let differences=0;
+        for(let i=0;i<vals.length;i++)for(let j=0;j<i;j++)differences+=(vals[i]-vals[j])**2;
+        assert.ok(Math.abs(sd-Math.sqrt(differences/(vals.length*(vals.length-1))))<1e-8);
+      }
+    }
+  }
+});
+test("Worksheet export preserves the printed comparison and distinguishes the alternate clock",()=>{
+  const rows=Object.values(parallax).flatMap(n=>(n.worksheets||[]).flatMap(w=>context.marsWorksheetRows(w)));
+  assert.equal(rows.length,5);
+  const [a,b]=rows.filter(r=>r.id==="jan_heart_night");
+  assert.equal(a.printed_component_sum_arcsec,228);
+  assert.equal(b.printed_component_sum_arcsec,null);
+  assert.equal(b.elapsed_seconds,a.elapsed_seconds-900);
+  assert.equal(b.morning_clock_id,a.morning_clock_id);assert.notEqual(b.evening_clock_id,a.evening_clock_id);
+  assert.ok(Math.abs(b.log_motion_arcsec/a.log_motion_arcsec-b.elapsed_seconds/a.elapsed_seconds)<1e-6);
+  assert.equal(b.apparent_westward_arcsec,a.apparent_westward_arcsec);
+  assert.equal((b.remaining_westward_arcsec-a.remaining_westward_arcsec).toFixed(2),"9.22");
+});
 test("Observer geometry preserves the measured axis, finite-distance angles and nightly baseline",()=>{
   vm.runInContext(readFileSync(resolve(root,"assets/mars-diurnal.js"),"utf8"),context);
   const calculate=vm.runInContext("marsDiurnal.reading",context);
