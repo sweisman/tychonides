@@ -164,6 +164,8 @@ pairs differ by 45″.
 
 ## Clocks
 
+For Elnath on November 25, the nine evening readings average 21:08 on the printed clock and 20:52 after adjustment. The four later readings average 03:40 and 03:21. The night’s fitted line adds about −16.9 and −19.0 minutes at these mean reading times. Its later altitude check was taken several hours after the star readings. With standard air, the change in estimated refraction goes from +56.8″ to +72.0″, and the remaining shift goes from −4.7″ to −20.6″. [Compare both clocks using the same 13 readings](mars-explorer.html?view=sessions&night=1582-11-25&hip=25428&clock=altitudes)
+
 The printed hours are taken as apparent solar time at Uraniborg. The log gives
 88 altitudes of Mars with a clock on these nights. Of one list it says: “From
 these, the altitude of ♂ corresponding to the observations of the distances

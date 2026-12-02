@@ -8,6 +8,8 @@
 .mx-checks legend { padding: 0; font-size: .92rem; font-weight: 600; color: var(--ink); }
 .mx-checks label { display: flex; align-items: center; gap: .45rem; min-height: 1.7rem; font-weight: 400; cursor: pointer; }
 .mx-checks input { margin: 0; accent-color: var(--sea); }
+.mx-clock-table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.mx-clock-table th, .mx-clock-table td { padding: .3rem .45rem; text-align: left; border-bottom: 1px solid var(--line); }
 .mars-explorer select, .mars-explorer button { font: inherit; color: var(--ink); border: 1px solid #99a9af; border-radius: 4px; background: white; padding: .4rem .55rem; min-height: 2.35rem; max-width: 100%; }
 .mars-explorer button { cursor: pointer; }
 .mars-explorer button:hover, .mars-explorer button:focus-visible { background: #eaf3f3; border-color: var(--sea); }

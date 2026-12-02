@@ -65,6 +65,26 @@ test("The November 25 Elnath sessions reproduce the published +57″ change of r
 });
 
 const fraction=s=>{const [n,d=1]=s.split("/").map(Number);return n/d;};
+test("Clock comparisons use the same recorded distances and require both session offsets",()=>{
+  const compare=night=>context.marsSessionPairs(parallax[night].readings,{motion:true,air:"standard",clock:true},fraction);
+  const [elnath]=compare("1582-11-25");
+  assert.equal(elnath.remaining.toFixed(1),"-4.7");
+  assert.equal(elnath.adjusted.remaining.toFixed(1),"-20.6");
+  assert.equal(elnath.adjusted.modern.toFixed(1),"-7.7");
+  assert.equal(elnath.adjusted.historical.toFixed(1),"-181.3");
+  assert.equal(elnath.before.adjusted.minutes.toFixed(1),"-16.9");
+  assert.equal(elnath.after.adjusted.minutes.toFixed(1),"-19.0");
+  let complete=0,partial=0;
+  for (const night of Object.keys(parallax)) for (const pair of compare(night)) {
+    if (pair.adjusted) {
+      assert.equal(pair.adjusted.observed,pair.observed);complete++;
+    } else {
+      assert.equal(night,"1587-03-10");
+      assert([pair.before,pair.after].some(s=>s.name==="near the meridian" && s.adjusted===null));partial++;
+    }
+  }
+  assert.equal(complete,34);assert.equal(partial,2);
+});
 test("Same-star session means reproduce each published pair at its printed precision",()=>{
   let checked=0, count=0, longer=0;
   for (const night of Object.values(parallax)) {

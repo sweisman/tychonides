@@ -31,6 +31,10 @@ The [same-star session comparison](mars-explorer.html?view=sessions) opens with 
 
 The 36 comparisons include the 28 consecutive-session pairs in the original two studies, three pairs from the additional Gemini stars, and five first-to-last comparisons spanning an intervening session. Intervals sharing a session reuse its observations. Open either session to inspect the readings and printed pages. The CSV identifies every contributing catalog record. [1582–83 pair table](figures/mars-parallax-1583-pairs.csv) · [1587 pair table](figures/mars-parallax-1587-pairs.csv)
 
+Select **Compare altitude-adjusted clocks** to see the printed and adjusted mean times and their corresponding shifts. The 1582–83 study fits a nightly line through the median clock offsets of altitude runs, or a constant when there is one run. Runs are shared evidence for that night’s sessions. The 1587 study gives offsets by observing session. Timing evidence suffices for both ends of 34 intervals. Each correction is added to the printed hour. The calculation preserves session membership and uses the selected refraction model at each new epoch. Refraction during the altitude-based clock calibration assumes standard air. [Elnath with both clocks](mars-explorer.html?view=sessions&night=1582-11-25&clock=altitudes) · [1582–83 altitude checks](figures/mars-parallax-1583-clocks.csv) · [1587 altitude checks](figures/mars-parallax-1587-clocks.csv)
+
+For 1582–83 the calculation uses the study’s hourly DE441 positions. For 1587 it uses 36 additional geocentric Mars positions at the supported adjusted epochs. The explorer rebuilds offline. Regenerate those 36 reference positions with `python examples/mars_parallax_ephemeris.py --clock-adjusted`. [Adjusted-epoch reference positions](../examples/mars-parallax-clock-ephemeris.csv)
+
 The explorer also plots
 worksheet declinations, reduced longitudes, and differences between timed star distances
 and modern apparent separations. A selected point leads to the source record, printed

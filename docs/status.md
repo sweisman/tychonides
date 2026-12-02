@@ -902,6 +902,6 @@ The [catalog release notes](../CHANGELOG.md) describe each release.
 
 ## Next up
 
-The [same-star session comparison](mars-explorer.html?view=sessions) now links 36 intervals to the timed readings, including Elnath on November 25, 1582. The next step is to show how the clock offsets inferred from recorded altitudes change each comparison where the logs support an offset. [1582–83 measurements](mars-parallax-1583.md) · [1587 session pairs](mars-parallax-1587.md#pairs-of-sessions) · [Visualization plan](visualization-plan.md)
+The [same-star clock comparison](mars-explorer.html?view=sessions&clock=altitudes) shows results at both printed and altitude-adjusted times for 34 of 36 intervals, including Elnath on November 25, 1582. The other two intervals include a March 1587 meridian session without an altitude-based clock estimate. The [visualization plan](visualization-plan.md) also describes how to show the observer’s position and the projected diurnal baseline. [1582–83 clock evidence](mars-parallax-1583.md#clocks) · [1587 clock evidence](mars-parallax-1587.md#clocks)
 
 The [research program](research-plan.md) records the original 18 comparisons, the follow-up studies, and the wider scientific objectives.

@@ -8,7 +8,7 @@ import mars_parallax_1583 as early
 import mars_parallax_1587 as late
 from mars_parallax_1583_extension import extend_sky
 from mars_select import clean
-from refraction_tables import COLD
+from refraction_tables import COLD, STANDARD
 
 
 STAR_NAMES = {
@@ -92,6 +92,37 @@ def worksheet_intervals(db, results):
     return intervals
 
 
+def session_terms(sky, jd, hip, stellar_refraction, printed=None):
+    """Terms for one actual computation epoch, in arcseconds."""
+    geo = sky.distance(jd, hip, air=None) if printed is None else printed["geocentric"]
+    bends, projections = {}, {}
+    for name, air in (
+        ("none", None),
+        ("cold", COLD),
+        ("tycho", stellar_refraction),
+        ("standard", STANDARD),
+    ):
+        if name == "standard" and printed is not None:
+            bend, modern, historical = printed["refraction"], printed["modern"], printed["tycho"]
+        else:
+            separation = sky.distance(jd, hip, air=air) if air else geo
+            bend = separation - geo
+            factor = sky.parallax_factor(jd, hip, air, separation)
+            modern, historical = sky.modern_parallax(jd) * factor, sky.tycho_parallax * factor
+        bends[name] = round(bend, 3)
+        projections[name] = dict(modern=round(modern, 3), historical=round(historical, 3))
+    standard = projections.pop("standard")
+    return dict(
+        geocentric_arcsec=round(geo, 4),
+        refraction_arcsec=bends["standard"],
+        cold_refraction_arcsec=bends["cold"],
+        tycho_refraction_arcsec=bends["tycho"],
+        modern_projected_arcsec=standard["modern"],
+        historical_projected_arcsec=standard["historical"],
+        alternate_projections=projections,
+    )
+
+
 def parallax_dataset(db, worksheet_results):
     nights = {}
     stellar_refraction = late.tycho_table()
@@ -103,7 +134,42 @@ def parallax_dataset(db, worksheet_results):
         (late.Sky(), late.evaluate, late.read("mars-parallax-readings.csv")),
     ]:
         by_night = defaultdict(list)
-        for item in evaluate(sky, readings):
+        records = evaluate(sky, readings)
+        evidence = defaultdict(list)
+        if evaluate is early.evaluate:
+            checks, lines = early.clock_checks(sky, late.read("mars-parallax-1583-altitudes.csv"))
+            shift = early.clock_shift(lines)
+            offsets = {
+                v["row"]["id"]: shift(v["row"], v["key"]) for v in records if v["key"][0] in lines
+            }
+            adjusted_sky = sky
+            for c in checks:
+                start, end = map(float, c["hours_after_noon"].split(" to "))
+                evidence[c["night"]].append(
+                    dict(
+                        start=start,
+                        end=end,
+                        count=c["altitudes"],
+                        minutes=float(c["clock_offset_minutes"]),
+                    )
+                )
+        else:
+            checks, session_offsets = late.clock_check(sky, records)
+            offsets = {
+                v["row"]["id"]: session_offsets[v["key"]]
+                for v in records
+                if v["key"] in session_offsets
+            }
+            adjusted_sky = late.Sky(ephemeris="mars-parallax-clock-ephemeris.csv")
+            for c in checks:
+                evidence[c["julian_date"]].append(
+                    dict(
+                        session=c["session"],
+                        count=c["altitudes"],
+                        minutes=float(c["clock_offset_minutes"]),
+                    )
+                )
+        for item in records:
             by_night[item["key"][0]].append(item)
         for night, items in sorted(by_night.items()):
             items.sort(key=lambda i: (i["jd"], i["row"]["id"]))
@@ -118,19 +184,20 @@ def parallax_dataset(db, worksheet_results):
                         direction=direction(late.star_direction(sky.stars[hip], t0), t0),
                         reference_arcsec=round(sky.distance(t0, hip, air=None), 4),
                     )
-                geo = round(item["geocentric"], 4)
-                motion = round(geo - field[hip]["reference_arcsec"], 4)
-                bends, projections = {}, {}
-                for name, air in (("none", None), ("cold", COLD), ("tycho", stellar_refraction)):
-                    separation = sky.distance(jd, hip, air=air) if air else item["geocentric"]
-                    bends[name] = round(separation - item["geocentric"], 3)
-                    factor = sky.parallax_factor(jd, hip, air, separation)
-                    projections[name] = dict(
-                        historical=round(sky.tycho_parallax * factor, 3),
-                        modern=round(sky.modern_parallax(jd) * factor, 3),
+                terms = session_terms(sky, jd, hip, stellar_refraction, item)
+                motion = round(terms["geocentric_arcsec"] - field[hip]["reference_arcsec"], 4)
+                adjusted = None
+                if r["id"] in offsets:
+                    minutes = offsets[r["id"]]
+                    epoch = jd + minutes / 1440
+                    adjusted = session_terms(adjusted_sky, epoch, hip, stellar_refraction) | dict(
+                        minutes=round(minutes, 6),
+                        jd_ut=round(epoch, 8),
+                        hours=round(early.into_night(r) + minutes / 60, 7),
                     )
                 rows.append(
                     citation(db, r, exact)
+                    | terms
                     | dict(
                         night=night,
                         date=r["julian_date"],
@@ -148,19 +215,14 @@ def parallax_dataset(db, worksheet_results):
                         reading=clean(r["expression"]),
                         observed_exact_arcsec=exact,
                         motion_arcsec=motion,
-                        geocentric_arcsec=geo,
+                        clock_adjusted=adjusted,
                         corrected_arcsec=round(float(Fraction(exact)) - motion, 4),
-                        refraction_arcsec=round(item["refraction"], 3),
-                        cold_refraction_arcsec=bends["cold"],
-                        tycho_refraction_arcsec=bends["tycho"],
-                        alternate_projections=projections,
-                        modern_projected_arcsec=round(item["modern"], 3),
-                        historical_projected_arcsec=round(item["tycho"], 3),
                         mars_direction=direction(sky.planet(jd)[0], jd),
                         star_direction=direction(late.star_direction(sky.stars[hip], jd), jd),
                     )
                 )
             nights[night] = dict(
+                clock_evidence=evidence[night],
                 jd_ut=round(t0, 8),
                 historical_horizontal_arcsec=round(sky.tycho_parallax, 2),
                 mars_direction=rows[0]["mars_direction"],

@@ -70,6 +70,7 @@
   }
   function parallaxSettings() {
     return {motion:byId("motion").checked,original:byId("original").checked,
+      clock:form.view.value==="sessions" && byId("compare-clock").checked,
       air:byId("refraction").checked?airRadios.find(r=>r.checked).value:"none"};
   }
   function restoreParallax(p) {
@@ -78,6 +79,7 @@
     byId("motion").checked=!["raw","off"].includes(mode);
     byId("original").checked=p.has("original")?p.get("original")!=="off":mode!=="corrected";
     byId("refraction").checked=Boolean(air);
+    byId("compare-clock").checked=p.get("clock")==="altitudes";
     for (const radio of airRadios) radio.checked=air?radio===air:radio.value==="standard";
   }
   function setLocation(replace = false) {
@@ -86,8 +88,9 @@
       campaignFields.forEach(key=>p.set(key,byId(key).value));
     } else if (["parallax","sessions"].includes(form.view.value)) {
       parallaxFields.forEach(key=>{if(byId(key).value) p.set(key,byId(key).value);});
-      const {motion,original,air}=parallaxSettings();
+      const {motion,original,air,clock}=parallaxSettings();
       p.set("motion",motion?"on":"off");p.set("original",original?"on":"off");p.set("air",air);
+      if (clock) p.set("clock","altitudes");
     } else {
       for (const key of fields.slice(1)) if (form[key].value) p.set(key, form[key].value);
     }
@@ -141,6 +144,7 @@
     byId("corrections-control").hidden=!parallaxControls;
     byId("air-control").hidden=!parallaxControls || !byId("refraction").checked;
     byId("original-control").hidden=sessions;
+    byId("clock-control").hidden=!sessions;
     byId("original").disabled=!byId("motion").checked && !byId("refraction").checked;
     campaignFields.forEach(key=>byId(key+"-control").hidden=!opposition);
     byId("sky-model-control").hidden = byId("geometry-control").hidden = byId("night-controls").hidden = !sky;
@@ -437,19 +441,77 @@
       readingList.forEach(d=>link(element("li",null,list),rowLabel(d),href("distances",d.id)));
     }
   }
+  function clockChecks(night,group) {
+    return night.clock_evidence.filter(e=>!e.session || e.session===group.name);
+  }
+  function clockEvidenceLabel(e) {
+    return (e.session || clockLabel(e.start)+"–"+clockLabel(e.end))+" · "+e.count+
+      (e.count===1?" altitude":" altitudes")+" · "+(e.minutes>0?"+":"")+e.minutes.toFixed(1)+" min";
+  }
+  function sessionClockExport(p) {
+    const night=data.parallax[p.night],a=p.adjusted;
+    const values={clock_basis:p.night.startsWith("1587")?"session mean":
+      night.clock_evidence.length===1?"one altitude run shared across night":"line through altitude runs shared across night",
+      adjusted_pair_available:Boolean(a),adjusted_motion_arcsec:a?.motion,
+      adjusted_refraction_change_arcsec:a?.refraction,adjusted_remaining_arcsec:a?.remaining,
+      difference_in_remaining_arcsec:a?a.remaining-p.remaining:null,
+      adjusted_historical_projected_change_arcsec:a?.historical,adjusted_de441_projected_change_arcsec:a?.modern};
+    for (const [key,g] of [["earlier",p.before],["later",p.after]]) {
+      const checks=clockChecks(night,g);
+      values[key+"_adjusted_mean_hours_after_noon"]=g.adjusted?.hours;
+      values[key+"_mean_minutes_added"]=g.adjusted?.minutes;
+      values[key+"_clock_altitudes"]=checks.reduce((sum,e)=>sum+e.count,0);
+      values[key+"_clock_checks"]=checks.map(clockEvidenceLabel).join(" / ");
+    }
+    return values;
+  }
+  function sessionClocks(parent,p,night) {
+    const late=p.night.startsWith("1587"), fmt=v=>v.toFixed(1)+"″";
+    element("h4","Effect of the observing clock",parent);
+    const table=element("table",null,parent);
+    table.className="mx-clock-table";
+    const header=element("tr",null,element("thead",null,table));
+    for (const label of ["Quantity","Printed clock","Altitude-adjusted clock"]) element("th",label,header).scope="col";
+    const body=element("tbody",null,table);
+    function row(label,printed,adjusted) {
+      const tr=element("tr",null,body);
+      element("th",label,tr).scope="row";
+      element("td",printed,tr);element("td",adjusted,tr);
+    }
+    for (const group of [p.before,p.after]) {
+      const v=group.adjusted;
+      row(group.name+" · mean local time",clockLabel(group.hours),v?
+        clockLabel(v.hours)+" ("+(v.minutes>0?"+":"")+v.minutes.toFixed(1)+" min)":"No altitude estimate");
+    }
+    for (const [label,key] of [["Measured change","observed"],["Mars’s motion","motion"],["Refraction change","refraction"],
+      ["Remaining shift","remaining"],["Projected at Tycho’s distance","historical"],["Projected at DE441 distance","modern"]])
+      row(label,fmt(p[key]),key==="observed"?fmt(p.observed):p.adjusted?fmt(p.adjusted[key]):"—");
+    if (!p.adjusted) element("p","A comparison at adjusted times needs an altitude-based estimate for both sessions.",parent);
+    element("h4","Altitude evidence for these times",parent);
+    element("p",late?"The study estimates each session’s clock offset from its own recorded Mars altitudes.":
+      night.clock_evidence.length===1?"Both sessions use the same constant offset from this night’s single altitude run.":
+      "Both sessions use the night’s line through the median time and clock offset of each altitude run. The applied offset depends on each reading’s hour.",parent);
+    const list=element("ul",null,parent);
+    const checks=late?[...clockChecks(night,p.before),...clockChecks(night,p.after)]:night.clock_evidence;
+    for (const e of checks) element("li",clockEvidenceLabel(e),list);
+    if (late) for (const group of [p.before,p.after])
+      if (!group.adjusted) element("li",group.name+" · no session clock estimate",list);
+    link(parent,"Published altitude checks and clock notes",(late?"mars-parallax-1587":"mars-parallax-1583")+".html#clocks");
+  }
   function details() {
     const parent = byId("detail"), r = selected;
     parent.replaceChildren();
     if (!r) return;
     const view = form.view.value;
     if (view==="sessions") {
-      const {air,motion}=parallaxSettings(), night=data.parallax[r.night];
+      const {air,motion,clock}=parallaxSettings(), night=data.parallax[r.night];
       element("h3",r.star+" · "+r.interval,parent);
       info(parent,[["Earlier mean distance",r.before.observed.toFixed(1)+"″"],
         ["Later mean distance",r.after.observed.toFixed(1)+"″"],["Selected refraction",marsAirModels[air]],
-        ["Remaining shift",r.remaining.toFixed(1)+"″"],
+        ["Remaining shift at printed times",r.remaining.toFixed(1)+"″"],
         ["Campaign’s historical horizontal parallax",night.historical_horizontal_arcsec+"″"]]);
       element("p","Each reading has equal weight within its session. Pairs that share a session also share its errors.",parent);
+      if (clock) sessionClocks(parent,r,night);
       for (const group of [r.before,r.after]) {
         const box=element("details",null,parent);
         const times=group.rows.map(o=>o.hours);
@@ -461,6 +523,7 @@
           const params=new URLSearchParams({view:"parallax",night:r.night,id:row.id,hip:r.hip,
             motion:motion?"on":"off",air});
           link(li,clockLabel(row.hours)+" · "+row.reading,"?"+params);
+          if (clock && row.clock_adjusted) li.append(" · adjusted "+clockLabel(row.clock_adjusted.hours));
           li.append(" · ");link(li,"printed p. "+row.page,row.url);
         }
       }
@@ -652,7 +715,7 @@
         if (key==="night") parallaxStars("");
         render(selected?.id,true);
       });
-      for (const control of [byId("motion"),byId("refraction"),byId("original"),...airRadios])
+      for (const control of [byId("motion"),byId("refraction"),byId("original"),byId("compare-clock"),...airRadios])
         control.addEventListener("change",()=>render(selected?.id,true));
       campaignFields.forEach(key=>byId(key).addEventListener("change",()=>render(selected?.id,true)));
       fields.forEach(key=>form[key].addEventListener("change",()=>{stop(); render(selected?.id,true);}));
@@ -686,7 +749,8 @@
             earlier_mean_hours_after_noon:p.before.hours,later_mean_hours_after_noon:p.after.hours,
             measured_change_arcsec:p.observed,motion_change_arcsec:p.motion,remove_motion:settings.motion,
             refraction_model:marsAirModels[settings.air],refraction_change_arcsec:p.refraction,remaining_arcsec:p.remaining,
-            historical_projected_change_arcsec:p.historical,de441_projected_change_arcsec:p.modern
+            historical_projected_change_arcsec:p.historical,de441_projected_change_arcsec:p.modern,
+            compare_altitude_clocks:settings.clock,...(settings.clock?sessionClockExport(p):{})
           })));
           return;
         }
@@ -695,9 +759,10 @@
           const rows=shown.map(r=>{
             const star=night.stars[r.hip], base=star.reference_arcsec;
             const distance=marsParallaxDistance(r,fraction(r.observed_exact_arcsec),settings);
-            const {alternate_projections,...timed}=r;
+            const {alternate_projections,clock_adjusted,...timed}=r;
             const projections=alternate_projections[settings.air] || {historical:r.historical_projected_arcsec,modern:r.modern_projected_arcsec};
             return {kind:"timed star distance",...timed,reference_arcsec:base,
+              altitude_clock_minutes_added:clock_adjusted?.minutes,altitude_clock_jd_ut:clock_adjusted?.jd_ut,
               selected_historical_projected_arcsec:projections.historical,selected_de441_projected_arcsec:projections.modern,
               raw_offset_arcsec:distance.recorded-base,corrected_offset_arcsec:r.corrected_arcsec-base,
               applied_refraction_arcsec:distance.bend,selected_separation_arcsec:distance.adjusted,

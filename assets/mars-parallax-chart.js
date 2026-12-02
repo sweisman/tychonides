@@ -39,13 +39,30 @@ const marsAirModels={
   cold:"Bennett (−10 °C, 1030 hPa)", tycho:"Tycho’s fixed-star table"
 };
 
+function marsRefraction(r,air) {
+  return {none:0,standard:r.refraction_arcsec,cold:r.cold_refraction_arcsec,tycho:r.tycho_refraction_arcsec}[air];
+}
+
 function marsParallaxDistance(r,recorded,{motion,air}) {
-  const bend={none:0,standard:r.refraction_arcsec,cold:r.cold_refraction_arcsec,tycho:r.tycho_refraction_arcsec}[air];
+  const bend=marsRefraction(r,air);
   return {recorded,bend,adjusted:(motion?r.corrected_arcsec:recorded)-bend};
 }
 
 function marsSessionPairs(readings,settings,fraction) {
   const stars=new Map(), pairs=[];
+  const mean=(rows,fn)=>rows.reduce((sum,r)=>sum+fn(r),0)/rows.length;
+  function terms(rows) {
+    const projection=(r,body)=>settings.air==="standard"?
+      r[body+"_projected_arcsec"]:r.alternate_projections[settings.air][body];
+    return {hours:mean(rows,r=>r.hours),geocentric:mean(rows,r=>r.geocentric_arcsec),
+      bend:mean(rows,r=>marsRefraction(r,settings.air)),
+      historical:mean(rows,r=>projection(r,"historical")),modern:mean(rows,r=>projection(r,"modern"))};
+  }
+  function change(before,after,observed) {
+    const motion=after.geocentric-before.geocentric,refraction=after.bend-before.bend;
+    return {observed,motion,refraction,remaining:observed-(settings.motion?motion:0)-refraction,
+      historical:after.historical-before.historical,modern:after.modern-before.modern};
+  }
   for (const r of readings) {
     if (r.use==="alignment") continue;
     if (!stars.has(r.hip)) stars.set(r.hip,new Map());
@@ -56,13 +73,12 @@ function marsSessionPairs(readings,settings,fraction) {
   for (const [hip,sessions] of stars) {
     const means=[];
     for (const [name,rows] of sessions) {
-      const mean=fn=>rows.reduce((sum,r)=>sum+fn(r),0)/rows.length;
-      const projection=(r,body)=>settings.air==="standard"?
-        r[body+"_projected_arcsec"]:r.alternate_projections[settings.air][body];
-      means.push({name,rows,hours:mean(r=>r.hours),observed:mean(r=>fraction(r.observed_exact_arcsec)),
-        geocentric:mean(r=>r.geocentric_arcsec),
-        bend:mean(r=>marsParallaxDistance(r,fraction(r.observed_exact_arcsec),settings).bend),
-        historical:mean(r=>projection(r,"historical")),modern:mean(r=>projection(r,"modern"))});
+      let adjusted=null;
+      if (settings.clock && rows.every(r=>r.clock_adjusted)) {
+        const epochs=rows.map(r=>r.clock_adjusted);
+        adjusted={...terms(epochs),minutes:mean(epochs,r=>r.minutes)};
+      }
+      means.push({name,rows,...terms(rows),observed:mean(rows,r=>fraction(r.observed_exact_arcsec)),adjusted});
     }
     means.sort((a,b)=>a.hours-b.hours);
     for (let i=0;i<means.length-1;i++) {
@@ -71,12 +87,11 @@ function marsSessionPairs(readings,settings,fraction) {
       if (i===0 && means.length>2) ends.push(means.length-1);
       for (const j of ends) {
         const before=means[i],after=means[j],r=before.rows[0];
-        const change=key=>after[key]-before[key];
-        const observed=change("observed"),motion=change("geocentric"),refraction=change("bend");
+        const observed=after.observed-before.observed;
         pairs.push({id:[r.night,hip,before.name,after.name].join("_"),night:r.night,star:r.star,hip,
           before,after,interval:j===i+1?"Consecutive sessions":"First to last across intervening sessions",
-          observed,motion,refraction,remaining:observed-(settings.motion?motion:0)-refraction,
-          historical:change("historical"),modern:change("modern")});
+          ...change(before,after,observed),adjusted:before.adjusted && after.adjusted?
+            change(before.adjusted,after.adjusted,observed):null});
       }
     }
   }
@@ -84,31 +99,37 @@ function marsSessionPairs(readings,settings,fraction) {
 }
 
 function drawMarsSessions({canvas,shape,text},chart,p,settings) {
-  const width=Math.max(300,chart.clientWidth || 800),height=348;
+  const width=Math.max(300,chart.clientWidth || 800),height=settings.clock?369:348;
   const svg=canvas(chart,height,p.star+" · "+p.night,"Later session mean minus earlier session mean, in arcseconds.",
-    {view:"sessions",id:p.id,air:settings.air,remove_motion:settings.motion,
+    {view:"sessions",id:p.id,air:settings.air,remove_motion:settings.motion,compare_clocks:Boolean(settings.clock),
       earlier_ids:p.before.rows.map(r=>r.id),later_ids:p.after.rows.map(r=>r.id)});
   const bars=[
-    ["Measured change",p.observed,"#9b421f"],["Mars’s motion"+(settings.motion?"":" (kept)"),p.motion,"#606d72"],
-    ["Refraction change",p.refraction,"#606d72"],["Remaining shift",p.remaining,"#176b78"],
-    ["Tycho distance",p.historical,"#864c25"],["DE441 distance",p.modern,"#185c89"]
+    ["Measured change","observed","#9b421f"],["Mars’s motion"+(settings.motion?"":" (kept)"),"motion","#606d72"],
+    ["Refraction change","refraction","#606d72"],["Remaining shift","remaining","#176b78"],
+    ["Tycho distance","historical","#864c25"],["DE441 distance","modern","#185c89"]
   ];
-  const limit=Math.max(1,...bars.map(b=>Math.abs(b[1]))),left=125,right=width-55;
+  const limit=Math.max(1,...bars.map(([,key])=>Math.max(Math.abs(p[key]),Math.abs(p.adjusted?.[key] || 0)))),left=125,right=width-55;
   const x=v=>(right+left)/2+v/limit*(right-left)/2;
   text(svg,12,23,p.star+" · "+p.night,{"font-size":15,"font-weight":600});
   text(svg,12,43,p.before.name+" → "+p.after.name+" · "+p.before.rows.length+" and "+p.after.rows.length+" readings");
   shape("line",{x1:x(0),x2:x(0),y1:66,y2:289,stroke:"#89979d"},svg);
   text(svg,x(0),62,"0″",{"text-anchor":"middle"});
-  bars.forEach(([name,value,color],i)=>{
+  bars.forEach(([name,key,color],i)=>{
     const y=88+i*30+(i>3?40:0);
     text(svg,10,y+4,name,{"font-weight":i===3?700:400});
-    shape("rect",{x:Math.min(x(0),x(value)),y:y-5,width:Math.abs(x(value)-x(0)),height:10,fill:color},svg);
-    shape("circle",{cx:x(value),cy:y,r:2.4,fill:color},svg);
-    text(svg,width-7,y+4,(value>0?"+":"")+value.toFixed(1)+"″",{"text-anchor":"end"});
+    const mark=(value,cy,open)=>{
+      shape("rect",{x:Math.min(x(0),x(value)),y:cy-3,width:Math.abs(x(value)-x(0)),height:6,
+        fill:open?"white":color,stroke:color},svg);
+      shape("circle",{cx:x(value),cy,r:2.4,stroke:color,fill:open?"white":color},svg);
+      text(svg,width-7,cy+4,(value>0?"+":"")+value.toFixed(1)+"″",{"text-anchor":"end"});
+    };
+    mark(p[key],p.adjusted?y-6:y,Boolean(p.adjusted));
+    if (p.adjusted) mark(p.adjusted[key],y+7,false);
   });
   text(svg,10,230,"Expected change from projected parallax",{"font-weight":600});
   text(svg,10,314,"Positive values mean greater Mars–star separation.");
   text(svg,10,333,marsAirModels[settings.air]);
+  if (settings.clock) text(svg,10,353,p.adjusted?"Upper, open · printed clock     Lower, filled · adjusted":"Printed times only · one session lacks a clock estimate.");
   return svg;
 }
 

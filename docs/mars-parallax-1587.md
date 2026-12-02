@@ -95,6 +95,8 @@ fairer measure. [Summary file](figures/mars-parallax-1587-summary.csv)
 
 ## Clocks
 
+The explorer applies the offset inferred from each supported session to its individual reading times. The evening and setting sessions on February 23 have five and one altitude readings respectively. On March 10, the Regulus and Spica intervals each include a meridian session without a timing estimate. Their printed-time results and the evidence from the other session remain available. [February 23 clock comparison](mars-explorer.html?view=sessions&night=1587-02-23&clock=altitudes) · [March 10 clock comparisons](mars-explorer.html?view=sessions&night=1587-03-10&clock=altitudes)
+
 The printed hours are taken as apparent solar time at Uraniborg. The log
 records the altitude of Mars beside most distances, which tests the clock
 against the computed altitude.

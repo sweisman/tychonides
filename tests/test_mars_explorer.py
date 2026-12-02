@@ -81,6 +81,71 @@ class MarsExplorerTests(unittest.TestCase):
         self.assertAlmostEqual(airless["modern"], factor * sky.modern_parallax(jd), delta=0.00051)
         self.assertAlmostEqual(airless["historical"], factor * sky.tycho_parallax, delta=0.00051)
 
+    def test_altitude_adjustments_use_published_checks_and_supported_epochs(self):
+        import mars_explorer as explorer
+        import mars_parallax_1583 as early
+        import mars_parallax_1587 as late
+
+        nights = json.loads(explorer.OUTPUT.read_text())["parallax"]
+        for year in (1583, 1587):
+            published = explorer.read(explorer.FIGURES / f"mars-parallax-{year}-clocks.csv")
+            for c in published:
+                night = c.get("night") or c["julian_date"]
+                checks = nights[night]["clock_evidence"]
+                if year == 1583:
+                    start, end = map(float, c["hours_after_noon"].split(" to "))
+                    match = next(e for e in checks if (e["start"], e["end"]) == (start, end))
+                else:
+                    match = next(e for e in checks if e["session"] == c["session"])
+                self.assertEqual(
+                    (match["count"], match["minutes"]),
+                    (int(c["altitudes"]), float(c["clock_offset_minutes"])),
+                )
+        night = "1582-11-25"
+        sky = early.Sky()
+        altitudes = [
+            r for r in late.read("mars-parallax-1583-altitudes.csv") if r["night"] == night
+        ]
+        _, lines = early.clock_checks(sky, altitudes)
+        observations = [
+            r for r in late.read("mars-parallax-1583-readings.csv") if r["night"] == night
+        ]
+        adjusted = early.evaluate(sky, observations, shift=early.clock_shift(lines))
+        by_id = {r["row"]["id"]: r for r in adjusted}
+        for r in nights[night]["readings"]:
+            expected = by_id[r["id"]]
+            values = r["clock_adjusted"]
+            self.assertAlmostEqual(values["jd_ut"], expected["jd"], delta=6e-9)
+            self.assertAlmostEqual(
+                values["geocentric_arcsec"], expected["geocentric"], delta=0.00006
+            )
+            self.assertAlmostEqual(
+                values["refraction_arcsec"], expected["refraction"], delta=0.00051
+            )
+        sky = late.Sky()
+        shifted = late.Sky(ephemeris="mars-parallax-clock-ephemeris.csv")
+        records = late.evaluate(sky, late.read("mars-parallax-readings.csv"))
+        _, offsets = late.clock_check(sky, records)
+        wanted = set()
+        for r in records:
+            date, phase = r["key"]
+            row = next(v for v in nights[date]["readings"] if v["id"] == r["row"]["id"])
+            if (date, phase) not in offsets:
+                self.assertIsNone(row["clock_adjusted"])
+                continue
+            minutes = offsets[date, phase]
+            jd = r["jd"] + minutes / 1440
+            wanted.add(f"{jd:.6f}")
+            self.assertAlmostEqual(row["clock_adjusted"]["minutes"], minutes, delta=0.000001)
+            self.assertAlmostEqual(row["clock_adjusted"]["jd_ut"], jd, delta=6e-9)
+            # Check the new Horizons sample against motion over the original ten-minute baseline.
+            u, _ = sky.planet(r["jd"])
+            v, _ = sky.planet(r["jd"] + late.STEP_MINUTES / 1440)
+            w, _ = shifted.planet(jd)
+            self.assertLess(late.angle(w, u + (v - u) * minutes / late.STEP_MINUTES), 0.003)
+        self.assertEqual(len(wanted), 36)
+        self.assertEqual(set(shifted.mars), wanted)
+
     def test_motion_removed_from_same_star_at_common_nightly_epoch(self):
         import mars_explorer as explorer
 
