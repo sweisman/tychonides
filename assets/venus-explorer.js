@@ -36,6 +36,7 @@ function venusComparison(pair,settings) {
 function venusExport(pair,settings,data) {
   const t=venusTerms(pair,settings.quadrant);
   const source={release:data.release,calendar:"Julian",source_kind:pair.source_kind,
+    refraction_basis:venusAir[settings.air]+(settings.air==="longomontanus_mean"?" (solar table derived using Tycho’s adopted solar distance)":""),
     event_id:pair.event||"",source_url:pair.nightly?pair.nightly.meridian.url:data.source_url};
   if (pair.nightly) {
     source.recap_source_url=data.source_url;
@@ -206,7 +207,8 @@ if (typeof document!=="undefined") (async function startVenus(){
     const geometry=pair.nightly?venusQuadrants[s.quadrant]+". The 850-radius prediction uses the selected heights. The DE441 shift comes from its geocentric and Uraniborg declinations at the nightly clocks.":
       "Tycho’s recap supplies both declination pairs. Both distance predictions use its recorded altitudes.";
     byId("plot-note").textContent="Positive values mean a change toward the north. "+geometry+" "+
-      (s.air==="none"?"The measurements retain any refraction in the observations.":"The selected atmospheric shift is projected into declination at both heights and subtracted from each measured change.");
+      (s.air==="none"?"The measurements retain any refraction in the observations.":"The vertical correction is projected into declination at each height. Its evening-minus-meridian change is subtracted from the measurement.")+
+      (s.air==="longomontanus_mean"?" The rule averages Tycho’s stellar and solar table values at each height. His adopted solar distance enters the solar table.":"");
     draw(s);evidence(s);
     byId("summary-basis").textContent="Evening minus meridian, before motion or refraction corrections. March 27–30 use the selected quadrant readings ("+venusQuadrants[s.quadrant]+").";
     for(const tr of byId("all-dates").rows) {

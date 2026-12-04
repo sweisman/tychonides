@@ -188,10 +188,10 @@ recomputed from DE441: the instant at which the apparent longitude of Mars is
   opposite its longitude at its instant. That implied Sun runs up to 7.4′
   ahead of DE441 in February and March and up to 8.9′ behind in late August.
   It agrees within 0.3′ at the oppositions of June 1591 and December 1597. The
-  eccentric solar circle of the *Astronomia Danica*, with eccentricity 1/28,
+  equivalent eccentric solar circle used here, with an offset of 1/28 of its radius,
   has a largest equation of 2° 03′. The modern heliocentric theory gives 1° 56′ for
   1600. A solar equation 7′ larger than the modern one accounts for the
-  implied Sun within 2.7′ in every row.
+  implied Sun within 2.7′ in every row. [Longomontanus’s solar circle and epicycle](longomontanus-sun.md#the-theory-from-its-epochs)
 
 A [separate study](longomontanus-mars.md) runs Longomontanus’s theory of Mars
 from its own epochs at these fourteen instants and through the logs.

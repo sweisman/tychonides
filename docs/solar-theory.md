@@ -111,10 +111,12 @@ two results differ by 3′.
 
 ## The reduction
 
-Tycho found the Sun’s declination from its meridian altitude. He removed
-refraction, added parallax, and subtracted the altitude of the equator. The
-study does the same to the DE441 Sun, after first giving it modern refraction
-and parallax as seen from Uraniborg.
+Tycho found the Sun’s declination from its meridian altitude. He subtracted
+the refraction in his solar table, added parallax, and subtracted the altitude
+of the equator. His adopted solar distance enters twice. He used it first to
+derive the refraction table and again to calculate parallax at the observed altitude.
+The study repeats his reduction on the DE441 Sun after applying modern refraction
+and parallax as seen from Uraniborg. [How Tycho derived solar refraction](refraction-solstice.md)
 
 | Quantity | Tycho | Modern |
 | --- | ---: | ---: |

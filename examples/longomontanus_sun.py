@@ -5,7 +5,8 @@ and the elements of Longomontanus's theory come from
 longomontanus-sun-altitudes.csv and longomontanus-sun-inputs.csv beside this
 script, which longomontanus_sun_select.py builds from the catalog. Tycho's
 printed equinoxes, parallax, and elements come from solar-theory-inputs.csv
-and his table of solar refraction from refraction-tables.csv. The DE441
+with the seconds-precision tropical year from precession-inputs.csv and the
+solar refraction table from refraction-tables.csv. The DE441
 positions of the Sun come from longomontanus-sun-ephemeris.csv, which
 longomontanus_sun_ephemeris.py caches from JPL Horizons, and from
 solar-theory-ephemeris.csv.
@@ -571,6 +572,7 @@ def elements(theory, found):
     reported = value("Tycho's eccentricity as reported") / 100000
     reported_equation = value("Tycho's greatest equation as reported") / 60
     reported_apogee = 90 + value("Tycho's apogee in Cancer as reported") / 3600
+    tycho_year = next(r for r in read("precession-inputs.csv") if r["item"] == "tropical")
     year = 360 / theory.longitude_rate
     motion = (theory.longitude_rate - theory.anomaly_rate) * JULIAN_YEAR * 3600
     stated = (theory.stated_longitude_rate - theory.stated_anomaly_rate) * JULIAN_YEAR * 3600
@@ -638,9 +640,16 @@ def elements(theory, found):
         {
             "element": "mean year",
             "longomontanus": f"{year:.6f}",
-            "tycho": f"{st.number(tycho['tropical year']) / 86400:.6f}",
+            "tycho": f"{st.number(tycho_year) / 86400:.6f}",
             "modern": f"{365.2421897 - 0.00000615 * (1588 - 2000) / 100:.6f}",
             "unit": "day",
+        },
+        {
+            "element": "tropical year at minute precision (Tycho, p. 12)",
+            "longomontanus": "",
+            "tycho": str(int(st.number(tycho["tropical year"]) / 60)),
+            "modern": "",
+            "unit": "minute of time",
         },
         {
             "element": "year between the vernal equinoxes of 1584 and 1588",

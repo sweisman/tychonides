@@ -147,7 +147,7 @@ pair this gives **−34.6″** of declination change. Under Tycho’s stellar re
 table the vertical correction is zero at both altitudes. Under Longomontanus’s
 alternative of taking the mean of Tycho’s solar and stellar refractions for
 Venus, the March 4 evening refraction projects to about **+86″** in declination,
-with the meridian term set to zero above the table range. Thus the historical
+with the meridian term set to zero above the table range. This mean gives equal weight to the two table entries. The solar entry depends on the solar parallax Tycho assumed in deriving his table. Thus the historical
 parallax and these two refraction prescriptions give changes of −34.6″ and about
 +51″ beyond orbital motion. The tangent approximation is specific to the
 near-elongation geometry. It supplies no distance measurement independent of

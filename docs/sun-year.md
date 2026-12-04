@@ -124,10 +124,9 @@ At the modern latitude the correction to the DE441 Sun stands 2″ to 47″ from
 the modern one and 64″ to 163″ from Tycho’s. At his own pole altitude it
 stands within 30″ of the modern one and 47″ to 179″ from his.
 
-The [refraction study](refraction-tables.md) sets Tycho’s solar table beside
-modern refraction entry by entry. The [seasons study](sun-seasons.md) and the
-[solar-theory study](solar-theory.md) follow his parallax into his equinoxes
-and his eccentricity.
+Tycho used his adopted solar distance to infer the refraction in the table.
+The noon readings here test the combined altitude correction. The same correction
+enters the reconstructed equinoxes and eccentricity. [Derivation of the solar table](refraction-solstice.md) · [Table entries](refraction-tables.md) · [Seasons from the logs](sun-seasons.md) · [Tycho’s solar theory](solar-theory.md)
 
 ## By month and by year
 

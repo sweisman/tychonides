@@ -274,7 +274,9 @@ and below the pole give the latitude without its declination: only the change
 of its distance from the pole between the two dates is taken from the modern
 place. Tycho’s 55° 54′ 45″ lies between the two values of that column, 14″
 below the reading by the quadrant and 33″ above the pair by the steel
-instrument. The modern latitude is 55° 54′ 28″.
+instrument. The modern latitude is 55° 54′ 28″. Tycho describes the difference
+between pole heights from stars and solstice observations as his reason for
+commissioning the ten-foot armillary. [Tycho’s account and the surviving solar readings](refraction-solstice.md)
 
 A reading south of the zenith that stands 17″ low puts the pole 17″ high. That
 is the whole of the first line: the stars south of the zenith give

@@ -101,8 +101,10 @@ recorded height. The table uses a single crossing with a known origin and
 direction, consistent with the stated part of the day when available.
 Each number is the median of the individual rows in its altitude band.
 The historical column gives Tycho’s solar table for the Sun and his
-fixed-star table as a comparison for Venus. The last column assumes
-1010 hPa and 10 °C. [Historical refraction tables](refraction-tables.md)
+fixed-star table as a comparison for Venus. The solar entries include the
+parallax he added when inferring refraction from the apparent lift. The
+airless reference in the measured-difference column already places the observer
+at Uraniborg. The last column assumes 1010 hPa and 10 °C. [Historical refraction tables](refraction-tables.md) · [Solstice derivation](refraction-solstice.md)
 
 | Body | Recorded altitude | Pairs | Recorded height minus airless center | Tycho’s table | Standard air |
 | --- | ---: | ---: | ---: | ---: | ---: |

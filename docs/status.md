@@ -1,6 +1,6 @@
 # Project status
 
-As of December 2, 2026, catalog 1.4.9 is available to search and download. It contains 711,480 quantities. The latest update links the six Venus–Jupiter distances of December 19, 1590 to their observing clocks. [Catalog](../resources/catalog/) · [The six readings](venus-jupiter-dawn-1590.md)
+Catalog 1.4.9, released December 2, 2026, contains 711,480 quantities. This release links the six Venus–Jupiter distances of December 19, 1590 to their observing clocks. [Search or download the catalog](../resources/catalog/) · [The six readings](venus-jupiter-dawn-1590.md)
 
 ## Next up
 
@@ -10,6 +10,7 @@ The remaining question for the March 1590 Venus experiment is whether an indepen
 
 | Question still open | Evidence needed |
 | --- | --- |
+| How did Tycho combine observations from several years into his solar refraction table? | A record identifying the sights he used and how he weighted them. The two June 1589 sights at 7° can be reconstructed individually. [Solstice experiment](refraction-solstice.md) |
 | How did Tycho weight the Mars observations of September 18 and October 12, 1595? | A source identifying the particular angles and weights he used. [1595 reductions](mars-1595-measurements.md) |
 | Can the opposition reductions be traced beyond 1600? | Observations for the four entries in Longomontanus’s table after Tycho’s logs end. [Opposition reductions](mars-opposition-reductions.md) |
 | Where would Ursus’s construction place Mars on a given date? | The starting directions and the length of the Mars arm relative to the solar arm. [Ursus’s construction](ursus.md) |

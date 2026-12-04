@@ -172,7 +172,7 @@ The printed hours are taken as apparent solar time at Uraniborg. The log gives
 88 altitudes of Mars with a clock on these nights. Of one list it says: “From
 these, the altitude of ♂ corresponding to the observations of the distances
 can be derived” (p. 244). The 65 altitudes taken while the altitude changed by
-at least 4′ a minute test the clock against the computed altitude.
+at least 4′ a minute test the clock against the computed altitude. That altitude includes Bennett refraction at 10 °C and 1010 hPa. The clock offsets derived here apply across the explorer’s choices for refraction of the Mars–star distance.
 
 | Night | Hours after noon | Altitudes | Recorded − computed | Clock |
 | --- | --- | ---: | ---: | --- |

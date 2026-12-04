@@ -83,11 +83,11 @@ quantity from the 18″ ecliptic-latitude correction. [Source clock and projecti
 Use Tycho’s fixed-star table, his solar table as a separate comparison, and
 Bennett’s modern apparent-altitude formula under standard conditions (1010 hPa,
 10°C). The solar column tests the effect of substituting his solar table for the
-stellar one. At Jupiter’s 11° the source uses 5′, which agrees with the stellar
+stellar one. It carries the solar distance Tycho adopted when deriving those values. The planetary distance in each row enters separately. At Jupiter’s 11° the source uses 5′, which agrees with the stellar
 table. At the four altitudes listed above, the stellar corrections are 0″,
 0″, 300″, and 0″. The solar corrections are 10″, 15″, 570″, and 32.0″, with
 linear interpolation for Saturn. The modern corrections are 71.1″, 73.7″,
-295.6″, and 83.3″. [Tycho’s solar and fixed-star tables](https://arsastronomica.com/works/tycho-brahe-astronomiae-instauratae-progymnasmata/) · [Bennett’s refraction formula](https://doi.org/10.1017/S0373463300022037)
+295.6″, and 83.3″. [How Tycho derived solar refraction](refraction-solstice.md) · [Tycho’s solar and fixed-star tables](https://arsastronomica.com/works/tycho-brahe-astronomiae-instauratae-progymnasmata/) · [Bennett’s refraction formula](https://doi.org/10.1017/S0373463300022037)
 
 Each entry below is **the net change to the indicated altitude** in arcseconds,
 treating it as apparent for the comparison. Negative values lower it. Remove

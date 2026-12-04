@@ -9,9 +9,8 @@ Riccioli’s. The [plain-language guide](plain-language.md) explains the terms.
 
 In June 1589 Tycho’s observers measured the Sun through the day for this very
 purpose. At 7° his two sights give 5′11″ and 5′29″ by his own method. The
-solar table gives 12′45″. The companion study follows the readings from the
-quadrant to Tycho’s procedure and to two later astronomers’ reductions.
-[The solar refraction experiment of June 1589](refraction-solstice.md)
+solar table gives 12′45″. The ten-foot armilla gave declination while the quadrant gave altitude. Tycho added solar parallax to the apparent lift to infer refraction. The companion study works through both sights at 7° and traces two later reductions.
+[The solar refraction experiment of June 1589](refraction-solstice.md) · [Where the tables enter other studies and plots](correction-comparisons.md#where-refraction-enters-the-studies)
 
 ![Printed refraction tables and their difference from modern refraction](figures/refraction-tables.png)
 

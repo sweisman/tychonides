@@ -113,12 +113,7 @@ up and down.
   The Moon’s parallax can reach a degree. For Mars in 1587 a modern ephemeris
   gives 13″ at the horizon, where Tycho’s log applies 302″.
 
-Because both act along the same line, a table of one can carry a part of the
-other. Tycho took the Sun’s parallax as 3′, about twenty times the modern
-value, and his refraction table for the Sun runs 4½′ above his table for the
-stars. The [refraction study](refraction-tables.md) takes the two apart. The
-[1587 Mars study](mars-parallax-1587.md) asks whether his own measurements
-show the parallax his log applies.
+The low Sun appears higher because of refraction and lower because of parallax. Tycho used a ten-foot armilla and a quadrant to measure its apparent lift near the summer solstice. To estimate refraction he added back the drop he expected from the Sun’s distance, about 3′ at the horizon. His solar table therefore depends on that distance. At 10° the solar and stellar tables differ by 4½′. The June observations show how he made the calculation, while the finished table draws on several years. [One pair of sights worked by hand](refraction-solstice.md) · [The printed tables](refraction-tables.md) · [The separate Mars parallax test](mars-parallax-1587.md)
 
 ## The Sun’s time and even time
 

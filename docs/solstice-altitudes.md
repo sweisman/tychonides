@@ -2,7 +2,8 @@
 
 **In plain terms.** Near midsummer and midwinter Tycho’s observers measured how
 high the Sun stood at noon. Those heights give the tilt of the Sun’s yearly
-path, called the obliquity, and they test how far away the Sun is. This study
+path, called the obliquity. Given a pole height and a refraction estimate,
+we can also ask what solar parallax would make summer and winter give the same tilt. This study
 takes 212 of the readings from the logs. It finds that they agree with a modern
 ephemeris within a few arcseconds on average. It also finds that the 2′ between
 Tycho’s obliquity and the modern one lies in the corrections he applied to the
@@ -35,11 +36,10 @@ and a parallax of 8.8″.
 - **With modern corrections they give the modern obliquity.** The summer days
   give 23° 29′ 42″ and the winter days 23° 29′ 12″. Their mean is 23° 29′ 27″.
   DE441 has 23° 29′ 29″ on the same days.
-- **The Sun’s parallax comes out near zero.** With a refraction and a pole
-  altitude that owe nothing to the Sun, the two solstices agree when the Sun’s
+- **The Sun’s parallax comes out near zero.** Across the stellar-table and Bennett scenarios, the two solstices agree when the Sun’s
   horizontal parallax is between −32″ and +31″. The modern 8.8″ lies inside
   that range. Tycho’s 3′ lies 2½′ outside it.
-- **A 3′ parallax needs sunlight to bend more than starlight.** At the winter
+- **The solar table gives a larger fitted parallax.** At the winter
   altitude Tycho’s solar table gives 9′ 35″ of refraction and his own table
   for the fixed stars 5′ 05″. Only the solar table brings the solstices
   together at a large parallax, and it does so at 2′ 26″.
@@ -116,10 +116,9 @@ antiquity to 1650.
 
 ## The Sun’s parallax from the two solstices
 
-The Sun’s own altitudes cannot separate parallax from refraction: a larger
-parallax and a larger refraction leave the same reading. Two things can be
-measured without the Sun. The stars give the pole altitude, and they give the
-refraction at the height of the winter Sun. With those fixed, only one
+A larger downward parallax can offset a larger upward refraction in the same solar altitude. The circumpolar stars supply a separate pole estimate. Spica’s rising observations provide a stellar check at the height of the winter Sun. The historical comparison below uses the published stellar table. Riccioli says Tycho obtained its values by subtracting 4½′ from his solar ones. [Spica series](refraction-logs.md) · [Comparison of the two printed tables](refraction-tables.md)
+
+Fix a pole height and a refraction prescription. Only one
 parallax makes the summer and the winter solstice give one obliquity.
 
 | Refraction | Pole altitude | Parallax | Obliquity there |
@@ -131,11 +130,9 @@ parallax makes the summer and the winter solstice give one obliquity.
 | Bennett, cold winter air | Modern, 55° 54′ 28″ | +31″ | 23° 29′ 37″ |
 | Tycho’s table for the Sun | Tycho’s, 55° 54′ 45″ | +146″ | 23° 31′ 34″ |
 
-The first row uses only Tycho’s own material: his altitudes of the Sun, his
-refraction for the stars, and his pole altitude from the stars. A negative
-parallax is impossible. It marks the reach of the method, which is about half
-an arcminute. The method cannot detect a parallax of 8.8″. It can tell 8.8″
-from 3′, and no row built on a parallax-free refraction comes within 2½′ of 3′.
+The +146″ solution uses the solar table that Tycho derived with an adopted horizontal parallax of about 3′. Its agreement with a large solar parallax is therefore conditional on the table. [Derivation at 7°](refraction-solstice.md)
+
+The first row uses Tycho’s printed choices for stellar refraction and pole altitude. As in the other rows, the reduction to the solstice uses DE441 solar longitudes for the observing dates. The negative fitted value corresponds to a shift opposite the geometric parallax of a finite positive distance. Across the stellar-table and Bennett cases the fitted values span −32″ to +31″. That spread includes 8.8″ and stays about 2½′ or more from 3′.
 
 Taken year by year with Bennett’s refraction and Tycho’s pole altitude, six of
 the seven years with both solstices give −37″ to +33″. The seventh, 1593,

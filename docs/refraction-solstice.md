@@ -1,13 +1,10 @@
 # The solar refraction experiment of June 1589
 
-How much higher did air make the Sun appear at Uraniborg? On June 11 and 12,
-1589, Old Style, Tycho’s observers measured the Sun’s altitude together with
-its bearing or declination. At 7° on the first afternoon, the two declination
-sights give **5′11″ and 5′29″** when reduced by Tycho’s method. His solar table
-gives **12′45″** at that same altitude. Tycho says that his table combines many
-observations and that the clarity of the air varied. The two days let us repeat
-his procedure at individual altitudes. He gives no weights or list of observations
-for each of the 46 entries in the finished table. [Observing log, vol. XI, pp. 320–321](https://arsastronomica.com/works/tycho-brahe-thesaurus-observationum-tomus-secundus/) · [*Progymnasmata*, pp. 79 and 93–96](https://arsastronomica.com/works/tycho-brahe-astronomiae-instauratae-progymnasmata/)
+Why did the low winter Sun at Uraniborg appear higher than Tycho expected? He measured the height of the celestial pole in two ways. The upper and lower crossings of Polaris and observations of other circumpolar stars gave a pole just over **4′ higher** than the Sun at the two solstices implied. Several instruments repeated the discrepancy. To explain it by refraction, he reckoned that the winter noon Sun would have to appear at least **9′ too high**. He says this prompted him to have a ten-foot armillary instrument made. [Tycho’s account in chapter I](https://books.arsastronomica.com/Tycho_Brahe_Astronomiae_Instauratae_Progymnasmata.pdf#page=29) · [Latin print](https://archive.org/details/bub_gb_CVOItHLenPEC/page/14/mode/2up) · [Surviving Polaris readings](meridian-stars.md)
+
+He repeated the winter geometry in summer. Near the summer solstice the Sun stood about 57½° high at noon, where he treated refraction as imperceptible. Morning and evening brought it down to about **11°**, its winter noon height, while its declination scarcely changed. The movable ring, **ten feet in diameter**, turned about an axis aligned with the celestial poles. Its sights read the Sun’s apparent declination. A separate quadrant read the Sun’s altitude at the same moment. Tycho prescribes following the Sun from rising through noon to setting. The surviving June 11–12, 1589 log supplies an afternoon series on the first day and morning and afternoon series on the second, with noon readings on both. [Armillary procedure and diagram](https://books.arsastronomica.com/Tycho_Brahe_Astronomiae_Instauratae_Progymnasmata.pdf#page=121) · [Observing log, vol. XI, pp. 320–321](https://arsastronomica.com/works/tycho-brahe-thesaurus-observationum-tomus-secundus/)
+
+The surviving numbers allow a separate check on that account. From 81 selected observing days, the uncorrected solstice altitudes imply a pole height of **55°51′48″**, or **2′57″ below** Tycho’s adopted stellar value of 55°54′45″. The two Polaris crossings of 1589 alone give **55°54′12″** as read. The selected log series gives the same direction of discrepancy. Tycho does not identify it as the exact set behind his reported difference of over 4′. [Solstice reductions](solstice-altitudes.md) · [Polaris crossings](meridian-stars.md)
 
 ## From the quadrant to the table
 
@@ -27,6 +24,18 @@ signed apparent lift. Tycho adds the parallax at the observed altitude to
 obtain his refraction. We use his horizontal parallax multiplied by the cosine
 of altitude. Between whole degrees we interpolate linearly in his printed
 table. [Individual calculations and catalog identities](figures/refraction-solstice-log.csv)
+
+**One observation by hand.** On June 11 the quadrant gives **7°** and the first armillary sight gives **23°33¾′ north**. Refraction lifts the Sun toward the zenith. At the meridian this lift runs along the declination circle. Away from the meridian it runs at an angle to that circle. In Tycho’s diagram the zenith, celestial pole, and apparent Sun form a triangle whose three sides are known from pole altitude, quadrant altitude, and armillary declination. The angle at the zenith gives the bearing. In modern notation the relation is `sin δ = sin φ sin h − cos φ cos h cos A`, with pole height φ, declination δ, altitude h, and bearing A measured from south toward west. Insert the two instrument readings to find **A = 122.4914°**. Keep that bearing, replace δ with the noon-derived declination, and solve the same relation for h. The near-horizon solution is **6°57′47.49″**. [Tycho’s two triangle solutions](https://books.arsastronomica.com/Tycho_Brahe_Astronomiae_Instauratae_Progymnasmata.pdf#page=122)
+
+| Step at 7° altitude | First sight | Second sight |
+| --- | ---: | ---: |
+| Declination read on the armilla | 23°33¾′ | 23°34′ |
+| Apparent altitude minus geometric altitude | 2′12.51″ | 2′30.02″ |
+| Add back downward solar parallax at the adopted distance | +2′58.65″ | +2′58.65″ |
+| Inferred vertical refraction, rounded from the calculation | **5′11.16″** | **5′28.66″** |
+| Tycho’s finished solar table at 7° | **12′45″** | **12′45″** |
+
+The Sun’s distance enters twice, first at noon when establishing the reference declination, then at 7° when separating refraction from the apparent lift. The two sights share the same altitude and noon reference. Tycho says he combined both observing methods over several years. His printed solar table precedes the detailed explanation in the book, and he gives no list or weights for the observations behind each entry. [Printed table, p. 79](https://books.arsastronomica.com/Tycho_Brahe_Astronomiae_Instauratae_Progymnasmata.pdf#page=102) · [Individual results](figures/refraction-solstice-log.csv)
 
 | Route to the bearing | Estimates | Median of reconstructed minus tabulated refraction | Range of differences |
 | --- | ---: | ---: | ---: |

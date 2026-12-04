@@ -42,7 +42,8 @@ test("Both changes match the exact log readings and the published whole-campaign
 test("March 4 reproduces the log-rate and tangent-distance scenarios only on their supported date",()=>{
   for(const line of published("march-4")) for(const air of ["tycho_stellar","longomontanus_mean","bennett"]) {
     const s={...settings,scale:"tangent",basis:line.motion_estimate==="Horizons"?"de441":"log",air};
-    const [r]=context.venusComparison(pairs[0],s);
+    const [r]=context.venusExport(pairs[0],s,data);
+    assert.equal(r.refraction_basis.includes("adopted solar distance"),air==="longomontanus_mean");
     matches(r.motion_arcsec,line.motion_arcseconds);
     matches(line.parallax_scale==="historical"?r.observed_minus_historical_arcsec:r.observed_minus_de441_arcsec,line["residual_"+air+"_arcseconds"]);
     const [other]=context.venusComparison(pairs[1],s);

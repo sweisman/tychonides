@@ -38,9 +38,7 @@ pole altitude.
   his corrections put the vernal equinox 2.97 hours before DE441 and the
   autumnal equinox 2.78 hours after it. His summer half-year comes out 5.5
   hours longer than DE441 gives. He prints one 5.9 hours longer.
-- **His parallax is nearly all of the difference.** With his refraction and no parallax
-  the same altitudes make the half-year 0.5 hours longer than DE441 gives. The
-  parallax accounts for 5.0 of the 5.5 hours.
+- **Holding his solar table fixed, removing parallax shortens the half-year by 5.0 hours.** That leaves it 0.5 hours longer than DE441 gives.
 - **With modern corrections the altitudes give the modern seasons.** With modern
   refraction, a parallax of 8.8″, and his pole altitude, the four places are
   reached +0.14, +0.02, +0.05, and −0.33 hours from DE441. The half-year is
@@ -128,9 +126,7 @@ The DE441 column is the mean length in the same years. The other columns are
 hours more than DE441 gives.
 
 The half-year of the log is longer than DE441’s by 5.54 hours with his
-corrections. His parallax contributes 5.04 hours of that, and his refraction
-table, set against modern refraction with a parallax of 8.8″, contributes
-1.16 hours. The altitudes themselves fall 0.66 hours short. With the modern
+corrections. Keeping his solar table and setting parallax to zero shortens the half-year by 5.04 hours. Switching from that case to modern refraction and 8.8″ parallax shortens it a further 1.16 hours. These comparisons hold the printed table fixed when varying parallax. Tycho used an adopted distance to derive that table in the first place. [Solstice experiment](refraction-solstice.md) The altitudes themselves fall 0.66 hours short. With the modern
 latitude in place of his pole altitude they fall 1.23 hours short.
 
 | Basis | Apogee from 15° Taurus | Apogee from 15° Leo | Eccentricity from 15° Taurus | Eccentricity from 15° Leo |

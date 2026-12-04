@@ -17,8 +17,7 @@ The script does four things.
    carries it to the solstice with sin(declination) = sin(obliquity) x
    sin(longitude). The longitude of the Sun at each noon is the DE441 one.
 4. It asks which horizontal parallax of the Sun makes the summer and the winter
-   solstice give one obliquity, for a refraction and a pole altitude that owe
-   nothing to the Sun.
+   solstice give one obliquity under each specified refraction and pole altitude.
 
 The tables need NumPy. The figure needs Matplotlib.
 """

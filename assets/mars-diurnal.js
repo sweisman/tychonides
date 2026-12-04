@@ -38,6 +38,7 @@ function marsDiurnalRow(row,first,settings) {
   const output={id:row.id,night:row.night,date:row.date,star:row.star,hip:row.hip,printed_clock:row.clock,
     reading:row.reading,observed_exact_arcsec:row.observed_exact_arcsec,printed_jd_ut:row.jd_ut,
     clock_basis:settings.clock?"altitude-adjusted":"printed",epoch_available:Boolean(epoch),jd_ut:epoch?.jd_ut,
+    altitude_clock_refraction:settings.clock?marsAirModels.standard:null,
     air:settings.air,first_id:first.id,first_jd_ut:marsDiurnal.epoch(first,settings.clock)?.jd_ut,
     source:row.source,printed_page:row.page,source_url:row.url};
   if (!g) return output;

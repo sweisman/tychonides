@@ -39,7 +39,7 @@ FIELDS = [
     "solar_equation_excess_arcmin",
 ]
 EARTH_ECCENTRICITY_1600 = 0.016877  # Meeus, Astronomical Algorithms, eq. 25.4.
-# The eccentric solar circle of the Astronomia Danica gives a largest equation of
+# The equivalent eccentric for Longomontanus's solar construction gives a greatest equation of
 # arcsin(1/28). An ellipse of eccentricity e gives 2e radians, to first order.
 EQUATION_EXCESS = np.rad2deg(np.arcsin(mm.SUN_ECCENTRICITY) - 2 * EARTH_ECCENTRICITY_1600)
 

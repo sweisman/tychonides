@@ -19,6 +19,20 @@ do not manufacture its underlying instrument reading. A recoverable historical
 correction can be undone as an explicit derivation; an uncertain reduction remains
 uncertain. A missing correction is distinct from an explicit zero correction.
 
+## Where refraction enters the studies
+
+The ten-foot armilla measured the Sun’s apparent declination while a quadrant measured its altitude. Tycho inferred how far the Sun was lifted along the vertical circle and added the downward parallax appropriate to his adopted solar distance. To go back from an observed solar altitude to a geocentric one, his reduction subtracts the tabulated refraction and adds parallax. Both operations depend on the same historical distance assumption. [Two sights at 7° worked through](refraction-solstice.md) · [Printed refraction tables](refraction-tables.md)
+
+| Reading or calculation | Where the choice matters | Studies and views |
+| --- | --- | --- |
+| Sun and Spica at low altitudes | The March solar series uses a reference declination from an ephemeris. The June solstice reconstruction derives one from the noon altitude. Spica provides a separate stellar observation series. The solar and Venus azimuth crossings report the apparent lift needed at each bearing alongside historical and standard-air table values. | [Sun and Spica](refraction-logs.md) · [Solstice experiment](refraction-solstice.md) · [Azimuths and clocks](azimuth-clocks.md) |
+| Solar noon altitudes | Subtracting solar refraction and adding solar parallax changes the inferred obliquity, equinox, and elements. Varying parallax while holding the printed table fixed measures sensitivity to that one step. An equinox or longitude already reduced in the book keeps its printed value. | [Through the year](sun-year.md) · [Solstices](solstice-altitudes.md) · [From the logs to the seasons](sun-seasons.md) · [Tycho’s theory](solar-theory.md) · [Longomontanus’s reductions](longomontanus-sun.md) |
+| Mars against a star | The explorer raises the two directions separately under Tycho’s stellar table or Bennett air and recomputes their separation. When the clock is adjusted from altitude observations, standard air enters that earlier step too. The printed worksheet, the reduced 1595 positions, and the opposition table retain the reductions that produced them. | [1582–83](mars-parallax-1583.md) · [1587](mars-parallax-1587.md) · [Detection limits](planetary-parallax-recovery.md) · [Explorer and exports](explorer-guide.md) · [Worksheets](mars-parallax-worksheets.md) · [Opposition reductions](mars-opposition-reductions.md) |
+| Planetary altitudes and declinations | Distance sets the parallax angle. Substituting the solar table for the stellar table changes the refraction scenario. Longomontanus’s Venus prescription assigns half weight to each table at the observed altitude. In the March explorer the selected correction is projected into declination at both heights before their difference is taken. The recovery fit specifies Bennett standard air. | [Mars, Jupiter, Saturn](planetary-parallax-comparisons.md) · [Mercury and Venus](mercury-venus-parallax.md) · [Venus explorer](venus-explorer.html) · [Eleven-afternoon recovery](venus-parallax-recovery-1590.md) |
+| Sextant separations | Refraction acts toward the observer’s zenith along each body’s vertical circle. A change in the separation depends on both heights and the angle between their vertical circles. The daytime Sun–Venus sight, evening Venus–star sights, and dawn Venus–Jupiter series therefore need their own projections. | [Copenhagen daylight sights](venus-copenhagen-1610.md) · [Evening star sights](venus-two-stars-1610.md) · [Venus and Jupiter](venus-jupiter-dawn-1590.md) · [Venus and the zero point](zero-point.md) |
+| Stars and comets | Meridian altitudes can be reduced directly. For a measured pair both directions matter. The data sometimes support a standard-air comparison, sometimes only bounds or an allowance for unmodeled refraction. Seasonal refraction can also affect the stellar aberration fit. | [Meridian stars and Polaris](meridian-stars.md) · [Star distances](star-distances.md) · [Annual aberration](stellar-aberration.md) · [New star of 1572](new-star.md) · [Comet of 1577](comet-1577.md) · [Comets of 1607 and 1618](longomontanus-comets.md) |
+| Moon and eclipses | Standard refraction and the observed limb enter the lunar altitude reduction. The diameter comparison uses an unrefracted reference. Mästlin’s two horizons constrain the combined lifts of the Sun and Moon subject to the skylines. The shadow-transit calculation instead varies solar parallax in the geometry of the shadow. | [Lunar parallax](moon-parallax.md) · [Lunar diameter](lunar-diameter.md) · [Mästlin’s horizons](maestlin-eclipse.md) · [Eclipse contact times](eclipse-contact-times.md) |
+
 ## Revisions already incorporated in a printed table
 
 Keep reported means and later marginal corrections as separate coordinate
@@ -247,5 +261,5 @@ uncertain inputs without choosing corrections merely because they reduce residua
 Validate reconstructed historical examples against their printed calculations,
 modern methods against their documented reference cases, and both against consistent
 units and direction conventions. Any recovery and reapplication check must state its
-numerical tolerance. The catalog currently records the evidence for these analyses;
-the correction engine and scientific comparisons remain planned.
+numerical tolerance. The linked studies give the implemented comparisons and
+the source records eligible for each one.

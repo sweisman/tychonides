@@ -1,8 +1,7 @@
 # Refraction in Tycho’s series for the Sun and for Spica
 
 **In plain terms.** The air bends light, so a body near the horizon is seen
-higher than it would be without air. Tycho printed two tables of this lift, a
-larger one for the Sun and a smaller one for the stars. His logs hold series
+higher than it would be without air. Tycho printed a larger correction for the Sun and a smaller one for the stars. His solar correction depends on the distance he adopted for the Sun. His logs hold series
 that he observed in order to find it: Spica rising on six mornings of autumn
 1586, and the Sun setting and rising on three days at the equinox of March
 1587. This study measures the lift in those readings, with the place of each
@@ -29,11 +28,10 @@ equinoxes may be perceived” (p. 133).
 Each row of these series gives an altitude together with a declination, an
 azimuth, or both. Refraction lifts a body straight up, so it does not change
 the azimuth. A body of known declination crosses a given azimuth at one
-altitude, and the recorded altitude less that altitude is the refraction. A
+altitude. Subtracting it from the recorded altitude gives the apparent lift. For the Sun we then add the altitude projection of the assumed horizontal parallax (8.8″ in the modern calculation) to estimate refraction. A
 recorded declination serves in the same way, because a declination and an
-altitude fix the azimuth on which the body was seen. Neither way uses the
-clock. The declination of the Sun comes from the JPL DE441 ephemeris and the
-place of Spica from modern star data.
+altitude fix the azimuth on which the body was seen. The geometry at a given declination needs no clock. For four solar rows without a measured declination, the printed clock supplies the time at which to look up the Sun’s reference declination. The declination of the Sun comes from the JPL DE441 ephemeris and the
+place of Spica from modern star data. This differs from the June 1589 reconstruction, in which Tycho’s noon observation and adopted solar distance supply the reference declination. [The two-instrument experiment](refraction-solstice.md)
 
 ![Refraction against altitude for the Sun and for Spica, with Tycho’s two printed tables and modern refraction](figures/refraction-logs.png)
 
@@ -57,7 +55,7 @@ declination to a lift.
   table for the Sun. In each band of altitude from 3° to 15° the Sun’s
   refraction comes out between 1.6′ smaller than Spica’s and equal to it. His
   two tables differ by 4½′.
-- **Tycho’s parallax of the Sun accounts for 2.8′ of that difference.** He took
+- **Using Tycho’s distance raises the inferred March solar refraction by about 2.8′.** He took
   the Sun’s parallax at the horizon as 3′, where the modern value is 8.8″. With
   his parallax each value for the Sun rises by about 2.8′. The readings then
   lie 0.3′ above his table for the Sun below 4° and 2.6′ below it from 4° to
@@ -393,7 +391,7 @@ checks each input’s identity, page, expression, type, role, and value.
   of November 1 is marked “not safe” and is left out. The five rows of March
   11 that the log prints again under “Limitation of the foregoing” are left
   out in favor of the five readings.
-- **The clock enters only the third measure.** The declination of the Sun is
+- **The reference declination also needs an epoch.** The declination of the Sun is
   taken at the time that the row’s declination and altitude give, and at the
   printed clock for the four rows without a declination. The Sun’s
   declination changes by 1′ in an hour at the equinox.

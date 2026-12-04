@@ -71,6 +71,18 @@ class LongomontanusSunSelectionTests(unittest.TestCase):
 
 @unittest.skipUnless(importlib.util.find_spec("numpy"), "the study scripts need NumPy")
 class LongomontanusSunStudyTests(unittest.TestCase):
+    def test_mean_year_comparison_retains_both_printed_precisions(self):
+        import longomontanus_sun as study
+
+        theory = study.Theory(study.items())
+        _, found = study.equinoxes(theory)
+        elements = {row["element"]: row for row in study.elements(theory, found)}
+        years = elements["mean year"]
+        self.assertEqual(round(float(years["tycho"]) * 86400), 31556925)
+        self.assertEqual(round((float(years["longomontanus"]) - float(years["tycho"])) * 86400), 10)
+        rounded = elements["tropical year at minute precision (Tycho, p. 12)"]
+        self.assertEqual((rounded["tycho"], rounded["unit"]), ("525949", "minute of time"))
+
     def test_published_tables_regenerate_from_committed_inputs(self):
         import longomontanus_sun as study
 

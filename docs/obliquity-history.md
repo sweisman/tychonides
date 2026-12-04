@@ -159,8 +159,8 @@ Alexandria, and it carries the same constant back to 230 BC.
 Riccioli marks Tycho’s 23° 31′ 30″ as mistaken and gives the cause: too large
 a parallax of the Sun. Working from Tycho’s observations with a smaller
 parallax he finds 23° 30′ 27″ at most and 23° 30′ 22″ as a mean. The
-[solstice study](solstice-altitudes.md) finds the same dependence on the
-parallax. With modern refraction and a parallax of 8.8″, 212 of Tycho’s noon
+[solstice study](solstice-altitudes.md) shows how the inferred tilt depends on
+both refraction and parallax. With modern refraction and a parallax of 8.8″, 212 of Tycho’s noon
 altitudes give 23° 29′ 27″. The modern mean obliquity of those years is
 23° 29′ 33″. The figure marks that value with a square.
 

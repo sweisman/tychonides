@@ -7,5 +7,6 @@ Tycho's apogee as Longomontanus reports it,,95.633,,degree
 "yearly motion of the apogee, from his table of mean motions",61.79,,61.76,arcsecond in a Julian year
 "yearly motion of the apogee, from the motions he states for a common year",61.88,,,arcsecond in a Julian year
 "yearly motion of the apogee, from his table of apogees",61.82,,,arcsecond in a Julian year
-mean year,365.242304,365.242361,365.242215,day
+mean year,365.242304,365.242188,365.242215,day
+"tropical year at minute precision (Tycho, p. 12)",,525949,,minute of time
 year between the vernal equinoxes of 1584 and 1588,365.24159,365.24218,365.24508,day

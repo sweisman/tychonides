@@ -77,6 +77,7 @@ test("Overview preserves interval identities, shared readings and within-session
       const shared=pairs.filter(q=>q!==p && ids(q).some(id=>ids(p).includes(id))).map(q=>q.id);
       assert.deepEqual([...p.shared].sort(),[...shared].sort());
       const row=context.marsOverviewRow(p,settings);
+      assert.equal(row.altitude_clock_refraction,clock?"Bennett (10 °C, 1010 hPa)":null);
       assert.equal(row.clock_available,Boolean(p.display));assert.equal(row.earlier_ids.length,p.before.rows.length);
       for (const [g,sd] of [[p.before,p.scatterBefore],[p.after,p.scatterAfter]]) {
         if (g.rows.length<2 || (clock&&!g.adjusted)) {assert.equal(sd,null);continue;}

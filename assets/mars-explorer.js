@@ -276,6 +276,9 @@
         byId("plot-note").textContent=notes.join(" ");
       } else byId("plot-note").textContent=modes[view].note;
     }
+    if ((sessions || diurnal || overview) && parallaxSettings().clock) {
+      byId("plot-note").textContent+=" The clock estimates use Bennett standard air for the altitude readings, regardless of the correction selected for the Mars–star angle.";
+    }
     if (sky) {
       byId("prev-night").disabled=selected.date===dates[0];
       byId("next-night").disabled=selected.date===dates.at(-1);
@@ -511,7 +514,7 @@
     const night=data.parallax[p.night],a=p.adjusted;
     const values={clock_basis:p.night.startsWith("1587")?"session mean":
       night.clock_evidence.length===1?"one altitude run shared across night":"line through altitude runs shared across night",
-      adjusted_pair_available:Boolean(a),adjusted_motion_arcsec:a?.motion,
+      altitude_clock_refraction:marsAirModels.standard,adjusted_pair_available:Boolean(a),adjusted_motion_arcsec:a?.motion,
       adjusted_refraction_change_arcsec:a?.refraction,adjusted_remaining_arcsec:a?.remaining,
       difference_in_remaining_arcsec:a?a.remaining-p.remaining:null,
       adjusted_historical_projected_change_arcsec:a?.historical,adjusted_de441_projected_change_arcsec:a?.modern};
@@ -950,6 +953,7 @@
             const {alternate_projections,clock_adjusted,geometry,...timed}=r;
             const projections=alternate_projections[settings.air] || {historical:r.historical_projected_arcsec,modern:r.modern_projected_arcsec};
             return {kind:"timed star distance",...timed,reference_arcsec:base,
+              altitude_clock_refraction:clock_adjusted?marsAirModels.standard:null,
               altitude_clock_minutes_added:clock_adjusted?.minutes,altitude_clock_jd_ut:clock_adjusted?.jd_ut,
               selected_historical_projected_arcsec:projections.historical,selected_de441_projected_arcsec:projections.modern,
               raw_offset_arcsec:distance.recorded-base,corrected_offset_arcsec:r.corrected_arcsec-base,

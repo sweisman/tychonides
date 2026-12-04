@@ -99,7 +99,7 @@ The explorer applies the offset inferred from each supported session to its indi
 
 The printed hours are taken as apparent solar time at Uraniborg. The log
 records the altitude of Mars beside most distances, which tests the clock
-against the computed altitude.
+against the computed altitude. That altitude includes Bennett refraction at 10 °C and 1010 hPa. Selecting another prescription for the Mars–star distance in the explorer retains these session clock estimates.
 
 | Night | Session | Altitudes | Recorded − computed | Clock behind by |
 | --- | --- | ---: | ---: | ---: |

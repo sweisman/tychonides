@@ -51,6 +51,7 @@ function marsOverview(nights,settings,fraction,order) {
 function marsOverviewRow(p,settings) {
   return {id:p.id,night:p.night,star:p.star,hip:p.hip,earlier_session:p.before.name,later_session:p.after.name,
     interval:p.interval,clock:settings.clock?"altitude-adjusted":"printed",clock_available:Boolean(p.display),air:settings.air,
+    altitude_clock_refraction:settings.clock?marsAirModels.standard:null,
     remove_motion:settings.motion,measured_change_arcsec:p.observed,motion_arcsec:p.display?.motion,
     refraction_arcsec:p.display?.refraction,remaining_arcsec:p.display?.remaining,historical_arcsec:p.display?.historical,
     de441_arcsec:p.display?.modern,earlier_scatter_sd_arcsec:p.scatterBefore,later_scatter_sd_arcsec:p.scatterAfter,

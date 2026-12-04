@@ -48,7 +48,7 @@ are not drawn.
   theory 5.6′ ahead. At the autumnal equinox they stand 6.3′ and 7.3′ behind.
   Through 1588 his theory stays between 7.5′ behind and 5.9′ ahead.
 - **His eccentricity is 1 in 28.** That is 0.03571 of the radius, where Tycho
-  has 0.03584 and the modern orbit corresponds to 0.03376. His greatest
+  has 0.03584. Twice the modern orbital eccentricity gives the comparable first-order quantity, 0.03376. His greatest
   equation is 2° 2′ 48″, and the modern one of 1588 is 1° 56′ 4″. His apogee
   stands at 95° 29′ in 1588, Tycho’s at 95° 30′, and the modern one at
   95° 52′.
@@ -121,11 +121,11 @@ and the refraction that this reduction uses.
 ## The theory from its epochs
 
 Longomontanus gives the Sun a mean longitude and an anomaly at noon on
-January 1 of the year 1, a table of their mean motions, and an epicycle of 1
-part on an orbit of 28. The place from the mean equinox is the mean longitude
-with the equation of the epicycle. He then adds an “equation of the equinox”:
-the pole of the ecliptic goes around a circle of radius 10′ 53″ in 3,600
-years, 23° 42′ from the pole of the equator, and the equinox moves with it.
+January 1 of the year 1 and a table of their mean motions. In his solar diagram the large circle is centered on Earth at A. Its radius AD is **28 parts**. D moves on that circle and carries the center of the epicycle. The epicycle’s radius DE is **1 part** on the same scale. The Sun at F is seen along AF. The angle between AD and AF corrects the mean solar longitude. Here the homocentric circle and the epicycle work together. Elsewhere he draws the equivalent eccentric directly, with a radius of 28 parts and an offset of 1 part. [Eccentric construction](https://books.arsastronomica.com/Longomontanus_Astronomia_Danica.pdf#page=373) · [Solar diagram, printed p. 231](https://books.arsastronomica.com/Longomontanus_Astronomia_Danica.pdf#page=382) · [Latin print](https://archive.org/details/astronomiadanica00long/page/231/mode/1up)
+
+**Why 28?** In the solar commentary he reduces the greatest equation by 27″ on comparing the observations. He identifies the resulting eccentricity of about 35,714 parts per million with the ratio 1:28 and gives his reason for favoring it. Its proper divisors 1, 2, 4, 7, and 14 sum to 28, making it the second perfect number. He regarded that property as grounds for treating the proportion as invariable. [Solar commentary, printed p. 186](https://books.arsastronomica.com/Longomontanus_Astronomia_Danica.pdf#page=304)
+
+The **equation of the equinox** changes the zero from which longitude is counted. The equinox lies where the ecliptic crosses the celestial equator. Longomontanus places the mean ecliptic pole **23°42′** from the equatorial pole. In his theory the true ecliptic pole goes around that mean position on a circle of angular radius **10′53″** in **3,600 years**. As the ecliptic tilts, its crossing with the equator shifts. In the 1596 example he adds **7′38″** to **1°01′58″** measured from the mean equinox and obtains **1°09′36″** from the true equinox. [Geometry of the moving pole](https://books.arsastronomica.com/Longomontanus_Astronomia_Danica.pdf#page=365)
 
 The study takes each element from the catalog and computes both equations
 from his geometry. His first example finds the Sun at noon on March 11, 1596.
@@ -204,8 +204,9 @@ Through 1588 his theory is between 7.5′ behind DE441 and 5.9′ ahead, with a
 root-mean-square difference of 4.7′. The eccentric with Tycho’s elements is
 between 7.0′ behind and 8.0′ ahead, with 5.2′.
 
-His mean year is 365 days 5 hours 48 minutes 55 seconds, as he states. Because
-his equinox moves, the Sun of his theory returns to the true vernal equinox
+Longomontanus explicitly compares his **mean tropical year** of 365 d 5 h 48 m **55 s** with Tycho’s 365 d 5 h 48 m **45 s** and gives the difference as **10 seconds of time**. Tycho also prints 365 d 5 h 49 m on p. 12, to the nearest minute. His more precise value on p. 253 rounds to that same minute. [Longomontanus’s own comparison](https://books.arsastronomica.com/Longomontanus_Astronomia_Danica.pdf#page=376) · [Tycho, p. 253](https://www.e-rara.ch/zut/content/pageview/84464) · [Source-linked year lengths](../examples/precession-inputs.csv)
+
+Because his equinox moves, the Sun of his theory returns to the true vernal equinox
 in 365.24159 days on average between 1584 and 1588. Tycho’s printed
 equinoxes give 365.24218 days, and DE441 has 365.24508 days between those two
 equinoxes. The [equinox table](figures/longomontanus-sun-equinoxes.csv) and
@@ -216,14 +217,15 @@ values.
 
 | Element, for the start of 1588 | Longomontanus | Tycho | Modern |
 | --- | --- | --- | --- |
-| Eccentricity, of the radius | 0.035714 (1 in 28) | 0.03584 | 0.03376 |
+| Equivalent eccentricity, fraction of radius (modern column uses twice the orbital eccentricity) | 0.035714 (1 in 28) | 0.03584 | 0.03376 |
 | Greatest equation | 2° 2′ 48″ | 2° 3¼′ | 1° 56′ 4″ |
 | Apogee from the true equinox | 95° 29′ | 95° 30′ | 95° 52′ |
 | Yearly motion of the apogee | 61.8″ | | 61.8″ |
-| Mean year | 365 d 5 h 48 m 55 s | 365 d 5 h 49 m | 365 d 5 h 48 m 47 s |
+| Mean tropical year | 365 d 5 h 48 m 55 s | 365 d 5 h 48 m 45 s (p. 253) | 365 d 5 h 48 m 47 s |
+| Tropical year as printed to minutes | | 365 d 5 h 49 m (p. 12) | |
 
 Tycho’s eccentricity and greatest equation are the ones Longomontanus
-reports for him. His apogee and his year of 365 days 5 hours 49 minutes are
+reports for him. Tycho’s apogee and the two statements of the year are
 those of the *Progymnasmata*, and Longomontanus reports the apogee as 5° 38′
 of Cancer. The modern eccentricity is twice that of the ellipse, which gives
 an eccentric circle the same greatest equation to the first order.
@@ -334,9 +336,11 @@ The [selection script](../examples/longomontanus_sun_select.py) reads
 [Tychonides 1.4.6](https://github.com/sweisman/tychonides/releases/tag/tychonides-1.4.6)
 and writes the [36 rows](../examples/longomontanus-sun-altitudes.csv) and the
 [48 printed elements](../examples/longomontanus-sun-inputs.csv) with their
-catalog identities. Tycho’s printed equinoxes, parallax, and elements come
-from the [study of his solar theory](solar-theory.md), and his solar
-refraction table from the [refraction study](refraction-tables.md). The
+catalog identities. The solar-theory inputs supply Tycho’s printed equinoxes,
+parallax, elements, and year rounded to minutes. His tropical year to the
+second comes from the precession inputs. [Solar-theory inputs](../examples/solar-theory-inputs.csv) · [Precession inputs](../examples/precession-inputs.csv) · [Solar refraction table](refraction-tables.md)
+
+The
 [ephemeris script](../examples/longomontanus_sun_ephemeris.py) caches the
 [JPL Horizons positions](../examples/longomontanus-sun-ephemeris.csv):
 apparent geocentric longitude, latitude, and declination of date for the Sun
