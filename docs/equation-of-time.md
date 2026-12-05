@@ -227,7 +227,26 @@ a Moon 15′ in radius (*Opera Omnia* XII, pp. 406–407).
 
 The equation of time has two parts. One comes from the Sun’s unequal motion
 along the ecliptic through the year. The other comes from the slant of the
-ecliptic to the equator. Tycho’s table on page 113 holds both.
+ecliptic to the equator. Tycho’s table on page 113 holds both. Daily rotation
+enters the measurement through the observer’s meridian. A sundial follows the
+real Sun. A mean solar clock follows an imagined Sun moving uniformly along
+the celestial equator. At one instant, measure both westward from the same
+meridian, using the same equinox for both right ascensions. Write θ for the
+right ascension on that meridian. The hour angles are then
+
+```text
+real Sun’s hour angle = θ − real Sun’s right ascension
+mean Sun’s hour angle = θ − mean Sun’s right ascension
+apparent minus mean solar time = (mean Sun’s RA − real Sun’s RA) × 4 min/degree
+```
+
+As the meridian turns, θ enters both readings and cancels in their
+difference. Eccentricity changes how far the Sun travels along the ecliptic
+in a day. Obliquity changes how much of that travel appears in right
+ascension. A navigator uses the sky as seen from Earth. Starting with
+Sun-centered positions gives the same sight line by subtracting Earth’s
+position from the Sun’s before projecting it onto the equator.
+[The two effects shown separately](https://equation-of-time.info/different-hours) · [Hughes, Yallop and Hohenkerk, “The Equation of Time”](https://doi.org/10.1093/mnras/238.4.1529)
 
 With his theory of the Moon Tycho prints a second table. He writes that the
 equal motions of the Moon “do not conform to the same equation of natural
@@ -246,6 +265,12 @@ one. The study sets each cell beside four minutes of time for every degree
 by which the Sun’s longitude exceeds its right ascension.
 
 At 15° Taurus the Sun’s longitude is 45°. With Tycho’s obliquity of 23°31′30″ its right ascension is 42.5173°. The difference of 2.4827° gives **9 min 56 s** at four minutes of time per degree. The corresponding cells in Tycho and Longomontanus both give 9 min 56 s to subtract. This is the obliquity term alone. [Tabulated comparison](figures/equation-of-time-oblique.csv) · [Coordinate calculation](ecliptic-coordinate-tables.md)
+
+The two tables can also be read at exactly the same printed argument. At
+**14° Taurus**, Tycho’s full solar table gives **11 min** to subtract and
+his obliquity table gives **9 min 54 s** to subtract. The full table uses
+its own zero at the start of Aries, so subtracting one printed entry from
+the other also retains that choice of zero. [Full solar table](figures/equation-of-time-table.csv) · [Obliquity table](figures/equation-of-time-oblique.csv)
 
 | Comparison | Root mean square | Largest |
 | --- | ---: | ---: |
@@ -351,7 +376,9 @@ also checks Origanus’s and Riccioli’s recorded arguments and operations.
 
 The eclipses test the Sun’s predicted time of meridian passage. Earth-centered and Sun-centered constructions that give the observer the same solar right ascension at each instant and the same mean solar time give the same equation of time. Different solar elements can give different predictions in either construction. [U.S. Naval Observatory on the equation of time](https://aa.usno.navy.mil/faq/eqtime)
 
-Copernicus calls his third motion the motion in inclination. In his construction the annual revolution carries the tilted axis around with the Earth’s center. A nearly equal motion in the opposite sense keeps the axis directed nearly toward the same stars while the direction to the Sun changes. He distinguishes the small difference between those annual motions from their common annual part. In modern heliocentric coordinates the axis already keeps nearly the same direction among the stars over one year. Both descriptions let an observer on Earth calculate the Sun’s changing declination. [Copernicus, *On the Revolutions*, I.11](https://math.dartmouth.edu/~matc/Readers/renaissance.astro/1.1.Revol.html) · [U.S. Naval Observatory on the seasons](https://aa.usno.navy.mil/faq/seasons_orbit)
+Copernicus describes a third motion in declination in his *Commentariolus*, before Rheticus’s account. In *On the Revolutions* I.11 the annual revolution carries the inclined axis around with Earth’s center. A nearly equal motion in the opposite sense keeps the pole directed nearly toward the same stars as the direction to the Sun changes. In modern mechanics a spinning Earth maintains nearly the same axis over one orbit through conservation of angular momentum. Slow precession changes the direction of that axis over many orbits. [Copernicus, *Commentariolus*, “The Motions of the Earth”](https://erenow.org/common/history-philosophy-science-reader/32.php) · [*On the Revolutions*, I.11](https://math.dartmouth.edu/~matc/Readers/renaissance.astro/1.1.Revol.html)
+
+The historical term *libration* needs a particular passage. In III.3–4 Copernicus discusses long-period changes of the equinoxes and obliquity, then shows how circular motions can produce a back-and-forth motion. Longomontanus uses *motum librationis* on printed p. 156 of the *Astronomia Danica*. The sentence continues on p. 157 and refers to the change of obliquity over a long interval. His diagram on that page places Earth at four positions, with its poles facing the same region of the sky throughout the year. On p. 160, in giving his objections, he also uses *motu trepidationis terrae*. The annual construction, the slow change he calls libration, and his later objection each have their own context. [Copernicus’s chapter headings, Book III](https://la.wikisource.org/wiki/De_revolutionibus_orbium_coelestium/03) · [Longomontanus, pp. 156–157](https://archive.org/details/astronomiadanica00long/page/n172/mode/2up) · [His objection, p. 160](https://archive.org/details/astronomiadanica00long/page/n175/mode/1up)
 
 Nor can they tell his eccentric circle from an ellipse. The two paths differ
 by 3 seconds in the equation of time at most, as the

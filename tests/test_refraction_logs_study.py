@@ -32,6 +32,39 @@ def clock(hours, minutes, seconds=0):
     return hours * 3600 + minutes * 60 + seconds
 
 
+class EarlyDiaryComparisonTests(unittest.TestCase):
+    def test_same_altitude_pairs_and_upper_culmination(self):
+        import refraction_diaries as diary
+
+        sights = diary.read(EXAMPLES / "refraction-diary-sights.csv")
+        db = Path(CATALOG) if CATALOG else None
+        if db:
+            diary.verify_solar_events(sights, db)
+        rows = diary.calculate(sights, diary.read(diary.CACHE), diary.inputs(db))
+        self.assertEqual(len(rows), 78)
+        matched = [r for r in rows if r.get("star")]
+        self.assertEqual((len(matched), len({r["star"] for r in matched})), (9, 4))
+        example = next(
+            r for r in matched if r["julian_date"] == "1586-02-03" and r["altitude_expr"] == "5°20′"
+        )
+        self.assertEqual(example["star"], "head of Medusa")
+        self.assertAlmostEqual(float(example["reference_declination_degrees"]), -13.32, delta=0.03)
+        self.assertAlmostEqual(float(example["solar_refraction_arcmin"]), 9.373, places=2)
+        self.assertAlmostEqual(float(example["sun_minus_star_arcmin"]), 0.040, places=2)
+        self.assertAlmostEqual(
+            float(example["sun_minus_star_tycho_parallax_arcmin"]), 2.881, places=2
+        )
+        self.assertEqual([r["sight"] for r in rows if r["note"] == "other sight"], ["5", "9"])
+        published = diary.read(FIGURES / "refraction-diary-comparison.csv")
+        self.assertEqual(len(rows), len(published))
+        for row, saved in zip(rows, published, strict=True):
+            for field, value in saved.items():
+                if field.endswith(("_arcmin", "_degrees")) and value:
+                    self.assertAlmostEqual(float(row[field]), float(value), delta=0.001)
+                else:
+                    self.assertEqual(row.get(field, ""), value)
+
+
 class RefractionLogsSelectionTests(unittest.TestCase):
     @unittest.skipUnless(CATALOG, "set TYCHONIDES_CATALOG to the unpacked catalog to run")
     def test_input_files_match_the_catalog(self):

@@ -39,7 +39,7 @@ air (10 °C, 1010 hPa). The gray band spans warm air (20 °C, 1000 hPa) to cold 
   4½′ below it at the horizon. It then falls to zero at 20°, where modern refraction
   is 2′42″.
 - **The Sun-minus-star difference is 4′30″ at every whole degree from 1° through 20°.**
-  Tycho describes subtracting 4½′ when drawing up the stellar table. At 0° the
+  Tycho says his comparisons over several years gave approximately 4½′, then describes subtracting 4½′ when drawing up the stellar table. The [earlier diaries](refraction-diaries.md) let us compare nine solar sights with four northern stars at closely matched altitudes. At 0° the
   entries are 34′ for the Sun and 30′ for the stars, a difference of 4′.
   The stellar table ends at 20°. The solar table sits 4.5′ to
   5.3′ above modern refraction from 5° to 12°, crosses it between 27° and 28°,
@@ -50,6 +50,14 @@ air (10 °C, 1010 hPa). The gray band spans warm air (20 °C, 1000 hPa) to cold 
   10°, −0.9′ at 20°, −2.8′ at 30°, and −2.9′ at 45°.
 - **Above 20° his star altitudes carry no refraction correction.** Modern
   refraction there falls from 2′42″ at 20° to 1′00″ at 45°.
+
+## What a navigator subtracts
+
+At 10° apparent altitude, Bowditch gives about **5.3′** of atmospheric refraction. Tycho prints **10.0′ for the Sun** and **5.5′ for fixed stars**. In a marine sextant sight the navigator first corrects the instrument’s index error and the dip of the visible horizon. Refraction lifts the image, so its correction lowers the altitude. The modern tables use the same mean atmospheric bending for sunlight and starlight at the same altitude. Pressure and air temperature can change the correction.
+
+The *Nautical Almanac* also supplies a combined solar correction. A navigator sighting the Sun’s lower limb adds its apparent semidiameter to reach the center. For an upper-limb sight the navigator subtracts it. Solar parallax is another contribution. Comparing the Almanac’s combined Sun and star columns would therefore answer a different question from comparing Tycho’s two refraction tables. [Bowditch, *American Practical Navigator*, vol. II, §§605–608, 617](https://thenauticalalmanac.com/2024_Bowditch-_American_Practical_Navigator/Volume_2/09_Volume_2_Calculations_For_Navigation/Chapter_6_Sextant_Altitude_Corrections.pdf)
+
+There are also direct modern measurements. In Barbados, observers photographed 14 sunsets over a sea horizon, measured the Sun’s upper limb and the horizon, and estimated variation at 14 apparent altitudes from 0.01° to 4.5°. The authors discuss the measurement uncertainty above 2°. The series measures the Sun alone and ends below the 10° comparison. [Sampson et al., *Applied Optics* (2008)](https://opg.optica.org/ao/abstract.cfm?uri=ao-47-34-H91)
 
 ## Tycho’s tables in the later books
 

@@ -1,0 +1,39 @@
+# Did the early diaries show 4½′ more refraction for the Sun?
+
+On p. 280 of the *Progymnasmata*, Tycho says that comparisons over several years gave approximately 4½′ less refraction for fixed stars than for the Sun at the same altitude. He then describes subtracting 4½′ to construct the stellar table. The distinction matters. The printed difference is exactly 4½′ at every whole degree from 1° to 20°. Individual observations scatter, and Tycho gives no list of those used for each degree. He also suggests that the Moon’s proximity might give it solar refraction or a little more. [Tycho’s original page](https://archive.org/details/bub_gb_CVOItHLenPEC/page/n346/mode/1up) · [Both printed tables](refraction-tables.md)
+
+K. P. Moesgaard points to five places in the observing diaries. On those pages, **nine of 78 low solar sights** fall within half a degree of one of four stellar altitudes. Using a modern solar position and parallax, the median solar excess is **+0.04′**, with individual differences from **−2.03′ to +2.26′**. Keeping the same position and changing only the solar horizontal parallax to Tycho’s 3′ gives **+2.88′**, from **+0.81′ to +4.97′**. Each difference compares observations from different sessions. The sample cannot recover Tycho’s original selection or the weather on the observing days. [Moesgaard, “Refraction in Tycho Brahe’s Small Universe,” p. 89](https://doi.org/10.1017/S0074180900139452) · [All 78 reductions, including the nine comparisons](figures/refraction-diary-comparison.csv)
+
+![Nine solar sights in date order. Each line joins the results for the same sight with two adopted solar parallaxes. A dashed line marks Tycho’s reported difference of 4½ arcminutes.](figures/refraction-diary-comparison.png)
+
+## What the five passages contain
+
+| *Opera Omnia* | What is on the printed page | How it enters the comparison |
+| --- | --- | --- |
+| [X, p. 223](https://archive.org/details/operaomniaedidit10brahuoft/page/n264/mode/1up) | Meridian reductions using the 1584 solar theory. At altitudes 21°, 23° and 29½°, the vertical refractions are 3′02″, 2′41″ and 1′11″. Separate columns give the effects in longitude and latitude. | All three altitudes exceed the 20° limit of the published stellar table. The neighboring stellar right ascensions do not measure refraction at these altitudes. |
+| [X, p. 293](https://archive.org/details/operaomniaedidit10brahuoft/page/n334/mode/1up) | Solar altitude and armillary declination on June 16–17, 1584. The two sessions include separate lower-limb contacts at the horizon. | 26 numerical pairs above the horizon through 20°. A limb touching the horizon supplies a different observable from an altitude of the center. |
+| [X, pp. 352–353](https://archive.org/details/operaomniaedidit10brahuoft/page/n393/mode/2up) | June 1585 solar series with altitude, declination, occasional clocks, repeat sights and notes on clouds. The June 21 reduction gives 5′53″ at about 10°. | 43 numerical pairs in the same range. At 10° the apparent declination is 23°15′. From the 23°10⅓′ reference and the log’s 1′13″ decrease in seven hours, the difference in **declination** is 5′53″. A vertical lift requires a further geometrical conversion. |
+| [XI, p. 2](https://archive.org/details/operaomniaedidit11brahuoft/page/n15/mode/1up) | On February 3, 1586, nine afternoon altitudes accompany southern declinations. The log reports changes of about 1½′, 7′ and 10′ near 11°, 5° and 3°, relative to the noon reference. | All nine pairs enter with their southern sign. The log expressly qualifies its reference by the noon parallax. |
+| [XI, p. 223](https://archive.org/details/operaomniaedidit11brahuoft/page/n236/mode/1up) | A northern-star worksheet in the 1587 section gives four refractions from upper and lower culmination and reports a solar excess of **about 4′**. | We use the four-star calculation once. Three stars recur in a preceding calculation. The separately dated 1591 estimate for Cygnus is marked doubtful. [Reconstruction of both worksheets](refraction-logs.md#meridian-altitudes-of-northern-stars) |
+
+The last page gives an independent way to understand the claim. **Tycho’s finished solar table** exceeds the four **stellar diary reductions** by 4.4′ to 5.4′ at their lower altitudes. Replacing the finished solar table with **solar diary sights** gives the wider spread in the figure. The first comparison tests the printed rule against the stellar worksheet. The second also tests what the earlier solar sights contribute.
+
+## Comparing at the same altitude
+
+The solar input includes each sight on the cited pages with both a numerical altitude above 0° through 20° and an apparent declination. Repeated sights retain separate rows. We use Uraniborg’s latitude of 55°54′28″. The two measured angles fix the bearing. At that bearing, the geocentric declination of the Sun from JPL DE441 gives its geometric altitude. The difference from the observed altitude is the apparent lift. Adding the downward solar parallax, projected onto that altitude, gives atmospheric refraction. The morning or afternoon branch gives the observation time for interpolating the solar declination between six-hour ephemeris samples. Both parallax choices use the same geocentric reference. [Transcribed solar pairs](../examples/refraction-diary-sights.csv) · [Cached declinations](../examples/refraction-diary-ephemeris.csv) · [Geometry of the reduction](refraction-logs.md)
+
+For each solar sight we take the nearest of the four stellar altitudes if it lies within 0.5°, half the spacing of Tycho’s published table. Two small adjustments put the comparison on the same footing. First we transfer the solar refraction over the remaining altitude difference using the change in Bennett’s standard-air formula. Then we subtract the estimated refraction at the star’s **upper** culmination, since its diary value measures lower minus upper refraction. The transfer is at most 0.54′ in magnitude, and the upper correction is 0.07′ to 0.31′. Both adjustments and the unadjusted difference are in the downloadable results. [Northern-star source cells](../examples/refraction-components.csv) · [Formula and atmospheric assumptions](refraction-tables.md#inputs-and-reproduction)
+
+For example, on February 3 the Sun was at 5°20′, only 1½′ in altitude from the head of Medusa’s lower culmination at 5°21½′. The solar sight gives 9.373′ with modern parallax. Moving it to the stellar altitude changes it by −0.036′. Subtracting 0.297′ for the upper culmination and the diary’s 9′ stellar difference leaves **+0.04′**. With Tycho’s solar parallax the same pair gives **+2.88′**.
+
+The nine comparisons use five solar sessions. Five of them reuse the head of Medusa. Repeated use of the same stars limits how precisely that median can estimate a common offset. Tightening the altitude tolerance to 0.25° leaves three sights, spanning −2.03′ to +2.26′ with modern parallax. The original diary notes on visibility and instrument settings remain relevant. The later [Sun and Spica series](refraction-logs.md) and the [1589 solstice experiment](refraction-solstice.md) supply separate checks.
+
+## Reproduce the study
+
+The [calculation](../examples/refraction_diaries.py) reads the linked solar pairs, cached JPL declinations, published tables, and existing stellar worksheet. The volume X solar pairs are transcribed from the printed columns and identified by page, date, half-day and sight order within the selected range. The optional catalog argument verifies the February solar pairs by their observing event and the existing stellar worksheet by quantity ID. The southern sign in February comes from the page. The normal calculation runs offline.
+
+```sh
+python examples/refraction_diaries.py --catalog downloads/tychonides.sqlite --output docs/figures
+```
+
+Use `--tables-only` to skip the plot or `--fetch-ephemeris` to request the solar positions again from JPL Horizons.

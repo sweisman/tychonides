@@ -11,6 +11,8 @@ modern refraction. The Sun’s 42 readings lie 0.9′ below his table for the
 stars and 5.4′ below his table for the Sun. The
 [plain-language guide](plain-language.md) explains the terms.
 
+The [comparison with four northern stars](refraction-diaries.md) tests Tycho’s reported 4½′ difference on earlier solar sights from 1584–86. It uses the four-star worksheet reconstructed below.
+
 The log says what the series were for. The table of November 2, 1586 is headed
 “Observation of Spica ♍ for the sake of ☿, so that the refraction may be
 obtained from it” (*Opera Omnia* XI, p. 81), and the text after it reads “from

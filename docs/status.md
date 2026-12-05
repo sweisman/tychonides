@@ -10,7 +10,7 @@ The remaining question for the March 1590 Venus experiment is whether an indepen
 
 | Question still open | Evidence needed |
 | --- | --- |
-| How did Tycho combine observations from several years into his solar refraction table? | A record identifying the sights he used and how he weighted them. The two June 1589 sights at 7° can be reconstructed individually. [Solstice experiment](refraction-solstice.md) |
+| How did Tycho combine observations from several years into his solar refraction table? | A record identifying his selection and weights. Nine early solar sights can now be compared with four stars at matched altitudes, and two June 1589 sights at 7° can be reconstructed individually. [Earlier diaries](refraction-diaries.md) · [Solstice experiment](refraction-solstice.md) |
 | How did Tycho weight the Mars observations of September 18 and October 12, 1595? | A source identifying the particular angles and weights he used. [1595 reductions](mars-1595-measurements.md) |
 | Can the opposition reductions be traced beyond 1600? | Observations for the four entries in Longomontanus’s table after Tycho’s logs end. [Opposition reductions](mars-opposition-reductions.md) |
 | Where would Ursus’s construction place Mars on a given date? | The starting directions and the length of the Mars arm relative to the solar arm. [Ursus’s construction](ursus.md) |

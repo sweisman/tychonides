@@ -69,6 +69,8 @@ stands at right ascension 90° and declination 23½° north, the full tilt.
 
 The chart uses Tycho’s obliquity of 23°31′30″. The horizontal line is the celestial equator. An observer’s local horizon depends on latitude and time. [Tycho’s coordinate tables and calculation](ecliptic-coordinate-tables.md)
 
+A tabletop check uses the four positions in Longomontanus’s diagram. Carry a globe around a lamp on a **circle**, with its north pole pointing toward the same mark on the far wall. Start where the lamp shines toward the equator. At successive quarter-turns the lamp’s declination as seen from the globe is 0°, +23½°, 0°, −23½°, taking the June solstice second. The orbit has zero inclination to its own plane throughout. The angle measured on the sky is between that plane and the equator. Keeping the orbit circular also holds the distance fixed while the seasonal declination reverses. [Longomontanus’s four-position diagram, printed p. 157](https://archive.org/details/astronomiadanica00long/page/n172/mode/1up)
+
 For a general sight line the conversion uses ecliptic longitude and latitude.
 
 ```text
