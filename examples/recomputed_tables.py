@@ -16,6 +16,7 @@ from statistics import mean, median
 from checked_study_context import check_context, has_study_contexts
 
 from equation_of_time import (
+    TYCHO_OBLIQUITY,
     modern_equation,
     oblique_part,
     printed_equation,
@@ -43,6 +44,44 @@ def coordinate(kind, longitude, obliquity, latitude):
         ad = math.degrees(math.asin(math.tan(math.radians(latitude)) * math.tan(delta)))
         alpha += ad if kind == "oblique_descension" else -ad
     return alpha % 360
+
+
+def plot_ecliptic(path):
+    """Draw the yearly solar path on an equatorial sky chart at Tycho's obliquity."""
+    import matplotlib.pyplot as plt
+
+    longitude = range(360)
+    ra = [coordinate("right_ascension", lon, TYCHO_OBLIQUITY, 0) for lon in longitude]
+    dec = [coordinate("declination", lon, TYCHO_OBLIQUITY, 0) for lon in longitude]
+    fig, ax = plt.subplots(figsize=(7.6, 3), layout="constrained")
+    ax.axhline(0, color="#526775", linewidth=1)
+    ax.plot([*ra, 360], [*dec, 0], color="#984481", linewidth=2.2)
+    for lon, label, offset in (
+        (0, "March equinox", -15),
+        (90, "June solstice", 8),
+        (180, "September equinox", 8),
+        (270, "December solstice", -15),
+    ):
+        ax.plot(ra[lon], dec[lon], "o", color="#984481", markersize=4)
+        ax.annotate(
+            label,
+            (ra[lon], dec[lon]),
+            xytext=(3 if lon in (0, 180) else 0, offset),
+            textcoords="offset points",
+            ha="left" if lon in (0, 180) else "center",
+        )
+    ax.set(
+        xlabel="Right ascension (degrees east from the March equinox)",
+        ylabel="Declination (degrees)",
+        xlim=(-2, 362),
+        ylim=(-34, 34),
+        xticks=[0, 90, 180, 270, 360],
+        yticks=[-TYCHO_OBLIQUITY, 0, TYCHO_OBLIQUITY],
+        yticklabels=["23½° S", "Equator  0°", "23½° N"],
+    )
+    ax.spines[["top", "right"]].set_visible(False)
+    fig.savefig(path, dpi=150)
+    plt.close(fig)
 
 
 def rows(database=None):
@@ -154,7 +193,12 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--catalog", type=Path)
     parser.add_argument("--rows", action="store_true")
+    parser.add_argument(
+        "--plot-ecliptic", type=Path, metavar="PNG", help="save the equatorial sky chart"
+    )
     args = parser.parse_args()
+    if args.plot_ecliptic:
+        plot_ecliptic(args.plot_ecliptic)
     db = (
         sqlite3.connect(args.catalog.resolve().as_uri() + "?mode=ro", uri=True)
         if args.catalog

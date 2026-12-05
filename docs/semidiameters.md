@@ -29,10 +29,7 @@ parallaxes, and semidiameters.
 - **The Sun’s printed size swings 6.7% through the year.** The table gives a
   semidiameter of 15′ 0″ at apogee and 16′ 0″ at perigee. The modern Sun of
   1590 ranges from 15′ 44″ to 16′ 16″, which is 3.4%.
-- **The swing follows his eccentricity, which is twice the modern one of the
-  Sun’s distance.** An eccentric circle with his eccentricity of 0.03584 gives
-  7.4%. The modern heliocentric theory gives the orbit an eccentricity of
-  0.01688 for 1590.
+- **The change in apparent size depends on the change in distance.** An eccentric circle with Tycho’s offset of 0.03584 gives a 7.4% increase in angular size from apogee to perigee. For 1590 the modern orbital eccentricity is 0.01688 (1.688%). The corresponding size increase is about 3.4%, from the distance ratio `(1 + e)/(1 − e)`. [Source of the modern eccentricity](longomontanus-sun.md#elements)
 - **The appendix of the same book halves it.** Tycho’s heirs report that the
   old eccentricity is exactly double the eccentricity of the eccentric, and
   that the Sun’s diameter varies by no more than one minute and is no greater

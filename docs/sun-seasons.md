@@ -3,16 +3,16 @@
 **In plain terms.** Tycho found the moment of each equinox by measuring how
 high the Sun stood at noon for days around it. He did the same halfway between
 each equinox and midsummer. From those four moments he worked out how far the
-Sun’s path is off center, a number called the eccentricity. His value is 6%
-larger than the modern heliocentric one. This study takes 503 noon readings
+Sun’s circle is off center, a fraction of its radius called the eccentricity.
+His value is about 6% larger than the circle offset that reproduces the leading
+longitude correction of the modern ellipse. This study takes 503 noon readings
 from his logs for those four seasons and repeats his calculation twice. With
 the corrections he applied, the readings give his printed equinoxes and his
 eccentricity. With modern corrections, the same readings give the seasons of
-the modern Sun within 20 minutes and an eccentricity within 1% of the modern
-one. So the difference does not lie in his measurements. It lies in one
-correction: he raised every altitude for a parallax of the Sun that is twenty
-times the modern value. The
-[plain-language guide](plain-language.md) explains the terms.
+the modern Sun within 20 minutes and an eccentric-circle offset within 1% of
+the modern comparison value. Keeping his solar refraction table fixed and
+removing his parallax shortens the reconstructed summer half-year by five hours.
+[Plain-language guide](plain-language.md)
 
 The noon altitudes are the reference here. Tycho’s printed equinoxes, his
 printed intervals, and the modern JPL DE441 ephemeris are each measured from
@@ -139,9 +139,9 @@ latitude in place of his pole altitude they fall 1.23 hours short.
 | DE441, same years | 96.39° | 95.49° | 0.03378 | 0.03372 |
 
 Each row puts its three intervals through Tycho’s construction with his
-tropical year. The eccentricity is that of an eccentric circle, which is twice
-the eccentricity of an ellipse. The modern ellipse of 1590 has 0.01688, and
-twice that is 0.03376.
+tropical year. At the epoch of 1590, Meeus’s polynomial gives an orbital
+eccentricity of 0.01688. Doubling it gives the first-order comparison for
+longitude on the eccentric-circle scale, 0.03376. [Source and calculation](longomontanus-sun.md#elements)
 
 With his own altitudes and no solar parallax, Tycho’s construction would have
 given him 0.0339. With modern refraction as well it gives 0.0335. The first is

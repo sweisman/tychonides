@@ -222,9 +222,9 @@ def write_tables(output):
 
 def plot(plt, output, tables):
     shown = (
-        (("Tycho", "Sun", ""), "Tycho, Sun", "#984481", "o"),
-        (("Tycho", "fixed stars", ""), "Tycho, fixed stars", "#07678a", "s"),
-        (("Tycho", "Moon", ""), "Tycho, Moon", "#57479a", "+"),
+        (("Tycho", "Sun", ""), "Tycho, Sun (p. 79)", "#984481", "o"),
+        (("Tycho", "fixed stars", ""), "Tycho, fixed stars (p. 280)", "#07678a", "s"),
+        (("Tycho", "Moon", ""), "Tycho, Moon (p. 124)", "#57479a", "+"),
         (("Riccioli", "Sun", "equinoctial"), "Riccioli, Sun, equinoctial", "#996019", "^"),
         (
             ("Riccioli", "fixed stars", "equinoctial"),

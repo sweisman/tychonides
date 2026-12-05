@@ -27,6 +27,9 @@ are given to seconds. Longomontanus tabulates his ascensions to minutes.
 At longitude λ and obliquity ε, a point on the ecliptic has
 sin δ = sin ε sin λ and right ascension α = atan2(cos ε sin λ, cos λ).
 The declination tables use 23° 31′ 30″, as does Tycho’s right ascension.
+
+At the March equinox the two grids share their origin. At the June solstice a solar longitude of 90° gives a declination of +23°31′30″. The same conversion gives −23°31′30″ at 270°. The chart follows these directions through the year as seen from Earth. Reproduce it with `python examples/recomputed_tables.py --plot-ecliptic docs/figures/ecliptic-equator.png`. [Chart of the ecliptic and equator](plain-language.md#two-ways-to-give-a-position)
+
 For Longomontanus’s ascensions the calculation takes 23° 32′ from his
 right-ascension example. At latitude φ the oblique ascension is
 α − arcsin(tan φ tan δ), and the descension uses the sum. Angular differences

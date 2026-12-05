@@ -53,25 +53,32 @@ on the Earth.
   it from the same starting point. Declination is the distance north or south
   of it. Instruments that turn about the Earth’s axis give these directly.
 
-The two grids are the same sky with two sets of lines. The equator is tilted
-against the ecliptic by about 23½°, and the two circles cross at the equinox
-points. Turning one grid into the other is a rotation by that tilt, like
-tipping a globe.
+From Earth, use the celestial equator as the reference. The Sun’s yearly path
+crosses it at the two equinoxes, reaching about 23½° north in June and 23½°
+south in December. The angle at which the ecliptic crosses the celestial
+equator is called the **obliquity of the ecliptic**. The two grids assign
+different coordinates to the same point in the sky. Converting between them
+keeps the observer, the local horizon, and the sight line fixed.
 
 For example, a point on the ecliptic at longitude 47½° has latitude 0°. On the
 other grid the same point has right ascension about 45° and declination about
 17° north. At longitude 90°, the Sun’s place at the June solstice, the point
 stands at right ascension 90° and declination 23½° north, the full tilt.
 
-For any point the rule is:
+![The Sun’s yearly path in equatorial coordinates crosses the celestial equator at both equinoxes and reaches opposite declinations at the solstices.](figures/ecliptic-equator.png)
+
+The chart uses Tycho’s obliquity of 23°31′30″. The horizontal line is the celestial equator. An observer’s local horizon depends on latitude and time. [Tycho’s coordinate tables and calculation](ecliptic-coordinate-tables.md)
+
+For a general sight line the conversion uses ecliptic longitude and latitude.
 
 ```text
 sin(declination) = sin(latitude) × cos(tilt) + cos(latitude) × sin(tilt) × sin(longitude)
 
-tan(right ascension) = (sin(longitude) × cos(tilt) − tan(latitude) × sin(tilt)) ÷ cos(longitude)
+right ascension = atan2(sin(longitude) × cos(latitude) × cos(tilt) − sin(latitude) × sin(tilt),
+                        cos(longitude) × cos(latitude))
 ```
 
-Tycho often measured on one grid and reported on the other. The catalog keeps
+Here “tilt” is the obliquity. The two-argument arctangent selects the quadrant. Count right ascension eastward from 0° to 360°. Tycho often measured on one grid and reported on the other. The catalog keeps
 both the reading and the result.
 
 ## Reading, reduction, prediction

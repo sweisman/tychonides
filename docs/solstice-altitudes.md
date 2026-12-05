@@ -116,7 +116,7 @@ antiquity to 1650.
 
 ## The Sun’s parallax from the two solstices
 
-A larger downward parallax can offset a larger upward refraction in the same solar altitude. The circumpolar stars supply a separate pole estimate. Spica’s rising observations provide a stellar check at the height of the winter Sun. The historical comparison below uses the published stellar table. Riccioli says Tycho obtained its values by subtracting 4½′ from his solar ones. [Spica series](refraction-logs.md) · [Comparison of the two printed tables](refraction-tables.md)
+A larger downward parallax can offset a larger upward refraction in the same solar altitude. The circumpolar stars supply a separate pole estimate. Spica’s rising observations provide a stellar check at the height of the winter Sun. The historical comparison below uses the published stellar table. Tycho says he constructed it by subtracting 4½′ from his solar entries. The printed values follow that rule at 1° through 20°, including the winter noon Sun’s altitude. [Tycho’s explanation](https://books.arsastronomica.com/Tycho_Brahe_Astronomiae_Instauratae_Progymnasmata.pdf#page=449) · [Spica series](refraction-logs.md) · [Comparison of the tables](refraction-tables.md)
 
 Fix a pole height and a refraction prescription. Only one
 parallax makes the summer and the winter solstice give one obliquity.

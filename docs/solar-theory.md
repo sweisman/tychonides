@@ -45,8 +45,9 @@ his construction uses.
   middle of Leo, with eccentricity 0.03585 from both. He prints Cancer 5° 30′
   and 5° 27′, and 0.03584.
 - **The ephemeris intervals give a smaller eccentricity.** The same construction on
-  the DE441 intervals gives 0.03377 and 0.03371. Twice the modern eccentricity
-  of the Earth’s orbit for 1586 is 0.03376. Tycho’s value is 6% larger, which
+  the DE441 intervals gives 0.03377 and 0.03371. The modern orbital eccentricity
+  for 1586 is 0.01688 (1.688%). On the eccentric-circle scale the first-order
+  comparison uses twice this value, 0.03376. Tycho’s 0.03584 is about 6.2% larger, which
   makes his greatest solar equation 2° 03′ where the DE441 intervals give
   1° 56′.
 - **His corrections to a solar altitude account for the difference.** With his
@@ -102,7 +103,9 @@ two shorter intervals within six minutes and the half-year within 54 minutes.
 The eccentricity is in units of the radius of the eccentric. Tycho prints it as
 2° 9′ 2″ and 2° 9′ 1″ of a radius of 60, and adopts 3,584 of 100,000 with the
 apogee at the middle of the sixth degree of Cancer. The modern heliocentric
-theory puts the Sun’s apogee of 1586 at 95.84°.
+theory puts the Sun’s apogee of 1586 at 95.84°. The modern orbital eccentricity
+comes from Meeus’s polynomial for the epoch. The DE441 rows above instead use the
+seasonal intervals in Tycho’s own construction. [Meeus, ch. 25, eq. 25.4](https://auass.com/wp-content/uploads/2021/01/Astronomical-Algorithms.pdf#page=171) · [Worked percentage comparison for 1588](longomontanus-sun.md#elements)
 
 On the DE441 intervals the two constructions give apogees 58′ apart. An exact
 eccentric would give the same apogee from both, so the spread shows how far the

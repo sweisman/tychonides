@@ -12,10 +12,15 @@ purpose. At 7° his two sights give 5′11″ and 5′29″ by his own method. T
 solar table gives 12′45″. The ten-foot armilla gave declination while the quadrant gave altitude. Tycho added solar parallax to the apparent lift to infer refraction. The companion study works through both sights at 7° and traces two later reductions.
 [The solar refraction experiment of June 1589](refraction-solstice.md) · [Where the tables enter other studies and plots](correction-comparisons.md#where-refraction-enters-the-studies)
 
-![Printed refraction tables and their difference from modern refraction](figures/refraction-tables.png)
+![Tycho’s solar, lunar, and stellar refraction tables plotted against altitude, alongside Riccioli’s tables and a modern standard-air calculation](figures/refraction-tables.png)
 
-The gray band spans modern refraction from warm air (20 °C, 1000 hPa) to cold
-air (−10 °C, 1030 hPa). The black line is standard air (10 °C, 1010 hPa).
+Tycho heads the solar table *Tabula refractionum solarium* on printed p. 79 of the
+*Progymnasmata*. The stellar table is *Tabula refractionum fixarum stellarum*
+on printed p. 280, under *De refractionibus stellarum*. Both give refraction
+in the vertical circle at a stated altitude. The purple circles and blue squares
+in the figure come from those respective pages. The black line gives modern standard
+air (10 °C, 1010 hPa). The gray band spans warm air (20 °C, 1000 hPa) to cold air
+(−10 °C, 1030 hPa). [Solar table, p. 79](https://archive.org/details/bub_gb_CVOItHLenPEC/page/n92/mode/1up) · [Stellar table, p. 280](https://archive.org/details/bub_gb_CVOItHLenPEC/page/n346/mode/1up) · [Solar table in translation](https://books.arsastronomica.com/Tycho_Brahe_Astronomiae_Instauratae_Progymnasmata.pdf#page=102) · [Stellar table in translation](https://books.arsastronomica.com/Tycho_Brahe_Astronomiae_Instauratae_Progymnasmata.pdf#page=448)
 
 | Altitude | Modern, standard air | Tycho, Sun | Tycho, fixed stars | Riccioli, Sun, equinoctial | Riccioli, fixed stars, equinoctial |
 | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -33,12 +38,12 @@ air (−10 °C, 1030 hPa). The black line is standard air (10 °C, 1010 hPa).
   stays within 1′ of standard air there, and within 7″ at 5° and 10°. It is
   4½′ below it at the horizon. It then falls to zero at 20°, where modern refraction
   is 2′42″.
-- **Tycho’s solar table is 4½′ larger than his stellar table.** The two differ
-  by exactly 4′30″ at 5°, 10°, 15°, and 20°. The catalog’s record of Riccioli’s
-  reprint notes his statement that Tycho obtained the stellar values by
-  subtracting 4½′ from the solar ones. The solar table therefore sits 4.5′ to
+- **The Sun-minus-star difference is 4′30″ at every whole degree from 1° through 20°.**
+  Tycho describes subtracting 4½′ when drawing up the stellar table. At 0° the
+  entries are 34′ for the Sun and 30′ for the stars, a difference of 4′.
+  The stellar table ends at 20°. The solar table sits 4.5′ to
   5.3′ above modern refraction from 5° to 12°, crosses it between 27° and 28°,
-  and ends at 5″ at 45°, where modern refraction is 1′00″.
+  and ends at 5″ at 45°, where modern refraction is 1′00″. [Tycho’s explanation](https://books.arsastronomica.com/Tycho_Brahe_Astronomiae_Instauratae_Progymnasmata.pdf#page=449) · [Source-linked entries](../examples/refraction-tables.csv)
 - **The solar excess does not cancel his solar parallax.** Tycho took the Sun’s
   horizontal parallax as 3′, about twenty times the modern value. His
   refraction minus his parallax differs from the modern pair by +1.8′ at 5° and

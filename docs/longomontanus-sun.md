@@ -227,8 +227,9 @@ values.
 Tycho’s eccentricity and greatest equation are the ones Longomontanus
 reports for him. Tycho’s apogee and the two statements of the year are
 those of the *Progymnasmata*, and Longomontanus reports the apogee as 5° 38′
-of Cancer. The modern eccentricity is twice that of the ellipse, which gives
-an eccentric circle the same greatest equation to the first order.
+of Cancer.
+
+**Where the modern percentage comes from.** Jean Meeus gives the mean eccentricity of Earth’s orbit as `e = 0.016708634 − 0.000042037 T − 0.0000001267 T²`, with `T` in Julian centuries from J2000. For 1588 the study uses `T = −4.12`, giving **e = 0.01687968**, or **1.688%**. For a small eccentricity the ellipse’s greatest correction to mean longitude is about **2e** radians. A uniform eccentric circle gives about its center offset divided by its radius in radians. To compare their longitude corrections the table therefore prints **2e = 0.03376** alongside the historical ratios. Longomontanus’s 1/28 is about 5.8% above that value, and Tycho’s 0.03584 is about 6.2% above it. [Meeus, *Astronomical Algorithms*, 2nd ed., ch. 25, eq. 25.4](https://auass.com/wp-content/uploads/2021/01/Astronomical-Algorithms.pdf#page=171) · [Study calculation](../examples/longomontanus_sun.py)
 
 Longomontanus’s yearly motion of the apogee is 61.79″ from his table of mean
 motions, 61.88″ from the motions he states for a common year, and 61.82″ from

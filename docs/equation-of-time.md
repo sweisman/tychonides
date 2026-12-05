@@ -245,6 +245,8 @@ the first three signs after an equinox and added in the three signs before
 one. The study sets each cell beside four minutes of time for every degree
 by which the Sun’s longitude exceeds its right ascension.
 
+At 15° Taurus the Sun’s longitude is 45°. With Tycho’s obliquity of 23°31′30″ its right ascension is 42.5173°. The difference of 2.4827° gives **9 min 56 s** at four minutes of time per degree. The corresponding cells in Tycho and Longomontanus both give 9 min 56 s to subtract. This is the obliquity term alone. [Tabulated comparison](figures/equation-of-time-oblique.csv) · [Coordinate calculation](ecliptic-coordinate-tables.md)
+
 | Comparison | Root mean square | Largest |
 | --- | ---: | ---: |
 | Tycho’s second table less the modern part, obliquity of 1590 | 0.02 min | 0.03 min |
@@ -347,10 +349,9 @@ also checks Origanus’s and Riccioli’s recorded arguments and operations.
 
 ## What the eclipses can and cannot show
 
-The equation of time depends on the Sun’s apparent motion and on the tilt of
-the ecliptic. It is the same whether the Sun circles the Earth or the Earth
-circles the Sun. The eclipses therefore test Tycho’s clocks and his solar
-theory. They do not choose between his arrangement and Copernicus’s.
+The eclipses test the Sun’s predicted time of meridian passage. Earth-centered and Sun-centered constructions that give the observer the same solar right ascension at each instant and the same mean solar time give the same equation of time. Different solar elements can give different predictions in either construction. [U.S. Naval Observatory on the equation of time](https://aa.usno.navy.mil/faq/eqtime)
+
+Copernicus calls his third motion the motion in inclination. In his construction the annual revolution carries the tilted axis around with the Earth’s center. A nearly equal motion in the opposite sense keeps the axis directed nearly toward the same stars while the direction to the Sun changes. He distinguishes the small difference between those annual motions from their common annual part. In modern heliocentric coordinates the axis already keeps nearly the same direction among the stars over one year. Both descriptions let an observer on Earth calculate the Sun’s changing declination. [Copernicus, *On the Revolutions*, I.11](https://math.dartmouth.edu/~matc/Readers/renaissance.astro/1.1.Revol.html) · [U.S. Naval Observatory on the seasons](https://aa.usno.navy.mil/faq/seasons_orbit)
 
 Nor can they tell his eccentric circle from an ellipse. The two paths differ
 by 3 seconds in the equation of time at most, as the
