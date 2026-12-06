@@ -64,7 +64,7 @@ separate observed lunar longitude. [*Opera Omnia* X, p. 5](https://arsastronomic
 ## Reproduction
 
 The [script](../examples/lunar_predictions.py) joins the reviewed epochs to
-the [selection from catalog 1.4.9](../examples/printed-predictions.csv) by
+the [selection from catalog 1.4.10](../examples/printed-predictions.csv) by
 quantity ID. The source date follows the individual entry. For example, X,
 p. 381 repeats the September 8 position in the September 10 discussion.
 The results keep the earlier selection date alongside it. Eleven observed

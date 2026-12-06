@@ -96,7 +96,7 @@ The input groups 384 catalog cells by date, printed row and field. “First” a
 “second” identify the order of the sights on the page. The reduced numbers
 in the three output files use arcseconds unless the column specifies degrees.
 Supply the released database to verify each input’s source, page, expression,
-unit and exact value. All calculations run offline. [Source cells](../examples/refraction-solstice-input.csv) · [Calculation](../examples/refraction_solstice.py) · [Catalog 1.4.9](../resources/catalog/README.md#download)
+unit and exact value. All calculations run offline. [Source cells](../examples/refraction-solstice-input.csv) · [Calculation](../examples/refraction_solstice.py) · [Catalog 1.4.10](../resources/catalog/README.md#download)
 
 ```sh
 python examples/refraction_solstice.py --catalog downloads/tychonides.sqlite --output docs/figures

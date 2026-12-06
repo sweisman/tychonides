@@ -81,10 +81,17 @@ def date_labels(claims):
 
 def project(record):
     uncertainty = json.loads(record["uncertainty_json"] or "null")
+    qualifications = [] if uncertainty is None else [json.dumps(uncertainty, ensure_ascii=False)]
+    flags = json.loads(record["flags_json"] or "[]")
+    if "source_notation_unresolved" in flags:
+        metadata = json.loads(record.get("scientific_metadata_json") or "{}")
+        readings = metadata.get("interpretation_review", {}).get("alternative_source_readings", [])
+        if readings:
+            qualifications.append("Possible readings are " + " or ".join(readings))
     values = record | {
         "source_dates": date_labels(json.loads(record["date_claims_json"] or "[]")),
-        "flags": " · ".join(json.loads(record["flags_json"] or "[]")),
-        "uncertainty": "" if uncertainty is None else json.dumps(uncertainty, ensure_ascii=False),
+        "flags": " · ".join(flags),
+        "uncertainty": " · ".join(qualifications),
     }
     return [values[field] for field in FIELDS]
 

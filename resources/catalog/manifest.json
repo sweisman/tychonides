@@ -1,16 +1,16 @@
 {
-  "release_id": "tychonides-1.4.9",
+  "release_id": "tychonides-1.4.10",
   "schema_version": 7,
   "status": "research_catalogue",
   "index_contract": 1,
   "vocabulary_contract": 1,
-  "quantities": 711480,
+  "quantities": 711473,
   "groups": 115972,
   "sources": 35,
   "images": 1963,
   "artifacts": 23,
   "controls": 923,
-  "interpretations": 773584,
+  "interpretations": 773601,
   "quantities_by_source": {
     "brahe-progymnasmata-erara": 22903,
     "cds-carlsberg-planets": 96296,
@@ -25,7 +25,7 @@
     "jpl-wash6b": 9612,
     "jpl-wash6c": 6903,
     "jpl-wash9": 11910,
-    "longomontanus-astronomia-danica": 35336,
+    "longomontanus-astronomia-danica": 35329,
     "origanus-ephemerides-brandenburgicae": 88727,
     "riccioli-almagestum-novum-t1": 35791,
     "riccioli-astronomia-reformata": 114145,
@@ -41,14 +41,14 @@
   "code_license": "AGPL-3.0-or-later",
   "data_license": "CC0-1.0",
   "license_scope": "Project contributions; third-party sources retain their terms",
-  "sqlite_sha256": "4c038b8c636d9558b18563a529514d73b2861fd400e129ecc1ca070eba474190",
-  "csv_sha256": "5a8991642603643396cbe9bde8ea570a6dccd4abad1d9992336b1250e938b1c1",
+  "sqlite_sha256": "45ca33dccea41da1f627d876f78020311f51de8ce1d3c5a4940cb1090d6fd880",
+  "csv_sha256": "314c99ef8dd0c71d8d526b76314cdcc5f4b4c656a0f46fe998d72083074e21fa",
   "output_hashes": {
-    "tychonides.sqlite.gz": "6318650cc59e30b1490714b013037b48800ca9bfa3a74f93557f730eca2096eb",
-    "tychonides.csv.gz": "373460b98fa8b78d8f97fa93fb8c947397744fdf53ca6eb50f343632a348b5ab"
+    "tychonides.sqlite.gz": "ad4290d12cb06b33fbd12999e362120684fca0330e0c6174bc9fbbf0fa4310bd",
+    "tychonides.csv.gz": "678bc0b81fc2259d97d7d657579a0f1cfe0c8cbf586ea5fec524e10de8274942"
   },
   "download_urls": {
-    "tychonides.sqlite.gz": "https://github.com/sweisman/tychonides/releases/download/tychonides-1.4.9/tychonides.sqlite.gz",
-    "tychonides.csv.gz": "https://github.com/sweisman/tychonides/releases/download/tychonides-1.4.9/tychonides.csv.gz"
+    "tychonides.sqlite.gz": "https://github.com/sweisman/tychonides/releases/download/tychonides-1.4.10/tychonides.sqlite.gz",
+    "tychonides.csv.gz": "https://github.com/sweisman/tychonides/releases/download/tychonides-1.4.10/tychonides.csv.gz"
   }
 }

@@ -369,7 +369,7 @@ The [input cells](../examples/equation-time-comparison-cells.csv) retain each
 source ID and printed argument. The [calculation](../examples/recomputed_tables.py)
 prints the comparisons and accepts `--rows` for the cell-by-cell results.
 With `--catalog downloads/tychonides.sqlite` it checks the historical cells,
-including both tables of Tycho used as comparators. With release 1.4.9 it
+including both tables of Tycho used as comparators. With release 1.4.10 it
 also checks Origanus’s and Riccioli’s recorded arguments and operations.
 
 ## What the eclipses can and cannot show

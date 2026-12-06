@@ -1,12 +1,12 @@
 # Audits of the catalog records
 
-The row counts describe release 1.4.9. The audit accounts below give the release, sample, source checks, corrections, and limits of each review.
+The row counts describe release 1.4.10. The audit accounts below give the release, sample, source checks, corrections, and limits of each review.
 
 [Current state of the log rows](#state-of-the-catalog-rows) · [Tycho’s four logs](#audit-of-the-tycho-log-records) · [Supplementary books and modern collections](#audit-of-the-other-works) · [Release verification](catalog-integrity-audit.md)
 
 ## State of the catalog rows
 
-Tycho’s four logs contribute 151,544 quantities to release 1.4.9. Recent
+Tycho’s four logs contribute 151,544 quantities to release 1.4.10. Recent
 identifications include stars and instruments in the meridian tables,
 observing clocks, and the bodies named under changing table headings in
 the azimuth series. The table counts each quantity under its selected interpretation.
@@ -412,6 +412,16 @@ select their inputs by written rules. [Each selection was rerun](studies.md) on
 release 1.3.2. Four of the six earlier studies select the same inputs. The
 printed predictions study had flagged a Venus entry that stood 51° from the
 ephemeris. With the date its heading prints, the entry lies 3′ away.
+
+## Brahe and Longomontanus in 1.4.10
+
+On p. 280 of the *Progymnasmata*, Tycho gives two uses for 4½′. He estimates the difference between stellar and solar refraction from observations at like altitudes. He then prescribes subtracting 4½′ to make the stellar table. The two catalog entries identify which use carries the approximation. The 46 solar and 21 stellar table values stand as printed. [Empirical estimate](../resources/catalog/search.html?source=brahe-progymnasmata-erara&id=assertion-sbrahe-progymnasmata-erara-eec997fb49fedca3817d) · [Table prescription](../resources/catalog/search.html?source=brahe-progymnasmata-erara&id=assertion-sbrahe-progymnasmata-erara-5cf22b8c59a35ac2afd3) · [Comparison at shared altitudes](refraction-tables.md)
+
+In the August 1593 Mars calculation, Longomontanus gives the corrected anomalies in *sexagenae*, units of 60°. The Sun’s argument is 66°41′ and Mars’s is 193°20′. The adjacent longitude uses zodiac signs of 30°. The revised comet records identify the two stellar latitudes used on September 21, 1607 and distinguish the geographical latitude difference of 5°37′ from the approximate comet altitude difference of 5½°. The October 13 latitude has two readings, 9¼° and 9½° north. The 1618 account gives a second uncertain fraction in both the observation narrative and the worked reduction. [Solar anomaly](../resources/catalog/search.html?source=longomontanus-astronomia-danica&id=assertion-slongomontanus-astronomia-danica-4c174a61a4420a93ef8a) · [Mars anomaly](../resources/catalog/search.html?source=longomontanus-astronomia-danica&id=assertion-slongomontanus-astronomia-danica-8842455d86dd44a2087c) · [Comet reductions](longomontanus-comets.md)
+
+For the three entries whose denominator is uncertain, the exact-value field is empty. Catalog search shows both fractions under **Uncertainty**. The SQLite and CSV interpretation records give the alternatives under `alternative_source_readings`.
+
+Seven *Astronomia Danica* records leave the count. Four were superseded editorial variants. One held the minute component of a longitude now recorded whole, one counted an ordinal from a former editorial gloss, and one repeated an Earth radius that the construction still gives elsewhere. The seven removals bring the book to 35,329 quantities. The earlier release preserves the original entries and identifiers. [Catalog 1.4.9](https://github.com/sweisman/tychonides/releases/tag/tychonides-1.4.9)
 
 ## Audit of the other works
 

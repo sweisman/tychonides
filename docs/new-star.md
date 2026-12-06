@@ -94,7 +94,7 @@ the determinations of the place and in the comparisons with other observers.
 Those quotations are repetitions, not further measurements.
 
 Immediately after the table, Tycho reports repeated examinations of the
-distance to the pole star. Release 1.4.9 includes that occurrence on p. 344,
+distance to the pole star. Release 1.4.10 includes that occurrence on p. 344,
 with the original notation *p. 25, l. 14* for 25°14′. The later passages
 remain linked by their own quantity IDs. [Selected distances](../examples/new-star-distances.csv)
 

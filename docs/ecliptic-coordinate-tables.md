@@ -51,4 +51,4 @@ Instrument scatter and uncertainties of observing time do not enter it.
 
 Run `python examples/recomputed_tables.py --catalog downloads/tychonides.sqlite`.
 With `--rows` the calculation prints each signed difference and its catalog
-ID. With release 1.4.9 the catalog check verifies the cell readings, their arguments, obliquities and site latitude where applicable.
+ID. With release 1.4.10 the catalog check verifies the cell readings, their arguments, obliquities and site latitude where applicable.

@@ -19,6 +19,21 @@ import catalog_search as search
 
 
 class SearchIndexTests(unittest.TestCase):
+    def test_unresolved_reading_shows_both_fractions_and_keeps_source_uncertainty(self):
+        row = dict.fromkeys(search.FIELDS, "")
+        row.update(
+            date_claims_json="[]",
+            flags_json='["source_notation_unresolved"]',
+            uncertainty_json='{"denominator": "blotted"}',
+            scientific_metadata_json=json.dumps(
+                {"interpretation_review": {"alternative_source_readings": ["9¼°", "9½°"]}}
+            ),
+        )
+        projected = dict(zip(search.FIELDS, search.project(row), strict=True))
+        self.assertIn("blotted", projected["uncertainty"])
+        self.assertIn("9¼° or 9½°", projected["uncertainty"])
+        self.assertEqual(projected["value_exact"], "")
+
     def test_every_published_chunk_belongs_to_the_pinned_release(self):
         release = json.loads(search.RELEASE.read_bytes())
         index = json.loads((search.OUTPUT / "manifest.json").read_bytes())

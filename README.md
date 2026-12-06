@@ -40,7 +40,7 @@ comparable longitudes decrease by either 1′ or 1½′.
 
 ## Available now
 
-Release 1.4.9 contains **711,480 quantities** from Tycho’s four observing logs, seven other historical books, and modern optical observations. Look up a printed reading, or download the SQLite database to follow its relationships. The CSV gives one row per quantity. [Catalog](resources/catalog/) · [Search the catalog](resources/catalog/search.html) · [Sources and coverage](docs/data-sources.md)
+Release 1.4.10 contains **711,473 quantities** from Tycho’s four observing logs, seven other historical books, and modern optical observations. Look up a printed reading, or download the SQLite database to follow its relationships. The CSV gives one row per quantity. [Catalog](resources/catalog/) · [Search the catalog](resources/catalog/search.html) · [Sources and coverage](docs/data-sources.md)
 
 ### Explore the studies
 

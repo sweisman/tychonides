@@ -4,6 +4,7 @@ Dated publications and revisions to the studies, explorers, and catalog, most re
 
 | Date | Result |
 | --- | --- |
+| December 6, 2026 | The [catalog review](catalog-record-audits.md#brahe-and-longomontanus-in-1410) distinguishes Tycho’s observed refraction difference from his table rule and corrects the units of two Mars anomalies. Longomontanus’s comet observations now identify the comparison stars and retain two uncertain latitude readings. |
 | December 5, 2026 | The [early refraction diaries](refraction-diaries.md) yield nine near-altitude comparisons between solar sights and four northern stars. The median solar excess is +0.04′ with modern parallax and +2.88′ with Tycho’s. The [equation-of-time study](equation-of-time.md#tychos-second-table-and-longomontanuss-rule) traces the daily meridian through both clock readings. |
 | December 5, 2026 | The [refraction comparison](refraction-tables.md) identifies Tycho’s two printed tables and checks the difference at all 21 shared altitudes. The [equatorial sky chart](plain-language.md#two-ways-to-give-a-position) and [worked time correction](equation-of-time.md#tychos-second-table-and-longomontanuss-rule) show how the obliquity enters a calculation. |
 | December 4, 2026 | Tycho’s [solstice experiment](refraction-solstice.md) traces the ten-foot armilla, the winter comparison, and both 7° sights. [Longomontanus’s solar theory](longomontanus-sun.md) gives his reason for the 1-to-28 ratio and the 10-second difference between the two mean tropical years. |

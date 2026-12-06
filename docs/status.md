@@ -1,6 +1,6 @@
 # Project status
 
-Catalog 1.4.9, released December 2, 2026, contains 711,480 quantities. This release links the six Venus–Jupiter distances of December 19, 1590 to their observing clocks. [Search or download the catalog](../resources/catalog/) · [The six readings](venus-jupiter-dawn-1590.md)
+Catalog 1.4.10 contains 711,473 quantities. The latest review distinguishes Tycho’s refraction estimate from his table prescription and revises Mars and comet calculations in the *Astronomia Danica*. [Search or download the catalog](../resources/catalog/) · [What changed](catalog-record-audits.md#brahe-and-longomontanus-in-1410)
 
 ## Next up
 

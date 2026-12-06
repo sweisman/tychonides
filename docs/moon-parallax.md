@@ -271,7 +271,7 @@ also share its uncertainty. [Each height and parallax](figures/lunar-session-hei
 
 Run `python examples/lunar_clock_sessions.py` to reproduce both tables.
 The optional `--select downloads/tychonides.sqlite` reads the identifications
-and clock links from release 1.4.9. [Calculation](../examples/lunar_clock_sessions.py)
+and clock links from release 1.4.10. [Calculation](../examples/lunar_clock_sessions.py)
 
 ## Limits
 

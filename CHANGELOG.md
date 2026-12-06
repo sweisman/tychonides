@@ -1,5 +1,9 @@
 # Catalog releases
 
+## 1.4.10
+
+The catalog distinguishes Tycho’s observed refraction difference from the subtraction he used to construct the stellar table. Longomontanus’s corrected anomalies for the August 1593 Mars example now use 60° sexagenae. The 1607 comet records identify the two comparison stars and the clock check, and the 1607 and 1618 reductions preserve alternative readings where a printed denominator is uncertain. Seven superseded or partial records leave the count. The release contains 711,473 quantities in 115,972 groups. [Catalog record audit](docs/catalog-record-audits.md#brahe-and-longomontanus-in-1410)
+
 ## 1.4.9
 
 Volume XII, page 69 gives six angular separations of Venus from Jupiter on
