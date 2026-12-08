@@ -1,0 +1,15 @@
+field,id,printed_page,expression,unit,value_exact
+elapsed_time,assertion-sriccioli-astronomia-reformata-0e2cc621a9c26be35413,141,"736,404 days 16 hours 20′ 5″",second_of_time,63625364405
+anomaly_turns,assertion-sriccioli-astronomia-reformata-919e899e936cf2e98c2c,141,"26,725",source_scalar,26725
+anomaly_remainder,assertion-sriccioli-astronomia-reformata-9650002ecb3676df7fd4,141,114° 35′ 34″,arcsecond,412534
+daily_anomaly,assertion-sriccioli-astronomia-reformata-1f457c7f2ec60cfbb429,141,0 | 13 | 3 | 53 | 56 | 18 | 57 | 45,arcsecond,13545774317/288000
+annual_anomaly,assertion-sriccioli-astronomia-reformata-e6dc82de83c743aa134c,141,2 | 28 | 43 | 7 | 34 | 20 | 51 | 43,arcsecond,4139262939103/12960000
+annual_zodiac_operand,assertion-sriccioli-astronomia-reformata-6bc01b39bb8d81d3f337,141,4 | 9 | 23 | 2 | 49 | 50 | 20 | 0,arcsecond,5030454571/10800
+annual_anomaly_operand,assertion-sriccioli-astronomia-reformata-fecb23003ddad9a79cbd,141,2 | 28 | 43 | 7 | 34 | 20 | 51 | 43,arcsecond,4139262939103/12960000
+annual_apogee,assertion-sriccioli-astronomia-reformata-9d02bf629e3ae750394e,141,1 | 10 | 39 | 55 | 15 | 29 | 28 | 17,arcsecond,1897282546097/12960000
+daily_zodiac_operand,assertion-sriccioli-astronomia-reformata-30ad0d4e01f9decaad3f,141,0 | 13 | 10 | 35 | 1 | 17 | 15 | 49,arcsecond,614757878149/12960000
+daily_anomaly_operand,assertion-sriccioli-astronomia-reformata-b70e4c7e90e52e7b5294,141,0 | 13 | 3 | 53 | 56 | 18 | 57 | 45,arcsecond,13545774317/288000
+daily_apogee,assertion-sriccioli-astronomia-reformata-0c29e1c8841d0d86791c,141,0 | 0 | 6 | 41 | 4 | 58 | 18 | 4,arcsecond,1299508471/3240000
+hourly_zodiac_operand,assertion-sriccioli-astronomia-reformata-5743480d8f82ef2ebbc1,141,0 | 0 | 32 | 56 | 27 | 33 | 13 | 10,arcsecond,2561491159/1296000
+hourly_anomaly_operand,assertion-sriccioli-astronomia-reformata-4e0cd40cb10e61508bdb,141,0 | 0 | 32 | 39 | 44 | 50 | 37 | 24,arcsecond,2116527187/1080000
+hourly_apogee,assertion-sriccioli-astronomia-reformata-51ebebc2b59f14ccf4ff,141,0 | 0 | 0 | 16 | 42 | 42 | 35 | 46,arcsecond,108292673/6480000

@@ -23,6 +23,8 @@ Browse by subject to see how the recorded observations bear on each historical q
 
 ## Planetary models and distances
 
+- **When did Saturn look round through a telescope?** Follow the dated accounts of its disappearing and returning handles and compare them with Huygens’s published forecast. [Saturn’s changing appearance](saturn-appearances.md)
+
 - **Where did the tables place the planets?** Compare the predictions preserved in the observing logs with the recorded positions, then follow Longomontanus’s calculations for Saturn, Jupiter, Venus, and Mercury from his own epochs. <a id="printed-predictions-for-the-moon-and-planets"></a>[Printed predictions for the Moon and planets](printed-predictions.md) · [Longomontanus’s four planetary theories](longomontanus-planets.md)
 - **How did distance enter a calculation?** The planetary reductions use assumed distances to correct apparent positions. Tycho also combined distance with apparent diameter to find a body’s physical size. <a id="mars-jupiter-and-saturn-corrections"></a>[Parallax and refraction for Mars, Jupiter, and Saturn](planetary-parallax-comparisons.md) · <a id="tychos-sizes-and-distances-of-the-heavenly-bodies"></a>[Tycho’s sizes and distances](body-sizes.md)
 
@@ -30,9 +32,12 @@ Browse by subject to see how the recorded observations bear on each historical q
 
 - **What did the noon altitudes establish?** The year-round series shows the seasonal pattern. The solstice readings give the tilt of the ecliptic and show how the inferred solar parallax changes with the adopted refraction and pole height. <a id="the-suns-noon-altitude-through-the-year"></a>[Noon altitudes through the year](sun-year.md) · <a id="the-sun-at-noon-on-the-solstices"></a>[The solstice measurements](solstice-altitudes.md) · <a id="the-obliquity-of-the-ecliptic-from-pytheas-to-riccioli"></a>[Historical determinations of the tilt](obliquity-history.md)
 - **How did Tycho derive his solar theory?** Compare the equinoxes, apogee, and eccentricity obtained from his printed intervals with those reconstructed from the observing log. Longomontanus’s solar theory can also be run from its own starting values. <a id="tychos-solar-theory"></a>[Tycho’s printed calculation](solar-theory.md) · <a id="tychos-solar-theory-from-his-noon-altitudes"></a>[Reconstruction from the noon altitudes](sun-seasons.md) · <a id="longomontanuss-solar-theory"></a>[Longomontanus’s theory](longomontanus-sun.md)
+- **Did Riccioli’s tables place the Sun within one arcminute at Bologna?** Follow his ten selected noons from the limb readings at San Petronio to the printed comparison. Two chapters give different longitudes for September 24, 1656. [The ten San Petronio observations](san-petronio.md)
 - **How large did the Sun appear?** Riccioli records estimates from Aristarchus onward and three dated diameter measurements at Bologna. <a id="the-suns-apparent-diameter-from-aristarchus-to-cassini"></a>[The Sun’s apparent diameter](sun-diameter.md)
 
 ## Moon and eclipses
+
+- **How did two eclipses give a rate for the Moon’s motion?** Follow Boulliau’s count of revolutions through Riccioli’s daily and annual rates and his subtraction for the motion of the lunar apogee. [The interval between two eclipses](riccioli-lunar-rates.md)
 
 - **What did the logs establish about the Moon’s motion?** Follow Tycho’s worked lunar longitude, his ten timed comparisons, and the wider set of 107 printed predictions. <a id="the-moons-variation"></a>[The Moon’s variation](lunar-inequalities.md) · [Lunar predictions and their observing times](lunar-predictions.md)
 - **How large and how distant did the Moon appear?** Instrument readings and the declinations of the horns give evidence for angular diameter. Altitudes taken at a stated azimuth provide a test of lunar parallax. [Apparent diameter](lunar-diameter.md) · <a id="the-moons-parallax-in-tychos-altitudes"></a>[Parallax from the altitudes](moon-parallax.md)
@@ -54,6 +59,8 @@ Some later comet orbits incorporate observations from the same apparition. Each 
 - **How did Longomontanus test the distances of two comets?** He compared directions from Copenhagen and Prague in 1607 and evening-to-morning observations in 1618. [The comets of 1607 and 1618](longomontanus-comets.md)
 
 ## Instruments and tables
+
+- **How did an astronomer convert a sundial reading into equal time?** Follow Riccioli’s two-part correction into the almanacs for 1504 and 1736 and his worked clock example for 1650. [Riccioli’s almanacs](riccioli-almanacs.md)
 
 - **How did the observers check a clock or an azimuth circle?** Dated instrument settings and independent sights show how the observers established a time or direction. [Azimuth circles and observing clocks](azimuth-clocks.md)
 - **How did Tycho measure refraction?** The early solar sights and four northern stars test his reported 4½′ difference. The solstice experiment shows how his armilla and quadrant supplied the two angles for one reduction. <a id="historical-refraction-tables"></a>[Printed tables](refraction-tables.md) · [Early diary comparison](refraction-diaries.md) · [Solstice experiment](refraction-solstice.md) · <a id="refraction-in-tychos-series-for-the-sun-and-for-spica"></a>[Sun and Spica observations](refraction-logs.md)

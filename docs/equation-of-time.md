@@ -372,6 +372,8 @@ With `--catalog downloads/tychonides.sqlite` it checks the historical cells,
 including both tables of Tycho used as comparators. With release 1.4.10 it
 also checks Origanus’s and Riccioli’s recorded arguments and operations.
 
+Riccioli also combined the two parts into ready-to-use almanacs for 1504 and 1736. Across the two almanacs, 710 of 744 positions agree with the component sum within five seconds of time. His worked 1650 example quotes a neighboring column. The two Taurus entries give an equal time of 5:13:20 after noon where the prose gives 5:14:29. [The almanacs and the 1650 conversion](riccioli-almanacs.md)
+
 ## What the eclipses can and cannot show
 
 The eclipses test the Sun’s predicted time of meridian passage. Earth-centered and Sun-centered constructions that give the observer the same solar right ascension at each instant and the same mean solar time give the same equation of time. Different solar elements can give different predictions in either construction. [U.S. Naval Observatory on the equation of time](https://aa.usno.navy.mil/faq/eqtime)

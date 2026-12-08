@@ -530,6 +530,18 @@ print or in the log. The catalog keeps each as printed, and the
 
 ## Riccioli
 
+### The January date in Huygens’s Saturn forecast
+
+Riccioli’s summary gives January 12, 1671. Huygens gives January 12, 1672 for Saturn reaching 20½° Pisces as seen from the Sun. He gives separate July or August windows for the disappearance and return of the handles as seen from Earth. [Riccioli, p. 367](https://www.e-rara.ch/zut/content/pageview/142146) · [Huygens, p. 74](https://www.e-rara.ch/download/pdf/965528.pdf#page=92) · [Dated observations and forecasts](saturn-appearances.md#sightings-after-huygens-published-in-1659)
+
+### The Taurus column in the 1650 clock example
+
+Precept 16 quotes a subtractive equation of 3 min 05 s at Taurus 16° in the almanac for 1736. The 1665 table puts that value at Gemini 16° and gives 6 min 35 s at Taurus 16°. Interpolating the two Taurus entries gives a subtraction of 6 min 39.82 s for 1650. The prose concludes with 5 min 31 s. [Precept 16, p. 4](https://www.e-rara.ch/zut/content/pageview/142165) · [Table 13, p. 8](https://www.e-rara.ch/zut/content/pageview/142205) · [Reconstruction](riccioli-almanacs.md#the-worked-example-for-1650)
+
+### Two solar longitudes for September 24, 1656
+
+The San Petronio gnomon table prints Libra 1°54′57″. Riccioli’s summary prints Libra 1°54′17″ for the same noon, alongside a prediction of 1°55′29″ and an excess of 32″. The first longitude gives that excess. The summary’s own columns give 72″. Both readings occur in the 1665 print. [Gnomon table, p. 28](https://www.e-rara.ch/zut/content/pageview/141805) · [Summary, p. 62](https://www.e-rara.ch/zut/content/pageview/141839) · [Ten-date comparison](san-petronio.md)
+
 ### Astronomia Reformata: suspected year of Tycho’s Mercury observations, pp.346–347
 
 The edition prints “In the year 1589 Mercury was observed by Tycho” on 1, 2,

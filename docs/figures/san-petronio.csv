@@ -1,0 +1,11 @@
+date,signed_printed_difference_arcsec,prediction_minus_summary_arcsec,prediction_minus_ch8_arcsec,summary_minus_ch8_arcsec,limb_midpoint_arcsec,printed_center_minus_midpoint_arcsec,declination_from_adopted_center_minus_printed_arcsec,longitude_from_printed_declination_minus_ch8_arcsec,lower_angle_from_tangent_minus_printed_arcsec,upper_angle_from_tangent_minus_printed_arcsec
+1655-09-22,-4,-4,-4,0,636411/4,-3/4,0,0.25,0.43,-0.48
+1655-09-23,-33,-33,-33,0,160517,0,0,0.66,0.42,1.91
+1656-03-19,-45,-45,-45,0,160804,0,-540,2.77,0.25,-0.56
+1656-03-21,-34,-34,-34,0,157960,0,0,-2.94,0.15,0.06
+1656-03-23,33,33,33,0,310239/2,-1/2,0,0.56,5318.61,0.0
+1656-09-22,15,15,15,0,160157,0,0,0.04,-0.17,-0.43
+1656-09-23,21,21,21,0,161565,0,0,1.42,-0.76,-0.82
+1656-09-24,32,72,32,-40,162967,0,0,-8.41,-0.32,-0.38
+1657-03-28,-53,-53,-53,0,148395,-5,0,-0.07,-0.79,4.61
+1658-03-20,3,3,3,0,160090,-5,0,0.48,1.6,-1.72
