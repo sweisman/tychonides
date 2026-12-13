@@ -1,0 +1,3 @@
+planet,page,gap_arcsec,relative_arcsec_day,elapsed_seconds,printed_elapsed_seconds,starting_arcsec_in_sign,interpolated_arcsec_in_sign,comparison_arcsec_in_sign
+Saturn,29,1660,3863,37127.621,37200,16300,16435.361,16430
+Jupiter,43,5952,4043,127195.845,127200,22010,21281.274,21280

@@ -1,0 +1,104 @@
+# Visualizations
+
+Follow an observing session or inspect a single figure. Each study explains where the numbers came from, what the observers could distinguish and how to reproduce the comparison.
+
+[Interactive views](#interactive-views) · [Mars and Venus](#mars-and-venus) · [Sun and time](#sun-and-time) · [Moon and distances](#moon-and-distances) · [Stars and instruments](#stars-and-instruments) · [Modern observations](#modern-observations)
+
+## Interactive views
+
+### Observation atlas
+
+[Open the atlas](atlas.html) or use the [guide to all 18 views](atlas-guide.md). Each view has controls for the comparison and links to its data.
+
+| Subject | Choose a view |
+| --- | --- |
+| Mars and planetary models | [Oppositions](atlas.html#opposition) · [Wheel of Ursus](atlas.html#wheel) · [Observing dates](atlas.html#planets) · [Saturn’s handles](atlas.html#saturn) |
+| Venus and Mercury | [Rings](atlas.html#rings) · [Parallax triangles](atlas.html#triangles) · [Morning station](atlas.html#station) · [Copenhagen sextant](atlas.html#sextant) |
+| Moon and eclipses | [Daily rates](atlas.html#rates) · [Predictions](atlas.html#moon) · [Lunar diameter](atlas.html#disk) · [Opposite horizons](atlas.html#horizon) |
+| Stars and comets | [Catalog changes](atlas.html#catalog) · [Star pairs](atlas.html#network) · [Observed and constructed tracks](atlas.html#tracks) · [Comet motion](atlas.html#motion) |
+| Instruments and tables | [Refraction and clocks](atlas.html#air) · [Coordinates and local times](atlas.html#tables) |
+
+### Sky explorers
+
+- [Vary the geometry of lunar libration](figures/sky-libration.html) and [compare star identifications](figures/sky-atlas.html). Read the [evidence and limits](sky-research.md).
+
+[![Mars traces a bend among the comparison stars in 1595. Open the interactive sky.](figures/mars-1595-sky.png)](mars-explorer.html)
+
+- **[Follow Mars in 1595](mars-explorer.html).** Step through the observing dates. Select a point to follow it back to the log. Then switch to the [four orbital constructions](mars-explorer.html?view=sky&geometry=native) to see the sight line from Earth.
+- **[Leave out one opposition](mars-explorer.html?view=oppositions&model=withheld&quantity=difference).** Choose a campaign and compare its longitudes with predictions fitted to the other nine.
+- **[Follow one star through the night](mars-explorer.html?view=parallax&night=1582-11-25&hip=25428&air=tycho).** Change the correction for air and watch the inferred change in distance from Mars.
+- **[Compare eleven Venus afternoons](venus-explorer.html).** Switch instruments and compare the meridian and western readings on the same date.
+
+The [explorer guide](explorer-guide.md) explains controls, scales and downloads. The tables below link to the study at left and the full-size plot at right.
+
+## Mars and Venus
+
+| Study and evidence | Open a figure |
+| --- | --- |
+| [How did planetary distances and periods compare?](planetary-checks.md) | [Mercury, Jupiter, satellites and disks](figures/planetary-checks.png) · [Source roles and the solar argument](figures/planetary-inputs.png) |
+| [How did motion determine the time of opposition?](worksheet-figures.md) | [Saturn and Jupiter](figures/worksheet-oppositions.png) |
+| [When did Mars turn back in 1595?](mars-apparent-motion.md) | [Longitude](figures/mars-1595-motion.png) · [Four lines of sight](figures/mars-1595-geometry.png) · [Sky path](figures/mars-1595-sky.png) |
+| [Which star distances supplied the path?](mars-1595-measurements.md) | [Measured angles](figures/mars-1595-measurement-residuals.png) |
+| [How did the predictions change from one opposition to another?](mars-oppositions.md) | [Computed places](figures/mars-oppositions-residuals.png) · [Printed predictions](figures/mars-oppositions-predictions.png) |
+| [How did Longomontanus place Mars?](longomontanus-mars.md) | [Original epochs](figures/longomontanus-mars.png) |
+| [What happened when one campaign was set aside?](mars-withheld.md) | [Prediction differences](figures/mars-withheld-rms.png) |
+| [Did Kassel and Uraniborg agree?](mars-kassel.md) | [Nightly differences](figures/mars-kassel.png) |
+| [What shift could the winter of 1582–83 reveal?](mars-parallax-1583.md) | [Star distances](figures/mars-parallax-1583.png) |
+| [What did the two nights in 1587 add?](mars-parallax-1587.md) | [Star distances](figures/mars-parallax-1587.png) |
+| [What size of signal could each campaign detect?](planetary-parallax-recovery.md) | [Recovery curves](figures/planetary-parallax-recovery.png) |
+| [How does instrument choice affect the Venus result?](venus-parallax-recovery-1590.md) | [Eleven afternoons](figures/venus-1590-parallax-recovery.png) |
+| [Why did Venus and Jupiter draw apart at dawn?](venus-jupiter-dawn-1590.md) | [Six sights](figures/venus-1590-jupiter-dawn.png) |
+| [Where did the printed tables put each planet?](printed-predictions.md) | [Planet by planet](figures/printed-predictions.png) |
+
+## Sun and time
+
+| Study and evidence | Open a figure |
+| --- | --- |
+| [What could a reader learn from the Sun?](origanus.md) | [Day length, rising, time and Sunday letters](figures/origanus.png) · [Two obliquities](figures/origanus-ascensions.png) |
+| [What changed when a prediction traveled between meridians?](meridian-transfer.md) | [Bologna and Copenhagen as starting points](figures/meridian-transfer.png) |
+| [Did Riccioli’s comparison extend to the other Bologna noons?](san-petronio.md) | [The ten selected dates and 38 others](figures/bologna-noons.png) |
+| [How did the Sun’s noon height change?](sun-year.md) | [Altitude](figures/sun-year.png) |
+| [What tilt follows from the solstices?](solstice-altitudes.md) | [Correction choices](figures/solstice-altitudes.png) |
+| [How did the reported tilt change over centuries?](obliquity-history.md) | [Historical series](figures/obliquity-history.png) |
+| [Where did Tycho’s solar theory place the Sun?](solar-theory.md) | [Annual differences](figures/solar-theory.png) |
+| [When did the Sun reach the seasonal turning points?](sun-seasons.md) | [Four seasons](figures/sun-seasons.png) |
+| [How did Longomontanus revise the solar calculation?](longomontanus-sun.md) | [Two solar theories](figures/longomontanus-sun.png) |
+| [What do changes in apparent size imply about distance?](sun-diameter.md) | [Solar disk](figures/sun-diameter.png) |
+| [How did eclipse clocks differ from the Sun?](equation-of-time.md) | [Times](figures/equation-of-time.png) · [Phases](figures/equation-of-time-phases.png) · [After correction](figures/equation-of-time-parts.png) |
+| [Which minutes should a reader add to sundial time?](riccioli-almanacs.md) | [Two almanacs](figures/riccioli-almanacs.png) |
+
+## Moon and distances
+
+| Study and evidence | Open a figure |
+| --- | --- |
+| [What could a lunar mark or eclipse reveal?](sky-research.md) | [Geometry](figures/sky-geometry.png) · [Eclipse returns](figures/sky-returns.png) · [Contacts and magnitudes](figures/sky-contacts.png) |
+| [How does the observer’s position change the Moon’s height?](moon-parallax.md) | [Parallax](figures/moon-parallax.png) |
+| [How wide was Earth’s shadow?](eclipse-shadow.md) | [Partial eclipses](figures/eclipse-shadow.png) · [Individual accounts](figures/eclipse-shadow-logs.png) |
+| [How did astronomers infer physical size from apparent size?](body-sizes.md) | [Diameters](figures/body-sizes.png) |
+
+## Stars and instruments
+
+| Study and evidence | Open a figure |
+| --- | --- |
+| [How did stars and comets compare?](sky-research.md) | [Stellar changes](figures/sky-stars.png) · [Comparisons and identities](figures/sky-comparisons.png) |
+| [What could observers check for themselves?](observing-checks.md) | [Kassel, Augsburg and Hven](figures/observing-checks.png) |
+| [How much did the correction depend on the instrument?](worksheet-figures.md) | [Augsburg](figures/worksheet-augsburg.png) · [Saturn near the horizon](figures/worksheet-saturn.png) · [Mercury and Arcturus](figures/worksheet-arcturus.png) |
+| [Where in Cassiopeia did the new star appear?](new-star.md) | [Triangulation](figures/new-star.png) |
+| [How did a star in Aries fix the origin of right ascension?](zero-point.md) | [Determinations](figures/zero-point.png) |
+| [What could an observer measure at the meridian?](meridian-stars.md) | [Stellar altitudes](figures/meridian-stars.png) |
+| [How closely did the measured star distances agree?](star-distances.md) | [Changes by pair](figures/star-distances.png) |
+| [What happens to the inferred annual shift under different calibrations?](stellar-aberration.md) | [Six assumptions](figures/stellar-aberration.png) |
+| [How did Tycho allow for refraction?](refraction-tables.md) | [Three tables](figures/refraction-tables.png) |
+| [How did the observers compare the Sun with stars at similar heights?](refraction-diaries.md) | [Nine solar sights](figures/refraction-diary-comparison.png) |
+| [How much did the apparent height change near the horizon?](refraction-logs.md) | [Sun and Spica](figures/refraction-logs.png) |
+
+## Modern observations
+
+| Study and evidence | Open a figure |
+| --- | --- |
+| [How does scale affect the distance to Mars?](modern-research.md) | [Micrometer calibration](figures/modern-mars.png) |
+| [What changes with the reference frame or illuminated limb?](modern-research.md) | [USNO frames](figures/modern-frames.png) · [Tokyo phase corrections](figures/modern-phase.png) |
+| [Which readings could two publications share?](modern-research.md) | [Instrument coverage and paired fields](figures/modern-coverage.png) |
+| [When were magnitudes and images recorded?](modern-research.md) | [Callisto and Titan](figures/modern-brightness.png) · [Mars exposures](figures/modern-cadence.png) |
+
+[All studies, including those with tables](studies.md) · [Choosing and checking a visualization](visualization-plan.md)

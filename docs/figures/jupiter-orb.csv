@@ -1,0 +1,64 @@
+page,id,selected,julian_date,time_basis,sun_anomaly_deg,orb_argument_deg,annual_equation_deg,true_minus_mean_sun_effect_arcsec,model_minus_log_arcmin
+42,assertion-v12-ab08cb84aae7ed630496,True,1590-01-24,nominal noon,217.71652,125.96891,9.506731,-410.596,18.002
+43,assertion-v12-00dcb59f8cd7c460b521,True,1590-03-15,nominal noon,266.99652,172.23099,1.745731,-1629.614,8.821
+43,assertion-v12-0c4e36ece5bfb6351284,True,1590-03-25,nominal noon,276.85252,181.30717,-0.295204,-1644.219,7.313
+43,assertion-v12-a2abe4b04e2fa0a32a4e,True,1590-03-21,nominal noon,272.91012,177.68389,0.522827,-1654.451,6.999
+43,assertion-v12-b032faddfdf192a20558,True,1590-07-11,nominal noon,23.29733,276.77839,-10.192935,-152.539,-15.479
+43,assertion-v12-d3e4d0d1e633f352b40c,True,1590-04-17,nominal noon,299.52132,201.96519,-4.756223,-1263.614,9.908
+135,assertion-v12-0a61be4431f962d84326,True,1591-04-14,nominal noon,296.30854,171.25186,1.982155,-1448.951,6.945
+136,assertion-v12-b47c8172638af67737dc,True,1591-04-24,nominal noon,306.16454,180.15054,-0.03436,-1328.557,10.296
+137,assertion-v12-e0362fb508144ea8bf77,True,1591-04-26,nominal noon,308.13574,181.92453,-0.439035,-1292.792,9.268
+138,assertion-v12-22ccdc8cf6fe2c4b48eb,True,1591-04-14,"printed hour: 1591 April 14 at the eleventh hour of the night, Astronomia Danica II.13",296.76028,171.66079,1.890753,-1443.788,3.545
+138,assertion-v12-5370d75636703de558ef,True,1591-06-12,nominal noon,354.45895,223.2358,-8.400799,-90.33,12.069
+215,assertion-v12-1023239fb8746bbc502a,True,1592-05-16,nominal noon,328.57737,171.51358,1.969277,-851.281,4.371
+215,assertion-v12-2f44f606414365e08f72,True,1592-05-18,nominal noon,330.54857,173.26469,1.567384,-807.961,2.068
+216,assertion-v12-269e0634bd717c3d15c2,True,1592-05-22,nominal noon,334.49097,176.76381,0.755564,-716.18,6.978
+216,assertion-v12-e5947873ddf81cfbbe8c,True,1592-05-22,nominal noon,334.49097,176.76381,0.755564,-716.18,-0.938
+217,assertion-v12-2300daece25084ba1b40,True,1592-05-31,nominal noon,343.36137,184.6236,-1.079435,-474.942,0.096
+217,assertion-v12-947ef9132d6abe9759bf,True,1592-05-28,nominal noon,340.40457,182.00547,-0.468638,-558.176,6.475
+217,assertion-v12-c3cdcf267cba241ae49f,True,1592-05-31,nominal noon,343.36137,184.6236,-1.079435,-474.942,7.696
+270,assertion-v12-6da1783f51a2c00fcd00,True,1593-03-15,nominal noon,267.21419,86.34671,10.806019,369.547,-8.294
+277,assertion-v12-4d4f7ffd5610ef48b67b,True,1593-06-25,nominal noon,7.74539,175.97581,0.970282,230.82,7.715
+277,assertion-v12-8ef09bc7405e74ab996a,True,1593-06-25,printed hour: the reduction identifies June 25 after midnight,7.29366,175.57839,1.065753,217.061,10.36
+277,assertion-v12-c401a36fffb1c221c488,True,1593-06-25,nominal noon,7.74539,175.97581,0.970282,230.82,6.965
+278,assertion-v12-653124f01ff22ec6b085,False,,,,,,,
+278,assertion-v12-e7502b756837ef865772,False,,,,,,,
+278,assertion-v12-e8989fe93381e9beb3a6,False,,,,,,,
+279,assertion-v12-1df38e5d4bb643a28e2f,False,,,,,,,
+279,assertion-v12-4c5709ea68adac69663b,False,,,,,,,
+279,assertion-v12-540bbf5347a717d82e2c,True,1593-07-02,nominal noon,14.64459,182.04706,-0.494306,434.172,11.115
+279,assertion-v12-588847700af5b03c0742,False,,,,,,,
+279,assertion-v12-8c54fd57e2aa2dfc288f,True,1593-07-02,nominal noon,14.64459,182.04706,-0.494306,434.172,11.765
+279,assertion-v12-90d42879a4ad3f90e105,False,,,,,,,
+279,assertion-v12-940f14cf81fa2db7960b,True,1593-07-02,nominal noon,14.64459,182.04706,-0.494306,434.172,11.432
+279,assertion-v12-942d6cfd734358214d41,True,1593-06-25,nominal noon,7.74539,175.97581,0.970282,230.82,7.881
+279,assertion-v12-9921f14814de4c3f886c,False,,,,,,,
+279,assertion-v12-a1fdf16f543c173c5f7e,False,,,,,,,
+279,assertion-v12-ad8e95c62cb3cebee14c,False,,,,,,,
+279,assertion-v12-b24db59742691ceff876,False,,,,,,,
+279,assertion-v12-b8d411c632d865f34fa4,False,,,,,,,
+279,assertion-v12-c29f3107a6de8e103d10,False,,,,,,,
+279,assertion-v12-e7e27411dddef7392f23,False,,,,,,,
+279,assertion-v12-ef0fb82570fcbfbfec59,False,,,,,,,
+279,assertion-v12-fe7c0bad314c141a2a15,False,,,,,,,
+280,assertion-v12-28447e9061845850d6f1,False,,,,,,,
+280,assertion-v12-433210591726cc7173ee,False,,,,,,,
+280,assertion-v12-619e930f946ad4b1b8b2,False,,,,,,,
+280,assertion-v12-8759a30589bde4856534,False,,,,,,,
+280,assertion-v12-999439ca5658e1e8ba45,False,,,,,,,
+280,assertion-v12-e7cfb926ae64d61a5e78,False,,,,,,,
+341,assertion-v12-4ad8a5078011080a5e52,True,1594-10-28,nominal noon,130.68942,254.76476,-11.553615,62.033,-20.614
+431,assertion-v12-7862f233afb202becdad,True,1595-09-10,printed morning hour,82.64211,177.59472,0.609117,1840.692,-7.592
+432,assertion-v12-d4034dcd481400cea0e4,True,1595-09-11,printed hour from noon,84.11709,178.92519,0.272398,1849.663,-7.343
+432,assertion-v12-ee01c7c72709cdd0d5f2,True,1595-09-10,printed morning hour,82.64211,177.59472,0.609117,1840.692,-2.142
+433,assertion-v12-129e08d6c876b1d8d876,True,1595-09-07,nominal noon,80.16784,175.36582,1.171941,1820.775,-6.748
+433,assertion-v12-235000eb935deed08096,False,,,,,,,
+433,assertion-v12-552f72b3aefe0347cae9,True,1595-09-07,nominal noon,80.16784,175.36582,1.171941,1820.775,-6.382
+433,assertion-v12-bc56a86f112f74e66c77,True,1595-09-07,printed hour: September 6 at 12h45 after noon is September 7 at 0h45 a.m.,79.70584,174.95004,1.276688,1816.297,-3.033
+434,assertion-v12-59dc9bcfa4c2489b6b92,False,,,,,,,
+435,assertion-v12-b97af0d6502f8f99edf6,True,1595-10-26,nominal noon,128.46225,219.53762,-8.679013,914.169,-9.908
+435,assertion-v12-edb45fbd6e7faae9901c,True,1595-10-27,nominal noon,129.44785,220.45231,-8.822006,881.607,-9.837
+437,assertion-v12-8b3481c276acb8ad7792,True,1595-11-13,nominal noon,146.20305,236.11162,-10.7306,364.91,-16.739
+439,assertion-v12-1b318510f9dde7134037,True,1595-12-06,nominal noon,168.87185,257.44222,-11.694807,4.911,-19.831
+439,assertion-v12-93b8dbb8f58aeebe8e30,True,1595-12-14,nominal noon,176.75665,264.88494,-11.622985,-9.179,-20.453
+41,assertion-v13-fb5fa9f01ebd93ecb29a,True,1596-12-05,nominal noon,168.61587,223.97045,-9.263785,206.664,-19.537

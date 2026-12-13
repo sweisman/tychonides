@@ -1,0 +1,25 @@
+satellite,authority,period_seconds,distance_in_semidiameters,hourly_arcsec,from_period_arcsec_per_hour,printed_minus_derived_arcsec_per_hour,ids
+I,Galilæo,153000,3,30540,518400/17,45.8824,assertion-sriccioli-astronomia-reformata-36ce9bcf007d2c199832 assertion-sriccioli-astronomia-reformata-d19bb65a3d8ba732bebf assertion-sriccioli-astronomia-reformata-d4939cf68ff371acb288
+I,Heuelio,152880,,,19440000/637,,assertion-sriccioli-astronomia-reformata-5aaf5bb802068d4d217f
+I,Hodiernæ,152924,7/2,61019/2,1166400000/38231,0.2274,assertion-sriccioli-astronomia-reformata-01919fe558aabb87fbd3 assertion-sriccioli-astronomia-reformata-8480e79ca768532e6da1 assertion-sriccioli-astronomia-reformata-b752a1d8b4e30e8b529f assertion-sriccioli-astronomia-reformata-f55a309027021b568a50
+I,Mario,152910,3,30510,51840000/1699,-2.0659,assertion-sriccioli-astronomia-reformata-29f2bc8b718e9d6ccff3 assertion-sriccioli-astronomia-reformata-618282d8276efec7d860 assertion-sriccioli-astronomia-reformata-8380c0a1cfe787f770c8 assertion-sriccioli-astronomia-reformata-b57b89b5bba26a222818
+I,Rheitensi,153000,3,,518400/17,,assertion-sriccioli-astronomia-reformata-46debe404d36891fccbd assertion-sriccioli-astronomia-reformata-95e50d7191435b5d289a
+I,Vuendelino,,3,,,,assertion-sriccioli-astronomia-reformata-2c84905e93d2879e446e assertion-sriccioli-astronomia-reformata-684254df4c6917002bad
+II,Galilæo,307200,5,15180,30375/2,-7.5,assertion-sriccioli-astronomia-reformata-79a7ee5884e40754f55f assertion-sriccioli-astronomia-reformata-84cfb4b8251fb653d79d assertion-sriccioli-astronomia-reformata-e1e1c51540a0da631b46
+II,Heuelio,307080,,,12960000/853,,assertion-sriccioli-astronomia-reformata-a28600971f383559fb0e
+II,Hodiernæ,307095,11/2,15193,311040000/20473,0.3072,assertion-sriccioli-astronomia-reformata-13579a19dd40879a84ae assertion-sriccioli-astronomia-reformata-17c0ffaf1fa8a5b6e506 assertion-sriccioli-astronomia-reformata-3ee3d34bc7257308e841 assertion-sriccioli-astronomia-reformata-5f2cd67a2ffa1faf335d
+II,Mario,307080,5,15180,12960000/853,-13.4349,assertion-sriccioli-astronomia-reformata-2d6c392e6475aeccb8de assertion-sriccioli-astronomia-reformata-399eb75c462cc64ba0aa assertion-sriccioli-astronomia-reformata-a47e2433835e77f16f9e assertion-sriccioli-astronomia-reformata-b442786232de812b9b84
+II,Rheitensi,307200,4,,30375/2,,assertion-sriccioli-astronomia-reformata-60ef36df140f13ca5c3c assertion-sriccioli-astronomia-reformata-9dee5c55217961316189
+II,Vuendelino,,5,,,,assertion-sriccioli-astronomia-reformata-11c740ab22f643eda805 assertion-sriccioli-astronomia-reformata-4db24b3f50347aebe486
+III,Galilæo,619200,8,7560,324000/43,25.1163,assertion-sriccioli-astronomia-reformata-05158ca7ec53dc146f5a assertion-sriccioli-astronomia-reformata-2f5d158c1529a03c4fee assertion-sriccioli-astronomia-reformata-d39eb0d7dca9afbd98c1
+III,Heuelio,619020,,,25920000/3439,,assertion-sriccioli-astronomia-reformata-6d0480d7796661413574
+III,Hodiernæ,619286,9,7534,2332800000/309643,0.1626,assertion-sriccioli-astronomia-reformata-12d63ad44da3fb68a64a assertion-sriccioli-astronomia-reformata-a329e4f3c0f606fa10a8 assertion-sriccioli-astronomia-reformata-a9e409231f9980708b43 assertion-sriccioli-astronomia-reformata-dc8e4357a8f8f15d116e
+III,Mario,618994,8,7590,2332800000/309497,52.6087,assertion-sriccioli-astronomia-reformata-371174589a42887438aa assertion-sriccioli-astronomia-reformata-d2521654b2a7e2437081 assertion-sriccioli-astronomia-reformata-d3a9d22f767ad70f68bb assertion-sriccioli-astronomia-reformata-dcd697d9f5d1d4c2c532
+III,Rheitensi,619200,6,,324000/43,,assertion-sriccioli-astronomia-reformata-191d20e43daef0eafb1e assertion-sriccioli-astronomia-reformata-2154133bb63c934f8e2f
+III,Vuendelino,,8,,,,assertion-sriccioli-astronomia-reformata-9dcf23edf678cd89c201 assertion-sriccioli-astronomia-reformata-fb4dfc8839f2628ff2e5
+IV,Galilæo,1447200,12,3270,216000/67,46.1194,assertion-sriccioli-astronomia-reformata-e4b78e3b07eeb1ae4717 assertion-sriccioli-astronomia-reformata-eb75b1da28420bede19e assertion-sriccioli-astronomia-reformata-ecd1a3a3cece39b608a5
+IV,Heuelio,1447740,,,8640000/2681,,assertion-sriccioli-astronomia-reformata-6d1e41f771228caf4921
+IV,Hodiernæ,1448073,29/2,3222,518400000/160897,0.063,assertion-sriccioli-astronomia-reformata-41a1fe6a89b7dd015e4b assertion-sriccioli-astronomia-reformata-8e10d09eeadb68ee5ebf assertion-sriccioli-astronomia-reformata-b22e1b5207ec260c3391 assertion-sriccioli-astronomia-reformata-d7e2a2ee56b8cca82efd
+IV,Mario,1447755,13,3210,311040000/96517,-12.6447,assertion-sriccioli-astronomia-reformata-0faf710f0781d3f2e0ff assertion-sriccioli-astronomia-reformata-b509c670b35347ddd89c assertion-sriccioli-astronomia-reformata-d15113b07abb3eb23eef assertion-sriccioli-astronomia-reformata-e96125512a2599621f37
+IV,Rheitensi,1447200,10,,216000/67,,assertion-sriccioli-astronomia-reformata-06c7444db0b81e974d44 assertion-sriccioli-astronomia-reformata-14555b80eaedcc8893d7
+IV,Vuendelino,,14,,,,assertion-sriccioli-astronomia-reformata-03e49becdbf8d6867db1 assertion-sriccioli-astronomia-reformata-6c055dd3c7961eb29191

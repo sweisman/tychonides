@@ -53,6 +53,19 @@ eligibility. The [research plan](docs/research-plan.md) defines future work.
   Keep source-specific selectors and examples in the [review reference](docs/review-reference.md)
   and [casebook](docs/observation-methods.md).
 
+## Research discovery
+
+- Follow the [research review](docs/research-review.md) as part of the work,
+  without waiting for a separate request for ideas. After catalog changes,
+  compare coverage, read affected author arguments and revisit related questions
+  across works. Keep snapshots and screening notes under excluded storage.
+- After a study, update [open questions](docs/research-opportunities.md), check
+  for extensions and visual uses, and link the result from the study directory.
+  After a figure or explorer, update the [visual directory](docs/visualizations.md)
+  and retire the corresponding proposal. Reuse unaffected reviews.
+- When recommending further research, identify the highest-priority feasible
+  question and why. Keep proposed analysis separate from ingestion and publication.
+
 ## Public catalog and website
 
 - Begin a study with the historical author's claim or question and use the

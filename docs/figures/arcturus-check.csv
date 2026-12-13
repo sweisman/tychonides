@@ -1,0 +1,8 @@
+clock_seconds,height_arcsec,first_arcsec,next_column_arcsec,first_minus_next_arcsec,ids
+26700,,77520,77400,120,assertion-v12-2ffba10e401d0c42f913 assertion-v12-4aea7a5ad4f05b0d6725 assertion-v12-8973ce7617e119e4b706
+26540,12000,77490,77520,-30,assertion-v12-4ce53cbeeccb36f05182 assertion-v12-58490ca7e8cc07421f73 assertion-v12-93a8e95ca8d705e1f463 assertion-v12-f7fbc065b64cbdede7b5
+26820,13800,77460,77390,70,assertion-v12-3c6164d966370d860872 assertion-v12-b87315fd6833d9e60fb2 assertion-v12-d48880f01a945b703811 assertion-v12-d88dde66a5540caacbd4
+26940,14640,77450,77400,50,assertion-v12-1451a6c08b63a36ab5fa assertion-v12-4084cb5523f32f6824ec assertion-v12-916474f903997e38dda9 assertion-v12-a64162df421c918c44eb
+,21240,77310,77400,-90,assertion-v12-409900e7304b8b8ef81c assertion-v12-6ba0b091a16dde4bb347 assertion-v12-8514cd4903c828ca4408
+,24360,77290,77280,10,assertion-v12-8c3dda7c98edcaf6ff09 assertion-v12-9c16f90f9d2935cf93e9 assertion-v12-a6dd1ca7a80d3c631396
+,25920,77280,77250,30,assertion-v12-17df1b0e034622121978 assertion-v12-2ca0e0fb45bb8e9c8809 assertion-v12-5b3c7d16a52ae601e608

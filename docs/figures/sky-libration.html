@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Libration and the lunar limb | Tychonides</title>
+<style>
+:root{font:17px/1.55 system-ui,sans-serif;color:#17334a;background:#f8f6ef;accent-color:#006c68}
+body{margin:0 auto;padding:2rem 5vw;max-width:1000px}
+h1,h2{font-family:Georgia,serif;line-height:1.13}
+h1{font-size:clamp(2rem,5vw,3.6rem);margin:.45em 0 .35em}
+h2{font-size:1.5rem;margin:.5em 0}
+a,output{color:#065d66} p{max-width:76ch}
+.panels{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+figure{background:#102b3b;color:#fff;margin:0;border-radius:14px;padding:1rem}
+svg{display:block;width:100%;max-height:360px}
+figcaption{font-size:.94rem;text-align:center}
+label{display:flex;gap:.6rem;justify-content:space-between}
+output{font-weight:650;font-variant-numeric:tabular-nums}
+input[type=range]{width:100%;margin:.45rem 0 1rem}
+button{font:inherit;border:1px solid #006c68;background:#fff;border-radius:6px;color:#005254;padding:.43rem .77rem;margin-right:.38rem;cursor:pointer}
+button:first-child{background:#006c68;color:white}
+#readout{padding:.8rem 0;min-height:3em}
+#measures{font-variant-numeric:tabular-nums}
+#plot{max-height:none}
+.eyebrow{font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+@media(max-width:720px){.panels{grid-template-columns:1fr;gap:1rem}body{padding-top:1rem}}
+</style>
+</head>
+<body>
+<main>
+<a href="../sky-research.html">← Moon, eclipses and stars</a>
+<h1>When is the mark farthest from the limb?</h1>
+<p>Riccioli asked how parallax, latitude and distance alter our view of a lunar marking. Vary one factor at a time for a fixed point on an ideal sphere. The settings are illustrative. No dated observation has been fitted.</p>
+<div class="panels">
+<figure>
+<svg viewBox="0 0 360 360" role="img" aria-label="An orthographic view of a lunar disk. A gold dot marks the feature and a gold line shows the gap to the nearest limb.">
+<defs><radialGradient id="tone"><stop stop-color="#f6f3e7"/><stop offset=".88" stop-color="#d0d5d3"/><stop offset="1" stop-color="#b5c4c7"/></radialGradient></defs>
+<circle cx="180" cy="180" r="166" fill="url(#tone)"/>
+<g id="grid" stroke="#68818b" stroke-width="1" fill="none" opacity=".68"></g>
+<line id="gap" stroke="#944700" stroke-width="3"/>
+<circle id="mark" r="6" stroke="#763900" stroke-width="2" fill="#ffcf59"/>
+</svg>
+<figcaption id="measures"></figcaption>
+</figure>
+<form id="controls">
+<h2>Explore a 27-day cycle</h2>
+<label for="day">Day <output id="dayValue"></output></label>
+<input id="day" type="range" min="-13.5" max="13.5" step=".05" value="0">
+<label for="baseline">Observer, west to east <output id="baselineValue"></output></label>
+<input id="baseline" type="range" min="-80" max="80" value="0">
+<label for="lon">Longitude amplitude <output id="lonValue"></output></label>
+<input id="lon" type="range" min="0" max="8" value="5" step=".25">
+<label for="lat">Latitude amplitude <output id="latValue"></output></label>
+<input id="lat" type="range" min="0" max="8" value="4" step=".25">
+<label for="dist">Mean distance in Earth radii <output id="distValue"></output></label>
+<input id="dist" type="range" min="52" max="60" value="56">
+<label for="variation">Distance amplitude <output id="variationValue"></output></label>
+<input id="variation" type="range" min="0" max="4" value="0" step=".25">
+<div><button id="play" type="button">Play</button>
+<button type="button" id="only">Parallax alone</button><button type="reset">Reset</button></div>
+</form>
+</div>
+<h2>Gap to the limb, as a percentage of disk radius</h2>
+<div id="readout" aria-live="polite"></div>
+<svg id="plot" role="img" aria-label="Gap through one cycle. The vertical line marks the day selected and the dot shows the widest gap." viewBox="0 0 650 174">
+<g stroke="#acb9b8" stroke-width="1"><path d="M50 10V135H602 M50 52H602 M50 93H602" fill="none"/></g>
+<g font-size="14" text-anchor="end" fill="#17334a">
+<text x="44" y="15">30%</text><text x="44" y="57">20%</text><text x="44" y="98">10%</text><text x="44" y="140">0%</text></g>
+<g font-size="14" text-anchor="middle" fill="#17334a"><text x="50" y="158">−13.5</text><text x="326" y="158">Day 0</text><text x="602" y="158">13.5</text></g>
+<path id="curve" fill="none" stroke="#006c68" stroke-width="3"/>
+<line id="cursor" y1="10" y2="135" stroke="#944700" stroke-width="1.8" stroke-dasharray="5 3"/>
+<circle id="peak" r="5" fill="#944700"/>
+</svg>
+<h2>What changes the day?</h2>
+<p>Day zero is the longitude maximum. Set the latitude amplitude to zero. With a constant distance the chosen site changes the projected gap while leaving the day of maximum withdrawal unchanged. Increase latitude or vary distance away from the central site to shift the maximum. Select <b>Parallax alone</b> for a fixed disk orientation and a varying distance. A small change in gap can still have a definite date.</p>
+<p>The example mark lies at 60° longitude and 15° latitude. As the cycle angle <i>t</i> runs from −180° to 180°, the center of Earth sees longitude <i>L</i> cos <i>t</i> and latitude <i>B</i> sin <i>t</i>. Distance is the mean plus the chosen amplitude times sin <i>t</i>. These functions describe independent variations, with no historical orbit assumed.</p>
+<p>The observer is at an angle <i>a</i> from the point on Earth facing the Moon, in the east–west plane. Hold this observing geometry fixed at each epoch. From the Moon, add a radial component −cos <i>a</i> and a transverse component sin <i>a</i> to the Earth-center vector, in Earth radii. Normalize and project onto the plane of the sky, with lunar north up. The diagram omits illumination, Earth’s daily spin, terrain and perspective across the disk. The graph samples the cycle every 0.01 day.</p>
+</main>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const {sin,cos,hypot,asin,atan2,PI} = Math, rad=PI/180;
+function vec(l,b){return [cos(l)*cos(b),sin(l)*cos(b),sin(b)];}
+const mark=vec(60*rad,15*rad);
+function geometry(day,p){
+ const t=day*2*PI/27, l=p.lon*rad*cos(t), b=p.lat*rad*sin(t), a=p.baseline*rad;
+ const distance=p.dist+p.variation*sin(t);
+ const shift=atan2(sin(a),distance-cos(a));
+ const n=vec(l,b).map((x,i)=>x*cos(shift)+vec(l+PI/2,0)[i]*sin(shift));
+ const lon=atan2(n[1],n[0]), lat=asin(n[2]);
+ const east=vec(lon+PI/2,0), north=vec(lon,lat+PI/2);
+ function project(v){
+  const dot=w=>v[0]*w[0]+v[1]*w[1]+v[2]*w[2];
+  return [dot(east),-dot(north),dot(n)];
+ }
+ const [x,y]=project(mark), r=hypot(x,y);
+ return {x,y,r,gap:100*(1-r),project,shift:shift/rad,distance};
+}
+const put=(id,attrs)=>Object.entries(attrs).forEach(([k,v])=>$(id).setAttribute(k,v));
+const sx=t=>326+552*t/27, sy=g=>135-g*125/30;
+function path(fn){
+ let d="",prev=false;
+ for(let i=-180;i<=180;i+=3){
+  const [x,y,z]=fn(i*rad);
+  if(z>=0)d+=(prev?"L":"M")+(180+166*x).toFixed(2)+" "+(180+166*y).toFixed(2);
+  prev=z>=0;
+ }
+ return '<path d="'+d+'"/>';
+}
+function curve(p){
+ let min=Infinity, max=-Infinity, when=0, d="";
+ for(let i=-1350;i<=1350;i++){
+  const t=i/100, g=geometry(t,p).gap;
+  d+=(i===-1350?"M":"L")+sx(t).toFixed(2)+" "+sy(g).toFixed(2);
+  if(g>max){max=g;when=t;}
+  min=Math.min(min,g);
+ }
+ put("curve",{d});
+ $("peak").style.display=max-min<1e-8?"none":"";
+ put("peak",{cx:sx(when),cy:sy(max)});
+ $("readout").textContent=max-min<1e-8?"Constant gap of "+max.toFixed(3)+"%. There is no unique maximum.":
+  "The widest gap is "+max.toFixed(3)+"% on day "+when.toFixed(2)+". The range across the cycle is "+(max-min).toFixed(3)+" percentage points.";
+}
+function render(change=true){
+ const p={};
+ for(const id of ["day","baseline","lon","lat","dist","variation"]){
+  p[id]=Number($(id).value);
+  $(id+"Value").value=p[id]+(["baseline","lon","lat"].includes(id)?"°":"");
+ }
+ const {x,y,r,gap,project,shift,distance}=geometry(p.day,p);
+ let grid="";
+ for(let i=-75;i<=75;i+=15){
+  grid+=path(t=>project(vec(t,i*rad)));
+  grid+=path(t=>project(vec(i*rad,t/2)));
+ }
+ $("grid").innerHTML=grid;
+ put("mark",{cx:180+166*x,cy:180+166*y});
+ put("gap",{x1:180+166*x,y1:180+166*y,x2:180+166*x/r,y2:180+166*y/r});
+ $("measures").textContent="Gap "+gap.toFixed(3)+"% · site shift "+shift.toFixed(3)+"° · distance "+distance.toFixed(2)+" Earth radii";
+ put("cursor",{x1:sx(p.day),x2:sx(p.day)});
+ if(change)curve(p);
+}
+let timer;
+function pause(){clearInterval(timer);timer=null;$("play").textContent="Play";}
+$("play").onclick=()=>{
+ if(timer){pause();return;}
+ $("play").textContent="Pause";
+ timer=setInterval(()=>{
+  const day=Number($("day").value);
+  $("day").value=day>=13.5?-13.5:day+.1;
+  render(false);
+ },65);
+};
+$("only").onclick=()=>{
+ pause();
+ Object.entries({baseline:65,lon:0,lat:0,dist:56,variation:4,day:0}).forEach(([id,v])=>$(id).value=v);
+ render();
+};
+$("controls").oninput=e=>{if(e.target.id==="day")pause();render(e.target.id!=="day");};
+$("controls").onreset=()=>{pause();requestAnimationFrame(()=>render());};
+render();
+</script>
+</body>
+</html>

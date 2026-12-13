@@ -1,0 +1,6 @@
+day,hour,minute,interpretation,longitude_in_virgo_arcsec,id,elapsed_minutes,constant_motion_arcsec,worksheet_minus_model_arcsec
+13,12,40,reduction,16920,assertion-v13-6b8dffaaa13498f4236c,-2840,67685/4,-5/4
+15,12,0,reduction,16300,assertion-v13-1eabbe36099c66f7c9e2,0,16300,0
+17,12,45,reduction,15675,assertion-v13-6a30d246b42927207ec1,2925,501125/32,475/32
+22,11,0,reduction,14290,assertion-v13-ebc8b10ec533cc8bb242,10020,112865/8,1455/8
+25,11,30,conditional,13400,assertion-v13-2b722bfc4351dad71e68,14370,210505/16,3895/16

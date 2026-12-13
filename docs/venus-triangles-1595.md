@@ -2,6 +2,8 @@
 
 How large a parallax should Tycho allow when reducing his February 3 and 5 observations of Venus at about 12° altitude? The observing log gives the distance on February 4 and then converts it to an angular correction. The two diagrams on the same printed page preserve enough information to check both steps independently. [Original diagrams, *Opera Omnia* XII, p. 463](https://archive.org/details/operaomniaedidit12brahuoft/page/n476/mode/1up) · [Ars Astronomica edition](https://arsastronomica.com/works/tycho-brahe-thesaurus-observationum-tomus-tertius/)
 
+**The first triangle gives about 334.5 Earth radii, compared with 343 in the log.** The second can be checked with either distance. One Earth radius here is the distance from Earth’s center to its surface.
+
 | Operation | Printed | Reconstructed from the stated inputs |
 | --- | ---: | ---: |
 | Earth–Venus distance BC, first triangle | 343 Earth radii | 334.475 Earth radii |
@@ -9,6 +11,8 @@ How large a parallax should Tycho allow when reducing his February 3 and 5 obser
 | Parallax at B, carrying forward 334.475 | — | 10′03.58″ |
 | Printed parallax less 6′ refraction | 3′20″ | 3′20″ |
 | March 7 comparison at 3° altitude and 348 Earth radii | 9′52″ | 9′51.90″ |
+
+## From angle to distance and back
 
 **First triangle.** The diagram places A at the center of the drawn orb. The text gives BA = 1,112 and CA = 822 in terrestrial semidiameters, and angle BAC = 10°. The cosine rule gives BC = 334.475. Keeping both sides, an angle of 10.994° would yield 343. This inverse calculation shows the size of the discrepancy. The printed angle is 10°, and the separate 2°50′ in the preceding line is the corrected anomaly. [Printed inputs](../examples/parallax-inputs.csv)
 

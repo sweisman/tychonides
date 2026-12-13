@@ -4,9 +4,15 @@ Catalog 1.4.10 contains 711,473 quantities. The latest review distinguishes Tych
 
 ## Next up
 
-Riccioli’s ten selected noons at San Petronio can now be compared with his solar tables. A further test would compute his tabular longitudes for Bologna noons he left out of the comparison, using dates selected before calculating the differences. [San Petronio study](san-petronio.md) · [Wider research program](research-plan.md)
+**Which tilt did Origanus use?** The headings on two tables of oblique ascension both give 23°31′30″. The numbers on pp. 220–221 follow 23°28′ much more closely. A worked example tied to that opening or an independent witness to its heading could distinguish a calculation choice from a printing difference. [Two openings compared](origanus.md#where-the-sun-rose)
+
+**Which reports give independent observations?** Riccioli’s September 1597 Jupiter report matches the second Hessian reading. The October pair has differing site and time evidence. A dated account identifying the site and clock would determine whether the reports can be combined. [The two accounts](planetary-checks.md#which-observations-reappear-in-riccioli)
+
+[Findings and evidence needed by subject](research-opportunities.md) · [How to review new evidence](research-review.md)
 
 ## Objectives
+
+These questions from earlier studies also need further evidence.
 
 | Question still open | Evidence needed |
 | --- | --- |
@@ -20,6 +26,11 @@ Riccioli’s ten selected noons at San Petronio can now be compared with his sol
 | How much do atmospheric and instrumental changes affect the stellar series? | Independently calibrated sessions or wider seasonal coverage. [Refraction observations](refraction-logs.md) · [Stellar aberration](stellar-aberration.md) |
 
 ## Milestones
+
+- The [observation atlas](atlas-guide.md) links 18 interactive comparisons to the studies and their tables.
+- The [Kassel solstices](observing-checks.md) give a 96″ change in the inferred tilt. The [Bologna comparison](san-petronio.md#the-other-bologna-noons) covers 38 additional dates. Both solar calculations come within 1′ on 11 dates, nine in common.
+- [Lunar, stellar and comet studies](sky-research.md) compare observed intervals with forecasts, distinguish successive reports and trace stellar identifications.
+- [Modern measurements](modern-research.md) connect micrometer settings, reference frames, publication precision, brightness and image cadence to the records available for each comparison.
 
 Four questions from Riccioli’s *Astronomia Reformata* now have source-linked studies. They cover [the ten solar observations](san-petronio.md), [the two solar clock almanacs](riccioli-almanacs.md), [the Moon’s motion between eclipses](riccioli-lunar-rates.md), and [the observed and predicted appearances of Saturn](saturn-appearances.md).
 

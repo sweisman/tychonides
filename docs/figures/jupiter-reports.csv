@@ -1,0 +1,23 @@
+page,observer,site,source_item,date_scope,clock_after_noon,separation_arcsec,longitude_within_sign_arcsec,latitude_arcsec,reduction_ids,id,locus,comparison,earlier_ids,earlier_arcsec
+307,Gassendi,Aix-en-Provence,,"1620November4,new style",,66600,59100,-4680,assertion-sriccioli-astronomia-reformata-3ed479810de85cf28336 assertion-sriccioli-astronomia-reformata-aba362dd8a557acd89b5,assertion-sriccioli-astronomia-reformata-0e7c59ec08ed2eaa54e2,locus-407e1231d813b840ee88ddff,,,
+307,Jost Bürgi,Kassel,8,1597 October 1,13:11,47100,,,,assertion-sriccioli-astronomia-reformata-67fd6e1bce45825a6bee,locus-de93136ad0b2bbbc044d19b4,October candidate,assertion-ssnellius-observationes-hassiacae-cfe30a4460a37ed62ce9,47100
+307,Gassendi,Aix-en-Provence,,"1620November4,new style",,,59100,-4680,assertion-sriccioli-astronomia-reformata-3ed479810de85cf28336 assertion-sriccioli-astronomia-reformata-aba362dd8a557acd89b5,assertion-sriccioli-astronomia-reformata-cd5fe53e55b60a758299,locus-407e1231d813b840ee88ddff,,,
+307,Jost Bürgi,Kassel,7,1597 September 13,14:45,46950,,,,assertion-sriccioli-astronomia-reformata-dd83f5200037e63d266d,locus-f9c7e6bca7bde51ec6faa425,September pair,assertion-ssnellius-observationes-hassiacae-76d64bb3026ea91d1d60 assertion-ssnellius-observationes-hassiacae-f1f46a4964e3365a7241,46950 46920
+308,Gassendi,,,1634February13-18,,62220,76020,-480,assertion-sriccioli-astronomia-reformata-e90290b516d8e97f8dfe assertion-sriccioli-astronomia-reformata-fb270276635e272b7720,assertion-sriccioli-astronomia-reformata-3f8437910a7dd8c2a9b8,locus-453b5b3032395ae0d6e5f88f,,,
+308,Gassendi,Digne,,1633December14and17,,78960,,,,assertion-sriccioli-astronomia-reformata-a6c9f1cec646332573ef,locus-bb783adc7a7b4d77d684c98b,,,
+308,Gassendi,Digne,,1633December14and17,,80460,,,,assertion-sriccioli-astronomia-reformata-a6e2c3930cce86fffbeb,locus-bb783adc7a7b4d77d684c98b,,,
+310,,"College of Santa Lucia, Bologna",,,,,,,,assertion-sriccioli-astronomia-reformata-037e985fb78e32615f16,locus-5bf2780b76c05b7dce6ac154,,,
+310,,"College of Santa Lucia, Bologna",,,,143460,,,,assertion-sriccioli-astronomia-reformata-0e62aa917e7f1f697afd,locus-5ebb35d31f075c91fb50b9e0,,,
+310,,"College of Santa Lucia, Bologna",,,,143460,,,,assertion-sriccioli-astronomia-reformata-2d4884c93f51f6f877d2,locus-0e90df3d7f5efac6ab1a579e,,,
+310,,"College of Santa Lucia, Bologna",,,,,,,,assertion-sriccioli-astronomia-reformata-53bf6e49abd517654b7c,locus-0331b414da69a5f065525011,,,
+310,,"College of Santa Lucia, Bologna",,,,,,,,assertion-sriccioli-astronomia-reformata-72e53ebb34af01c7c59b,,,,
+310,,"College of Santa Lucia, Bologna",,,,148860,,,,assertion-sriccioli-astronomia-reformata-78568da9252d51e25b70,locus-2f50a931c1e5b2399529f9a0,,,
+310,,"College of Santa Lucia, Bologna",,,,143460,,,,assertion-sriccioli-astronomia-reformata-83139e43ac7a4944173a,locus-a00135fb3c57696ccbe47887,,,
+310,,"College of Santa Lucia, Bologna",,,,143460,,,,assertion-sriccioli-astronomia-reformata-9248528cae28f1277c0c,locus-5bf2780b76c05b7dce6ac154,,,
+310,,"College of Santa Lucia, Bologna",,,,143520,,,,assertion-sriccioli-astronomia-reformata-99673ced924fd7a60400,locus-43e236a4672bd1e3f69f2aa3,,,
+310,,"College of Santa Lucia, Bologna",,,,144900,,,,assertion-sriccioli-astronomia-reformata-ada8f9b6097903e2fea6,locus-2d84cd2ce87a68cdedb4df4b,,,
+310,,"College of Santa Lucia, Bologna",,,,,,,,assertion-sriccioli-astronomia-reformata-bbcd39487e6bd2c35e24,,,,
+310,,"College of Santa Lucia, Bologna",,,,143595,,,,assertion-sriccioli-astronomia-reformata-cc25cc4bbdb5eed5fbc1,locus-e8a3bc7279d9e22862e4a961,,,
+310,,"College of Santa Lucia, Bologna",,,,,,,,assertion-sriccioli-astronomia-reformata-d113094ff750f30b2e73,,,,
+310,,"College of Santa Lucia, Bologna",,,,143460,,,,assertion-sriccioli-astronomia-reformata-de739dc37386574fe322,locus-0331b414da69a5f065525011,,,
+310,,"College of Santa Lucia, Bologna",,,,143600,,,,assertion-sriccioli-astronomia-reformata-ecf8304cf47591896d57,locus-e8a3bc7279d9e22862e4a961,,,

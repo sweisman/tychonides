@@ -8,6 +8,10 @@ recomputes the angles at the printed row arguments. The entries are historical
 calculations. [*Progymnasmata*, pp. 81–90](sources.md) ·
 [*Astronomia Danica*, pp. 55–72](sources.md)
 
+**For both authors, the typical declination difference is half an arcsecond or less.** The angles for rising and setting show a wider spread. In the table, the median describes the middle of the absolute differences. The last column shows how far a single cell can lie from the calculation.
+
+## Differences at the printed arguments
+
 | Author and angle | Cells with values / printed cells | Median absolute difference | Largest absolute difference |
 | --- | ---: | ---: | ---: |
 | Tycho, declination | 558 / 558 | 0.5″ | 2.3″ |
@@ -45,6 +49,8 @@ One right ascension of Tycho and three oblique descensions of Longomontanus
 have unresolved expressions. Their rows and arguments remain in the input.
 The table measures the reconstruction of the published calculations.
 Instrument scatter and uncertainties of observing time do not enter it.
+
+## Reproduce the comparison
 
 [Source-linked cells](../examples/ecliptic-coordinate-cells.csv) ·
 [Reproducible calculation](../examples/recomputed_tables.py)

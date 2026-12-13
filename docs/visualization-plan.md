@@ -1,4 +1,31 @@
-# Interactive planetary visualization
+# Visualization plan
+
+<a id="interactive-planetary-visualization"></a>
+
+[Browse published figures and explorers](visualizations.md) · [Findings and remaining evidence](research-opportunities.md)
+
+## Figures and explorers for published studies
+
+The [observation atlas](atlas-guide.md) connects 18 views to the studies and their numerical tables. The [visual directory](visualizations.md) also covers static comparisons and the separate Mars, Venus, lunar and stellar explorers.
+
+| Reader’s task | Examples to reuse |
+| --- | --- |
+| Follow one measurement into a reduction | [Mars at opposition](atlas.html#opposition), [Venus on the rings](atlas.html#rings) and [two stars in Copenhagen](atlas.html#sextant) |
+| Distinguish reported observations from constructed positions | [Three comet tracks](atlas.html#tracks), [intrinsic motion](atlas.html#motion) and [Saturn’s handles](atlas.html#saturn) |
+| Change an assumption in a calculation | [The wheel of Ursus](atlas.html#wheel), [parallax triangles](atlas.html#triangles) and [the atmosphere](atlas.html#air) |
+| Check which dates enter a comparison | [Four planets](atlas.html#planets), [Venus near a station](atlas.html#station) and [two lunar ephemerides](atlas.html#moon) |
+| Inspect a division, a definition or an interval | [Daily lunar motion](atlas.html#rates), [the lunar disk](atlas.html#disk) and [two horizons](atlas.html#horizon) |
+| Compare sources without losing unmatched entries | [Catalog changes](atlas.html#catalog), [star pairs](atlas.html#network) and [coordinate and place tables](atlas.html#tables) |
+
+## Choosing a format
+
+Use a static figure for a fixed comparison. Add controls when selecting a source, correction or date changes the question the reader can answer. Animate only a documented sequence or geometrical motion. Include pause, stepping, reduced-motion behavior and a numerical or text alternative.
+
+The [Bologna figure](san-petronio.md#the-other-bologna-noons) separates a change of source reading from a change of calculation. Reuse that arrangement when comparing the same dates under different assumptions.
+
+Reuse the explorers’ record selection, shareable settings, source links and exports where applicable. A plot needs units, sign convention, time scale, accessible labels and a link back to the study. Test a selected value against its export and include a missing or ambiguous case. Avoid implying independent observations by plotting repeated reports as separate events.
+
+## Planetary explorers
 
 The [explorer guide](explorer-guide.md) describes the published views, their controls, assumptions, and exports. The design references and criteria below guide further work.
 
@@ -30,13 +57,12 @@ Observed points, model predictions, historical reductions, fitted results, and i
 
 Equivalent relative trajectories expressed in different frames must produce equivalent apparent directions under equivalent observer assumptions. A camera change must not be presented as observational discrimination between cosmologies. Ptolemaic or other historical formulations need their own documented geometry; changing the origin of a modern trajectory is insufficient.
 
-Provide shareable view settings and downloadable plots and plotted data with model parameters, data versions, filters, and time conventions. The viewer will connect the numerical catalog to public book and PDF citations, with shareable data and calculations.
+Provide shareable view settings and downloadable plots and plotted data with model parameters, data versions, filters, and time conventions. Connect the numerical catalog to public book and PDF citations, with shareable data and calculations.
 
 ## Visualization development
 
-1. **Catalog explorer:** inspect the reviewed dataset and its completeness, provenance, and selection filters. Begin with declination versus recorded date; add a full sky path only when coordinate and clock normalization support it.
-2. **Planetary geometry:** add animated orbital and observer views, with explicitly labeled illustrative geometry where observational inputs remain insufficient.
-3. **Model comparison:** connect the independently tested prediction engines, synchronized observations, residual plots, and original-parameter versus refit controls.
-4. **Parallax and broader records:** add the validated observer geometry and sensitivity results, then extend the shared interface to other planets and records.
+The [catalog search](../resources/catalog/search.html) provides stable links to readings. The Mars explorer already connects [Tycho’s parallax worksheets](mars-parallax-worksheets.md) to individual nights, and its opposition view separates original and refitted predictions. The [Venus explorer](venus-explorer.html) lets a reader change the instrument used for the same afternoon.
+
+For a new campaign, first establish the recorded date and observable. Add a sky position only where the epoch and coordinate evidence permit it. Carry the same source identifier, active correction choices and confidence limits through every view.
 
 Acceptance requires reproducible views, clear units and scale, traceable observations, visible review limitations, and agreement between plotted values and exported numerical results. Visualization work follows the data and model dependencies.

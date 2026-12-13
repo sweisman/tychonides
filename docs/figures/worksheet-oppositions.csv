@@ -1,0 +1,8 @@
+planet,page,scenario,planet_start_arcsec,displayed_solar_arcsec,solar_from_stated_gap_arcsec,planet_daily_arcsec,solar_daily_arcsec,gap_arcsec,crossing_seconds,shift_from_stated_gap_seconds,crossing_arcsec,printed_seconds,printed_place_arcsec
+Saturn,29,stated gap,16300,17960,17960,-315,3548,1660,-37127.621,0.0,16435.361,-37200,16430
+Saturn,29,displayed positions with zero omitted seconds,16300,17960,17960,-315,3548,1660,-37127.621,0.0,16435.361,-37200,16430
+Saturn,29,if gap increased by inclination arc,16300,17960,17960,-315,3548,1785,-39923.376,-2795.755,16445.554,-37200,16430
+Saturn,29,if gap decreased by inclination arc,16300,17960,17960,-315,3548,1535,-34331.866,2795.755,16425.168,-37200,16430
+Jupiter,43,stated gap,22010,16020,16058,-495,3548,5952,127195.845,0.0,21281.274,127200,21280
+Jupiter,43,displayed positions with zero omitted seconds,22010,16020,16058,-495,3548,5990,128007.915,812.07,21276.621,127200,21280
+Jupiter,43,if latitude subtraction preceded timing,22010,16020,16058,-495,3548,5912,126341.034,-854.811,21286.171,127200,21280

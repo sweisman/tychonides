@@ -1,0 +1,234 @@
+planet,page,role,angle_arcsec,observer,authority,method,distance_state,site,year,month,day,instrument,phase,id
+Saturn,355,historical_input,72,,,,,,1650,January,3,,,assertion-sriccioli-astronomia-reformata-00fb0b9db8b889786bbd
+Saturn,355,reduction,120,,Rheita,,,,,,,,,assertion-sriccioli-astronomia-reformata-10b2d4e42ac936bf2a38
+Saturn,355,recorded_reading,36,,Hortensius,,,,1632,,,,Side globes not fully projecting,assertion-sriccioli-astronomia-reformata-11f39c5a6e67f3b596d2
+Saturn,355,adopted_value,36,,,,,,,,,,,assertion-sriccioli-astronomia-reformata-20518f7be089a7387857
+Saturn,355,historical_input,30,,Kepler,,Greatest Earth distance for the Epitome value,,,,,,,assertion-sriccioli-astronomia-reformata-21c17100071bfb153bd6
+Jupiter,355,reduction,180,,Rheita,,,,,,,,,assertion-sriccioli-astronomia-reformata-23c8f654e49c5bd8e221
+Jupiter,355,historical_input,44,,,,,,,,,,,assertion-sriccioli-astronomia-reformata-25864593a71717ebcad4
+Jupiter,355,calibration,40,,Hortensius,Telescope-field comparison,,,1625,February,,,Saturn round at perigee,assertion-sriccioli-astronomia-reformata-2b5346e7d1c2ea528b85
+Saturn,355,reduction,31,,Hortensius,,,,,,,,,assertion-sriccioli-astronomia-reformata-2fd58961a26a9cac1792
+Saturn,355,recorded_reading,198/5,,Johannes Hevelius,,Mean Earth distance,,1656,,,,Saturn alone and round,assertion-sriccioli-astronomia-reformata-4041d5f6610d9e70cef5
+Saturn,355,reduction,949/30,,,,,,,,,,,assertion-sriccioli-astronomia-reformata-49826f5875080da574f4
+Jupiter,355,historical_input,44,,,,,,,,,,,assertion-sriccioli-astronomia-reformata-53b702a90be15c8845a6
+Saturn,355,source_alternative,72,"['Riccioli', 'Grimaldi']",,,,,,,,,,assertion-sriccioli-astronomia-reformata-7714a5954c09273d2a86
+Saturn,355,adopted_value,72,,,,,,,,,,,assertion-sriccioli-astronomia-reformata-7b44ea8f95693c8e450f
+Saturn,355,reduction,143/2,"['Riccioli', 'Grimaldi']",,,,,,,,Very large telescope,Saturn acronychal and visible throughout night,assertion-sriccioli-astronomia-reformata-7faf7df625e6e682640b
+Saturn,355,historical_input,68,,Christiaan Huygens,,Perigee,,,,,,,assertion-sriccioli-astronomia-reformata-8461d316e7970fe39045
+Saturn,355,recorded_reading,60,,Hortensius,,,,1632,,,,Side globes not fully projecting,assertion-sriccioli-astronomia-reformata-8923f2f41d28c66f0496
+Saturn,355,reduction,128/3,,Hortensius,,,,,,,,,assertion-sriccioli-astronomia-reformata-9fa884b16b33385bac65
+Jupiter,355,adopted_value,44,,,,,,,,,,,assertion-sriccioli-astronomia-reformata-a932b8acc9ee854d1ab8
+Saturn,355,historical_input,30,,Christiaan Huygens,,Perigee,,,,,,,assertion-sriccioli-astronomia-reformata-afc15c0ad8bae530493f
+Saturn,355,adopted_value,72,,,,,,,,,,,assertion-sriccioli-astronomia-reformata-d2a4ed18ca62ea727f42
+Jupiter,355,historical_input,44,,,,,,,,,,,assertion-sriccioli-astronomia-reformata-d4cfd8210408143cb1bc
+Saturn,355,reduction,1031/30,,,,,,,,,,,assertion-sriccioli-astronomia-reformata-d55e136eb7b7f6bb2ece
+Saturn,355,reduction,1097/15,,,,,,1650,January,3,,,assertion-sriccioli-astronomia-reformata-daaf5e5525a3fad21309
+Saturn,355,reduction,143/2,,,,,,,,,,,assertion-sriccioli-astronomia-reformata-dbf15b8a1f489c825c10
+Jupiter,355,calibration,40,,Hortensius,,,,1632,,,,Side globes not fully projecting,assertion-sriccioli-astronomia-reformata-dca8cc6931eab87d2e1e
+Saturn,355,historical_input,30,,Kepler,,Greatest Earth distance for the Epitome value,,,,,,,assertion-sriccioli-astronomia-reformata-e5116360e8407d3bfbd8
+Jupiter,356,source_alternative,90,Fathers at Innsbruck,,Telescope-field estimate,,Innsbruck,1637,March,16,,,assertion-sriccioli-astronomia-reformata-15d1701b7a10543ca4ff
+Jupiter,356,historical_input,50,,,,Greatest Earth distance,,,,,,,assertion-sriccioli-astronomia-reformata-1d2b7bdfc4efa1f24841
+Jupiter,356,recorded_reading,72,Fathers at Innsbruck,,Telescope-field estimate,,Innsbruck,1635,March,19,,,assertion-sriccioli-astronomia-reformata-2455e2def761a3edbb6a
+Jupiter,356,recorded_reading,51,,Cornelio Malvasia,Intervals measured with telescope,,,1662,,,,,assertion-sriccioli-astronomia-reformata-251f301a429e69a6277b
+Jupiter,356,reduction,60,,Hortensius,,,,1632,,,,Opposition,assertion-sriccioli-astronomia-reformata-41f02ddaa0f5475d91db
+Jupiter,356,historical_input,470/3,,,,Mean Earth distance,,,,,,,assertion-sriccioli-astronomia-reformata-4583825e92b9c0a77a1c
+Jupiter,356,adopted_value,77/2,,Hortensius,,,,,,,,,assertion-sriccioli-astronomia-reformata-4e97a3b581ba87d41f1d
+Jupiter,356,recorded_reading,41,,Cornelio Malvasia,Intervals measured with telescope,,,1662,September,,,,assertion-sriccioli-astronomia-reformata-54d5d103f781c7899079
+Jupiter,356,recorded_reading,60,Johannes Hevelius,Johannes Hevelius,Comparison with lunar Etna,,,1646,December,24,,,assertion-sriccioli-astronomia-reformata-58d43c19bc53784277d3
+Jupiter,356,recorded_reading,88,Fathers at Innsbruck,,Telescope-field estimate,,Innsbruck,1637,March,16,,,assertion-sriccioli-astronomia-reformata-63ba1952684a571437a4
+Jupiter,356,historical_input,60,,Simon Mayr,Perspective tube,Mean Earth distance,,,,,,,assertion-sriccioli-astronomia-reformata-7b87ebedc12b66903e0a
+Jupiter,356,reduction,60,,Gassendi,,,,,,,,,assertion-sriccioli-astronomia-reformata-7fe097c5e656ed109420
+Jupiter,356,historical_input,165,,,,Mean Earth distance,,,,,,,assertion-sriccioli-astronomia-reformata-85d80fd8feaf312d175a
+Jupiter,356,recorded_reading,60,Johannes Hevelius,Johannes Hevelius,Comparison with Mount Cragus,,,,April,12,,,assertion-sriccioli-astronomia-reformata-8ad24042f8d87afc4f9c
+Jupiter,356,reduction,60,,Hortensius,,,,,,,,,assertion-sriccioli-astronomia-reformata-90af763f56dfe33da917
+Jupiter,356,historical_input,570,,,,Mean Earth distance,,,,,,,assertion-sriccioli-astronomia-reformata-9e0b697ceb2109d017df
+Jupiter,356,reduction,180,,Rheita,,,,,,,,,assertion-sriccioli-astronomia-reformata-a270ab9edd9bc364e742
+Jupiter,356,historical_input,152,,,,Mean Earth distance,,,,,,,assertion-sriccioli-astronomia-reformata-df89235b0d528ad3cf03
+Jupiter,356,historical_input,64,,Christiaan Huygens,,Perigee,,,,,,,assertion-sriccioli-astronomia-reformata-dff0e1b4ba18b36e2e03
+Jupiter,356,reduction,62,,Johannes Hevelius,,,,,,,,,assertion-sriccioli-astronomia-reformata-e3133021b2789c27491b
+Jupiter,356,historical_input,150,,,,Mean Earth distance,,,,,,,assertion-sriccioli-astronomia-reformata-e572c22c1b46587e57c0
+Jupiter,356,reduction,33,,Gassendi,,,,,,,,,assertion-sriccioli-astronomia-reformata-e8145d0a013d705f1c77
+Jupiter,356,adopted_value,185/3,,Hortensius,,,,,,,,,assertion-sriccioli-astronomia-reformata-fe1f34bc92a076855ffa
+Mars,357,source_alternative,88,,,,Mean Earth distance,,,,,,,assertion-sriccioli-astronomia-reformata-020711fdd6b3a03d8fe7
+Mars,357,reduction,64,,Hortensius,,,,,,,,,assertion-sriccioli-astronomia-reformata-1d8847fad6521faa352b
+Mars,357,recorded_reading,25,Cornelio Malvasia,,Telescope estimate,,,1662,July,7,,,assertion-sriccioli-astronomia-reformata-24009150210aab535731
+Venus,357,historical_input,195,,"Tycho, Clavius, Biancani, Argoli",,Mean Earth distance,,,,,,,assertion-sriccioli-astronomia-reformata-2c2585a5845fda06c8dc
+Mars,357,historical_input,89,,,,Mean Earth distance,,,,,,,assertion-sriccioli-astronomia-reformata-36f3c84dbf805d4be217
+Venus,357,historical_input,240,,Egnazio Danti,,Mean Earth distance,,,,,,,assertion-sriccioli-astronomia-reformata-480db081767b93e03f04
+Venus,357,historical_input,180,,Lansbergen,,Mean Earth distance,,,,,,,assertion-sriccioli-astronomia-reformata-572fac6480249ed6dcbf
+Mars,357,reduction,390,,Kepler as discussed by Riccioli,,,,,,,,,assertion-sriccioli-astronomia-reformata-5a0ea60a94be5e001ec7
+Venus,357,historical_input,630,,Wurstisen and Magini,,Mean Earth distance,,,,,,,assertion-sriccioli-astronomia-reformata-5ec080ed4bf720932478
+Mars,357,recorded_reading,32,Fathers of the Society of Jesus at Innsbruck,,Telescope estimate,,,1636,March,23,,,assertion-sriccioli-astronomia-reformata-61f69faafbd8ccde4f3e
+Mars,357,historical_input,480,,,,Mean Earth distance,,,,,,,assertion-sriccioli-astronomia-reformata-6ae84be08f0fd9ec0859
+Venus,357,recorded_reading,120,,Scheiner,,,,1612,,,,,assertion-sriccioli-astronomia-reformata-7e03e01661499d06c51d
+Mars,357,historical_input,94,,,,Mean Earth distance,,,,,,,assertion-sriccioli-astronomia-reformata-880706e81923a050145e
+Venus,357,historical_input,300,,Fernel,,Mean Earth distance,,,,,,,assertion-sriccioli-astronomia-reformata-8ae579029bbdce7c4e18
+Mars,357,recorded_reading,45,,,Visual comparison as stated,,,1651,April,5,,,assertion-sriccioli-astronomia-reformata-9b8ca9c35b2b0d6473f6
+Jupiter,357,historical_input,50,,Kepler as discussed by Riccioli,,,,,,,,,assertion-sriccioli-astronomia-reformata-a0c978ae2301e102f133
+Jupiter,357,historical_input,48,,Vicenç Mut,,,,,,,,,assertion-sriccioli-astronomia-reformata-ac2861ab00f9d61a406f
+Venus,357,recorded_reading,160,Scheiner,,Fixed lens and paper configuration; projected image,,,1612,October,23,,,assertion-sriccioli-astronomia-reformata-b0c6b26cebdc807cf4e0
+Venus,357,historical_input,180,,Scheiner,,,,,,,,,assertion-sriccioli-astronomia-reformata-b5d5bbab407a0a3bd055
+Mars,357,historical_input,90,,,,Mean Earth distance,,,,,,,assertion-sriccioli-astronomia-reformata-b7cc5774c44bbe450803
+Mars,357,recorded_reading,29,Fathers of the Society of Jesus at Innsbruck,,Telescope estimate,,,1636,May,6,,,assertion-sriccioli-astronomia-reformata-bec6eb089c5f3aad7080
+Mars,357,historical_input,30,,Huygens,,Perigee,,,,,,,assertion-sriccioli-astronomia-reformata-bef51d1343069ab34ecf
+Venus,357,historical_input,94,,al-Farghānī,,Mean Earth distance,,,,,,,assertion-sriccioli-astronomia-reformata-c3c11d627a0fb4126f7b
+Jupiter,357,reduction,46,,,,,,1649,June,9,,,assertion-sriccioli-astronomia-reformata-c46d07cb8bbe99eeb564
+Mars,357,historical_input,100,,,,Mean Earth distance,,,,,,,assertion-sriccioli-astronomia-reformata-d8dc42d5003ccb07dd84
+Venus,357,historical_input,188,,al-Battānī,,Mean Earth distance,,,,,,,assertion-sriccioli-astronomia-reformata-de5807d00c8b719a808b
+Mars,357,reduction,9,,Hortensius,,,,,,,,,assertion-sriccioli-astronomia-reformata-ea10cd864050c19f9d14
+Jupiter,357,reduction,46,,,,,,1649,June,9,,,assertion-sriccioli-astronomia-reformata-eab496755fbb3f2463bf
+Mars,357,reduction,36,Hortensius,Hortensius,Telescope comparison with Moon limb,,,1632,February,9,,Acronychal; apogee of eccentric and perigee of epicycle,assertion-sriccioli-astronomia-reformata-fa0998252ca680f7a6b1
+Venus,358,recorded_reading,97,Jesuit telescope observers; site allocation unstated,,Telescope estimate,,,1619,March,27,,,assertion-sriccioli-astronomia-reformata-0758d9707beb20bbd9ac
+Venus,358,recorded_reading,102,Jesuit telescope observers; site allocation unstated,,Telescope estimate,,,1635,January,7,,,assertion-sriccioli-astronomia-reformata-093d40214c595b19115e
+Venus,358,recorded_reading,54,Jesuit telescope observers; site allocation unstated,,Telescope estimate,,,1619,July,5,,,assertion-sriccioli-astronomia-reformata-0c6e6657fb649b083275
+Venus,358,historical_input,34,,Scheiner as reported by Hortensius,,,,,,,,,assertion-sriccioli-astronomia-reformata-116d818c8ac5b34f8cff
+Mercury,358,reduction,19,,Hortensius,Inverted telescope projected image near apogee conjunction,,,,,,,,assertion-sriccioli-astronomia-reformata-1bfc8fb777ba1bea083d
+Venus,358,historical_input,180,,,,,,,,,,,assertion-sriccioli-astronomia-reformata-1e5a76cc873b13ca4e59
+Mercury,358,recorded_reading,32,"Jesuit observers, per-row site unstated",,Telescope estimate,,,1620,October,23,,,assertion-sriccioli-astronomia-reformata-21abea3b8efa2b144765
+Venus,358,recorded_reading,51,Jesuit telescope observers; site allocation unstated,,Telescope estimate,,,1635,September,19,,,assertion-sriccioli-astronomia-reformata-239e8dddebc25849821a
+Venus,358,recorded_reading,135,Jesuit telescope observers; site allocation unstated,,Telescope estimate,,,1621,November,11,,,assertion-sriccioli-astronomia-reformata-256f529cef593be7435f
+Venus,358,recorded_reading,44,Jesuit telescope observers; site allocation unstated,,Telescope estimate,,,1636,May,16,,,assertion-sriccioli-astronomia-reformata-2c9cef461be5335b7027
+Mercury,358,reduction,20,Gassendi,Gassendi,Telescope solar projection in dark chamber,,,1631,November,7,,,assertion-sriccioli-astronomia-reformata-2d92d6bbebc03da5c687
+Mercury,358,historical_input,,,al-Battānī,,Mean Earth distance,,,,,,,assertion-sriccioli-astronomia-reformata-302ed3eaab92b082d0fe
+Venus,358,recorded_reading,60,Jesuit telescope observers; site allocation unstated,,Telescope estimate,,,1619,November,30,,,assertion-sriccioli-astronomia-reformata-305908d086741d098af7
+Venus,358,recorded_reading,54,Jesuit telescope observers; site allocation unstated,,Telescope estimate,,,1619,May,1,,,assertion-sriccioli-astronomia-reformata-39192c94826aeea3ec00
+Venus,358,reduction,426,,Kepler,,Perigee,,,,,,,assertion-sriccioli-astronomia-reformata-3c4c2a683ae9a3d5d861
+Venus,358,historical_input,160,,Scheiner as reported by Hortensius,,,,,,,,,assertion-sriccioli-astronomia-reformata-3d1148210d0800be27bd
+Venus,358,historical_input,10,,Galileo,,,,,,,,,assertion-sriccioli-astronomia-reformata-3d4fd982b8b858f63312
+Venus,358,historical_input,60,,,,,,,,,,,assertion-sriccioli-astronomia-reformata-3fe2034fa42feb73877b
+Venus,358,recorded_reading,180,Jesuit telescope observers; site allocation unstated,,Telescope estimate,,,1619,February,20,,,assertion-sriccioli-astronomia-reformata-411107e7c3da5dfc5369
+Venus,358,historical_input,120,,,,,,,,,,,assertion-sriccioli-astronomia-reformata-41b8e641039dc9368419
+Venus,358,recorded_reading,135,Jesuit telescope observers; site allocation unstated,,Telescope estimate,,,1622,April,21,,,assertion-sriccioli-astronomia-reformata-4216b21126c1bb06216b
+Mercury,358,reduction,28,,Hortensius,Inverted telescope projected image near apogee conjunction,,,,,,,,assertion-sriccioli-astronomia-reformata-47fe5a871d04f1ed7ac7
+Venus,358,recorded_reading,120,Jesuit telescope observers; site allocation unstated,,Telescope estimate,,,1635,January,11,,,assertion-sriccioli-astronomia-reformata-56c11342fa2cd56e29c7
+Mercury,358,historical_input,420,,Wurstisen and Magini,,Mean Earth distance,,,,,,,assertion-sriccioli-astronomia-reformata-5eff923f955a3b374d2c
+Venus,358,recorded_reading,149,Jesuit telescope observers; site allocation unstated,,Telescope estimate,,,1635,January,28,,,assertion-sriccioli-astronomia-reformata-656877e17f740ce87e39
+Venus,358,source_alternative,120,Jesuit telescope observers; site allocation unstated,,Telescope estimate,,,1619,February,11,,,assertion-sriccioli-astronomia-reformata-66533e321e96d5de73b1
+Venus,358,reduction,100,,Gassendi as reported by Hortensius,"Telescope comparison with adjacent Hyades stars, unspecified individually",,,,,,,Approaching apogee conjunction,assertion-sriccioli-astronomia-reformata-68adaf0c3cd7114fcc19
+Venus,358,recorded_reading,180,Jesuit telescope observers; site allocation unstated,,Telescope estimate,,,1635,February,7,,,assertion-sriccioli-astronomia-reformata-6c66e48c1ef1048fe00f
+Venus,358,historical_input,222,,Scheiner as reported by Hortensius,,,,,,,,,assertion-sriccioli-astronomia-reformata-7026760f50cbf71f8311
+Venus,358,recorded_reading,46,,Hevelius,,,,1644,,,,About morning quadrature,assertion-sriccioli-astronomia-reformata-719fe1e6e4b718197269
+Venus,358,reduction,67/2,,,,,,,,,,,assertion-sriccioli-astronomia-reformata-97bbfb97deac6bd122b9
+Mercury,358,reduction,126/5,,Riccioli,,,,,,,,,assertion-sriccioli-astronomia-reformata-9a92cc581dc6f8336cd6
+Jupiter,358,calibration,44,Riccioli and collaborators,Riccioli,Telescope image transferred to paper,,,1650,January,2,,Greatest elongation from Sun,assertion-sriccioli-astronomia-reformata-9abd5acdd7d502e9af7c
+Venus,358,recorded_reading,82,Hevelius,,Compared with solar spots,,,1646,April,22,,Perigee of epicycle,assertion-sriccioli-astronomia-reformata-9e4d73a8a3a18d453618
+Venus,358,recorded_reading,60,Jesuit telescope observers; site allocation unstated,,Telescope estimate,,,1619,November,18,,,assertion-sriccioli-astronomia-reformata-9ff79d537fcb2cbed9c4
+Mercury,358,recorded_reading,15,"Jesuit observers, per-row site unstated",,Telescope estimate,,,1636,March,23,,,assertion-sriccioli-astronomia-reformata-a248c971c850ffae1c1d
+Mercury,358,historical_input,,,al-Farghānī,,Mean Earth distance,,,,,,,assertion-sriccioli-astronomia-reformata-a2818b9e07b24fc5b2f4
+Venus,358,recorded_reading,67,Jesuit telescope observers; site allocation unstated,,Telescope estimate,,,1622,July,9,,,assertion-sriccioli-astronomia-reformata-a7c3b6a7a0a865069c93
+Venus,358,recorded_reading,46/3,,Gassendi as reported by Hortensius,"Telescope comparison with adjacent Hyades stars, unspecified individually",,,,,,,Approaching apogee conjunction,assertion-sriccioli-astronomia-reformata-a8c92e32d7d35f95caeb
+Mercury,358,reduction,69/5,,Riccioli,,,,,,,,,assertion-sriccioli-astronomia-reformata-ad26218bd53ff025b5a9
+Venus,358,recorded_reading,45,Jesuit telescope observers; site allocation unstated,,Telescope estimate,,,1622,August,8,,,assertion-sriccioli-astronomia-reformata-b15b73be1e9e970edaee
+Venus,358,recorded_reading,33,Jesuit telescope observers; site allocation unstated,,Telescope estimate,,,1636,March,23,,,assertion-sriccioli-astronomia-reformata-b581a9a772930f6e0da6
+Venus,358,historical_input,85,,,,,,,,,,,assertion-sriccioli-astronomia-reformata-b6a14ff99c765dec65b7
+Mercury,358,historical_input,120,,Lansbergen,,Mean Earth distance,,,,,,,assertion-sriccioli-astronomia-reformata-b7a64eb0aa28ce30fe8e
+Mercury,358,historical_input,132,,Fernel and Danti,,Mean Earth distance,,,,,,,assertion-sriccioli-astronomia-reformata-bec501ebf480c1378343
+Mercury,358,reduction,18,Riccioli and collaborators,Riccioli,Telescope image transferred to paper,,,1650,January,2,,Greatest elongation from Sun,assertion-sriccioli-astronomia-reformata-c56c7f928b6c40fc15da
+Venus,358,reduction,321/5,,,,,,,,,,,assertion-sriccioli-astronomia-reformata-c5fe038d541d9d0c4eaa
+Mercury,358,reduction,10,,Hortensius,Inverted telescope projected image near apogee conjunction,,,,,,,,assertion-sriccioli-astronomia-reformata-c7c0d98bd8a5e45e1baa
+Mercury,358,reduction,28/3,,Riccioli,,,,,,,,,assertion-sriccioli-astronomia-reformata-cf7b967d6f3a4ed04f35
+Mercury,358,historical_input,130,,"Tycho, Clavius, Biancani, Argoli",,Mean Earth distance,,,,,,,assertion-sriccioli-astronomia-reformata-d0bd54d4fcbb08cdb8c9
+Venus,358,reduction,248,,,,,,,,,,,assertion-sriccioli-astronomia-reformata-d71b057e3b2aec296a85
+Venus,358,recorded_reading,132,Jesuit telescope observers; site allocation unstated,,Telescope estimate,,,1619,February,11,,,assertion-sriccioli-astronomia-reformata-ddd56908a646c8dac856
+Venus,358,recorded_reading,30,Jesuit telescope observers; site allocation unstated,,Telescope estimate,,,1619,May,27,,,assertion-sriccioli-astronomia-reformata-df5fc9098da36d1a4109
+Venus,358,recorded_reading,122,Jesuit telescope observers; site allocation unstated,,Telescope estimate,,,1619,October,12,,,assertion-sriccioli-astronomia-reformata-e4b7b581c341ca1f225c
+Mars,359,historical_input,100,,"Tycho Brahe, Clavius, Biancani, Argoli",,Mean,,,,,,,assertion-sriccioli-astronomia-reformata-011c005cb484ab26b58a
+Venus,359,historical_input,85,,Cristianus Hugenius [Christiaan Huygens],,Perigee,,,,,,,assertion-sriccioli-astronomia-reformata-02d3cd874b40d6909800
+Saturn,359,historical_input,57,,Riccioli and Grimaldi,,Mean,,,,,,,assertion-sriccioli-astronomia-reformata-0677be71f462bebca26b
+Venus,359,historical_input,67/2,,Riccioli and Grimaldi,,Apogee,,,,,,,assertion-sriccioli-astronomia-reformata-090b386dc5262e918b63
+Mercury,359,historical_input,28,,"Hortensius, and Hérigone with him, ♄ taken alone",,Perigee,,,,,,,assertion-sriccioli-astronomia-reformata-0938b2b85052c3065df3
+Saturn,359,historical_input,72,,Riccioli and Grimaldi,,Perigee,,,,,,,assertion-sriccioli-astronomia-reformata-0a73107bf68085e0ccb0
+Mars,359,historical_input,22,,Riccioli and Grimaldi,,Mean,,,,,,,assertion-sriccioli-astronomia-reformata-0afa62a6f59430a28396
+Saturn,359,historical_input,31,,"Hortensius, and Hérigone with him, ♄ taken alone",,Apogee,,,,,,,assertion-sriccioli-astronomia-reformata-16d1898670a69f7e5f84
+Saturn,359,historical_input,37,,"Hortensius, and Hérigone with him, ♄ taken alone",,Mean,,,,,,,assertion-sriccioli-astronomia-reformata-1945cbdc69cce5cb5dd9
+Jupiter,359,historical_input,152,,Egnazio Danti,,Mean,,,,,,,assertion-sriccioli-astronomia-reformata-1ae7670288193ac400da
+Venus,359,historical_input,321/5,,Riccioli and Grimaldi,,Mean,,,,,,,assertion-sriccioli-astronomia-reformata-1b9bb4b8039028e9e0e4
+Mars,359,historical_input,94,,al-Farghānī,,Mean,,,,,,,assertion-sriccioli-astronomia-reformata-1ec28e390a174fb39a08
+Mars,359,historical_input,89,,Fernel,,Mean,,,,,,,assertion-sriccioli-astronomia-reformata-1ee3b24f9e4684df7bbf
+Jupiter,359,historical_input,470/3,,al-Farghānī,,Mean,,,,,,,assertion-sriccioli-astronomia-reformata-217267b0f32f6ca94d7e
+Mercury,359,historical_input,126/5,,Riccioli and Grimaldi,,Perigee,,,,,,,assertion-sriccioli-astronomia-reformata-25d501e4b35cd9792525
+Mars,359,historical_input,101/10,,Riccioli and Grimaldi,,Apogee,,,,,,,assertion-sriccioli-astronomia-reformata-2a1eeffe63f1be805b37
+Mercury,359,historical_input,540,,Wurstisen and Magini,,Perigee,,,,,,,assertion-sriccioli-astronomia-reformata-2b623d66414514c26e40
+Saturn,359,historical_input,22,,Riccioli and Grimaldi,,Apogee,,,,,,,assertion-sriccioli-astronomia-reformata-2dcaaa58c8b0f6afe94d
+Saturn,359,historical_input,100,,Lansbergen,,Mean,,,,,,,assertion-sriccioli-astronomia-reformata-303e4a736257107be048
+Saturn,359,historical_input,30,,Kepler,,Perigee,,,,,,,assertion-sriccioli-astronomia-reformata-384ec68225b1fed558f9
+Venus,359,historical_input,46/3,,"Hortensius, and Hérigone with him, ♄ taken alone",,Apogee,,,,,,,assertion-sriccioli-astronomia-reformata-3ad24d101f8cf3c296e3
+Mars,359,historical_input,94,,al-Battānī,,Mean,,,,,,,assertion-sriccioli-astronomia-reformata-427cb2ec6719488fabd6
+Venus,359,historical_input,188,,al-Battānī,,Mean,,,,,,,assertion-sriccioli-astronomia-reformata-4452b014931e78ac2ef9
+Jupiter,359,historical_input,150,,Lansbergen,,Mean,,,,,,,assertion-sriccioli-astronomia-reformata-445c749a21a84ea2e3ee
+Jupiter,359,historical_input,180,,Anton Maria Schyrleus of Rheita,,Mean,,,,,,,assertion-sriccioli-astronomia-reformata-4515c59ed6a0aad81acf
+Jupiter,359,historical_input,60,,Simon Mayr,,Mean,,,,,,,assertion-sriccioli-astronomia-reformata-485a3c1305d79837260d
+Mercury,359,historical_input,132,,Egnazio Danti,,Mean,,,,,,,assertion-sriccioli-astronomia-reformata-4af1831f5733536034e7
+Venus,359,historical_input,426,,Kepler,,Perigee,,,,,,,assertion-sriccioli-astronomia-reformata-4b548907756f34509492
+Saturn,359,historical_input,46,,Riccioli and Grimaldi,,Apogee,,,,,,,assertion-sriccioli-astronomia-reformata-4b561a2ef0d2627d34fd
+Venus,359,historical_input,100,,"Hortensius, and Hérigone with him, ♄ taken alone",,Perigee,,,,,,,assertion-sriccioli-astronomia-reformata-4dfc808cf8f9f10f0288
+Mercury,359,historical_input,300,,Wurstisen and Magini,,Apogee,,,,,,,assertion-sriccioli-astronomia-reformata-4e7571a62ff2b7fd61ce
+Mercury,359,historical_input,20,,Gassendi,,Perigee,,,,,,,assertion-sriccioli-astronomia-reformata-5163dabaf280ce8fd5d0
+Mars,359,historical_input,30,,Cristianus Hugenius [Christiaan Huygens],,Perigee,,,,,,,assertion-sriccioli-astronomia-reformata-523db05dea7715cc96e4
+Jupiter,359,historical_input,165,,"Tycho Brahe, Clavius, Biancani, Argoli",,Mean,,,,,,,assertion-sriccioli-astronomia-reformata-525ba412ee7d174d41a9
+Saturn,359,historical_input,100,,Egnazio Danti,,Mean,,,,,,,assertion-sriccioli-astronomia-reformata-559f7bc50d913a233412
+Mercury,359,historical_input,130,,"Tycho Brahe, Clavius, Biancani, Argoli",,Mean,,,,,,,assertion-sriccioli-astronomia-reformata-5aa61e34f8921f37b4fc
+Mars,359,historical_input,600,,Wurstisen and Magini,,Perigee,,,,,,,assertion-sriccioli-astronomia-reformata-5b5af0050c1cd4b60a5e
+Mars,359,historical_input,390,,Kepler,,Perigee,,,,,,,assertion-sriccioli-astronomia-reformata-5bede28e482ae432d875
+Mars,359,historical_input,100,,"Hortensius, and Hérigone with him, ♄ taken alone",,Perigee,,,,,,,assertion-sriccioli-astronomia-reformata-5f3b1545ab489f675090
+Mercury,359,historical_input,10,,"Hortensius, and Hérigone with him, ♄ taken alone",,Apogee,,,,,,,assertion-sriccioli-astronomia-reformata-60d536469231641318bf
+Saturn,359,historical_input,,,"Johannes Hevelius, ♄ alone and round",,at Mean,,,,,,,assertion-sriccioli-astronomia-reformata-623e1974916af8ec5a54
+Mars,359,historical_input,360,,Wurstisen and Magini,,Apogee,,,,,,,assertion-sriccioli-astronomia-reformata-6484e71f70398363d94f
+Mars,359,historical_input,36,,"Hortensius, and Hérigone with him, ♄ taken alone",,Mean,,,,,,,assertion-sriccioli-astronomia-reformata-66b811f25c684bc4ac39
+Venus,359,historical_input,240,,Egnazio Danti,,Mean,,,,,,,assertion-sriccioli-astronomia-reformata-66c669444885ca4856a7
+Venus,359,historical_input,248,,Riccioli and Grimaldi,,Perigee,,,,,,,assertion-sriccioli-astronomia-reformata-6adcee83db693bb5f123
+Mercury,359,historical_input,376/3,,al-Battānī,,Mean,,,,,,,assertion-sriccioli-astronomia-reformata-6b7fc755fccb6f79dd37
+Mars,359,historical_input,9,,"Hortensius, and Hérigone with him, ♄ taken alone",,Apogee,,,,,,,assertion-sriccioli-astronomia-reformata-72173972977575320a0b
+Mercury,359,historical_input,420,,Wurstisen and Magini,,Mean,,,,,,,assertion-sriccioli-astronomia-reformata-7416215794d49da1e3a0
+Venus,359,historical_input,160,,"Scheiner, as reported by Hortensius",,Mean,,,,,,,assertion-sriccioli-astronomia-reformata-7a5ef39491f6a63c717c
+Saturn,359,historical_input,120,,Anton Maria Schyrleus of Rheita,,Mean,,,,,,,assertion-sriccioli-astronomia-reformata-7b3c5a757378671e137d
+Jupiter,359,historical_input,50,,"Hortensius, and Hérigone with him, ♄ taken alone",,Mean,,,,,,,assertion-sriccioli-astronomia-reformata-7d299a13f0e750288449
+Jupiter,359,historical_input,1493/30,,Riccioli and Grimaldi,,Mean,,,,,,,assertion-sriccioli-astronomia-reformata-7eeed79d3fbbf0da2b4b
+Saturn,359,historical_input,420,,Wurstisen and Magini,,Perigee,,,,,,,assertion-sriccioli-astronomia-reformata-82a46ce091778393e69f
+Saturn,359,historical_input,60,,Hortensius,,Perigee,,,,,,,assertion-sriccioli-astronomia-reformata-858e1d80c8050696a54f
+Saturn,359,historical_input,300,,Wurstisen and Magini,,Apogee,,,,,,,assertion-sriccioli-astronomia-reformata-8c092335170cdc2f958d
+Mercury,359,historical_input,120,,Lansbergen,,Mean,,,,,,,assertion-sriccioli-astronomia-reformata-8f0e50ae032e82329628
+Venus,359,historical_input,222,,"Scheiner, as reported by Hortensius",,Perigee,,,,,,,assertion-sriccioli-astronomia-reformata-93b5b324dbd477edc8ca
+Saturn,359,historical_input,110,,"Tycho Brahe, Clavius, Biancani, Argoli",,Mean,,,,,,,assertion-sriccioli-astronomia-reformata-94789b52b44f510f5fbe
+Jupiter,359,historical_input,64,,Cristianus Hugenius [Christiaan Huygens],,Perigee,,,,,,,assertion-sriccioli-astronomia-reformata-969c582205d4e6f183c9
+Mars,359,historical_input,92,,Riccioli and Grimaldi,,Perigee,,,,,,,assertion-sriccioli-astronomia-reformata-9731d57b408014505fb7
+Jupiter,359,historical_input,2063/30,,Riccioli and Grimaldi,,Perigee,,,,,,,assertion-sriccioli-astronomia-reformata-98bd5aa9669edf23d50d
+Mercury,359,historical_input,132,,Fernel,,Mean,,,,,,,assertion-sriccioli-astronomia-reformata-9a9436cc6e976d8c2de2
+Jupiter,359,historical_input,60,,Gassendi,,Perigee,,,,,,,assertion-sriccioli-astronomia-reformata-9b97f29f6bbd8bb81504
+Jupiter,359,historical_input,480,,Wurstisen and Magini,,Apogee,,,,,,,assertion-sriccioli-astronomia-reformata-9e3c75bb7b3205be588d
+Venus,359,historical_input,630,,Wurstisen and Magini,,Mean,,,,,,,assertion-sriccioli-astronomia-reformata-a257d465fc996252753e
+Jupiter,359,historical_input,50,,Kepler,,Perigee,,,,,,,assertion-sriccioli-astronomia-reformata-a3c6ea49c8a034555a9e
+Jupiter,359,historical_input,185/3,,"Hortensius, and Hérigone with him, ♄ taken alone",,Perigee,,,,,,,assertion-sriccioli-astronomia-reformata-a57714462d01df240d08
+Venus,359,historical_input,300,,Fernel,,Mean,,,,,,,assertion-sriccioli-astronomia-reformata-aac835c62f5aaf36679f
+Venus,359,historical_input,94,,al-Farghānī,,Mean,,,,,,,assertion-sriccioli-astronomia-reformata-ab1665f4ff7339b5e0fd
+Mars,359,historical_input,480,,Wurstisen and Magini,,Mean,,,,,,,assertion-sriccioli-astronomia-reformata-ac9e852ec5e0e3c8e40d
+Mars,359,historical_input,88,,Egnazio Danti,,Mean,,,,,,,assertion-sriccioli-astronomia-reformata-ae883ae17d9dff816df5
+Venus,359,source_alternative,165,,Riccioli and Grimaldi,,Perigee,,,,,,,assertion-sriccioli-astronomia-reformata-b3c482572cd086286a34
+Mercury,359,historical_input,69/5,,Riccioli and Grimaldi,,Mean,,,,,,,assertion-sriccioli-astronomia-reformata-b5596824da85699f5790
+Venus,359,historical_input,195,,"Tycho Brahe, Clavius, Biancani, Argoli",,Mean,,,,,,,assertion-sriccioli-astronomia-reformata-b5fba7b2848f7148032c
+Saturn,359,historical_input,128/3,,"Hortensius, and Hérigone with him, ♄ taken alone",,Perigee,,,,,,,assertion-sriccioli-astronomia-reformata-b749a4dee9f4a03d2692
+Saturn,359,historical_input,1567/15,,al-Battānī,,Mean,,,,,,,assertion-sriccioli-astronomia-reformata-bf7702a04584d6aa5d0f
+Saturn,359,historical_input,1567/15,,al-Farghānī,,Mean,,,,,,,assertion-sriccioli-astronomia-reformata-cc1ff51518b762c0c95d
+Venus,359,historical_input,180,,Lansbergen,,Mean,,,,,,,assertion-sriccioli-astronomia-reformata-cdc65f17f1f5398f602f
+Saturn,359,historical_input,36,,Riccioli and Grimaldi,,Perigee,,,,,,,assertion-sriccioli-astronomia-reformata-cecc79b3c5bb556ee455
+Venus,359,historical_input,53,,"Hortensius, and Hérigone with him, ♄ taken alone",,Mean,,,,,,,assertion-sriccioli-astronomia-reformata-cf3276bef02694f125cf
+Mercury,359,historical_input,19,,"Hortensius, and Hérigone with him, ♄ taken alone",,Mean,,,,,,,assertion-sriccioli-astronomia-reformata-d0664a5f260ed3112230
+Saturn,359,historical_input,68,,Christiaan Huygens,,Perigee,,,,,,,assertion-sriccioli-astronomia-reformata-d3272d6a892e2db4f408
+Jupiter,359,historical_input,62,,Hevelius,,Perigee,,,,,,,assertion-sriccioli-astronomia-reformata-d353c95c80b0cfa945e2
+Jupiter,359,historical_input,905/6,,Fernel,,Mean,,,,,,,assertion-sriccioli-astronomia-reformata-d386a9ba87c60acef0e7
+Mars,359,historical_input,90,,Lansbergen,,Mean,,,,,,,assertion-sriccioli-astronomia-reformata-d68dfdebc3f01ad0d7fc
+Mercury,359,historical_input,28/3,,Riccioli and Grimaldi,,Apogee,,,,,,,assertion-sriccioli-astronomia-reformata-d712e04b55158bdacef7
+Venus,359,historical_input,540,,Wurstisen and Magini,,Apogee,,,,,,,assertion-sriccioli-astronomia-reformata-d9a9961f762b5ac214ba
+Venus,359,historical_input,10,,Galileo,,Apogee,,,,,,,assertion-sriccioli-astronomia-reformata-dd3218e8796cd2a30b51
+Saturn,359,historical_input,360,,Wurstisen and Magini,,Mean,,,,,,,assertion-sriccioli-astronomia-reformata-e18354a0503c9c559071
+Venus,359,historical_input,34,,"Scheiner, as reported by Hortensius",,Apogee,,,,,,,assertion-sriccioli-astronomia-reformata-e72df9efdd52e83d283e
+Jupiter,359,historical_input,77/2,,"Hortensius, and Hérigone with him, ♄ taken alone",,Apogee,,,,,,,assertion-sriccioli-astronomia-reformata-ec4733fe738ddae76f09
+Jupiter,359,historical_input,660,,Wurstisen and Magini,,Perigee,,,,,,,assertion-sriccioli-astronomia-reformata-edf8888fd4b1a3a14e08
+Saturn,359,historical_input,30,,Cristianus Hugenius [Christiaan Huygens],,Perigee,,,,,,,assertion-sriccioli-astronomia-reformata-f032b39388ac3276bd37
+Mercury,359,historical_input,376/5,,al-Farghānī,,Mean,,,,,,,assertion-sriccioli-astronomia-reformata-f12137c0290c11ec0f47
+Saturn,359,historical_input,1001/10,,Fernel,,Mean,,,,,,,assertion-sriccioli-astronomia-reformata-f210b9248d41e342d343
+Jupiter,359,historical_input,570,,Wurstisen and Magini,,Mean,,,,,,,assertion-sriccioli-astronomia-reformata-f6e0e7b86c7196733421
+Venus,359,historical_input,720,,Wurstisen and Magini,,Perigee,,,,,,,assertion-sriccioli-astronomia-reformata-f719f5bcae692f391c99
+Saturn,359,historical_input,80/3,,Riccioli and Grimaldi,,Mean,,,,,,,assertion-sriccioli-astronomia-reformata-f8d4f3b80eb2ab5b9a2f
+Jupiter,359,historical_input,470/3,,al-Battānī,,Mean,,,,,,,assertion-sriccioli-astronomia-reformata-fbb7567a39de35ab2524
+Jupiter,359,historical_input,383/10,,Riccioli and Grimaldi,,Apogee,,,,,,,assertion-sriccioli-astronomia-reformata-ff6d775f19f38421ee74

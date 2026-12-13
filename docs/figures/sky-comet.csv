@@ -1,0 +1,7 @@
+date,star_group,tycho_arcmin,gemma_arcmin,gemma_minus_tycho_arcmin,log_candidates,candidate_arcmin
+1577-11-16,Aquila,1080,1070.5,-9.5,,
+1577-11-21,Aquila,634,640,6,assertion-v13-00ac8e064cb8a4690190 assertion-v13-fed9356f56335db791b5,645 646
+1577-11-28,Pegasus,760,765,5,,
+1577-11-30,Pegasus,620,625,5,,
+1577-12-01,Pegasus,554,555,1,,
+1577-12-31,Pegasus,828,840,12,assertion-v13-a06ae45eb2b29200e149 assertion-v13-007091fdd454940d9da0 assertion-v13-0d9f3c0f6834290eec9f assertion-v13-0597614d4d3bc070a8fd,743 745 736 738

@@ -1,0 +1,5 @@
+case,refraction_arcmin,true_latitude_arcmin,south_declination_arcmin,apparent_latitude_arcmin,inferred_parallax_arcmin,predicted_parallax_arcmin,residual_arcmin
+recorded,5,298,1147.0,251.0,47.0,61.5,14.5
+parallax alone,5,298,1147.0,251.0,47.0,47,0.0
+latitude alone,5,312.5,1147.0,251.0,61.5,61.5,0.0
+refraction alone,19.5,298,1161.5,236.5,61.5,61.5,0.0

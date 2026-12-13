@@ -1,6 +1,6 @@
 # Guide to the planetary explorers
 
-Select a reading to see its observing clock, printed page, and the calculation that uses it. The Mars and Venus views address different observing campaigns.
+Select a reading to see its observing clock, printed page, and the calculation that uses it. The Mars and Venus views address different observing campaigns. For other planets, stars, eclipses, comets and instrument checks, use the [observation atlas](atlas-guide.md).
 
 [1595 Mars sky](#mars-in-1595) · [Ten oppositions](#oppositions-from-1580-to-1600) · [Mars parallax](#mars-parallax) · [Observer geometry](#parallax-and-scale) · [Venus in March 1590](#venus-in-march-1590)
 

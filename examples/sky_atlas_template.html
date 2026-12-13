@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Three catalogs | Tychonides</title>
+<style>
+:root{font:17px/1.55 system-ui,sans-serif;color:#17334a;background:#f8f6ef;accent-color:#05716e}
+body{margin:0 auto;padding:2rem 5vw;max-width:1020px}
+h1,h2{font-family:Georgia,serif;line-height:1.15;margin:.45em 0}
+h1{font-size:clamp(2rem,5vw,3.3rem)}
+a{color:#006261}p{max-width:75ch}
+svg{display:block;width:100%;background:#102e42;border-radius:12px}
+svg text{font-size:15px;fill:#bacdd7}
+svg g[data-key]{cursor:pointer}
+svg g[data-key]:hover>*{stroke:#fff;stroke-width:2px}
+label{display:block;font-size:.94rem}
+select,button{font:inherit;max-width:100%;color:inherit;border:1px solid #81939b;background:white;padding:.45rem;border-radius:6px}
+button{cursor:pointer}
+.controls>div{min-width:0;max-width:100%}
+#feature{overflow-wrap:anywhere}
+.controls{display:flex;gap:.66rem;flex-wrap:wrap;align-items:end;margin:1rem 0}
+td,th{text-align:right;padding:.5rem .68rem;border-bottom:1px solid #c0c9c7}
+td:first-child,th:first-child{text-align:left}
+table{font-variant-numeric:tabular-nums;border-collapse:collapse;width:100%}
+.scroll{overflow:auto}
+.key{display:flex;gap:1.3rem;flex-wrap:wrap;font-size:.95rem;padding:.45rem 0}
+#details{min-height:245px}
+</style>
+</head>
+<body>
+<main>
+<a href="../sky-research.html">← Moon, eclipses and stars</a>
+<h1>Three catalogs, two epochs</h1>
+<p>Do the same stars move together? Choose a description or a plotted star to compare its coordinates and visual class. Shift the earlier longitudes together to see what a single assumed century of precession would leave unexplained.</p>
+<div class="controls">
+<div><label for="subset">Descriptions</label>
+<select id="subset"><option value="all">All 87 candidates</option><option value="disagree">Classes differ</option>
+<option value="isolated">Named examples</option><option value="large">Over 10′ from uniform shift</option></select></div>
+<div><label for="chosen">Constellation, ordinal and feature</label><select id="chosen"></select></div>
+<button id="next" type="button">Next →</button>
+</div>
+<label><input type="checkbox" id="advance"> Add 1°24′27″ to both earlier longitudes on the map</label>
+<p class="key"><b>● Tycho, 1600</b> <b>△ Longomontanus, 1600</b> <b>◆ Riccioli, 1700</b></p>
+<svg viewBox="0 0 960 420" id="map" role="img" aria-label="Ecliptic longitude increases to the left and latitude upward. Highlighted markers show the selected candidate in each catalog. Select any candidate with the menu for numerical coordinates."></svg>
+<section id="details" aria-live="polite"><h2 id="feature"></h2>
+<div class="scroll"><table>
+<thead><tr><th scope="col">Catalog</th><th scope="col">Longitude</th><th scope="col">Latitude</th><th scope="col">Class</th><th scope="col">Δ longitude</th><th scope="col">Δ latitude</th></tr></thead>
+<tbody id="entries"></tbody></table></div>
+<p id="note"></p></section>
+<p>Table coordinates are in degrees. Differences in arcminutes are relative to Tycho as printed. Each linked coordinate or class opens its catalog record. Missing angles stay blank. The map uses a rectangular projection, so horizontal separation exaggerates angular distance toward the poles.</p>
+<p>Riccioli describes a uniform shift for navigators’ stars. Here it provides a comparison scale for earlier constellations. His reductions for these can include local corrections. The proposed identities follow descriptions and sequence. These three catalogs share historical material.</p>
+<a href="sky-stars.csv">Download positions, alternate Cancer endpoints and catalog IDs</a>
+</main>
+<script>
+"use strict";
+const rows=/*DATA*/;
+const $=id=>document.getElementById(id), chosen=$("chosen");
+const sources={brahe:"brahe-progymnasmata-erara",longomontanus:"longomontanus-astronomia-danica",riccioli:"riccioli-astronomia-reformata"};
+const authors=["brahe","longomontanus","riccioli"], titles=["Tycho","Longomontanus","Riccioli"];
+const table={};
+for(const r of rows){
+ if(!r.earlier_ordinal)continue;
+ const key=r.constellation+" "+r.earlier_ordinal;
+ (table[key]??={})[r.author]=r;
+}
+const shift=84.45;
+function update(){
+ const filter=$("subset").value;
+ const current=chosen.value;
+ chosen.replaceChildren();
+ for(const key of Object.keys(table).sort((a,b)=>a.localeCompare(b,"en",{numeric:true}))){
+  const {riccioli:r,brahe:b,longomontanus:l}=table[key];
+  if(filter==="disagree" && r.mag===b.mag && r.mag===l.mag)continue;
+  if(filter==="isolated" && !["CMa 1","CMi 2","Leo 8","Vir 14","Boo 15"].includes(key))continue;
+  if(filter==="large" && Math.abs(r.delta_lon_arcmin-shift)<=10)continue;
+  chosen.add(new Option(key+" · "+r.label.replaceAll("*",""),key));
+ }
+ if([...chosen.options].some(x=>x.value===current))chosen.value=current;
+ render();
+}
+function render(){
+ const x=a=>916-872*a/360, y=b=>202-176*b/90;
+ let grid="",other="",selected="";
+ for(let i=0;i<=360;i+=30){
+  grid+='<path d="M'+x(i)+' 26v352"/><text x="'+x(i)+'" y="401">'+i+'°</text>';
+ }
+ for(let i=-90;i<=90;i+=30){
+  grid+='<path d="M44 '+y(i)+'h872"/><text x="21" y="'+(y(i)+5)+'">'+i+'°</text>';
+ }
+ for(const opt of chosen.options){
+  const key=opt.value,active=key===chosen.value;
+  for(const [i,a] of authors.entries()){
+   const r=table[key][a];
+   if(r.lon===""||r.lat==="")continue;
+   const lon=(r.lon+($("advance").checked&&i<2?shift/60:0))%360;
+   const shape=['<circle r="4" fill="#95ece5"/>','<path d="M0 -7L-6 5H6Z" stroke="#fff"/>','<path d="M0 -5L5 0L0 5L-5 0Z" stroke="#ffc980"/>'][i];
+   const point='<g data-key="'+key+'" fill="none" stroke-width="1.5" transform="translate('+x(lon)+' '+y(r.lat)+') scale('+(active?1.7:.88)+')"><title>'+key+' · '+titles[i]+'</title>'+shape+'</g>';
+   if(active)selected+=point;else other+=point;
+  }
+ }
+ $("map").innerHTML='<g stroke="#425b6c" stroke-width=".5" text-anchor="middle">'+grid+'</g><g opacity=".50">'+other+'</g>'+selected;
+ const group=table[chosen.value], r=group.riccioli;
+ $("feature").textContent=chosen.value+" · "+r.label.replaceAll("*","");
+ $("entries").innerHTML=authors.map((a,i)=>{
+  const p=group[a];
+  const link=(key,val)=>val===""?"":'<a href="../../resources/catalog/search.html?source='+sources[a]+'&amp;id='+p[key+"_id"]+'">'+val+'</a>';
+  const angle=v=>v===""?"":v.toFixed(5)+"°";
+  const diff=v=>v===""?"":v.toFixed(2)+"′";
+  return '<tr><th scope="row">'+titles[i]+'</th><td>'+link("lon",angle(p.lon))+'</td><td>'+link("lat",angle(p.lat))+'</td><td>'+link("mag",p.mag)+'</td><td>'+diff(p.delta_lon_arcmin)+'</td><td>'+diff(p.delta_lat_arcmin)+'</td></tr>';
+ }).join("");
+ $("note").textContent="Riccioli minus Tycho after the uniform longitude shift is "+(r.delta_lon_arcmin-shift).toFixed(2)+"′. The map shows "+chosen.options.length+" candidates.";
+}
+$("map").onclick=e=>{const g=e.target.closest("[data-key]");if(g){chosen.value=g.dataset.key;render();}};
+$("subset").onchange=update;
+$("advance").onchange=chosen.onchange=render;
+$("next").onclick=()=>{chosen.selectedIndex=(chosen.selectedIndex+1)%chosen.options.length;render();};
+update();
+</script>
+</body>
+</html>

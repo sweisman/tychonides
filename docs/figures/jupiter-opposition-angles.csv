@@ -1,0 +1,3 @@
+star,distance_arcsec,star_declination_arcsec,star_ra_arcsec,printed_offset_arcsec,computed_offset_arcsec,ra_from_stated_offset_arcsec,ra_from_geometry_arcsec,adopted_ra_arcsec
+Regulus,174750,50190,527770,164415,164413.592,692185,692183.592,692160
+Navel of Virgo,28730,5520,714270,22217,22216.022,692053,692053.978,692160

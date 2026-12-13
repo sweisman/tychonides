@@ -19,10 +19,12 @@ Adding the skyline elevations would increase the required combined lift if both 
 
 ### Inputs and reproduction
 
+## Reproduce the comparison
+
 [Catalog release 1.4.7](https://github.com/sweisman/tychonides/releases/tag/tychonides-1.4.7) supplies the reviewed historical inputs.
 
 The two catalog rows preserve the wording, observing site, date, and opposite contact. The 7,200 arcseconds on the lunar row expresses the approximate upper endpoint. The analysis reads that qualification along with the angle. [Selection and calculation](../examples/maestlin_eclipse.py)
 
 The cached grid uses JPL Horizons DE441 observer ephemerides for the Moon (301) and Sun (10), with airless azimuth and elevation (quantity 4). The assumed station is 9.05° east, 48.52° north, elevation 0.35 km, representative of Tübingen. The report gives the town only. For each body, use observer center `coord@399` and five-minute steps on July 17, 1590 Gregorian, 03:00–04:10 UT. [Cached elevations](../examples/maestlin-eclipse-ephemeris.csv) · [JPL Horizons](https://ssd.jpl.nasa.gov/horizons/)
 
-Run `python examples/maestlin_eclipse.py path/to/tychonides.sqlite` with the catalog containing the two reviewed altitudes.
+Run `python examples/maestlin_eclipse.py downloads/tychonides.sqlite` with the catalog containing the two reviewed altitudes.

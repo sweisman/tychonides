@@ -1,0 +1,4 @@
+clock_seconds,height_arcsec,declination_arcsec,distance_arcsec,ids,minutes_since_first,distance_change_arcsec,dec_change_arcsec,distance_step_per_min,dec_step_per_min,approximate_height_step_per_min
+16740,3600,29370,132765,assertion-v11-60ce6e42671aa454afbf assertion-v11-a73ab6634abf8c53fb24 assertion-v11-ca097a3e3fe96bf30110 assertion-v11-f580d8d4b37e55d72d2b,0,0,0,,,
+16920,1800,29385,132600,assertion-v11-15d88138c26f25644f5e assertion-v11-4a65194bd881061ba20a assertion-v11-ea9085c3e62a2e7c6be3 assertion-v11-ebddf4736b104ee54b28,3,-165,15,-55,5,-600
+17160,900,29400,132420,assertion-v11-04a46c75c1cd945726c8 assertion-v11-3079ddd604a02ee246a4 assertion-v11-34ed8955d576ae6ae38e assertion-v11-86dc6d8ccc6bff35fc0e,7,-345,30,-45,15/4,-225

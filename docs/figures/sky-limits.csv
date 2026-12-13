@@ -1,0 +1,39 @@
+year,month,forecast,report,assessment,forecast_time,stated_indicator,month_argument_id
+1651,10,29,~29,supports,just before noon,,assertion-sriccioli-astronomia-reformata-af8984e39e3ace50f279
+1651,11,25,26,later,,,assertion-sriccioli-astronomia-reformata-4077f8c7a87c0c1ca391
+1651,12,23,supports,supports,,,assertion-sriccioli-astronomia-reformata-fe2e8ec3de88ce3b3c32
+1652,1,19,supports,supports,,,assertion-sriccioli-astronomia-reformata-8af959e6605c60f2740c
+1652,2,16,supports,supports,,,assertion-sriccioli-astronomia-reformata-3fd7688e03b5964f1d11
+1652,5,9,supports,supports,,,assertion-sriccioli-astronomia-reformata-247f3b59b76e36795bf5
+1652,6,5,supports,supports,,,assertion-sriccioli-astronomia-reformata-f5ef4627fc96e28ce168
+1652,7,3,supports,supports,,Grimaldus stationary,assertion-sriccioli-astronomia-reformata-27387a63aefdc2f8968b
+1652,7,30,?,unpaired,,,assertion-sriccioli-astronomia-reformata-27387a63aefdc2f8968b
+1652,8,26,supports,supports,,Grimaldus nearest limb,assertion-sriccioli-astronomia-reformata-03f04631d65dfc03a24a
+1652,9,23,supports,supports,,Grimaldus nearest limb,assertion-sriccioli-astronomia-reformata-70ff0e4456b7452c9547
+1652,11,17,supports,supports,,Grimaldus nearest limb,assertion-sriccioli-astronomia-reformata-29f7b2de92e5587b1768
+1652,12,15,>15,later,,"Crisium withdrawing on 13, Grimaldus stationary 16-19",assertion-sriccioli-astronomia-reformata-c934bfcc76f6d922818b
+1653,1,12,>=13,later,,,assertion-sriccioli-astronomia-reformata-075f0a58a2d547b23431
+1653,2,8-9,>10,later,,Crisium withdrawing on 10,assertion-sriccioli-astronomia-reformata-0a048a22ced2d9fc8556
+1653,3,8,11,later,before noon,,assertion-sriccioli-astronomia-reformata-32e777314b6cdfac1f83
+1653,4,4-5,>7,later,,,assertion-sriccioli-astronomia-reformata-a345cd7fc5b371abf9d0
+1653,5,2,>4,later,midday,,assertion-sriccioli-astronomia-reformata-bc7f54350517fb80414a
+1653,6,26,later,later,,Crisium unchanged through July 1,assertion-sriccioli-astronomia-reformata-4050a4b2e3d819122062
+1653,7,23,supports,supports,,,assertion-sriccioli-astronomia-reformata-1e95f64fa0cfb44ae7ba
+1653,8,20,>20,later,,Grimaldus approaching on 19,assertion-sriccioli-astronomia-reformata-4a763ea459a20553f46b
+1653,12,8,>8,later,,Grimaldus approaching on 8,assertion-sriccioli-astronomia-reformata-14983702f5cff69ad8fa
+1654,1,5,~6,later,,Grimaldus,assertion-sriccioli-astronomia-reformata-9e85a5880938832a97f8
+1654,3,28,>29,later,,"Crisium withdrawing on 29, then stationary four days",assertion-sriccioli-astronomia-reformata-4b4e2eb14b205fa6712f
+1654,4,25,>26,later,,Crisium withdrawing on 26,assertion-sriccioli-astronomia-reformata-64d7d06ac2fdccfc9ed4
+1654,5,22,>24,later,,,assertion-sriccioli-astronomia-reformata-0bf2497799f09f871392
+1654,6,19,>20,later,,,assertion-sriccioli-astronomia-reformata-334a6cd94fc0f98f2784
+1654,8,13,supports,supports,,,assertion-sriccioli-astronomia-reformata-4e3427d8512d70cd6944
+1654,11,4,supports,supports,,Grimaldus nearest limb,assertion-sriccioli-astronomia-reformata-8cbe1b9d2fff69802fd4
+1655,2,22,supports,supports,,Grimaldus stationary,assertion-sriccioli-astronomia-reformata-1120af5a23824e3d67d7
+1655,4,18,later,later,,Crisium stationary on 19,assertion-sriccioli-astronomia-reformata-c1626b3ac0d07bbd9460
+1655,5,16,17,later,,,assertion-sriccioli-astronomia-reformata-d177e0530e4f7d00b9ba
+1655,6,12,>=13,later,,,assertion-sriccioli-astronomia-reformata-b6d8aa866314724fa048
+1655,7,10,supports,supports,,,assertion-sriccioli-astronomia-reformata-74d5b6d19e7401ba2127
+1655,8,7,8,later,before noon,,assertion-sriccioli-astronomia-reformata-6a1d4ddc46ef586d30aa
+1656,5,8,later,later,,,assertion-sriccioli-astronomia-reformata-a3b8664dddb92202b8be
+1656,6,5,supports,supports,,,assertion-sriccioli-astronomia-reformata-733a93df0b4cb49fe2a7
+1656,7,29,>Aug1,later,,,assertion-sriccioli-astronomia-reformata-3e63cad312159dd8af2f

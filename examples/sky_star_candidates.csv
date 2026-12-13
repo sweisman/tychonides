@@ -1,0 +1,81 @@
+abbr,ordinal,rubric,label
+Gem,7,GEMINI,In the left shoulder of the following Twin
+Gem,10,GEMINI,In the northern and topmost knee
+Gem,11,GEMINI,In the left knee of the following Twin
+Cnc,7,CANCER,In the northern arm
+Cnc,11,CANCER,"The one next following, on the back"
+Aur,5,AVRIGA,In the right arm
+Aur,6,AVRIGA,In the left elbow
+Aur,9,AVRIGA,In the upper foot
+Oph,2,OPHIVCHVS,In the right shoulder
+Oph,4,OPHIVCHVS,"The preceding, in the left shoulder"
+Oph,6,OPHIVCHVS,In the left elbow
+Oph,14,OPHIVCHVS,In the right shin
+Ser,1,SERPENS OPHIVCHI,"The preceding, in the mouth"
+Ser,2,SERPENS OPHIVCHI,In the mouth
+Ser,3,SERPENS OPHIVCHI,In the temples
+Ser,5,SERPENS OPHIVCHI,At the left eye
+Ser,6,SERPENS OPHIVCHI,At the nostrils
+Ser,7,SERPENS OPHIVCHI,"The second in the neck, below the head"
+Aql,2,AQVILA,In the neck
+Aql,5,AQVILA,In the left shoulder
+Aql,7,AQVILA,The upper and preceding of the lower wing
+Aql,8,AQVILA,"The lower, and following, in the wing"
+Aql,9,AQVILA,The tail of the vulture
+Atn,1,ANTINOVS,In the left hand
+Atn,2,ANTINOVS,In the right side
+Atn,3,ANTINOVS,In the knee
+Peg,1,PEGASVS,The mouth of Pegasus
+Peg,3,PEGASVS,"Toward the south, in the head"
+Peg,6,PEGASVS,The bright star of the neck
+Peg,7,PEGASVS,"The following, in the neck"
+Peg,8,PEGASVS,The left leg
+Peg,9,PEGASVS,The left knee
+Peg,10,PEGASVS,The right leg
+Peg,11,PEGASVS,The preceding of two in the breast
+Peg,13,PEGASVS,The right knee
+Peg,15,PEGASVS,The preceding of two in the wing
+Peg,17,PEGASVS,"The first of the wing, *Markab*"
+And,2,ANDROMEDA,The lowest of the right shoulder-blade
+And,3,ANDROMEDA,The lower of the left shoulder
+And,12,ANDROMEDA,In the left elbow
+And,17,ANDROMEDA,The outermost of the upper foot
+And,21,ANDROMEDA,At the right knee
+Tri,1,TRIANGVLVS,At the apex of the Triangle
+Tri,2,TRIANGVLVS,"In the base, toward the north"
+Cet,4,CETE,The preceding of three at the cheek
+Cet,5,CETE,Below the eye
+Cet,6,CETE,Above the eye
+Cet,7,CETE,In the back of the head
+Cet,13,CETE,The lowest in the belly
+Ori,6,ORION,Following the left shoulder
+Ori,8,ORION,In the right forearm
+Ori,10,ORION,"The preceding, in the right hand"
+Ori,15,ORION,"Below the right shoulder, to the west"
+Ori,35,ORION,"The preceding, below the sword"
+Ori,36,ORION,"The following, below the sword"
+Ori,38,ORION,In the left heel
+Ori,40,ORION,In the right knee
+Eri,2,ERIDANVS,"Above the foot of Orion, in the river"
+Lep,1,LEPVS,The upper of the preceding ear
+Lep,3,LEPVS,The upper of the following ear
+Lep,4,LEPVS,The lower of the following ear
+Lep,5,LEPVS,The one in the head
+Lep,9,LEPVS,The more southerly of the two in the hind feet
+Lep,11,LEPVS,The preceding one on the back
+Lep,12,LEPVS,The following one on the back
+Lep,13,LEPVS,The last in the tail
+CMa,2,CANIS MAIOR,"On the forehead, toward the right ear"
+CMa,3,CANIS MAIOR,In the middle of the forehead
+CMa,5,CANIS MAIOR,On the neck
+CMa,8,CANIS MAIOR,On the back
+CMa,9,CANIS MAIOR,The middle one on the breast
+CMa,10,CANIS MAIOR,On the belly
+CMa,13,CANIS MAIOR,The one in the tail
+Arg,3,ARGONAVIS,The preceding one of the shield
+Hya,2,HYDRA,"Above the first, toward the north"
+Hya,3,HYDRA,"The more northerly, on the back of the head"
+Hya,6,HYDRA,The preceding one on the neck
+Hya,9,HYDRA,The northern of three at the bend of the neck
+Hya,16,HYDRA,The fifth from the Heart
+Crv,1,CORVVS,The one at the eye

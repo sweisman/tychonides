@@ -9,10 +9,10 @@
   url: /docs/studies.html
 - title: Catalog
   url: /resources/catalog/
-- title: Mars explorer
-  url: /docs/mars-explorer.html
-- title: Venus explorer
-  url: /docs/venus-explorer.html
+- title: Visualizations
+  url: /docs/visualizations.html
+- title: Open questions
+  url: /docs/research-opportunities.html
 - title: Sources
   url: /docs/data-sources.html
 - title: Docs

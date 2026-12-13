@@ -1,6 +1,8 @@
 # Documentation
 
-Use the [study directory](studies.md) to find a historical question. To follow a plotted point back to its reading and printed page, use the [guide to the Mars and Venus explorers](explorer-guide.md).
+**Start with an observation.** Browse the [18 views of the observation atlas](atlas-guide.md), follow [five measurements of a comet](comet-1577.md), [watch Mars change direction](mars-explorer.html), or [find a printed reading](../resources/catalog/search.html).
+
+**Follow the evidence.** Use the [explorer guide](explorer-guide.md) to trace a plotted point to its source, or [repeat a calculation](worked-example.md) from the catalog.
 
 ## Where the Project Stands
 
@@ -8,6 +10,8 @@ Use the [study directory](studies.md) to find a historical question. To follow a
 | --- | --- |
 | [Status](status.md) | What are the objectives, what has been done to date, and what comes next? |
 | [Studies](studies.md) | Which analyses are finished, what did they find, and how can I rerun them? |
+| [Visualizations](visualizations.md) | Which figures and interactive views can I explore? |
+| [Findings and open questions](research-opportunities.md) | What did the comparison show, and what would settle the remaining questions? |
 | [In plain terms](plain-language.md) | What do longitude, right ascension, parallax, refraction, and ephemeris mean, and what rule do the studies follow? |
 
 ## Use the Data
@@ -42,7 +46,7 @@ the extraction pipeline.
 | Page | Purpose |
 | --- | --- |
 | [Research program](research-plan.md) | Questions, milestones, and model-comparison rules. |
-| [Visualization plan](visualization-plan.md) | Design references, views, and acceptance requirements for the interactive explorer. |
+| [Visualization plan](visualization-plan.md) | How to choose a figure or interactive view and check it against the observations. |
 | [Historical evidence for modern analysis](historical-findings.md) | Located passages, historical claims and questions for validation. |
 | [Historical and modern corrections](correction-comparisons.md) | Correction scenarios, shared errors, uncertainty and sensitivity procedures. |
 
@@ -54,7 +58,7 @@ the extraction pipeline.
 3. [Apply the ingestion strategy](ingestion-strategy.md) to source selection,
    faithful capture and proportional checks.
 
-For detailed authoring, use the [historical review format](review-reference.md)
+For research, [review the evidence and update the agenda](research-review.md). For detailed authoring, use the [historical review format](review-reference.md)
 and [historical record casebook](observation-methods.md). Full historical rebuilds
 require the source bindings and review inputs described in the
 [reproducibility boundary](data-workflow.md#reproducibility-boundary).

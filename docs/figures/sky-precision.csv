@@ -1,0 +1,43 @@
+page,id,expression,arcsec,context,meaning
+384,assertion-sbrahe-progymnasmata-erara-76557ed778836fc89290,half a minute,30,historical_new_star_position_calculation,difference between solutions
+388,assertion-sbrahe-progymnasmata-erara-3e51b8e1e203d07a7940,half a minute,30,historical_new_star_position_calculation,position accuracy claim
+396,assertion-sbrahe-progymnasmata-erara-7d73e054f3cd5d778e3b,half of a single minute,30,historical_distance_argument,position accuracy claim
+425,assertion-sbrahe-progymnasmata-erara-a559c1848fa70c74fe1a,a quarter part of one minute,15,historical_distance_argument,hypothetical parallax against apparent diameter
+442,assertion-sbrahe-progymnasmata-erara-e089fddaa909df694adb,one whole minute,60,historical_distance_argument,claimed instrumental sensitivity to displacement
+443,assertion-sbrahe-progymnasmata-erara-379997c0cfcfaa54e539,a single minute,60,historical_distance_argument,constancy of separation
+450,assertion-sbrahe-progymnasmata-erara-a2d17875e6dbc92d4a96,third part of a single minute,20,historical_distance_argument,claimed detectability with large quadrant
+453,assertion-sbrahe-progymnasmata-erara-763eb80b83f8c072b168,1 [minute],60,cross_horizon_distance_argument,upper altitude approximation
+456,assertion-sbrahe-progymnasmata-erara-965937ccfb61630cc6c3,a sixth part of a degree,600,cross_horizon_distance_argument,coarseness of pole distances
+456,assertion-sbrahe-progymnasmata-erara-f2d6a877ad73f094b376,half a minute,30,cross_horizon_distance_argument,Schedar distance discrepancy
+457,assertion-sbrahe-progymnasmata-erara-c31f48a5423b013d6c6c,half a minute of arc,30,cross_horizon_distance_argument,agreement of star distances across sites
+507,assertion-sbrahe-progymnasmata-erara-7bbecd5cfa7a484d690c,single minute,60,attributed_distance_witness_comparison,claimed accuracy of distances in the Hajek and Munoz comparison
+524,assertion-sbrahe-progymnasmata-erara-31e602f9a35108616742,three,180,alternative_historical_coordinate_reductions,desired positional accuracy in time reduction
+524,assertion-sbrahe-progymnasmata-erara-5aea96ca117a1b42706f,two,120,alternative_historical_coordinate_reductions,desired positional accuracy in time reduction
+545,assertion-sbrahe-progymnasmata-erara-c1318ea3811f2e5dec0d,a single minute,60,thread_observations_and_two_distinct_published_reductions,constancy of Mastlin's repeated thread alignments
+587,assertion-sbrahe-progymnasmata-erara-97f82fb504e1830c8494,a minute,60,reprinted_early_account_and_retrospective_revisions,earlier claim of no detectable motion
+588,assertion-sbrahe-progymnasmata-erara-9c038f09414d7637f5fd,a single minute,60,reprinted_early_account_and_retrospective_revisions,constancy of repeated star distance
+590,assertion-sbrahe-progymnasmata-erara-c64a7a037f7f2e83c0a5,a single minute,60,reprinted_early_account_and_retrospective_revisions,earlier claim of no detectable motion
+598,assertion-sbrahe-progymnasmata-erara-47b924b5ad236b198a9c,three minutes,180,quoted_correspondence_and_critical_comparison,possible error in distance measurement
+598,assertion-sbrahe-progymnasmata-erara-dd057bc0bd586ccb5dd0,two,120,quoted_correspondence_and_critical_comparison,possible error in distance measurement
+603,assertion-sbrahe-progymnasmata-erara-59e565f1864623675fe4,three minutes,180,quoted_correspondence_and_critical_comparison,possible deviation due to sight alignment
+603,assertion-sbrahe-progymnasmata-erara-ccbc6d534068bc3e5eb8,two,120,quoted_correspondence_and_critical_comparison,possible deviation due to sight alignment
+613,assertion-sbrahe-progymnasmata-erara-888a2c7916c5b97c3b77,a minute,60,quoted_correspondence_and_critical_comparison,constancy in longitude or latitude
+614,assertion-sbrahe-progymnasmata-erara-1bfa36c37133bcac365d,five minutes,300,quoted_correspondence_and_critical_comparison,limits of earlier Kassel instruments
+614,assertion-sbrahe-progymnasmata-erara-3f3ac2c90e9336f1f2f4,half a minute,30,quoted_correspondence_and_critical_comparison,precision claimed after changing sights and subdivisions
+614,assertion-sbrahe-progymnasmata-erara-4c31769dfc3850972eb7,three,180,quoted_correspondence_and_critical_comparison,limits of earlier Kassel instruments
+614,assertion-sbrahe-progymnasmata-erara-bd7f6ca31bdc39c71715,a quarter of that,,quoted_correspondence_and_critical_comparison,precision claimed after changing sights and subdivisions
+614,assertion-sbrahe-progymnasmata-erara-d6854d317d5afe9dd129,four minutes,240,quoted_correspondence_and_critical_comparison,limits of earlier Kassel instruments
+615,assertion-sbrahe-progymnasmata-erara-9f16c1d4c3a1b04d04b1,one,60,quoted_correspondence_and_critical_comparison,limits of early instrument in parallax discussion
+615,assertion-sbrahe-progymnasmata-erara-a604210727d139348d83,two minutes,120,quoted_correspondence_and_critical_comparison,limits of early instrument in parallax discussion
+631,assertion-sbrahe-progymnasmata-erara-3357d623340dd2cb2fc5,one or another minute,,see printed discussion,estimated residual error of refraction correction
+634,assertion-sbrahe-progymnasmata-erara-46cf876288b416737d11,two,120,see printed discussion,uncertainty of observed altitudes or pole
+634,assertion-sbrahe-progymnasmata-erara-f3a866ed49e97d9e50ae,three minutes,180,see printed discussion,uncertainty of observed altitudes or pole
+635,assertion-sbrahe-progymnasmata-erara-ea3d8be4ea5462fd4e96,three minutes,180,see printed discussion,proposed upper limit for Kassel errors
+636,assertion-sbrahe-progymnasmata-erara-2fa086cb000f8e209fdc,one or another minute,,see printed discussion,confidence limit in altitude measurement
+657,assertion-sbrahe-progymnasmata-erara-613871546de86dd3d303,same minute,,see printed discussion,agreement of solutions
+657,assertion-sbrahe-progymnasmata-erara-dddd32fa0f6a9d047f9d,one minute or another,,see printed discussion,hypothetical radius error
+686,assertion-sbrahe-progymnasmata-erara-73e912a84a33840c8c76,one or another Minute,,see printed discussion,sensitivity of parallax to distance errors
+686,assertion-sbrahe-progymnasmata-erara-8747330241a2041207c6,one or another minute,,see printed discussion,sensitivity of parallax to distance errors
+689,assertion-sbrahe-progymnasmata-erara-f2d54b2c20d0c2474242,one minute or another,,see printed discussion,loss of precision in calculation
+707,assertion-sbrahe-progymnasmata-erara-74eccdd7efadf50f1898,a single minute,60,see printed discussion,claimed constancy of place
+,assertion-sbrahe-progymnasmata-erara-2e0c69e687119e37a6e4,tertia minuti parte,,printed_erratum,not an observation

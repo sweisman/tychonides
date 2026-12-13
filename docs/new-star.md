@@ -359,6 +359,10 @@ optional output directory receives the four comparison tables. [Reproduce the ex
 python examples/new_star_extensions.py downloads/tychonides.sqlite --output results
 ```
 
+## Related questions
+
+The same book describes how the star’s appearance changed. [Following the star as it faded](sky-research.md#a-visual-history-of-the-star-of-1572) uses the observers’ comparisons with planets and brightness classes separately from these measurements of position.
+
 ## Inputs and reproduction
 
 The [selection script](../examples/new_star_select.py) reads the catalog and

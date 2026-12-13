@@ -44,7 +44,11 @@ Release 1.4.10 contains **711,473 quantities** from Tycho’s four observing log
 
 ### Explore the studies
 
-Follow Mars against the same stars from evening to dawn in 1582–83 and 1587, or compare eleven afternoons of Venus readings from March 1590 under different instrument and refraction assumptions. The study directory also covers the Sun, Moon, eclipses, stars, comets, and observing instruments. [Mars explorer](docs/mars-explorer.html?view=parallax) · [Venus explorer](docs/venus-explorer.html) · [Studies by question](docs/studies.md)
+Open the [observation atlas](docs/atlas.html) to follow a comet, turn the wheel of Ursus or inspect a star catalog entry by entry. The [Mars](docs/mars-explorer.html?view=parallax) and [Venus](docs/venus-explorer.html) explorers let you change assumptions about instruments and refraction.
+
+Why did two observers disagree about [the tilt of the ecliptic](docs/observing-checks.md)? How did Tycho describe [the fading star of 1572](docs/sky-research.md#a-visual-history-of-the-star-of-1572)? How much could a small change of scale alter [a modern distance to Mars](docs/modern-research.md)?
+
+[Studies by question](docs/studies.md) · [Figures and explorers](docs/visualizations.md) · [Findings and open questions](docs/research-opportunities.md) · [Project status](docs/status.md)
 
 ## Quick start
 
