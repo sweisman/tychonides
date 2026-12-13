@@ -1,0 +1,3 @@
+argument,initial_seconds,total_seconds,elapsed_seconds,interval_seconds,aquarius_arcmin,ascendant_change_arcmin,gemini_arcmin,direct_gemini_arcmin
+printed total,9656,73764,242,246,299,77,525,525
+sum of intervals,9656,73761,239,246,298,77,523,524

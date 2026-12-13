@@ -2,6 +2,8 @@
 
 **Start with an observation.** Browse the [18 views of the observation atlas](atlas-guide.md), follow [five measurements of a comet](comet-1577.md), [watch Mars change direction](mars-explorer.html), or [find a printed reading](../resources/catalog/search.html).
 
+**Explore the 43 questions.** [Compare the findings and limits](research-opportunities.md), [follow two markings across the Moon](figures/withdrawal-curves.html) or [trace a star through three catalogs](figures/crosswalk-catalogs.html).
+
 **Follow the evidence.** Use the [explorer guide](explorer-guide.md) to trace a plotted point to its source, or [repeat a calculation](worked-example.md) from the catalog.
 
 ## Where the Project Stands

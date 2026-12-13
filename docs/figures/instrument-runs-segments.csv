@@ -1,0 +1,24 @@
+segment,day,first,second,pairs,span_s,withheld,change_s,constant_median_abs_s,changing_median_abs_s,exclusion
+6-greatest-1,6,greatest,middle,18,16272,16,-227,18.0,9.077,
+7-greatest-1,7,greatest,middle,16,14224,14,-94,5.5,9.6345,
+7-greatest-2,7,greatest,middle,8,5870,6,-75,16.0,11.8915,
+8-greatest-1,8,greatest,middle,7,11533,5,-178,37,11.11,
+9-greatest-1,9,greatest,middle,2,3498,0,12,,,Fewer than three paired readings
+13-greatest-1,13,greatest,middle,3,2695,1,-85,61,42.836,
+14-greatest-1,14,greatest,middle,3,11523,1,-18,24,37.759,
+15-greatest-1,15,greatest,middle,4,2881,2,-51,10.5,27.7115,
+16-greatest-1,16,greatest,middle,1,0,0,0,,,Fewer than three paired readings
+17-middle-1,17,middle,iron,1,0,0,0,,,Fewer than three paired readings
+18-middle-1,18,middle,iron,10,15625,8,-10,15.5,18.495,
+19-middle-1,19,middle,iron,23,15380,21,-55,16,15.496,
+20-greatest-1,20,greatest,middle,4,11558,0,-188,,,Observer warns against these observations
+21-greatest-1,21,greatest,middle,10,11549,8,-9,10.0,12.7675,
+22-greatest-1,22,greatest,middle,8,10732,6,8,15.5,15.91,
+24-greatest-1,24,greatest,middle,2,3797,0,13,,,Fewer than three paired readings
+24-middle-1,24,middle,iron,2,830,0,29,,,Fewer than three paired readings
+undated-middle-1,,middle,iron,1,0,0,0,,,Day figure absent
+24-middle-2,24,middle,iron,8,7330,6,-12,12.5,15.066,
+25-greatest-1,25,greatest,middle,4,5926,2,-71,9.5,17.431,
+25-middle-1,25,middle,iron,2,265,0,35,,,Fewer than three paired readings
+26-greatest-1,26,greatest,middle,1,0,0,0,,,Fewer than three paired readings
+26-middle-1,26,middle,iron,12,10305,10,-50,14.0,9.2595,

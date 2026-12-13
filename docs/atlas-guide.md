@@ -26,7 +26,7 @@ Select a chart symbol or use the menu. In campaign II, choose the reduction mark
 
 ### [The wheel of Ursus](atlas.html#wheel)
 
-Play one annual turn, or step through the angles. The period follows from the tooth counts. The lengths and starting orientations of the arms are illustrative.
+Change the initial directions and relative arm length. Follow Mars through one complete turn relative to the Sun. The sight line and first opposition depend on the settings. The gear ratio fixes the interval between oppositions.
 
 [What can be calculated from Ursus’s *Fundamentum Astronomicum*?](ursus.md)
 

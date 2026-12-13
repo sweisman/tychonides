@@ -1,0 +1,1471 @@
+abbr,rank,rubric,latitude_id,grade,earlier_ordinals
+Ari,1,ARIES,assertion-sriccioli-astronomia-reformata-15619dc0fedf5060071b,strict,1
+Ari,2,ARIES,assertion-sriccioli-astronomia-reformata-b96fd218f3a055a98b9d,strict,2
+Ari,3,ARIES,assertion-sriccioli-astronomia-reformata-c84a51f031c0f4d10a73,strict,3
+Ari,4,ARIES,assertion-sriccioli-astronomia-reformata-df58eab62301fa29c2bb,strict,4
+Ari,5,ARIES,assertion-sriccioli-astronomia-reformata-afb91c6daa407e00ab80,strict,5
+Ari,6,ARIES,assertion-sriccioli-astronomia-reformata-f1b9c9fa93e6568ce8e6,strict,6
+Ari,7,ARIES,assertion-sriccioli-astronomia-reformata-e5b1be8349958fea352e,strict,7
+Ari,8,ARIES,assertion-sriccioli-astronomia-reformata-a40a63659e4c0a9bd4fc,strict,8
+Ari,9,ARIES,assertion-sriccioli-astronomia-reformata-27b4117de1eb073a2672,strict,9
+Ari,10,ARIES,assertion-sriccioli-astronomia-reformata-ca9e60bb01df9af73b45,strict,10
+Ari,11,ARIES,assertion-sriccioli-astronomia-reformata-37feaa5d597d8f127e77,strict,11
+Ari,12,ARIES,assertion-sriccioli-astronomia-reformata-49161446ac6b2fab3091,strict,12
+Ari,13,ARIES,assertion-sriccioli-astronomia-reformata-6b8335e151072a964398,strict,13
+Ari,14,ARIES,assertion-sriccioli-astronomia-reformata-6410ddd94839115377cf,strict,14
+Ari,15,ARIES,assertion-sriccioli-astronomia-reformata-060697c33f07039a732d,strict,15
+Ari,16,ARIES,assertion-sriccioli-astronomia-reformata-0c80a15e2ca5a834601c,candidate,16
+Ari,17,ARIES,assertion-sriccioli-astronomia-reformata-ec5bd2ff752c9d6b9a99,candidate,17
+Ari,18,ARIES,assertion-sriccioli-astronomia-reformata-eb9cd673ccd9382f73b3,strict,18
+Ari,19,ARIES,assertion-sriccioli-astronomia-reformata-85ed505ba57bfe854dba,strict,19
+Ari,20,ARIES,assertion-sriccioli-astronomia-reformata-0d72c7384b1f696986e8,strict,20
+Ari,21,ARIES,assertion-sriccioli-astronomia-reformata-312379cd8125053882e5,strict,21
+Ari,22,ARIES,assertion-sriccioli-astronomia-reformata-2dc0d4b22ec1b1667faa,unmatched,
+Ari,23,ARIES,assertion-sriccioli-astronomia-reformata-c460c4eaa0ea8d6eab0a,unmatched,
+Tau,1,TAVRVS,assertion-sriccioli-astronomia-reformata-c401049f2b443ceb9e1b,strict,14
+Tau,2,TAVRVS,assertion-sriccioli-astronomia-reformata-0c00613ffa7084461ba0,strict,15
+Tau,3,TAVRVS,assertion-sriccioli-astronomia-reformata-2c03c54fd45ccac2c0be,strict,11
+Tau,4,TAVRVS,assertion-sriccioli-astronomia-reformata-39dd99101601c25f5cd8,strict,21
+Tau,5,TAVRVS,assertion-sriccioli-astronomia-reformata-8732ce3874a57df72178,strict,19
+Tau,6,TAVRVS,assertion-sriccioli-astronomia-reformata-903ad2db5a7b4d31dc64,strict,32
+Tau,7,TAVRVS,assertion-sriccioli-astronomia-reformata-fc883b6a1b926284f633,ambiguous,30 31 33
+Tau,8,TAVRVS,assertion-sriccioli-astronomia-reformata-e332efe6227581f52468,ambiguous,30 31 33
+Tau,9,TAVRVS,assertion-sriccioli-astronomia-reformata-1d5702b82e4346628195,ambiguous,30 31 33
+Tau,10,TAVRVS,assertion-sriccioli-astronomia-reformata-2d8afe58cc8c88941ce6,ambiguous,30 31 33
+Tau,11,TAVRVS,assertion-sriccioli-astronomia-reformata-f65f87d4e460576564cc,ambiguous,30 31 33
+Tau,12,TAVRVS,assertion-sriccioli-astronomia-reformata-1240e8e96b283d9d90aa,ambiguous,30 31 33
+Tau,13,TAVRVS,assertion-sriccioli-astronomia-reformata-61038e49cdbdc3579e8d,ambiguous,30 31 33
+Tau,14,TAVRVS,assertion-sriccioli-astronomia-reformata-e55157368abe406ea3d1,ambiguous,30 31 33
+Tau,15,TAVRVS,assertion-sriccioli-astronomia-reformata-383b632424d415d3ad84,strict,1
+Tau,16,TAVRVS,assertion-sriccioli-astronomia-reformata-0d0f5544a3acf609d37d,strict,2
+Tau,17,TAVRVS,assertion-sriccioli-astronomia-reformata-0d7f2decdc6d88969695,strict,3
+Tau,18,TAVRVS,assertion-sriccioli-astronomia-reformata-daaa6eeebf3cfd086f47,strict,4
+Tau,19,TAVRVS,assertion-sriccioli-astronomia-reformata-eb6646e26d17e7a31a18,candidate,5
+Tau,20,TAVRVS,assertion-sriccioli-astronomia-reformata-0d7e0fc2a656b8b225a9,strict,6
+Tau,21,TAVRVS,assertion-sriccioli-astronomia-reformata-566231c835517e6f167a,strict,7
+Tau,22,TAVRVS,assertion-sriccioli-astronomia-reformata-79f01c6f4af59a95837c,strict,8
+Tau,23,TAVRVS,assertion-sriccioli-astronomia-reformata-60a006c8d3bb078be08b,strict,9
+Tau,24,TAVRVS,assertion-sriccioli-astronomia-reformata-72aac92e5332d0667417,strict,10
+Tau,25,TAVRVS,assertion-sriccioli-astronomia-reformata-0b56770d290e10b539d1,strict,12
+Tau,26,TAVRVS,assertion-sriccioli-astronomia-reformata-06b8922717a9bf99b85d,strict,13
+Tau,27,TAVRVS,assertion-sriccioli-astronomia-reformata-68ccc60f60f627d2e611,strict,16
+Tau,28,TAVRVS,assertion-sriccioli-astronomia-reformata-42ccab00dbfaf93bc3b7,strict,17
+Tau,29,TAVRVS,assertion-sriccioli-astronomia-reformata-aa6378847baf5a6ce34e,strict,18
+Tau,30,TAVRVS,assertion-sriccioli-astronomia-reformata-1306d704825fc7fbf191,strict,20
+Tau,31,TAVRVS,assertion-sriccioli-astronomia-reformata-e37c351cff93f1755764,strict,22
+Tau,32,TAVRVS,assertion-sriccioli-astronomia-reformata-dc1b703be554478f4897,strict,23
+Tau,33,TAVRVS,assertion-sriccioli-astronomia-reformata-b288c2748f0a65342363,strict,24
+Tau,34,TAVRVS,assertion-sriccioli-astronomia-reformata-f9b1823a2adc07c455fb,strict,25
+Tau,35,TAVRVS,assertion-sriccioli-astronomia-reformata-ac8660081085515e7514,strict,26
+Tau,36,TAVRVS,assertion-sriccioli-astronomia-reformata-5572cd57ca6a9c45a207,strict,27
+Tau,37,TAVRVS,assertion-sriccioli-astronomia-reformata-889d7249b3c4da21e238,strict,28
+Tau,38,TAVRVS,assertion-sriccioli-astronomia-reformata-9b73789d92169a3cee9c,strict,29
+Tau,39,TAVRVS,assertion-sriccioli-astronomia-reformata-6176f25f378266614d03,strict,34
+Tau,40,TAVRVS,assertion-sriccioli-astronomia-reformata-c0b68b310329902b8929,candidate,35
+Tau,41,TAVRVS,assertion-sriccioli-astronomia-reformata-1bfe664d5eb10f339fe5,candidate,36
+Tau,42,TAVRVS,assertion-sriccioli-astronomia-reformata-84d1aee3be74c68033ab,strict,37
+Tau,43,TAVRVS,assertion-sriccioli-astronomia-reformata-a2b487c5a3f87f584014,strict,38
+Tau,44,TAVRVS,assertion-sriccioli-astronomia-reformata-7ebaf290c9cf9d5a4f88,strict,39
+Tau,45,TAVRVS,assertion-sriccioli-astronomia-reformata-24f12fabc72c1f093e31,strict,40
+Tau,46,TAVRVS,assertion-sriccioli-astronomia-reformata-cf5341e6e3089d067650,strict,41
+Tau,47,TAVRVS,assertion-sriccioli-astronomia-reformata-c13bd84aa80a29fc1804,strict,42
+Tau,48,TAVRVS,assertion-sriccioli-astronomia-reformata-c3afb08f4340f5928f6f,candidate,43
+Tau,49,TAVRVS,assertion-sriccioli-astronomia-reformata-71bd5e06ac84c9198047,unmatched,
+Tau,50,TAVRVS,assertion-sriccioli-astronomia-reformata-87cfb63bf16c4d39054f,unmatched,
+Tau,51,TAVRVS,assertion-sriccioli-astronomia-reformata-93ff36392133e29e0f41,unmatched,
+Tau,52,TAVRVS,assertion-sriccioli-astronomia-reformata-98fb65fac6b1b42755ed,unmatched,
+Tau,53,TAVRVS,assertion-sriccioli-astronomia-reformata-d23c448bde18a3a966c8,unmatched,
+Tau,54,TAVRVS,assertion-sriccioli-astronomia-reformata-18320815df725b7bd91a,unmatched,
+Tau,55,TAVRVS,assertion-sriccioli-astronomia-reformata-96cee424359c8b9bb379,unmatched,
+Tau,56,TAVRVS,assertion-sriccioli-astronomia-reformata-bbf3c43a65447d5b6c9c,unmatched,
+Tau,57,TAVRVS,assertion-sriccioli-astronomia-reformata-7dff441128b0ff448edf,unmatched,
+Gem,1,GEMINI,assertion-sriccioli-astronomia-reformata-8bffee25a5b707529eb1,strict,1
+Gem,2,GEMINI,assertion-sriccioli-astronomia-reformata-57fe8caf08d638b01a63,strict,2
+Gem,3,GEMINI,assertion-sriccioli-astronomia-reformata-ba93d2a2eb9758affe31,strict,17
+Gem,4,GEMINI,assertion-sriccioli-astronomia-reformata-b852f1bcee3066627659,strict,3
+Gem,5,GEMINI,assertion-sriccioli-astronomia-reformata-d1ed07056ab2301c20ac,strict,4
+Gem,6,GEMINI,assertion-sriccioli-astronomia-reformata-a46cfcba9be34925fb14,strict,5
+Gem,7,GEMINI,assertion-sriccioli-astronomia-reformata-a66419a6bc1059484773,strict,6
+Gem,8,GEMINI,assertion-sriccioli-astronomia-reformata-0aa058c27a8f1bdcc85b,strict,7
+Gem,9,GEMINI,assertion-sriccioli-astronomia-reformata-ab34a6f2ff85b6e0b8a6,strict,8
+Gem,10,GEMINI,assertion-sriccioli-astronomia-reformata-d070cea3d23a42233282,strict,9
+Gem,11,GEMINI,assertion-sriccioli-astronomia-reformata-c77776097e334cdc991b,strict,10
+Gem,12,GEMINI,assertion-sriccioli-astronomia-reformata-423c3d968b477529a8f9,strict,11
+Gem,13,GEMINI,assertion-sriccioli-astronomia-reformata-80c12a4269aea16c7eb6,strict,12
+Gem,14,GEMINI,assertion-sriccioli-astronomia-reformata-52a5fdb77c2b5059532b,strict,13
+Gem,15,GEMINI,assertion-sriccioli-astronomia-reformata-1c489883fc62b56778a8,strict,14
+Gem,16,GEMINI,assertion-sriccioli-astronomia-reformata-f4f0e9302243f7a03717,strict,15
+Gem,17,GEMINI,assertion-sriccioli-astronomia-reformata-8b9b0975d4b4cbc2abda,strict,16
+Gem,18,GEMINI,assertion-sriccioli-astronomia-reformata-93639ea4e5e2704f6566,strict,18
+Gem,19,GEMINI,assertion-sriccioli-astronomia-reformata-c53abb5ed24cefca38e2,strict,19
+Gem,20,GEMINI,assertion-sriccioli-astronomia-reformata-ec566e7a7a444baa2c32,strict,20
+Gem,21,GEMINI,assertion-sriccioli-astronomia-reformata-151d497612cfde9dbba9,strict,21
+Gem,22,GEMINI,assertion-sriccioli-astronomia-reformata-9405c832e2990889ea37,strict,22
+Gem,23,GEMINI,assertion-sriccioli-astronomia-reformata-84ba3758fe7abafa651b,strict,23
+Gem,24,GEMINI,assertion-sriccioli-astronomia-reformata-5ef419de7bd919357569,strict,24
+Gem,25,GEMINI,assertion-sriccioli-astronomia-reformata-e48753837d875707d76f,strict,25
+Gem,26,GEMINI,assertion-sriccioli-astronomia-reformata-ce007f3baa3d65cf6496,unmatched,
+Gem,27,GEMINI,assertion-sriccioli-astronomia-reformata-a3ebcb939bd5b416ecec,unmatched,
+Gem,28,GEMINI,assertion-sriccioli-astronomia-reformata-f6b939cdc686fc217435,unmatched,
+Gem,29,GEMINI,assertion-sriccioli-astronomia-reformata-4b233c0f246835e64689,unmatched,
+Gem,30,GEMINI,assertion-sriccioli-astronomia-reformata-16086b716a87f7015baa,unmatched,
+Cnc,1,CANCER,assertion-sriccioli-astronomia-reformata-de2c3bf6a3066b01c7fd,strict,1
+Cnc,2,CANCER,assertion-sriccioli-astronomia-reformata-213b865ecc387f376906,strict,4
+Cnc,3,CANCER,assertion-sriccioli-astronomia-reformata-3bba32cee99f131e447d,strict,5
+Cnc,4,CANCER,assertion-sriccioli-astronomia-reformata-8d9ae907a1080bdc1458,strict,2
+Cnc,5,CANCER,assertion-sriccioli-astronomia-reformata-5ebe2402578d0aae100e,strict,3
+Cnc,6,CANCER,assertion-sriccioli-astronomia-reformata-657820173ab9a898c5cb,strict,6
+Cnc,7,CANCER,assertion-sriccioli-astronomia-reformata-eb49a72720cb1d638d30,strict,7
+Cnc,8,CANCER,assertion-sriccioli-astronomia-reformata-f1428fa6c7d291aeefd7,strict,8
+Cnc,9,CANCER,assertion-sriccioli-astronomia-reformata-ccde580b4b3638237eb3,strict,9
+Cnc,10,CANCER,assertion-sriccioli-astronomia-reformata-ac83f8bc4a1ba5513523,strict,10
+Cnc,11,CANCER,assertion-sriccioli-astronomia-reformata-99fc62c0627f9c24a6ed,strict,11
+Cnc,12,CANCER,assertion-sriccioli-astronomia-reformata-d596074ffb79d0fb5ffd,strict,12
+Cnc,13,CANCER,assertion-sriccioli-astronomia-reformata-c45576918de727648567,strict,13
+Cnc,14,CANCER,assertion-sriccioli-astronomia-reformata-70810a2c2a2b5200f66f,strict,14
+Cnc,15,CANCER,assertion-sriccioli-astronomia-reformata-f295828d3178b57e161e,strict,15
+Cnc,16,CANCER,assertion-sriccioli-astronomia-reformata-a893e89f03115e4cef7b,unmatched,
+Cnc,17,CANCER,assertion-sriccioli-astronomia-reformata-d3a66692620021644afd,unmatched,
+Leo,1,LEO,assertion-sriccioli-astronomia-reformata-b9b60f58a01323038fa9,strict,8
+Leo,2,LEO,assertion-sriccioli-astronomia-reformata-9e8dcaa55655ffab102b,strict,27
+Leo,3,LEO,assertion-sriccioli-astronomia-reformata-c4b4b6ed451b90d9a60b,strict,6
+Leo,4,LEO,assertion-sriccioli-astronomia-reformata-6101419508f48fe28272,candidate,5
+Leo,5,LEO,assertion-sriccioli-astronomia-reformata-25e6eae854a422a136ce,candidate,7
+Leo,6,LEO,assertion-sriccioli-astronomia-reformata-3d1868f3e5d8b5a516e5,strict,20
+Leo,7,LEO,assertion-sriccioli-astronomia-reformata-57d90372c1b8b75155dd,strict,1
+Leo,8,LEO,assertion-sriccioli-astronomia-reformata-0a9e258a18a34a7399f4,strict,2
+Leo,9,LEO,assertion-sriccioli-astronomia-reformata-f93c70a2f2c03d3889ed,strict,3
+Leo,10,LEO,assertion-sriccioli-astronomia-reformata-0b6a035ef8e4d6ca8f82,strict,4
+Leo,11,LEO,assertion-sriccioli-astronomia-reformata-c875b50ecb8d9e1ecca8,strict,9
+Leo,12,LEO,assertion-sriccioli-astronomia-reformata-e2efb7ca8cfa463007a5,strict,10
+Leo,13,LEO,assertion-sriccioli-astronomia-reformata-d02585309b52c9b1797b,strict,11
+Leo,14,LEO,assertion-sriccioli-astronomia-reformata-66ca67444e185ca1d078,candidate,12
+Leo,15,LEO,assertion-sriccioli-astronomia-reformata-0350781d07195312e7e6,strict,13
+Leo,16,LEO,assertion-sriccioli-astronomia-reformata-1d6c7eb1f65a2e566ec6,candidate,14
+Leo,17,LEO,assertion-sriccioli-astronomia-reformata-5a58688e3095f34d0648,strict,15
+Leo,18,LEO,assertion-sriccioli-astronomia-reformata-ce1d724b24e1426a6a7d,strict,16
+Leo,19,LEO,assertion-sriccioli-astronomia-reformata-b37bd2a9e27ebe9ee617,strict,17
+Leo,20,LEO,assertion-sriccioli-astronomia-reformata-1ca7abeeff27725a3571,strict,18
+Leo,21,LEO,assertion-sriccioli-astronomia-reformata-d5c414bf77166b5d2e9d,strict,19
+Leo,22,LEO,assertion-sriccioli-astronomia-reformata-32aad7f3f498b7a5f282,strict,21
+Leo,23,LEO,assertion-sriccioli-astronomia-reformata-c51d88aa08f4421e7d4d,strict,22
+Leo,24,LEO,assertion-sriccioli-astronomia-reformata-522fbc065fcc01e10389,strict,23
+Leo,25,LEO,assertion-sriccioli-astronomia-reformata-3c1e20b88939c9b495ad,strict,24
+Leo,26,LEO,assertion-sriccioli-astronomia-reformata-99baa23e1e1a302d8c3f,strict,25
+Leo,27,LEO,assertion-sriccioli-astronomia-reformata-d3bbfdd2a0241bcac797,strict,26
+Leo,28,LEO,assertion-sriccioli-astronomia-reformata-f70855f5b39134a61e50,strict,28
+Leo,29,LEO,assertion-sriccioli-astronomia-reformata-500fcb6df3ad34aebea3,strict,29
+Leo,30,LEO,assertion-sriccioli-astronomia-reformata-bf493d5c19bd3a1a50f2,strict,30
+Leo,31,LEO,assertion-sriccioli-astronomia-reformata-eca3946e021af89573ca,unmatched,
+Leo,32,LEO,assertion-sriccioli-astronomia-reformata-fa6bdd7949cd832e695e,unmatched,
+Leo,33,LEO,assertion-sriccioli-astronomia-reformata-4d85aef7efc0c19d4be9,supplement,
+Leo,34,LEO,assertion-sriccioli-astronomia-reformata-57630b9867fe86124afe,unmatched,
+Leo,35,LEO,assertion-sriccioli-astronomia-reformata-7dfc416eb347e11eb704,unmatched,
+Leo,36,LEO,assertion-sriccioli-astronomia-reformata-3b0cd0d62b658bcd40e1,unmatched,
+Leo,37,LEO,assertion-sriccioli-astronomia-reformata-0452af8a5c72cc718b2d,unmatched,
+Leo,38,LEO,assertion-sriccioli-astronomia-reformata-3fac044dad56b17bbe98,unmatched,
+Leo,39,LEO,assertion-sriccioli-astronomia-reformata-7d0f69ab47141c3a49ee,unmatched,
+Leo,40,LEO,assertion-sriccioli-astronomia-reformata-f0fdb145d0d532f822cf,unmatched,
+Vir,1,VIRGO,assertion-sriccioli-astronomia-reformata-1c3185fd3737d3dbe44e,strict,14
+Vir,2,VIRGO,assertion-sriccioli-astronomia-reformata-d5fd2b279459a256d431,candidate,10
+Vir,3,VIRGO,assertion-sriccioli-astronomia-reformata-05cf09c528c6268c029e,strict,13
+Vir,4,VIRGO,assertion-sriccioli-astronomia-reformata-1b73888d09338fd2b2c7,strict,1
+Vir,5,VIRGO,assertion-sriccioli-astronomia-reformata-d62c7f249fc20b04f85a,strict,2
+Vir,6,VIRGO,assertion-sriccioli-astronomia-reformata-8bf991c162852210f361,strict,3
+Vir,7,VIRGO,assertion-sriccioli-astronomia-reformata-e5522cbb54c5dff7efeb,strict,4
+Vir,8,VIRGO,assertion-sriccioli-astronomia-reformata-5ccda41d4bd00a05ab23,strict,5
+Vir,9,VIRGO,assertion-sriccioli-astronomia-reformata-55c9319ac0012ad69952,strict,6
+Vir,10,VIRGO,assertion-sriccioli-astronomia-reformata-95bf811685aaf71c6f8d,strict,7
+Vir,11,VIRGO,assertion-sriccioli-astronomia-reformata-971014d8fef1533ac95e,strict,8
+Vir,12,VIRGO,assertion-sriccioli-astronomia-reformata-d10c04d515bf5fb84583,strict,9
+Vir,13,VIRGO,assertion-sriccioli-astronomia-reformata-a14ecc4b13c230a73a55,strict,11
+Vir,14,VIRGO,assertion-sriccioli-astronomia-reformata-db3751047cfccdd93855,strict,12
+Vir,15,VIRGO,assertion-sriccioli-astronomia-reformata-3c5cbcdf15d9e2b2e987,strict,15
+Vir,16,VIRGO,assertion-sriccioli-astronomia-reformata-48d23261580cfab143b0,strict,16
+Vir,17,VIRGO,assertion-sriccioli-astronomia-reformata-5fad7b90da8e02b4ef76,strict,17
+Vir,18,VIRGO,assertion-sriccioli-astronomia-reformata-0257abb83b953f17d1e5,strict,18
+Vir,19,VIRGO,assertion-sriccioli-astronomia-reformata-fff9dfa7815a1e191467,strict,19
+Vir,20,VIRGO,assertion-sriccioli-astronomia-reformata-41581b33bc4965050438,strict,20
+Vir,21,VIRGO,assertion-sriccioli-astronomia-reformata-905dec4d5857a503cea2,strict,21
+Vir,22,VIRGO,assertion-sriccioli-astronomia-reformata-7bbca052902af0078967,strict,22
+Vir,23,VIRGO,assertion-sriccioli-astronomia-reformata-309ecf4a711a8a8da11f,strict,23
+Vir,24,VIRGO,assertion-sriccioli-astronomia-reformata-81c07a024793b5e14103,strict,24
+Vir,25,VIRGO,assertion-sriccioli-astronomia-reformata-9df15a27c2bf2659dcb7,strict,25
+Vir,26,VIRGO,assertion-sriccioli-astronomia-reformata-46a673a4bd58090c5c35,candidate,26
+Vir,27,VIRGO,assertion-sriccioli-astronomia-reformata-27dbfd98b91faebbbe55,strict,27
+Vir,28,VIRGO,assertion-sriccioli-astronomia-reformata-48a45d149ffc7606d8ee,strict,28
+Vir,29,VIRGO,assertion-sriccioli-astronomia-reformata-56012d96f176bf5c45c7,strict,29
+Vir,30,VIRGO,assertion-sriccioli-astronomia-reformata-d4af1b95f805fc3f0869,strict,30
+Vir,31,VIRGO,assertion-sriccioli-astronomia-reformata-d67247e4b745d588284f,strict,31
+Vir,32,VIRGO,assertion-sriccioli-astronomia-reformata-b5389732738b403c0736,strict,32
+Vir,33,VIRGO,assertion-sriccioli-astronomia-reformata-467417219e6bfa356706,strict,33
+Vir,34,VIRGO,assertion-sriccioli-astronomia-reformata-38b4b6b830bad0c1e688,unmatched,
+Vir,35,VIRGO,assertion-sriccioli-astronomia-reformata-806abfb548cecf816166,unmatched,
+Vir,36,VIRGO,assertion-sriccioli-astronomia-reformata-aa6dec37d98ce8b6aaf0,unmatched,
+Vir,37,VIRGO,assertion-sriccioli-astronomia-reformata-903a53dcc3d953359ab0,unmatched,
+Vir,38,VIRGO,assertion-sriccioli-astronomia-reformata-986614919b4233931524,unmatched,
+Vir,39,VIRGO,assertion-sriccioli-astronomia-reformata-59b65881bc0b8f6200ac,unmatched,
+Vir,40,VIRGO,assertion-sriccioli-astronomia-reformata-bee84ad53cb1e9580bb8,unmatched,
+Vir,41,VIRGO,assertion-sriccioli-astronomia-reformata-c29b0291d28bb4afdfd8,unmatched,
+Lib,1,LIBRA,assertion-sriccioli-astronomia-reformata-b441ac11f705d465cb82,strict,3
+Lib,2,LIBRA,assertion-sriccioli-astronomia-reformata-17f95df74ba72b8bade2,strict,1
+Lib,3,LIBRA,assertion-sriccioli-astronomia-reformata-2d3301b7e5c29fff0def,strict,2
+Lib,4,LIBRA,assertion-sriccioli-astronomia-reformata-df18702c3a51019a7cec,strict,4
+Lib,5,LIBRA,assertion-sriccioli-astronomia-reformata-e2681472d4de0361efb5,strict,5
+Lib,6,LIBRA,assertion-sriccioli-astronomia-reformata-568546b2bb3a326bca2d,strict,6
+Lib,7,LIBRA,assertion-sriccioli-astronomia-reformata-14c6ad39a2b8e9f47f31,strict,7
+Lib,8,LIBRA,assertion-sriccioli-astronomia-reformata-20a9e3cf7b12b161ac8d,strict,8
+Lib,9,LIBRA,assertion-sriccioli-astronomia-reformata-347c04c900e76a77674b,strict,9
+Lib,10,LIBRA,assertion-sriccioli-astronomia-reformata-a7670f7ab2e1d2c456aa,strict,10
+Lib,11,LIBRA,assertion-sriccioli-astronomia-reformata-6e53438b4616565998cd,unmatched,
+Lib,12,LIBRA,assertion-sriccioli-astronomia-reformata-464e98320828a125f918,unmatched,
+Lib,13,LIBRA,assertion-sriccioli-astronomia-reformata-0562c8f364dbf1bdcab0,unmatched,
+Lib,14,LIBRA,assertion-sriccioli-astronomia-reformata-a74a57a33d3ed8e5e98c,unmatched,
+Lib,15,LIBRA,assertion-sriccioli-astronomia-reformata-2dd91ea39feb5f52344b,unmatched,
+Lib,16,LIBRA,assertion-sriccioli-astronomia-reformata-84b5ad0046c8be399d41,unmatched,
+Lib,17,LIBRA,assertion-sriccioli-astronomia-reformata-f90fde5fad3f382a90e5,unmatched,
+Lib,18,LIBRA,assertion-sriccioli-astronomia-reformata-e553e82b676fde4a8ae8,unmatched,
+Lib,19,LIBRA,assertion-sriccioli-astronomia-reformata-a2bf51ae7f9e364aea39,unmatched,
+Lib,20,LIBRA,assertion-sriccioli-astronomia-reformata-ef13375fe5bcaf1e6445,unmatched,
+Sco,1,SCORPIUS,assertion-sriccioli-astronomia-reformata-72a91de6bbeec23503ca,strict,8
+Sco,2,SCORPIUS,assertion-sriccioli-astronomia-reformata-613ca2e01782c73f154d,candidate,1
+Sco,3,SCORPIUS,assertion-sriccioli-astronomia-reformata-ae3257ff97dccee0abfd,strict,2
+Sco,4,SCORPIUS,assertion-sriccioli-astronomia-reformata-6be9b399e31241a4bf7b,strict,3
+Sco,5,SCORPIUS,assertion-sriccioli-astronomia-reformata-b04937c8b72db99d9cc1,strict,4
+Sco,6,SCORPIUS,assertion-sriccioli-astronomia-reformata-56ceafb9dc4629cf2663,candidate,5
+Sco,7,SCORPIUS,assertion-sriccioli-astronomia-reformata-981629427291ddb1635a,strict,6
+Sco,8,SCORPIUS,assertion-sriccioli-astronomia-reformata-74947237d34e0fc30cb6,supplement,
+Sco,9,SCORPIUS,assertion-sriccioli-astronomia-reformata-4c6fe8cac01541a2a234,strict,7
+Sco,10,SCORPIUS,assertion-sriccioli-astronomia-reformata-9cb261f966e51e09d7c7,strict,9
+Sco,11,SCORPIUS,assertion-sriccioli-astronomia-reformata-4170d1948db4f214eb79,strict,10
+Sco,12,SCORPIUS,assertion-sriccioli-astronomia-reformata-996e0d764d6000d1fbca,unmatched,
+Sco,13,SCORPIUS,assertion-sriccioli-astronomia-reformata-9d9d2be4c859bc73cf36,unmatched,
+Sco,14,SCORPIUS,assertion-sriccioli-astronomia-reformata-fe2a6c97c77f4b0ff512,unmatched,
+Sco,15,SCORPIUS,assertion-sriccioli-astronomia-reformata-9f4a21b8d93100b57109,unmatched,
+Sco,16,SCORPIUS,assertion-sriccioli-astronomia-reformata-321bfe2704916f43b628,unmatched,
+Sco,17,SCORPIUS,assertion-sriccioli-astronomia-reformata-25579d5585c782ec3b47,unmatched,
+Sco,18,SCORPIUS,assertion-sriccioli-astronomia-reformata-c076157f8161a5110857,unmatched,
+Sco,19,SCORPIUS,assertion-sriccioli-astronomia-reformata-c9906c730420140b67b2,unmatched,
+Sco,20,SCORPIUS,assertion-sriccioli-astronomia-reformata-69c714bf4a95077cb117,unmatched,
+Sco,21,SCORPIUS,assertion-sriccioli-astronomia-reformata-f8844b54e2ae46239a13,unmatched,
+Sco,22,SCORPIUS,assertion-sriccioli-astronomia-reformata-796d9cf3f8c901a1efcc,unmatched,
+Sco,23,SCORPIUS,assertion-sriccioli-astronomia-reformata-a0217bfdbf968962670d,unmatched,
+Sco,24,SCORPIUS,assertion-sriccioli-astronomia-reformata-71ee9fd11883e2c477ec,unmatched,
+Sco,25,SCORPIUS,assertion-sriccioli-astronomia-reformata-01393ada99d99034ee94,unmatched,
+Sco,26,SCORPIUS,assertion-sriccioli-astronomia-reformata-f0acc81b6ad0e6fb46bf,unmatched,
+Sco,27,SCORPIUS,assertion-sriccioli-astronomia-reformata-83d18e29122d23d22f7f,unmatched,
+Sco,28,SCORPIUS,assertion-sriccioli-astronomia-reformata-5c644ebca082851a69f9,alternative,
+Sgr,1,SAGITTARIUS,assertion-sriccioli-astronomia-reformata-99bad4615a0a8d80207e,candidate,5
+Sgr,2,SAGITTARIUS,assertion-sriccioli-astronomia-reformata-e15844a00ea84a2e06d1,unmatched,
+Sgr,3,SAGITTARIUS,assertion-sriccioli-astronomia-reformata-82fd1ae1f28ece433246,supplement,
+Sgr,4,SAGITTARIUS,assertion-sriccioli-astronomia-reformata-13d3af7d50f93cc5c56a,supplement,
+Sgr,5,SAGITTARIUS,assertion-sriccioli-astronomia-reformata-cdd64aaa492ab9f31db9,unmatched,
+Sgr,6,SAGITTARIUS,assertion-sriccioli-astronomia-reformata-11f60091cd6bf4f26d41,alternative,
+Sgr,7,SAGITTARIUS,assertion-sriccioli-astronomia-reformata-dde40ed24be3798222b0,strict,1
+Sgr,8,SAGITTARIUS,assertion-sriccioli-astronomia-reformata-9579d39a045dfc31d8b5,strict,2
+Sgr,9,SAGITTARIUS,assertion-sriccioli-astronomia-reformata-9e2cde5c88d3026e5396,strict,3
+Sgr,10,SAGITTARIUS,assertion-sriccioli-astronomia-reformata-6920d5a0b922f16d00d2,candidate,4
+Sgr,11,SAGITTARIUS,assertion-sriccioli-astronomia-reformata-f3caf97cc71f39f0e66e,strict,6
+Sgr,12,SAGITTARIUS,assertion-sriccioli-astronomia-reformata-94b04224ac5235f44738,strict,7
+Sgr,13,SAGITTARIUS,assertion-sriccioli-astronomia-reformata-32098c6efb2bafbc95e8,strict,8
+Sgr,14,SAGITTARIUS,assertion-sriccioli-astronomia-reformata-71b0bc6f7ca09a49c133,strict,9
+Sgr,15,SAGITTARIUS,assertion-sriccioli-astronomia-reformata-70cebe46ecb632c5a855,strict,10
+Sgr,16,SAGITTARIUS,assertion-sriccioli-astronomia-reformata-186b1302d2c58fe4f38f,candidate,11
+Sgr,17,SAGITTARIUS,assertion-sriccioli-astronomia-reformata-2dea9bddc5b6c9fdf654,strict,12
+Sgr,18,SAGITTARIUS,assertion-sriccioli-astronomia-reformata-af13c0890cb346a8abbd,strict,13
+Sgr,19,SAGITTARIUS,assertion-sriccioli-astronomia-reformata-89087d85456fa1dec391,strict,14
+Sgr,20,SAGITTARIUS,assertion-sriccioli-astronomia-reformata-1682ce35b8a02e5056b8,unmatched,
+Sgr,21,SAGITTARIUS,assertion-sriccioli-astronomia-reformata-1dacf9aad05cc28beeb4,unmatched,
+Sgr,22,SAGITTARIUS,assertion-sriccioli-astronomia-reformata-0ff09211818545bab035,unmatched,
+Sgr,23,SAGITTARIUS,assertion-sriccioli-astronomia-reformata-b73318497d83244f8c17,unmatched,
+Sgr,24,SAGITTARIUS,assertion-sriccioli-astronomia-reformata-73760ca7e4e2d4add62d,unmatched,
+Sgr,25,SAGITTARIUS,assertion-sriccioli-astronomia-reformata-9b929cbecc943b43398a,unmatched,
+Sgr,26,SAGITTARIUS,assertion-sriccioli-astronomia-reformata-f612ed18ae771042b39d,unmatched,
+Sgr,27,SAGITTARIUS,assertion-sriccioli-astronomia-reformata-9cd5dd80dfa9d7fe6554,unmatched,
+Sgr,28,SAGITTARIUS,assertion-sriccioli-astronomia-reformata-a253f035d6276884aa56,unmatched,
+Sgr,29,SAGITTARIUS,assertion-sriccioli-astronomia-reformata-92e5d78eed1986a6ba40,unmatched,
+Sgr,30,SAGITTARIUS,assertion-sriccioli-astronomia-reformata-e93e3b3cb018282ac752,unmatched,
+Sgr,31,SAGITTARIUS,assertion-sriccioli-astronomia-reformata-69bcb6acadc7c300b321,unmatched,
+Sgr,32,SAGITTARIUS,assertion-sriccioli-astronomia-reformata-0faada1e34da36e9d07c,unmatched,
+Sgr,33,SAGITTARIUS,assertion-sriccioli-astronomia-reformata-496e93a6f3d5cdd949f7,unmatched,
+Sgr,34,SAGITTARIUS,assertion-sriccioli-astronomia-reformata-b95c0b6eaf92f24bf0f2,unmatched,
+Cap,1,CAPRICORN,assertion-sriccioli-astronomia-reformata-5da166f9e28bcf95e3d3,candidate,1
+Cap,2,CAPRICORN,assertion-sriccioli-astronomia-reformata-171a769e5acac6350048,unmatched,
+Cap,3,CAPRICORN,assertion-sriccioli-astronomia-reformata-b79b9e73ab3f60ff513e,strict,23
+Cap,4,CAPRICORN,assertion-sriccioli-astronomia-reformata-91724f0144ad2916702b,strict,24
+Cap,5,CAPRICORN,assertion-sriccioli-astronomia-reformata-684c424af4ca17e46263,strict,2
+Cap,6,CAPRICORN,assertion-sriccioli-astronomia-reformata-5a6fd36407ea3273fe9a,strict,3
+Cap,7,CAPRICORN,assertion-sriccioli-astronomia-reformata-3131bbbbeb98c8cd0bf9,strict,4
+Cap,8,CAPRICORN,assertion-sriccioli-astronomia-reformata-294d19e3ac03c104fb64,strict,5
+Cap,9,CAPRICORN,assertion-sriccioli-astronomia-reformata-af9244968568c125c903,strict,6
+Cap,10,CAPRICORN,assertion-sriccioli-astronomia-reformata-c64a57faba190432677b,strict,7
+Cap,11,CAPRICORN,assertion-sriccioli-astronomia-reformata-f3bf1747d428158afd21,strict,8
+Cap,12,CAPRICORN,assertion-sriccioli-astronomia-reformata-1e357d987ce00584e4e3,strict,9
+Cap,13,CAPRICORN,assertion-sriccioli-astronomia-reformata-b66471955dd2a2811166,strict,10
+Cap,14,CAPRICORN,assertion-sriccioli-astronomia-reformata-c03736aa201f312e3846,strict,11
+Cap,15,CAPRICORN,assertion-sriccioli-astronomia-reformata-2d262b7d2d23d0148708,strict,12
+Cap,16,CAPRICORN,assertion-sriccioli-astronomia-reformata-83554e948784e8b8464e,strict,13
+Cap,17,CAPRICORN,assertion-sriccioli-astronomia-reformata-54f5e5e71dc5fb0f1768,strict,14
+Cap,18,CAPRICORN,assertion-sriccioli-astronomia-reformata-51692dc305c716570fdc,strict,15
+Cap,19,CAPRICORN,assertion-sriccioli-astronomia-reformata-63fc6b23cc23832825a7,strict,16
+Cap,20,CAPRICORN,assertion-sriccioli-astronomia-reformata-d6934edf7a490b0c8bbb,strict,17
+Cap,21,CAPRICORN,assertion-sriccioli-astronomia-reformata-3343ea7f4a3210cd3956,strict,18
+Cap,22,CAPRICORN,assertion-sriccioli-astronomia-reformata-5988aa0b13c423290c1c,strict,19
+Cap,23,CAPRICORN,assertion-sriccioli-astronomia-reformata-5e4b365106b9b35941e9,strict,20
+Cap,24,CAPRICORN,assertion-sriccioli-astronomia-reformata-637a86f2ab4966a53132,strict,21
+Cap,25,CAPRICORN,assertion-sriccioli-astronomia-reformata-187510289dc60e4c22c4,strict,22
+Cap,26,CAPRICORN,assertion-sriccioli-astronomia-reformata-2773340f2b9fbda07922,strict,25
+Cap,27,CAPRICORN,assertion-sriccioli-astronomia-reformata-60c8a4d165818618b47e,strict,26
+Cap,28,CAPRICORN,assertion-sriccioli-astronomia-reformata-deb2dd15b129d5682b6b,strict,27
+Cap,29,CAPRICORN,assertion-sriccioli-astronomia-reformata-dfb0ae481b03e05476a4,strict,28
+Aqr,1,AQUARIUS,assertion-sriccioli-astronomia-reformata-0528c95574bdd5dc9e64,strict,2
+Aqr,2,AQUARIUS,assertion-sriccioli-astronomia-reformata-dc4ed28c12c1e6ea8d8d,strict,4
+Aqr,3,AQUARIUS,assertion-sriccioli-astronomia-reformata-240db0c925d602298461,strict,6
+Aqr,4,AQUARIUS,assertion-sriccioli-astronomia-reformata-99e792c9aec7afe9aed3,strict,41
+Aqr,5,AQUARIUS,assertion-sriccioli-astronomia-reformata-0f953d342c34d5aad1b2,strict,1
+Aqr,6,AQUARIUS,assertion-sriccioli-astronomia-reformata-e7292555576b7cd17090,strict,3
+Aqr,7,AQUARIUS,assertion-sriccioli-astronomia-reformata-1a10e72302fd35fd7028,strict,5
+Aqr,8,AQUARIUS,assertion-sriccioli-astronomia-reformata-5bc00b0828c161fa1bf8,strict,7
+Aqr,9,AQUARIUS,assertion-sriccioli-astronomia-reformata-7ff87ba3b8be69466bb9,strict,8
+Aqr,10,AQUARIUS,assertion-sriccioli-astronomia-reformata-5da5e4fe854b09fc93ae,strict,9
+Aqr,11,AQUARIUS,assertion-sriccioli-astronomia-reformata-f89b517110a8f1c7a99d,strict,10
+Aqr,12,AQUARIUS,assertion-sriccioli-astronomia-reformata-ae894eeb0c4d61b52fee,strict,11
+Aqr,13,AQUARIUS,assertion-sriccioli-astronomia-reformata-b4c66967a05c97ca1deb,strict,12
+Aqr,14,AQUARIUS,assertion-sriccioli-astronomia-reformata-ae7f2156b50162a8aa7e,strict,13
+Aqr,15,AQUARIUS,assertion-sriccioli-astronomia-reformata-21aa361b637272e16e5d,strict,14
+Aqr,16,AQUARIUS,assertion-sriccioli-astronomia-reformata-6448b80392850c9a8400,strict,15
+Aqr,17,AQUARIUS,assertion-sriccioli-astronomia-reformata-80b86a32240967cd662e,strict,16
+Aqr,18,AQUARIUS,assertion-sriccioli-astronomia-reformata-4885863f5b3854f3c7f9,strict,17
+Aqr,19,AQUARIUS,assertion-sriccioli-astronomia-reformata-1b41e3c67c715f054da6,strict,18
+Aqr,20,AQUARIUS,assertion-sriccioli-astronomia-reformata-9f5e88da119ac93ca6d2,strict,19
+Aqr,21,AQUARIUS,assertion-sriccioli-astronomia-reformata-08104357b7cc8998f2c8,strict,20
+Aqr,22,AQUARIUS,assertion-sriccioli-astronomia-reformata-278c1bc3e894cc3dab47,strict,21
+Aqr,23,AQUARIUS,assertion-sriccioli-astronomia-reformata-6493e71463ce0c6dc678,strict,22
+Aqr,24,AQUARIUS,assertion-sriccioli-astronomia-reformata-cbc28bf1c6b3b6b26f9d,strict,23
+Aqr,25,AQUARIUS,assertion-sriccioli-astronomia-reformata-37bcfcc167b32b793530,strict,24
+Aqr,26,AQUARIUS,assertion-sriccioli-astronomia-reformata-440838452b83c924f939,strict,25
+Aqr,27,AQUARIUS,assertion-sriccioli-astronomia-reformata-1af1d1de71c7149c75a1,strict,26
+Aqr,28,AQUARIUS,assertion-sriccioli-astronomia-reformata-4ef46ab7680b9e5e86ab,strict,27
+Aqr,29,AQUARIUS,assertion-sriccioli-astronomia-reformata-64da9adde62baab279d6,strict,28
+Aqr,30,AQUARIUS,assertion-sriccioli-astronomia-reformata-0e6c93a8f09e1f3d88c8,strict,29
+Aqr,31,AQUARIUS,assertion-sriccioli-astronomia-reformata-7f05de96ba7c579b75f2,strict,30
+Aqr,32,AQUARIUS,assertion-sriccioli-astronomia-reformata-bf149c8c0069ccf03992,strict,31
+Aqr,33,AQUARIUS,assertion-sriccioli-astronomia-reformata-9bd581c23fc869e60283,strict,32
+Aqr,34,AQUARIUS,assertion-sriccioli-astronomia-reformata-7b4e818635b8cb298008,strict,33
+Aqr,35,AQUARIUS,assertion-sriccioli-astronomia-reformata-4888c3dff3e902c03772,strict,34
+Aqr,36,AQUARIUS,assertion-sriccioli-astronomia-reformata-9afa3561550af2cd251d,strict,35
+Aqr,37,AQUARIUS,assertion-sriccioli-astronomia-reformata-8844e8769cbda6bfde70,strict,36
+Aqr,38,AQUARIUS,assertion-sriccioli-astronomia-reformata-58ad4d5889c8f07f70bc,strict,37
+Aqr,39,AQUARIUS,assertion-sriccioli-astronomia-reformata-a22fbf6c1630e32f5596,strict,38
+Aqr,40,AQUARIUS,assertion-sriccioli-astronomia-reformata-8dcaafdb3b16f87189d8,strict,39
+Aqr,41,AQUARIUS,assertion-sriccioli-astronomia-reformata-2751d7b7fcee9f8a7f6a,strict,40
+Aqr,42,AQUARIUS,assertion-sriccioli-astronomia-reformata-8d2e82bc617946922329,unmatched,
+Aqr,43,AQUARIUS,assertion-sriccioli-astronomia-reformata-2997b49159455999982c,unmatched,
+Aqr,44,AQUARIUS,assertion-sriccioli-astronomia-reformata-b264d5b087ea530798b0,unmatched,
+Aqr,45,AQUARIUS,assertion-sriccioli-astronomia-reformata-d785e8d5e17fdca45100,unmatched,
+Psc,1,PISCES,assertion-sriccioli-astronomia-reformata-379c00706b268b9fd78f,candidate,2
+Psc,2,PISCES,assertion-sriccioli-astronomia-reformata-115f0d13e1ab92883c0d,strict,19
+Psc,3,PISCES,assertion-sriccioli-astronomia-reformata-1205085c64107cca6fd1,strict,1
+Psc,4,PISCES,assertion-sriccioli-astronomia-reformata-055dbd1f79e6bd6302fc,strict,3
+Psc,5,PISCES,assertion-sriccioli-astronomia-reformata-893d37245a4b88099293,strict,4
+Psc,6,PISCES,assertion-sriccioli-astronomia-reformata-f686b5d01967209f8e6d,strict,5
+Psc,7,PISCES,assertion-sriccioli-astronomia-reformata-1f82e202da5021673663,strict,6
+Psc,8,PISCES,assertion-sriccioli-astronomia-reformata-4302140367613fe45278,strict,7
+Psc,9,PISCES,assertion-sriccioli-astronomia-reformata-2c1cec243b0c97043fb9,strict,8
+Psc,10,PISCES,assertion-sriccioli-astronomia-reformata-4308301b2a651807faf6,strict,9
+Psc,11,PISCES,assertion-sriccioli-astronomia-reformata-02444d87bb09b0d1da8c,strict,10
+Psc,12,PISCES,assertion-sriccioli-astronomia-reformata-ddf4f0e954f36e478dec,strict,11
+Psc,13,PISCES,assertion-sriccioli-astronomia-reformata-b8f4f3f4907f6a286665,strict,12
+Psc,14,PISCES,assertion-sriccioli-astronomia-reformata-23644d5aeac953e2edf4,strict,13
+Psc,15,PISCES,assertion-sriccioli-astronomia-reformata-25ffff5629c84abd2a35,strict,14
+Psc,16,PISCES,assertion-sriccioli-astronomia-reformata-8104dec45864b0e848fa,strict,15
+Psc,17,PISCES,assertion-sriccioli-astronomia-reformata-853f7a220e48702e6bb3,strict,16
+Psc,18,PISCES,assertion-sriccioli-astronomia-reformata-79b1a4672edf5abfb928,strict,17
+Psc,19,PISCES,assertion-sriccioli-astronomia-reformata-f5ded271ab3f71b1cd7e,strict,18
+Psc,20,PISCES,assertion-sriccioli-astronomia-reformata-5262aad0c9b3ae576990,strict,20
+Psc,21,PISCES,assertion-sriccioli-astronomia-reformata-6c7c1410db6793ab0640,strict,21
+Psc,22,PISCES,assertion-sriccioli-astronomia-reformata-687b69ad0f602a3701da,strict,22
+Psc,23,PISCES,assertion-sriccioli-astronomia-reformata-3beea0df110812d1309b,strict,23
+Psc,24,PISCES,assertion-sriccioli-astronomia-reformata-c034be0c9fd614071a51,strict,24
+Psc,25,PISCES,assertion-sriccioli-astronomia-reformata-4d330943af06f84b10d4,strict,25
+Psc,26,PISCES,assertion-sriccioli-astronomia-reformata-aa1bf37fcefafd425b8c,strict,26
+Psc,27,PISCES,assertion-sriccioli-astronomia-reformata-c65b3032349e3d8bc811,strict,27
+Psc,28,PISCES,assertion-sriccioli-astronomia-reformata-92d26eec2e0079e1d59d,strict,28
+Psc,29,PISCES,assertion-sriccioli-astronomia-reformata-f08afda6ee4db8c928ce,candidate,29
+Psc,30,PISCES,assertion-sriccioli-astronomia-reformata-d642952dfa49be62bced,strict,30
+Psc,31,PISCES,assertion-sriccioli-astronomia-reformata-8eef267ebe2f630553f3,strict,31
+Psc,32,PISCES,assertion-sriccioli-astronomia-reformata-438958b74938073b6076,strict,32
+Psc,33,PISCES,assertion-sriccioli-astronomia-reformata-2f64a7407d2a1b829fe6,strict,33
+Psc,34,PISCES,assertion-sriccioli-astronomia-reformata-3319b323d01e24e997e8,strict,34
+Psc,35,PISCES,assertion-sriccioli-astronomia-reformata-e6833b28de8fa8892905,strict,35
+Psc,36,PISCES,assertion-sriccioli-astronomia-reformata-894da490467b0a64078f,strict,36
+Psc,37,PISCES,assertion-sriccioli-astronomia-reformata-5f9483f2947c9e42e2b5,unmatched,
+Psc,38,PISCES,assertion-sriccioli-astronomia-reformata-3ce605524246b915f9cf,unmatched,
+Psc,39,PISCES,assertion-sriccioli-astronomia-reformata-7bcee1a6c81bd4608142,unmatched,
+Psc,40,PISCES,assertion-sriccioli-astronomia-reformata-b0eb8e1cf387e62822b9,unmatched,
+Psc,41,PISCES,assertion-sriccioli-astronomia-reformata-687b19956985095dac73,unmatched,
+Psc,42,PISCES,assertion-sriccioli-astronomia-reformata-ca046fab172fa6ae0e77,unmatched,
+UMi,1,VRSA MINOR,assertion-sriccioli-astronomia-reformata-4f55a039959a15ee2e63,strict,1
+UMi,2,VRSA MINOR,assertion-sriccioli-astronomia-reformata-f7405add058e964eac12,candidate,6
+UMi,3,VRSA MINOR,assertion-sriccioli-astronomia-reformata-185217252a40b007ba61,strict,2
+UMi,4,VRSA MINOR,assertion-sriccioli-astronomia-reformata-279ddc267660e2d29296,strict,3
+UMi,5,VRSA MINOR,assertion-sriccioli-astronomia-reformata-3e1dc4cae330b5d94f8a,strict,4
+UMi,6,VRSA MINOR,assertion-sriccioli-astronomia-reformata-5f24f464b034ca6b7c9b,strict,5
+UMi,7,VRSA MINOR,assertion-sriccioli-astronomia-reformata-712835975f15cfce6228,strict,7
+UMi,8,VRSA MINOR,assertion-sriccioli-astronomia-reformata-6b454de1a3a140ebf2c2,unmatched,
+UMi,9,VRSA MINOR,assertion-sriccioli-astronomia-reformata-54125bfcc98bd44d418e,unmatched,
+UMi,10,VRSA MINOR,assertion-sriccioli-astronomia-reformata-a0c6cbb6015ba25cd31f,unmatched,
+UMi,11,VRSA MINOR,assertion-sriccioli-astronomia-reformata-244f4e8afb78fb323d70,unmatched,
+UMi,12,VRSA MINOR,assertion-sriccioli-astronomia-reformata-b0d2d3357b54cf1580d6,unmatched,
+UMi,13,VRSA MINOR,assertion-sriccioli-astronomia-reformata-bffd3aa8d2383d00421b,unmatched,
+UMi,14,VRSA MINOR,assertion-sriccioli-astronomia-reformata-f432aee1b1b9bfb185ee,unmatched,
+UMi,15,VRSA MINOR,assertion-sriccioli-astronomia-reformata-72df877735ce4be895f0,unmatched,
+UMi,16,VRSA MINOR,assertion-sriccioli-astronomia-reformata-89a2d468e72bd943fc6e,unmatched,
+UMi,17,VRSA MINOR,assertion-sriccioli-astronomia-reformata-fed11120e98179bbad0f,unmatched,
+UMi,18,VRSA MINOR,assertion-sriccioli-astronomia-reformata-886932d04a2b75f6e61a,unmatched,
+UMi,19,VRSA MINOR,assertion-sriccioli-astronomia-reformata-37db149f2e8062d3610f,unmatched,
+UMi,20,VRSA MINOR,assertion-sriccioli-astronomia-reformata-0a7bf01e57bf95c225c9,unmatched,
+UMa,1,VRSA MAIOR,assertion-sriccioli-astronomia-reformata-d17a6f46875e7d5e617f,candidate,17
+UMa,2,VRSA MAIOR,assertion-sriccioli-astronomia-reformata-539c9c68012083bd0880,candidate,18
+UMa,3,VRSA MAIOR,assertion-sriccioli-astronomia-reformata-5efde4065d8d0a751730,candidate,20
+UMa,4,VRSA MAIOR,assertion-sriccioli-astronomia-reformata-18a29985c27d6dd4d509,candidate,19
+UMa,5,VRSA MAIOR,assertion-sriccioli-astronomia-reformata-2eaf5b4e20364b25349c,strict,26
+UMa,6,VRSA MAIOR,assertion-sriccioli-astronomia-reformata-e1f3e940a59a2d99a6c0,strict,27
+UMa,7,VRSA MAIOR,assertion-sriccioli-astronomia-reformata-8c6a8b11a65899375571,strict,28
+UMa,8,VRSA MAIOR,assertion-sriccioli-astronomia-reformata-0a0456d355a967b00a26,strict,1
+UMa,9,VRSA MAIOR,assertion-sriccioli-astronomia-reformata-47b74e93d3a41fe5a815,strict,2
+UMa,10,VRSA MAIOR,assertion-sriccioli-astronomia-reformata-2f340f858be63cd39484,strict,3
+UMa,11,VRSA MAIOR,assertion-sriccioli-astronomia-reformata-bf97686c1c6de67a2c54,strict,4
+UMa,12,VRSA MAIOR,assertion-sriccioli-astronomia-reformata-1ad4c3a6c1d3abc6a30b,strict,5
+UMa,13,VRSA MAIOR,assertion-sriccioli-astronomia-reformata-88d03e51d207c9ccf028,strict,6
+UMa,14,VRSA MAIOR,assertion-sriccioli-astronomia-reformata-975242d4cf7b068fbe2c,strict,7
+UMa,15,VRSA MAIOR,assertion-sriccioli-astronomia-reformata-e23f00e55b6febcc64b9,strict,8
+UMa,16,VRSA MAIOR,assertion-sriccioli-astronomia-reformata-fdaf13693a5046a7988e,strict,9
+UMa,17,VRSA MAIOR,assertion-sriccioli-astronomia-reformata-a0a982174038c72afd69,strict,10
+UMa,18,VRSA MAIOR,assertion-sriccioli-astronomia-reformata-423cdcfcb9d81e4ee250,strict,11
+UMa,19,VRSA MAIOR,assertion-sriccioli-astronomia-reformata-48ae5b99b3a77055311f,strict,12
+UMa,20,VRSA MAIOR,assertion-sriccioli-astronomia-reformata-a5903b2a8b03dca8fe88,strict,13
+UMa,21,VRSA MAIOR,assertion-sriccioli-astronomia-reformata-e59debd5b8bd82bf5c19,strict,14
+UMa,22,VRSA MAIOR,assertion-sriccioli-astronomia-reformata-69e07208ce755f55e40d,strict,15
+UMa,23,VRSA MAIOR,assertion-sriccioli-astronomia-reformata-e784e8b0b9a73faf8796,strict,16
+UMa,24,VRSA MAIOR,assertion-sriccioli-astronomia-reformata-94f111d3adafbfff3dac,strict,21
+UMa,25,VRSA MAIOR,assertion-sriccioli-astronomia-reformata-c7ed4eb1a36459426799,strict,22
+UMa,26,VRSA MAIOR,assertion-sriccioli-astronomia-reformata-2c6269de76a815a1959f,strict,23
+UMa,27,VRSA MAIOR,assertion-sriccioli-astronomia-reformata-e971180dfdcbeb36e275,strict,24
+UMa,28,VRSA MAIOR,assertion-sriccioli-astronomia-reformata-1877a2d2e3a03504afad,strict,25
+UMa,29,VRSA MAIOR,assertion-sriccioli-astronomia-reformata-6eed44c5c4b823eb4059,strict,29
+UMa,30,VRSA MAIOR,assertion-sriccioli-astronomia-reformata-6f0f91a9cc85f13ff54c,unmatched,
+UMa,31,VRSA MAIOR,assertion-sriccioli-astronomia-reformata-6c74339af613cc8f5db1,unmatched,
+UMa,32,VRSA MAIOR,assertion-sriccioli-astronomia-reformata-354765ef93b1bd79db53,unmatched,
+UMa,33,VRSA MAIOR,assertion-sriccioli-astronomia-reformata-2d8c90b135d418ef3df3,unmatched,
+UMa,34,VRSA MAIOR,assertion-sriccioli-astronomia-reformata-f93f966cbbb58e94e03c,unmatched,
+UMa,35,VRSA MAIOR,assertion-sriccioli-astronomia-reformata-41f158c2dd989ce01d20,unmatched,
+UMa,36,VRSA MAIOR,assertion-sriccioli-astronomia-reformata-b1e828579996a39dbbfe,unmatched,
+UMa,37,VRSA MAIOR,assertion-sriccioli-astronomia-reformata-2b38cc650f406e5e99b1,unmatched,
+UMa,38,VRSA MAIOR,assertion-sriccioli-astronomia-reformata-ffe0c52b4c0cebdd1aa0,unmatched,
+UMa,39,VRSA MAIOR,assertion-sriccioli-astronomia-reformata-ebdd39324a9a2f296fdd,unmatched,
+UMa,40,VRSA MAIOR,assertion-sriccioli-astronomia-reformata-af8638d0de4a07df1085,unmatched,
+UMa,41,VRSA MAIOR,assertion-sriccioli-astronomia-reformata-c8dd8a54d0186f3581f3,unmatched,
+UMa,42,VRSA MAIOR,assertion-sriccioli-astronomia-reformata-dbdabe2c0f3f2da3d0f0,unmatched,
+UMa,43,VRSA MAIOR,assertion-sriccioli-astronomia-reformata-ad73b1bc451f91e8252d,unmatched,
+UMa,44,VRSA MAIOR,assertion-sriccioli-astronomia-reformata-6c19539fa121ee4c041b,unmatched,
+UMa,45,VRSA MAIOR,assertion-sriccioli-astronomia-reformata-e9b10e561cd0e8bc5dfd,unmatched,
+UMa,46,VRSA MAIOR,assertion-sriccioli-astronomia-reformata-d8768904c1a042bfb4d8,unmatched,
+UMa,47,VRSA MAIOR,assertion-sriccioli-astronomia-reformata-3c54e9c6d48b57ab464b,unmatched,
+UMa,48,VRSA MAIOR,assertion-sriccioli-astronomia-reformata-50f50bcc6dd3d506ad9d,unmatched,
+UMa,49,VRSA MAIOR,assertion-sriccioli-astronomia-reformata-064f8f96156dc30b0ec3,unmatched,
+UMa,50,VRSA MAIOR,assertion-sriccioli-astronomia-reformata-d0bfef0e715eb3386f85,unmatched,
+UMa,51,VRSA MAIOR,assertion-sriccioli-astronomia-reformata-4a20dd643da6714bab7d,unmatched,
+UMa,52,VRSA MAIOR,assertion-sriccioli-astronomia-reformata-51624bcfdf73b95aca2c,unmatched,
+UMa,53,VRSA MAIOR,assertion-sriccioli-astronomia-reformata-3fc716c4af5bc57bfb4f,unmatched,
+UMa,54,VRSA MAIOR,assertion-sriccioli-astronomia-reformata-dd7cfd6d38a4264699e9,unmatched,
+UMa,55,VRSA MAIOR,assertion-sriccioli-astronomia-reformata-562afb538dc6bbdad2a4,unmatched,
+UMa,56,VRSA MAIOR,assertion-sriccioli-astronomia-reformata-21edfb6de72eef6c4ae8,unmatched,
+Dra,1,DRACO,assertion-sriccioli-astronomia-reformata-84f81a224d778d543761,strict,5
+Dra,2,DRACO,assertion-sriccioli-astronomia-reformata-a79135bac5c9575b1918,strict,1
+Dra,3,DRACO,assertion-sriccioli-astronomia-reformata-2cb4392da904bfbc40c3,strict,2
+Dra,4,DRACO,assertion-sriccioli-astronomia-reformata-8c11025fe37c6a154e00,strict,3
+Dra,5,DRACO,assertion-sriccioli-astronomia-reformata-49e4decad74753815334,strict,4
+Dra,6,DRACO,assertion-sriccioli-astronomia-reformata-37307ed16b9d1c3c95d8,candidate,6
+Dra,7,DRACO,assertion-sriccioli-astronomia-reformata-ff36c35a129270caeaef,strict,7
+Dra,8,DRACO,assertion-sriccioli-astronomia-reformata-e1c39ca866dcd337f534,strict,8
+Dra,9,DRACO,assertion-sriccioli-astronomia-reformata-ccd4652b6f494d23f598,strict,9
+Dra,10,DRACO,assertion-sriccioli-astronomia-reformata-5b1c2eb75460c3fb7f74,strict,10
+Dra,11,DRACO,assertion-sriccioli-astronomia-reformata-94fc8f0cbd95d9b367b7,strict,11
+Dra,12,DRACO,assertion-sriccioli-astronomia-reformata-4d67ac039441a496f8ce,strict,12
+Dra,13,DRACO,assertion-sriccioli-astronomia-reformata-946cfb739972af90d5f1,strict,13
+Dra,14,DRACO,assertion-sriccioli-astronomia-reformata-b5ee6e4c5f9fd8929103,strict,14
+Dra,15,DRACO,assertion-sriccioli-astronomia-reformata-506bb8bf89ab38b13153,strict,15
+Dra,16,DRACO,assertion-sriccioli-astronomia-reformata-48ef1f651fe374d29386,strict,16
+Dra,17,DRACO,assertion-sriccioli-astronomia-reformata-85f40b56a37a2950d586,strict,17
+Dra,18,DRACO,assertion-sriccioli-astronomia-reformata-f505ee1013191af25364,strict,18
+Dra,19,DRACO,assertion-sriccioli-astronomia-reformata-9e2e4e5d8b86613279c7,strict,19
+Dra,20,DRACO,assertion-sriccioli-astronomia-reformata-91f939468c53b2d97ef4,strict,20
+Dra,21,DRACO,assertion-sriccioli-astronomia-reformata-097063ddb3d6c83f9cf0,strict,21
+Dra,22,DRACO,assertion-sriccioli-astronomia-reformata-edf1d258441d797f366e,strict,22
+Dra,23,DRACO,assertion-sriccioli-astronomia-reformata-d54d8f87d235b4828f83,strict,23
+Dra,24,DRACO,assertion-sriccioli-astronomia-reformata-8874a4926bc9cb28a27a,strict,24
+Dra,25,DRACO,assertion-sriccioli-astronomia-reformata-34771b4be939a40c34ee,candidate,25
+Dra,26,DRACO,assertion-sriccioli-astronomia-reformata-3a6685f8526bd29f0148,strict,26
+Dra,27,DRACO,assertion-sriccioli-astronomia-reformata-9bf66e80eb0a800f546e,strict,27
+Dra,28,DRACO,assertion-sriccioli-astronomia-reformata-dd9f9f797fbd8429f4d9,strict,28
+Dra,29,DRACO,assertion-sriccioli-astronomia-reformata-6551e524829c55d2781c,strict,29
+Dra,30,DRACO,assertion-sriccioli-astronomia-reformata-0dc53e7eac3f55b7e1f4,strict,30
+Dra,31,DRACO,assertion-sriccioli-astronomia-reformata-7884cb066c509e3f1f64,strict,31
+Dra,32,DRACO,assertion-sriccioli-astronomia-reformata-364645ea1d9fded45a8c,strict,32
+Cep,1,CEPHEVS,assertion-sriccioli-astronomia-reformata-c4ec737388200fe00100,strict,1
+Cep,2,CEPHEVS,assertion-sriccioli-astronomia-reformata-302f534242e435bf8e88,strict,2
+Cep,3,CEPHEVS,assertion-sriccioli-astronomia-reformata-7513ed47e0685c234a04,strict,3
+Cep,4,CEPHEVS,assertion-sriccioli-astronomia-reformata-2cc5e29edab8ffc08f92,strict,4
+Cep,5,CEPHEVS,assertion-sriccioli-astronomia-reformata-331b50c835930ba339e4,unmatched,
+Cep,6,CEPHEVS,assertion-sriccioli-astronomia-reformata-b3a84b0fb2f7b72d2206,unmatched,
+Cep,7,CEPHEVS,assertion-sriccioli-astronomia-reformata-f41fbc66dfc8a62036fa,unmatched,
+Cep,8,CEPHEVS,assertion-sriccioli-astronomia-reformata-cf98433ccdf9ad9d78cc,unmatched,
+Cep,9,CEPHEVS,assertion-sriccioli-astronomia-reformata-76f40a92b42f23938447,unmatched,
+Cep,10,CEPHEVS,assertion-sriccioli-astronomia-reformata-ab5210b9e5c6b3fcff3b,unmatched,
+Cep,11,CEPHEVS,assertion-sriccioli-astronomia-reformata-e62f5af48064809c8801,unmatched,
+Cep,12,CEPHEVS,assertion-sriccioli-astronomia-reformata-16366a6a946ce1365b79,unmatched,
+Boo,1,BOOTES,assertion-sriccioli-astronomia-reformata-05df8b65ef69ebf36e65,strict,15
+Boo,2,BOOTES,assertion-sriccioli-astronomia-reformata-5f5725f5d2914b01aea1,strict,5
+Boo,3,BOOTES,assertion-sriccioli-astronomia-reformata-e99adf32fdec23ec891f,strict,1
+Boo,4,BOOTES,assertion-sriccioli-astronomia-reformata-00f3d8c1d62135da1d81,strict,2
+Boo,5,BOOTES,assertion-sriccioli-astronomia-reformata-99cfa347db3314b7bf14,strict,3
+Boo,6,BOOTES,assertion-sriccioli-astronomia-reformata-240c8f672a5394f28ca1,candidate,4
+Boo,7,BOOTES,assertion-sriccioli-astronomia-reformata-e3d7b302a41911525cff,strict,6
+Boo,8,BOOTES,assertion-sriccioli-astronomia-reformata-d35265248eb04ea784f9,strict,7
+Boo,9,BOOTES,assertion-sriccioli-astronomia-reformata-64d03a10a7a5d6305244,strict,8
+Boo,10,BOOTES,assertion-sriccioli-astronomia-reformata-be7588777cccab755571,strict,9
+Boo,11,BOOTES,assertion-sriccioli-astronomia-reformata-0e3c7adbef1fe882c822,strict,10
+Boo,12,BOOTES,assertion-sriccioli-astronomia-reformata-4fbc0cfc87afe44208c3,strict,11
+Boo,13,BOOTES,assertion-sriccioli-astronomia-reformata-edc445c9ac69ecd7d869,candidate,12
+Boo,14,BOOTES,assertion-sriccioli-astronomia-reformata-c64537389312b47d90ee,candidate,13
+Boo,15,BOOTES,assertion-sriccioli-astronomia-reformata-fe7fbb1a7f2210b1d5a9,candidate,14
+Boo,16,BOOTES,assertion-sriccioli-astronomia-reformata-1f8e6c452a40e98cd550,strict,16
+Boo,17,BOOTES,assertion-sriccioli-astronomia-reformata-9c15157db8e799916e0e,strict,17
+Boo,18,BOOTES,assertion-sriccioli-astronomia-reformata-b2be0296edc276b27126,strict,18
+Boo,19,BOOTES,assertion-sriccioli-astronomia-reformata-fefee581a3ab337d07ee,unmatched,
+Boo,20,BOOTES,assertion-sriccioli-astronomia-reformata-42b92ddabc30ae9f959b,unmatched,
+Boo,21,BOOTES,assertion-sriccioli-astronomia-reformata-3762e7b4c7d7d5fff843,unmatched,
+Boo,22,BOOTES,assertion-sriccioli-astronomia-reformata-a58b6524b641d9df93bd,unmatched,
+Boo,23,BOOTES,assertion-sriccioli-astronomia-reformata-8c9c64caf8817505ee13,unmatched,
+Boo,24,BOOTES,assertion-sriccioli-astronomia-reformata-dc9b146900f06e63fd68,unmatched,
+Boo,25,BOOTES,assertion-sriccioli-astronomia-reformata-b807737641a407584f7a,unmatched,
+Boo,26,BOOTES,assertion-sriccioli-astronomia-reformata-9846425bba1229f73f11,unmatched,
+Boo,27,BOOTES,assertion-sriccioli-astronomia-reformata-5fcd454f1ab644e8237a,unmatched,
+Boo,28,BOOTES,assertion-sriccioli-astronomia-reformata-ff2437ee4842ffa0e47f,unmatched,
+Boo,29,BOOTES,assertion-sriccioli-astronomia-reformata-83577c431299cb2d4e08,unmatched,
+CrB,1,CORONA BOREA,assertion-sriccioli-astronomia-reformata-e799bff4c25d94882078,strict,1
+CrB,2,CORONA BOREA,assertion-sriccioli-astronomia-reformata-af0ec3671b5604f71f7b,strict,2
+CrB,3,CORONA BOREA,assertion-sriccioli-astronomia-reformata-eea88ab65419cee20ef2,strict,3
+CrB,4,CORONA BOREA,assertion-sriccioli-astronomia-reformata-e5dfa6d8f6efffc14146,strict,4
+CrB,5,CORONA BOREA,assertion-sriccioli-astronomia-reformata-8b0c0130435c0aa625b4,strict,5
+CrB,6,CORONA BOREA,assertion-sriccioli-astronomia-reformata-eb4b87b125ede559c10b,strict,6
+CrB,7,CORONA BOREA,assertion-sriccioli-astronomia-reformata-f245b443860c636e5c51,strict,7
+CrB,8,CORONA BOREA,assertion-sriccioli-astronomia-reformata-1482fe65611c75731926,strict,8
+Her,1,HERCVLES,assertion-sriccioli-astronomia-reformata-b751c46042550534f6cf,strict,1
+Her,2,HERCVLES,assertion-sriccioli-astronomia-reformata-b2589bd636b461e71aef,strict,2
+Her,3,HERCVLES,assertion-sriccioli-astronomia-reformata-8fe263470522a0b28502,strict,5
+Her,4,HERCVLES,assertion-sriccioli-astronomia-reformata-1ea8a0d819c1556b9930,strict,3
+Her,5,HERCVLES,assertion-sriccioli-astronomia-reformata-8eb0fc05ae684a3cd1e0,strict,4
+Her,6,HERCVLES,assertion-sriccioli-astronomia-reformata-5ede0d15b8b897f5854f,strict,6
+Her,7,HERCVLES,assertion-sriccioli-astronomia-reformata-b55519bd4a21f104d25d,strict,7
+Her,8,HERCVLES,assertion-sriccioli-astronomia-reformata-c2f1b7afc28dc6bb9a86,strict,8
+Her,9,HERCVLES,assertion-sriccioli-astronomia-reformata-614e774c20f2ce53a1fe,strict,9
+Her,10,HERCVLES,assertion-sriccioli-astronomia-reformata-393a92cf20611d50566b,strict,10
+Her,11,HERCVLES,assertion-sriccioli-astronomia-reformata-84e42c538947e5070e8d,strict,11
+Her,12,HERCVLES,assertion-sriccioli-astronomia-reformata-3beca289bae32036f976,strict,12
+Her,13,HERCVLES,assertion-sriccioli-astronomia-reformata-babd3ec3e9acbe4d8ea1,strict,13
+Her,14,HERCVLES,assertion-sriccioli-astronomia-reformata-16a12ea8d74e16aa8554,strict,14
+Her,15,HERCVLES,assertion-sriccioli-astronomia-reformata-76aaba3e58ef62011de0,strict,15
+Her,16,HERCVLES,assertion-sriccioli-astronomia-reformata-9815ba1d719778943270,strict,16
+Her,17,HERCVLES,assertion-sriccioli-astronomia-reformata-3aef42f8b7ebd9df6a5c,strict,17
+Her,18,HERCVLES,assertion-sriccioli-astronomia-reformata-d699224e7842ceedbd8f,strict,18
+Her,19,HERCVLES,assertion-sriccioli-astronomia-reformata-7fa75f169fa57d221238,strict,19
+Her,20,HERCVLES,assertion-sriccioli-astronomia-reformata-fa9e726d53d11949df25,strict,20
+Her,21,HERCVLES,assertion-sriccioli-astronomia-reformata-f8c162f3a2ca8caf0494,strict,21
+Her,22,HERCVLES,assertion-sriccioli-astronomia-reformata-63e3017e9084b1bc85c6,strict,22
+Her,23,HERCVLES,assertion-sriccioli-astronomia-reformata-e4064fc680ccc5e48039,strict,23
+Her,24,HERCVLES,assertion-sriccioli-astronomia-reformata-3dcabe38743dbb85b349,strict,24
+Her,25,HERCVLES,assertion-sriccioli-astronomia-reformata-ebfa85383d88419d817c,candidate,25
+Her,26,HERCVLES,assertion-sriccioli-astronomia-reformata-095ca5205e7c911f3fa4,strict,26
+Her,27,HERCVLES,assertion-sriccioli-astronomia-reformata-d664adf83238f8def1e4,strict,27
+Her,28,HERCVLES,assertion-sriccioli-astronomia-reformata-3745f494560eb5fb4384,strict,28
+Her,29,HERCVLES,assertion-sriccioli-astronomia-reformata-9ce211211b1d0ff8f373,unmatched,
+Her,30,HERCVLES,assertion-sriccioli-astronomia-reformata-53ef74f7c1cd01409bf6,unmatched,
+Her,31,HERCVLES,assertion-sriccioli-astronomia-reformata-a7b8864730f1bc5c059e,unmatched,
+Lyr,1,LYRA,assertion-sriccioli-astronomia-reformata-4f2e99fc213240db61e8,strict,1
+Lyr,2,LYRA,assertion-sriccioli-astronomia-reformata-530e4af9fbc2b7a6443a,strict,2
+Lyr,3,LYRA,assertion-sriccioli-astronomia-reformata-3c387df218e26b323c69,strict,3
+Lyr,4,LYRA,assertion-sriccioli-astronomia-reformata-4bdc0a33933f2a99fb40,candidate,4
+Lyr,5,LYRA,assertion-sriccioli-astronomia-reformata-4e4b9351cf95f6aedbc7,strict,5
+Lyr,6,LYRA,assertion-sriccioli-astronomia-reformata-062c79ce1d1c0565a77f,strict,6
+Lyr,7,LYRA,assertion-sriccioli-astronomia-reformata-2e908996d8a9976ef173,strict,7
+Lyr,8,LYRA,assertion-sriccioli-astronomia-reformata-9fea587492643de7b643,strict,8
+Lyr,9,LYRA,assertion-sriccioli-astronomia-reformata-2cf14216f04a2fb8fb63,strict,9
+Lyr,10,LYRA,assertion-sriccioli-astronomia-reformata-0f298ccfaa5b8b1e6e6f,strict,10
+Lyr,11,LYRA,assertion-sriccioli-astronomia-reformata-e05bc306cc6c00010ee8,strict,11
+Cyg,1,CYGNVS,assertion-sriccioli-astronomia-reformata-c6bc0940aef1fc10ddc7,strict,1
+Cyg,2,CYGNVS,assertion-sriccioli-astronomia-reformata-661141212cd720d7ba82,strict,4
+Cyg,3,CYGNVS,assertion-sriccioli-astronomia-reformata-44fddc125d4f4c4e2633,strict,5
+Cyg,4,CYGNVS,assertion-sriccioli-astronomia-reformata-5b63e6499bbd4837a6c8,strict,6
+Cyg,5,CYGNVS,assertion-sriccioli-astronomia-reformata-c4e202cdef43a794ee47,strict,10
+Cyg,6,CYGNVS,assertion-sriccioli-astronomia-reformata-1ba58e99ce41cadf4078,strict,2
+Cyg,7,CYGNVS,assertion-sriccioli-astronomia-reformata-5f426331107073c4f4d5,strict,3
+Cyg,8,CYGNVS,assertion-sriccioli-astronomia-reformata-93a0b208de23be9342bc,strict,7
+Cyg,9,CYGNVS,assertion-sriccioli-astronomia-reformata-04a266fd1176c829efd9,strict,8
+Cyg,10,CYGNVS,assertion-sriccioli-astronomia-reformata-a33fc287279dcf4e83a1,strict,9
+Cyg,11,CYGNVS,assertion-sriccioli-astronomia-reformata-9303a4fa3563d34f21ec,strict,11
+Cyg,12,CYGNVS,assertion-sriccioli-astronomia-reformata-31fd149c598422d0e66f,strict,12
+Cyg,13,CYGNVS,assertion-sriccioli-astronomia-reformata-7641c001dcb959224dd1,strict,13
+Cyg,14,CYGNVS,assertion-sriccioli-astronomia-reformata-db97e5b017bbaa119635,strict,14
+Cyg,15,CYGNVS,assertion-sriccioli-astronomia-reformata-b8502fd06de592cbca44,strict,15
+Cyg,16,CYGNVS,assertion-sriccioli-astronomia-reformata-a4ac86a3c4a2f0752b0f,strict,16
+Cyg,17,CYGNVS,assertion-sriccioli-astronomia-reformata-91c6d453054ffe526177,candidate,17
+Cyg,18,CYGNVS,assertion-sriccioli-astronomia-reformata-e7773dbf1e1b338840b4,candidate,18
+Cyg,19,CYGNVS,assertion-sriccioli-astronomia-reformata-3ae994ce62ff91faaaa7,unmatched,
+Cyg,20,CYGNVS,assertion-sriccioli-astronomia-reformata-c563797dc60af8bb3a46,unmatched,
+Cyg,21,CYGNVS,assertion-sriccioli-astronomia-reformata-d8352f07d151b2a426a5,unmatched,
+Cyg,22,CYGNVS,assertion-sriccioli-astronomia-reformata-4077e55d6c01cc60f7a6,unmatched,
+Cyg,23,CYGNVS,assertion-sriccioli-astronomia-reformata-8707bde58b97b699678b,unmatched,
+Cyg,24,CYGNVS,assertion-sriccioli-astronomia-reformata-77e1926f7b23a37d88ea,unmatched,
+Cyg,25,CYGNVS,assertion-sriccioli-astronomia-reformata-0de70a2ce1757a264361,candidate,19
+Cyg,26,CYGNVS,assertion-sriccioli-astronomia-reformata-481cbe9eaf3ac1b014fc,supplement,
+Cyg,27,CYGNVS,assertion-sriccioli-astronomia-reformata-e83e4d2feedc75a939be,unmatched,
+Cas,1,CASSIOPEIA,assertion-sriccioli-astronomia-reformata-cd66737b250797e81294,strict,12
+Cas,2,CASSIOPEIA,assertion-sriccioli-astronomia-reformata-6d38ca62a16c9d0b0eb2,strict,2
+Cas,3,CASSIOPEIA,assertion-sriccioli-astronomia-reformata-0268c506c7feaae00174,candidate,4
+Cas,4,CASSIOPEIA,assertion-sriccioli-astronomia-reformata-82395be0c666bb253d9f,strict,5
+Cas,5,CASSIOPEIA,assertion-sriccioli-astronomia-reformata-0cb62e59b717c62f70e8,strict,1
+Cas,6,CASSIOPEIA,assertion-sriccioli-astronomia-reformata-e86515ea8173dd2c5530,strict,3
+Cas,7,CASSIOPEIA,assertion-sriccioli-astronomia-reformata-cb211634df1b31ef140c,strict,6
+Cas,8,CASSIOPEIA,assertion-sriccioli-astronomia-reformata-2ad9352e97c890af0fa4,strict,7
+Cas,9,CASSIOPEIA,assertion-sriccioli-astronomia-reformata-711a4eed17eab2cfe207,strict,8
+Cas,10,CASSIOPEIA,assertion-sriccioli-astronomia-reformata-d48ef883d350247dac02,strict,9
+Cas,11,CASSIOPEIA,assertion-sriccioli-astronomia-reformata-ffa769a1b220bdb1f826,strict,10
+Cas,12,CASSIOPEIA,assertion-sriccioli-astronomia-reformata-832a41d8fab2669419ed,candidate,11
+Cas,13,CASSIOPEIA,assertion-sriccioli-astronomia-reformata-fbbdaa2f2e22f5aff864,strict,13
+Cas,14,CASSIOPEIA,assertion-sriccioli-astronomia-reformata-f4904ea663cc59cf3bf0,strict,14
+Cas,15,CASSIOPEIA,assertion-sriccioli-astronomia-reformata-c9d311c6caba8d706453,strict,15
+Cas,16,CASSIOPEIA,assertion-sriccioli-astronomia-reformata-605f8ca48cd6d6ad1964,strict,16
+Cas,17,CASSIOPEIA,assertion-sriccioli-astronomia-reformata-323305c3f1266fd849c6,strict,17
+Cas,18,CASSIOPEIA,assertion-sriccioli-astronomia-reformata-b0b7b65d039434067c63,supplement,
+Cas,19,CASSIOPEIA,assertion-sriccioli-astronomia-reformata-7f96748ec1ae35f25172,strict,18
+Cas,20,CASSIOPEIA,assertion-sriccioli-astronomia-reformata-d404315b992c78557a5e,strict,19
+Cas,21,CASSIOPEIA,assertion-sriccioli-astronomia-reformata-e46df3c82c188d411992,strict,20
+Cas,22,CASSIOPEIA,assertion-sriccioli-astronomia-reformata-727e29a034c78eb9e17c,strict,21
+Cas,23,CASSIOPEIA,assertion-sriccioli-astronomia-reformata-52ba9f5a7641778e2028,strict,22
+Cas,24,CASSIOPEIA,assertion-sriccioli-astronomia-reformata-4856183c5446e9a8da6d,strict,23
+Cas,25,CASSIOPEIA,assertion-sriccioli-astronomia-reformata-be39ca5bfd7aa6a6575e,strict,24
+Cas,26,CASSIOPEIA,assertion-sriccioli-astronomia-reformata-8e59e847cfa9f52edcbf,strict,25
+Cas,27,CASSIOPEIA,assertion-sriccioli-astronomia-reformata-b96d50b02a69dc5f66de,strict,26
+Cas,28,CASSIOPEIA,assertion-sriccioli-astronomia-reformata-856ea7ae6ca894f1fda6,unmatched,
+Cas,29,CASSIOPEIA,assertion-sriccioli-astronomia-reformata-53b144c8ffc734b38e00,unmatched,
+Cas,30,CASSIOPEIA,assertion-sriccioli-astronomia-reformata-e708746cc3b270773802,unmatched,
+Cas,31,CASSIOPEIA,assertion-sriccioli-astronomia-reformata-5b12f343a75b5e025f47,unmatched,
+Cas,32,CASSIOPEIA,assertion-sriccioli-astronomia-reformata-aa980696c42fc27a6f01,unmatched,
+Cas,33,CASSIOPEIA,assertion-sriccioli-astronomia-reformata-e4fe5cc34c486f2168c8,unmatched,
+Cas,34,CASSIOPEIA,assertion-sriccioli-astronomia-reformata-8aa334e1b49b8afc8490,unmatched,
+Cas,35,CASSIOPEIA,assertion-sriccioli-astronomia-reformata-66f5095ed6ba2f65ece8,unmatched,
+Cas,36,CASSIOPEIA,assertion-sriccioli-astronomia-reformata-4f3ea06835033ec6de8d,unmatched,
+Cas,37,CASSIOPEIA,assertion-sriccioli-astronomia-reformata-b31b5abc176ef12fc1ae,unmatched,
+Cas,38,CASSIOPEIA,assertion-sriccioli-astronomia-reformata-b18353d0eaf3c0ffa33e,unmatched,
+Cas,39,CASSIOPEIA,assertion-sriccioli-astronomia-reformata-43f648471405ddd07428,unmatched,
+Cas,40,CASSIOPEIA,assertion-sriccioli-astronomia-reformata-cc914ce53efe2a3e2cfe,unmatched,
+Cas,41,CASSIOPEIA,assertion-sriccioli-astronomia-reformata-530df609b7fb023c9ad5,unmatched,
+Cas,42,CASSIOPEIA,assertion-sriccioli-astronomia-reformata-41e0f15829196eb6371e,unmatched,
+Cas,43,CASSIOPEIA,assertion-sriccioli-astronomia-reformata-b5bf951f28d0f670f4e0,unmatched,
+Cas,44,CASSIOPEIA,assertion-sriccioli-astronomia-reformata-c5f6a4f181707b6bce69,unmatched,
+Cas,45,CASSIOPEIA,assertion-sriccioli-astronomia-reformata-e2fb585790ec9d6722c9,unmatched,
+Cas,46,CASSIOPEIA,assertion-sriccioli-astronomia-reformata-37fa019fd51a39c4b049,unmatched,
+Cas,47,CASSIOPEIA,assertion-sriccioli-astronomia-reformata-33ba1f6e96567f4721e2,unmatched,
+Per,1,PERSEVS,assertion-sriccioli-astronomia-reformata-3c09d2c00ab02933c5b5,strict,7
+Per,2,PERSEVS,assertion-sriccioli-astronomia-reformata-e2cbd01f5c37f0dbfede,reference,
+Per,3,PERSEVS,assertion-sriccioli-astronomia-reformata-ae9dcbad79f25c1d2f24,strict,12
+Per,4,PERSEVS,assertion-sriccioli-astronomia-reformata-1b8169246e1302c5b146,strict,1
+Per,5,PERSEVS,assertion-sriccioli-astronomia-reformata-aae3c83499f1b16db128,strict,2
+Per,6,PERSEVS,assertion-sriccioli-astronomia-reformata-e28ae7246e3b08d65553,strict,3
+Per,7,PERSEVS,assertion-sriccioli-astronomia-reformata-9c02ee325f01041371ee,strict,4
+Per,8,PERSEVS,assertion-sriccioli-astronomia-reformata-06d189af90853cd9f5a4,strict,5
+Per,9,PERSEVS,assertion-sriccioli-astronomia-reformata-6f68dcc4736713ab7af6,strict,6
+Per,10,PERSEVS,assertion-sriccioli-astronomia-reformata-be9c1777d67ec6dc6e19,strict,8
+Per,11,PERSEVS,assertion-sriccioli-astronomia-reformata-f25472311693b3b2bae0,strict,9
+Per,12,PERSEVS,assertion-sriccioli-astronomia-reformata-a4a0d4d1e5b1c54e01af,strict,10
+Per,13,PERSEVS,assertion-sriccioli-astronomia-reformata-4eb48f13c81b79301702,strict,11
+Per,14,PERSEVS,assertion-sriccioli-astronomia-reformata-50d4690d9ec2e537be6b,strict,13
+Per,15,PERSEVS,assertion-sriccioli-astronomia-reformata-38e72023657e3ef067e3,strict,14
+Per,16,PERSEVS,assertion-sriccioli-astronomia-reformata-a43f70f60f183efe6bee,strict,15
+Per,17,PERSEVS,assertion-sriccioli-astronomia-reformata-7392097c25b990d94c31,strict,16
+Per,18,PERSEVS,assertion-sriccioli-astronomia-reformata-10a9497052c463a8607a,strict,17
+Per,19,PERSEVS,assertion-sriccioli-astronomia-reformata-7533b7bcbdada969eaf0,strict,18
+Per,20,PERSEVS,assertion-sriccioli-astronomia-reformata-07c672a1d39a9254a897,strict,19
+Per,21,PERSEVS,assertion-sriccioli-astronomia-reformata-e84c9e486b710a6e3660,strict,20
+Per,22,PERSEVS,assertion-sriccioli-astronomia-reformata-95d7c94efce489b48eee,strict,21
+Per,23,PERSEVS,assertion-sriccioli-astronomia-reformata-f86ecd1e656637e78bb8,strict,22
+Per,24,PERSEVS,assertion-sriccioli-astronomia-reformata-b58c3fb1128b9d4b6e64,strict,23
+Per,25,PERSEVS,assertion-sriccioli-astronomia-reformata-7d9bfa92e96d5f559868,strict,24
+Per,26,PERSEVS,assertion-sriccioli-astronomia-reformata-1587828b0f3e95dcda74,candidate,25
+Per,27,PERSEVS,assertion-sriccioli-astronomia-reformata-8c690e250f3c3360f966,strict,26
+Per,28,PERSEVS,assertion-sriccioli-astronomia-reformata-4776314b6e7af95087b6,strict,27
+Per,29,PERSEVS,assertion-sriccioli-astronomia-reformata-a3067b8c57c6d535165f,strict,28
+Per,30,PERSEVS,assertion-sriccioli-astronomia-reformata-e592e7eabb0f26ccb13a,strict,29
+Per,31,PERSEVS,assertion-sriccioli-astronomia-reformata-7cbdeab7e43d75df9f21,unmatched,
+Per,32,PERSEVS,assertion-sriccioli-astronomia-reformata-ee8eafb555725781129d,unmatched,
+Per,33,PERSEVS,assertion-sriccioli-astronomia-reformata-9a281e65ef086533eeee,supplement,
+Per,34,PERSEVS,assertion-sriccioli-astronomia-reformata-11e7af8726cc64efc5ff,unmatched,
+Per,35,PERSEVS,assertion-sriccioli-astronomia-reformata-a7b639d476b5cd7d5c9e,unmatched,
+Per,36,PERSEVS,assertion-sriccioli-astronomia-reformata-6c8de0d63170419c7106,supplement,
+Per,37,PERSEVS,assertion-sriccioli-astronomia-reformata-d601183c8da55ecc82e0,unmatched,
+Aur,1,AVRIGA,assertion-sriccioli-astronomia-reformata-da0efb2bfacba092f70e,strict,3
+Aur,2,AVRIGA,assertion-sriccioli-astronomia-reformata-3a5436160573fc1b5c2d,strict,4
+Aur,3,AVRIGA,assertion-sriccioli-astronomia-reformata-33c43a6d9d819f065062,strict,1
+Aur,4,AVRIGA,assertion-sriccioli-astronomia-reformata-341b00856685b05f714f,strict,2
+Aur,5,AVRIGA,assertion-sriccioli-astronomia-reformata-0fcc25df53301652be0e,strict,5
+Aur,6,AVRIGA,assertion-sriccioli-astronomia-reformata-8943b281d5936c957414,supplement,
+Aur,7,AVRIGA,assertion-sriccioli-astronomia-reformata-a5ebeb16886460ed61ea,strict,6
+Aur,8,AVRIGA,assertion-sriccioli-astronomia-reformata-f1d908e0dc0532a364fc,strict,7
+Aur,9,AVRIGA,assertion-sriccioli-astronomia-reformata-8cfc5dd8f5d857913035,strict,8
+Aur,10,AVRIGA,assertion-sriccioli-astronomia-reformata-7a58a71d4b2dbff8fe5f,strict,9
+Aur,11,AVRIGA,assertion-sriccioli-astronomia-reformata-6fc6f825cc1e873fb3fa,unmatched,
+Aur,12,AVRIGA,assertion-sriccioli-astronomia-reformata-21d6d89463458dca4c60,unmatched,
+Aur,13,AVRIGA,assertion-sriccioli-astronomia-reformata-59865794c54a66e4c2e4,unmatched,
+Aur,14,AVRIGA,assertion-sriccioli-astronomia-reformata-1b3c2985c7e44814fbab,unmatched,
+Aur,15,AVRIGA,assertion-sriccioli-astronomia-reformata-b0372ed32e9c975bdc93,unmatched,
+Aur,16,AVRIGA,assertion-sriccioli-astronomia-reformata-f564dfd4375077f6efa9,unmatched,
+Aur,17,AVRIGA,assertion-sriccioli-astronomia-reformata-7ad3774171d6fe94d01f,unmatched,
+Aur,18,AVRIGA,assertion-sriccioli-astronomia-reformata-53d8ab6e637e543b722a,unmatched,
+Aur,19,AVRIGA,assertion-sriccioli-astronomia-reformata-ffa99c056eadcaf6691a,supplement,
+Aur,20,AVRIGA,assertion-sriccioli-astronomia-reformata-b32d9b0c5ee3e5dea0a8,unmatched,
+Aur,21,AVRIGA,assertion-sriccioli-astronomia-reformata-7134fb26f2108ba2975e,unmatched,
+Aur,22,AVRIGA,assertion-sriccioli-astronomia-reformata-a106f539b741f2ec4796,unmatched,
+Aur,23,AVRIGA,assertion-sriccioli-astronomia-reformata-664d13cf3e7e8e1807b8,unmatched,
+Aur,24,AVRIGA,assertion-sriccioli-astronomia-reformata-0a094347ccee62bfd0d9,unmatched,
+Aur,25,AVRIGA,assertion-sriccioli-astronomia-reformata-397a949a18d51e81796d,unmatched,
+Aur,26,AVRIGA,assertion-sriccioli-astronomia-reformata-2c01adeb4343c0b0e52a,unmatched,
+Aur,27,AVRIGA,assertion-sriccioli-astronomia-reformata-fa050beb770e2ebd2cbb,unmatched,
+Aur,28,AVRIGA,assertion-sriccioli-astronomia-reformata-ed37d583d5daf35458ee,unmatched,
+Aur,29,AVRIGA,assertion-sriccioli-astronomia-reformata-faec5bc7d739af2f89a7,unmatched,
+Oph,1,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-23b0a40fde699a7ebdce,strict,1
+Oph,2,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-4e14172063ae6d023aa2,strict,7
+Oph,3,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-e6a3b22f0f48b5190857,ambiguous,12
+Oph,4,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-da95744b33658f4249b1,ambiguous,13
+Oph,5,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-267b6f10d247e7c7a316,strict,2
+Oph,6,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-6ac07c53562d3e3f62ed,strict,3
+Oph,7,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-d85fb5a25539bad63cce,strict,4
+Oph,8,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-192cd27bdf54965d2fdc,strict,5
+Oph,9,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-5432e4c36a677286fa7e,strict,6
+Oph,10,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-5e63b8cc8441dfc25b7d,strict,8
+Oph,11,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-e0c7e5e8a1fbf5258745,strict,9
+Oph,12,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-3ef2fea37df989364a11,supplement,
+Oph,13,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-1bf5f2347fe092bb2218,strict,10
+Oph,14,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-01f404df8b06a22a37d4,strict,11
+Oph,15,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-b870582b549db78ff1d8,ambiguous,12
+Oph,16,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-d13432894e48c7589003,supplement,
+Oph,17,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-5dcd79243177bb6624dc,ambiguous,13
+Oph,18,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-c1a23a6fb1581e74d6f3,strict,14
+Oph,19,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-1ada07330b2d8264876a,strict,15
+Oph,20,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-cc813423e9a701400367,unmatched,
+Oph,21,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-7bad25348009ac9525b0,unmatched,
+Oph,22,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-14d7ea3340ac5ef9917f,unmatched,
+Oph,23,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-24c96d16270682085f2f,unmatched,
+Oph,24,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-1a261e0a7d6ec4a9ab5e,unmatched,
+Oph,25,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-fcfeedb9c1f9c7e626d3,unmatched,
+Oph,26,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-a7946866c2b00d27a5ca,unmatched,
+Oph,27,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-508fcd9ba8b5c03b2c9c,unmatched,
+Oph,28,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-fa5871394334b3cb6d0d,unmatched,
+Oph,29,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-a958161178b51c4b5cef,unmatched,
+Oph,30,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-fb15ebd74c4a2b1a4b43,unmatched,
+Oph,31,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-b76403b97e3796b8cb82,unmatched,
+Oph,32,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-a1e9ba43766bf0439068,unmatched,
+Oph,33,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-a4f6290041b5c699ff38,unmatched,
+Oph,34,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-1236e3b7de54de3513b1,unmatched,
+Oph,35,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-14b8cf63391335aee46a,unmatched,
+Oph,36,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-2d999210e17a3238bfe5,unmatched,
+Oph,37,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-d4849893826517334091,unmatched,
+Oph,38,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-ad2f13fda1a45e54d4f1,unmatched,
+Oph,39,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-ebc0c5f34917706eb62a,unmatched,
+Oph,40,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-5c8c1350006928bc7073,unmatched,
+Oph,41,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-4daea26f8451bf2dd0f0,unmatched,
+Oph,42,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-a15869ea64432577506a,unmatched,
+Oph,43,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-773099f8fec89c3b1617,unmatched,
+Oph,44,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-f13929be3147139535fc,unmatched,
+Oph,45,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-1c99c6481f081a98fd05,unmatched,
+Oph,46,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-803d900284c3fae8387a,unmatched,
+Oph,47,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-6d5baa7e1ddbab06c436,unmatched,
+Oph,48,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-7d8074ed42cbe35294d4,unmatched,
+Oph,49,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-4c6bf0e539adfcfb80e9,unmatched,
+Oph,50,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-ab0d0698f4810d85d317,unmatched,
+Oph,51,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-ad91951c36027f72ff81,unmatched,
+Oph,52,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-992b4553badced65c986,unmatched,
+Oph,53,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-95eb56836b7ca6477696,unmatched,
+Oph,54,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-b76064f40a025512f23d,unmatched,
+Oph,55,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-828ddd620ea8fb1ed69c,unmatched,
+Oph,56,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-04ec933af113365c36e0,unmatched,
+Oph,57,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-26ce4f4fcbca9da725f4,unmatched,
+Oph,58,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-8aa050cf795e1ab1def2,unmatched,
+Oph,59,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-718e474075103bd40f00,unmatched,
+Oph,60,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-a5ec63f3e3cf8668119b,unmatched,
+Oph,61,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-aec43f654e21e8be5520,unmatched,
+Oph,62,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-3768d866db0195486041,unmatched,
+Oph,63,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-994ff56080335d682d2e,unmatched,
+Oph,64,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-5620ad21f7ad475cf922,unmatched,
+Oph,65,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-ebdafbfbe9a7f357ea3d,unmatched,
+Oph,66,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-86c454e5abf6c542fdd4,unmatched,
+Oph,67,OPHIVCHVS,assertion-sriccioli-astronomia-reformata-9e0d5e762ccaf224c197,unmatched,
+Ser,1,SERPENS OPHIVCHI,assertion-sriccioli-astronomia-reformata-fb845adc9762a0a5836d,candidate,8
+Ser,2,SERPENS OPHIVCHI,assertion-sriccioli-astronomia-reformata-a04aea67ed46948e8a9c,strict,2
+Ser,3,SERPENS OPHIVCHI,assertion-sriccioli-astronomia-reformata-cfc4ea16bca847bebb49,strict,1
+Ser,4,SERPENS OPHIVCHI,assertion-sriccioli-astronomia-reformata-617134a125e899450bbb,strict,3
+Ser,5,SERPENS OPHIVCHI,assertion-sriccioli-astronomia-reformata-abccc7d8905037b5d74f,strict,4
+Ser,6,SERPENS OPHIVCHI,assertion-sriccioli-astronomia-reformata-bd6eace1e4ccb8067522,strict,5
+Ser,7,SERPENS OPHIVCHI,assertion-sriccioli-astronomia-reformata-2ab457ab320190b0d565,strict,6
+Ser,8,SERPENS OPHIVCHI,assertion-sriccioli-astronomia-reformata-28bbcbf1eb4b59f446b7,strict,7
+Ser,9,SERPENS OPHIVCHI,assertion-sriccioli-astronomia-reformata-3d5a2a42b110185e823d,strict,9
+Ser,10,SERPENS OPHIVCHI,assertion-sriccioli-astronomia-reformata-c2e926b6332b79c160c9,strict,10
+Ser,11,SERPENS OPHIVCHI,assertion-sriccioli-astronomia-reformata-ae1fd10f0ec61c689289,strict,11
+Ser,12,SERPENS OPHIVCHI,assertion-sriccioli-astronomia-reformata-d6cb61ca716a92939db2,supplement,
+Ser,13,SERPENS OPHIVCHI,assertion-sriccioli-astronomia-reformata-2ff7058c36891b298c5c,strict,12
+Ser,14,SERPENS OPHIVCHI,assertion-sriccioli-astronomia-reformata-459847f46786435b8eab,strict,13
+Ser,15,SERPENS OPHIVCHI,assertion-sriccioli-astronomia-reformata-ed83544964b9feeb5ced,unmatched,
+Ser,16,SERPENS OPHIVCHI,assertion-sriccioli-astronomia-reformata-53dac97637c536679017,unmatched,
+Ser,17,SERPENS OPHIVCHI,assertion-sriccioli-astronomia-reformata-a9197f5b638725802fca,unmatched,
+Ser,18,SERPENS OPHIVCHI,assertion-sriccioli-astronomia-reformata-590e4d860581c39e571d,unmatched,
+Ser,19,SERPENS OPHIVCHI,assertion-sriccioli-astronomia-reformata-3c03007871fa535dbf93,unmatched,
+Ser,20,SERPENS OPHIVCHI,assertion-sriccioli-astronomia-reformata-1afd38a99493e47906dc,unmatched,
+Ser,21,SERPENS OPHIVCHI,assertion-sriccioli-astronomia-reformata-65ace9d08a762330b2d5,unmatched,
+Ser,22,SERPENS OPHIVCHI,assertion-sriccioli-astronomia-reformata-1da425cb680dc7d40d9d,unmatched,
+Ser,23,SERPENS OPHIVCHI,assertion-sriccioli-astronomia-reformata-ea7f64c84f818d582867,unmatched,
+Ser,24,SERPENS OPHIVCHI,assertion-sriccioli-astronomia-reformata-71f6b4c5e3666100ff9f,unmatched,
+Ser,25,SERPENS OPHIVCHI,assertion-sriccioli-astronomia-reformata-cef8970484b7274b850d,unmatched,
+Ser,26,SERPENS OPHIVCHI,assertion-sriccioli-astronomia-reformata-f90674fa17c096fab946,unmatched,
+Ser,27,SERPENS OPHIVCHI,assertion-sriccioli-astronomia-reformata-3f5308dff94d3f0819a9,unmatched,
+Sge,1,SAGITTA,assertion-sriccioli-astronomia-reformata-42cff3ec74a5772b2bac,strict,1
+Sge,2,SAGITTA,assertion-sriccioli-astronomia-reformata-fc29ee818f802ae5d25a,strict,2
+Sge,3,SAGITTA,assertion-sriccioli-astronomia-reformata-0efafdb65a2ae1106531,strict,3
+Sge,4,SAGITTA,assertion-sriccioli-astronomia-reformata-0e7e04dc83c1cbabbcc6,strict,4
+Sge,5,SAGITTA,assertion-sriccioli-astronomia-reformata-4c70d1af073314cbcc77,strict,5
+Sge,6,SAGITTA,assertion-sriccioli-astronomia-reformata-f6674faf54cd94631753,unmatched,
+Sge,7,SAGITTA,assertion-sriccioli-astronomia-reformata-6a0fd8ff807d5771d74a,unmatched,
+Sge,8,SAGITTA,assertion-sriccioli-astronomia-reformata-8de300b43c1cbdf5f197,unmatched,
+Aql,1,AQVILA,assertion-sriccioli-astronomia-reformata-e2f4de2fd4d6db225d9c,strict,3
+Aql,2,AQVILA,assertion-sriccioli-astronomia-reformata-424b0236a8eaf600cbc9,strict,1
+Aql,3,AQVILA,assertion-sriccioli-astronomia-reformata-38ed7279525f1590d60d,strict,2
+Aql,4,AQVILA,assertion-sriccioli-astronomia-reformata-60228b8594eca77adbbf,strict,4
+Aql,5,AQVILA,assertion-sriccioli-astronomia-reformata-7e66b252ecc3653e860b,strict,5
+Aql,6,AQVILA,assertion-sriccioli-astronomia-reformata-8f5f277bf2a8f7a9f294,strict,6
+Aql,7,AQVILA,assertion-sriccioli-astronomia-reformata-8c67d649089236b875cb,strict,7
+Aql,8,AQVILA,assertion-sriccioli-astronomia-reformata-57dd96c89074282129ed,strict,8
+Aql,9,AQVILA,assertion-sriccioli-astronomia-reformata-2662a844b829297e991f,strict,9
+Aql,10,AQVILA,assertion-sriccioli-astronomia-reformata-a6c5e8401dd63aa1c06c,candidate,10
+Aql,11,AQVILA,assertion-sriccioli-astronomia-reformata-eeb53bdb9273e4509063,strict,11
+Aql,12,AQVILA,assertion-sriccioli-astronomia-reformata-62bb0d6f4c6329120932,candidate,12
+Atn,1,ANTINOVS,assertion-sriccioli-astronomia-reformata-f4b3724f73a4f1496f85,strict,1
+Atn,2,ANTINOVS,assertion-sriccioli-astronomia-reformata-af4f37974a88445951c5,strict,2
+Atn,3,ANTINOVS,assertion-sriccioli-astronomia-reformata-af5b408b295b2c3eef2a,strict,3
+Atn,4,ANTINOVS,assertion-sriccioli-astronomia-reformata-19f12a0080200e96fb88,unmatched,
+Atn,5,ANTINOVS,assertion-sriccioli-astronomia-reformata-66c946152a63cf322017,unmatched,
+Atn,6,ANTINOVS,assertion-sriccioli-astronomia-reformata-8a251ac7ef56310391ec,unmatched,
+Atn,7,ANTINOVS,assertion-sriccioli-astronomia-reformata-582e38093100997f31c1,unmatched,
+Del,1,DELPHINVS,assertion-sriccioli-astronomia-reformata-8d1be00d93f138456916,strict,1
+Del,2,DELPHINVS,assertion-sriccioli-astronomia-reformata-a8c0f66d601d89049260,strict,2
+Del,3,DELPHINVS,assertion-sriccioli-astronomia-reformata-abeb346e173ee1235235,strict,3
+Del,4,DELPHINVS,assertion-sriccioli-astronomia-reformata-9ac11e031f1e354a0566,strict,4
+Del,5,DELPHINVS,assertion-sriccioli-astronomia-reformata-47e2dd3e64981f2bbd6c,strict,5
+Del,6,DELPHINVS,assertion-sriccioli-astronomia-reformata-d37d61c947aba8beea72,strict,6
+Del,7,DELPHINVS,assertion-sriccioli-astronomia-reformata-1436a9c5d6a821425b7f,strict,7
+Del,8,DELPHINVS,assertion-sriccioli-astronomia-reformata-08e8bc92d94343b32e34,candidate,8
+Del,9,DELPHINVS,assertion-sriccioli-astronomia-reformata-c2c29d72d4f6d7895d9a,strict,9
+Del,10,DELPHINVS,assertion-sriccioli-astronomia-reformata-51ac7d5d2ae02c414a84,strict,10
+Equ,1,EQVVLEVS,assertion-sriccioli-astronomia-reformata-e3b215a1c4ccf105737f,strict,1
+Equ,2,EQVVLEVS,assertion-sriccioli-astronomia-reformata-00567160581380d2aeb7,strict,2
+Equ,3,EQVVLEVS,assertion-sriccioli-astronomia-reformata-6fc790c95e5e87e25e39,strict,3
+Equ,4,EQVVLEVS,assertion-sriccioli-astronomia-reformata-763c5095b87e4a643365,strict,4
+Peg,1,PEGASVS,assertion-sriccioli-astronomia-reformata-ab6642e6eebbac8cb655,strict,1
+Peg,2,PEGASVS,assertion-sriccioli-astronomia-reformata-e6f38423d197f694d499,strict,18
+Peg,3,PEGASVS,assertion-sriccioli-astronomia-reformata-7105030b2783c8cf544e,strict,17
+Peg,4,PEGASVS,assertion-sriccioli-astronomia-reformata-5d932d58faff6d87a0d8,strict,19
+Peg,5,PEGASVS,assertion-sriccioli-astronomia-reformata-4da97fd1bb534a3a6d32,reference,
+Peg,6,PEGASVS,assertion-sriccioli-astronomia-reformata-9b10418e5d1391c4e3bb,strict,2
+Peg,7,PEGASVS,assertion-sriccioli-astronomia-reformata-80118617bb9c88bea7cd,strict,3
+Peg,8,PEGASVS,assertion-sriccioli-astronomia-reformata-ab9d915d60110a22c819,strict,4
+Peg,9,PEGASVS,assertion-sriccioli-astronomia-reformata-ceab34d086f774290705,strict,5
+Peg,10,PEGASVS,assertion-sriccioli-astronomia-reformata-64d25497c45d73ec4b2d,strict,6
+Peg,11,PEGASVS,assertion-sriccioli-astronomia-reformata-1b0fca8ed06d93b306fc,strict,7
+Peg,12,PEGASVS,assertion-sriccioli-astronomia-reformata-81c960ee8b15e66b5ef1,strict,8
+Peg,13,PEGASVS,assertion-sriccioli-astronomia-reformata-a6508a7bd2979a9c4dc8,strict,9
+Peg,14,PEGASVS,assertion-sriccioli-astronomia-reformata-9f0154f777e62d91517e,strict,10
+Peg,15,PEGASVS,assertion-sriccioli-astronomia-reformata-51b02eda87b8164d4eff,strict,11
+Peg,16,PEGASVS,assertion-sriccioli-astronomia-reformata-fc9707d742507b31133c,strict,12
+Peg,17,PEGASVS,assertion-sriccioli-astronomia-reformata-2ad8aebc9a8600ede53c,strict,13
+Peg,18,PEGASVS,assertion-sriccioli-astronomia-reformata-6f112577e14d0771296c,strict,14
+Peg,19,PEGASVS,assertion-sriccioli-astronomia-reformata-94cfb90591179ee08165,strict,15
+Peg,20,PEGASVS,assertion-sriccioli-astronomia-reformata-e903e0186c9b5689d540,strict,16
+Peg,21,PEGASVS,assertion-sriccioli-astronomia-reformata-835c78a1f7f283515861,unmatched,
+Peg,22,PEGASVS,assertion-sriccioli-astronomia-reformata-ef47a86c47058e8716ae,unmatched,
+Peg,23,PEGASVS,assertion-sriccioli-astronomia-reformata-78af365a62718ceff82f,unmatched,
+Peg,24,PEGASVS,assertion-sriccioli-astronomia-reformata-ba662c711bba7a771d07,unmatched,
+Peg,25,PEGASVS,assertion-sriccioli-astronomia-reformata-b80c7dec15f4646a6c56,supplement,
+Peg,26,PEGASVS,assertion-sriccioli-astronomia-reformata-dc3636de523a5f56414b,supplement,
+And,1,ANDROMEDA,assertion-sriccioli-astronomia-reformata-04a113815dd22bfc8bbb,strict,1
+And,2,ANDROMEDA,assertion-sriccioli-astronomia-reformata-7086442f2e1a4ca89251,strict,13
+And,3,ANDROMEDA,assertion-sriccioli-astronomia-reformata-280f3a512a6744bf826e,strict,16
+And,4,ANDROMEDA,assertion-sriccioli-astronomia-reformata-c1a35c6601d671b6d7e9,strict,2
+And,5,ANDROMEDA,assertion-sriccioli-astronomia-reformata-f41395c4058574d69ce8,strict,3
+And,6,ANDROMEDA,assertion-sriccioli-astronomia-reformata-4490866dcc4095cd398e,strict,4
+And,7,ANDROMEDA,assertion-sriccioli-astronomia-reformata-19ddd1f77cbf75eb5347,strict,5
+And,8,ANDROMEDA,assertion-sriccioli-astronomia-reformata-03845a2405406db94fd9,strict,6
+And,9,ANDROMEDA,assertion-sriccioli-astronomia-reformata-420cbc7ef4cc46e102e5,strict,7
+And,10,ANDROMEDA,assertion-sriccioli-astronomia-reformata-c71eb7af070e6f03ea85,strict,8
+And,11,ANDROMEDA,assertion-sriccioli-astronomia-reformata-45474762433346742859,strict,9
+And,12,ANDROMEDA,assertion-sriccioli-astronomia-reformata-839bd4f9744cff7ec4fe,strict,10
+And,13,ANDROMEDA,assertion-sriccioli-astronomia-reformata-d018336f29c20f407080,candidate,11
+And,14,ANDROMEDA,assertion-sriccioli-astronomia-reformata-412bc34bc4a64cb34e5e,strict,12
+And,15,ANDROMEDA,assertion-sriccioli-astronomia-reformata-c093909e8317cddd9087,strict,14
+And,16,ANDROMEDA,assertion-sriccioli-astronomia-reformata-91b0db61dba755b52a4f,strict,15
+And,17,ANDROMEDA,assertion-sriccioli-astronomia-reformata-149143029f451b6c15ec,strict,17
+And,18,ANDROMEDA,assertion-sriccioli-astronomia-reformata-5e765665c47d3e25c533,strict,18
+And,19,ANDROMEDA,assertion-sriccioli-astronomia-reformata-e350117c9f6b3e82ea31,strict,19
+And,20,ANDROMEDA,assertion-sriccioli-astronomia-reformata-5e0c3db38a514a468a57,strict,20
+And,21,ANDROMEDA,assertion-sriccioli-astronomia-reformata-bb53e143f423decfb9fa,strict,21
+And,22,ANDROMEDA,assertion-sriccioli-astronomia-reformata-68e09c083cef02f5f836,strict,22
+And,23,ANDROMEDA,assertion-sriccioli-astronomia-reformata-674fbc84d0d8d64718c9,candidate,23
+And,24,ANDROMEDA,assertion-sriccioli-astronomia-reformata-f9ecaf688ca9a067b98e,unmatched,
+And,25,ANDROMEDA,assertion-sriccioli-astronomia-reformata-82c43550e8bac15c042c,unmatched,
+And,26,ANDROMEDA,assertion-sriccioli-astronomia-reformata-cf07fa21e98a1453b96a,unmatched,
+Tri,1,TRIANGVLVS,assertion-sriccioli-astronomia-reformata-a70e3630f49ad334ea24,strict,1
+Tri,2,TRIANGVLVS,assertion-sriccioli-astronomia-reformata-3af2def5a53280dda46a,strict,2
+Tri,3,TRIANGVLVS,assertion-sriccioli-astronomia-reformata-2a9df72211b23f03b74c,strict,3
+Tri,4,TRIANGVLVS,assertion-sriccioli-astronomia-reformata-f2c92c3ee98c94dfe8d1,strict,4
+Com,1,COMA BERENICES,assertion-sriccioli-astronomia-reformata-20d9b2eb56878883c858,strict,1
+Com,2,COMA BERENICES,assertion-sriccioli-astronomia-reformata-a5fe2de6ebc84d84424e,alternative,
+Com,3,COMA BERENICES,assertion-sriccioli-astronomia-reformata-cca9b9b91e286e46e293,candidate,2
+Com,4,COMA BERENICES,assertion-sriccioli-astronomia-reformata-13ac5e9b53f4a8d45d32,strict,3
+Com,5,COMA BERENICES,assertion-sriccioli-astronomia-reformata-050a0bc2df27588b6e9b,strict,4
+Com,6,COMA BERENICES,assertion-sriccioli-astronomia-reformata-16c93bc48b1eb3f0f8dd,strict,5
+Com,7,COMA BERENICES,assertion-sriccioli-astronomia-reformata-4d2861f99b43bba1ef70,strict,6
+Com,8,COMA BERENICES,assertion-sriccioli-astronomia-reformata-d4b086c6cef0db4f0d0f,strict,7
+Com,9,COMA BERENICES,assertion-sriccioli-astronomia-reformata-89b67a308b0ddf4df428,strict,8
+Com,10,COMA BERENICES,assertion-sriccioli-astronomia-reformata-f6d8c4575913024d1933,strict,9
+Com,11,COMA BERENICES,assertion-sriccioli-astronomia-reformata-c963b46d0b2ab5d33053,strict,10
+Com,12,COMA BERENICES,assertion-sriccioli-astronomia-reformata-20ed2baf81dd5098ec12,alternative,
+Com,13,COMA BERENICES,assertion-sriccioli-astronomia-reformata-9459fe38f9f414632e6d,strict,11
+Com,14,COMA BERENICES,assertion-sriccioli-astronomia-reformata-28338330b6ed83d36c59,strict,12
+Com,15,COMA BERENICES,assertion-sriccioli-astronomia-reformata-39b6eeb25c0b6a4a5662,strict,13
+Com,16,COMA BERENICES,assertion-sriccioli-astronomia-reformata-bb9fe9e8ecfac22da950,strict,14
+Cet,1,CETE,assertion-sriccioli-astronomia-reformata-adf167a1d8988966b96b,strict,2
+Cet,2,CETE,assertion-sriccioli-astronomia-reformata-577ea4a2d5cc1c3ef298,strict,14
+Cet,3,CETE,assertion-sriccioli-astronomia-reformata-2a3030f8a7212079858e,strict,17
+Cet,4,CETE,assertion-sriccioli-astronomia-reformata-2c492097b2117fe7211f,strict,18
+Cet,5,CETE,assertion-sriccioli-astronomia-reformata-1363f4d4151a033bf67d,strict,1
+Cet,6,CETE,assertion-sriccioli-astronomia-reformata-a901b8211c74a0b9671e,strict,3
+Cet,7,CETE,assertion-sriccioli-astronomia-reformata-54dba2a2c485a4838d51,strict,4
+Cet,8,CETE,assertion-sriccioli-astronomia-reformata-cc21aa1d874d20a6e1ee,strict,5
+Cet,9,CETE,assertion-sriccioli-astronomia-reformata-fab280d011f57f98923e,strict,6
+Cet,10,CETE,assertion-sriccioli-astronomia-reformata-f8e4438f478329f0c265,strict,7
+Cet,11,CETE,assertion-sriccioli-astronomia-reformata-6847ad0bc766a75f42c9,candidate,8
+Cet,12,CETE,assertion-sriccioli-astronomia-reformata-97fbc1b275e33fcb4f59,strict,9
+Cet,13,CETE,assertion-sriccioli-astronomia-reformata-0564c9854f35e6d7e39f,strict,10
+Cet,14,CETE,assertion-sriccioli-astronomia-reformata-b06f36e15ec634dfee35,strict,11
+Cet,15,CETE,assertion-sriccioli-astronomia-reformata-c6af05c54074d9474c78,strict,12
+Cet,16,CETE,assertion-sriccioli-astronomia-reformata-be16c136981a4cdc3879,strict,13
+Cet,17,CETE,assertion-sriccioli-astronomia-reformata-37f31f668c9659bb8008,strict,15
+Cet,18,CETE,assertion-sriccioli-astronomia-reformata-05c61632a5713302059c,strict,16
+Cet,19,CETE,assertion-sriccioli-astronomia-reformata-f964369a00b1395321dc,candidate,19
+Cet,20,CETE,assertion-sriccioli-astronomia-reformata-f714255eb179b710c83f,candidate,20
+Cet,21,CETE,assertion-sriccioli-astronomia-reformata-67cf1f34018a8b7beec6,strict,21
+Cet,22,CETE,assertion-sriccioli-astronomia-reformata-73bd1cda6bc2e1871adb,unmatched,
+Cet,23,CETE,assertion-sriccioli-astronomia-reformata-b7d64587cd30478438bf,unmatched,
+Cet,24,CETE,assertion-sriccioli-astronomia-reformata-279ea647151254e2136e,unmatched,
+Cet,25,CETE,assertion-sriccioli-astronomia-reformata-114a7a57b2bb0210ff1f,unmatched,
+Ori,1,ORION,assertion-sriccioli-astronomia-reformata-7df123a6d9ea56cca337,strict,1
+Ori,2,ORION,assertion-sriccioli-astronomia-reformata-bb696efa9c2649e3e86b,strict,4
+Ori,3,ORION,assertion-sriccioli-astronomia-reformata-9fac128a2a094a122941,strict,5
+Ori,4,ORION,assertion-sriccioli-astronomia-reformata-7bf21017618826d98073,strict,37
+Ori,5,ORION,assertion-sriccioli-astronomia-reformata-080681507daa8fa8e954,candidate,28
+Ori,6,ORION,assertion-sriccioli-astronomia-reformata-25e66212177596ac7b31,strict,29
+Ori,7,ORION,assertion-sriccioli-astronomia-reformata-9a15cba69081764cf242,candidate,30
+Ori,8,ORION,assertion-sriccioli-astronomia-reformata-3fc17b48296c25ddda53,strict,2
+Ori,9,ORION,assertion-sriccioli-astronomia-reformata-0f2714c25cf3ec78cd54,strict,3
+Ori,10,ORION,assertion-sriccioli-astronomia-reformata-60f58a105d5299d4e00d,strict,6
+Ori,11,ORION,assertion-sriccioli-astronomia-reformata-ee6474f4fc67ce63b154,strict,7
+Ori,12,ORION,assertion-sriccioli-astronomia-reformata-bf4bc51965f60cadd301,strict,8
+Ori,13,ORION,assertion-sriccioli-astronomia-reformata-9eba471f22d50707b3ca,strict,9
+Ori,14,ORION,assertion-sriccioli-astronomia-reformata-9fe36b646025e9b72d9c,strict,10
+Ori,15,ORION,assertion-sriccioli-astronomia-reformata-22b16ec2ae8cdd54d227,strict,11
+Ori,16,ORION,assertion-sriccioli-astronomia-reformata-828064c4fd107cf1955b,strict,12
+Ori,17,ORION,assertion-sriccioli-astronomia-reformata-0cba4cad98f0018a3afb,candidate,13
+Ori,18,ORION,assertion-sriccioli-astronomia-reformata-66533329c59e9ce7db4f,candidate,14
+Ori,19,ORION,assertion-sriccioli-astronomia-reformata-0eef1b6ee54ea43ec322,candidate,18
+Ori,20,ORION,assertion-sriccioli-astronomia-reformata-e474997f664b538c23f0,strict,19
+Ori,21,ORION,assertion-sriccioli-astronomia-reformata-929ef38db95abfca6b2b,strict,20
+Ori,22,ORION,assertion-sriccioli-astronomia-reformata-52b14e617a268eba2c7c,strict,21
+Ori,23,ORION,assertion-sriccioli-astronomia-reformata-68ec17b67b9168ef9235,strict,22
+Ori,24,ORION,assertion-sriccioli-astronomia-reformata-b0e042cdc627423315d2,strict,23
+Ori,25,ORION,assertion-sriccioli-astronomia-reformata-7174426a0a984ee98c96,strict,24
+Ori,26,ORION,assertion-sriccioli-astronomia-reformata-f2e968cd87a8481e0088,strict,25
+Ori,27,ORION,assertion-sriccioli-astronomia-reformata-f75915e419c274b9a9e8,strict,26
+Ori,28,ORION,assertion-sriccioli-astronomia-reformata-8ead5a525519b718cad5,strict,27
+Ori,29,ORION,assertion-sriccioli-astronomia-reformata-40e57897d6e51d7d09b5,strict,31
+Ori,30,ORION,assertion-sriccioli-astronomia-reformata-d310a6fed98398617f18,strict,32
+Ori,31,ORION,assertion-sriccioli-astronomia-reformata-3027e03aa3a5b2af4b3e,strict,33
+Ori,32,ORION,assertion-sriccioli-astronomia-reformata-a4d49fc830910509764a,strict,34
+Ori,33,ORION,assertion-sriccioli-astronomia-reformata-73a393d64bbe1df2e658,strict,35
+Ori,34,ORION,assertion-sriccioli-astronomia-reformata-bf69005229efd8bcbfc6,strict,36
+Ori,35,ORION,assertion-sriccioli-astronomia-reformata-1643ace97b58611ad2a8,strict,38
+Ori,36,ORION,assertion-sriccioli-astronomia-reformata-1882cc0213d60d79420f,strict,39
+Ori,37,ORION,assertion-sriccioli-astronomia-reformata-848505998746057bf552,strict,40
+Ori,38,ORION,assertion-sriccioli-astronomia-reformata-436d9160c42179a475e6,candidate,41
+Ori,39,ORION,assertion-sriccioli-astronomia-reformata-1ace20255f38f309449c,candidate,42
+Ori,40,ORION,assertion-sriccioli-astronomia-reformata-66522b8d329b46a97acf,unmatched,
+Ori,41,ORION,assertion-sriccioli-astronomia-reformata-22c39736c7a80c17f784,unmatched,
+Ori,42,ORION,assertion-sriccioli-astronomia-reformata-7eaa7948d62216ea6da3,unmatched,
+Ori,43,ORION,assertion-sriccioli-astronomia-reformata-c00bd414bd92e3480d1c,unmatched,
+Ori,44,ORION,assertion-sriccioli-astronomia-reformata-b1dcd1530a28fe2ffc72,unmatched,
+Ori,45,ORION,assertion-sriccioli-astronomia-reformata-b54c1ebaf19788c1cb19,unmatched,
+Ori,46,ORION,assertion-sriccioli-astronomia-reformata-c2c5e7955256321c2ba2,unmatched,
+Ori,47,ORION,assertion-sriccioli-astronomia-reformata-6b08110403bad73c3bf8,unmatched,
+Ori,48,ORION,assertion-sriccioli-astronomia-reformata-f500824f8c08bebc70f0,unmatched,
+Ori,49,ORION,assertion-sriccioli-astronomia-reformata-3c25855f9b75dd0b1579,unmatched,
+Ori,50,ORION,assertion-sriccioli-astronomia-reformata-fc27b8d34618b8a2f162,unmatched,
+Ori,51,ORION,assertion-sriccioli-astronomia-reformata-40a54f1c6230321a5247,unmatched,
+Ori,52,ORION,assertion-sriccioli-astronomia-reformata-7b087b6da0e764eae6a9,unmatched,
+Ori,53,ORION,assertion-sriccioli-astronomia-reformata-a3338df8b7bd357e378c,unmatched,
+Ori,54,ORION,assertion-sriccioli-astronomia-reformata-6504dcc774b75509ab30,unmatched,
+Ori,55,ORION,assertion-sriccioli-astronomia-reformata-612946f839d34a6d4e11,unmatched,
+Ori,56,ORION,assertion-sriccioli-astronomia-reformata-9e2af62b3bc5f0ae9e56,unmatched,
+Ori,57,ORION,assertion-sriccioli-astronomia-reformata-5133c2d0a34382a216c4,unmatched,
+Ori,58,ORION,assertion-sriccioli-astronomia-reformata-cdfcf3301b43a3c33671,unmatched,
+Ori,59,ORION,assertion-sriccioli-astronomia-reformata-72de4b640b5303e19d30,unmatched,
+Ori,60,ORION,assertion-sriccioli-astronomia-reformata-e30ce15b2a605d23d12c,strict,15
+Ori,61,ORION,assertion-sriccioli-astronomia-reformata-7c8fad80837e6d2ac6b5,candidate,16
+Ori,62,ORION,assertion-sriccioli-astronomia-reformata-cf97ee9f4630c9952bcd,candidate,17
+Eri,1,ERIDANVS,assertion-sriccioli-astronomia-reformata-5e94ef4a6a13523dd31f,strict,1
+Eri,2,ERIDANVS,assertion-sriccioli-astronomia-reformata-a27f4cba084651b93d76,strict,2
+Eri,3,ERIDANVS,assertion-sriccioli-astronomia-reformata-79d39200f879a7b431cb,strict,3
+Eri,4,ERIDANVS,assertion-sriccioli-astronomia-reformata-5affc6bb37e875942db7,strict,4
+Eri,5,ERIDANVS,assertion-sriccioli-astronomia-reformata-0f97cffdb358f7f0ce86,strict,5
+Eri,6,ERIDANVS,assertion-sriccioli-astronomia-reformata-c112192e74851c004edd,strict,6
+Eri,7,ERIDANVS,assertion-sriccioli-astronomia-reformata-f945c924e66348eb4bb6,strict,7
+Eri,8,ERIDANVS,assertion-sriccioli-astronomia-reformata-ea807c1ea411cbe3176f,strict,8
+Eri,9,ERIDANVS,assertion-sriccioli-astronomia-reformata-7bc272fbf5e281541c07,strict,9
+Eri,10,ERIDANVS,assertion-sriccioli-astronomia-reformata-8f915d3c63205c843320,strict,10
+Eri,11,ERIDANVS,assertion-sriccioli-astronomia-reformata-50d90e395227d949b4f6,unmatched,
+Eri,12,ERIDANVS,assertion-sriccioli-astronomia-reformata-2f9cb5638a17e07701e4,unmatched,
+Eri,13,ERIDANVS,assertion-sriccioli-astronomia-reformata-2f2228d00a48df41f0dd,unmatched,
+Eri,14,ERIDANVS,assertion-sriccioli-astronomia-reformata-635bc8b01f739194ca6c,unmatched,
+Eri,15,ERIDANVS,assertion-sriccioli-astronomia-reformata-11948ce4097a583831f0,unmatched,
+Eri,16,ERIDANVS,assertion-sriccioli-astronomia-reformata-34d497352a0c4feaaa0c,unmatched,
+Eri,17,ERIDANVS,assertion-sriccioli-astronomia-reformata-77365f2562272174c1f8,unmatched,
+Eri,18,ERIDANVS,assertion-sriccioli-astronomia-reformata-1317ce63dbbbf0a2e719,unmatched,
+Eri,19,ERIDANVS,assertion-sriccioli-astronomia-reformata-2c3d30a30932531e2c6e,unmatched,
+Eri,20,ERIDANVS,assertion-sriccioli-astronomia-reformata-30dd63ad48d7eb0ff6a9,unmatched,
+Eri,21,ERIDANVS,assertion-sriccioli-astronomia-reformata-fb8063fb2a1e6f3cf703,unmatched,
+Eri,22,ERIDANVS,assertion-sriccioli-astronomia-reformata-8c06ab497591e752e361,unmatched,
+Eri,23,ERIDANVS,assertion-sriccioli-astronomia-reformata-e7f6fca8df20cb89b648,unmatched,
+Eri,24,ERIDANVS,assertion-sriccioli-astronomia-reformata-39ba938bc07f886c7514,unmatched,
+Eri,25,ERIDANVS,assertion-sriccioli-astronomia-reformata-091f2cae283f2e85ce0e,unmatched,
+Eri,26,ERIDANVS,assertion-sriccioli-astronomia-reformata-ac143711798ec48c1b81,unmatched,
+Eri,27,ERIDANVS,assertion-sriccioli-astronomia-reformata-c24af728d74d6b9a9d1a,unmatched,
+Eri,28,ERIDANVS,assertion-sriccioli-astronomia-reformata-2d9ba445edad8a3667cd,unmatched,
+Eri,29,ERIDANVS,assertion-sriccioli-astronomia-reformata-301abf81ee9e40bca046,unmatched,
+Eri,30,ERIDANVS,assertion-sriccioli-astronomia-reformata-c15bb76cb847df90b4e1,unmatched,
+Eri,31,ERIDANVS,assertion-sriccioli-astronomia-reformata-dee6262312040aec1bb2,unmatched,
+Eri,32,ERIDANVS,assertion-sriccioli-astronomia-reformata-fb85dc9103a405e544b1,unmatched,
+Eri,33,ERIDANVS,assertion-sriccioli-astronomia-reformata-f7a7175f82f9a815d3d0,unmatched,
+Eri,34,ERIDANVS,assertion-sriccioli-astronomia-reformata-5900e733a0f8bc2e08b1,unmatched,
+Eri,35,ERIDANVS,assertion-sriccioli-astronomia-reformata-f237fc257e48b2fdb72e,unmatched,
+Eri,36,ERIDANVS,assertion-sriccioli-astronomia-reformata-3ce38600cea39bab7cdd,unmatched,
+Eri,37,ERIDANVS,assertion-sriccioli-astronomia-reformata-1046a1fa8dde908c0020,unmatched,
+Eri,38,ERIDANVS,assertion-sriccioli-astronomia-reformata-fae189e68b0e5f5fa7e7,unmatched,
+Eri,39,ERIDANVS,assertion-sriccioli-astronomia-reformata-2638c4e8131870b1a3f1,unmatched,
+Eri,40,ERIDANVS,assertion-sriccioli-astronomia-reformata-0a973c5a3d0b13d29f81,supplement,
+Lep,1,LEPVS,assertion-sriccioli-astronomia-reformata-67a123a69cd576552c75,candidate,8
+Lep,2,LEPVS,assertion-sriccioli-astronomia-reformata-4b8a6b6a8411c5775e07,strict,1
+Lep,3,LEPVS,assertion-sriccioli-astronomia-reformata-6e4b8f5de2e6a1dd9b86,strict,2
+Lep,4,LEPVS,assertion-sriccioli-astronomia-reformata-617715b22ec08509a777,strict,3
+Lep,5,LEPVS,assertion-sriccioli-astronomia-reformata-f959449ba81e801590c9,strict,4
+Lep,6,LEPVS,assertion-sriccioli-astronomia-reformata-4976b5a0a91428df9ed1,strict,5
+Lep,7,LEPVS,assertion-sriccioli-astronomia-reformata-9f259729bb9d1fc1c724,strict,6
+Lep,8,LEPVS,assertion-sriccioli-astronomia-reformata-3b9f010dcb08a7c0f98b,strict,7
+Lep,9,LEPVS,assertion-sriccioli-astronomia-reformata-dcbc0bd82fb0a7d39cc8,strict,9
+Lep,10,LEPVS,assertion-sriccioli-astronomia-reformata-056f1a8b156294ada775,strict,10
+Lep,11,LEPVS,assertion-sriccioli-astronomia-reformata-5cb256c8a078f8cf10bd,strict,11
+Lep,12,LEPVS,assertion-sriccioli-astronomia-reformata-5013e181b9eb36b2be44,strict,12
+Lep,13,LEPVS,assertion-sriccioli-astronomia-reformata-5f0551626d049fefdb3e,strict,13
+CMa,1,CANIS MAIOR,assertion-sriccioli-astronomia-reformata-7a2bf8ab7961612e4e8c,strict,1
+CMa,2,CANIS MAIOR,assertion-sriccioli-astronomia-reformata-7260988a696e14261903,strict,2
+CMa,3,CANIS MAIOR,assertion-sriccioli-astronomia-reformata-ac91c7702a3fdb1a3070,strict,3
+CMa,4,CANIS MAIOR,assertion-sriccioli-astronomia-reformata-eae0dce633e27a3bb3a7,strict,4
+CMa,5,CANIS MAIOR,assertion-sriccioli-astronomia-reformata-631c73e0367f834a0313,strict,5
+CMa,6,CANIS MAIOR,assertion-sriccioli-astronomia-reformata-19b3d1f8aa2f09eb0ac1,strict,6
+CMa,7,CANIS MAIOR,assertion-sriccioli-astronomia-reformata-5e39b0d3fa3171480159,strict,7
+CMa,8,CANIS MAIOR,assertion-sriccioli-astronomia-reformata-1f29fe32266e54c11adb,strict,8
+CMa,9,CANIS MAIOR,assertion-sriccioli-astronomia-reformata-a340ab0a8ee369ef73a5,strict,9
+CMa,10,CANIS MAIOR,assertion-sriccioli-astronomia-reformata-6e5f00190e62d49c25af,strict,10
+CMa,11,CANIS MAIOR,assertion-sriccioli-astronomia-reformata-f19b5257b1155a2567c4,strict,11
+CMa,12,CANIS MAIOR,assertion-sriccioli-astronomia-reformata-2c2d76a23a45c2231e56,strict,12
+CMa,13,CANIS MAIOR,assertion-sriccioli-astronomia-reformata-5f7e8b4832fae3a9a9e1,strict,13
+CMa,14,CANIS MAIOR,assertion-sriccioli-astronomia-reformata-aeeae187f45ac1871ee1,unmatched,
+CMa,15,CANIS MAIOR,assertion-sriccioli-astronomia-reformata-fbff32202e9ffc0e668a,unmatched,
+CMa,16,CANIS MAIOR,assertion-sriccioli-astronomia-reformata-1486e2695249004555f7,unmatched,
+CMa,17,CANIS MAIOR,assertion-sriccioli-astronomia-reformata-687f89ae8e0402889ad5,unmatched,
+CMa,18,CANIS MAIOR,assertion-sriccioli-astronomia-reformata-2a9b3ed6d90c5b237dc0,unmatched,
+CMa,19,CANIS MAIOR,assertion-sriccioli-astronomia-reformata-8f93b986a11dd2eda4fb,unmatched,
+CMa,20,CANIS MAIOR,assertion-sriccioli-astronomia-reformata-fa09f0231f2d29d69f40,unmatched,
+CMa,21,CANIS MAIOR,assertion-sriccioli-astronomia-reformata-fa6391f97e1fac0614d0,unmatched,
+CMa,22,CANIS MAIOR,assertion-sriccioli-astronomia-reformata-cbfba5ec0249a5ed5b11,unmatched,
+CMa,23,CANIS MAIOR,assertion-sriccioli-astronomia-reformata-42e3e8d746ec86160823,unmatched,
+CMa,24,CANIS MAIOR,assertion-sriccioli-astronomia-reformata-843688d88c1041335e7e,unmatched,
+CMa,25,CANIS MAIOR,assertion-sriccioli-astronomia-reformata-a4a84c5d2b29b06e73be,unmatched,
+CMa,26,CANIS MAIOR,assertion-sriccioli-astronomia-reformata-4a23f21a4f0e72a30e4a,unmatched,
+CMa,27,CANIS MAIOR,assertion-sriccioli-astronomia-reformata-2fc704efb6e2108eb4fb,unmatched,
+CMa,28,CANIS MAIOR,assertion-sriccioli-astronomia-reformata-34e13cb6db2b02137d71,unmatched,
+CMa,29,CANIS MAIOR,assertion-sriccioli-astronomia-reformata-bdb4d05d0930aaf2c2f6,unmatched,
+CMi,1,CANIS MINOR,assertion-sriccioli-astronomia-reformata-b319b24b7eafd1d81dcd,strict,2
+CMi,2,CANIS MINOR,assertion-sriccioli-astronomia-reformata-f12fddde198afa7ca2bb,strict,1
+CMi,3,CANIS MINOR,assertion-sriccioli-astronomia-reformata-30e342c97d2231ae90b2,unmatched,
+CMi,4,CANIS MINOR,assertion-sriccioli-astronomia-reformata-9810fafc30a95161f8d1,unmatched,
+CMi,5,CANIS MINOR,assertion-sriccioli-astronomia-reformata-40b5f837f5c04f2d2c7e,unmatched,
+Arg,1,ARGONAVIS,assertion-sriccioli-astronomia-reformata-7e750a8ecd6cb27493e9,strict,1
+Arg,2,ARGONAVIS,assertion-sriccioli-astronomia-reformata-5f2355babae8e3448935,strict,2
+Arg,3,ARGONAVIS,assertion-sriccioli-astronomia-reformata-7a805cd949e402921779,strict,3
+Arg,4,ARGONAVIS,assertion-sriccioli-astronomia-reformata-2a44e0094c5ba208ec49,unmatched,
+Arg,5,ARGONAVIS,assertion-sriccioli-astronomia-reformata-af10d66af04fc26138e3,unmatched,
+Arg,6,ARGONAVIS,assertion-sriccioli-astronomia-reformata-e34e6bc0873f0e6d2b07,unmatched,
+Arg,7,ARGONAVIS,assertion-sriccioli-astronomia-reformata-f8a7e8a06da9bd2c120a,unmatched,
+Arg,8,ARGONAVIS,assertion-sriccioli-astronomia-reformata-2a923dbb6bd8c1365d2c,unmatched,
+Arg,9,ARGONAVIS,assertion-sriccioli-astronomia-reformata-f01d9cefc90ddd463b3c,unmatched,
+Arg,10,ARGONAVIS,assertion-sriccioli-astronomia-reformata-6f45fc2e01606b07a01a,unmatched,
+Arg,11,ARGONAVIS,assertion-sriccioli-astronomia-reformata-f262e5e70122f68a3474,unmatched,
+Arg,12,ARGONAVIS,assertion-sriccioli-astronomia-reformata-b88a3d0c587c22b235a7,unmatched,
+Arg,13,ARGONAVIS,assertion-sriccioli-astronomia-reformata-4571db31821f6cc0ce39,unmatched,
+Arg,14,ARGONAVIS,assertion-sriccioli-astronomia-reformata-f72796ff3d6fdfe8e8b0,unmatched,
+Arg,15,ARGONAVIS,assertion-sriccioli-astronomia-reformata-394960ca7b606e61b161,unmatched,
+Arg,16,ARGONAVIS,assertion-sriccioli-astronomia-reformata-222ca2a3488ca66d1bd6,unmatched,
+Arg,17,ARGONAVIS,assertion-sriccioli-astronomia-reformata-3d46081aeb07b8b2b023,unmatched,
+Arg,18,ARGONAVIS,assertion-sriccioli-astronomia-reformata-28c29faeb1df3163a5a9,unmatched,
+Arg,19,ARGONAVIS,assertion-sriccioli-astronomia-reformata-69cfaa4b67090bbe78f4,unmatched,
+Arg,20,ARGONAVIS,assertion-sriccioli-astronomia-reformata-84ce29b00e600c642f60,unmatched,
+Arg,21,ARGONAVIS,assertion-sriccioli-astronomia-reformata-c034c7c7827c68c0d954,unmatched,
+Arg,22,ARGONAVIS,assertion-sriccioli-astronomia-reformata-114d171a92a4e2e4b9e0,unmatched,
+Arg,23,ARGONAVIS,assertion-sriccioli-astronomia-reformata-be6ed26774ed3c522e52,unmatched,
+Arg,24,ARGONAVIS,assertion-sriccioli-astronomia-reformata-3aca8a4dba929d8083ab,unmatched,
+Arg,25,ARGONAVIS,assertion-sriccioli-astronomia-reformata-c21b0b20e497ac0c7117,unmatched,
+Arg,26,ARGONAVIS,assertion-sriccioli-astronomia-reformata-15a7bc2712243b17d536,unmatched,
+Arg,27,ARGONAVIS,assertion-sriccioli-astronomia-reformata-f898017b0ed8aeea8095,unmatched,
+Arg,28,ARGONAVIS,assertion-sriccioli-astronomia-reformata-368d35a7bebf91f177a2,unmatched,
+Arg,29,ARGONAVIS,assertion-sriccioli-astronomia-reformata-530adc20e4335e173148,unmatched,
+Arg,30,ARGONAVIS,assertion-sriccioli-astronomia-reformata-7cf3f936b07779ae45ad,unmatched,
+Arg,31,ARGONAVIS,assertion-sriccioli-astronomia-reformata-2adb95701ec61940bc01,unmatched,
+Arg,32,ARGONAVIS,assertion-sriccioli-astronomia-reformata-6c4ad8ec4e9182b5f2a5,unmatched,
+Arg,33,ARGONAVIS,assertion-sriccioli-astronomia-reformata-057460cb370de5d5b19e,unmatched,
+Arg,34,ARGONAVIS,assertion-sriccioli-astronomia-reformata-c1e49ea9fd295fd61d82,unmatched,
+Arg,35,ARGONAVIS,assertion-sriccioli-astronomia-reformata-e629ac57d7e5573258c5,unmatched,
+Arg,36,ARGONAVIS,assertion-sriccioli-astronomia-reformata-4a53d36acda2b7797728,unmatched,
+Arg,37,ARGONAVIS,assertion-sriccioli-astronomia-reformata-e368ef271e9abe11ee84,unmatched,
+Arg,38,ARGONAVIS,assertion-sriccioli-astronomia-reformata-135e6eff8ce4a14bac92,alternative,
+Arg,39,ARGONAVIS,assertion-sriccioli-astronomia-reformata-f3bbf2b10382a5ed2355,unmatched,
+Arg,40,ARGONAVIS,assertion-sriccioli-astronomia-reformata-32995eb46a09bcfdbafa,unmatched,
+Arg,41,ARGONAVIS,assertion-sriccioli-astronomia-reformata-7522241dafb37175f3b5,alternative,
+Arg,42,ARGONAVIS,assertion-sriccioli-astronomia-reformata-96e6b468349b129d4e1e,unmatched,
+Arg,43,ARGONAVIS,assertion-sriccioli-astronomia-reformata-e3f4acc350fa58fc5e09,unmatched,
+Arg,44,ARGONAVIS,assertion-sriccioli-astronomia-reformata-28b8c24b41206e98d4c5,unmatched,
+Arg,45,ARGONAVIS,assertion-sriccioli-astronomia-reformata-4e0a0124318650d79026,unmatched,
+Arg,46,ARGONAVIS,assertion-sriccioli-astronomia-reformata-724bd41dc700b9282f9c,unmatched,
+Arg,47,ARGONAVIS,assertion-sriccioli-astronomia-reformata-799f3c66b77a2abc8810,unmatched,
+Arg,48,ARGONAVIS,assertion-sriccioli-astronomia-reformata-5d219565d69aa07c8cd6,unmatched,
+Arg,49,ARGONAVIS,assertion-sriccioli-astronomia-reformata-b6dee4fe7049955d3027,unmatched,
+Arg,50,ARGONAVIS,assertion-sriccioli-astronomia-reformata-8ba71d7fa4d004b3fc5c,alternative,
+Arg,51,ARGONAVIS,assertion-sriccioli-astronomia-reformata-d19b13ebbf19653547e0,unmatched,
+Arg,52,ARGONAVIS,assertion-sriccioli-astronomia-reformata-5b3f491163e3699f5d80,unmatched,
+Arg,53,ARGONAVIS,assertion-sriccioli-astronomia-reformata-6fc90749a79f6199b585,alternative,
+Arg,54,ARGONAVIS,assertion-sriccioli-astronomia-reformata-655ade5fe577a0eb2235,unmatched,
+Arg,55,ARGONAVIS,assertion-sriccioli-astronomia-reformata-2112046066dedc3c127c,alternative,
+Arg,56,ARGONAVIS,assertion-sriccioli-astronomia-reformata-5bca58b90f656df4e1cc,unmatched,
+Arg,57,ARGONAVIS,assertion-sriccioli-astronomia-reformata-79b1ef6d308feb26af36,alternative,
+Arg,58,ARGONAVIS,assertion-sriccioli-astronomia-reformata-f1b042b9e827c480cdd1,unmatched,
+Arg,59,ARGONAVIS,assertion-sriccioli-astronomia-reformata-2a857335f18d0dcc42d4,alternative,
+Arg,60,ARGONAVIS,assertion-sriccioli-astronomia-reformata-0d71db306a4af8658fa9,unmatched,
+Arg,61,ARGONAVIS,assertion-sriccioli-astronomia-reformata-b62c77016f3e9cddb293,alternative,
+Hya,1,HYDRA,assertion-sriccioli-astronomia-reformata-e8a835234d70cf650f6b,strict,11
+Hya,2,HYDRA,assertion-sriccioli-astronomia-reformata-d69fd97b5a1513ea417f,strict,1
+Hya,3,HYDRA,assertion-sriccioli-astronomia-reformata-dd5e3f853d0dbf4f1fa9,strict,2
+Hya,4,HYDRA,assertion-sriccioli-astronomia-reformata-07d612ddd477d8f63183,strict,3
+Hya,5,HYDRA,assertion-sriccioli-astronomia-reformata-9a03f154710e6ef0089d,strict,4
+Hya,6,HYDRA,assertion-sriccioli-astronomia-reformata-69f899c4d7529e361205,strict,5
+Hya,7,HYDRA,assertion-sriccioli-astronomia-reformata-6d4022c187ff97639c52,strict,6
+Hya,8,HYDRA,assertion-sriccioli-astronomia-reformata-ce59f7b1a736dfd07367,strict,7
+Hya,9,HYDRA,assertion-sriccioli-astronomia-reformata-e02f5cff6eb91cfe1a36,strict,8
+Hya,10,HYDRA,assertion-sriccioli-astronomia-reformata-ad3ba39635be557ae97c,strict,9
+Hya,11,HYDRA,assertion-sriccioli-astronomia-reformata-0f6b544c8221566339aa,strict,10
+Hya,12,HYDRA,assertion-sriccioli-astronomia-reformata-83a4d9df346dd966e98d,strict,12
+Hya,13,HYDRA,assertion-sriccioli-astronomia-reformata-61c32dde1aedafdce332,strict,13
+Hya,14,HYDRA,assertion-sriccioli-astronomia-reformata-813f0dcd882eb778019b,strict,14
+Hya,15,HYDRA,assertion-sriccioli-astronomia-reformata-15651c8b3a455c011fac,strict,15
+Hya,16,HYDRA,assertion-sriccioli-astronomia-reformata-87bfd294117f15d70c04,strict,16
+Hya,17,HYDRA,assertion-sriccioli-astronomia-reformata-16403c0e70692b182951,strict,17
+Hya,18,HYDRA,assertion-sriccioli-astronomia-reformata-727be3d73ceb02535e77,strict,18
+Hya,19,HYDRA,assertion-sriccioli-astronomia-reformata-97813c575adf5aad3a85,ambiguous,19
+Hya,20,HYDRA,assertion-sriccioli-astronomia-reformata-12cdcfba66f394063fd2,unmatched,
+Hya,21,HYDRA,assertion-sriccioli-astronomia-reformata-b7e53e19cb14c3ae3f08,unmatched,
+Hya,22,HYDRA,assertion-sriccioli-astronomia-reformata-ac96472ed5eac78ea3a6,unmatched,
+Hya,23,HYDRA,assertion-sriccioli-astronomia-reformata-eef2e7fa8dbde74c09e0,unmatched,
+Hya,24,HYDRA,assertion-sriccioli-astronomia-reformata-9a5828a2bbccfba5ebd3,ambiguous,19
+Hya,25,HYDRA,assertion-sriccioli-astronomia-reformata-2e651a59277ca44eca6d,unmatched,
+Hya,26,HYDRA,assertion-sriccioli-astronomia-reformata-8f77b63957b8f6decbe2,unmatched,
+Hya,27,HYDRA,assertion-sriccioli-astronomia-reformata-efbe09466a35c5a8d2e7,unmatched,
+Hya,28,HYDRA,assertion-sriccioli-astronomia-reformata-2fb17701c931b79e33cc,unmatched,
+Hya,29,HYDRA,assertion-sriccioli-astronomia-reformata-a4b814050346ae3fd426,unmatched,
+Hya,30,HYDRA,assertion-sriccioli-astronomia-reformata-7752616e005870984cfd,unmatched,
+Hya,31,HYDRA,assertion-sriccioli-astronomia-reformata-9aa7731dd76e0f1a7a17,unmatched,
+Hya,32,HYDRA,assertion-sriccioli-astronomia-reformata-31534714e70290669636,unmatched,
+Hya,33,HYDRA,assertion-sriccioli-astronomia-reformata-805b70f9ec7377df175d,alternative,
+Hya,34,HYDRA,assertion-sriccioli-astronomia-reformata-35f6b2553d366bafdf7a,unmatched,
+Hya,35,HYDRA,assertion-sriccioli-astronomia-reformata-c77bc07a7e544c2294bf,alternative,
+Crt,1,CRATER,assertion-sriccioli-astronomia-reformata-b6df1adba2c31458e283,strict,1
+Crt,2,CRATER,assertion-sriccioli-astronomia-reformata-5d61e3616617b96d8d7f,strict,2
+Crt,3,CRATER,assertion-sriccioli-astronomia-reformata-c8cd90b41947eeb32a44,strict,3
+Crt,4,CRATER,assertion-sriccioli-astronomia-reformata-3819f9f0c5148911db0a,unmatched,
+Crt,5,CRATER,assertion-sriccioli-astronomia-reformata-4bbb69937bb29b16d0ee,unmatched,
+Crt,6,CRATER,assertion-sriccioli-astronomia-reformata-2039f62aea1655595293,unmatched,
+Crt,7,CRATER,assertion-sriccioli-astronomia-reformata-0a458a93d818ad7eb219,unmatched,
+Crt,8,CRATER,assertion-sriccioli-astronomia-reformata-b1b7c31ce0840ff7bceb,unmatched,
+Crv,1,CORVVS,assertion-sriccioli-astronomia-reformata-5043786536f391de06b6,strict,1
+Crv,2,CORVVS,assertion-sriccioli-astronomia-reformata-b53caf0c050a004bc7ae,strict,2
+Crv,3,CORVVS,assertion-sriccioli-astronomia-reformata-489590974595328b83a0,strict,3
+Crv,4,CORVVS,assertion-sriccioli-astronomia-reformata-ba795f6732f603a63089,strict,4
+Crv,5,CORVVS,assertion-sriccioli-astronomia-reformata-854887911e684865be75,unmatched,
+Crv,6,CORVVS,assertion-sriccioli-astronomia-reformata-2f9cf6472d807a2a7415,unmatched,
+Crv,7,CORVVS,assertion-sriccioli-astronomia-reformata-abd49c1b88a2ecedc1ec,unmatched,
+Cen,1,CENTAVRVS,assertion-sriccioli-astronomia-reformata-aaa671524795e3c28978,outside,
+Cen,2,CENTAVRVS,assertion-sriccioli-astronomia-reformata-943a5caee0cbef3ef524,outside,
+Cen,3,CENTAVRVS,assertion-sriccioli-astronomia-reformata-2865cfa0d40436b2ff65,outside,
+Cen,4,CENTAVRVS,assertion-sriccioli-astronomia-reformata-58a4cd4075bc0bd2d169,outside,
+Cen,5,CENTAVRVS,assertion-sriccioli-astronomia-reformata-c85a122af1bd9e11f5a3,outside,
+Cen,6,CENTAVRVS,assertion-sriccioli-astronomia-reformata-65aa934ba4dff14ca84b,outside,
+Cen,7,CENTAVRVS,assertion-sriccioli-astronomia-reformata-aefeb0d4788a33dd2ef2,outside,
+Cen,8,CENTAVRVS,assertion-sriccioli-astronomia-reformata-a77118ff8b3e25877a86,outside,
+Cen,9,CENTAVRVS,assertion-sriccioli-astronomia-reformata-e79b4e6743d54247bf51,outside,
+Cen,10,CENTAVRVS,assertion-sriccioli-astronomia-reformata-565e94501d4f054fa67a,outside,
+Cen,11,CENTAVRVS,assertion-sriccioli-astronomia-reformata-8a82fe98105fc1eccb89,outside,
+Cen,12,CENTAVRVS,assertion-sriccioli-astronomia-reformata-0a5849f04ba76bad13bc,outside,
+Cen,13,CENTAVRVS,assertion-sriccioli-astronomia-reformata-74fe4c414b2339a71d72,outside,
+Cen,14,CENTAVRVS,assertion-sriccioli-astronomia-reformata-63187daecf4eb89efb18,outside,
+Cen,15,CENTAVRVS,assertion-sriccioli-astronomia-reformata-940cd76aa6698208da5c,outside,
+Cen,16,CENTAVRVS,assertion-sriccioli-astronomia-reformata-ef67038f40e66254b6a4,outside,
+Cen,17,CENTAVRVS,assertion-sriccioli-astronomia-reformata-8277783b77b22b557cef,outside,
+Cen,18,CENTAVRVS,assertion-sriccioli-astronomia-reformata-4bc5a36836ff47904aa7,outside,
+Cen,19,CENTAVRVS,assertion-sriccioli-astronomia-reformata-5f7784eff75bb095d408,outside,
+Cen,20,CENTAVRVS,assertion-sriccioli-astronomia-reformata-19c44267dedf4a1302d0,outside,
+Cen,21,CENTAVRVS,assertion-sriccioli-astronomia-reformata-36d4721a367242c7e729,outside,
+Cen,22,CENTAVRVS,assertion-sriccioli-astronomia-reformata-f36a1357172865959d98,outside,
+Cen,23,CENTAVRVS,assertion-sriccioli-astronomia-reformata-8955acf7b467d1984acf,outside,
+Cen,24,CENTAVRVS,assertion-sriccioli-astronomia-reformata-f87c19c109e9c12aed2f,outside,
+Cen,25,CENTAVRVS,assertion-sriccioli-astronomia-reformata-3d8af5d7e70d80ea12bf,outside,
+Cen,26,CENTAVRVS,assertion-sriccioli-astronomia-reformata-e6c57fd3db6d277b568b,alternative,
+Cen,27,CENTAVRVS,assertion-sriccioli-astronomia-reformata-f751a2bd5951a3d02f88,outside,
+Cen,28,CENTAVRVS,assertion-sriccioli-astronomia-reformata-005cd6917d4a9aaf482d,outside,
+Cen,29,CENTAVRVS,assertion-sriccioli-astronomia-reformata-0f5b5ec7bce021170257,outside,
+Cen,30,CENTAVRVS,assertion-sriccioli-astronomia-reformata-8a1e1b6ac83e14eb729e,outside,
+Cen,31,CENTAVRVS,assertion-sriccioli-astronomia-reformata-02fcebf6a4a39975af69,outside,
+Cen,32,CENTAVRVS,assertion-sriccioli-astronomia-reformata-d8e8bf64520645b84c6c,outside,
+Cen,33,CENTAVRVS,assertion-sriccioli-astronomia-reformata-c15c3d217b0ee354e134,outside,
+Cen,34,CENTAVRVS,assertion-sriccioli-astronomia-reformata-3efe306f6bcf4601d442,outside,
+Cen,35,CENTAVRVS,assertion-sriccioli-astronomia-reformata-4536168ad3b02a5b1c49,outside,
+Cen,36,CENTAVRVS,assertion-sriccioli-astronomia-reformata-d29dd1ff07136c9beffc,outside,
+Cen,37,CENTAVRVS,assertion-sriccioli-astronomia-reformata-fe9f6fc891ea79755a6a,outside,
+Cen,38,CENTAVRVS,assertion-sriccioli-astronomia-reformata-155cbe0d57e6601ee252,outside,
+Lup,1,LVPVS,assertion-sriccioli-astronomia-reformata-4bda778725ddbad81b1b,outside,
+Lup,2,LVPVS,assertion-sriccioli-astronomia-reformata-1f03ac936d3981f70561,outside,
+Lup,3,LVPVS,assertion-sriccioli-astronomia-reformata-4ee50e760a73b163cc69,outside,
+Lup,4,LVPVS,assertion-sriccioli-astronomia-reformata-dbc8cb5ca9369712ad3f,outside,
+Lup,5,LVPVS,assertion-sriccioli-astronomia-reformata-f8f461633535b57efe8d,outside,
+Lup,6,LVPVS,assertion-sriccioli-astronomia-reformata-2d1dc234cae84db03543,outside,
+Lup,7,LVPVS,assertion-sriccioli-astronomia-reformata-1ad773471b9a2ca54159,outside,
+Lup,8,LVPVS,assertion-sriccioli-astronomia-reformata-da9726937a57de91b666,outside,
+Lup,9,LVPVS,assertion-sriccioli-astronomia-reformata-b41c8a298a6fbd9c4f09,outside,
+Lup,10,LVPVS,assertion-sriccioli-astronomia-reformata-651254f9eb77fb64f324,outside,
+Lup,11,LVPVS,assertion-sriccioli-astronomia-reformata-71989d404bedd381c4f4,outside,
+Lup,12,LVPVS,assertion-sriccioli-astronomia-reformata-b5304b21807f3bfefd31,outside,
+Lup,13,LVPVS,assertion-sriccioli-astronomia-reformata-ed05078f1eb813753e24,outside,
+Lup,14,LVPVS,assertion-sriccioli-astronomia-reformata-0685fc5855c898462f5e,outside,
+Lup,15,LVPVS,assertion-sriccioli-astronomia-reformata-bc0abf5551540e77a7f0,outside,
+Lup,16,LVPVS,assertion-sriccioli-astronomia-reformata-50d0c0555a9ce7d8907d,outside,
+Lup,17,LVPVS,assertion-sriccioli-astronomia-reformata-149629540ee969eb2e7f,outside,
+Lup,18,LVPVS,assertion-sriccioli-astronomia-reformata-0b3f2e907ee9ae9a6402,outside,
+Lup,19,LVPVS,assertion-sriccioli-astronomia-reformata-09dbd3374631c416c761,outside,
+Ara,1,ARA,assertion-sriccioli-astronomia-reformata-bdbaa0ae8b62c44fa9d6,outside,
+Ara,2,ARA,assertion-sriccioli-astronomia-reformata-550b1f1e673f9990613b,outside,
+Ara,3,ARA,assertion-sriccioli-astronomia-reformata-0fa58bdd4ec8f58678bc,outside,
+Ara,4,ARA,assertion-sriccioli-astronomia-reformata-375cb155e4fc42a68d65,outside,
+Ara,5,ARA,assertion-sriccioli-astronomia-reformata-e29dbded4cdfebeb9623,alternative,
+Ara,6,ARA,assertion-sriccioli-astronomia-reformata-461a1ee2d1b6411cce5c,outside,
+Ara,7,ARA,assertion-sriccioli-astronomia-reformata-2b616ca5d74577601645,outside,
+Ara,8,ARA,assertion-sriccioli-astronomia-reformata-65954a383a59571105ab,outside,
+Ara,9,ARA,assertion-sriccioli-astronomia-reformata-3bb9cbe35bd796fae1f5,alternative,
+CrA,1,CORONA AVSTRALIS,assertion-sriccioli-astronomia-reformata-0ecbaa4266f99996b550,outside,
+CrA,2,CORONA AVSTRALIS,assertion-sriccioli-astronomia-reformata-420efb543457e0b06197,alternative,
+CrA,3,CORONA AVSTRALIS,assertion-sriccioli-astronomia-reformata-b86d4e75870420544026,outside,
+CrA,4,CORONA AVSTRALIS,assertion-sriccioli-astronomia-reformata-b444abc9f4482cf9b37a,outside,
+CrA,5,CORONA AVSTRALIS,assertion-sriccioli-astronomia-reformata-06d8a5f1dcd22c5852e9,outside,
+CrA,6,CORONA AVSTRALIS,assertion-sriccioli-astronomia-reformata-bd3a51d6788c8afeda09,outside,
+CrA,7,CORONA AVSTRALIS,assertion-sriccioli-astronomia-reformata-c651214f08b4352af16d,outside,
+CrA,8,CORONA AVSTRALIS,assertion-sriccioli-astronomia-reformata-e190812042438fb70571,outside,
+CrA,9,CORONA AVSTRALIS,assertion-sriccioli-astronomia-reformata-1d3fcbd5b0593a980fd6,outside,
+CrA,10,CORONA AVSTRALIS,assertion-sriccioli-astronomia-reformata-8b7d48cf433e97d2ac8c,outside,
+CrA,11,CORONA AVSTRALIS,assertion-sriccioli-astronomia-reformata-cef774d2b911c546c3af,outside,
+CrA,12,CORONA AVSTRALIS,assertion-sriccioli-astronomia-reformata-aee238e314cd561a76e7,outside,
+CrA,13,CORONA AVSTRALIS,assertion-sriccioli-astronomia-reformata-52a30782433bf0889b90,outside,
+CrA,14,CORONA AVSTRALIS,assertion-sriccioli-astronomia-reformata-ac54ad815a3045944108,outside,
+PsA,1,PISCIS NOTIVS,assertion-sriccioli-astronomia-reformata-b772885aedad57e4e24a,outside,
+PsA,2,PISCIS NOTIVS,assertion-sriccioli-astronomia-reformata-2d7d1dd6feb7d071dea8,outside,
+PsA,3,PISCIS NOTIVS,assertion-sriccioli-astronomia-reformata-883ef70ef4eb0695fe5b,outside,
+PsA,4,PISCIS NOTIVS,assertion-sriccioli-astronomia-reformata-1b25228ebb3acfc45d67,outside,
+PsA,5,PISCIS NOTIVS,assertion-sriccioli-astronomia-reformata-996f1e280b77d5498af0,outside,
+PsA,6,PISCIS NOTIVS,assertion-sriccioli-astronomia-reformata-5c9b4fb63746994cc5d9,outside,
+PsA,7,PISCIS NOTIVS,assertion-sriccioli-astronomia-reformata-2cba2221327a8ed940dd,outside,
+PsA,8,PISCIS NOTIVS,assertion-sriccioli-astronomia-reformata-21b4544f2f6c4b49cccb,outside,
+PsA,9,PISCIS NOTIVS,assertion-sriccioli-astronomia-reformata-9c1207417457ce73390d,outside,
+PsA,10,PISCIS NOTIVS,assertion-sriccioli-astronomia-reformata-7da36523da9b1cfbee93,outside,
+PsA,11,PISCIS NOTIVS,assertion-sriccioli-astronomia-reformata-ca3f95ea3180384453c2,outside,
+PsA,12,PISCIS NOTIVS,assertion-sriccioli-astronomia-reformata-2497e9f439dca1ad2e88,outside,
+PsA,13,PISCIS NOTIVS,assertion-sriccioli-astronomia-reformata-e243e23dbc7ffe7722a9,outside,
+PsA,14,PISCIS NOTIVS,assertion-sriccioli-astronomia-reformata-ccce92938aaa4a5ad215,outside,
+PsA,15,PISCIS NOTIVS,assertion-sriccioli-astronomia-reformata-92045eee347a3a3ecb41,outside,
+PsA,16,PISCIS NOTIVS,assertion-sriccioli-astronomia-reformata-740ee4079acad2195a17,outside,
+PsA,17,PISCIS NOTIVS,assertion-sriccioli-astronomia-reformata-12881797a73879ce4660,outside,
+Gru,1,GRVS,assertion-sriccioli-astronomia-reformata-e330d79d687e630bf416,outside,
+Gru,2,GRVS,assertion-sriccioli-astronomia-reformata-a7b9bff3f0014e02d645,outside,
+Gru,3,GRVS,assertion-sriccioli-astronomia-reformata-295ba5f3fa62a46763ac,outside,
+Gru,4,GRVS,assertion-sriccioli-astronomia-reformata-af6f831ae1453f5e9847,outside,
+Gru,5,GRVS,assertion-sriccioli-astronomia-reformata-73896031db7f3c5449e5,outside,
+Gru,6,GRVS,assertion-sriccioli-astronomia-reformata-0337e7eaf64ccdc6e489,outside,
+Gru,7,GRVS,assertion-sriccioli-astronomia-reformata-3afdf4a0e4553ed4322f,outside,
+Gru,8,GRVS,assertion-sriccioli-astronomia-reformata-d98d15694b46e8e608c4,outside,
+Gru,9,GRVS,assertion-sriccioli-astronomia-reformata-63d508baa0b7ac870587,outside,
+Gru,10,GRVS,assertion-sriccioli-astronomia-reformata-e07642a0348fc04fc3bb,outside,
+Gru,11,GRVS,assertion-sriccioli-astronomia-reformata-111e2203a60b1813e621,outside,
+Gru,12,GRVS,assertion-sriccioli-astronomia-reformata-b8620365f3ed440868fd,outside,
+Gru,13,GRVS,assertion-sriccioli-astronomia-reformata-0d063124ecd78dd10a30,outside,
+Phe,1,PHOENIX,assertion-sriccioli-astronomia-reformata-cfbf4c603f3a17d80679,outside,
+Phe,2,PHOENIX,assertion-sriccioli-astronomia-reformata-1fdd1bd139f77a8fe532,outside,
+Phe,3,PHOENIX,assertion-sriccioli-astronomia-reformata-2bafa4ecb0ddf02f2bf7,outside,
+Phe,4,PHOENIX,assertion-sriccioli-astronomia-reformata-cb0fd386104a4afc73f5,outside,
+Phe,5,PHOENIX,assertion-sriccioli-astronomia-reformata-bce2e81e4abf53bd58e1,outside,
+Phe,6,PHOENIX,assertion-sriccioli-astronomia-reformata-6865aed40f343d2b2e01,outside,
+Phe,7,PHOENIX,assertion-sriccioli-astronomia-reformata-f9d6fb603e2bdad7b72c,outside,
+Phe,8,PHOENIX,assertion-sriccioli-astronomia-reformata-edf773f86e789473cbbc,outside,
+Phe,9,PHOENIX,assertion-sriccioli-astronomia-reformata-9b95a518cc770704f8be,outside,
+Phe,10,PHOENIX,assertion-sriccioli-astronomia-reformata-fa7356a14f27209c4baa,outside,
+Phe,11,PHOENIX,assertion-sriccioli-astronomia-reformata-0e04ebb1f26698a64a22,outside,
+Phe,12,PHOENIX,assertion-sriccioli-astronomia-reformata-7e08285152546a660cde,outside,
+Phe,13,PHOENIX,assertion-sriccioli-astronomia-reformata-5c4d9cbe180bb52c465f,outside,
+Phe,14,PHOENIX,assertion-sriccioli-astronomia-reformata-d007242ac2adb457b379,outside,
+Phe,15,PHOENIX,assertion-sriccioli-astronomia-reformata-561a43858df2ecad2156,outside,
+Ind,1,INDVS,assertion-sriccioli-astronomia-reformata-61b2e0d58862817dfade,outside,
+Ind,2,INDVS,assertion-sriccioli-astronomia-reformata-37c1bd02b960be7d7d37,outside,
+Ind,3,INDVS,assertion-sriccioli-astronomia-reformata-49910df7ef3f0138371d,outside,
+Ind,4,INDVS,assertion-sriccioli-astronomia-reformata-d595d53b2b421cb8af29,outside,
+Ind,5,INDVS,assertion-sriccioli-astronomia-reformata-0f875b8eda6dfc628c04,outside,
+Ind,6,INDVS,assertion-sriccioli-astronomia-reformata-b8e3775f31e3f48bfd07,outside,
+Ind,7,INDVS,assertion-sriccioli-astronomia-reformata-e0be181772b79a23cda7,outside,
+Ind,8,INDVS,assertion-sriccioli-astronomia-reformata-0f6862f0d9eeb2c70432,outside,
+Ind,9,INDVS,assertion-sriccioli-astronomia-reformata-01d35f736cc27103c210,outside,
+Ind,10,INDVS,assertion-sriccioli-astronomia-reformata-5b7fca7fea5e3f771c50,outside,
+Ind,11,INDVS,assertion-sriccioli-astronomia-reformata-0fa6cbc6b1982683c2fc,outside,
+Ind,12,INDVS,assertion-sriccioli-astronomia-reformata-714560f7a407c830f1d1,outside,
+Pav,1,PAVO,assertion-sriccioli-astronomia-reformata-56a337e4dc0edbd2adfb,outside,
+Pav,2,PAVO,assertion-sriccioli-astronomia-reformata-cead40d405e33512f082,outside,
+Pav,3,PAVO,assertion-sriccioli-astronomia-reformata-f35b3e532dc58c121fce,outside,
+Pav,4,PAVO,assertion-sriccioli-astronomia-reformata-3da8a36c165749a22baf,outside,
+Pav,5,PAVO,assertion-sriccioli-astronomia-reformata-9135fc97b516d3dcfae1,outside,
+Pav,6,PAVO,assertion-sriccioli-astronomia-reformata-6665f13fda3431d50bfd,outside,
+Pav,7,PAVO,assertion-sriccioli-astronomia-reformata-ad3f811ca2b618f32dea,outside,
+Pav,8,PAVO,assertion-sriccioli-astronomia-reformata-e0e611e943afa11ccfc9,outside,
+Pav,9,PAVO,assertion-sriccioli-astronomia-reformata-ef5e0428df624b2f068b,outside,
+Pav,10,PAVO,assertion-sriccioli-astronomia-reformata-3c538058a0093c1a8cd6,outside,
+Pav,11,PAVO,assertion-sriccioli-astronomia-reformata-334a22e22b2c477cec1b,outside,
+Pav,12,PAVO,assertion-sriccioli-astronomia-reformata-a2a0c8af7cdfd4adc7cd,outside,
+Pav,13,PAVO,assertion-sriccioli-astronomia-reformata-a1d541dc8c02183b5e70,outside,
+Pav,14,PAVO,assertion-sriccioli-astronomia-reformata-afc2d4976c18753543ca,outside,
+Pav,15,PAVO,assertion-sriccioli-astronomia-reformata-a1b6a2e44d0982c3979e,outside,
+Pav,16,PAVO,assertion-sriccioli-astronomia-reformata-1008f8e20f7f27f79f12,outside,
+Pav,17,PAVO,assertion-sriccioli-astronomia-reformata-dc34843df7edf2a92e91,outside,
+Pav,18,PAVO,assertion-sriccioli-astronomia-reformata-6c43b8c6da7f0a53f7d4,outside,
+Pav,19,PAVO,assertion-sriccioli-astronomia-reformata-2054a3d449c38e786199,outside,
+Pav,20,PAVO,assertion-sriccioli-astronomia-reformata-a9dd51f660f722d8130b,outside,
+Pav,21,PAVO,assertion-sriccioli-astronomia-reformata-0d50e348607196553420,outside,
+Pav,22,PAVO,assertion-sriccioli-astronomia-reformata-76b6328bae3b45d8422e,outside,
+Pav,23,PAVO,assertion-sriccioli-astronomia-reformata-bef9927eda8fb4ed7573,outside,
+Aps,1,APVS,assertion-sriccioli-astronomia-reformata-b39fbaa2d664d3500c1d,outside,
+Aps,2,APVS,assertion-sriccioli-astronomia-reformata-f37b45d6063617a09392,outside,
+Aps,3,APVS,assertion-sriccioli-astronomia-reformata-e2690172efc256f817cc,outside,
+Aps,4,APVS,assertion-sriccioli-astronomia-reformata-6524e64ac6781688a2f6,outside,
+Aps,5,APVS,assertion-sriccioli-astronomia-reformata-928b887e3a745b954de3,outside,
+Aps,6,APVS,assertion-sriccioli-astronomia-reformata-1c7f59480e039e6abe92,outside,
+Aps,7,APVS,assertion-sriccioli-astronomia-reformata-f90777b6481ce3b62e75,outside,
+Aps,8,APVS,assertion-sriccioli-astronomia-reformata-3eeead178548ee09fed6,outside,
+Aps,9,APVS,assertion-sriccioli-astronomia-reformata-f27f85ad7cdb96ab89b6,outside,
+Aps,10,APVS,assertion-sriccioli-astronomia-reformata-bc33ff6792803da0acbc,outside,
+Aps,11,APVS,assertion-sriccioli-astronomia-reformata-9de1911de2b64716fa18,outside,
+Api,1,APIS,assertion-sriccioli-astronomia-reformata-1c4c9621eb7c3383de40,outside,
+Api,2,APIS,assertion-sriccioli-astronomia-reformata-b501bfb4279ac74b0735,outside,
+Api,3,APIS,assertion-sriccioli-astronomia-reformata-e6dbc8224f4f15cc9db1,outside,
+Api,4,APIS,assertion-sriccioli-astronomia-reformata-41eb4a72c7e2279bcea3,outside,
+Cha,1,CHAMAELEON,assertion-sriccioli-astronomia-reformata-1c3db0a13a712a9faa0f,outside,
+Cha,2,CHAMAELEON,assertion-sriccioli-astronomia-reformata-1e5ab00c970ffcb34871,outside,
+Cha,3,CHAMAELEON,assertion-sriccioli-astronomia-reformata-737efa2eea433f612e95,outside,
+Cha,4,CHAMAELEON,assertion-sriccioli-astronomia-reformata-e19e41b73a686388d494,outside,
+Cha,5,CHAMAELEON,assertion-sriccioli-astronomia-reformata-946678e3b80096773c99,outside,
+Cha,6,CHAMAELEON,assertion-sriccioli-astronomia-reformata-f4afa6683bc6c346db8c,outside,
+Cha,7,CHAMAELEON,assertion-sriccioli-astronomia-reformata-c484af6a2deac87f8475,outside,
+Cha,8,CHAMAELEON,assertion-sriccioli-astronomia-reformata-6ef201c0d7aa5be82533,outside,
+Cha,9,CHAMAELEON,assertion-sriccioli-astronomia-reformata-8837958b0e4803cdf0f5,outside,
+Cha,10,CHAMAELEON,assertion-sriccioli-astronomia-reformata-594ab49bafbc8f10937a,outside,
+TrA,1,TRIANGVLVM AVSTRALE,assertion-sriccioli-astronomia-reformata-8c808adc6a8c5277c739,outside,
+TrA,2,TRIANGVLVM AVSTRALE,assertion-sriccioli-astronomia-reformata-7367679811c96e984109,outside,
+TrA,3,TRIANGVLVM AVSTRALE,assertion-sriccioli-astronomia-reformata-124512b07ae43178228e,outside,
+TrA,4,TRIANGVLVM AVSTRALE,assertion-sriccioli-astronomia-reformata-4a6015b4a13e5789e111,outside,
+TrA,5,TRIANGVLVM AVSTRALE,assertion-sriccioli-astronomia-reformata-294fdd0570b4a6740714,outside,
+Vol,1,PISCIS VOLANS,assertion-sriccioli-astronomia-reformata-8a3a6ba5510a276e91fe,outside,
+Vol,2,PISCIS VOLANS,assertion-sriccioli-astronomia-reformata-44fbffdc61f513e1fcd4,outside,
+Vol,3,PISCIS VOLANS,assertion-sriccioli-astronomia-reformata-cf489e114a277a41cbeb,outside,
+Vol,4,PISCIS VOLANS,assertion-sriccioli-astronomia-reformata-c56e74f26c0e057ed5c5,outside,
+Vol,5,PISCIS VOLANS,assertion-sriccioli-astronomia-reformata-f67e8e9369faa02b1acc,outside,
+Vol,6,PISCIS VOLANS,assertion-sriccioli-astronomia-reformata-d99c03fb875e052c8de1,outside,
+Vol,7,PISCIS VOLANS,assertion-sriccioli-astronomia-reformata-451e816aa86a6ed96320,outside,
+Dor,1,DORADO,assertion-sriccioli-astronomia-reformata-bf2bf05c67aa6fa6a7f4,outside,
+Dor,2,DORADO,assertion-sriccioli-astronomia-reformata-35dde7f8093814cefc56,outside,
+Dor,3,DORADO,assertion-sriccioli-astronomia-reformata-8cc4dd7e642847a712d9,outside,
+Dor,4,DORADO,assertion-sriccioli-astronomia-reformata-911104fce10c036ab345,outside,
+Dor,5,DORADO,assertion-sriccioli-astronomia-reformata-99a4a43f77adca11e366,outside,
+Dor,6,DORADO,assertion-sriccioli-astronomia-reformata-43429634f57672891ee8,outside,
+Dor,7,DORADO,assertion-sriccioli-astronomia-reformata-2e971d945cf0ffa5b37c,outside,
+Tuc,1,TOVCAN,assertion-sriccioli-astronomia-reformata-406285faaf1189ccb5f8,outside,
+Tuc,2,TOVCAN,assertion-sriccioli-astronomia-reformata-94db992a6dbfa73cbeed,outside,
+Tuc,3,TOVCAN,assertion-sriccioli-astronomia-reformata-6a99c49cf34fa4d0498c,outside,
+Tuc,4,TOVCAN,assertion-sriccioli-astronomia-reformata-9d479146829f1d440f03,outside,
+Tuc,5,TOVCAN,assertion-sriccioli-astronomia-reformata-007451eb0d9bb5b8cf02,outside,
+Tuc,6,TOVCAN,assertion-sriccioli-astronomia-reformata-bab7467930b6317784fc,outside,
+Tuc,7,TOVCAN,assertion-sriccioli-astronomia-reformata-19d3a60ee1f3fa45b551,outside,
+Tuc,8,TOVCAN,assertion-sriccioli-astronomia-reformata-ae4a3fec866717028d5e,outside,
+Hyi,1,HYDRVS,assertion-sriccioli-astronomia-reformata-c2ba242688241029c3d6,outside,
+Hyi,2,HYDRVS,assertion-sriccioli-astronomia-reformata-2204df9ac4fbfd7da8dc,outside,
+Hyi,3,HYDRVS,assertion-sriccioli-astronomia-reformata-60f1070be907ff0ad8ba,outside,
+Hyi,4,HYDRVS,assertion-sriccioli-astronomia-reformata-5ea277ca0a7e3d736b15,outside,
+Hyi,5,HYDRVS,assertion-sriccioli-astronomia-reformata-10addccd60bf1d0637ee,outside,
+Hyi,6,HYDRVS,assertion-sriccioli-astronomia-reformata-0a212004584ca3df8e26,outside,
+Hyi,7,HYDRVS,assertion-sriccioli-astronomia-reformata-38f88212acfe8c1e927c,outside,
+Hyi,8,HYDRVS,assertion-sriccioli-astronomia-reformata-66188bc0308e52910abe,outside,
+Hyi,9,HYDRVS,assertion-sriccioli-astronomia-reformata-73c435af43a31c30ecca,outside,
+Hyi,10,HYDRVS,assertion-sriccioli-astronomia-reformata-f917ed5b133af438f7dc,outside,
+Hyi,11,HYDRVS,assertion-sriccioli-astronomia-reformata-f08da43f6b4284e3a116,outside,
+Hyi,12,HYDRVS,assertion-sriccioli-astronomia-reformata-4d0120150986431162b7,outside,
+Hyi,13,HYDRVS,assertion-sriccioli-astronomia-reformata-b99384ee87c06b71d01b,outside,
+Hyi,14,HYDRVS,assertion-sriccioli-astronomia-reformata-810a685e22bc9cbae907,outside,
+Hyi,15,HYDRVS,assertion-sriccioli-astronomia-reformata-dd5173bf5a8a0fc54c01,outside,
+Hyi,16,HYDRVS,assertion-sriccioli-astronomia-reformata-b9605ace11d8ac33f80e,outside,
+Hyi,17,HYDRVS,assertion-sriccioli-astronomia-reformata-c292eb9254d0d2eb9644,outside,
+Hyi,18,HYDRVS,assertion-sriccioli-astronomia-reformata-453d36897aa16f1c5057,outside,
+Hyi,19,HYDRVS,assertion-sriccioli-astronomia-reformata-d3bd790b86084c74eb16,outside,
+Hyi,20,HYDRVS,assertion-sriccioli-astronomia-reformata-ad2218304a3c8bb4df0f,outside,
+Hyi,21,HYDRVS,assertion-sriccioli-astronomia-reformata-648f065757670fdfae58,outside,

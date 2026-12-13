@@ -1,0 +1,7 @@
+clock,reference,stellar_time_s,observed_fast_s,constant_minus_star_s,proportional_minus_star_s,check_id,stellar_id
+middle,Tail of Ursa Major,32700,270,270,154.819,assertion-v13-222283baa6c667d6ca35,assertion-v13-cc1168b774f1bb3701b6
+largest,Tail of Ursa Major,32700,270,270,147.494,assertion-v13-222283baa6c667d6ca35,assertion-v13-cc1168b774f1bb3701b6
+middle,Vulture,32844,126,126,10.819,assertion-v13-222283baa6c667d6ca35,assertion-v13-11a4082be3040309c72a
+largest,Vulture,32844,126,126,3.494,assertion-v13-222283baa6c667d6ca35,assertion-v13-11a4082be3040309c72a
+middle,Antinous,32940,30,30,-85.181,assertion-v13-222283baa6c667d6ca35,assertion-v13-423066d682c2f39673c1
+largest,Antinous,32940,30,30,-92.506,assertion-v13-222283baa6c667d6ca35,assertion-v13-423066d682c2f39673c1

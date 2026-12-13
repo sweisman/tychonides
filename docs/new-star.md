@@ -191,6 +191,8 @@ and 5° 15′ from the Bright Star of the Throne.
 
 ### The altitudes at Augsburg
 
+[Compare all the upper and lower pairs with the stated precision](new-star-precision.md), including the effect of using ten different pole determinations.
+
 Tycho prints nine meridian altitudes of the new star taken with Paul
 Hainzel’s great quadrant at Göggingen near Augsburg (p. 360). He adopts
 76° 34½′ above the pole and 20° 9½′ below it.

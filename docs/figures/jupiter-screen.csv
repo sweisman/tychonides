@@ -1,0 +1,63 @@
+id,page,date,expression,status,time_basis,jd_ut,degrees,weight
+assertion-v12-ab08cb84aae7ed630496,42,1590-01-24,17° 45′ 40″ ♎,included,nominal noon,2301828.9647314,35597/180,1
+assertion-v12-00dcb59f8cd7c460b521,43,1590-03-15,13° 55′ 55″ ♎,included,nominal noon,2301878.9647314,139631/720,1
+assertion-v12-0c4e36ece5bfb6351284,43,1590-03-25,12° 40⅓′ ♎,included,nominal noon,2301888.9647314,34681/180,1
+assertion-v12-a2abe4b04e2fa0a32a4e,43,1590-03-21,13° 11′ 35″ ♎,included,nominal noon,2301884.9647314,139099/720,1
+assertion-v12-b032faddfdf192a20558,43,1590-07-11,11° 19′ 39″ ♎,included,nominal noon,2301996.9647314,76531/400,1
+assertion-v12-d3e4d0d1e633f352b40c,43,1590-04-17,9° 54′ 25″ ♎,included,nominal noon,2301911.9647314,136733/720,1
+assertion-v12-0a61be4431f962d84326,135,1591-04-14,14° 16′ 8″ ♏,included,nominal noon,2302273.9647314,100921/450,1/2
+assertion-v12-b47c8172638af67737dc,136,1591-04-24,12° 58′ ♏,included,nominal noon,2302283.9647314,6689/30,1
+assertion-v12-e0362fb508144ea8bf77,137,1591-04-26,12° 44′ ♏,included,nominal noon,2302285.9647314,3341/15,1
+assertion-v12-22ccdc8cf6fe2c4b48eb,138,1591-04-14,14° 16⅙′ ♏,included,"printed hour: 1591 April 14 at the eleventh hour of the night, Astronomia Danica II.13",2302274.4230647,80737/360,1/2
+assertion-v12-5370d75636703de558ef,138,1591-06-12,8° 21⅓′ ♏,included,nominal noon,2302332.9647314,9826/45,1
+assertion-v12-1023239fb8746bbc502a,215,1592-05-16,15° 33⅓′ ♐,included,nominal noon,2302671.9647314,2300/9,1
+assertion-v12-2f44f606414365e08f72,215,1592-05-18,15° 21⅙′ ♐,included,nominal noon,2302673.9647314,91927/360,1
+assertion-v12-269e0634bd717c3d15c2,216,1592-05-22,14° 46⅚′ ♐,included,nominal noon,2302677.9647314,91721/360,1/2
+assertion-v12-e5947873ddf81cfbbe8c,216,1592-05-22,14° 54¾′ ♐,included,nominal noon,2302677.9647314,20393/80,1/2
+assertion-v12-2300daece25084ba1b40,217,1592-05-31,13° 47′ 3″ ♐,included,nominal noon,2302686.9647314,304541/1200,1/2
+assertion-v12-947ef9132d6abe9759bf,217,1592-05-28,14° 2⅚′ ♐,included,nominal noon,2302683.9647314,91457/360,1
+assertion-v12-c3cdcf267cba241ae49f,217,1592-05-31,13° 39′ 27″ ♐,included,nominal noon,2302686.9647314,101463/400,1/2
+assertion-v12-6da1783f51a2c00fcd00,270,1593-03-15,19° 26′ ♑,included,nominal noon,2302974.9647314,8683/30,1
+assertion-v12-4d4f7ffd5610ef48b67b,277,1593-06-25,17° 55½′ ♑,included,nominal noon,2303076.9647314,11517/40,1/4
+assertion-v12-8ef09bc7405e74ab996a,277,1593-06-25,17° 56¼′ ♑,included,printed hour: the reduction identifies June 25 after midnight,2303076.5063981,4607/16,1/4
+assertion-v12-c401a36fffb1c221c488,277,1593-06-25,17° 56¼′ ♑,included,nominal noon,2303076.9647314,4607/16,1/4
+assertion-v12-653124f01ff22ec6b085,278,1593-06-29,17° 22⅔′ ♑,adopted value on same date,,,,
+assertion-v12-e7502b756837ef865772,278,1593-06-29,17° 21′ ♑,adopted value on same date,,,,
+assertion-v12-e8989fe93381e9beb3a6,278,1593-06-29,17° 23′ 20″ ♑,adopted value on same date,,,,
+assertion-v12-1df38e5d4bb643a28e2f,279,1593-06-25,17° 56⅙′,no printed zodiac sign,,,,
+assertion-v12-4c5709ea68adac69663b,279,1593-06-29,17° 24′ 0″ ♑,adopted value on same date,,,,
+assertion-v12-540bbf5347a717d82e2c,279,1593-07-02,16° 59′ 54″ ♑,included,nominal noon,2303083.9647314,172199/600,1/3
+assertion-v12-588847700af5b03c0742,279,1593-06-29,17° 24⅔′ ♑,adopted value on same date,,,,
+assertion-v12-8c54fd57e2aa2dfc288f,279,1593-07-02,16° 59′ 15″ ♑,included,nominal noon,2303083.9647314,22959/80,1/3
+assertion-v12-90d42879a4ad3f90e105,279,1593-07-02,16° 59⅚′,no printed zodiac sign,,,,
+assertion-v12-940f14cf81fa2db7960b,279,1593-07-02,16° 59′ 35″ ♑,included,nominal noon,2303083.9647314,41327/144,1/3
+assertion-v12-942d6cfd734358214d41,279,1593-06-25,17° 55′ 20″ ♑,included,nominal noon,2303076.9647314,25913/90,1/4
+assertion-v12-9921f14814de4c3f886c,279,1593-06-29,17° 20′ 50″,no printed zodiac sign,,,,
+assertion-v12-a1fdf16f543c173c5f7e,279,1593-06-29,17° 24⅔′,no printed zodiac sign,,,,
+assertion-v12-ad8e95c62cb3cebee14c,279,1593-06-29,17° 23′ 0″,no printed zodiac sign,,,,
+assertion-v12-b24db59742691ceff876,279,1593-06-29,17° 21⅔′,no printed zodiac sign,,,,
+assertion-v12-b8d411c632d865f34fa4,279,1593-06-29,17° 21′ 15″² ♑,adopted value on same date,,,,
+assertion-v12-c29f3107a6de8e103d10,279,1593-07-02,16° 59′ 30″,no printed zodiac sign,,,,
+assertion-v12-e7e27411dddef7392f23,279,1593-06-29,17° 23⅓′,no printed zodiac sign,,,,
+assertion-v12-ef0fb82570fcbfbfec59,279,1593-06-25,17° 54′ 50″,no printed zodiac sign,,,,
+assertion-v12-fe7c0bad314c141a2a15,279,1593-06-29,17° 23′ 15″,no printed zodiac sign,,,,
+assertion-v12-28447e9061845850d6f1,280,1593-06-29,17° 25′ 50″ ♑,adopted value on same date,,,,
+assertion-v12-433210591726cc7173ee,280,,17° 21′ 0″,no single complete date claim,,,,
+assertion-v12-619e930f946ad4b1b8b2,280,,17° 23′ 35″,no single complete date claim,,,,
+assertion-v12-8759a30589bde4856534,280,,17° 22′ 50″ ♑,no single complete date claim,,,,
+assertion-v12-999439ca5658e1e8ba45,280,,17° 23′ 20″,no single complete date claim,,,,
+assertion-v12-e7cfb926ae64d61a5e78,280,,17° 23′ 10″,no single complete date claim,,,,
+assertion-v12-4ad8a5078011080a5e52,341,1594-10-28,18° 43⅚′ ♒,included,nominal noon,2303566.9647314,114743/360,1
+assertion-v12-7862f233afb202becdad,431,1595-09-10,29° 23′ ♓,included,printed morning hour,2303883.4751481,21563/60,1/2
+assertion-v12-d4034dcd481400cea0e4,432,1595-09-11,29° 10¾′ ♓,included,printed hour from noon,2303884.9716758,86203/240,1
+assertion-v12-ee01c7c72709cdd0d5f2,432,1595-09-10,29° 17′ 33″ ♓,included,printed morning hour,2303883.4751481,143717/400,1/2
+assertion-v12-129e08d6c876b1d8d876,433,1595-09-07,29° 42⅙′ ♓,included,nominal noon,2303880.9647314,129493/360,1/3
+assertion-v12-235000eb935deed08096,433,,29° 11′ 8″ ♓,no single complete date claim,,,,
+assertion-v12-552f72b3aefe0347cae9,433,1595-09-07,29° 41′ 48″ ♓,included,nominal noon,2303880.9647314,107909/300,1/3
+assertion-v12-bc56a86f112f74e66c77,433,1595-09-07,29° 42′ 10″ ♓,included,printed hour: September 6 at 12h45 after noon is September 7 at 0h45 a.m.,2303880.4959814,129493/360,1/3
+assertion-v12-59dc9bcfa4c2489b6b92,434,,26° 35′ ♓,no single complete date claim,,,,
+assertion-v12-b97af0d6502f8f99edf6,435,1595-10-26,24° 23⅔′ ♓,included,nominal noon,2303929.9647314,63791/180,1
+assertion-v12-edb45fbd6e7faae9901c,435,1595-10-27,24° 20′ 35″ ♓,included,nominal noon,2303930.9647314,255127/720,1
+assertion-v12-8b3481c276acb8ad7792,437,1595-11-13,24° 5′ 23″ ♓,included,nominal noon,2303947.9647314,1274723/3600,1
+assertion-v12-1b318510f9dde7134037,439,1595-12-06,25° 16′ 48″ ♓,included,nominal noon,2303970.9647314,8882/25,1
+assertion-v12-93b8dbb8f58aeebe8e30,439,1595-12-14,26° 5′ 38″ ♓,included,nominal noon,2303978.9647314,640969/1800,1

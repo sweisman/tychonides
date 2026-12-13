@@ -15,6 +15,8 @@ The [observation atlas](atlas-guide.md) connects 18 views to the studies and the
 | Change an assumption in a calculation | [The wheel of Ursus](atlas.html#wheel), [parallax triangles](atlas.html#triangles) and [the atmosphere](atlas.html#air) |
 | Check which dates enter a comparison | [Four planets](atlas.html#planets), [Venus near a station](atlas.html#station) and [two lunar ephemerides](atlas.html#moon) |
 | Inspect a division, a definition or an interval | [Daily lunar motion](atlas.html#rates), [the lunar disk](atlas.html#disk) and [two horizons](atlas.html#horizon) |
+| Check the effect of a local reference | [Riccioli’s 1,470 entries](figures/crosswalk-catalogs.html) and [the lunar markings on 38 dates](figures/withdrawal-curves.html) |
+| Follow changes of place or method | [Eclipse visibility by year](eclipse-return.md) and [positions between observatories](modern-followup.md) |
 | Compare sources without losing unmatched entries | [Catalog changes](atlas.html#catalog), [star pairs](atlas.html#network) and [coordinate and place tables](atlas.html#tables) |
 
 ## Choosing a format

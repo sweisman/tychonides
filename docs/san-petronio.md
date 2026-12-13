@@ -71,6 +71,8 @@ The ten checks also share evidence with the tables. In I.III §85, Riccioli disc
 
 ### What can the calculation reproduce?
 
+The [March 23 calculation step by step](bologna-arguments.md) compares the two accounts of the observation and tests alternative clock and table choices across all ten dates.
+
 The printed predictions provide a check on the method. The circular reconstruction comes within 13″ of nine of them. On March 23, 1656 it gives Aries 3°32′38.1″, about 71″ short of Riccioli’s 3°33′49″. The elliptical result is about 58″ short. His ten-row summary gives no intermediate steps that settle this difference. The counts above describe the two explicit reconstructions, without adjusting either to match the printed answers.
 
 On November 11, 1656, the anomaly is about 132.60°. In the circular table, the entries at 131°, 132° and 133° are 1°30′18″, 1°38′52″ and 1°27′24″. The two printed differences of 86″ and 88″ disagree with the steps between these entries. Interpolating the angles as printed gives +40.0″ against the chapter VIII place, compared with +225.6″ in the elliptical form. This date contributes to the circular count only. The calculation leaves the readings intact.

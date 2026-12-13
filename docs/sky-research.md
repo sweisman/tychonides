@@ -66,6 +66,8 @@ For the [illustrated scale](figures/sky-digits.csv), give the disks equal appare
 
 ![Equal disks covering three, six and nine digits, the changing gap to Aldebaran, and required combined lift at Tübingen under two skyline assumptions.](figures/sky-contacts.png)
 
+[Follow Kepler’s calculation from the arc to the covered width](eclipse-digits.md) and check the methods behind Tycho’s thirteen numerical summaries. In two solar cases the log and the summary give different extents.
+
 ### Aldebaran in the Moon’s glare
 
 In Augsburg on January 16, 1570 (*Thesaurus*, X, pp. 23–24), Tycho suspected the Moon was already moving clear of Aldebaran while the star remained invisible. He timed the increasing gaps by the altitude of Regulus. Using his pole height φ = 48°15′ and declination δ = 13°46′, solve cos *H* = (sin *h* − sin φ sin δ)/(cos φ cos δ). Add the signed hour angle to 146°11′, subtract the Sun’s 308°34′, wrap to a circle and count four minutes per degree. This holds the Sun’s right ascension fixed.
@@ -102,6 +104,8 @@ The year with six entries, 1620, has four solar and two lunar. In the expressly 
 
 ![Annual counts of lunar and solar predictions and the dates of the 38 selected lunar libration forecasts, with agreement, later limits and the unpaired case distinguished.](figures/sky-returns.png)
 
+[Which eclipses were visible at the town of the ephemeris?](eclipse-return.md) The worldwide and local calculations separate Riccioli’s six entries for 1620 into four solar eclipses outside the town’s view and two visible lunar eclipses.
+
 ### How early was Hevelius?
 
 In *Astronomia Reformata* III, chapter XVI, Riccioli compares the predicted greatest withdrawal of *Mare Crisium* from the limb with Grimaldi’s observations. His 1,212 monthly entries for *Palus Mæotis* supply **longitudes**. Only the comparison in prose gives the dates used here. The [intervals and evidence](figures/sky-limits.csv) retain the link to each monthly argument, including **two** forecasts in July 1652.
@@ -120,6 +124,8 @@ Riccioli selected these comparisons. Of 38 forecasts, 16 receive support, 21 pla
 The later reports include more than a uniform one-day lag. For February 8–9, 1653 the mark was still withdrawing on the 10th. For March 8 before noon the comparison gives the 11th. For July 29, 1656 it points beyond August 1. Treating each lower bound as an exact delay would understate some differences.
 
 ### Could parallax alone move the extreme?
+
+The [dated study](lunar-withdrawal.md) tests the 38 forecasts against lunar geometry and 148 statements from the observing register. [Explore each interval](figures/withdrawal-curves.html).
 
 [Move one landmark and compare the days of maximum withdrawal](figures/sky-libration.html). In question 9 on lunar markings in *Almagestum Novum* I, Riccioli considers parallax, latitude and distance. The explorer separates these effects in an illustrative 27-day cycle. An orthographic projection gives a point’s gap from the limb as 1 − √(1 − *z*²) in disk radii, where *z* is the dot product of its surface normal with the direction toward the observer.
 
@@ -171,6 +177,8 @@ The [six determinations](figures/sky-nova.csv) on pp. 373–380 lie **2.37″ to
 
 ![The six positions compared with a 30 arcsecond circle, a change of sign in the Kassel result, Spica under different rates and the Hydra offset under alternate Cancer identifications.](figures/sky-comparisons.png)
 
+[Test the 20″ claim against the individual Augsburg readings](new-star-precision.md). At the stated pole height the 20 combinations of upper and lower readings give differences ranging from −40″ to +55″.
+
 ### Kassel’s pole height changes the sign
 
 In *Almagestum Novum* II, the discussion of the Landgrave’s observations, §II, the upper culmination on December 26 is 79°30′. The lower one on December 29 is 23°02½′ or 23°03′. Riccioli contrasts pole heights of 51°16′ and 51°18′. The first gives distances from the pole of 28°14′ and 28°13½′ with the first lower reading.
@@ -194,6 +202,8 @@ Take Cancer’s southern arm as a possible claw and Procyon as the other endpoin
 The preceding head star is class five, a doubtful match for a bright leader. Two fourth-class head alternatives extend the [15 conditional comparisons](figures/sky-alignment.csv) down to +2.30°. Changing identity matters more here than changing epoch. No quartet or numerical tolerance for “nearly” can be inferred from the smallest offset.
 
 ### Which catalog did Riccioli carry forward?
+
+The [complete crosswalk](stellar-crosswalk.md) extends the selection below to every printed entry, distinguishes 713 strict links from 59 candidates and tests local corrections on 524 shared targets. [Explore all 1,470 entries](figures/crosswalk-catalogs.html).
 
 [Explore the three catalogs on one map](figures/sky-atlas.html) or [download the candidate positions](figures/sky-stars.csv). In the introduction to the 1700 catalog (*Astronomia Reformata*, tables pp. 109–122), Riccioli describes repeated local determinations with Grimaldi, Tychonic and Rudolphine positions corrected against nearby stars, an ancient group and a separate rule for navigators’ constellations. These source groups differ from visual magnitude classes. The 1,451 adopted fixed-star class entries are kept separate from 18 alternatives.
 

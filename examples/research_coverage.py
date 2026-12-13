@@ -111,12 +111,51 @@ def changes(before, after):
             yield key, old.get(key, {}).get("count", 0), new.get(key, {}).get("count", 0)
 
 
+def questions(docs):
+    """Keep each published question with its evidence and its unresolved condition."""
+    guide = (docs / "research-opportunities.md").read_text(encoding="utf-8")
+    agenda = {}
+    for line in guide.splitlines():
+        if not re.match(r"^\| \d+ · ", line):
+            continue
+        label, question, finding, remaining = line.strip("|").strip().split(" | ")
+        number, kind = label.split(" · ")
+        if number in agenda:
+            raise ValueError(f"Duplicate question {number}")
+        targets = re.findall(r"\]\(([^)]+)\)", line)
+        agenda[number] = dict(
+            result=kind, question=question, finding=finding, remaining=remaining, targets=targets
+        )
+    if not agenda:
+        raise ValueError("Missing research questions")
+    return agenda
+
+
+def affected_questions(previous, current):
+    """Find revisions to a finding or any directly cited study or interactive view."""
+    changed = set()
+    for page, item in study_changes(previous["studies"], current["studies"]):
+        changed.update((page, item))
+        if page == "atlas-guide.md":
+            changed.add("atlas.html")
+    before, after = previous["questions"], current["questions"]
+    for key in sorted(before.keys() | after.keys(), key=int):
+        old, new = before.get(key), after.get(key)
+        if old != new:
+            yield key, "added" if not old else "removed" if not new else "edited"
+        if new:
+            for page in sorted({url.partition("#")[0] for url in new["targets"]} & changed):
+                yield key, page
+
+
 def study_inventory(docs):
     """Follow only named study and guide links. Record changes in the linked exports too."""
     directory = (docs / "studies.md").read_text(encoding="utf-8")
     entries = re.findall(r"\]\(([\w-]+\.md)(?:#[^)]*)?\)", directory.partition("\n## ")[2])
     result = {}
-    for page in sorted({*entries, "studies.md", "atlas-guide.md", "visualizations.md"}):
+    for page in sorted(
+        {*entries, "studies.md", "research-opportunities.md", "atlas-guide.md", "visualizations.md"}
+    ):
         path = docs / page
         body = path.read_text(encoding="utf-8")
         links = sorted(
@@ -127,6 +166,11 @@ def study_inventory(docs):
                 )
             )
         )
+        if page == "atlas-guide.md":
+            # The CSV inputs are listed in the JavaScript registry, outside the Markdown links.
+            script = (docs.parent / "assets/atlas.js").read_text(encoding="utf-8")
+            files = json.loads(re.search(r"const files = (\{[^;]+\});", script)[1])
+            links = sorted({*links, *files.values(), "../assets/atlas.css"})
         result[page] = {
             "digest": hashlib.sha256(path.read_bytes()).hexdigest(),
             "links": {
@@ -159,7 +203,11 @@ def main():
         parser.error("Choose a separate output path")
     with closing(sqlite3.connect(args.database.resolve().as_uri() + "?mode=ro", uri=True)) as db:
         report = inventory(db)
-    report["studies"] = study_inventory(Path(__file__).resolve().parents[1] / "docs")
+    docs = Path(__file__).resolve().parents[1] / "docs"
+    report["studies"] = study_inventory(docs)
+    report["questions"] = questions(docs)
+    counts = Counter(q["result"] for q in report["questions"].values())
+    print("Questions", len(report["questions"]), dict(counts))
     rows = [r for r in report["families"] if "quantity" in r]
     print(report["release"], sum(r["count"] for r in rows), "quantities in", len(rows), "families")
     if args.previous:
@@ -169,6 +217,9 @@ def main():
         if "studies" in previous:
             for page, item in study_changes(previous["studies"], report["studies"]):
                 print("Review", page, item)
+            if "questions" in previous:
+                for key, reason in affected_questions(previous, report):
+                    print("Review question", key, reason)
     output.parent.mkdir(parents=True, exist_ok=True)
     with NamedTemporaryFile("w", encoding="utf-8", dir=output.parent, delete=False) as stream:
         json.dump(report, stream, sort_keys=True, ensure_ascii=False, indent=2)

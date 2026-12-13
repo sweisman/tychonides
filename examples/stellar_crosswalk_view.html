@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Riccioli’s stellar catalog | Tychonides</title>
+<style>
+:root{font:16px/1.5 system-ui,sans-serif;color:#193347;background:#f7f5ef;accent-color:#04675f;--edge:#c6cecd}
+body{max-width:1150px;margin:auto;padding:1.5rem 4vw 4rem}
+a{color:#045d5d;text-underline-offset:.15em}
+h1,h2{font-family:Georgia,serif;line-height:1.15;margin:.55em 0}
+h1{font-size:clamp(2rem,4.6vw,3.7rem)}
+h2{font-size:clamp(1.35rem,3vw,2rem)}
+p{max-width:87ch}
+label,.metric{display:block;font-size:.87rem;font-weight:600}
+select,input,button{font:inherit;background:white;color:inherit;border:1px solid #91a4aa;border-radius:5px;min-height:2.6rem;padding:.4rem .65rem;box-sizing:border-box;max-width:100%}
+select,input{width:100%}
+button{cursor:pointer}
+button:hover{background:#d2e8e6}
+button:disabled{opacity:.55}
+:focus-visible{outline:3px solid #b0530b;outline-offset:2px}
+.metric{font-variant-numeric:tabular-nums}
+.filters,.grid{display:grid;gap:.8rem;align-items:end}
+.filters{grid-template-columns:1.25fr repeat(3,1fr) auto}
+.grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.15fr)}
+.controls{display:flex;align-items:end;flex-wrap:wrap;gap:.6rem;margin-top:.85rem}
+#pick{flex:1;min-width:0}
+#overview{margin:.6rem 0 1rem}
+figure{margin:1.2rem 0 1rem;border-radius:10px;background:#112e43;color:#fff;overflow:hidden}
+canvas{display:block;width:100%;height:clamp(260px,31vw,355px);cursor:crosshair}
+figcaption{font-size:.9rem;padding:.65rem 1rem .9rem}
+#legend{color:#d2e7e6}
+#feature{overflow-wrap:anywhere}
+#record{border-top:1px solid var(--edge);padding-top:1rem;margin-top:1.4rem}
+.tag{font-size:.84rem;letter-spacing:.04em;font-weight:700;text-transform:uppercase;color:#04675f}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:.92rem;font-variant-numeric:tabular-nums}
+th,td{padding:.55rem .5rem;border-bottom:1px solid var(--edge);text-align:right;vertical-align:top}
+th:first-child,td:first-child{text-align:left;min-width:8rem}
+th:nth-child(2),td:nth-child(2){text-align:left;min-width:12rem}
+td:nth-child(n+3){white-space:nowrap}
+details{margin:1rem 0;padding:.6rem 0;border-bottom:1px solid var(--edge)}
+summary{cursor:pointer;color:#045d5d;font-weight:600}
+#calibration,#qualifications{border-left:4px solid #22817e;padding-left:1rem;margin-block:1rem}
+#qualifications:empty,#calibration:empty{display:none}
+#block button{margin:.35rem .4rem .2rem 0;font-size:.86rem;text-align:left}
+@media(max-width:850px){
+ .filters,.grid{grid-template-columns:1fr 1fr}
+ .filters>:first-child,.grid>:last-child{grid-column:1/-1}
+ .filters button{justify-self:start}
+ #pick{flex-basis:100%}
+}
+@media(max-width:430px){select,button{font-size:.94rem}body{padding-inline:3.8vw}}
+</style>
+</head>
+<body>
+<main>
+<a href="../stellar-crosswalk.html">← Study, method and limits</a>
+<h1>Riccioli’s stars, a century later</h1>
+<p>Search all 1,470 entries in printed order. Compare a description with the earlier books, follow a different reading, or see where one catalog has no secure counterpart. The grade describes an identification. Riccioli’s certainty describes how he obtained a position.</p>
+<div class="filters">
+<label>Find a star or description<input id="find" type="search" placeholder="Sirius, left arm, Ori 10…" autocomplete="off"></label>
+<label>Constellation<select id="group"><option value="">All 62</option></select></label>
+<label>Identification<select id="grade"><option value="">All entries</option><option value="paired">Strict or candidate</option></select></label>
+<label>Riccioli’s certainty<select id="certainty"><option value="">All classes</option><option value="1">1 · local</option><option value="2">2 · Tychonic</option><option value="3">3 · ancient</option><option value="4">4 · navigators</option><option value="none">Unstated</option></select></label>
+<button id="reset">Reset</button>
+</div>
+<div class="grid" style="margin-top:.8rem">
+<label>Compare with<select id="author"><option value="brahe">Tycho, 1600</option><option value="longomontanus">Longomontanus, 1600</option></select></label>
+<label>Show<select id="filter">
+<option value="">All readings</option>
+<option value="class">Visual class differs</option>
+<option value="absent">Class unavailable</option>
+<option value="angle">Over 10′ from uniform shift</option>
+<option value="local">Class 2 with local anchors</option>
+<option value="common">Strict tests in both books</option>
+<option value="supplied">Sign supplied by edition</option>
+<option value="editorial">Editorial variant</option>
+<option value="missing">Incomplete sky position</option>
+</select></label>
+<label>Plot<select id="mode"><option value="sky">Ecliptic positions as printed</option><option value="shift">Earlier + 1°24′27″ in longitude</option><option value="local">Test class 2 against local stars</option></select></label>
+</div>
+<p id="overview" class="metric" role="status"></p>
+<figure>
+<canvas id="sky" role="img" aria-label="Linked plot. Select a row with the menu below to inspect the same positions numerically."></canvas>
+<figcaption><span id="legend"></span> <span id="count"></span></figcaption>
+</figure>
+<div class="controls">
+<label id="pick">Riccioli, by constellation and entry<select id="choice"></select></label>
+<button id="prev">← Previous</button><button id="next">Next →</button>
+</div>
+<section id="record" aria-live="polite">
+<div class="tag" id="tag"></div>
+<h2 id="feature"></h2>
+<div class="scroll"><table>
+<thead><tr><th scope="col">Entry</th><th scope="col">Feature</th><th scope="col">Longitude</th><th scope="col">Latitude</th><th scope="col">Class</th><th scope="col">Δ lon</th><th scope="col">Δ lat</th></tr></thead>
+<tbody id="entries"></tbody>
+</table></div>
+<p id="qualifications"></p>
+<div id="calibration"></div>
+<p>Coordinates are degrees. Differences in arcminutes subtract the indicated earlier entry from Riccioli. For a source alternative they subtract the linked adopted reading. Follow a value to its catalog record.</p>
+<details><summary>Inspect neighboring entries and the identification</summary>
+<p id="note"></p><div id="block"></div></details>
+</section>
+<details><summary>Reading the plots</summary>
+<p>On the map longitude increases leftward. This rectangular projection expands distances near the poles. Only complete positions are drawn. The menu includes entries with missing coordinates. The earlier point appears for single proposed matches only. The fixed longitude shift is a comparison scale based on Riccioli’s rule for navigators.</p>
+<p>The local test plots each second-class star’s change in longitude minus 84.45′ horizontally and minus the same constellation’s median first-class change vertically. The latter uses strict identifications with numerical longitudes in both earlier books. Points at the outer edges may exceed ±10′. The table and the text retain the full differences.</p>
+<p>Select a point or use the keyboard in the entry menu. If points overlap, refine the constellation or name. The earlier ordinal refers to Tycho’s and Longomontanus’s common sequence. The final Cygnus entry occurs in Longomontanus alone. Ambiguous groups display all possible earlier descriptions without scoring their positions.</p>
+</details>
+<p>Download <a href="crosswalk-stars.csv">Riccioli and differences</a>, <a href="crosswalk-earlier.csv">the earlier entries</a> or <a href="crosswalk-summary.csv">the summary</a>.</p>
+</main>
+<script>
+"use strict";
+const [early,rows]=/*DATA*/;
+const $=id=>document.getElementById(id);
+const grades={strict:"Strict",candidate:"Candidate",ambiguous:"Ambiguous",unmatched:"Unmatched",outside:"No earlier constellation",alternative:"Source alternative",supplement:"Supplement",reference:"Shared designation"};
+const sources={brahe:"brahe-progymnasmata-erara",longomontanus:"longomontanus-astronomia-danica",riccioli:"riccioli-astronomia-reformata"};
+const names={brahe:"Tycho",longomontanus:"Longomontanus",riccioli:"Riccioli"};
+const old=new Map(early.map(r=>[r.author+" "+r.key,r])), index=new Map(rows.map(r=>[r.key,r]));
+const authors=["brahe","longomontanus"];
+const paired=r=>["strict","candidate"].includes(r.grade);
+const related=r=>r.earlier_ordinals.split(" ").filter(Boolean).flatMap(n=>authors.map(a=>old.get(a+" "+r.abbr+" "+n)).filter(Boolean));
+const format=(v,d=2,unit="′")=>v===""?"—":Number(v).toFixed(d)+unit;
+const title=r=>r.key+" · "+r.designation;
+const norm=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+const search=rows.map(r=>norm([title(r),r.rubric,...related(r).map(title)].join(" ")));
+const median=a=>{if(!a.length)return "";a.sort((x,y)=>x-y);return (a[Math.floor((a.length-1)/2)]+a[Math.floor(a.length/2)])/2;};
+const filters=["group","grade","certainty","author","filter","mode"];
+const cmap=new Map(rows.map(r=>[r.abbr,r.rubric]));
+for(const [a,r] of cmap)$("group").add(new Option(a+" · "+r,a));
+for(const [k,v] of Object.entries(grades))$("grade").add(new Option(v,k));
+let current=[],points=[];
+function refresh(target=$("choice").value){
+ const group=$("group").value, grade=$("grade").value, cat=$("certainty").value, a=$("author").value, query=norm($("find").value.trim());
+ current=rows.filter((r,i)=>{
+  if(group&&r.abbr!==group||cat&&String(r.certainty||"none")!==cat)return false;
+  if(grade&&(grade==="paired"?!paired(r):r.grade!==grade))return false;
+  if(query&&!search[i].includes(query))return false;
+  const lon=r[a+"_lon_arcmin"];
+  switch($("filter").value){
+   case "class":return r[a+"_class_match"]==="no";
+   case "absent":return r.mag===""||paired(r)&&r[a+"_mag"]==="";
+   case "angle":return lon!==""&&Math.abs(lon-84.45)>10;
+   case "local":return r[a+"_local_residual"]!=="";
+   case "common":return r.grade==="strict"&&authors.every(k=>r[k+"_local_residual"]!=="");
+   case "supplied":return r.limits.includes("supplies sign");
+   case "editorial":return !!r.editorial_id;
+   case "missing":return r.lon===""||r.lat==="";
+   default:return true;
+  }
+ });
+ $("choice").replaceChildren(...current.map(r=>new Option(title(r),r.key)));
+ if(current.some(r=>r.key===target))$("choice").value=target;
+ $("choice").disabled=$("prev").disabled=$("next").disabled=!current.length;
+ $("record").hidden=!current.length;
+ if(current.length){
+  const local=current.filter(r=>r[a+"_local_residual"]!=="");
+  const lines=[current.length+" entries",current.filter(paired).length+" proposed pairs",current.filter(r=>r[a+"_class_match"]==="no").length+" class changes"];
+  if(local.length&&$("mode").value==="local")lines.push(local.length+" local tests · median absolute residual "+format(median(local.map(r=>Math.abs(r[a+"_local_residual"]))),3)+" vs "+format(median(local.map(r=>Math.abs(r[a+"_lon_arcmin"]-84.45))),3)+" uniform");
+  $("overview").textContent=lines.join("  ·  ");
+ }else $("overview").textContent="No entries. Clear a filter or reset.";
+ choose();
+}
+function draw(){
+ const canvas=$("sky"),c=canvas.getContext("2d"),dpr=window.devicePixelRatio||1;
+ const w=canvas.clientWidth,h=canvas.clientHeight,margin=w<520?30:42;
+ canvas.width=w*dpr;canvas.height=h*dpr;c.scale(dpr,dpr);
+ const a=$("author").value, mode=$("mode").value, test=mode==="local";
+ const sx=v=>margin+(w-2*margin)*(test?(v+10)/20:1-v/360);
+ const sy=v=>16+(h-52)*(test?(10-v)/20:(90-v)/180);
+ function line(x1,y1,x2,y2,color){
+  c.beginPath();c.moveTo(x1,y1);c.lineTo(x2,y2);c.strokeStyle=color;c.stroke();
+ }
+ points=[];
+ c.font="12px system-ui";c.fillStyle="#c5dce2";c.textAlign="center";
+ for(let x=test?-10:0;x<=(test?10:360);x+=test?5:w<520?90:30){
+  line(sx(x),16,sx(x),h-36,test&&!x?"#9aacb3":"#365369");
+  c.fillText(x+(test?"′":"°"),sx(x),h-15);
+ }
+ for(let y=test?-10:-90;y<=(test?10:90);y+=test?5:w<520?45:30){
+  line(margin,sy(y),w-margin,sy(y),test&&!y?"#9aacb3":"#365369");
+  c.fillText(y,margin/2,sy(y)+4);
+ }
+ const selected=$("choice").value;
+ function point(r,x,y,color,style){
+  const active=r.key===selected;
+  points.push({key:r.key,x,y});
+  const b=active?6:current.length<80?4:2.5;
+  c.beginPath();
+  if(style==="square")c.rect(x-b,y-b,b*2,b*2);
+  else c.arc(x,y,b,0,2*Math.PI);
+  c.fillStyle=color;c.fill();
+  if(active){c.strokeStyle="#fff";c.lineWidth=2;c.stroke();c.lineWidth=1;}
+ }
+ let count=0;
+ const clamp=x=>Math.max(-10,Math.min(x,10));
+ for(const r of [...current.filter(r=>r.key!==selected),...current.filter(r=>r.key===selected)]){
+  if(test){
+   const v=r[a+"_local_residual"];
+   if(v==="")continue;
+   const u=r[a+"_lon_arcmin"]-84.45;
+   point(r,sx(clamp(u)),sy(clamp(v)),Math.max(Math.abs(u),Math.abs(v))>10?"#ffbd76":"#89e5d4","circle");
+   count++;
+  }else{
+   const earlier=paired(r)&&old.get(a+" "+r.abbr+" "+r.earlier_ordinals);
+   if(earlier&&earlier.lon!==""&&earlier.lat!==""){
+    const lon=(earlier.lon+(mode==="shift"?84.45/60:0))%360;
+    if(r.key===selected&&r.lon!==""&&r.lat!==""&&Math.abs(lon-r.lon)<180)
+     line(sx(lon),sy(earlier.lat),sx(r.lon),sy(r.lat),"#fff");
+    point(r,sx(lon),sy(earlier.lat),"#87dccc","square");
+   }
+   if(r.lon===""||r.lat==="")continue;
+   point(r,sx(r.lon),sy(r.lat),paired(r)?"#ffbd76":"#c2c1f2","circle");
+   count++;
+  }
+ }
+ $("legend").textContent=test?"Horizontal · uniform residual. Vertical · local residual. Orange marks values beyond ±10′.":"Ecliptic longitude and latitude. Teal squares · "+names[a]+". Orange circles · Riccioli pairs. Lilac · other entries.";
+ $("count").textContent=count+" Riccioli entries plotted."+(test&&count===0?" Select class 2 with local anchors to see the comparison.":"");
+}
+function link(a,id,txt){
+ const el=document.createElement(id?"a":"span");el.textContent=txt;
+ if(id)el.href="../../resources/catalog/search.html?source="+sources[a]+"&id="+encodeURIComponent(id);
+ return el;
+}
+function go(key){
+ for(const id of ["group","grade","filter","certainty","mode"])$(id).selectedIndex=0;
+ $("find").value="";refresh(key);
+}
+function neighbor(key,label){
+ const b=document.createElement("button");b.textContent=label;
+ b.onclick=()=>go(key);return b;
+}
+function choose(){
+ draw();
+ const r=index.get($("choice").value);
+ if(!r)return;
+ $("tag").textContent=grades[r.grade]+" · certainty "+(r.certainty||"unstated")+" · p. "+r.page+" · "+r.role.replaceAll("_"," ");
+ $("feature").textContent=title(r);
+ $("entries").replaceChildren();
+ function add(p,source,prefix){
+  const tr=$("entries").insertRow();
+  tr.insertCell().textContent=names[source]+" "+p.key;
+  tr.insertCell().textContent=p.designation;
+  for(const k of ["lon","lat","mag"]){
+   const cell=tr.insertCell();
+   cell.append(link(source,p[k+"_id"],k==="mag"?p.mag||p.mag_expression||"—":format(p[k],5,"°")));
+   cell.title=p[k+"_expression"];
+  }
+  for(const k of ["lon","lat"])tr.insertCell().textContent=prefix?format(r[prefix+"_"+k+"_arcmin"]):"";
+ }
+ add(r,"riccioli","");
+ for(const p of related(r))add(p,p.author,paired(r)?p.author:"");
+ if(r.parent)add(index.get(r.parent),"riccioli","adopted");
+ $("qualifications").textContent=r.limits?r.limits+". ":"";
+ if(r.certainty!==r.catalog_certainty)$("qualifications").append("The source heading continues class 2 through Fomalhaut. The catalog assigns class "+r.catalog_certainty+". ");
+ if(r.editorial_id)$("qualifications").append(link("riccioli",r.editorial_id,"Editorial reading")," gives "+format(r.edition_lon,5,"°")+" longitude and "+format(r.edition_lat,5,"°")+" latitude.");
+ const a=$("author").value, local=r[a+"_local_residual"];
+ $("calibration").replaceChildren();
+ if(local!==""){
+  $("calibration").textContent=names[a]+" · uniform residual "+format(r[a+"_lon_arcmin"]-84.45,3)+". Local shift "+format(r[a+"_local_shift"],3)+" gives "+format(local,3)+" residual. First-class entries ";
+  for(const n of r.anchors.split(" "))$("calibration").append(neighbor(r.abbr+" "+n,n)," ");
+ }
+ $("note").textContent=(r.note||"")+" Entries appear in printed order, including alternatives. Select a neighbor to clear the filters and see that entry.";
+ $("block").replaceChildren();
+ const ordinal=Number(r.rank);
+ for(let n=ordinal-2;n<=ordinal+2;n++){
+  const key=r.abbr+" "+n;
+  if(!index.has(key))continue;
+  const btn=neighbor(key,title(index.get(key)));btn.disabled=n===ordinal;
+  $("block").append(btn);
+ }
+ if(r.parent)$("block").append(neighbor(r.parent,"Inspect adopted "+r.parent));
+ for(const alt of rows.filter(s=>s.parent===r.key))$("block").append(neighbor(alt.key,"Inspect alternative "+alt.key));
+}
+$("sky").onclick=e=>{
+ const hit=points.map(p=>({...p,d:Math.hypot(p.x-e.offsetX,p.y-e.offsetY)})).sort((a,b)=>a.d-b.d)[0];
+ if(hit&&hit.d<15){$("choice").value=hit.key;choose();}
+};
+$("choice").onchange=choose;
+function move(n){const el=$("choice");el.selectedIndex=(el.selectedIndex+n+current.length)%current.length;choose();}
+$("next").onclick=()=>move(1);
+$("prev").onclick=()=>move(-1);
+$("find").oninput=()=>refresh();
+for(const id of filters)$(id).onchange=()=>{
+ if(id==="filter"&&["common","local"].includes($("filter").value))$("mode").value="local";
+ refresh();
+};
+$("reset").onclick=()=>{$("author").selectedIndex=0;go("Ari 1");};
+window.addEventListener("resize",draw);
+refresh();
+</script>
+</body>
+</html>

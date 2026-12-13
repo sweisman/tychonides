@@ -28,6 +28,13 @@ with Earth and the Sun once on the opposition side in each such interval.
 The gear sizes and year come from the book. The periods in days are
 calculated here. [Chapter V, the year](https://books.arsastronomica.com/Nicolaus_Reimers_Ursus_Fundamentum_Astronomicum.pdf#page=119)
 
+[Try the wheel](atlas.html#wheel). Set both arms to 0° and advance a quarter
+of the relative turn. Changing the Mars arm from 1.5 to 3 solar arms changes
+the direction seen from Earth. With either length, the first opposition
+falls on day 390.26. Start the Mars arm at 180° instead and the machine
+begins at opposition. The next one still follows 780.52 days later. These
+settings illustrate the geometry. They have no calendar origin.
+
 Longomontanus gives dates and hours for fourteen oppositions referred to the
 true Sun. Rows I–X fall within the years of the observing logs. Taking
 successive differences of their Old Style dates and hours from noon gives

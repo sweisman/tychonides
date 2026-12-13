@@ -611,17 +611,45 @@ function opposition(){
  link(canvas,"Open the full opposition explorer","mars-explorer.html?view=oppositions&model=withheld&quantity=difference");
 }
 function wheel(){
- const seq=range(121).map(i=>({days:fmt(365.2425*i/120,3),carrier_deg:i*3,pointer_deg:fmt(i*3*83/156,3),lag_deg:fmt(i*3*73/156,3)}));
- const panel=frame("Schematic rotating carrier and Mars pointer","",300);
- const out=add(canvas,"output");
+ const directions=range(12).map(i=>i*30);
+ const start=choose("Starting Sun (°)",directions);
+ const pointer=choose("Starting Mars arm (°)",directions);
+ const ratio=choose("Mars arm / solar arm",[1.1,1.25,1.5,2,2.5,3],1.5);
+ const wrap=a=>(a%360+360)%360;
+ const period=365.2425*156/73;
+ const first=wrap(180+pointer-start)*period/360;
  const angle=(a,r)=>[r*Math.cos(a*Math.PI/180),-r*Math.sin(a*Math.PI/180)];
- scrubber(seq.map(r=>r.days+" days"),i=>{
-   const r=seq[i],a=i*3,[dx,dy]=angle(a,104),x=200+dx,y=150+dy,[u,v]=angle(a*83/156,48);
-   panel.querySelector("svg").innerHTML='<circle cx="200" cy="150" r="104" stroke="#9eb7ba" fill="none"/>'+line(200,150,x,y,colors[0],'stroke-width="3"')+dot(200,150,6,colors[0])+dot(x,y,8,"#be7906")+line(x,y,x+u,y+v,colors[1],'stroke-width="3"')+dot(x+u,y+v,5,colors[1])+label(410,70,"Blue carrier   "+a+"°","start")+label(410,113,"Red pointer   "+r.pointer_deg+"°","start")+label(410,156,"Lag   "+r.lag_deg+"°","start")+label(410,226,"Period relative to the Sun   780.52 days","start");
-   out.textContent=r.days+" days · carrier "+a+"° · pointer "+r.pointer_deg+"° · lag "+r.lag_deg+"°";
+ const seq=range(121).map(i=>{
+   const lag=i*3,carrier=wrap(start+lag*156/73),arm=wrap(pointer+lag*83/73);
+   const [x,y]=angle(carrier,1),[u,v]=angle(arm,ratio);
+   const sight=wrap(Math.atan2(-y-v,x+u)*180/Math.PI);
+   return {days:fmt(i*period/120,3),carrier_deg:fmt(carrier,3),pointer_deg:fmt(arm,3),
+     relative_turn_deg:lag,seen_from_earth_deg:fmt(sight,3),distance_in_solar_arms:fmt(Math.hypot(x+u,y+v),3)};
  });
- note("The pointer advances by 83/156 of the carrier angle and falls behind by 73/156. A lag of 360° takes 365.2425 × 156/73 days. The drawing shows directions alone.");
- table("Steps through one turn",seq);
+ const panel=frame("Earth to Sun in blue, Sun to Mars in red, Earth to Mars dashed","",360);
+ const out=add(canvas,"output");
+ const trail=seq.map(r=>{
+   const [x,y]=angle(+r.carrier_deg,42),[u,v]=angle(+r.pointer_deg,42*ratio);
+   return (185+x+u)+","+(180+y+v);
+ }).join(" ");
+ scrubber(seq.map(r=>r.days+" days"),i=>{
+   state.wheelStep=i;
+   const r=seq[i],[dx,dy]=angle(+r.carrier_deg,42),x=185+dx,y=180+dy,[u,v]=angle(+r.pointer_deg,42*ratio);
+   panel.querySelector("svg").innerHTML='<polyline points="'+trail+'" fill="none" stroke="#aec4c3" stroke-width="2"/>'+
+     '<circle cx="185" cy="180" r="42" stroke="#9eb7ba" fill="none"/>'+
+     line(185,180,x+u,y+v,"#49445e",'stroke-dasharray="4 4" stroke-width="2"')+
+     line(185,180,x,y,colors[0],'stroke-width="4"')+line(x,y,x+u,y+v,colors[1],'stroke-width="4"')+
+     dot(185,180,5,colors[0])+dot(x,y,7,"#be7906")+dot(x+u,y+v,4,colors[1])+
+     label(393,63,"Earth to Sun    "+r.carrier_deg+"°","start")+
+     label(393,103,"Sun to Mars    "+r.pointer_deg+"°","start")+
+     label(393,143,"Earth to Mars    "+r.seen_from_earth_deg+"°","start")+
+     label(393,204,"First opposition    day "+fmt(first),"start")+
+     label(393,244,"Following opposition    day "+fmt(first+period),"start")+
+     label(393,284,"Interval    "+fmt(period)+" days","start");
+   out.textContent=r.days+" days · Mars from Earth "+r.seen_from_earth_deg+"° · distance "+r.distance_in_solar_arms+" solar arms";
+ },state.wheelStep||0);
+ note("The faint path follows Mars through one return to the same angle relative to the Sun. The blue carrier turns faster than the red arm. Opposition occurs with the arms pointing in opposite directions and Mars beyond Earth. A longer arm changes the sight line. A new starting angle can also move the first opposition. Each 360° of relative turn takes 365.2425 × 156/73 days.");
+ table("One relative turn at the selected settings",seq);
  table("Observed campaign intervals and the gear period",data(22),["start_row","end_row","tabulated_interval_days","gear_interval_days","table_minus_gear_days"]);
 }
 function rings(){

@@ -24,7 +24,9 @@ Browse by subject to see how the recorded observations bear on each historical q
 
 ## Planetary models and distances
 
+- **Could Jupiter’s place reveal the shape of the Sun’s orbit?** Check the distances to Markab and Aldebaran, then use six years to predict the next. [Star distances and annual displacement](jupiter-orb.md)
 - **How did Jupiter and Saturn reach opposition in the worksheets?** Follow two stars into Jupiter’s right ascension and the relative motions into an elapsed time. [The reductions](planetary-checks.md#when-did-saturn-and-jupiter-reach-opposition) · [The two motions](worksheet-figures.md) · [The parallax of the orb](planetary-checks.md#what-was-the-parallax-of-the-orb)
+- **What could the printed precision resolve?** Compare the periods with hourly motions and reconstruct a diameter from the time Jupiter took to pass a star. [Satellite rates and telescope measurements](satellite-rates.md)
 - **What did Riccioli learn from other observers?** Test periods against hourly rates, compare apparent diameters and trace a repeated angle to the Hessian observations. [Jupiter’s moons](planetary-checks.md#how-fast-did-the-satellites-move) · [Planetary disks](planetary-checks.md#what-could-a-telescope-resolve) · [Jupiter and Aldebaran](planetary-checks.md#which-observations-reappear-in-riccioli)
 - **When did Saturn look round through a telescope?** Follow the dated accounts of its disappearing and returning handles and compare them with Huygens’s published forecast. [Saturn’s changing appearance](saturn-appearances.md)
 
@@ -33,6 +35,7 @@ Browse by subject to see how the recorded observations bear on each historical q
 
 ## Sun
 
+- **Which steps survive for March 23, 1656?** Trace three accounts of the Bologna observation and test the clock and table arguments. [Riccioli’s solar calculation](bologna-arguments.md)
 - **Why did the Landgrave’s tilt differ from Tycho’s?** Compare the two solstice heights in Snellius’s example with six other years at Kassel. [The two solstices](observing-checks.md) · [Where did the Sun rise?](origanus.md#where-the-sun-rose)
 - **What did the noon altitudes establish?** The year-round series shows the seasonal pattern. The solstice readings give the tilt of the ecliptic and show how the inferred solar parallax changes with the adopted refraction and pole height. <a id="the-suns-noon-altitude-through-the-year"></a>[Noon altitudes through the year](sun-year.md) · <a id="the-sun-at-noon-on-the-solstices"></a>[The solstice measurements](solstice-altitudes.md) · <a id="the-obliquity-of-the-ecliptic-from-pytheas-to-riccioli"></a>[Historical determinations of the tilt](obliquity-history.md)
 - **How did Tycho derive his solar theory?** Compare the equinoxes, apogee, and eccentricity obtained from his printed intervals with those reconstructed from the observing log. Longomontanus’s solar theory can also be run from its own starting values. <a id="tychos-solar-theory"></a>[Tycho’s printed calculation](solar-theory.md) · <a id="tychos-solar-theory-from-his-noon-altitudes"></a>[Reconstruction from the noon altitudes](sun-seasons.md) · <a id="longomontanuss-solar-theory"></a>[Longomontanus’s theory](longomontanus-sun.md)
@@ -41,6 +44,9 @@ Browse by subject to see how the recorded observations bear on each historical q
 
 ## Moon and eclipses
 
+- **What did an eclipse digit measure?** Follow Kepler’s arc calculation and compare the summarized magnitudes with the logs. [Eclipse measures](eclipse-digits.md)
+- **Where could the predicted eclipses be seen?** Separate worldwide events from those above the horizon at the town of the ephemeris. [The changing sites, calendars and intervals](eclipse-return.md)
+- **How precisely could Grimaldi time a lunar marking?** Compare his reports with calculated changes at the lunar limb. [Dated comparisons](lunar-withdrawal.md) · [Follow the markings](figures/withdrawal-curves.html)
 - **What could a moving landmark or a partly hidden disk tell an observer?** Follow Mare Crisium, Aldebaran, the parallax tables and eclipse forecasts. [Lunar geometry](sky-research.md#the-moons-place) · [Eclipses](sky-research.md#eclipses-and-a-disappearing-star) · [Forecast dates](sky-research.md#dates-of-return) · [Libration explorer](figures/sky-libration.html)
 - **How did two eclipses give a rate for the Moon’s motion?** Follow Boulliau’s count of revolutions through Riccioli’s daily and annual rates and his subtraction for the motion of the lunar apogee. [The interval between two eclipses](riccioli-lunar-rates.md)
 
@@ -51,6 +57,8 @@ Browse by subject to see how the recorded observations bear on each historical q
 
 ## Stars
 
+- **Can the new star’s repeated heights resolve 20″?** Compare all 20 upper and lower pairs and ten determinations of the pole. [Precision at Augsburg](new-star-precision.md)
+- **Which catalog did Riccioli use?** Follow the descriptions across all 1,470 entries and compare local shifts with a uniform correction. [The full comparison](stellar-crosswalk.md) · [Explore each identification](figures/crosswalk-catalogs.html)
 - **How did the new star fade and which stars could be identified across centuries?** Compare the reports of brightness and precision, Spica’s longitude and Riccioli’s stellar groups. [The new star](sky-research.md#the-new-star-and-the-comet) · [Three catalogs](sky-research.md#three-stellar-catalogs) · [Star identifications](figures/sky-atlas.html)
 - **How was a star’s position established?** Follow Tycho’s right ascension zero point, the meridian altitudes, and the measured angles between reference stars. Riccioli gives another set of star-pair distances. <a id="the-zero-point-of-tychos-star-catalog"></a>[Catalog zero point](zero-point.md) · <a id="the-stars-on-the-meridian-in-tychos-logs"></a>[Meridian observations](meridian-stars.md) · <a id="distances-between-fixed-stars"></a>[Tycho’s star distances](star-distances.md) · [Riccioli’s star distances](riccioli-star-distances.md)
 - **Which changes in position can be traced over time?** Tycho compared ancient and contemporary positions to derive his annual precession of 51″. Repeated seasonal observations of the same stars provide a separate test of annual aberration. [Precession](precession.md) · [Annual aberration](stellar-aberration.md)
@@ -67,7 +75,9 @@ Some later comet orbits incorporate observations from the same apparition. Each 
 
 ## Instruments and tables
 
+- **How long did a clock correction last?** Withhold the next check in a run, follow the Wandsbek reset and compare seasonal arcs and repeated sights at Kassel. [Clock and instrument comparisons](instrument-runs.md)
 - **How repeatable were the readings?** Compare Bürgi’s sextant settings and six clock checks with Tycho’s tests of the Augsburg instrument and refraction near the horizon. [Observing checks](observing-checks.md) · [Angles and clocks on the worksheets](worksheet-figures.md)
+- **Which house column returns the time?** Follow the worked example at 51° and test the rule for intervening latitudes. [Origanus’s house columns](origanus-houses.md)
 - **What could be read from the tables?** Recover day length, time from noon, Sunday letters and rising angles. Transfer a prediction between towns using two sets of meridians. [Origanus’s examples](origanus.md) · [Meridian transfer](meridian-transfer.md)
 - **How did an astronomer convert a sundial reading into equal time?** Follow Riccioli’s two-part correction into the almanacs for 1504 and 1736 and his worked clock example for 1650. [Riccioli’s almanacs](riccioli-almanacs.md)
 
@@ -77,6 +87,7 @@ Some later comet orbits incorporate observations from the same apparition. Each 
 
 ## Modern observations
 
+- **Did the same position survive publication?** Compare both coordinates at their printed precision, move a planet between meridian crossings and check when a magnitude was reported. [Repeated positions, motion and brightness](modern-followup.md)
 - **How does calibration enter a Mars distance?** Recalculate the micrometer experiments of 2001 and 2003 and change the scale, motion or baseline separately. [Micrometer readings](modern-research.md#mars-and-the-micrometer)
 - **How much can a published position change?** Compare paired coordinates and phase corrections, then check what survives a second publication. [Reference frames](modern-research.md#the-origin-of-right-ascension) · [Phase](modern-research.md#phase-and-the-tokyo-residuals) · [Meridian instruments and shared transits](modern-research.md#shared-transits-and-printed-precision)
 - **Which seasons and dates were covered?** Compare the availability of magnitudes and group different versions of an exposure. [Callisto and Titan](modern-research.md#brightness-by-season) · [Mars images](modern-research.md#the-cadence-of-mars-images)

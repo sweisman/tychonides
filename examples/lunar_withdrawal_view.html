@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mare Crisium and the limb | Tychonides</title>
+<style>
+:root{font:17px/1.52 system-ui,sans-serif;color:#17334a;background:#f9f7f1;accent-color:#006c68}
+body{margin:auto;padding:1.5rem 4vw;max-width:1050px}
+h1,h2{font-family:Georgia,serif;line-height:1.15;margin:.55em 0}
+h1{font-size:clamp(2rem,4.6vw,3.4rem)}
+a{color:#045d5d;text-underline-offset:.13em}
+p{max-width:85ch}
+.controls{display:flex;flex-wrap:wrap;gap:.7rem;align-items:end}
+button,select{font:inherit;padding:.5rem .65rem;border:1px solid #92a7ad;border-radius:6px;background:white;color:inherit;cursor:pointer;max-width:100%}
+label{font-weight:600;display:block;font-size:.91rem}
+select{display:block;width:100%}
+button:hover{background:#dcece8}
+:focus-visible{outline:3px solid #b84c1a;outline-offset:3px}
+figure{margin:1.3rem 0;background:#112c40;border-radius:12px;color:white;padding:.9rem}
+canvas{width:100%;height:clamp(280px,35vw,360px);display:block;cursor:crosshair}
+figcaption{font-size:.88rem;margin-top:.6rem}
+#selection,#summary{font-variant-numeric:tabular-nums}
+#summary{border-left:4px solid #06756d;padding-left:.9rem}
+#selection{font-size:.93rem}
+input{width:100%}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
+table{font-size:.94rem;width:100%;border-collapse:collapse}
+th,td{padding:.4rem .28rem;text-align:left;border-bottom:1px solid #bdcbca}
+td:last-child,th:last-child{text-align:right;font-variant-numeric:tabular-nums}
+details{margin:1rem 0;padding:.6rem 0}
+summary{font-weight:600;cursor:pointer}
+@media(max-width:780px){.grid{grid-template-columns:minmax(0,1fr)}figure{padding:.55rem}body{padding:1rem 3vw}}
+</style>
+</head>
+<body>
+<main>
+<a href="../lunar-withdrawal.html">← How the comparison works</a>
+<h1>When did Mare Crisium turn back?</h1>
+<p>Follow each of Riccioli’s 38 comparisons of Hevelius’s timetable with Grimaldi’s judgments. Day zero starts the first predicted date. Move along the curve to see what latitude and changing distance do to the apparent gap.</p>
+<div class="controls">
+<label>Forecast<select id="date"></select></label>
+<button id="prev">← Previous</button><button id="next">Next →</button>
+<label>Model<select id="mode">
+<option value="disk">Relative gap and longitude alone</option>
+<option value="angle">Apparent angular gap</option>
+<option value="proxy">Opposite mark, Grimaldi</option>
+<option value="site">Parallax bounds, all observers</option>
+</select></label>
+</div>
+<p id="summary" role="status"></p>
+<figure>
+<canvas id="curve" role="img" aria-label="Projected separation over twenty days. Exact timing comparisons are tabulated below."></canvas>
+<figcaption><span id="legend"></span> Gray band · printed forecast. Gold shading · nominal interval from the comparison, extending off the right edge for a lower bound. A white line marks the selected model time.</figcaption>
+</figure>
+<label for="day">Model time in days from the start of the forecast</label>
+<input id="day" type="range" min="-10" max="10" value="0" step=".125">
+<p id="selection"></p>
+<div class="grid">
+<section>
+<h2>Days from forecast start</h2>
+<table><thead><tr><th scope="col">Calculated event</th><th scope="col">Day</th></tr></thead>
+<tbody id="timing"></tbody></table>
+<p id="miss"></p>
+</section>
+<section>
+<h2>Nearby register entries</h2>
+<table><thead><tr><th scope="col">Date</th><th scope="col">Mark</th><th scope="col">Gap</th><th scope="col">Model Δ</th></tr></thead>
+<tbody id="reports"></tbody></table>
+<p>Each Δ is the modeled change in percentage points of disk radius across the named day. An asterisk marks a qualified small change. The register gives no numerical threshold for stationarity.</p>
+</section>
+</div>
+<details>
+<summary>What the curves assume</summary>
+<p>Dates use Gregorian midnight boundaries in UT solely for comparison. No observing time or station is assigned. The nominal gold band uses Riccioli’s calendar judgment. Favoring a date need not mean observing a turn on that day. The brief shaded intervals for approximate judgments show only the named day.</p>
+<p>The graph samples a geocentric model every three hours. The table uses an hourly grid. The longitude-only curve fixes latitude at zero and uses an orthographic disk. The relative and angular gaps use both libration angles and the Moon’s angular radius. The nearest approach of the opposite mark provides a separate comparison.</p>
+<p>For the all-observer envelope, allow every direction toward Earth at each instant and use an orthographic disk. The envelope can change sites at every step and ignores whether the feature was illuminated. It sets an outer limit on what geometry alone could permit.</p>
+</details>
+<p><a href="withdrawal-dates.csv">All dates</a> · <a href="withdrawal-reports.csv">Register directions</a> · <a href="withdrawal-samples.csv">Model samples</a></p>
+</main>
+<script>
+"use strict";
+const [windows,reports,samples]=/*DATA*/;
+const $=id=>document.getElementById(id);
+const list=$("date");
+for(const [i,r] of windows.entries())list.add(new Option(r.start+" · "+r.assessment,i));
+const current=()=>windows[list.selectedIndex];
+const f=(v,n=2)=>Number(v).toFixed(n);
+const signed=(v,n=2)=>(v>0?"+":"")+f(v,n);
+function line(target,values){
+ const tr=$(target).insertRow();
+ for(const v of values)tr.insertCell().textContent=v;
+}
+function show(){
+ const r=current();
+ const desc= r.report==="?"?"No comparison recorded.":r.assessment==="supports"?"Riccioli says the reports favor the date.":r.report==="later"?"A later date is favored, with no precise limit.":r.report===">Aug1"?"After August 1.":r.report.startsWith(">=")?"No earlier than day "+r.report.slice(2)+" of the month.":r.report.startsWith(">")?"After day "+r.report.slice(1)+" of the month.":(r.report.startsWith("~")?"About day ":"Day ")+r.report.replace("~","")+" of the month.";
+ $("summary").textContent=r.start+(r.forecast_days===2?" and the next day":"")+(r.forecast_time?" · "+r.forecast_time:"")+". "+desc+" "+r.evidence;
+ $("timing").replaceChildren();
+ for(const [label,k] of [["Monthly longitude crossed","crossing_day"],["Longitude alone","longitude_day"],["Add latitude","latitude_day"],["Relative gap","relative_day"],["Angular gap","angular_day"],["Grimaldi nearest limb","proxy_day"]])line("timing",[label,signed(r[k])]);
+ line("timing",["Possible peak, all sites",signed(r.site_lower_day,1)+" to "+signed(r.site_upper_day,1)]);
+ $("miss").textContent=r.relative_miss===""?"No interval to test.":"Distance of the relative maximum outside the nominal interval is "+f(r.relative_miss)+" days.";
+ $("reports").replaceChildren();
+ const observed=reports.filter(o=>o.start===r.start);
+ if(!observed.length)line("reports",["No entry","—","—","—"]);
+ for(const o of observed)line("reports",[o.date.slice(5),o.feature,o.change+(o.small==="True"?"*":""),signed(o.change_percent)]);
+ draw();
+}
+function draw(){
+ const r=current(), data=samples[r.start], mode=$("mode").value;
+ const cv=$("curve"),c=cv.getContext("2d"), w=cv.clientWidth,h=cv.clientHeight,dpr=window.devicePixelRatio||1;
+ cv.width=w*dpr;cv.height=h*dpr;c.scale(dpr,dpr);
+ const curves=mode==="site"?[data.map(p=>100*(1-Math.sin(p[5]+p[4]))),data.map(p=>100*(1-Math.sin(p[5]-p[4]))),data.map(p=>100*(1-Math.sin(p[5])))]:
+ mode==="disk"?[data.map(p=>p[0]),data.map(p=>p[1])]:[data.map(p=>p[mode==="angle"?2:3])];
+ const all=curves.flat(), lo=Math.floor(Math.min(...all)), hi=Math.ceil(Math.max(...all));
+ const y=v=>h-37-(h-66)*(v-lo)/(hi-lo),x=t=>38+(w-58)*(t+10)/20;
+ function line(x1,y1,x2,y2,color){
+  c.beginPath();c.moveTo(x1,y1);c.lineTo(x2,y2);c.strokeStyle=color;c.stroke();
+ }
+ function band(a,b,color){
+  c.fillStyle=color;c.fillRect(x(a),29,x(b)-x(a),h-66);
+ }
+ band(0,r.forecast_days,"#fff3");
+ if(r.earliest!==null)band(r.earliest,r.upper_edge??10,"#ffc65945");
+ c.font="12px system-ui";c.textAlign="center";c.fillStyle="#ebf5fd";
+ for(let v=-10;v<=10;v+=w<520?5:2){
+  const xx=x(v);
+  line(xx,29,xx,h-37,"#ffffff27");c.fillText(v,xx,h-14);
+ }
+ for(let n=0;n<=4;n++){
+  const v=lo+n*(hi-lo)/4;
+  line(x(-10),y(v),x(10),y(v),"#ffffff27");
+  c.fillText(f(v,hi>50?0:1),17,y(v)+4);
+ }
+ c.textAlign="left";
+ c.fillText(mode==="angle"?"Gap in arcseconds":"Gap as % of radius",38,16);
+ for(let k=0;k<curves.length;k++){
+  c.lineWidth=k===0&&mode!=="site"?3:2;
+  c.strokeStyle=["#9fede1","#ffc67c","#fff"][k];
+  c.beginPath();curves[k].forEach((value,i)=>{if(i)c.lineTo(x(i/8-10),y(value));else c.moveTo(x(-10),y(value));});
+  c.stroke();
+ }
+ c.lineWidth=1;
+ const t=Number($("day").value),p=data[Math.round((t+10)*8)];
+ line(x(t),29,x(t),h-37,"#fff");
+ $("legend").textContent=({disk:"Teal · both libration angles and distance. Gold · longitude alone.",proxy:"Grimaldi’s smallest gap supplies a different reference.",angle:"Angular gap includes the changing apparent size of the Moon.",site:"White curve · geocentric projection. Outer curves · extreme directions toward Earth."})[mode];
+ $("selection").textContent="Day "+signed(t,3)+" · sub-Earth longitude "+signed(p[6])+"°, latitude "+signed(p[7])+"° · "+Math.round(p[8]).toLocaleString("en-US")+" km · Crisium "+f(p[0])+"% ("+f(p[2],1)+"″) · Grimaldi "+f(p[3])+"%";
+}
+function move(n){
+ list.selectedIndex=(list.selectedIndex+n+windows.length)%windows.length;
+ $("day").value=0;show();
+}
+$("next").onclick=()=>move(1);
+$("prev").onclick=()=>move(-1);
+list.onchange=()=>move(0);
+$("day").oninput=$("mode").onchange=draw;
+$("curve").onclick=e=>{$("day").value=20*(e.offsetX-38)/($("curve").clientWidth-58)-10;draw();};
+window.addEventListener("resize",draw);
+show();
+</script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+author,scope,certainty_or_filter,descriptions,lon_count,median_lon_arcmin,lat_count,median_lat_arcmin,both_count,median_distance_arcmin,class_count,class_agree,within_ten_of_84_45,shifted_median_distance,local_tests,local_median_absolute_residual,uniform_median_absolute_residual
+brahe,all pairs,all,772,765,83.0,764,0.16667,758,78.81538,762,754,730,1.95569,572,0.38333,1.95
+brahe,all pairs,no supplied sign,664,658,83.0,658,0.25,653,79.41777,654,646,626,1.96478,503,0.21667,1.95
+brahe,all pairs,1,98,96,82.75833,97,0.25,95,78.79457,97,97,90,2.16897,0,,
+brahe,all pairs,2,674,669,83.0,667,0.16667,663,78.83619,665,657,640,1.93653,572,0.38333,1.95
+brahe,all pairs,3,0,0,,0,,0,,0,0,0,,0,,
+brahe,all pairs,4,0,0,,0,,0,,0,0,0,,0,,
+brahe,all pairs,unstated,0,0,,0,,0,,0,0,0,,0,,
+brahe,all pairs,both local tests,559,559,83.0,554,0.16667,554,79.88152,551,543,533,1.94206,559,0.38333,1.95
+brahe,all pairs,both with two anchors,427,427,83.0,422,0.23333,422,81.02674,420,412,406,1.94568,427,0.45,1.95
+brahe,all pairs,both using release certainty,535,535,83.0,530,0.16667,530,79.82108,527,519,510,1.94054,535,0.425,1.95
+brahe,strict,all,713,709,83.0,707,0.16667,703,78.87793,704,697,677,1.94501,537,0.38333,1.95
+brahe,strict,no supplied sign,609,606,83.0,605,0.25,602,79.46573,600,593,577,1.962,469,0.21667,1.95
+brahe,strict,1,81,79,82.78333,80,0.16667,78,79.51317,80,80,73,2.13167,0,,
+brahe,strict,2,632,630,83.0,627,0.16667,625,78.83619,624,617,604,1.93684,537,0.38333,1.95
+brahe,strict,3,0,0,,0,,0,,0,0,0,,0,,
+brahe,strict,4,0,0,,0,,0,,0,0,0,,0,,
+brahe,strict,unstated,0,0,,0,,0,,0,0,0,,0,,
+brahe,strict,both local tests,524,524,83.0,520,0.16667,520,79.96815,516,509,501,1.94054,524,0.38333,1.95
+brahe,strict,both with two anchors,397,397,83.0,393,0.25,393,81.11837,390,383,379,1.94402,397,0.45,1.95
+brahe,strict,both using release certainty,500,500,83.0,496,0.16667,496,79.90603,492,485,478,1.93996,500,0.425,1.95
+brahe,candidate,all,59,56,83.0,57,0.16667,55,77.61296,58,57,53,2.16667,35,0.3,1.95
+brahe,candidate,no supplied sign,55,52,83.0,53,0.16667,51,78.07393,54,53,49,2.16667,34,0.28334,1.95834
+brahe,candidate,1,17,17,82.61667,17,0.66667,17,72.88531,17,17,17,2.4647,0,,
+brahe,candidate,2,42,39,83.0,40,0.16667,38,78.7313,41,40,36,1.76707,35,0.3,1.95
+brahe,candidate,3,0,0,,0,,0,,0,0,0,,0,,
+brahe,candidate,4,0,0,,0,,0,,0,0,0,,0,,
+brahe,candidate,unstated,0,0,,0,,0,,0,0,0,,0,,
+brahe,candidate,both local tests,35,35,83.0,34,0.16667,34,78.7313,35,34,32,2.11658,35,0.3,1.95
+brahe,candidate,both with two anchors,30,30,82.74166,29,0.16667,29,79.46753,30,29,27,2.28759,30,0.71667,2.20834
+brahe,candidate,both using release certainty,35,35,83.0,34,0.16667,34,78.7313,35,34,32,2.11658,35,0.3,1.95
+longomontanus,all pairs,all,772,756,84.14167,761,0.16667,755,79.8902,765,759,711,1.51533,564,0.45,1.45
+longomontanus,all pairs,no supplied sign,664,652,84.0,657,0.25,651,80.27827,657,651,613,1.46499,498,0.45,1.45
+longomontanus,all pairs,1,98,97,83.98333,98,0.25,97,79.56509,97,97,88,1.95786,0,,
+longomontanus,all pairs,2,674,659,84.16667,663,0.16667,658,79.94791,668,662,623,1.45842,564,0.45,1.45
+longomontanus,all pairs,3,0,0,,0,,0,,0,0,0,,0,,
+longomontanus,all pairs,4,0,0,,0,,0,,0,0,0,,0,,
+longomontanus,all pairs,unstated,0,0,,0,,0,,0,0,0,,0,,
+longomontanus,all pairs,both local tests,559,559,84.0,558,0.175,558,81.08103,554,549,536,1.41986,559,0.45,1.45
+longomontanus,all pairs,both with two anchors,427,427,84.0,426,0.25,426,82.01771,422,417,409,1.54358,427,0.45,1.45
+longomontanus,all pairs,both using release certainty,535,535,84.0,534,0.16667,534,80.9213,530,525,513,1.45629,535,0.45,1.45
+longomontanus,strict,all,713,697,84.16667,703,0.16667,697,80.05553,706,700,660,1.51205,526,0.45,1.45
+longomontanus,strict,no supplied sign,609,597,84.0,603,0.25,597,80.39875,602,596,565,1.45509,461,0.45,1.05
+longomontanus,strict,1,81,80,83.95,81,0.25,80,80.38595,80,80,73,1.73583,0,,
+longomontanus,strict,2,632,617,84.2,622,0.16667,617,79.98239,626,620,587,1.46768,526,0.45,1.45
+longomontanus,strict,3,0,0,,0,,0,,0,0,0,,0,,
+longomontanus,strict,4,0,0,,0,,0,,0,0,0,,0,,
+longomontanus,strict,unstated,0,0,,0,,0,,0,0,0,,0,,
+longomontanus,strict,both local tests,524,524,84.0,524,0.21667,524,81.25866,519,514,504,1.42109,524,0.45,1.45
+longomontanus,strict,both with two anchors,397,397,84.0,397,0.26667,397,82.13077,392,387,382,1.54868,397,0.45,1.45
+longomontanus,strict,both using release certainty,500,500,84.0,500,0.16667,500,81.20369,495,490,481,1.45951,500,0.45,1.45
+longomontanus,candidate,all,59,59,84.11667,58,0.16667,58,77.3608,59,59,51,1.66466,38,0.63333,1.45
+longomontanus,candidate,no supplied sign,55,55,84.11667,54,0.16667,54,78.07223,55,55,48,1.66466,37,0.55,1.45
+longomontanus,candidate,1,17,17,84.11667,17,0.16667,17,70.51842,17,17,15,2.92045,0,,
+longomontanus,candidate,2,42,42,84.08334,41,0.16667,41,78.65927,42,42,36,1.42024,38,0.63333,1.45
+longomontanus,candidate,3,0,0,,0,,0,,0,0,0,,0,,
+longomontanus,candidate,4,0,0,,0,,0,,0,0,0,,0,,
+longomontanus,candidate,unstated,0,0,,0,,0,,0,0,0,,0,,
+longomontanus,candidate,both local tests,35,35,84.0,34,0.16667,34,79.69142,35,35,32,1.41696,35,0.55,1.45
+longomontanus,candidate,both with two anchors,30,30,83.75,29,0.16667,29,80.40844,30,30,27,1.45735,30,0.71667,1.45
+longomontanus,candidate,both using release certainty,35,35,84.0,34,0.16667,34,79.69142,35,35,32,1.41696,35,0.55,1.45

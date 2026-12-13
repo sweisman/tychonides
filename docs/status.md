@@ -2,7 +2,11 @@
 
 Catalog 1.4.10 contains 711,473 quantities. The latest review distinguishes Tycho’s refraction estimate from his table prescription and revises Mars and comet calculations in the *Astronomia Danica*. [Search or download the catalog](../resources/catalog/) · [What changed](catalog-record-audits.md#brahe-and-longomontanus-in-1410)
 
+The [43 research questions](research-opportunities.md) now have 18 direct comparisons, 19 trials under stated assumptions and six limits. For example, [Riccioli’s stellar table](stellar-crosswalk.md) can be tested across 1,470 entries. [His March 23 solar prediction](bologna-arguments.md) still lacks a worksheet.
+
 ## Next up
+
+**Which stars does the Aquarius heading cover?** The printed third class starts after Fomalhaut. The catalog assigns it to 24 earlier entries as well. [The comparison](stellar-crosswalk.md#the-test-of-local-corrections) preserves both readings. A review of the class boundary would settle which stars belong in the local correction test.
 
 **Which tilt did Origanus use?** The headings on two tables of oblique ascension both give 23°31′30″. The numbers on pp. 220–221 follow 23°28′ much more closely. A worked example tied to that opening or an independent witness to its heading could distinguish a calculation choice from a printing difference. [Two openings compared](origanus.md#where-the-sun-rose)
 

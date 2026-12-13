@@ -6,6 +6,8 @@ The meridian catalogs raise a related question. When two publications give posit
 
 [Mars](#mars-and-the-micrometer) · [Reference frame](#the-origin-of-right-ascension) · [Phase](#phase-and-the-tokyo-residuals) · [Repeated publications](#shared-transits-and-printed-precision) · [Brightness](#brightness-by-season) · [Images](#the-cadence-of-mars-images)
 
+The [follow-up calculations](modern-followup.md) compare individual coordinate fields and the effect of motion between sites. They also test which Mars settings matter and how the chance of a reported magnitude varies with the position of the Sun.
+
 ## Mars and the micrometer
 
 **A 1% increase in angular scale changes the inferred distance by as much as 9.51% in the 2001 experiment and by 0.99% in 2003.** In 2001 the observers supplied the planet’s motion independently. In 2003 they measured it with the same instrument.
@@ -80,6 +82,8 @@ Across **all targets**, 350 fields in Washington 6b/6c carry placeholder seconds
 Every JPL Tokyo row (342) and JPL La Palma row (3,904) has a same-target, same-day label in PMC88 or [Carlsberg](https://cdsarc.cds.unistra.fr/viz-bin/cat/I/256), respectively. The 342 Tokyo labels include all the Mars and Jupiter observations in the phase plots. Carlsberg uses TT. Multiple records can share the same day. For an independent-site comparison, Bordeaux and La Palma share 86 such days for Neptune, 64 for Uranus, 18 for Titan and three for Iapetus. These are observing windows. The comparison makes no position matches by angular agreement.
 
 [Yearly instrument and limb counts](figures/modern-instruments.csv) · [Shared day labels](figures/modern-coincidences.csv) · [Candidate links and qualified fields](figures/modern-overlaps.csv)
+
+The [site-specific check](modern-followup.md#which-digits-survive) separates Washington from Black Birch in W2. It identifies 338 same-day omissions at Washington and 12 fields with no same-day counterpart there. At La Palma it compares all 3,904 coordinate pairs, retaining repeated clock readings as groups. The [comparison between sites](modern-followup.md#how-far-did-the-planet-move) uses time windows that can cross midnight.
 
 ## Brightness by season
 

@@ -1,0 +1,65 @@
+satellite,authority,attribution,quantity,expression,value,unit,role,id
+I,Hodiernæ,Hodiernæ,clock_elapsed_time,1 | 18 | 28 | 44,152924,second_of_time,historical_input,assertion-sriccioli-astronomia-reformata-01919fe558aabb87fbd3
+IV,Vuendelino,Vuendelino,clock_elapsed_time,16 | 756/1000,,second_of_time,historical_input,assertion-sriccioli-astronomia-reformata-03e49becdbf8d6867db1
+III,Galilæo,Galilæo,clock_elapsed_time,7 | 4 | 0,619200,second_of_time,historical_input,assertion-sriccioli-astronomia-reformata-05158ca7ec53dc146f5a
+IV,Rheitensi,Rheitensi,clock_elapsed_time,16 | 18 | 0 | 0,1447200,second_of_time,historical_input,assertion-sriccioli-astronomia-reformata-06c7444db0b81e974d44
+IV,Mario,Mario,angular_hourly_motion,0 | 53 | 30,3210,arcsecond_per_source_hour,historical_input,assertion-sriccioli-astronomia-reformata-0faf710f0781d3f2e0ff
+II,Vuendelino,Vuēdelino,distance_in_semidiameters,5 | 0,5,source_semidiameter,historical_input,assertion-sriccioli-astronomia-reformata-11c740ab22f643eda805
+III,Hodiernæ,Hodiernæ,clock_elapsed_time,7 | 4 | 1 | 26,619286,second_of_time,historical_input,assertion-sriccioli-astronomia-reformata-12d63ad44da3fb68a64a
+II,Hodiernæ,Hodiernæ,angular_hourly_motion,4 | 13 | 13,15193,arcsecond_per_source_hour,historical_input,assertion-sriccioli-astronomia-reformata-13579a19dd40879a84ae
+IV,Rheitensi,Rheitensi,distance_in_semidiameters,10 | 0,10,source_semidiameter,historical_input,assertion-sriccioli-astronomia-reformata-14555b80eaedcc8893d7
+II,Hodiernæ,Hodiernæ,clock_elapsed_time,3 | 13 | 18 | 15,307095,second_of_time,historical_input,assertion-sriccioli-astronomia-reformata-17c0ffaf1fa8a5b6e506
+III,Rheitensi,Rheitensi,distance_in_semidiameters,6 | 0,6,source_semidiameter,historical_input,assertion-sriccioli-astronomia-reformata-191d20e43daef0eafb1e
+III,Rheitensi,Rheitensi,clock_elapsed_time,7 | 4 | 0 | 0,619200,second_of_time,historical_input,assertion-sriccioli-astronomia-reformata-2154133bb63c934f8e2f
+I,Mario,Mario,angular_daily_motion,203 | 25 | 0,732300,arcsecond_per_source_day,historical_input,assertion-sriccioli-astronomia-reformata-29f2bc8b718e9d6ccff3
+I,Vuendelino,Vuendelino,clock_elapsed_time,1 | 769/1000,,second_of_time,historical_input,assertion-sriccioli-astronomia-reformata-2c84905e93d2879e446e
+II,Mario,Mario,clock_elapsed_time,3 | 13 | 18 | 0,307080,second_of_time,historical_input,assertion-sriccioli-astronomia-reformata-2d6c392e6475aeccb8de
+III,Galilæo,Galilæo,distance_in_semidiameters,8 | 0,8,source_semidiameter,historical_input,assertion-sriccioli-astronomia-reformata-2f5d158c1529a03c4fee
+I,Galilæo,Galilæo,clock_elapsed_time,1 | 18 | 30,153000,second_of_time,historical_input,assertion-sriccioli-astronomia-reformata-36ce9bcf007d2c199832
+III,Mario,Mario,angular_hourly_motion,2 | 6 | 30,7590,arcsecond_per_source_hour,historical_input,assertion-sriccioli-astronomia-reformata-371174589a42887438aa
+II,Mario,Sim. Mario,distance_in_semidiameters,5 | 0,5,source_semidiameter,historical_input,assertion-sriccioli-astronomia-reformata-399eb75c462cc64ba0aa
+II,Hodiernæ,Hodiernæ,angular_daily_motion,101 | 17 | 21,364641,arcsecond_per_source_day,historical_input,assertion-sriccioli-astronomia-reformata-3ee3d34bc7257308e841
+IV,Hodiernæ,Hodiernæ,angular_hourly_motion,0 | 53 | 42,3222,arcsecond_per_source_hour,historical_input,assertion-sriccioli-astronomia-reformata-41a1fe6a89b7dd015e4b
+I,Rheitensi,Rheitensi,clock_elapsed_time,1 | 18 | 30 | 0,153000,second_of_time,historical_input,assertion-sriccioli-astronomia-reformata-46debe404d36891fccbd
+II,Vuendelino,Vuendelino,clock_elapsed_time,3 | 554/1000,,second_of_time,historical_input,assertion-sriccioli-astronomia-reformata-4db24b3f50347aebe486
+I,Heuelio,Heuelio,clock_elapsed_time,1 | 18 | 28 | 0,152880,second_of_time,historical_input,assertion-sriccioli-astronomia-reformata-5aaf5bb802068d4d217f
+II,Hodiernæ,Hodiernæ,distance_in_semidiameters,5 | 30,11/2,source_semidiameter,historical_input,assertion-sriccioli-astronomia-reformata-5f2cd67a2ffa1faf335d
+II,Rheitensi,Rheitensi,clock_elapsed_time,3 | 13 | 20 | 0,307200,second_of_time,historical_input,assertion-sriccioli-astronomia-reformata-60ef36df140f13ca5c3c
+I,Mario,Mario,clock_elapsed_time,1 | 18 | 28 | 30,152910,second_of_time,historical_input,assertion-sriccioli-astronomia-reformata-618282d8276efec7d860
+I,Vuendelino,Vuēdelino,distance_in_semidiameters,3 | 0,3,source_semidiameter,historical_input,assertion-sriccioli-astronomia-reformata-684254df4c6917002bad
+IV,Vuendelino,Vuēdelino,distance_in_semidiameters,14 | 0,14,source_semidiameter,historical_input,assertion-sriccioli-astronomia-reformata-6c055dd3c7961eb29191
+III,Heuelio,Heuelio,clock_elapsed_time,7 | 3 | 57 | 0,619020,second_of_time,historical_input,assertion-sriccioli-astronomia-reformata-6d0480d7796661413574
+IV,Heuelio,Heuelio,clock_elapsed_time,16 | 18 | 9 | 0,1447740,second_of_time,historical_input,assertion-sriccioli-astronomia-reformata-6d1e41f771228caf4921
+II,Galilæo,Galilæo,distance_in_semidiameters,5 | 0,5,source_semidiameter,historical_input,assertion-sriccioli-astronomia-reformata-79a7ee5884e40754f55f
+I,Mario,Mario,angular_hourly_motion,8 | 28 | 30,30510,arcsecond_per_source_hour,historical_input,assertion-sriccioli-astronomia-reformata-8380c0a1cfe787f770c8
+I,Hodiernæ,Hodiernæ,distance_in_semidiameters,3 | 30,7/2,source_semidiameter,historical_input,assertion-sriccioli-astronomia-reformata-8480e79ca768532e6da1
+II,Galilæo,Galilæo,angular_hourly_motion,4 | 13,15180,arcsecond_per_source_hour,historical_input,assertion-sriccioli-astronomia-reformata-84cfb4b8251fb653d79d
+IV,Hodiernæ,Hodiernæ,angular_daily_motion,21 | 28 | 48,77328,arcsecond_per_source_day,historical_input,assertion-sriccioli-astronomia-reformata-8e10d09eeadb68ee5ebf
+I,Rheitensi,Rheitensi,distance_in_semidiameters,3 | 0,3,source_semidiameter,historical_input,assertion-sriccioli-astronomia-reformata-95e50d7191435b5d289a
+III,Vuendelino,Vuendelino,clock_elapsed_time,7 | 164/1000,,second_of_time,historical_input,assertion-sriccioli-astronomia-reformata-9dcf23edf678cd89c201
+II,Rheitensi,Rheitensi,distance_in_semidiameters,4 | 0,4,source_semidiameter,historical_input,assertion-sriccioli-astronomia-reformata-9dee5c55217961316189
+II,Heuelio,Heuelio,clock_elapsed_time,3 | 13 | 18 | 0,307080,second_of_time,historical_input,assertion-sriccioli-astronomia-reformata-a28600971f383559fb0e
+III,Hodiernæ,Hodiernæ,angular_hourly_motion,2 | 5 | 34,7534,arcsecond_per_source_hour,historical_input,assertion-sriccioli-astronomia-reformata-a329e4f3c0f606fa10a8
+II,Mario,Mario,angular_hourly_motion,4 | 13 | 0,15180,arcsecond_per_source_hour,historical_input,assertion-sriccioli-astronomia-reformata-a47e2433835e77f16f9e
+III,Hodiernæ,Hodiernæ,distance_in_semidiameters,9 | 0,9,source_semidiameter,historical_input,assertion-sriccioli-astronomia-reformata-a9e409231f9980708b43
+IV,Hodiernæ,Hodiernæ,clock_elapsed_time,16 | 18 | 14 | 33,1448073,second_of_time,historical_input,assertion-sriccioli-astronomia-reformata-b22e1b5207ec260c3391
+II,Mario,Mario,angular_daily_motion,101 | 17 | 22,364642,arcsecond_per_source_day,historical_input,assertion-sriccioli-astronomia-reformata-b442786232de812b9b84
+IV,Mario,Mario,clock_elapsed_time,16 | 18 | 9 | 15,1447755,second_of_time,historical_input,assertion-sriccioli-astronomia-reformata-b509c670b35347ddd89c
+I,Mario,Sim. Mario,distance_in_semidiameters,3 | 0,3,source_semidiameter,historical_input,assertion-sriccioli-astronomia-reformata-b57b89b5bba26a222818
+I,Hodiernæ,Hodiernæ,angular_daily_motion,203 | 23 | 44,732224,arcsecond_per_source_day,historical_input,assertion-sriccioli-astronomia-reformata-b752a1d8b4e30e8b529f
+IV,Mario,Sim. Mario,distance_in_semidiameters,13 | 0,13,source_semidiameter,historical_input,assertion-sriccioli-astronomia-reformata-d15113b07abb3eb23eef
+I,Galilæo,Galilæo,angular_hourly_motion,8 | 29,30540,arcsecond_per_source_hour,historical_input,assertion-sriccioli-astronomia-reformata-d19bb65a3d8ba732bebf
+III,Mario,Mario,clock_elapsed_time,7 | 3 | 56 | 34,618994,second_of_time,historical_input,assertion-sriccioli-astronomia-reformata-d2521654b2a7e2437081
+III,Galilæo,Galilæo,angular_hourly_motion,2 | 6,7560,arcsecond_per_source_hour,historical_input,assertion-sriccioli-astronomia-reformata-d39eb0d7dca9afbd98c1
+III,Mario,Sim. Mario,distance_in_semidiameters,8 | 0,8,source_semidiameter,historical_input,assertion-sriccioli-astronomia-reformata-d3a9d22f767ad70f68bb
+I,Galilæo,Galilæo,distance_in_semidiameters,3 | 0,3,source_semidiameter,historical_input,assertion-sriccioli-astronomia-reformata-d4939cf68ff371acb288
+IV,Hodiernæ,Hodiernæ,distance_in_semidiameters,14 | 30,29/2,source_semidiameter,historical_input,assertion-sriccioli-astronomia-reformata-d7e2a2ee56b8cca82efd
+III,Hodiernæ,Hodiernæ,angular_daily_motion,50 | 13 | 32,180812,arcsecond_per_source_day,historical_input,assertion-sriccioli-astronomia-reformata-dc8e4357a8f8f15d116e
+III,Mario,Mario,angular_daily_motion,50 | 14 | 57,180897,arcsecond_per_source_day,historical_input,assertion-sriccioli-astronomia-reformata-dcd697d9f5d1d4c2c532
+II,Galilæo,Galilæo,clock_elapsed_time,3 | 13 | 20,307200,second_of_time,historical_input,assertion-sriccioli-astronomia-reformata-e1e1c51540a0da631b46
+IV,Galilæo,Galilæo,distance_in_semidiameters,12 | 0,12,source_semidiameter,historical_input,assertion-sriccioli-astronomia-reformata-e4b78e3b07eeb1ae4717
+IV,Mario,Mario,angular_daily_motion,21 | 29 | 3½,154687/2,arcsecond_per_source_day,historical_input,assertion-sriccioli-astronomia-reformata-e96125512a2599621f37
+IV,Galilæo,Galilæo,clock_elapsed_time,16 | 18 | 0,1447200,second_of_time,historical_input,assertion-sriccioli-astronomia-reformata-eb75b1da28420bede19e
+IV,Galilæo,Galilæo,angular_hourly_motion,0 | 54 | 30,3270,arcsecond_per_source_hour,historical_input,assertion-sriccioli-astronomia-reformata-ecd1a3a3cece39b608a5
+I,Hodiernæ,Hodiernæ,angular_hourly_motion,8 | 28 | 29½,61019/2,arcsecond_per_source_hour,historical_input,assertion-sriccioli-astronomia-reformata-f55a309027021b568a50
+III,Vuendelino,Vuēdelino,distance_in_semidiameters,8 | 0,8,source_semidiameter,historical_input,assertion-sriccioli-astronomia-reformata-fb4dfc8839f2628ff2e5

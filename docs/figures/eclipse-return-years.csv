@@ -1,0 +1,217 @@
+year,site,table,calendar,listed_sun,listed_moon,coincidences,global_Sun,local_Sun,global_Moon,local_Moon,global_penumbral,local_penumbral
+1485,unknown,unknown,unspecified,1,0,,2,,1,,1,
+1486,unknown,unknown,unspecified,1,1,,2,,2,,0,
+1487,unknown,unknown,unspecified,1,1,,2,,2,,0,
+1488,unknown,unknown,unspecified,1,0,,2,,1,,2,
+1489,unknown,unknown,unspecified,0,1,,3,,2,,0,
+1490,unknown,unknown,unspecified,0,2,,3,,2,,0,
+1491,unknown,unknown,unspecified,1,0,,2,,2,,0,
+1492,unknown,unknown,unspecified,0,0,,2,,0,,3,
+1493,unknown,unknown,unspecified,1,1,,2,,2,,0,
+1494,unknown,unknown,unspecified,1,1,,2,,2,,0,
+1495,unknown,unknown,unspecified,0,0,,2,,0,,2,
+1496,unknown,unknown,unspecified,0,0,,2,,1,,1,
+1497,unknown,unknown,unspecified,1,1,,3,,2,,0,
+1498,unknown,unknown,unspecified,0,0,,3,,2,,0,
+1499,unknown,unknown,unspecified,0,0,,2,,0,,4,
+1500,unknown,unknown,unspecified,1,2,,2,,2,,0,
+1501,unknown,unknown,unspecified,0,1,,3,,2,,0,
+1502,unknown,unknown,unspecified,1,1,,2,,1,,1,
+1503,unknown,unknown,unspecified,0,0,,2,,0,,3,
+1504,unknown,unknown,unspecified,0,1,,2,,2,,0,
+1505,unknown,unknown,unspecified,0,1,,2,,2,,0,
+1506,unknown,unknown,unspecified,1,0,,2,,1,,1,
+1507,Ulm,Alphonsine,unspecified,0,0,,2,0,2,0,1,1
+1508,Ulm,Alphonsine,unspecified,0,1,,4,0,2,0,0,0
+1509,Ulm,Alphonsine,unspecified,0,1,,2,0,2,1,0,0
+1510,Ulm,Alphonsine,unspecified,0,0,,2,0,0,0,3,2
+1511,Ulm,Alphonsine,unspecified,0,1,,2,0,2,1,0,0
+1512,Ulm,Alphonsine,unspecified,0,1,,3,0,2,0,0,0
+1513,Ulm,Alphonsine,unspecified,1,0,,2,1,2,1,0,0
+1514,Ulm,Alphonsine,unspecified,0,0,,2,0,0,0,2,0
+1515,Ulm,Alphonsine,unspecified,0,1,,3,0,2,1,0,0
+1516,Ulm,Alphonsine,unspecified,1,2,,2,0,2,2,0,0
+1517,Ulm,Alphonsine,unspecified,0,0,,3,1,0,0,4,2
+1518,Ulm,Alphonsine,unspecified,1,1,,2,1,2,1,0,0
+1519,Ulm,Alphonsine,unspecified,1,1,,3,1,2,1,0,0
+1520,Ulm,Alphonsine,unspecified,1,0,,2,1,2,1,0,0
+1521,Ulm,Alphonsine,unspecified,0,0,,2,0,0,0,3,2
+1522,Ulm,Alphonsine,unspecified,0,1,,2,0,2,1,0,0
+1523,Ulm,Alphonsine,unspecified,0,2,,2,0,2,2,0,0
+1524,Ulm,Alphonsine,unspecified,0,0,,2,0,1,0,1,1
+1525,Ulm,Alphonsine,unspecified,0,2,,2,1,1,1,1,1
+1526,Ulm,Alphonsine,unspecified,0,1,,4,0,3,2,0,0
+1527,Ulm,Alphonsine,unspecified,0,0,,2,0,2,1,0,0
+1528,Ulm,Alphonsine,unspecified,0,0,,2,0,0,0,3,2
+1529,Ulm,Alphonsine,unspecified,0,1,,2,0,2,1,0,0
+1530,Ulm,Alphonsine,unspecified,1,1,,3,1,2,1,0,0
+1531,Ulm,Alphonsine,unspecified,0,0,,2,0,2,1,0,0
+1532,Ulm,Alphonsine,unspecified,1,0,,2,1,0,0,2,2
+1533,Ulm,Alphonsine,unspecified,0,1,,2,0,2,1,0,0
+1534,Ulm,Alphonsine,unspecified,1,1,,2,1,2,1,0,0
+1535,Ulm,Alphonsine,unspecified,0,0,,2,0,0,0,4,2
+1536,Ulm,Alphonsine,unspecified,1,1,,3,1,2,1,0,0
+1537,Ulm,Alphonsine,unspecified,0,2,,3,0,2,2,0,0
+1538,Ulm,Alphonsine,unspecified,0,2,,2,0,2,2,0,0
+1539,Ulm,Alphonsine,unspecified,1,0,,2,1,0,0,3,1
+1540,Ulm,Alphonsine,unspecified,1,0,,2,1,2,0,0,0
+1541,Ulm,Alphonsine,unspecified,1,1,,3,1,2,1,0,0
+1542,Ulm,Alphonsine,unspecified,0,1,,2,0,1,1,1,0
+1543,Ulm,Alphonsine,unspecified,0,0,,2,0,1,0,1,1
+1544,Ulm,Alphonsine,unspecified,1,3,,3,1,2,2,0,0
+1545,Ulm,Alphonsine,unspecified,1,0,,2,1,3,2,0,0
+1546,Ulm,Alphonsine,unspecified,0,0,,2,0,0,0,3,2
+1547,Ulm,Alphonsine,unspecified,1,2,,2,1,2,2,0,0
+1548,Ulm,Alphonsine,unspecified,0,1,,3,0,2,2,0,0
+1549,Ulm,Alphonsine,unspecified,0,1,,2,0,2,2,0,0
+1550,Ulm,Alphonsine,unspecified,0,0,,2,0,0,0,3,2
+1551,Ulm,Alphonsine,unspecified,1,1,,2,1,2,2,0,0
+1552,Ulm,Alphonsine,unspecified,0,0,,2,0,2,0,0,0
+1553,Ulm,Alphonsine,unspecified,1,1,,2,1,1,1,3,3
+1554,Antwerp,Prutenic,unspecified,0,1,,2,1,2,1,0,0
+1555,Antwerp,Prutenic,unspecified,0,1,,4,0,2,1,0,0
+1556,Antwerp,Prutenic,unspecified,1,1,,2,0,2,1,0,0
+1557,Antwerp,Prutenic,unspecified,0,0,,2,0,0,0,4,3
+1558,Antwerp,Prutenic,unspecified,0,1,,2,1,2,1,0,0
+1559,Antwerp,Prutenic,unspecified,0,1,,3,0,2,1,0,0
+1560,Antwerp,Prutenic,unspecified,1,1,,2,1,2,1,0,0
+1561,Antwerp,Prutenic,unspecified,0,0,,2,0,0,0,2,1
+1562,Antwerp,Prutenic,unspecified,0,1,,2,0,2,1,0,0
+1563,Antwerp,Prutenic,unspecified,1,1,,3,1,2,1,0,0
+1564,Antwerp,Prutenic,unspecified,0,0,,2,0,1,0,4,3
+1565,Antwerp,Prutenic,unspecified,1,1,,2,0,2,2,0,0
+1566,Antwerp,Prutenic,unspecified,0,1,,3,0,2,2,0,0
+1567,Antwerp,Prutenic,unspecified,1,1,,2,1,2,1,0,0
+1568,Antwerp,Prutenic,unspecified,0,0,,2,0,0,0,3,1
+1569,Antwerp,Prutenic,unspecified,0,1,,2,0,2,1,0,0
+1570,Antwerp,Prutenic,unspecified,0,2,,2,0,2,2,0,0
+1571,Antwerp,Prutenic,unspecified,0,0,,2,1,1,0,2,2
+1572,Antwerp,Prutenic,unspecified,0,1,,2,0,2,1,1,1
+1573,Antwerp,Prutenic,unspecified,0,1,,4,2,2,1,0,0
+1574,Antwerp,Prutenic,unspecified,1,0,,2,1,2,0,0,0
+1575,Antwerp,Prutenic,unspecified,0,0,,2,0,0,0,4,2
+1576,Antwerp,Prutenic,unspecified,0,1,,2,0,2,1,0,0
+1577,Tübingen,Prutenic,unspecified,0,2,,3,0,2,2,0,0
+1578,Tübingen,Prutenic,unspecified,0,1,,2,0,2,1,0,0
+1579,Tübingen,Prutenic,unspecified,1,0,,2,1,0,0,3,2
+1580,Tübingen,Prutenic,unspecified,0,1,,2,0,2,1,0,0
+1581,Tübingen,Prutenic,unspecified,0,2,,2,0,2,2,0,0
+1582,Tübingen,Prutenic,Gregorian,1,1,0,3,1,1,1,3,2
+1583,Tübingen,Prutenic,Gregorian,0,1,1,2,0,2,0,1,1
+1584,Tübingen,Prutenic,Gregorian,0,2,1,3,1,2,1,0,0
+1585,Tübingen,Prutenic,Gregorian,1,1,2,2,0,2,0,0,0
+1586,Venice,Prutenic,Gregorian,0,0,0,2,0,0,0,3,3
+1587,Venice,Prutenic,Gregorian,0,1,1,2,0,2,1,0,0
+1588,Venice,Prutenic,Gregorian,1,2,3,2,0,2,2,0,0
+1589,Venice,Prutenic,Gregorian,0,1,1,2,0,1,1,1,0
+1590,Venice,Prutenic,Gregorian,1,1,2,2,1,1,1,1,1
+1591,Venice,Prutenic,Gregorian,1,3,4,4,1,3,2,0,0
+1592,Venice,Prutenic,Gregorian,0,2,2,2,0,2,2,0,0
+1593,Venice,Prutenic,Gregorian,1,0,1,2,1,0,0,4,2
+1594,Venice,Prutenic,Gregorian,1,1,2,2,0,2,1,0,0
+1595,Frankfurt (Oder),Prutenic,Gregorian,2,2,4,3,1,2,1,0,0
+1596,Frankfurt (Oder),Prutenic,Gregorian,2,2,4,2,0,2,1,0,0
+1597,Frankfurt (Oder),Prutenic,Gregorian,2,0,2,2,0,0,0,3,2
+1598,Frankfurt (Oder),Prutenic,Gregorian,2,2,4,2,1,2,2,0,0
+1599,Frankfurt (Oder),Prutenic,Gregorian,1,2,3,3,1,2,1,0,0
+1600,Frankfurt (Oder),Prutenic,Gregorian,2,1,3,2,1,1,1,2,2
+1601,Frankfurt (Oder),Tychonic,Gregorian,3,2,5,3,1,2,1,1,0
+1602,Frankfurt (Oder),Tychonic,Gregorian,3,2,5,3,0,2,1,0,0
+1603,Frankfurt (Oder),Tychonic,Gregorian,2,2,4,2,0,2,2,0,0
+1604,Frankfurt (Oder),Tychonic,Gregorian,2,0,2,2,0,0,0,3,2
+1605,Frankfurt (Oder),Tychonic,Gregorian,2,2,4,2,1,2,2,0,0
+1606,Frankfurt (Oder),Tychonic,Gregorian,2,2,4,2,0,2,0,0,0
+1607,Frankfurt (Oder),Tychonic,Gregorian,2,2,4,2,1,1,1,1,1
+1608,Frankfurt (Oder),Tychonic,Gregorian,2,1,3,2,1,1,0,2,2
+1609,Frankfurt (Oder),Tychonic,Gregorian,3,2,5,3,0,2,2,0,0
+1610,Frankfurt (Oder),Tychonic,Gregorian,2,3,5,2,0,3,2,0,0
+1611,Frankfurt (Oder),Tychonic,Gregorian,2,0,2,2,0,0,0,4,2
+1612,Frankfurt (Oder),Tychonic,Gregorian,2,2,4,2,1,2,2,0,0
+1613,Frankfurt (Oder),Tychonic,Gregorian,3,2,5,4,0,2,1,0,0
+1614,Frankfurt (Oder),Tychonic,Gregorian,2,2,4,2,1,2,2,0,0
+1615,Frankfurt (Oder),Tychonic,Gregorian,2,0,2,2,0,0,0,4,2
+1616,Frankfurt (Oder),Tychonic,Gregorian,2,2,4,2,0,2,1,0,0
+1617,Frankfurt (Oder),Tychonic,Gregorian,2,2,4,3,0,2,1,0,0
+1618,Frankfurt (Oder),Tychonic,Gregorian,2,1,3,2,0,1,0,2,0
+1619,Frankfurt (Oder),Tychonic,Gregorian,2,2,4,2,0,2,2,1,1
+1620,Frankfurt (Oder),Tychonic,Gregorian,4,2,6,4,0,2,2,0,0
+1621,Frankfurt (Oder),Tychonic,Gregorian,2,2,4,2,1,2,1,0,0
+1622,Frankfurt (Oder),Tychonic,Gregorian,2,0,2,2,0,0,0,3,1
+1623,Frankfurt (Oder),Tychonic,Gregorian,2,2,4,2,0,2,1,0,0
+1624,Frankfurt (Oder),Tychonic,Gregorian,3,2,4,4,0,2,2,0,0
+1625,Frankfurt (Oder),Tychonic,Gregorian,2,2,4,2,0,2,1,0,0
+1626,Frankfurt (Oder),Tychonic,Gregorian,2,1,3,2,0,0,0,3,3
+1627,Frankfurt (Oder),Tychonic,Gregorian,2,2,4,2,1,2,0,0,0
+1628,Frankfurt (Oder),Tychonic,Gregorian,3,2,5,3,0,2,1,0,0
+1629,Frankfurt (Oder),Tychonic,Gregorian,2,1,3,2,0,1,0,3,2
+1630,Frankfurt (Oder),Tychonic,Gregorian,2,2,4,2,1,2,1,0,0
+1631,Frankfurt (Oder),Tychonic,Gregorian,2,2,4,4,0,2,2,0,0
+1632,Frankfurt (Oder),Tychonic,Gregorian,2,2,4,2,0,2,1,0,0
+1633,Frankfurt (Oder),Tychonic,Gregorian,2,0,2,2,1,0,0,4,4
+1634,Frankfurt (Oder),Tychonic,Gregorian,2,2,4,2,0,2,1,0,0
+1635,Frankfurt (Oder),Tychonic,Gregorian,3,2,5,3,1,2,2,0,0
+1636,Frankfurt (Oder),Tychonic,Gregorian,2,2,4,2,0,2,1,0,0
+1637,Frankfurt (Oder),Tychonic,Gregorian,2,1,3,2,0,1,0,3,1
+1638,Frankfurt (Oder),Tychonic,Gregorian,3,2,5,4,0,2,1,0,0
+1639,Frankfurt (Oder),Tychonic,Gregorian,3,2,5,3,1,2,0,0,0
+1640,Frankfurt (Oder),Tychonic,Gregorian,2,0,2,2,0,0,0,4,3
+1641,Bologna,Lansbergian,Gregorian,2,2,4,2,0,2,1,0,0
+1642,Bologna,Lansbergian,Gregorian,2,2,4,4,0,2,2,0,0
+1643,Bologna,Lansbergian,Gregorian,2,2,4,2,0,2,1,0,0
+1644,Bologna,Lansbergian,Gregorian,2,0,2,2,0,0,0,3,2
+1645,Bologna,Lansbergian,Gregorian,2,2,4,2,1,2,1,0,0
+1646,Bologna,Lansbergian,Gregorian,2,2,4,2,0,2,2,0,0
+1647,Bologna,Lansbergian,Gregorian,3,1,4,3,0,1,1,2,2
+1648,Bologna,Lansbergian,Gregorian,2,2,4,2,0,2,1,1,0
+1649,Bologna,Lansbergian,Gregorian,2,2,4,4,1,2,2,0,0
+1650,Bologna,Lansbergian,Gregorian,2,2,4,2,0,2,2,0,0
+1651,Bologna,Lansbergian,Gregorian,2,0,2,2,0,0,0,4,2
+1652,Bologna,Lansbergian,Gregorian,2,2,4,2,1,2,2,0,0
+1653,Bologna,Lansbergian,Gregorian,2,2,4,4,0,2,1,0,0
+1654,Bologna,Lansbergian,Gregorian,2,2,4,2,1,2,2,0,0
+1655,Bologna,Lansbergian,Gregorian,2,0,2,2,1,0,0,3,1
+1656,Bologna,Lansbergian,Gregorian,2,3,5,3,1,3,1,0,0
+1657,Bologna,Lansbergian,Gregorian,2,2,4,3,0,2,2,0,0
+1658,Bologna,Lansbergian,Gregorian,2,2,4,2,0,0,0,4,3
+1659,Bologna,Lansbergian,Gregorian,2,2,4,2,1,2,2,0,0
+1660,Bologna,Lansbergian,Gregorian,2,2,4,4,0,2,0,0,0
+1661,Rome,Tychonic,Gregorian,2,2,4,2,1,2,1,0,0
+1662,Rome,Tychonic,Gregorian,2,0,2,2,1,0,0,3,2
+1663,Rome,Tychonic,Gregorian,2,2,4,2,0,2,2,0,0
+1664,Rome,Tychonic,Gregorian,3,2,5,3,1,2,1,0,0
+1665,Rome,Tychonic,Gregorian,2,2,4,2,1,1,1,2,1
+1666,Rome,Tychonic,Gregorian,2,0,2,3,1,2,2,1,1
+1667,Rome,Tychonic,Gregorian,2,2,3,4,0,2,1,0,0
+1668,Rome,Tychonic,Gregorian,2,2,4,2,1,2,2,0,0
+1669,Rome,Tychonic,Gregorian,2,1,3,2,0,0,0,4,2
+1670,Rome,Tychonic,Gregorian,3,1,3,2,0,2,1,0,0
+1671,Rome,Tychonic,Gregorian,2,1,3,4,0,2,1,0,0
+1672,Rome,Tychonic,Gregorian,2,2,4,2,1,2,0,0,0
+1673,Rome,Tychonic,Gregorian,2,0,2,2,1,0,0,3,2
+1674,Rome,Tychonic,Gregorian,1,2,3,3,0,2,2,0,0
+1675,Rome,Tychonic,Gregorian,1,2,3,3,1,2,2,0,0
+1676,Rome,Tychonic,Gregorian,2,1,3,2,1,1,1,4,2
+1677,Rome,Tychonic,Gregorian,2,1,3,2,0,2,1,0,0
+1678,Rome,Tychonic,Gregorian,0,2,2,4,0,2,2,0,0
+1679,Rome,Tychonic,Gregorian,1,1,2,2,0,2,1,0,0
+1680,Rome,Tychonic,Gregorian,2,0,2,2,0,0,0,4,4
+1681,Rome,Tychonic,Gregorian,2,2,4,2,0,2,1,0,0
+1682,Rome,Tychonic,Gregorian,0,2,2,3,0,2,1,0,0
+1683,Rome,Tychonic,Gregorian,1,2,2,2,1,2,0,0,0
+1684,Rome,Tychonic,Gregorian,2,2,4,2,1,2,2,2,2
+1685,Rome,Tychonic,Gregorian,1,2,3,4,0,2,2,0,0
+1686,Rome,Tychonic,Gregorian,1,2,3,2,0,2,1,0,0
+1687,Rome,Tychonic,Gregorian,0,0,0,2,1,0,0,4,3
+1688,Rome,Tychonic,Gregorian,2,2,4,2,0,2,1,0,0
+1689,Rome,Tychonic,Gregorian,0,2,2,4,1,2,2,0,0
+1690,Rome,Tychonic,Gregorian,2,2,4,2,0,2,1,0,0
+1691,Rome,Tychonic,Gregorian,2,0,2,2,0,0,0,3,2
+1692,Rome,Tychonic,Gregorian,1,2,3,2,0,2,1,0,0
+1693,Rome,Tychonic,Gregorian,0,2,2,4,0,2,1,0,0
+1694,Rome,Tychonic,Gregorian,1,2,3,2,1,2,1,3,2
+1695,Rome,Tychonic,Gregorian,2,2,3,2,1,2,1,0,0
+1696,Rome,Tychonic,Gregorian,2,2,4,4,0,2,2,0,0
+1697,Rome,Tychonic,Gregorian,1,2,3,2,0,2,1,0,0
+1698,Rome,Tychonic,Gregorian,2,0,2,2,0,0,0,4,1
+1699,Rome,Tychonic,Gregorian,2,2,3,2,1,2,1,0,0
+1700,Rome,Tychonic,Gregorian,0,2,2,3,0,2,0,0,0

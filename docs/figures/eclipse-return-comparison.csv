@@ -1,0 +1,610 @@
+id,year,printed_date,body,site,table,clock,extent,basis,converted_day,status,listed_minus_peak_days,peak_ut,kind,local
+context-sriccioli-almagestum-novum-t1-93df7e78236f1d70905a,1485,1485 March 16,Sun,unknown,unknown,True,True,Julian trial,1485-03-25,coincidence,0,1485-03-25T14:19,Total,unknown
+context-sriccioli-almagestum-novum-t1-93df7e78236f1d70905a,1485,1485 March 16,Sun,unknown,unknown,True,True,Gregorian trial,1485-03-16,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-de2d297e2546a4d20f8c,1486,1486 February 18,Moon,unknown,unknown,True,True,Julian trial,1486-02-27,coincidence,0,1486-02-27T16:46,Total,unknown
+context-sriccioli-almagestum-novum-t1-de2d297e2546a4d20f8c,1486,1486 February 18,Moon,unknown,unknown,True,True,Gregorian trial,1486-02-18,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-399a0fbf46933982bc65,1486,1486 March 5,Sun,unknown,unknown,True,True,Julian trial,1486-03-14,coincidence,-1,1486-03-15T05:24,Partial,unknown
+context-sriccioli-almagestum-novum-t1-399a0fbf46933982bc65,1486,1486 March 5,Sun,unknown,unknown,True,True,Gregorian trial,1486-03-05,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-040976a4d88316573cda,1487,1487 February 7,Moon,unknown,unknown,True,True,Julian trial,1487-02-16,coincidence,-1,1487-02-17T03:17,Total,unknown
+context-sriccioli-almagestum-novum-t1-040976a4d88316573cda,1487,1487 February 7,Moon,unknown,unknown,True,True,Gregorian trial,1487-02-07,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-7be29d647b99354f191b,1487,1487 July 20,Sun,unknown,unknown,True,True,Julian trial,1487-07-29,coincidence,0,1487-07-29T13:10,Total,unknown
+context-sriccioli-almagestum-novum-t1-7be29d647b99354f191b,1487,1487 July 20,Sun,unknown,unknown,True,True,Gregorian trial,1487-07-20,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-1ac37f4f66b019a04105,1488,1488 July 8,Sun,unknown,unknown,True,True,Julian trial,1488-07-17,coincidence,-1,1488-07-18T06:15,Total,unknown
+context-sriccioli-almagestum-novum-t1-1ac37f4f66b019a04105,1488,1488 July 8,Sun,unknown,unknown,True,True,Gregorian trial,1488-07-08,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-c4dc411dcd45a983992b,1489,1489 December 7,Moon,unknown,unknown,True,True,Julian trial,1489-12-16,coincidence,-1,1489-12-17T04:51,Total,unknown
+context-sriccioli-almagestum-novum-t1-c4dc411dcd45a983992b,1489,1489 December 7,Moon,unknown,unknown,True,True,Gregorian trial,1489-12-07,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-0d49543523f73ab4c1dd,1490,1490 June 2,Moon,unknown,unknown,True,True,Julian trial,1490-06-11,coincidence,0,1490-06-11T21:44,Total,unknown
+context-sriccioli-almagestum-novum-t1-0d49543523f73ab4c1dd,1490,1490 June 2,Moon,unknown,unknown,True,True,Gregorian trial,1490-06-02,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-3d6eb157d58e589c7e46,1490,1490 November 26,Moon,unknown,unknown,True,True,Julian trial,1490-12-05,coincidence,-1,1490-12-06T05:20,Total,unknown
+context-sriccioli-almagestum-novum-t1-3d6eb157d58e589c7e46,1490,1490 November 26,Moon,unknown,unknown,True,True,Gregorian trial,1490-11-26,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-b6aafa4a74b6199ff151,1491,1491 May 8,Sun,unknown,unknown,True,True,Julian trial,1491-05-17,coincidence,0,1491-05-17T13:06,Annular,unknown
+context-sriccioli-almagestum-novum-t1-b6aafa4a74b6199ff151,1491,1491 May 8,Sun,unknown,unknown,True,True,Gregorian trial,1491-05-08,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-88328f7c40ee053263c9,1493,1493 April 1,Moon,unknown,unknown,True,True,Julian trial,1493-04-10,coincidence,-1,1493-04-11T01:23,Total,unknown
+context-sriccioli-almagestum-novum-t1-88328f7c40ee053263c9,1493,1493 April 1,Moon,unknown,unknown,True,True,Gregorian trial,1493-04-01,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-d2030db032d230f8272b,1493,1493 October 10,Sun,unknown,unknown,True,True,Julian trial,1493-10-19,coincidence,0,1493-10-19T13:38,Partial,unknown
+context-sriccioli-almagestum-novum-t1-d2030db032d230f8272b,1493,1493 October 10,Sun,unknown,unknown,True,True,Gregorian trial,1493-10-10,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-20ee0bd4da97d9516503,1494,1494 March 7,Sun,unknown,unknown,True,True,Julian trial,1494-03-16,coincidence,0,1494-03-16T13:59,Total,unknown
+context-sriccioli-almagestum-novum-t1-20ee0bd4da97d9516503,1494,1494 March 7,Sun,unknown,unknown,True,True,Gregorian trial,1494-03-07,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-9cb137168acf59df75df,1494,1494 September 14,Moon,unknown,unknown,True,True,Julian trial,1494-09-23,coincidence,-1,1494-09-24T06:27,Total,unknown
+context-sriccioli-almagestum-novum-t1-9cb137168acf59df75df,1494,1494 September 14,Moon,unknown,unknown,True,True,Gregorian trial,1494-09-14,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-3128e6ade52f082cdf12,1497,1497 January 18,Moon,unknown,unknown,True,True,Julian trial,1497-01-27,coincidence,0,1497-01-27T17:48,Total,unknown
+context-sriccioli-almagestum-novum-t1-3128e6ade52f082cdf12,1497,1497 January 18,Moon,unknown,unknown,True,True,Gregorian trial,1497-01-18,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-542afd3d9338a3ab49d8,1497,1497 July 29,Sun,unknown,unknown,True,True,Julian trial,1497-08-07,coincidence,0,1497-08-07T13:38,Partial,unknown
+context-sriccioli-almagestum-novum-t1-542afd3d9338a3ab49d8,1497,1497 July 29,Sun,unknown,unknown,True,True,Gregorian trial,1497-07-29,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-6e4d5e9e1a5939bcce41,1500,1500 March 27,Sun,unknown,unknown,False,False,Julian trial,1500-04-06,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-6e4d5e9e1a5939bcce41,1500,1500 March 27,Sun,unknown,unknown,False,False,Gregorian trial,1500-03-27,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-52def87173d60ba4ebf8,1500,1500 April 11,Moon,unknown,unknown,False,False,Julian trial,1500-04-21,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-52def87173d60ba4ebf8,1500,1500 April 11,Moon,unknown,unknown,False,False,Gregorian trial,1500-04-11,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-0eaaee95a3a757f4cdf4,1500,1500 October 5,Moon,unknown,unknown,True,True,Julian trial,1500-10-15,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-0eaaee95a3a757f4cdf4,1500,1500 October 5,Moon,unknown,unknown,True,True,Gregorian trial,1500-10-05,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-ad13c5177d2af4d9fe9a,1501,1501 May 2,Moon,unknown,unknown,True,True,Julian trial,1501-05-12,coincidence,-1,1501-05-13T05:08,Total,unknown
+context-sriccioli-almagestum-novum-t1-ad13c5177d2af4d9fe9a,1501,1501 May 2,Moon,unknown,unknown,True,True,Gregorian trial,1501-05-02,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-de323177fe566984be8c,1502,1502 September 30,Sun,unknown,unknown,True,True,Julian trial,1502-10-10,coincidence,-1,1502-10-11T08:31,Annular,unknown
+context-sriccioli-almagestum-novum-t1-de323177fe566984be8c,1502,1502 September 30,Sun,unknown,unknown,True,True,Gregorian trial,1502-09-30,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-711896e3a57a9e0cdc58,1502,1502 October 15,Moon,unknown,unknown,True,True,Julian trial,1502-10-25,coincidence,0,1502-10-25T23:05,Partial,unknown
+context-sriccioli-almagestum-novum-t1-711896e3a57a9e0cdc58,1502,1502 October 15,Moon,unknown,unknown,True,True,Gregorian trial,1502-10-15,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-44f683148748252eac0b,1504,1504 February 29,Moon,unknown,unknown,True,True,Julian trial,1504-03-10,coincidence,-1,1504-03-11T00:40,Total,unknown
+context-sriccioli-almagestum-novum-t1-44f683148748252eac0b,1504,1504 February 29,Moon,unknown,unknown,True,True,Gregorian trial,1504-02-29,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-bce9164d329469534e98,1505,1505 August 14,Moon,unknown,unknown,True,True,Julian trial,1505-08-24,coincidence,0,1505-08-24T20:01,Total,unknown
+context-sriccioli-almagestum-novum-t1-bce9164d329469534e98,1505,1505 August 14,Moon,unknown,unknown,True,True,Gregorian trial,1505-08-14,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-251db3ab8a0e8e1b13d5,1506,1506 July 20,Sun,unknown,unknown,True,True,Julian trial,1506-07-30,coincidence,0,1506-07-30T13:42,Total,unknown
+context-sriccioli-almagestum-novum-t1-251db3ab8a0e8e1b13d5,1506,1506 July 20,Sun,unknown,unknown,True,True,Gregorian trial,1506-07-20,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-194a558de37db2e79e47,1508,1508 June 12,Moon,Ulm,Alphonsine,True,True,Julian trial,1508-06-22,coincidence,-1,1508-06-23T05:09,Total,no
+context-sriccioli-almagestum-novum-t1-194a558de37db2e79e47,1508,1508 June 12,Moon,Ulm,Alphonsine,True,True,Gregorian trial,1508-06-12,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-eece9e69ae49a45bb30e,1509,1509 June 2,Moon,Ulm,Alphonsine,True,True,Julian trial,1509-06-12,coincidence,0,1509-06-12T22:24,Partial,yes
+context-sriccioli-almagestum-novum-t1-eece9e69ae49a45bb30e,1509,1509 June 2,Moon,Ulm,Alphonsine,True,True,Gregorian trial,1509-06-02,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-bce9fbbb5f4ff8ca5e38,1511,1511 October 6,Moon,Ulm,Alphonsine,True,True,Julian trial,1511-10-16,coincidence,0,1511-10-16T22:37,Total,yes
+context-sriccioli-almagestum-novum-t1-bce9fbbb5f4ff8ca5e38,1511,1511 October 6,Moon,Ulm,Alphonsine,True,True,Gregorian trial,1511-10-06,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-0f57a51f9f7b82acbdc0,1512,1512 September 25,Moon,Ulm,Alphonsine,True,True,Julian trial,1512-10-05,coincidence,0,1512-10-05T14:32,Total,no
+context-sriccioli-almagestum-novum-t1-0f57a51f9f7b82acbdc0,1512,1512 September 25,Moon,Ulm,Alphonsine,True,True,Gregorian trial,1512-09-25,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-fd94b65611a59cbf6b19,1513,1513 March 7,Sun,Ulm,Alphonsine,True,True,Julian trial,1513-03-17,coincidence,0,1513-03-17T11:49,Total,yes
+context-sriccioli-almagestum-novum-t1-fd94b65611a59cbf6b19,1513,1513 March 7,Sun,Ulm,Alphonsine,True,True,Gregorian trial,1513-03-07,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-8f0b039aa1475d739c75,1515,1515 January 29,Moon,Ulm,Alphonsine,True,True,Julian trial,1515-02-08,coincidence,-1,1515-02-09T02:31,Total,yes
+context-sriccioli-almagestum-novum-t1-8f0b039aa1475d739c75,1515,1515 January 29,Moon,Ulm,Alphonsine,True,True,Gregorian trial,1515-01-29,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-dbf674a04c32637fe6a8,1516,1516 January 19,Moon,Ulm,Alphonsine,True,True,Julian trial,1516-01-29,coincidence,0,1516-01-29T16:57,Total,yes
+context-sriccioli-almagestum-novum-t1-dbf674a04c32637fe6a8,1516,1516 January 19,Moon,Ulm,Alphonsine,True,True,Gregorian trial,1516-01-19,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-dc2a22516e23d3e885c8,1516,1516 July 13,Moon,Ulm,Alphonsine,True,True,Julian trial,1516-07-23,coincidence,0,1516-07-23T22:53,Total,yes
+context-sriccioli-almagestum-novum-t1-dc2a22516e23d3e885c8,1516,1516 July 13,Moon,Ulm,Alphonsine,True,True,Gregorian trial,1516-07-13,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-95bd5f5205ae40467120,1516,1516 December 23,Sun,Ulm,Alphonsine,True,True,Julian trial,1517-01-02,coincidence,0,1517-01-02T13:56,Total,yes
+context-sriccioli-almagestum-novum-t1-95bd5f5205ae40467120,1516,1516 December 23,Sun,Ulm,Alphonsine,True,True,Gregorian trial,1516-12-23,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-9575b9a4cbb96aa84bc5,1518,1518 May 24,Moon,Ulm,Alphonsine,True,True,Julian trial,1518-06-03,coincidence,0,1518-06-03T22:36,Partial,yes
+context-sriccioli-almagestum-novum-t1-9575b9a4cbb96aa84bc5,1518,1518 May 24,Moon,Ulm,Alphonsine,True,True,Gregorian trial,1518-05-24,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-c65d40c97dc17da54173,1518,1518 June 7,Sun,Ulm,Alphonsine,True,True,Julian trial,1518-06-17,coincidence,-1,1518-06-18T06:10,Annular,yes
+context-sriccioli-almagestum-novum-t1-c65d40c97dc17da54173,1518,1518 June 7,Sun,Ulm,Alphonsine,True,True,Gregorian trial,1518-06-07,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-d56cb37aa10935c83d16,1519,1519 October 23,Sun,Ulm,Alphonsine,True,True,Julian trial,1519-11-02,coincidence,0,1519-11-02T15:16,Partial,yes
+context-sriccioli-almagestum-novum-t1-d56cb37aa10935c83d16,1519,1519 October 23,Sun,Ulm,Alphonsine,True,True,Gregorian trial,1519-10-23,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-61c84128724d40200748,1519,1519 November 6,Moon,Ulm,Alphonsine,True,True,Julian trial,1519-11-16,coincidence,0,1519-11-16T17:18,Total,yes
+context-sriccioli-almagestum-novum-t1-61c84128724d40200748,1519,1519 November 6,Moon,Ulm,Alphonsine,True,True,Gregorian trial,1519-11-06,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-f6eaed23dd47a60b63de,1520,1520 October 11,Sun,Ulm,Alphonsine,True,True,Julian trial,1520-10-21,coincidence,0,1520-10-21T15:59,Annular,yes
+context-sriccioli-almagestum-novum-t1-f6eaed23dd47a60b63de,1520,1520 October 11,Sun,Ulm,Alphonsine,True,True,Gregorian trial,1520-10-11,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-1b13d2ec5a6830df25ee,1522,1522 September 5,Moon,Ulm,Alphonsine,True,True,Julian trial,1522-09-15,coincidence,0,1522-09-15T23:46,Total,yes
+context-sriccioli-almagestum-novum-t1-1b13d2ec5a6830df25ee,1522,1522 September 5,Moon,Ulm,Alphonsine,True,True,Gregorian trial,1522-09-05,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-87fec6e05b937897eddd,1523,1523 March 1,Moon,Ulm,Alphonsine,True,True,Julian trial,1523-03-11,coincidence,0,1523-03-11T19:57,Total,yes
+context-sriccioli-almagestum-novum-t1-87fec6e05b937897eddd,1523,1523 March 1,Moon,Ulm,Alphonsine,True,True,Gregorian trial,1523-03-01,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-1adfe9299d4aea7105db,1523,1523 August 25,Moon,Ulm,Alphonsine,True,True,Julian trial,1523-09-04,coincidence,-1,1523-09-05T02:52,Total,yes
+context-sriccioli-almagestum-novum-t1-1adfe9299d4aea7105db,1523,1523 August 25,Moon,Ulm,Alphonsine,True,True,Gregorian trial,1523-08-25,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-6e587e5f44aa7e005fa9,1525,1525 July 4,Moon,Ulm,Alphonsine,True,True,Julian trial,1525-07-14,coincidence,0,1525-07-14T21:39,Partial,yes
+context-sriccioli-almagestum-novum-t1-6e587e5f44aa7e005fa9,1525,1525 July 4,Moon,Ulm,Alphonsine,True,True,Gregorian trial,1525-07-04,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-d4e1e0bf6a74cd3e6f14,1525,1525 December 29,Moon,Ulm,Alphonsine,True,True,Julian trial,1526-01-08,coincidence,0,1526-01-08T21:22,Total,yes
+context-sriccioli-almagestum-novum-t1-d4e1e0bf6a74cd3e6f14,1525,1525 December 29,Moon,Ulm,Alphonsine,True,True,Gregorian trial,1525-12-29,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-0daf12b2ae904c2c633b,1526,1526 December 18,Moon,Ulm,Alphonsine,True,True,Julian trial,1526-12-28,coincidence,0,1526-12-28T21:23,Total,yes
+context-sriccioli-almagestum-novum-t1-0daf12b2ae904c2c633b,1526,1526 December 18,Moon,Ulm,Alphonsine,True,True,Gregorian trial,1526-12-18,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-aba2a9803e1ff61b5c24,1529,1529 October 16,Moon,Ulm,Alphonsine,True,True,Julian trial,1529-10-26,coincidence,-1,1529-10-27T07:05,Total,yes
+context-sriccioli-almagestum-novum-t1-aba2a9803e1ff61b5c24,1529,1529 October 16,Moon,Ulm,Alphonsine,True,True,Gregorian trial,1529-10-16,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-0350ed32192736b82faa,1530,1530 March 28,Sun,Ulm,Alphonsine,True,True,Julian trial,1530-04-07,coincidence,-1,1530-04-08T06:12,Partial,yes
+context-sriccioli-almagestum-novum-t1-0350ed32192736b82faa,1530,1530 March 28,Sun,Ulm,Alphonsine,True,True,Gregorian trial,1530-03-28,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-85e7e63ed3864d72d3fb,1530,1530 October 6,Moon,Ulm,Alphonsine,True,True,Julian trial,1530-10-16,coincidence,0,1530-10-16T22:45,Total,yes
+context-sriccioli-almagestum-novum-t1-85e7e63ed3864d72d3fb,1530,1530 October 6,Moon,Ulm,Alphonsine,True,True,Gregorian trial,1530-10-06,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-ca8a073c4c77014bac2d,1532,1532 August 30,Sun,Ulm,Alphonsine,True,True,Julian trial,1532-09-09,coincidence,0,1532-09-09T12:13,Total,yes
+context-sriccioli-almagestum-novum-t1-ca8a073c4c77014bac2d,1532,1532 August 30,Sun,Ulm,Alphonsine,True,True,Gregorian trial,1532-08-30,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-9ff02c6d70adf05fe5a9,1533,1533 August 4,Moon,Ulm,Alphonsine,True,True,Julian trial,1533-08-14,coincidence,0,1533-08-14T23:11,Total,yes
+context-sriccioli-almagestum-novum-t1-9ff02c6d70adf05fe5a9,1533,1533 August 4,Moon,Ulm,Alphonsine,True,True,Gregorian trial,1533-08-04,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-96c26edae770d8f5093b,1534,1534 January 14,Sun,Ulm,Alphonsine,True,True,Julian trial,1534-01-24,coincidence,0,1534-01-24T11:57,Partial,yes
+context-sriccioli-almagestum-novum-t1-96c26edae770d8f5093b,1534,1534 January 14,Sun,Ulm,Alphonsine,True,True,Gregorian trial,1534-01-14,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-db67200af92c058657ea,1534,1534 January 29,Moon,Ulm,Alphonsine,True,True,Julian trial,1534-02-08,coincidence,-1,1534-02-09T01:30,Total,yes
+context-sriccioli-almagestum-novum-t1-db67200af92c058657ea,1534,1534 January 29,Moon,Ulm,Alphonsine,True,True,Gregorian trial,1534-01-29,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-e02c0752c30429b0c6e4,1536,1536 June 18,Sun,Ulm,Alphonsine,True,True,Julian trial,1536-06-28,coincidence,0,1536-06-28T12:39,Annular,yes
+context-sriccioli-almagestum-novum-t1-e02c0752c30429b0c6e4,1536,1536 June 18,Sun,Ulm,Alphonsine,True,True,Gregorian trial,1536-06-18,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-dfb176f965196bfc62f2,1536,1536 November 27,Moon,Ulm,Alphonsine,True,True,Julian trial,1536-12-07,coincidence,0,1536-12-07T17:09,Partial,yes
+context-sriccioli-almagestum-novum-t1-dfb176f965196bfc62f2,1536,1536 November 27,Moon,Ulm,Alphonsine,True,True,Gregorian trial,1536-11-27,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-7a23408ab16a21ddb7b6,1537,1537 May 24,Moon,Ulm,Alphonsine,True,True,Julian trial,1537-06-03,coincidence,0,1537-06-03T19:29,Total,yes
+context-sriccioli-almagestum-novum-t1-7a23408ab16a21ddb7b6,1537,1537 May 24,Moon,Ulm,Alphonsine,True,True,Gregorian trial,1537-05-24,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-fd7c8813555a8bc157a1,1537,1537 November 16,Moon,Ulm,Alphonsine,True,True,Julian trial,1537-11-26,coincidence,-1,1537-11-27T01:51,Total,yes
+context-sriccioli-almagestum-novum-t1-fd7c8813555a8bc157a1,1537,1537 November 16,Moon,Ulm,Alphonsine,True,True,Gregorian trial,1537-11-16,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-ac1714de4e911d329822,1538,1538 May 13,Moon,Ulm,Alphonsine,True,True,Julian trial,1538-05-23,coincidence,-1,1538-05-24T01:54,Partial,yes
+context-sriccioli-almagestum-novum-t1-ac1714de4e911d329822,1538,1538 May 13,Moon,Ulm,Alphonsine,True,True,Gregorian trial,1538-05-13,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-350f1a22e244e2c091c5,1538,1538 November 6,Moon,Ulm,Alphonsine,True,True,Julian trial,1538-11-16,coincidence,0,1538-11-16T16:18,Partial,yes
+context-sriccioli-almagestum-novum-t1-350f1a22e244e2c091c5,1538,1538 November 6,Moon,Ulm,Alphonsine,True,True,Gregorian trial,1538-11-06,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-2867ab7eb7e48ee6a461,1539,1539 April 18,Sun,Ulm,Alphonsine,True,True,Julian trial,1539-04-28,coincidence,0,1539-04-28T14:11,Total,yes
+context-sriccioli-almagestum-novum-t1-2867ab7eb7e48ee6a461,1539,1539 April 18,Sun,Ulm,Alphonsine,True,True,Gregorian trial,1539-04-18,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-72ce5cd3f6c4b7368d6f,1540,1540 April 6,Sun,Ulm,Alphonsine,True,True,Julian trial,1540-04-16,coincidence,-1,1540-04-17T05:00,Total,yes
+context-sriccioli-almagestum-novum-t1-72ce5cd3f6c4b7368d6f,1540,1540 April 6,Sun,Ulm,Alphonsine,True,True,Gregorian trial,1540-04-06,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-9483bb4a100842b7260a,1541,1541 March 11,Moon,Ulm,Alphonsine,True,True,Julian trial,1541-03-21,coincidence,-1,1541-03-22T04:07,Total,yes
+context-sriccioli-almagestum-novum-t1-9483bb4a100842b7260a,1541,1541 March 11,Moon,Ulm,Alphonsine,True,True,Gregorian trial,1541-03-11,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-43addfe42d8cc9615b43,1541,1541 August 21,Sun,Ulm,Alphonsine,True,True,Julian trial,1541-08-31,coincidence,0,1541-08-31T12:16,Partial,yes
+context-sriccioli-almagestum-novum-t1-43addfe42d8cc9615b43,1541,1541 August 21,Sun,Ulm,Alphonsine,True,True,Gregorian trial,1541-08-21,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-326349b3ed923f257bfe,1542,1542 March 1,Moon,Ulm,Alphonsine,True,True,Julian trial,1542-03-11,coincidence,0,1542-03-11T20:06,Partial,yes
+context-sriccioli-almagestum-novum-t1-326349b3ed923f257bfe,1542,1542 March 1,Moon,Ulm,Alphonsine,True,True,Gregorian trial,1542-03-01,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-fb6de92e2ec78838c7c4,1544,1544 January 9,Moon,Ulm,Alphonsine,True,True,Julian trial,1544-01-19,coincidence,-1,1544-01-20T05:33,Total,yes
+context-sriccioli-almagestum-novum-t1-fb6de92e2ec78838c7c4,1544,1544 January 9,Moon,Ulm,Alphonsine,True,True,Gregorian trial,1544-01-09,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-49c443e12fcae0916275,1544,1544 January 23,Sun,Ulm,Alphonsine,True,True,Julian trial,1544-02-02,coincidence,-1,1544-02-03T08:53,Total,yes
+context-sriccioli-almagestum-novum-t1-49c443e12fcae0916275,1544,1544 January 23,Sun,Ulm,Alphonsine,True,True,Gregorian trial,1544-01-23,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-7a4a6ac982541a118699,1544,1544 July 4,Moon,Ulm,Alphonsine,True,True,Julian trial,1544-07-14,coincidence,0,1544-07-14T20:03,Total,yes
+context-sriccioli-almagestum-novum-t1-7a4a6ac982541a118699,1544,1544 July 4,Moon,Ulm,Alphonsine,True,True,Gregorian trial,1544-07-04,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-44fe264f16642399b296,1544,1544 December 28,Moon,Ulm,Alphonsine,True,True,Julian trial,1545-01-07,coincidence,-1,1545-01-08T05:25,Total,yes
+context-sriccioli-almagestum-novum-t1-44fe264f16642399b296,1544,1544 December 28,Moon,Ulm,Alphonsine,True,True,Gregorian trial,1544-12-28,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-bae33113bc5e3d769a39,1545,1545 June 8,Sun,Ulm,Alphonsine,True,True,Julian trial,1545-06-18,coincidence,-1,1545-06-19T08:53,Annular,yes
+context-sriccioli-almagestum-novum-t1-bae33113bc5e3d769a39,1545,1545 June 8,Sun,Ulm,Alphonsine,True,True,Gregorian trial,1545-06-08,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-cea7310b50a21b5e10f6,1547,1547 May 4,Moon,Ulm,Alphonsine,True,True,Julian trial,1547-05-14,coincidence,0,1547-05-14T22:00,Partial,yes
+context-sriccioli-almagestum-novum-t1-cea7310b50a21b5e10f6,1547,1547 May 4,Moon,Ulm,Alphonsine,True,True,Gregorian trial,1547-05-04,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-0fa6c1956be3eb5f83e7,1547,1547 October 28,Moon,Ulm,Alphonsine,True,True,Julian trial,1547-11-07,coincidence,0,1547-11-07T15:39,Partial,yes
+context-sriccioli-almagestum-novum-t1-0fa6c1956be3eb5f83e7,1547,1547 October 28,Moon,Ulm,Alphonsine,True,True,Gregorian trial,1547-10-28,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-87821c6b45fc853696a5,1547,1547 November 12,Sun,Ulm,Alphonsine,True,True,Julian trial,1547-11-22,coincidence,0,1547-11-22T12:50,Annular,yes
+context-sriccioli-almagestum-novum-t1-87821c6b45fc853696a5,1547,1547 November 12,Sun,Ulm,Alphonsine,True,True,Gregorian trial,1547-11-12,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-1041263b2bbd66cb6b16,1548,1548 April 22,Moon,Ulm,Alphonsine,True,True,Julian trial,1548-05-02,coincidence,0,1548-05-02T22:21,Total,yes
+context-sriccioli-almagestum-novum-t1-1041263b2bbd66cb6b16,1548,1548 April 22,Moon,Ulm,Alphonsine,True,True,Gregorian trial,1548-04-22,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-9db6e193e7c883ddd962,1549,1549 April 11,Moon,Ulm,Alphonsine,True,True,Julian trial,1549-04-21,coincidence,-1,1549-04-22T02:03,Partial,yes
+context-sriccioli-almagestum-novum-t1-9db6e193e7c883ddd962,1549,1549 April 11,Moon,Ulm,Alphonsine,True,True,Gregorian trial,1549-04-11,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-6c9bd5dd0a4665cb1144,1551,1551 February 20,Moon,Ulm,Alphonsine,True,True,Julian trial,1551-03-02,coincidence,0,1551-03-02T19:39,Total,yes
+context-sriccioli-almagestum-novum-t1-6c9bd5dd0a4665cb1144,1551,1551 February 20,Moon,Ulm,Alphonsine,True,True,Gregorian trial,1551-02-20,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-722e5746a86401751e22,1551,1551 August 31,Sun,Ulm,Alphonsine,True,True,Julian trial,1551-09-10,coincidence,0,1551-09-10T12:49,Total,yes
+context-sriccioli-almagestum-novum-t1-722e5746a86401751e22,1551,1551 August 31,Sun,Ulm,Alphonsine,True,True,Gregorian trial,1551-08-31,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-b92de36bc4763e08324a,1553,1553 January 12,Sun,Ulm,Alphonsine,True,True,Julian trial,1553-01-22,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-b92de36bc4763e08324a,1553,1553 January 12,Sun,Ulm,Alphonsine,True,True,Gregorian trial,1553-01-12,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-68df7c08e2c1a35eaea2,1553,1553 July 24,Moon,Ulm,Alphonsine,True,True,Julian trial,1553-08-03,coincidence,-1,1553-08-04T03:20,Partial,yes
+context-sriccioli-almagestum-novum-t1-68df7c08e2c1a35eaea2,1553,1553 July 24,Moon,Ulm,Alphonsine,True,True,Gregorian trial,1553-07-24,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-60040c8b22f005d31c07,1554,1554 December 8,Moon,Antwerp,Prutenic,True,True,Julian trial,1554-12-18,coincidence,-1,1554-12-19T01:30,Partial,yes
+context-sriccioli-almagestum-novum-t1-60040c8b22f005d31c07,1554,1554 December 8,Moon,Antwerp,Prutenic,True,True,Gregorian trial,1554-12-08,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-1e134bbdc2ab3ab98316,1555,1555 June 4,Moon,Antwerp,Prutenic,True,True,Julian trial,1555-06-14,coincidence,-1,1555-06-15T02:31,Total,yes
+context-sriccioli-almagestum-novum-t1-1e134bbdc2ab3ab98316,1555,1555 June 4,Moon,Antwerp,Prutenic,True,True,Gregorian trial,1555-06-04,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-69719eaa71265fdb0f14,1556,1556 November 1,Sun,Antwerp,Prutenic,True,True,Julian trial,1556-11-11,coincidence,-1,1556-11-12T07:18,Annular,no
+context-sriccioli-almagestum-novum-t1-69719eaa71265fdb0f14,1556,1556 November 1,Sun,Antwerp,Prutenic,True,True,Gregorian trial,1556-11-01,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-0c2006f8ba3e94fbd940,1556,1556 November 16,Moon,Antwerp,Prutenic,True,True,Julian trial,1556-11-26,coincidence,-1,1556-11-27T01:03,Partial,yes
+context-sriccioli-almagestum-novum-t1-0c2006f8ba3e94fbd940,1556,1556 November 16,Moon,Antwerp,Prutenic,True,True,Gregorian trial,1556-11-16,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-ec01e793c887024ec6d8,1558,1558 April 2,Moon,Antwerp,Prutenic,True,True,Julian trial,1558-04-12,coincidence,0,1558-04-12T23:41,Partial,yes
+context-sriccioli-almagestum-novum-t1-ec01e793c887024ec6d8,1558,1558 April 2,Moon,Antwerp,Prutenic,True,True,Gregorian trial,1558-04-02,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-cc0344a09de7d0b7e545,1559,1559 September 16,Moon,Antwerp,Prutenic,True,True,Julian trial,1559-09-26,coincidence,0,1559-09-26T16:57,Total,yes
+context-sriccioli-almagestum-novum-t1-cc0344a09de7d0b7e545,1559,1559 September 16,Moon,Antwerp,Prutenic,True,True,Gregorian trial,1559-09-16,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-91752b7d9f9210e4085f,1560,1560 March 11,Moon,Antwerp,Prutenic,True,True,Julian trial,1560-03-21,coincidence,-1,1560-03-22T04:22,Partial,yes
+context-sriccioli-almagestum-novum-t1-91752b7d9f9210e4085f,1560,1560 March 11,Moon,Antwerp,Prutenic,True,True,Gregorian trial,1560-03-11,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-12212e08111cc3b7c336,1560,1560 August 21,Sun,Antwerp,Prutenic,True,True,Julian trial,1560-08-31,coincidence,0,1560-08-31T12:27,Total,yes
+context-sriccioli-almagestum-novum-t1-12212e08111cc3b7c336,1560,1560 August 21,Sun,Antwerp,Prutenic,True,True,Gregorian trial,1560-08-21,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-53eec97153f08ae0a693,1562,1562 July 15,Moon,Antwerp,Prutenic,True,True,Julian trial,1562-07-25,coincidence,-1,1562-07-26T03:32,Total,yes
+context-sriccioli-almagestum-novum-t1-53eec97153f08ae0a693,1562,1562 July 15,Moon,Antwerp,Prutenic,True,True,Gregorian trial,1562-07-15,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-cc9209b11de90c6fb0b5,1563,1563 June 20,Sun,Antwerp,Prutenic,True,True,Julian trial,1563-06-30,coincidence,0,1563-06-30T15:27,Annular,yes
+context-sriccioli-almagestum-novum-t1-cc9209b11de90c6fb0b5,1563,1563 June 20,Sun,Antwerp,Prutenic,True,True,Gregorian trial,1563-06-20,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-45f078912ac4a49e07d5,1563,1563 July 5,Moon,Antwerp,Prutenic,True,True,Julian trial,1563-07-15,coincidence,0,1563-07-15T20:42,Total,yes
+context-sriccioli-almagestum-novum-t1-45f078912ac4a49e07d5,1563,1563 July 5,Moon,Antwerp,Prutenic,True,True,Gregorian trial,1563-07-05,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-3fb1f1c418400a03a3b6,1565,1565 March 7,Sun,Antwerp,Prutenic,True,True,Julian trial,1565-03-17,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-3fb1f1c418400a03a3b6,1565,1565 March 7,Sun,Antwerp,Prutenic,True,True,Gregorian trial,1565-03-07,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-d77ebb19fc3084971ee9,1565,1565 November 7,Moon,Antwerp,Prutenic,True,True,Julian trial,1565-11-17,coincidence,-1,1565-11-18T00:20,Partial,yes
+context-sriccioli-almagestum-novum-t1-d77ebb19fc3084971ee9,1565,1565 November 7,Moon,Antwerp,Prutenic,True,True,Gregorian trial,1565-11-07,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-dcbd0fc255271b434af5,1566,1566 October 28,Moon,Antwerp,Prutenic,True,True,Julian trial,1566-11-07,coincidence,0,1566-11-07T15:30,Total,yes
+context-sriccioli-almagestum-novum-t1-dcbd0fc255271b434af5,1566,1566 October 28,Moon,Antwerp,Prutenic,True,True,Gregorian trial,1566-10-28,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-c4e16e543b3e86fe2cff,1567,1567 April 8,Sun,Antwerp,Prutenic,True,True,Julian trial,1567-04-18,coincidence,-1,1567-04-19T11:00,Total,yes
+context-sriccioli-almagestum-novum-t1-c4e16e543b3e86fe2cff,1567,1567 April 8,Sun,Antwerp,Prutenic,True,True,Gregorian trial,1567-04-08,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-cf224f91702b2ee046b2,1567,1567 October 17,Moon,Antwerp,Prutenic,True,True,Julian trial,1567-10-27,coincidence,-1,1567-10-28T01:55,Partial,yes
+context-sriccioli-almagestum-novum-t1-cf224f91702b2ee046b2,1567,1567 October 17,Moon,Antwerp,Prutenic,True,True,Gregorian trial,1567-10-17,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-1dcb4f782840c084d1e3,1569,1569 March 2,Moon,Antwerp,Prutenic,True,True,Julian trial,1569-03-12,coincidence,-1,1569-03-13T04:02,Total,yes
+context-sriccioli-almagestum-novum-t1-1dcb4f782840c084d1e3,1569,1569 March 2,Moon,Antwerp,Prutenic,True,True,Gregorian trial,1569-03-02,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-260041f04565c7f7ab74,1570,1570 February 20,Moon,Antwerp,Prutenic,True,True,Julian trial,1570-03-02,coincidence,0,1570-03-02T18:13,Total,yes
+context-sriccioli-almagestum-novum-t1-260041f04565c7f7ab74,1570,1570 February 20,Moon,Antwerp,Prutenic,True,True,Gregorian trial,1570-02-20,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-42a5f395bc98c0ccf689,1570,1570 August 15,Moon,Antwerp,Prutenic,True,True,Julian trial,1570-08-25,coincidence,0,1570-08-25T20:41,Total,yes
+context-sriccioli-almagestum-novum-t1-42a5f395bc98c0ccf689,1570,1570 August 15,Moon,Antwerp,Prutenic,True,True,Gregorian trial,1570-08-15,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-8732e65d70a92364d820,1572,1572 June 25,Moon,Antwerp,Prutenic,True,True,Julian trial,1572-07-05,coincidence,0,1572-07-05T20:46,Partial,yes
+context-sriccioli-almagestum-novum-t1-8732e65d70a92364d820,1572,1572 June 25,Moon,Antwerp,Prutenic,True,True,Gregorian trial,1572-06-25,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-195741a9649c8ff56716,1573,1573 December 8,Moon,Antwerp,Prutenic,True,True,Julian trial,1573-12-18,coincidence,0,1573-12-18T19:12,Total,yes
+context-sriccioli-almagestum-novum-t1-195741a9649c8ff56716,1573,1573 December 8,Moon,Antwerp,Prutenic,True,True,Gregorian trial,1573-12-08,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-c18df74b2f7b850f8bdc,1574,1574 November 13,Sun,Antwerp,Prutenic,True,True,Julian trial,1574-11-23,coincidence,0,1574-11-23T15:08,Annular,yes
+context-sriccioli-almagestum-novum-t1-c18df74b2f7b850f8bdc,1574,1574 November 13,Sun,Antwerp,Prutenic,True,True,Gregorian trial,1574-11-13,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-150dbc99d8b554137fd0,1576,1576 October 7,Moon,Antwerp,Prutenic,True,True,Julian trial,1576-10-17,coincidence,0,1576-10-17T22:31,Partial,yes
+context-sriccioli-almagestum-novum-t1-150dbc99d8b554137fd0,1576,1576 October 7,Moon,Antwerp,Prutenic,True,True,Gregorian trial,1576-10-07,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-bf50084299633d9be323,1577,1577 April 2,Moon,Tübingen,Prutenic,True,True,Julian trial,1577-04-12,coincidence,0,1577-04-12T20:04,Total,yes
+context-sriccioli-almagestum-novum-t1-bf50084299633d9be323,1577,1577 April 2,Moon,Tübingen,Prutenic,True,True,Gregorian trial,1577-04-02,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-5f622db3cd56b67649f9,1577,1577 September 26,Moon,Tübingen,Prutenic,True,True,Julian trial,1577-10-06,coincidence,-1,1577-10-07T00:12,Total,yes
+context-sriccioli-almagestum-novum-t1-5f622db3cd56b67649f9,1577,1577 September 26,Moon,Tübingen,Prutenic,True,True,Gregorian trial,1577-09-26,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-772458c34061750630e5,1578,1578 September 15,Moon,Tübingen,Prutenic,True,True,Julian trial,1578-09-25,coincidence,-1,1578-09-26T00:18,Partial,yes
+context-sriccioli-almagestum-novum-t1-772458c34061750630e5,1578,1578 September 15,Moon,Tübingen,Prutenic,True,True,Gregorian trial,1578-09-15,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-14d5481d5d330463588c,1579,1579 February 15,Sun,Tübingen,Prutenic,True,True,Julian trial,1579-02-25,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-14d5481d5d330463588c,1579,1579 February 15,Sun,Tübingen,Prutenic,True,True,Gregorian trial,1579-02-15,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-075253865b017a30dd6a,1580,1580 January 31,Moon,Tübingen,Prutenic,True,True,Julian trial,1580-02-10,coincidence,0,1580-02-10T21:40,Total,yes
+context-sriccioli-almagestum-novum-t1-075253865b017a30dd6a,1580,1580 January 31,Moon,Tübingen,Prutenic,True,True,Gregorian trial,1580-01-31,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-661680d4d2d94f301d42,1581,1581 January 19,Moon,Tübingen,Prutenic,True,True,Julian trial,1581-01-29,coincidence,0,1581-01-29T21:21,Total,yes
+context-sriccioli-almagestum-novum-t1-661680d4d2d94f301d42,1581,1581 January 19,Moon,Tübingen,Prutenic,True,True,Gregorian trial,1581-01-19,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-4fa1f6d7cfc9dc799da6,1581,1581 July 15,Moon,Tübingen,Prutenic,True,True,Julian trial,1581-07-25,coincidence,-1,1581-07-26T04:10,Total,yes
+context-sriccioli-almagestum-novum-t1-4fa1f6d7cfc9dc799da6,1581,1581 July 15,Moon,Tübingen,Prutenic,True,True,Gregorian trial,1581-07-15,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-d234a24372c48a69de1f,1582,1582 January 8,Moon,Tübingen,Prutenic,True,True,Gregorian,1582-01-08,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-ca96f0026077af1eafbc,1582,1582 June 19,Sun,Tübingen,Prutenic,True,True,Gregorian,1582-06-19,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-92de4cb9c01d77cfe9d9,1583,1583 November 28,Moon,Tübingen,Prutenic,True,True,Gregorian,1583-11-28,coincidence,-1,1583-11-29T09:05,Partial,no
+context-sriccioli-almagestum-novum-t1-7cc506f61acc31b1d2af,1584,1584 May 9,Moon,Tübingen,Prutenic,True,True,Gregorian,1584-05-09,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-a54b640791c354191090,1584,1584 November 17,Moon,Tübingen,Prutenic,True,True,Gregorian,1584-11-17,coincidence,-1,1584-11-18T00:01,Total,yes
+context-sriccioli-almagestum-novum-t1-a761d0d2b3e09b83bcd5,1585,1585 April 29,Sun,Tübingen,Prutenic,True,True,Gregorian,1585-04-29,coincidence,0,1585-04-29T18:25,Total,no
+context-sriccioli-almagestum-novum-t1-d0f8467b0115b9cd605c,1585,1585 May 13,Moon,Tübingen,Prutenic,True,True,Gregorian,1585-05-13,coincidence,0,1585-05-13T16:23,Partial,no
+context-sriccioli-almagestum-novum-t1-20ec113287ef036354c0,1587,1587 September 16,Moon,Venice,Prutenic,True,True,Gregorian,1587-09-16,coincidence,0,1587-09-16T20:21,Partial,yes
+context-sriccioli-almagestum-novum-t1-cc7f2134039db342abb9,1588,1588 February 26,Sun,Venice,Prutenic,True,True,Gregorian,1588-02-26,coincidence,0,1588-02-26T12:39,Partial,no
+context-sriccioli-almagestum-novum-t1-2c2530d249d0cbc5f6b9,1588,1588 March 12,Moon,Venice,Prutenic,True,True,Gregorian,1588-03-12,coincidence,-1,1588-03-13T02:20,Total,yes
+context-sriccioli-almagestum-novum-t1-11ca3ce70d4c786a9150,1588,1588 September 4,Moon,Venice,Prutenic,True,True,Gregorian,1588-09-04,coincidence,-1,1588-09-05T04:12,Total,yes
+context-sriccioli-almagestum-novum-t1-79623638029845e99536,1589,1589 August 25,Moon,Venice,Prutenic,True,True,Gregorian,1589-08-25,coincidence,0,1589-08-25T18:37,Partial,yes
+context-sriccioli-almagestum-novum-t1-4e232d8597077971d22e,1590,1590 July 16,Moon,Venice,Prutenic,True,True,Gregorian,1590-07-16,coincidence,-1,1590-07-17T04:06,Partial,yes
+context-sriccioli-almagestum-novum-t1-5b20c7db5f0363385dc3,1590,1590 July 30,Sun,Venice,Prutenic,True,True,Gregorian,1590-07-30,coincidence,-1,1590-07-31T08:14,Annular,yes
+context-sriccioli-almagestum-novum-t1-2d9923924efae72fa4c4,1591,1591 January 9,Moon,Venice,Prutenic,True,True,Gregorian,1591-01-09,coincidence,0,1591-01-09T18:16,Partial,yes
+context-sriccioli-almagestum-novum-t1-5676d735bad82ee7eb45,1591,1591 July 6,Moon,Venice,Prutenic,True,True,Gregorian,1591-07-06,coincidence,0,1591-07-06T16:26,Total,no
+context-sriccioli-almagestum-novum-t1-dba637011c5c5118b443,1591,1591 July 20,Sun,Venice,Prutenic,True,True,Gregorian,1591-07-20,coincidence,0,1591-07-20T13:58,Partial,yes
+context-sriccioli-almagestum-novum-t1-3c93352ed8492637c35b,1591,1591 December 29,Moon,Venice,Prutenic,True,True,Gregorian,1591-12-29,coincidence,-1,1591-12-30T03:57,Total,yes
+context-sriccioli-almagestum-novum-t1-8646959d68e81d02feca,1592,1592 June 24,Moon,Venice,Prutenic,True,True,Gregorian,1592-06-24,coincidence,0,1592-06-24T21:37,Partial,yes
+context-sriccioli-almagestum-novum-t1-6cc16603a7cceb8f6a41,1592,1592 December 18,Moon,Venice,Prutenic,True,True,Gregorian,1592-12-18,coincidence,0,1592-12-18T18:43,Partial,yes
+context-sriccioli-almagestum-novum-t1-9d85363e9939a38bdbf3,1593,1593 May 30,Sun,Venice,Prutenic,True,True,Gregorian,1593-05-30,coincidence,0,1593-05-30T13:04,Total,yes
+context-sriccioli-almagestum-novum-t1-ebab4f6b1a53b27e8f3c,1594,1594 May 19,Sun,Venice,Prutenic,True,True,Gregorian,1594-05-19,coincidence,-1,1594-05-20T03:20,Total,no
+context-sriccioli-almagestum-novum-t1-b2726863bf6b67daec83,1594,1594 October 28,Moon,Venice,Prutenic,True,True,Gregorian,1594-10-28,coincidence,-1,1594-10-29T06:20,Partial,yes
+context-sriccioli-almagestum-novum-t1-94cdbc0c466890708539,1595,1595 April 9,Sun,Frankfurt (Oder),Prutenic,False,True,Gregorian,1595-04-09,coincidence,0,1595-04-09T19:47,Partial,no
+context-sriccioli-almagestum-novum-t1-ba0691cebdfb46908bfb,1595,1595 April 24,Moon,Frankfurt (Oder),Prutenic,True,True,Gregorian,1595-04-24,coincidence,0,1595-04-24T03:53,Total,yes
+context-sriccioli-almagestum-novum-t1-e50a1950a234b9ec9e34,1595,1595 October 3,Sun,Frankfurt (Oder),Prutenic,True,True,Gregorian,1595-10-03,coincidence,0,1595-10-03T12:21,Partial,yes
+context-sriccioli-almagestum-novum-t1-0a31bfddabb7154c5a8b,1595,1595 October 18,Moon,Frankfurt (Oder),Prutenic,True,True,Gregorian,1595-10-18,coincidence,0,1595-10-18T07:37,Total,no
+context-sriccioli-almagestum-novum-t1-ddd73a7b75b67e13b5c5,1596,1596 March 28,Sun,Frankfurt (Oder),Prutenic,False,False,Gregorian,1596-03-28,coincidence,0,1596-03-28T19:40,Annular,no
+context-sriccioli-almagestum-novum-t1-32381cc29fd082f24e5f,1596,1596 April 12,Moon,Frankfurt (Oder),Prutenic,True,True,Gregorian,1596-04-12,coincidence,0,1596-04-12T20:32,Partial,yes
+context-sriccioli-almagestum-novum-t1-a2a31b8cb804f2ade813,1596,1596 September 21,Sun,Frankfurt (Oder),Prutenic,False,True,Gregorian,1596-09-21,coincidence,-1,1596-09-22T04:03,Total,no
+context-sriccioli-almagestum-novum-t1-15f94aa7163e92de2522,1596,1596 October 6,Moon,Frankfurt (Oder),Prutenic,True,True,Gregorian,1596-10-06,coincidence,0,1596-10-06T07:42,Partial,no
+context-sriccioli-almagestum-novum-t1-7a0aa8c95807e1eb93b0,1597,1597 March 17,Sun,Frankfurt (Oder),Prutenic,False,True,Gregorian,1597-03-17,coincidence,0,1597-03-17T23:19,Annular,no
+context-sriccioli-almagestum-novum-t1-ad2d03b3cb5094959efe,1597,1597 September 11,Sun,Frankfurt (Oder),Prutenic,False,True,Gregorian,1597-09-11,coincidence,0,1597-09-11T14:58,Annular,no
+context-sriccioli-almagestum-novum-t1-dda29f7e8449a46b52ef,1598,1598 February 20,Moon,Frankfurt (Oder),Prutenic,True,True,Gregorian,1598-02-20,coincidence,-1,1598-02-21T05:32,Partial,yes
+context-sriccioli-almagestum-novum-t1-93a9f8653e2c559f71a6,1598,1598 March 6,Sun,Frankfurt (Oder),Prutenic,True,True,Gregorian,1598-03-06,coincidence,-1,1598-03-07T10:07,Total,yes
+context-sriccioli-almagestum-novum-t1-04c17ebdd93d28864f50,1598,1598 August 16,Moon,Frankfurt (Oder),Prutenic,True,True,Gregorian,1598-08-16,coincidence,0,1598-08-16T18:44,Total,yes
+context-sriccioli-almagestum-novum-t1-a8e32a49dcdd016dae75,1598,1598 August 31,Sun,Frankfurt (Oder),Prutenic,False,True,Gregorian,1598-08-31,coincidence,0,1598-08-31T18:45,Partial,no
+context-sriccioli-almagestum-novum-t1-4895cff34fe20768d6c8,1599,1599 February 10,Moon,Frankfurt (Oder),Prutenic,True,True,Gregorian,1599-02-10,coincidence,0,1599-02-10T05:11,Total,yes
+context-sriccioli-almagestum-novum-t1-941468d5cd91ad378d41,1599,1599 July 22,Sun,Frankfurt (Oder),Prutenic,True,True,Gregorian,1599-07-22,coincidence,0,1599-07-22T04:42,Partial,yes
+context-sriccioli-almagestum-novum-t1-9ad307cc3284552f7baa,1599,1599 August 6,Moon,Frankfurt (Oder),Prutenic,False,True,Gregorian,1599-08-06,coincidence,0,1599-08-06T11:39,Total,no
+context-sriccioli-almagestum-novum-t1-35adc5a3e4172f6c6401,1600,1600 January 15,Sun,Frankfurt (Oder),Prutenic,False,True,Gregorian,1600-01-15,coincidence,-1,1600-01-16T05:09,Annular,no
+context-sriccioli-almagestum-novum-t1-c0a25e52027e51908f40,1600,1600 January 30,Moon,Frankfurt (Oder),Prutenic,True,True,Gregorian,1600-01-30,coincidence,0,1600-01-30T06:22,Partial,yes
+context-sriccioli-almagestum-novum-t1-904793ca55de1092b280,1600,1600 July 10,Sun,Frankfurt (Oder),Prutenic,True,True,Gregorian,1600-07-10,coincidence,0,1600-07-10T12:32,Total,yes
+context-sriccioli-almagestum-novum-t1-78ec859dbbe767465819,1601,1601 January 4,Sun,Frankfurt (Oder),Tychonic,False,True,Gregorian,1601-01-04,coincidence,0,1601-01-04T12:21,Annular,no
+context-sriccioli-almagestum-novum-t1-3f652795d2df27f2d3ce,1601,1601 June 15,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1601-06-15,coincidence,0,1601-06-15T17:36,Partial,no
+context-sriccioli-almagestum-novum-t1-bd6a60e48ba576be2a87,1601,1601 June 29,Sun,Frankfurt (Oder),Tychonic,False,True,Gregorian,1601-06-29,coincidence,-1,1601-06-30T03:01,Total,no
+context-sriccioli-almagestum-novum-t1-63936c14cda121d149f7,1601,1601 December 9,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1601-12-09,coincidence,0,1601-12-09T17:55,Partial,yes
+context-sriccioli-almagestum-novum-t1-479d783892f2d42f23e5,1601,1601 December 24,Sun,Frankfurt (Oder),Tychonic,True,True,Gregorian,1601-12-24,coincidence,0,1601-12-24T12:47,Annular,yes
+context-sriccioli-almagestum-novum-t1-a2c2ac57018e0b55e2ba,1602,1602 May 21,Sun,Frankfurt (Oder),Tychonic,False,True,Gregorian,1602-05-21,coincidence,0,1602-05-21T13:03,Partial,no
+context-sriccioli-almagestum-novum-t1-0b1d95642f16aa56cd5a,1602,1602 June 4,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1602-06-04,coincidence,0,1602-06-04T18:15,Total,yes
+context-sriccioli-almagestum-novum-t1-8c145694d4a5c1fc1390,1602,1602 June 19,Sun,Frankfurt (Oder),Tychonic,False,True,Gregorian,1602-06-19,coincidence,0,1602-06-19T20:16,Partial,no
+context-sriccioli-almagestum-novum-t1-16addc19f3adcf224a5b,1602,1602 November 13,Sun,Frankfurt (Oder),Tychonic,False,True,Gregorian,1602-11-13,coincidence,0,1602-11-13T20:00,Partial,no
+context-sriccioli-almagestum-novum-t1-4c7f8e09c16cfeabb0f7,1602,1602 November 28,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1602-11-28,coincidence,-1,1602-11-29T08:37,Total,no
+context-sriccioli-almagestum-novum-t1-61d2714943b2a9b4d0bf,1603,1603 May 10,Sun,Frankfurt (Oder),Tychonic,False,True,Gregorian,1603-05-10,coincidence,-1,1603-05-11T01:42,Annular,no
+context-sriccioli-almagestum-novum-t1-9eb9102539e9c91b764e,1603,1603 May 24,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1603-05-24,coincidence,0,1603-05-24T23:27,Partial,yes
+context-sriccioli-almagestum-novum-t1-e45e08615685796d26b2,1603,1603 November 3,Sun,Frankfurt (Oder),Tychonic,False,True,Gregorian,1603-11-03,coincidence,0,1603-11-03T05:51,Total,no
+context-sriccioli-almagestum-novum-t1-221825e3a6cd2766361a,1603,1603 November 18,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1603-11-18,coincidence,0,1603-11-18T18:07,Partial,yes
+context-sriccioli-almagestum-novum-t1-415d193ff08caf6828f4,1604,1604 April 29,Sun,Frankfurt (Oder),Tychonic,False,True,Gregorian,1604-04-29,coincidence,0,1604-04-29T07:04,Annular,no
+context-sriccioli-almagestum-novum-t1-ebc1c1a773f3613a2a6f,1604,1604 October 22,Sun,Frankfurt (Oder),Tychonic,False,True,Gregorian,1604-10-22,coincidence,0,1604-10-22T21:00,Total,no
+context-sriccioli-almagestum-novum-t1-c495fd061f53f0f7b4ac,1605,1605 April 3,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1605-04-03,coincidence,0,1605-04-03T20:24,Partial,yes
+context-sriccioli-almagestum-novum-t1-1b17ded972411427ebe5,1605,1605 April 18,Sun,Frankfurt (Oder),Tychonic,False,True,Gregorian,1605-04-18,coincidence,0,1605-04-18T07:23,Annular,no
+context-sriccioli-almagestum-novum-t1-9d4de8b8cff2da03669b,1605,1605 September 27,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1605-09-27,coincidence,0,1605-09-27T03:43,Partial,yes
+context-sriccioli-almagestum-novum-t1-40ee21d0cd74177665d7,1605,1605 October 12,Sun,Frankfurt (Oder),Tychonic,True,True,Gregorian,1605-10-12,coincidence,0,1605-10-12T12:57,Total,yes
+context-sriccioli-almagestum-novum-t1-f62eecce7ccbcfddf2e0,1606,1606 March 8,Sun,Frankfurt (Oder),Tychonic,False,True,Gregorian,1606-03-08,coincidence,0,1606-03-08T20:42,Partial,no
+context-sriccioli-almagestum-novum-t1-7b3ce37b294be44bcef9,1606,1606 March 24,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1606-03-24,coincidence,0,1606-03-24T10:20,Total,no
+context-sriccioli-almagestum-novum-t1-e89ebacb57f05edc89a2,1606,1606 September 2,Sun,Frankfurt (Oder),Tychonic,False,True,Gregorian,1606-09-02,coincidence,0,1606-09-02T12:04,Partial,no
+context-sriccioli-almagestum-novum-t1-4b82c2d89d7064059570,1606,1606 September 16,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1606-09-16,coincidence,0,1606-09-16T11:52,Total,no
+context-sriccioli-almagestum-novum-t1-9314774d525a31a5a5bc,1607,1607 February 25,Sun,Frankfurt (Oder),Tychonic,True,True,Gregorian,1607-02-25,coincidence,-1,1607-02-26T09:07,Total,yes
+context-sriccioli-almagestum-novum-t1-d94edb4d423bb28504bf,1607,1607 March 13,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1607-03-13,coincidence,0,1607-03-13T17:36,Penumbral,yes
+context-sriccioli-almagestum-novum-t1-58e74a76b6e138b7348c,1607,1607 August 22,Sun,Frankfurt (Oder),Tychonic,False,True,Gregorian,1607-08-22,coincidence,0,1607-08-22T14:17,Annular,no
+context-sriccioli-almagestum-novum-t1-98c652d20bd73947c248,1607,1607 September 5,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1607-09-05,coincidence,-1,1607-09-06T02:25,Partial,yes
+context-sriccioli-almagestum-novum-t1-3abfa73db8a86b970333,1608,1608 February 15,Sun,Frankfurt (Oder),Tychonic,False,True,Gregorian,1608-02-15,coincidence,-1,1608-02-16T01:00,Total,no
+context-sriccioli-almagestum-novum-t1-31dba0a568faf621e917,1608,1608 July 27,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1608-07-27,coincidence,0,1608-07-27T11:30,Partial,no
+context-sriccioli-almagestum-novum-t1-e80c144531524a4aeb44,1608,1608 August 9,Sun,Frankfurt (Oder),Tychonic,True,True,Gregorian,1608-08-09,coincidence,-1,1608-08-10T14:57,Annular,yes
+context-sriccioli-almagestum-novum-t1-ec95d1e4aa77a1467a8c,1609,1609 January 19,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1609-01-19,coincidence,-1,1609-01-20T02:36,Partial,yes
+context-sriccioli-almagestum-novum-t1-4ca7b4e8e73b7db5a5c6,1609,1609 February 4,Sun,Frankfurt (Oder),Tychonic,False,True,Gregorian,1609-02-04,coincidence,0,1609-02-04T15:41,Total,no
+context-sriccioli-almagestum-novum-t1-671b387e4ca0d5138935,1609,1609 July 16,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1609-07-16,coincidence,0,1609-07-16T23:23,Total,yes
+context-sriccioli-almagestum-novum-t1-56a94c48dd158ce22ff8,1609,1609 July 30,Sun,Frankfurt (Oder),Tychonic,False,True,Gregorian,1609-07-30,coincidence,0,1609-07-30T21:04,Partial,no
+context-sriccioli-almagestum-novum-t1-3f4603d889f29cff8af6,1609,1609 December 26,Sun,Frankfurt (Oder),Tychonic,False,True,Gregorian,1609-12-26,coincidence,0,1609-12-26T07:40,Partial,no
+context-sriccioli-almagestum-novum-t1-c4c6b6dcaf9f66676154,1610,1610 January 9,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1610-01-09,coincidence,0,1610-01-09T12:41,Total,no
+context-sriccioli-almagestum-novum-t1-4bc0755989d461c3d838,1610,1610 June 20,Sun,Frankfurt (Oder),Tychonic,False,True,Gregorian,1610-06-20,coincidence,-1,1610-06-21T03:20,Total,no
+context-sriccioli-almagestum-novum-t1-4ec82af3feba9ff96ce5,1610,1610 July 5,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1610-07-05,coincidence,-1,1610-07-06T04:05,Partial,yes
+context-sriccioli-almagestum-novum-t1-76c0c25dc508019d1ca4,1610,1610 December 15,Sun,Frankfurt (Oder),Tychonic,False,True,Gregorian,1610-12-15,coincidence,0,1610-12-15T07:04,Annular,no
+context-sriccioli-almagestum-novum-t1-96f0cb7e5eef76db9cbf,1610,1610 December 29,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1610-12-29,coincidence,-1,1610-12-30T03:37,Partial,yes
+context-sriccioli-almagestum-novum-t1-ac9ada01f808b73ee673,1611,1611 June 10,Sun,Frankfurt (Oder),Tychonic,False,True,Gregorian,1611-06-10,coincidence,0,1611-06-10T20:31,Total,no
+context-sriccioli-almagestum-novum-t1-4e4f6cc5ce4a65cd8665,1611,1611 December 4,Sun,Frankfurt (Oder),Tychonic,False,True,Gregorian,1611-12-04,coincidence,0,1611-12-04T08:01,Annular,no
+context-sriccioli-almagestum-novum-t1-9b9174b227642620297a,1612,1612 May 14,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1612-05-14,coincidence,0,1612-05-14T21:45,Partial,yes
+context-sriccioli-almagestum-novum-t1-3c12456f1dbfcdf1e420,1612,1612 May 29,Sun,Frankfurt (Oder),Tychonic,True,True,Gregorian,1612-05-29,coincidence,-1,1612-05-30T10:31,Total,yes
+context-sriccioli-almagestum-novum-t1-c7c134da0289c89af940,1612,1612 November 8,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1612-11-08,coincidence,0,1612-11-08T14:17,Partial,yes
+context-sriccioli-almagestum-novum-t1-aef866f88c066d525ec2,1612,1612 November 22,Sun,Frankfurt (Oder),Tychonic,False,True,Gregorian,1612-11-22,coincidence,0,1612-11-22T16:01,Total,no
+context-sriccioli-almagestum-novum-t1-ad3dac5a685062bcf82d,1613,1613 April 20,Sun,Frankfurt (Oder),Tychonic,False,False,Gregorian,1613-04-20,coincidence,0,1613-04-20T02:46,Partial,no
+context-sriccioli-almagestum-novum-t1-8438dc3e10f591a0f479,1613,1613 May 4,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1613-05-04,coincidence,0,1613-05-04T11:36,Total,no
+context-sriccioli-almagestum-novum-t1-31cbb2f5217fefe6427e,1613,1613 May 19,Sun,Frankfurt (Oder),Tychonic,False,False,Gregorian,1613-05-19,coincidence,0,1613-05-19T17:40,Partial,no
+context-sriccioli-almagestum-novum-t1-cbc2e88a5f17fc29948f,1613,1613 October 13,Sun,Frankfurt (Oder),Tychonic,False,False,Gregorian,1613-10-13,coincidence,0,1613-10-13T20:37,Partial,no
+context-sriccioli-almagestum-novum-t1-2fd5966cb0167dc1699a,1613,1613 October 28,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1613-10-28,coincidence,0,1613-10-28T15:09,Total,yes
+context-sriccioli-almagestum-novum-t1-0554f03b1a35c86330c7,1614,1614 April 8,Sun,Frankfurt (Oder),Tychonic,False,True,Gregorian,1614-04-08,coincidence,-1,1614-04-09T02:50,Annular,no
+context-sriccioli-almagestum-novum-t1-3e365f414c178ad8fc75,1614,1614 April 23,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1614-04-23,coincidence,-1,1614-04-24T04:26,Partial,yes
+context-sriccioli-almagestum-novum-t1-7d4c4832caaaf0dd5bed,1614,1614 October 3,Sun,Frankfurt (Oder),Tychonic,True,True,Gregorian,1614-10-03,coincidence,0,1614-10-03T12:02,Total,yes
+context-sriccioli-almagestum-novum-t1-48f77a803d029cc73b71,1614,1614 October 17,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1614-10-17,coincidence,0,1614-10-17T15:15,Partial,yes
+context-sriccioli-almagestum-novum-t1-5534834e1a7b2fdb7b01,1615,1615 March 29,Sun,Frankfurt (Oder),Tychonic,False,True,Gregorian,1615-03-29,coincidence,0,1615-03-29T07:00,Annular,no
+context-sriccioli-almagestum-novum-t1-1ac6ef57b9f3191b1c82,1615,1615 September 22,Sun,Frankfurt (Oder),Tychonic,False,False,Gregorian,1615-09-22,coincidence,0,1615-09-22T22:24,Annular,no
+context-sriccioli-almagestum-novum-t1-8d54b3b2e96d452bf21d,1616,1616 March 3,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1616-03-03,coincidence,0,1616-03-03T13:16,Partial,no
+context-sriccioli-almagestum-novum-t1-aceab39fb246dc6cc6ba,1616,1616 March 17,Sun,Frankfurt (Oder),Tychonic,False,True,Gregorian,1616-03-17,coincidence,0,1616-03-17T18:19,Total,no
+context-sriccioli-almagestum-novum-t1-e4ee95440b714da70fef,1616,1616 August 26,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1616-08-26,coincidence,-1,1616-08-27T02:29,Total,yes
+context-sriccioli-almagestum-novum-t1-c6193685e40201b1c090,1616,1616 September 10,Sun,Frankfurt (Oder),Tychonic,False,True,Gregorian,1616-09-10,coincidence,-1,1616-09-11T01:41,Annular,no
+context-sriccioli-almagestum-novum-t1-9a2e0c0b8b1700d64977,1617,1617 February 5,Sun,Frankfurt (Oder),Tychonic,False,False,Gregorian,1617-02-05,coincidence,-1,1617-02-06T00:17,Partial,no
+context-sriccioli-almagestum-novum-t1-04065930f71a34b6f008,1617,1617 February 20,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1617-02-20,coincidence,0,1617-02-20T12:56,Total,no
+context-sriccioli-almagestum-novum-t1-29aaf719fe5200188965,1617,1617 August 1,Sun,Frankfurt (Oder),Tychonic,False,True,Gregorian,1617-08-01,coincidence,0,1617-08-01T11:27,Partial,no
+context-sriccioli-almagestum-novum-t1-31ad9c8b282730ef76e3,1617,1617 August 16,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1617-08-16,coincidence,0,1617-08-16T19:12,Total,yes
+context-sriccioli-almagestum-novum-t1-7a8c050cc66c7c3273dc,1618,1618 January 26,Sun,Frankfurt (Oder),Tychonic,False,False,Gregorian,1618-01-26,coincidence,0,1618-01-26T13:44,Annular,no
+context-sriccioli-almagestum-novum-t1-b83f041ef6a525e78165,1618,1618 February 9,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1618-02-09,coincidence,0,1618-02-09T14:30,Partial,no
+context-sriccioli-almagestum-novum-t1-585df86ed885f14a589c,1618,1618 July 21,Sun,Frankfurt (Oder),Tychonic,False,False,Gregorian,1618-07-21,coincidence,0,1618-07-21T19:41,Total,no
+context-sriccioli-almagestum-novum-t1-86991e478ec0ff2c2574,1619,1619 January 15,Sun,Frankfurt (Oder),Tychonic,False,False,Gregorian,1619-01-15,coincidence,0,1619-01-15T20:35,Annular,no
+context-sriccioli-almagestum-novum-t1-d43d8cf6974f299510bd,1619,1619 June 26,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1619-06-26,coincidence,-1,1619-06-27T00:02,Partial,yes
+context-sriccioli-almagestum-novum-t1-cbc41b04c3326c5f89f3,1619,1619 July 11,Sun,Frankfurt (Oder),Tychonic,False,True,Gregorian,1619-07-11,coincidence,0,1619-07-11T10:27,Total,no
+context-sriccioli-almagestum-novum-t1-79c00aa3bf28b855a27c,1619,1619 December 20,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1619-12-20,coincidence,-1,1619-12-21T02:46,Partial,yes
+context-sriccioli-almagestum-novum-t1-c22cdfabc82809868c5a,1620,1620 January 4,Sun,Frankfurt (Oder),Tychonic,False,True,Gregorian,1620-01-04,coincidence,0,1620-01-04T20:48,Annular,no
+context-sriccioli-almagestum-novum-t1-164bb51f9fe7ee714d74,1620,1620 May 31,Sun,Frankfurt (Oder),Tychonic,False,False,Gregorian,1620-05-31,coincidence,0,1620-05-31T20:31,Partial,no
+context-sriccioli-almagestum-novum-t1-8c2b69e826e1c29ce596,1620,1620 June 14,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1620-06-14,coincidence,-1,1620-06-15T00:48,Total,yes
+context-sriccioli-almagestum-novum-t1-536ace5043993d1ff396,1620,1620 June 29,Sun,Frankfurt (Oder),Tychonic,False,True,Gregorian,1620-06-29,coincidence,-1,1620-06-30T03:43,Partial,no
+context-sriccioli-almagestum-novum-t1-55ed844e444c79bffe15,1620,1620 November 23,Sun,Frankfurt (Oder),Tychonic,False,False,Gregorian,1620-11-23,coincidence,-1,1620-11-24T04:14,Partial,no
+context-sriccioli-almagestum-novum-t1-aea0fc44d5a6da7501b1,1620,1620 December 9,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1620-12-09,coincidence,0,1620-12-09T17:16,Total,yes
+context-sriccioli-almagestum-novum-t1-ef5945e4d88fe969cdcd,1621,1621 May 20,Sun,Frankfurt (Oder),Tychonic,True,True,Gregorian,1621-05-20,coincidence,-1,1621-05-21T08:51,Annular,yes
+context-sriccioli-almagestum-novum-t1-813eef80026cdaf797f8,1621,1621 June 3,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1621-06-03,coincidence,-1,1621-06-04T06:30,Partial,no
+context-sriccioli-almagestum-novum-t1-126b1f97642c59954f54,1621,1621 November 13,Sun,Frankfurt (Oder),Tychonic,False,False,Gregorian,1621-11-13,coincidence,0,1621-11-13T14:20,Total,no
+context-sriccioli-almagestum-novum-t1-beec2c10a1ae9a14cd2e,1621,1621 November 28,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1621-11-28,coincidence,-1,1621-11-29T02:20,Partial,yes
+context-sriccioli-almagestum-novum-t1-53f2f63a5ebf2abca17f,1622,1622 May 10,Sun,Frankfurt (Oder),Tychonic,False,True,Gregorian,1622-05-10,coincidence,0,1622-05-10T13:53,Annular,no
+context-sriccioli-almagestum-novum-t1-8c2d7e5374dc0fa56cef,1622,1622 November 2,Sun,Frankfurt (Oder),Tychonic,False,False,Gregorian,1622-11-02,coincidence,-1,1622-11-03T05:32,Total,no
+context-sriccioli-almagestum-novum-t1-f6478771c5ec9a5cccc3,1623,1623 April 14,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1623-04-14,coincidence,-1,1623-04-15T04:21,Partial,yes
+context-sriccioli-almagestum-novum-t1-8a4cecd148b023324b19,1623,1623 April 29,Sun,Frankfurt (Oder),Tychonic,False,False,Gregorian,1623-04-29,coincidence,0,1623-04-29T14:13,Annular,no
+context-sriccioli-almagestum-novum-t1-b95a216a43dce4240e96,1623,1623 October 8,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1623-10-08,coincidence,0,1623-10-08T11:16,Partial,no
+context-sriccioli-almagestum-novum-t1-27c19c0e311d98680afe,1623,1623 October 23,Sun,Frankfurt (Oder),Tychonic,False,True,Gregorian,1623-10-23,coincidence,0,1623-10-23T21:14,Total,no
+context-sriccioli-almagestum-novum-t1-d2167092c7e01edfe32f,1624,1624 April 3,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1624-04-03,coincidence,0,1624-04-03T18:09,Total,yes
+context-sriccioli-almagestum-novum-t1-7003ca66e67c8310e00e,1624,1624 April 17,Sun,Frankfurt (Oder),Tychonic,False,False,Gregorian,1624-04-17,coincidence,0,1624-04-17T17:13,Partial,no
+context-sriccioli-almagestum-novum-t1-d92698f0054c888c4a52,1624,1624 May 18,Sun,Frankfurt (Oder),Tychonic,False,True,Gregorian,1624-05-18,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-1dc0b243d8b2a1a6e045,1624,1624 September 12,Sun,Frankfurt (Oder),Tychonic,False,False,Gregorian,1624-09-12,coincidence,0,1624-09-12T19:17,Partial,no
+context-sriccioli-almagestum-novum-t1-b1e3b12f87fed3a2e8f9,1624,1624 September 26,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1624-09-26,coincidence,0,1624-09-26T19:42,Total,yes
+context-sriccioli-almagestum-novum-t1-c142751f3c3d5abb9f4f,1625,1625 March 8,Sun,Frankfurt (Oder),Tychonic,False,False,Gregorian,1625-03-08,coincidence,0,1625-03-08T17:30,Total,no
+context-sriccioli-almagestum-novum-t1-b674cdb46a96797eabb1,1625,1625 March 23,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1625-03-23,coincidence,-1,1625-03-24T01:09,Partial,yes
+context-sriccioli-almagestum-novum-t1-9d3721d0cf6c81526f6a,1625,1625 September 1,Sun,Frankfurt (Oder),Tychonic,False,False,Gregorian,1625-09-01,coincidence,0,1625-09-01T21:04,Annular,no
+context-sriccioli-almagestum-novum-t1-7ffb0e41390ad4ce5a4e,1625,1625 September 16,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1625-09-16,coincidence,0,1625-09-16T10:21,Partial,no
+context-sriccioli-almagestum-novum-t1-1039c1397bb5be1cbaad,1626,1626 February 25,Sun,Frankfurt (Oder),Tychonic,False,True,Gregorian,1626-02-25,coincidence,-1,1626-02-26T09:35,Total,no
+context-sriccioli-almagestum-novum-t1-aa172fe52602b27551b3,1626,1626 August 7,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1626-08-07,coincidence,0,1626-08-07T18:54,Penumbral,yes
+context-sriccioli-almagestum-novum-t1-06fe0db90a2a3c88c77c,1626,1626 August 21,Sun,Frankfurt (Oder),Tychonic,False,False,Gregorian,1626-08-21,coincidence,0,1626-08-21T21:45,Annular,no
+context-sriccioli-almagestum-novum-t1-a5108a400ee62273c268,1627,1627 January 30,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1627-01-30,coincidence,-1,1627-01-31T10:56,Partial,no
+context-sriccioli-almagestum-novum-t1-2cf93156f089f580c31d,1627,1627 February 15,Sun,Frankfurt (Oder),Tychonic,False,False,Gregorian,1627-02-15,coincidence,-1,1627-02-16T00:11,Total,no
+context-sriccioli-almagestum-novum-t1-d5c78208c9af1d8c42af,1627,1627 July 27,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1627-07-27,coincidence,-1,1627-07-28T06:19,Total,no
+context-sriccioli-almagestum-novum-t1-50a6ee53eda1e66d7fd4,1627,1627 August 11,Sun,Frankfurt (Oder),Tychonic,False,True,Gregorian,1627-08-11,coincidence,0,1627-08-11T04:14,Total,yes
+context-sriccioli-almagestum-novum-t1-9e68e0bec02fc9ec9614,1628,1628 January 6,Sun,Frankfurt (Oder),Tychonic,False,True,Gregorian,1628-01-06,coincidence,0,1628-01-06T15:50,Partial,no
+context-sriccioli-almagestum-novum-t1-459b467c2c3575d264c9,1628,1628 January 20,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1628-01-20,coincidence,0,1628-01-20T21:25,Total,yes
+context-sriccioli-almagestum-novum-t1-7c87b9c1238c92bee0d2,1628,1628 July 1,Sun,Frankfurt (Oder),Tychonic,False,True,Gregorian,1628-07-01,coincidence,0,1628-07-01T10:48,Total,no
+context-sriccioli-almagestum-novum-t1-be04ae67d18bbd80b6b6,1628,1628 July 16,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1628-07-16,coincidence,0,1628-07-16T10:34,Total,no
+context-sriccioli-almagestum-novum-t1-18f8824e69cd48f10593,1628,1628 December 25,Sun,Frankfurt (Oder),Tychonic,False,False,Gregorian,1628-12-25,coincidence,0,1628-12-25T15:06,Annular,no
+context-sriccioli-almagestum-novum-t1-41fde55e27a54d63060a,1629,1629 January 9,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1629-01-09,coincidence,0,1629-01-09T12:30,Partial,no
+context-sriccioli-almagestum-novum-t1-77d32624639e2765eace,1629,1629 June 21,Sun,Frankfurt (Oder),Tychonic,False,True,Gregorian,1629-06-21,coincidence,0,1629-06-21T03:57,Total,no
+context-sriccioli-almagestum-novum-t1-f1cef959f1d31b6a29a0,1629,1629 December 14,Sun,Frankfurt (Oder),Tychonic,False,True,Gregorian,1629-12-14,coincidence,0,1629-12-14T16:16,Annular,no
+context-sriccioli-almagestum-novum-t1-76e648f4d51e368ba170,1630,1630 May 25,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1630-05-25,coincidence,-1,1630-05-26T04:59,Partial,no
+context-sriccioli-almagestum-novum-t1-f58bb1a99a848c8cf02d,1630,1630 June 10,Sun,Frankfurt (Oder),Tychonic,True,True,Gregorian,1630-06-10,coincidence,0,1630-06-10T17:38,Total,yes
+context-sriccioli-almagestum-novum-t1-70b032432fe9cb92d53c,1630,1630 November 19,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1630-11-19,coincidence,0,1630-11-19T22:18,Partial,yes
+context-sriccioli-almagestum-novum-t1-026ef863994173c2c135,1630,1630 December 3,Sun,Frankfurt (Oder),Tychonic,False,True,Gregorian,1630-12-03,coincidence,-1,1630-12-04T00:36,Total,no
+context-sriccioli-almagestum-novum-t1-2a169d8dbf3783fbd460,1631,1631 April 30,Sun,Frankfurt (Oder),Tychonic,False,False,Gregorian,1631-04-30,coincidence,-1,1631-05-01T09:37,Partial,no
+context-sriccioli-almagestum-novum-t1-ce2452997cfd10f41b06,1631,1631 May 15,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1631-05-15,coincidence,0,1631-05-15T19:13,Total,yes
+context-sriccioli-almagestum-novum-t1-c124f2f4a73ae7d41701,1631,1631 October 24,Sun,Frankfurt (Oder),Tychonic,False,False,Gregorian,1631-10-24,coincidence,-1,1631-10-25T05:02,Partial,no
+context-sriccioli-almagestum-novum-t1-0a4a38773a60f0450c53,1631,1631 November 8,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1631-11-08,coincidence,0,1631-11-08T22:49,Total,yes
+context-sriccioli-almagestum-novum-t1-1b214f3e7940943407ef,1632,1632 April 19,Sun,Frankfurt (Oder),Tychonic,False,True,Gregorian,1632-04-19,coincidence,0,1632-04-19T09:52,Annular,no
+context-sriccioli-almagestum-novum-t1-0c68b094ba395f302f66,1632,1632 May 4,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1632-05-04,coincidence,0,1632-05-04T12:12,Partial,no
+context-sriccioli-almagestum-novum-t1-1289f290fa1f8b85ba65,1632,1632 October 13,Sun,Frankfurt (Oder),Tychonic,False,True,Gregorian,1632-10-13,coincidence,0,1632-10-13T20:07,Total,no
+context-sriccioli-almagestum-novum-t1-47ffe5e7438f839afa9a,1632,1632 October 27,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1632-10-27,coincidence,0,1632-10-27T22:58,Partial,yes
+context-sriccioli-almagestum-novum-t1-e2454af27d63b4c59aa7,1633,1633 April 8,Sun,Frankfurt (Oder),Tychonic,True,True,Gregorian,1633-04-08,coincidence,0,1633-04-08T14:34,Annular,yes
+context-sriccioli-almagestum-novum-t1-671e5367f2604e109414,1633,1633 October 3,Sun,Frankfurt (Oder),Tychonic,False,True,Gregorian,1633-10-03,coincidence,0,1633-10-03T05:58,Annular,no
+context-sriccioli-almagestum-novum-t1-d796157996b23b5400b9,1634,1634 March 14,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1634-03-14,coincidence,0,1634-03-14T20:50,Partial,yes
+context-sriccioli-almagestum-novum-t1-ce2fe082b89e1fdfa55d,1634,1634 March 28,Sun,Frankfurt (Oder),Tychonic,False,True,Gregorian,1634-03-28,coincidence,-1,1634-03-29T02:23,Total,no
+context-sriccioli-almagestum-novum-t1-80a729557b98fb5d8f59,1634,1634 September 7,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1634-09-07,coincidence,0,1634-09-07T10:19,Partial,no
+context-sriccioli-almagestum-novum-t1-770216e9d4cccc86a4f7,1634,1634 September 22,Sun,Frankfurt (Oder),Tychonic,False,True,Gregorian,1634-09-22,coincidence,0,1634-09-22T08:44,Annular,no
+context-sriccioli-almagestum-novum-t1-a535e4bc8e2974cfa578,1635,1635 February 17,Sun,Frankfurt (Oder),Tychonic,False,False,Gregorian,1635-02-17,coincidence,0,1635-02-17T08:55,Partial,no
+context-sriccioli-almagestum-novum-t1-abbf60bfec54eb706590,1635,1635 March 3,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1635-03-03,coincidence,0,1635-03-03T20:32,Total,yes
+context-sriccioli-almagestum-novum-t1-b6cfba44438ad890eab2,1635,1635 March 18,Sun,Frankfurt (Oder),Tychonic,False,True,Gregorian,1635-03-18,coincidence,0,1635-03-18T18:22,Partial,no
+context-sriccioli-almagestum-novum-t1-f32d3cb7644e0f9cd5a0,1635,1635 August 12,Sun,Frankfurt (Oder),Tychonic,False,True,Gregorian,1635-08-12,coincidence,0,1635-08-12T18:18,Partial,yes
+context-sriccioli-almagestum-novum-t1-b55327f7631d9103c319,1635,1635 August 27,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1635-08-27,coincidence,-1,1635-08-28T02:50,Total,yes
+context-sriccioli-almagestum-novum-t1-6199e3a16db78172e404,1636,1636 February 6,Sun,Frankfurt (Oder),Tychonic,False,False,Gregorian,1636-02-06,coincidence,0,1636-02-06T22:12,Annular,no
+context-sriccioli-almagestum-novum-t1-3780d7bb1ae9ded7384a,1636,1636 February 20,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1636-02-20,coincidence,0,1636-02-20T22:32,Partial,yes
+context-sriccioli-almagestum-novum-t1-59da025eccfa2da92371,1636,1636 August 1,Sun,Frankfurt (Oder),Tychonic,False,True,Gregorian,1636-08-01,coincidence,0,1636-08-01T02:56,Total,no
+context-sriccioli-almagestum-novum-t1-bafa4834875eeffd951c,1636,1636 August 16,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1636-08-16,coincidence,0,1636-08-16T15:28,Partial,no
+context-sriccioli-almagestum-novum-t1-c8fb845da2cccdc26514,1637,1637 January 26,Sun,Frankfurt (Oder),Tychonic,False,False,Gregorian,1637-01-26,coincidence,0,1637-01-26T04:46,Annular,no
+context-sriccioli-almagestum-novum-t1-30841c9ed9368932959a,1637,1637 July 21,Sun,Frankfurt (Oder),Tychonic,False,False,Gregorian,1637-07-21,coincidence,0,1637-07-21T17:55,Total,no
+context-sriccioli-almagestum-novum-t1-983389d653b3214e9ec9,1637,1637 December 31,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1637-12-31,coincidence,0,1637-12-31T11:40,Partial,no
+context-sriccioli-almagestum-novum-t1-4e59c56c636f2e1ce5f2,1638,1638 January 14,Sun,Frankfurt (Oder),Tychonic,False,True,Gregorian,1638-01-14,coincidence,-1,1638-01-15T04:49,Annular,no
+context-sriccioli-almagestum-novum-t1-e0b0db4962588d40961b,1638,1638 June 25,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1638-06-25,coincidence,-1,1638-06-26T07:19,Total,no
+context-sriccioli-almagestum-novum-t1-29699224c4f6dd387435,1638,1638 July 11,Sun,Frankfurt (Oder),Tychonic,False,True,Gregorian,1638-07-11,coincidence,0,1638-07-11T11:09,Partial,no
+context-sriccioli-almagestum-novum-t1-fab0dbbc94520703a8f3,1638,1638 December 5,Sun,Frankfurt (Oder),Tychonic,False,True,Gregorian,1638-12-05,coincidence,0,1638-12-05T12:34,Partial,no
+context-sriccioli-almagestum-novum-t1-1ce348f4dfc3c9e167d7,1638,1638 December 20,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1638-12-20,coincidence,-1,1638-12-21T01:58,Total,yes
+context-sriccioli-almagestum-novum-t1-3559873459455c35fdab,1639,1639 January 4,Sun,Frankfurt (Oder),Tychonic,False,True,Gregorian,1639-01-04,coincidence,0,1639-01-04T04:54,Partial,no
+context-sriccioli-almagestum-novum-t1-686fed71262bd1861ed3,1639,1639 June 1,Sun,Frankfurt (Oder),Tychonic,True,True,Gregorian,1639-06-01,coincidence,0,1639-06-01T15:53,Annular,yes
+context-sriccioli-almagestum-novum-t1-a2ef04afef24ae93a17e,1639,1639 June 15,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1639-06-15,coincidence,0,1639-06-15T13:30,Partial,no
+context-sriccioli-almagestum-novum-t1-45a44f622fab63a99ed7,1639,1639 November 24,Sun,Frankfurt (Oder),Tychonic,False,True,Gregorian,1639-11-24,coincidence,0,1639-11-24T22:56,Total,no
+context-sriccioli-almagestum-novum-t1-45c79afc1a08e1299a4c,1639,1639 December 9,Moon,Frankfurt (Oder),Tychonic,True,True,Gregorian,1639-12-09,coincidence,-1,1639-12-10T10:37,Partial,no
+context-sriccioli-almagestum-novum-t1-232faed4764028a79cc9,1640,1640 May 20,Sun,Frankfurt (Oder),Tychonic,False,True,Gregorian,1640-05-20,coincidence,0,1640-05-20T20:36,Annular,no
+context-sriccioli-almagestum-novum-t1-d1f2f7ec35c987a3a171,1640,1640 November 13,Sun,Frankfurt (Oder),Tychonic,False,True,Gregorian,1640-11-13,coincidence,0,1640-11-13T14:09,Total,no
+context-sriccioli-almagestum-novum-t1-ecad9044c2b8c348ac54,1641,1641 April 25,Moon,Bologna,Lansbergian,True,True,Gregorian,1641-04-25,coincidence,0,1641-04-25T12:12,Partial,no
+context-sriccioli-almagestum-novum-t1-a31cec2d285aad63f9e1,1641,1641 May 9,Sun,Bologna,Lansbergian,True,True,Gregorian,1641-05-09,coincidence,0,1641-05-09T20:59,Annular,no
+context-sriccioli-almagestum-novum-t1-7ce89e564747631ad922,1641,1641 October 18,Moon,Bologna,Lansbergian,True,True,Gregorian,1641-10-18,coincidence,0,1641-10-18T18:58,Partial,yes
+context-sriccioli-almagestum-novum-t1-492a9a020c49b008b582,1641,1641 November 2,Sun,Bologna,Lansbergian,True,False,Gregorian,1641-11-02,coincidence,-1,1641-11-03T05:38,Total,no
+context-sriccioli-almagestum-novum-t1-7c4db21a081c1137dca2,1642,1642 March 30,Sun,Bologna,Lansbergian,False,True,Gregorian,1642-03-30,coincidence,0,1642-03-30T12:27,Partial,no
+context-sriccioli-almagestum-novum-t1-434d4ad8512452a94139,1642,1642 April 14,Moon,Bologna,Lansbergian,True,True,Gregorian,1642-04-14,coincidence,-1,1642-04-15T01:50,Total,yes
+context-sriccioli-almagestum-novum-t1-637d582caa7dba37c427,1642,1642 September 25,Sun,Bologna,Lansbergian,False,False,Gregorian,1642-09-25,coincidence,1,1642-09-24T02:35,Partial,no
+context-sriccioli-almagestum-novum-t1-db14307afd77f863e710,1642,1642 October 7,Moon,Bologna,Lansbergian,True,True,Gregorian,1642-10-07,coincidence,-1,1642-10-08T03:40,Total,yes
+context-sriccioli-almagestum-novum-t1-b7ebd34ec12db98ac853,1643,1643 March 19,Sun,Bologna,Lansbergian,True,False,Gregorian,1643-03-19,coincidence,-1,1643-03-20T01:45,Total,no
+context-sriccioli-almagestum-novum-t1-e27eed5f65ea98c33127,1643,1643 April 3,Moon,Bologna,Lansbergian,True,True,Gregorian,1643-04-03,coincidence,-1,1643-04-04T08:31,Partial,no
+context-sriccioli-almagestum-novum-t1-8868d7ab451e0d431608,1643,1643 September 12,Sun,Bologna,Lansbergian,True,False,Gregorian,1643-09-12,coincidence,-1,1643-09-13T03:59,Annular,no
+context-sriccioli-almagestum-novum-t1-83830e54113a4aebc3c4,1643,1643 September 27,Moon,Bologna,Lansbergian,True,True,Gregorian,1643-09-27,coincidence,0,1643-09-27T18:26,Partial,yes
+context-sriccioli-almagestum-novum-t1-5a96ac5be851f7d4d8fb,1644,1644 March 8,Sun,Bologna,Lansbergian,True,False,Gregorian,1644-03-08,coincidence,0,1644-03-08T18:01,Total,no
+context-sriccioli-almagestum-novum-t1-367ee4056524074b7965,1644,1644 August 31,Sun,Bologna,Lansbergian,True,False,Gregorian,1644-08-31,coincidence,-1,1644-09-01T04:43,Annular,no
+context-sriccioli-almagestum-novum-t1-7bf5f3ed4e89022b3cb0,1645,1645 February 10,Moon,Bologna,Lansbergian,True,True,Gregorian,1645-02-10,coincidence,0,1645-02-10T19:12,Partial,yes
+context-sriccioli-almagestum-novum-t1-978966f3ea595bcb35eb,1645,1645 February 26,Sun,Bologna,Lansbergian,False,True,Gregorian,1645-02-26,coincidence,0,1645-02-26T08:33,Total,no
+context-sriccioli-almagestum-novum-t1-a39043ef0ce31b912ffb,1645,1645 August 7,Moon,Bologna,Lansbergian,True,True,Gregorian,1645-08-07,coincidence,0,1645-08-07T13:17,Total,no
+context-sriccioli-almagestum-novum-t1-6d518dad2d311d833b39,1645,1645 August 21,Sun,Bologna,Lansbergian,True,True,Gregorian,1645-08-21,coincidence,0,1645-08-21T11:32,Total,yes
+context-sriccioli-almagestum-novum-t1-4129f0cdb3a8c07b6c8b,1646,1646 January 16,Sun,Bologna,Lansbergian,False,False,Gregorian,1646-01-16,coincidence,0,1646-01-16T23:57,Partial,no
+context-sriccioli-almagestum-novum-t1-4179afa066af8e2e6aa5,1646,1646 January 30,Moon,Bologna,Lansbergian,True,True,Gregorian,1646-01-30,coincidence,-1,1646-01-31T06:05,Total,yes
+context-sriccioli-almagestum-novum-t1-58f65f979744a9bde8ee,1646,1646 July 12,Sun,Bologna,Lansbergian,True,False,Gregorian,1646-07-12,coincidence,0,1646-07-12T18:16,Total,no
+context-sriccioli-almagestum-novum-t1-2805ce287b554cd4b355,1646,1646 July 27,Moon,Bologna,Lansbergian,True,True,Gregorian,1646-07-27,coincidence,0,1646-07-27T17:04,Total,yes
+context-sriccioli-almagestum-novum-t1-e43a043caaa06dc9c2db,1647,1647 January 5,Sun,Bologna,Lansbergian,True,False,Gregorian,1647-01-05,coincidence,0,1647-01-05T23:09,Annular,no
+context-sriccioli-almagestum-novum-t1-afb0338815ea31e4bb6d,1647,1647 January 20,Moon,Bologna,Lansbergian,True,True,Gregorian,1647-01-20,coincidence,0,1647-01-20T21:21,Partial,yes
+context-sriccioli-almagestum-novum-t1-885923c612d420b8050a,1647,1647 July 2,Sun,Bologna,Lansbergian,True,False,Gregorian,1647-07-02,coincidence,0,1647-07-02T11:19,Total,no
+context-sriccioli-almagestum-novum-t1-e50a7180f0d5346988ce,1647,1647 December 25,Sun,Bologna,Lansbergian,True,False,Gregorian,1647-12-25,coincidence,-1,1647-12-26T00:36,Annular,no
+context-sriccioli-almagestum-novum-t1-c36fb0ebdfd01b0b04ed,1648,1648 June 5,Moon,Bologna,Lansbergian,True,True,Gregorian,1648-06-05,coincidence,0,1648-06-05T12:09,Partial,no
+context-sriccioli-almagestum-novum-t1-ccafd65542d16fbb839b,1648,1648 June 20,Sun,Bologna,Lansbergian,True,False,Gregorian,1648-06-20,coincidence,-1,1648-06-21T00:41,Total,no
+context-sriccioli-almagestum-novum-t1-b90ace019a7e777e281b,1648,1648 November 29,Moon,Bologna,Lansbergian,True,True,Gregorian,1648-11-29,coincidence,-1,1648-11-30T06:25,Partial,yes
+context-sriccioli-almagestum-novum-t1-cb33bb19549607784630,1648,1648 December 13,Sun,Bologna,Lansbergian,True,False,Gregorian,1648-12-13,coincidence,-1,1648-12-14T09:16,Total,no
+context-sriccioli-almagestum-novum-t1-62cf2f49b9ac5d9af20d,1649,1649 May 25,Moon,Bologna,Lansbergian,True,True,Gregorian,1649-05-25,coincidence,-1,1649-05-26T02:46,Total,yes
+context-sriccioli-almagestum-novum-t1-7fdda715808550e329ae,1649,1649 June 9,Sun,Bologna,Lansbergian,False,True,Gregorian,1649-06-09,coincidence,-1,1649-06-10T07:00,Partial,no
+context-sriccioli-almagestum-novum-t1-59f6a52872781275c7a9,1649,1649 November 4,Sun,Bologna,Lansbergian,True,True,Gregorian,1649-11-04,coincidence,0,1649-11-04T13:33,Partial,yes
+context-sriccioli-almagestum-novum-t1-aaad814dbd4858ef72e7,1649,1649 November 18,Moon,Bologna,Lansbergian,True,True,Gregorian,1649-11-18,coincidence,-1,1649-11-19T06:37,Total,yes
+context-sriccioli-almagestum-novum-t1-26516d7c13a6f20da646,1650,1650 April 30,Sun,Bologna,Lansbergian,True,False,Gregorian,1650-04-30,coincidence,0,1650-04-30T16:47,Annular,no
+context-sriccioli-almagestum-novum-t1-611982ad34982dcd133a,1650,1650 May 15,Moon,Bologna,Lansbergian,True,True,Gregorian,1650-05-15,coincidence,0,1650-05-15T19:52,Partial,yes
+context-sriccioli-almagestum-novum-t1-e23fe5217f2474289281,1650,1650 October 24,Sun,Bologna,Lansbergian,True,False,Gregorian,1650-10-24,coincidence,-1,1650-10-25T04:19,Total,no
+context-sriccioli-almagestum-novum-t1-dd87ab4b5f31512eec37,1650,1650 November 7,Moon,Bologna,Lansbergian,True,True,Gregorian,1650-11-07,coincidence,-1,1650-11-08T06:50,Partial,yes
+context-sriccioli-almagestum-novum-t1-44b11ec523cd40199c4e,1651,1651 April 19,Sun,Bologna,Lansbergian,True,False,Gregorian,1651-04-19,coincidence,0,1651-04-19T22:03,Annular,no
+context-sriccioli-almagestum-novum-t1-9c6871fa093cde159dcf,1651,1651 October 14,Sun,Bologna,Lansbergian,True,False,Gregorian,1651-10-14,coincidence,0,1651-10-14T13:39,Annular,no
+context-sriccioli-almagestum-novum-t1-316d85d11b742f96c7b3,1652,1652 March 24,Moon,Bologna,Lansbergian,True,True,Gregorian,1652-03-24,coincidence,-1,1652-03-25T04:15,Partial,yes
+context-sriccioli-almagestum-novum-t1-744f3967555984732e9d,1652,1652 April 7,Sun,Bologna,Lansbergian,True,True,Gregorian,1652-04-07,coincidence,-1,1652-04-08T10:20,Total,yes
+context-sriccioli-almagestum-novum-t1-0537178db8bceb9b99f8,1652,1652 September 17,Moon,Bologna,Lansbergian,True,True,Gregorian,1652-09-17,coincidence,0,1652-09-17T18:17,Partial,yes
+context-sriccioli-almagestum-novum-t1-16ca3f79d471752906b9,1652,1652 October 2,Sun,Bologna,Lansbergian,True,False,Gregorian,1652-10-02,coincidence,0,1652-10-02T15:56,Annular,no
+context-sriccioli-almagestum-novum-t1-f9f86534bc995e68ec16,1653,1653 February 27,Sun,Bologna,Lansbergian,False,False,Gregorian,1653-02-27,coincidence,0,1653-02-27T17:27,Partial,no
+context-sriccioli-almagestum-novum-t1-34c2f049ce317ab017df,1653,1653 March 13,Moon,Bologna,Lansbergian,True,True,Gregorian,1653-03-13,coincidence,-1,1653-03-14T04:02,Total,yes
+context-sriccioli-almagestum-novum-t1-5b32239ccb6a8a93f306,1653,1653 August 22,Sun,Bologna,Lansbergian,False,False,Gregorian,1653-08-22,coincidence,-1,1653-08-23T01:15,Partial,no
+context-sriccioli-almagestum-novum-t1-5cb9306d3711cce0e4c6,1653,1653 September 6,Moon,Bologna,Lansbergian,True,True,Gregorian,1653-09-06,coincidence,-1,1653-09-07T10:33,Total,no
+context-sriccioli-almagestum-novum-t1-254a21f36d2cb2859c7e,1654,1654 February 16,Sun,Bologna,Lansbergian,True,False,Gregorian,1654-02-16,coincidence,-1,1654-02-17T06:35,Annular,no
+context-sriccioli-almagestum-novum-t1-0b82532f0fed3374f88e,1654,1654 March 2,Moon,Bologna,Lansbergian,True,True,Gregorian,1654-03-02,coincidence,-1,1654-03-03T06:29,Partial,yes
+context-sriccioli-almagestum-novum-t1-fba631f7a38a07c8205e,1654,1654 August 11,Sun,Bologna,Lansbergian,True,True,Gregorian,1654-08-11,coincidence,-1,1654-08-12T10:16,Total,yes
+context-sriccioli-almagestum-novum-t1-1cb3afccc3b7e80c54a4,1654,1654 August 27,Moon,Bologna,Lansbergian,True,True,Gregorian,1654-08-27,coincidence,0,1654-08-27T22:42,Partial,yes
+context-sriccioli-almagestum-novum-t1-8f55694923c24313672e,1655,1655 February 6,Sun,Bologna,Lansbergian,True,True,Gregorian,1655-02-06,coincidence,0,1655-02-06T12:50,Annular,yes
+context-sriccioli-almagestum-novum-t1-137176ad8b2dfaee847c,1655,1655 August 1,Sun,Bologna,Lansbergian,True,False,Gregorian,1655-08-01,coincidence,-1,1655-08-02T01:27,Total,no
+context-sriccioli-almagestum-novum-t1-c131870a64c0e174e114,1656,1656 January 11,Moon,Bologna,Lansbergian,True,True,Gregorian,1656-01-11,coincidence,0,1656-01-11T20:32,Partial,yes
+context-sriccioli-almagestum-novum-t1-1d7370a49af31920e759,1656,1656 January 26,Sun,Bologna,Lansbergian,True,True,Gregorian,1656-01-26,coincidence,0,1656-01-26T12:46,Annular,yes
+context-sriccioli-almagestum-novum-t1-0df480228f76ffc8873d,1656,1656 July 6,Moon,Bologna,Lansbergian,True,True,Gregorian,1656-07-06,coincidence,0,1656-07-06T13:54,Total,no
+context-sriccioli-almagestum-novum-t1-669bea5c37192fcdc0ba,1656,1656 July 21,Sun,Bologna,Lansbergian,True,False,Gregorian,1656-07-21,coincidence,0,1656-07-21T18:38,Total,no
+context-sriccioli-almagestum-novum-t1-e15d387732afe841cf48,1656,1656 December 30,Moon,Bologna,Lansbergian,True,True,Gregorian,1656-12-30,coincidence,-1,1656-12-31T10:39,Total,no
+context-sriccioli-almagestum-novum-t1-4d07b6f1508adf3bbe45,1657,1657 June 11,Sun,Bologna,Lansbergian,True,False,Gregorian,1657-06-11,coincidence,0,1657-06-11T22:50,Annular,no
+context-sriccioli-almagestum-novum-t1-5d7c9299478335b73cab,1657,1657 June 25,Moon,Bologna,Lansbergian,True,True,Gregorian,1657-06-25,coincidence,0,1657-06-25T20:32,Total,yes
+context-sriccioli-almagestum-novum-t1-affe3b45bb0004dcb267,1657,1657 December 4,Sun,Bologna,Lansbergian,True,False,Gregorian,1657-12-04,coincidence,-1,1657-12-05T07:38,Total,no
+context-sriccioli-almagestum-novum-t1-d7537c6c528f5bcd6b4e,1657,1657 December 20,Moon,Bologna,Lansbergian,True,True,Gregorian,1657-12-20,coincidence,0,1657-12-20T18:56,Partial,yes
+context-sriccioli-almagestum-novum-t1-7c2198322440b4ec568f,1658,1658 May 31,Sun,Bologna,Lansbergian,True,False,Gregorian,1658-05-31,coincidence,-1,1658-06-01T03:10,Annular,no
+context-sriccioli-almagestum-novum-t1-ecce17db5b66b14f8fe7,1658,1658 June 14,Moon,Bologna,Lansbergian,True,False,Gregorian,1658-06-14,coincidence,-1,1658-06-15T10:06,Penumbral,no
+context-sriccioli-almagestum-novum-t1-e79442e4448abb6a9365,1658,1658 November 9,Moon,Bologna,Lansbergian,True,True,Gregorian,1658-11-09,coincidence,-1,1658-11-10T01:08,Penumbral,yes
+context-sriccioli-almagestum-novum-t1-52f2f3bd7caa04fbacdb,1658,1658 November 24,Sun,Bologna,Lansbergian,True,False,Gregorian,1658-11-24,coincidence,0,1658-11-24T22:53,Total,no
+context-sriccioli-almagestum-novum-t1-b3ec36b2c1f26d685bdd,1659,1659 May 6,Moon,Bologna,Lansbergian,True,True,Gregorian,1659-05-06,coincidence,0,1659-05-06T19:54,Partial,yes
+context-sriccioli-almagestum-novum-t1-ab57357ec382ae0ac398,1659,1659 May 20,Sun,Bologna,Lansbergian,True,False,Gregorian,1659-05-20,coincidence,-1,1659-05-21T03:37,Annular,no
+context-sriccioli-almagestum-novum-t1-6f976fc20ec6e92b5e97,1659,1659 October 29,Moon,Bologna,Lansbergian,True,True,Gregorian,1659-10-29,coincidence,-1,1659-10-30T02:51,Partial,yes
+context-sriccioli-almagestum-novum-t1-0975eb24e7ee16017734,1659,1659 November 14,Sun,Bologna,Lansbergian,True,True,Gregorian,1659-11-14,coincidence,0,1659-11-14T14:08,Total,yes
+context-sriccioli-almagestum-novum-t1-7a273d1d3747bf68c81e,1660,1660 April 24,Moon,Bologna,Lansbergian,True,True,Gregorian,1660-04-24,coincidence,-1,1660-04-25T09:20,Total,no
+context-sriccioli-almagestum-novum-t1-1efc4d1768023e244bb9,1660,1660 October 3,Sun,Bologna,Lansbergian,True,False,Gregorian,1660-10-03,coincidence,-1,1660-10-04T10:02,Partial,no
+context-sriccioli-almagestum-novum-t1-e9c32b1c3760a2638080,1660,1660 October 18,Moon,Bologna,Lansbergian,True,True,Gregorian,1660-10-18,coincidence,0,1660-10-18T11:48,Total,no
+context-sriccioli-almagestum-novum-t1-b3108b72aafcfca9f149,1660,1660 November 2,Sun,Bologna,Lansbergian,True,False,Gregorian,1660-11-02,coincidence,-1,1660-11-03T00:49,Partial,no
+context-sriccioli-almagestum-novum-t1-cce350b5e011541d11b1,1661,1661 March 29,Sun,Rome,Tychonic,True,False,Gregorian,1661-03-29,coincidence,-1,1661-03-30T09:54,Total,yes
+context-sriccioli-almagestum-novum-t1-5de6991396e5a46fcef2,1661,1661 April 14,Moon,Rome,Tychonic,True,False,Gregorian,1661-04-14,coincidence,0,1661-04-14T15:45,Partial,no
+context-sriccioli-almagestum-novum-t1-f0a1c5404bf8877bc8cd,1661,1661 September 23,Sun,Rome,Tychonic,True,True,Gregorian,1661-09-23,coincidence,0,1661-09-23T11:01,Annular,no
+context-sriccioli-almagestum-novum-t1-c6a22a8d8e3737705af9,1661,1661 October 7,Moon,Rome,Tychonic,True,True,Gregorian,1661-10-07,coincidence,-1,1661-10-08T02:37,Partial,yes
+context-sriccioli-almagestum-novum-t1-f66970bc27fe4458c814,1662,1662 March 19,Sun,Rome,Tychonic,True,False,Gregorian,1662-03-19,coincidence,-1,1662-03-20T02:20,Total,no
+context-sriccioli-almagestum-novum-t1-6cf663ddeaeee62b3770,1662,1662 September 12,Sun,Rome,Tychonic,True,False,Gregorian,1662-09-12,coincidence,0,1662-09-12T11:49,Annular,yes
+context-sriccioli-almagestum-novum-t1-96c403e2a0b6692642d4,1663,1663 February 21,Moon,Rome,Tychonic,True,True,Gregorian,1663-02-21,coincidence,-1,1663-02-22T03:22,Partial,yes
+context-sriccioli-almagestum-novum-t1-7a509e44c47fc0ca982e,1663,1663 March 9,Sun,Rome,Tychonic,True,False,Gregorian,1663-03-09,coincidence,0,1663-03-09T16:47,Total,no
+context-sriccioli-almagestum-novum-t1-18dcfd03d7afb1163e53,1663,1663 August 18,Moon,Rome,Tychonic,True,True,Gregorian,1663-08-18,coincidence,0,1663-08-18T20:18,Partial,yes
+context-sriccioli-almagestum-novum-t1-300563a20d843dde84b0,1663,1663 September 1,Sun,Rome,Tychonic,True,False,Gregorian,1663-09-01,coincidence,0,1663-09-01T18:57,Total,no
+context-sriccioli-almagestum-novum-t1-4053dca449938ad749ad,1664,1664 January 27,Sun,Rome,Tychonic,True,False,Gregorian,1664-01-27,coincidence,-1,1664-01-28T08:01,Partial,yes
+context-sriccioli-almagestum-novum-t1-9c1d9605c13793324aad,1664,1664 February 11,Moon,Rome,Tychonic,True,False,Gregorian,1664-02-11,coincidence,0,1664-02-11T14:41,Total,no
+context-sriccioli-almagestum-novum-t1-2401378c9696a0d7f18d,1664,1664 July 22,Sun,Rome,Tychonic,True,False,Gregorian,1664-07-22,coincidence,-1,1664-07-23T01:47,Partial,no
+context-sriccioli-almagestum-novum-t1-687cd276eb668fc102ed,1664,1664 August 6,Moon,Rome,Tychonic,True,False,Gregorian,1664-08-06,coincidence,0,1664-08-06T23:38,Total,yes
+context-sriccioli-almagestum-novum-t1-0d515119fac2ceff78c9,1664,1664 August 20,Sun,Rome,Tychonic,True,False,Gregorian,1664-08-20,coincidence,-1,1664-08-21T08:57,Partial,no
+context-sriccioli-almagestum-novum-t1-08361d1cd15cf4089e95,1665,1665 January 15,Sun,Rome,Tychonic,True,False,Gregorian,1665-01-15,coincidence,-1,1665-01-16T07:10,Annular,yes
+context-sriccioli-almagestum-novum-t1-91c192cef2642ec27cd2,1665,1665 January 30,Moon,Rome,Tychonic,True,True,Gregorian,1665-01-30,coincidence,-1,1665-01-31T06:09,Partial,yes
+context-sriccioli-almagestum-novum-t1-5954f155b651904f5553,1665,1665 July 12,Sun,Rome,Tychonic,True,False,Gregorian,1665-07-12,coincidence,0,1665-07-12T18:42,Total,no
+context-sriccioli-almagestum-novum-t1-a766a97037b97e5c68ce,1665,1665 July 26,Moon,Rome,Tychonic,True,True,Gregorian,1665-07-26,coincidence,-1,1665-07-27T00:10,Penumbral,yes
+context-sriccioli-almagestum-novum-t1-c97e868399d1266f5eb9,1666,1666 January 4,Sun,Rome,Tychonic,True,False,Gregorian,1666-01-04,coincidence,-1,1666-01-05T08:57,Annular,no
+context-sriccioli-almagestum-novum-t1-15aff8f8f985299ffd90,1666,1666 July 1,Sun,Rome,Tychonic,True,True,Gregorian,1666-07-01,coincidence,-1,1666-07-02T07:41,Total,yes
+context-sriccioli-almagestum-novum-t1-9b1537075dbf1028b2e9,1667,1667 June 5,Moon,Rome,Tychonic,False,False,Gregorian,1667-06-05,coincidence,-1,1667-06-06T10:17,Total,no
+context-sriccioli-almagestum-novum-t1-a6858f7f838e5e74c8a9,1667,1667 July 21,Sun,Rome,Tychonic,True,False,Gregorian,1667-07-21,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-3e33c8bc259717789377,1667,1667 November 15,Sun,Rome,Tychonic,True,False,Gregorian,1667-11-15,coincidence,0,1667-11-15T22:10,Partial,no
+context-sriccioli-almagestum-novum-t1-6df9258f728170448b94,1667,1667 November 30,Moon,Rome,Tychonic,True,False,Gregorian,1667-11-30,coincidence,0,1667-11-30T14:30,Total,yes
+context-sriccioli-almagestum-novum-t1-582a43133b9a97ac4f4d,1668,1668 May 10,Sun,Rome,Tychonic,False,False,Gregorian,1668-05-10,coincidence,0,1668-05-10T23:36,Annular,no
+context-sriccioli-almagestum-novum-t1-2f4c046eef7b18bc11bc,1668,1668 May 25,Moon,Rome,Tychonic,True,True,Gregorian,1668-05-25,coincidence,-1,1668-05-26T03:27,Partial,yes
+context-sriccioli-almagestum-novum-t1-a9c7815141d53b152590,1668,1668 November 4,Sun,Rome,Tychonic,True,True,Gregorian,1668-11-04,coincidence,0,1668-11-04T12:39,Total,yes
+context-sriccioli-almagestum-novum-t1-be156b31249d2578efa2,1668,1668 November 18,Moon,Rome,Tychonic,True,True,Gregorian,1668-11-18,coincidence,0,1668-11-18T14:51,Partial,yes
+context-sriccioli-almagestum-novum-t1-407c50fed52ec1dd2858,1669,1669 April 15,Moon,Rome,Tychonic,True,False,Gregorian,1669-04-15,coincidence,-1,1669-04-16T07:14,Penumbral,no
+context-sriccioli-almagestum-novum-t1-b159456706e25280b9a0,1669,1669 April 29,Sun,Rome,Tychonic,True,False,Gregorian,1669-04-29,coincidence,-1,1669-04-30T05:24,Total,no
+context-sriccioli-almagestum-novum-t1-39d53fcab8d2602a6b4f,1669,1669 October 24,Sun,Rome,Tychonic,True,False,Gregorian,1669-10-24,coincidence,0,1669-10-24T21:26,Annular,no
+context-sriccioli-almagestum-novum-t1-ae0d59481eaa3545bb91,1670,1670 April 19,Sun,Rome,Tychonic,True,False,Gregorian,1670-04-19,coincidence,0,1670-04-19T18:11,Total,no
+context-sriccioli-almagestum-novum-t1-54989d1d407f7d5d8f21,1670,1670 September 10,Sun,Rome,Tychonic,True,False,Gregorian,1670-09-10,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-d343bafd2925c62318ed,1670,1670 September 28,Moon,Rome,Tychonic,True,True,Gregorian,1670-09-28,coincidence,-1,1670-09-29T02:23,Partial,yes
+context-sriccioli-almagestum-novum-t1-71357b1c6708b6bf3871,1670,1670 October 13,Sun,Rome,Tychonic,True,False,Gregorian,1670-10-13,coincidence,0,1670-10-13T23:17,Annular,no
+context-sriccioli-almagestum-novum-t1-00b00fb8ca3edfb71a06,1671,1671 April 8,Sun,Rome,Tychonic,True,False,Gregorian,1671-04-08,coincidence,-1,1671-04-09T10:40,Partial,no
+context-sriccioli-almagestum-novum-t1-f7d470bdd8a6cd5ab6f6,1671,1671 September 2,Sun,Rome,Tychonic,True,False,Gregorian,1671-09-02,coincidence,-1,1671-09-03T08:22,Partial,no
+context-sriccioli-almagestum-novum-t1-6929700b747037c60bff,1671,1671 September 18,Moon,Rome,Tychonic,True,True,Gregorian,1671-09-18,coincidence,0,1671-09-18T18:24,Total,yes
+context-sriccioli-almagestum-novum-t1-57b216cdbf91d9a8520c,1672,1672 February 28,Sun,Rome,Tychonic,True,False,Gregorian,1672-02-28,coincidence,0,1672-02-28T14:49,Annular,no
+context-sriccioli-almagestum-novum-t1-1ad85702b7dd96f4fc04,1672,1672 March 13,Moon,Rome,Tychonic,True,False,Gregorian,1672-03-13,coincidence,0,1672-03-13T14:19,Partial,no
+context-sriccioli-almagestum-novum-t1-291fd5980cf20bbc8fae,1672,1672 August 22,Sun,Rome,Tychonic,True,False,Gregorian,1672-08-22,coincidence,0,1672-08-22T17:43,Total,yes
+context-sriccioli-almagestum-novum-t1-573019bf9c41931c64ef,1672,1672 September 6,Moon,Rome,Tychonic,True,False,Gregorian,1672-09-06,coincidence,-1,1672-09-07T06:02,Partial,no
+context-sriccioli-almagestum-novum-t1-03405598e5a26a15a74c,1673,1673 February 16,Sun,Rome,Tychonic,True,False,Gregorian,1673-02-16,coincidence,0,1673-02-16T20:48,Annular,no
+context-sriccioli-almagestum-novum-t1-87734053bfd08cdcf2a9,1673,1673 August 11,Sun,Rome,Tychonic,True,False,Gregorian,1673-08-11,coincidence,-1,1673-08-12T09:03,Total,yes
+context-sriccioli-almagestum-novum-t1-9baea6be1d65fb728c79,1674,1674 January 21,Moon,Rome,Tychonic,True,True,Gregorian,1674-01-21,coincidence,-1,1674-01-22T05:22,Partial,yes
+context-sriccioli-almagestum-novum-t1-d5a3b661a034b256e6ae,1674,1674 February 5,Sun,Rome,Tychonic,True,False,Gregorian,1674-02-05,coincidence,0,1674-02-05T20:40,Annular,no
+context-sriccioli-almagestum-novum-t1-fe9d7b9dbb307369e5ca,1674,1674 July 17,Moon,Rome,Tychonic,True,True,Gregorian,1674-07-17,coincidence,0,1674-07-17T20:29,Total,yes
+context-sriccioli-almagestum-novum-t1-18a013fbf0bed6998abc,1675,1675 January 11,Moon,Rome,Tychonic,True,True,Gregorian,1675-01-11,coincidence,0,1675-01-11T19:20,Total,yes
+context-sriccioli-almagestum-novum-t1-afb6eeb2c23ecaa6219b,1675,1675 January 25,Sun,Rome,Tychonic,True,False,Gregorian,1675-01-25,coincidence,0,1675-01-25T21:18,Partial,no
+context-sriccioli-almagestum-novum-t1-42a4224b37ca18cd8ced,1675,1675 July 6,Moon,Rome,Tychonic,True,True,Gregorian,1675-07-06,coincidence,-1,1675-07-07T03:35,Total,yes
+context-sriccioli-almagestum-novum-t1-0cba4db996f4a29868af,1676,1676 June 10,Sun,Rome,Tychonic,True,True,Gregorian,1676-06-10,coincidence,-1,1676-06-11T09:41,Annular,yes
+context-sriccioli-almagestum-novum-t1-4d95e6e844324fd29e62,1676,1676 June 25,Moon,Rome,Tychonic,True,False,Gregorian,1676-06-25,coincidence,0,1676-06-25T17:31,Penumbral,yes
+context-sriccioli-almagestum-novum-t1-c1232f07e71e55ea45d3,1676,1676 December 4,Sun,Rome,Tychonic,True,False,Gregorian,1676-12-04,coincidence,-1,1676-12-05T07:41,Total,no
+context-sriccioli-almagestum-novum-t1-26efe2aee55bf40d0bbb,1677,1677 May 16,Moon,Rome,Tychonic,True,True,Gregorian,1677-05-16,coincidence,-1,1677-05-17T03:32,Partial,yes
+context-sriccioli-almagestum-novum-t1-9617bd5f4b60e69bd778,1677,1677 May 31,Sun,Rome,Tychonic,True,False,Gregorian,1677-05-31,coincidence,0,1677-05-31T10:13,Annular,no
+context-sriccioli-almagestum-novum-t1-52931cea66d77c58f2bf,1677,1677 November 24,Sun,Rome,Tychonic,True,False,Gregorian,1677-11-24,coincidence,0,1677-11-24T22:43,Total,no
+context-sriccioli-almagestum-novum-t1-945db3f678489504171c,1678,1678 May 6,Moon,Rome,Tychonic,True,False,Gregorian,1678-05-06,coincidence,0,1678-05-06T16:43,Total,yes
+context-sriccioli-almagestum-novum-t1-93cdeff89e1a2d0be553,1678,1678 October 29,Moon,Rome,Tychonic,True,True,Gregorian,1678-10-29,coincidence,0,1678-10-29T20:05,Total,yes
+context-sriccioli-almagestum-novum-t1-f8935e5bcdf78f146c1f,1679,1679 April 10,Sun,Rome,Tychonic,True,False,Gregorian,1679-04-10,coincidence,0,1679-04-10T17:54,Total,no
+context-sriccioli-almagestum-novum-t1-dfea48d2186f3ebdd5cc,1679,1679 April 25,Moon,Rome,Tychonic,True,True,Gregorian,1679-04-25,coincidence,0,1679-04-25T22:47,Partial,yes
+context-sriccioli-almagestum-novum-t1-6966192e1940d7883788,1680,1680 March 29,Sun,Rome,Tychonic,True,False,Gregorian,1680-03-29,coincidence,-1,1680-03-30T10:31,Total,no
+context-sriccioli-almagestum-novum-t1-4a18e33ce2dcf28d3f30,1680,1680 September 22,Sun,Rome,Tychonic,True,False,Gregorian,1680-09-22,coincidence,0,1680-09-22T19:05,Annular,no
+context-sriccioli-almagestum-novum-t1-3a47069adc8c3d97506f,1681,1681 March 4,Moon,Rome,Tychonic,False,False,Gregorian,1681-03-04,coincidence,0,1681-03-04T11:25,Partial,no
+context-sriccioli-almagestum-novum-t1-90e73af1211d628d80c4,1681,1681 March 19,Sun,Rome,Tychonic,True,False,Gregorian,1681-03-19,coincidence,-1,1681-03-20T00:52,Total,no
+context-sriccioli-almagestum-novum-t1-a839947ee2ae558ac3cc,1681,1681 August 28,Moon,Rome,Tychonic,True,True,Gregorian,1681-08-28,coincidence,-1,1681-08-29T03:25,Partial,yes
+context-sriccioli-almagestum-novum-t1-c5d219b15d2bc601d36d,1681,1681 September 11,Sun,Rome,Tychonic,True,False,Gregorian,1681-09-11,coincidence,-1,1681-09-12T02:32,Total,no
+context-sriccioli-almagestum-novum-t1-e613d3ac0a81217b6302,1682,1682 February 21,Moon,Rome,Tychonic,True,True,Gregorian,1682-02-21,coincidence,0,1682-02-21T23:12,Total,yes
+context-sriccioli-almagestum-novum-t1-39a5cc76f3e7787f437d,1682,1682 August 17,Moon,Rome,Tychonic,True,True,Gregorian,1682-08-17,coincidence,-1,1682-08-18T06:16,Total,no
+context-sriccioli-almagestum-novum-t1-27dc8983b1a419902569,1683,1683 January 27,Sun,Rome,Tychonic,True,True,Gregorian,1683-01-27,coincidence,0,1683-01-27T15:09,Annular,yes
+context-sriccioli-almagestum-novum-t1-de450fdb1982259ec805,1683,1683 February 9,Moon,Rome,Tychonic,True,False,Gregorian,1683-02-09,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-0989c921cf557bd8ed16,1683,1683 August 6,Moon,Rome,Tychonic,True,False,Gregorian,1683-08-06,coincidence,-1,1683-08-07T06:47,Partial,no
+context-sriccioli-almagestum-novum-t1-b30174f748b7c164e7f5,1684,1684 January 16,Sun,Rome,Tychonic,True,False,Gregorian,1684-01-16,coincidence,0,1684-01-16T17:18,Annular,no
+context-sriccioli-almagestum-novum-t1-b1f17c59680fa3fbd936,1684,1684 June 26,Moon,Rome,Tychonic,True,True,Gregorian,1684-06-26,coincidence,-1,1684-06-27T02:29,Partial,yes
+context-sriccioli-almagestum-novum-t1-6dbe0fba2dd926489a43,1684,1684 July 12,Sun,Rome,Tychonic,True,True,Gregorian,1684-07-12,coincidence,0,1684-07-12T14:39,Total,yes
+context-sriccioli-almagestum-novum-t1-30cdb064462c08913b13,1684,1684 December 21,Moon,Rome,Tychonic,True,True,Gregorian,1684-12-21,coincidence,0,1684-12-21T22:46,Partial,yes
+context-sriccioli-almagestum-novum-t1-283d7bc64d6b8e972755,1685,1685 January 4,Sun,Rome,Tychonic,True,False,Gregorian,1685-01-04,coincidence,-1,1685-01-05T02:41,Total,no
+context-sriccioli-almagestum-novum-t1-9027f47c8e0b6437467a,1685,1685 June 16,Moon,Rome,Tychonic,True,False,Gregorian,1685-06-16,coincidence,0,1685-06-16T17:44,Total,yes
+context-sriccioli-almagestum-novum-t1-3cd202181a781d3d29cb,1685,1685 December 10,Moon,Rome,Tychonic,True,True,Gregorian,1685-12-10,coincidence,0,1685-12-10T22:28,Total,yes
+context-sriccioli-almagestum-novum-t1-4b56f924e9cb12d1826f,1686,1686 May 21,Sun,Rome,Tychonic,True,False,Gregorian,1686-05-21,coincidence,-1,1686-05-22T06:20,Annular,no
+context-sriccioli-almagestum-novum-t1-700b8083ac06647d0a95,1686,1686 June 6,Moon,Rome,Tychonic,False,False,Gregorian,1686-06-06,coincidence,0,1686-06-06T10:57,Partial,no
+context-sriccioli-almagestum-novum-t1-69dd731bb4bb61f1f111,1686,1686 November 29,Moon,Rome,Tychonic,True,True,Gregorian,1686-11-29,coincidence,0,1686-11-29T22:58,Partial,yes
+context-sriccioli-almagestum-novum-t1-34a68cd3b8bafd60f6b7,1688,1688 April 15,Moon,Rome,Tychonic,True,True,Gregorian,1688-04-15,coincidence,0,1688-04-15T18:36,Partial,yes
+context-sriccioli-almagestum-novum-t1-f536dfee2fa0d09c7e11,1688,1688 April 29,Sun,Rome,Tychonic,True,False,Gregorian,1688-04-29,coincidence,-1,1688-04-30T01:56,Total,no
+context-sriccioli-almagestum-novum-t1-ade29c6567e5b7700b8a,1688,1688 October 9,Moon,Rome,Tychonic,False,False,Gregorian,1688-10-09,coincidence,0,1688-10-09T10:36,Partial,no
+context-sriccioli-almagestum-novum-t1-c5d704fad8b339c12734,1688,1688 October 25,Sun,Rome,Tychonic,True,False,Gregorian,1688-10-25,coincidence,1,1688-10-24T06:45,Annular,no
+context-sriccioli-almagestum-novum-t1-efc0202cf33b13607a61,1689,1689 April 4,Moon,Rome,Tychonic,True,True,Gregorian,1689-04-04,coincidence,0,1689-04-04T18:35,Total,yes
+context-sriccioli-almagestum-novum-t1-26ca8652dafe833ebe83,1689,1689 September 28,Moon,Rome,Tychonic,True,True,Gregorian,1689-09-28,coincidence,-1,1689-09-29T02:20,Total,yes
+context-sriccioli-almagestum-novum-t1-6581bd65374ace1df772,1690,1690 March 10,Sun,Rome,Tychonic,False,False,Gregorian,1690-03-10,coincidence,0,1690-03-10T22:55,Annular,no
+context-sriccioli-almagestum-novum-t1-fa9b4ad1d3404924e9eb,1690,1690 March 24,Moon,Rome,Tychonic,True,True,Gregorian,1690-03-24,coincidence,0,1690-03-24T22:02,Partial,yes
+context-sriccioli-almagestum-novum-t1-f8a8b3d0a239adc31a4c,1690,1690 September 3,Sun,Rome,Tychonic,False,False,Gregorian,1690-09-03,coincidence,0,1690-09-03T01:16,Total,no
+context-sriccioli-almagestum-novum-t1-f6c50c5e24c61cdeef44,1690,1690 September 18,Moon,Rome,Tychonic,True,False,Gregorian,1690-09-18,coincidence,0,1690-09-18T13:27,Partial,no
+context-sriccioli-almagestum-novum-t1-8d022be7831b41ae26c9,1691,1691 February 27,Sun,Rome,Tychonic,True,False,Gregorian,1691-02-27,coincidence,-1,1691-02-28T04:36,Annular,no
+context-sriccioli-almagestum-novum-t1-bd5789fe83f4d6367d78,1691,1691 August 23,Sun,Rome,Tychonic,True,False,Gregorian,1691-08-23,coincidence,0,1691-08-23T16:45,Total,no
+context-sriccioli-almagestum-novum-t1-baaf437e007bb6c6aa56,1692,1692 February 2,Moon,Rome,Tychonic,True,False,Gregorian,1692-02-02,coincidence,0,1692-02-02T14:07,Partial,no
+context-sriccioli-almagestum-novum-t1-c7ea16c70eb54563838d,1692,1692 February 16,Sun,Rome,Tychonic,True,False,Gregorian,1692-02-16,coincidence,-1,1692-02-17T04:26,Annular,no
+context-sriccioli-almagestum-novum-t1-8392575066b77c4f6d52,1692,1692 July 27,Moon,Rome,Tychonic,True,True,Gregorian,1692-07-27,coincidence,-1,1692-07-28T03:10,Partial,yes
+context-sriccioli-almagestum-novum-t1-961386a00b5a42be8fce,1693,1693 January 21,Moon,Rome,Tychonic,True,True,Gregorian,1693-01-21,coincidence,-1,1693-01-22T03:57,Total,yes
+context-sriccioli-almagestum-novum-t1-74f4646e0434115b3614,1693,1693 July 17,Moon,Rome,Tychonic,False,False,Gregorian,1693-07-17,coincidence,0,1693-07-17T10:40,Total,no
+context-sriccioli-almagestum-novum-t1-df51e4fd6cd98df0662a,1694,1694 January 11,Moon,Rome,Tychonic,False,False,Gregorian,1694-01-11,coincidence,0,1694-01-11T11:32,Partial,no
+context-sriccioli-almagestum-novum-t1-e44b5b4799e672855338,1694,1694 June 22,Sun,Rome,Tychonic,True,True,Gregorian,1694-06-22,coincidence,0,1694-06-22T16:07,Annular,yes
+context-sriccioli-almagestum-novum-t1-77b18e39a1394c42e4a7,1694,1694 July 6,Moon,Rome,Tychonic,True,True,Gregorian,1694-07-06,coincidence,-1,1694-07-07T00:54,Partial,yes
+context-sriccioli-almagestum-novum-t1-20224f4abaa693fe0dba,1695,1695 May 11,Sun,Rome,Tychonic,True,False,Gregorian,1695-05-11,no date coincidence,,,,
+context-sriccioli-almagestum-novum-t1-057c90e8ebec821b7b6b,1695,1695 May 28,Moon,Rome,Tychonic,False,False,Gregorian,1695-05-28,coincidence,0,1695-05-28T11:01,Partial,no
+context-sriccioli-almagestum-novum-t1-1f5d61eddca048470a53,1695,1695 November 20,Moon,Rome,Tychonic,True,True,Gregorian,1695-11-20,coincidence,0,1695-11-20T19:01,Partial,yes
+context-sriccioli-almagestum-novum-t1-1665826044c485dda4d4,1695,1695 December 5,Sun,Rome,Tychonic,True,False,Gregorian,1695-12-05,coincidence,-1,1695-12-06T07:22,Total,yes
+context-sriccioli-almagestum-novum-t1-9a8e6720674d3e7b9efa,1696,1696 May 16,Moon,Rome,Tychonic,True,True,Gregorian,1696-05-16,coincidence,0,1696-05-16T23:57,Total,yes
+context-sriccioli-almagestum-novum-t1-70d74d73d26880561ba0,1696,1696 May 30,Sun,Rome,Tychonic,True,False,Gregorian,1696-05-30,coincidence,0,1696-05-30T21:40,Partial,no
+context-sriccioli-almagestum-novum-t1-263b2650a17601ac7032,1696,1696 November 8,Moon,Rome,Tychonic,True,True,Gregorian,1696-11-08,coincidence,-1,1696-11-09T04:29,Total,yes
+context-sriccioli-almagestum-novum-t1-cc15a943b8ed6024857f,1696,1696 November 23,Sun,Rome,Tychonic,True,False,Gregorian,1696-11-23,coincidence,-1,1696-11-24T17:09,Partial,no
+context-sriccioli-almagestum-novum-t1-8ae9975efbaebcbbff1d,1697,1697 April 20,Sun,Rome,Tychonic,True,False,Gregorian,1697-04-20,coincidence,-1,1697-04-21T01:48,Total,no
+context-sriccioli-almagestum-novum-t1-523b91fba22df565a30d,1697,1697 May 5,Moon,Rome,Tychonic,True,False,Gregorian,1697-05-05,coincidence,-1,1697-05-06T05:42,Partial,no
+context-sriccioli-almagestum-novum-t1-d33a2c43705dcb59e429,1697,1697 October 29,Moon,Rome,Tychonic,True,True,Gregorian,1697-10-29,coincidence,0,1697-10-29T19:25,Partial,yes
+context-sriccioli-almagestum-novum-t1-15bc095a16cac39e3f4d,1698,1698 April 10,Sun,Rome,Tychonic,True,False,Gregorian,1698-04-10,coincidence,0,1698-04-10T18:33,Total,no
+context-sriccioli-almagestum-novum-t1-db28ba5a91510b453f80,1698,1698 October 3,Sun,Rome,Tychonic,True,False,Gregorian,1698-10-03,coincidence,-1,1698-10-04T02:30,Annular,no
+context-sriccioli-almagestum-novum-t1-da103f10fa8192e70a07,1699,1699 March 15,Moon,Rome,Tychonic,True,True,Gregorian,1699-03-15,coincidence,0,1699-03-15T19:23,Partial,yes
+context-sriccioli-almagestum-novum-t1-bc2e1e6e469c380cb5c0,1699,1699 March 30,Sun,Rome,Tychonic,True,False,Gregorian,1699-03-30,coincidence,-1,1699-03-31T08:48,Total,no
+context-sriccioli-almagestum-novum-t1-f58ba7e6180295c61ae1,1699,1699 September 22 [?],Sun,Rome,Tychonic,True,True,unassigned,,uncertain day,,,,
+context-sriccioli-almagestum-novum-t1-5ade9a80fe169ff06e9b,1699,1699 September 8,Moon,Rome,Tychonic,True,False,Gregorian,1699-09-08,coincidence,-1,1699-09-09T10:36,Partial,no
+context-sriccioli-almagestum-novum-t1-2a8b174715cf83bedb24,1700,1700 March 4,Moon,Rome,Tychonic,True,False,Gregorian,1700-03-04,coincidence,-1,1700-03-05T07:36,Total,no
+context-sriccioli-almagestum-novum-t1-65678b9d52cbd7766b8a,1700,1700 August 29,Moon,Rome,Tychonic,True,False,Gregorian,1700-08-29,coincidence,0,1700-08-29T13:00,Total,no
+context-sriccioli-almagestum-novum-t1-456363dfc8d5a719ec92,2494,2494 March 21,Moon,outside,outside,True,True,unassigned,,outside,,,,

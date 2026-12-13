@@ -16,8 +16,9 @@ tychonides-verify = "tychonides.release_validation:main"
 
 [project.optional-dependencies]
 dev = ["ruff==0.17.3"]
-# The study scripts use NumPy and SciPy for geometry and fits, and Matplotlib for figures.
-analysis = ["numpy>=1.26", "scipy>=1.11", "matplotlib>=3.8"]
+# The study scripts use NumPy and SciPy for geometry and fits, Matplotlib for figures,
+# and Astronomy Engine for dated lunar and eclipse calculations.
+analysis = ["numpy>=1.26", "scipy>=1.11", "matplotlib>=3.8", "astronomy-engine==2.1.19"]
 
 [tool.setuptools]
 packages = ["tychonides"]

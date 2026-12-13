@@ -1,0 +1,16 @@
+check,page,clock,reading_s,since_nominal_reset_on_clock_s,solar_gain_s,predicted_fast_s,corrected_time_s,minus_middle_s,reading_id,solar_check_ids
+First emergence report,129,middle,28670,7070,700,71.621,28598.379,0,assertion-v13-5562a33f978a3b169b58,assertion-v13-9857390ef55821406035 assertion-v13-c3416cdd0638125459aa assertion-v13-d2f0c2f4954861071bd7 assertion-v13-db211d06af121e8f430d
+First emergence report,129,largest,28690,7090,745,76.391,28613.609,20,assertion-v13-ca704e02e92dead21a34,assertion-v13-9857390ef55821406035 assertion-v13-c3416cdd0638125459aa assertion-v13-d2f0c2f4954861071bd7 assertion-v13-db211d06af121e8f430d
+First emergence report,129,tower,28320,6720,,,,-350,assertion-v13-d0cedd1903d25aa1c237,
+Vulture I,130,middle,29500,7900,700,80.029,29419.971,0,assertion-v13-9129133544807febb72e,assertion-v13-9857390ef55821406035 assertion-v13-c3416cdd0638125459aa assertion-v13-d2f0c2f4954861071bd7 assertion-v13-db211d06af121e8f430d
+Vulture I,130,largest,29505,7905,745,85.172,29419.828,5,assertion-v13-061407b0624569357c34,assertion-v13-9857390ef55821406035 assertion-v13-c3416cdd0638125459aa assertion-v13-d2f0c2f4954861071bd7 assertion-v13-db211d06af121e8f430d
+Vulture I,130,tower,29070,7470,,,,-430,assertion-v13-0437b597916083586421,
+Vulture II,130,middle,30870,9270,700,93.907,30776.093,0,assertion-v13-6123bd261b5ea3f7586a,assertion-v13-9857390ef55821406035 assertion-v13-c3416cdd0638125459aa assertion-v13-d2f0c2f4954861071bd7 assertion-v13-db211d06af121e8f430d
+Vulture II,130,largest,30930,9330,745,100.526,30829.474,60,assertion-v13-8119f5847669f3599823,assertion-v13-9857390ef55821406035 assertion-v13-c3416cdd0638125459aa assertion-v13-d2f0c2f4954861071bd7 assertion-v13-db211d06af121e8f430d
+Vulture II,130,tower,30390,8790,,,,-480,assertion-v13-a85da1a8e055ee092c87,
+Three stellar times,130,middle,32970,11370,700,115.181,32854.819,0,assertion-v13-222283baa6c667d6ca35,assertion-v13-9857390ef55821406035 assertion-v13-c3416cdd0638125459aa assertion-v13-d2f0c2f4954861071bd7 assertion-v13-db211d06af121e8f430d
+Three stellar times,130,largest,32970,11370,745,122.506,32847.494,0,assertion-v13-222283baa6c667d6ca35,assertion-v13-9857390ef55821406035 assertion-v13-c3416cdd0638125459aa assertion-v13-d2f0c2f4954861071bd7 assertion-v13-db211d06af121e8f430d
+Three stellar times,130,tower,32400,10800,,,,-570,assertion-v13-95b73cd1ea3e5c2d1442,
+Final clock check,130,middle,34070,12470,700,126.324,33943.676,0,assertion-v13-27d4ac27343db1cb41ac,assertion-v13-9857390ef55821406035 assertion-v13-c3416cdd0638125459aa assertion-v13-d2f0c2f4954861071bd7 assertion-v13-db211d06af121e8f430d
+Final clock check,130,largest,34125,12525,745,134.95,33990.05,55,assertion-v13-c781cd6e0bbebd651fbb,assertion-v13-9857390ef55821406035 assertion-v13-c3416cdd0638125459aa assertion-v13-d2f0c2f4954861071bd7 assertion-v13-db211d06af121e8f430d
+Final clock check,130,tower,33570,11970,,,,-500,assertion-v13-636aaa48e08414725303,

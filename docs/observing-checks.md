@@ -30,7 +30,7 @@ Of 397 solar altitudes cataloged as readings in the book, 292 belong to the seri
 | 1579 | 23°25′30″ | 23°27′06″ |
 | 1581 | 23°25′ | 23°26′36″ |
 
-Only six years supply both windows. The discussion of 1566 supplies a pair that the surviving series does not independently give within these windows. The constant correction shifts every estimate equally and leaves the 7′ spread unchanged. Different sampling of the solstices, instruments and atmospheric conditions remain entangled. The series includes early attempts that Snellius expressly qualifies. [All midday heights](figures/kassel-noons.csv) · [Years including missing seasons](figures/kassel-seasons.csv)
+Only six years supply both windows. The discussion dates the two observations behind the 1566 determination to summer 1564 and winter 1565. The noon series ends the year 1565 in August. The same winter height appears in December 1566. The constant correction shifts every estimate equally and leaves the 7′ spread unchanged. Different sampling of the solstices, instruments and atmospheric conditions remain entangled. The series includes early attempts that Snellius expressly qualifies. [All midday heights](figures/kassel-noons.csv) · [Years including missing seasons](figures/kassel-seasons.csv) · [Seasonal arcs and quadrant pairs](instrument-runs.md#kassel-before-and-after-1566)
 
 ## The Augsburg instrument
 
@@ -50,7 +50,7 @@ For small distances the note reports a reversal. At 5°, about 10° and about 20
 
 Snellius identifies Jost Bürgi’s sextant work at Kassel. Of 435 Saturn distances labeled readings or repeats, 407 have that site and instrument. Grouping by the same observing event and named reference star leaves **79 groups with multiple readings**. In 59 groups every entry has an exact value. The median range from lowest to highest is **15″**, with ranges from 0 to 150″. For Regulus alone 12 of 15 groups are complete and their median range is 7½″.
 
-A group can contain repeated reports of a setting. We cannot count independent resets without a statement by the observer. Neither the range nor a repeated value establishes the scale of the sextant. [Paired and repeated sights](figures/burgi-saturn.csv) · [Mars from two sites](mars-kassel.md)
+A group can contain repeated reports of a setting. We cannot count independent resets without a statement by the observer. Requiring two numerical cells excludes four complete groups with a statement of equality. The median range then rises to 30″ overall and 15″ for Regulus. Neither the range nor a repeated value establishes the scale of the sextant. [Paired and repeated sights](figures/burgi-saturn.csv) · [Numerical repeats and a check using Mars](instrument-runs.md#which-sextant-readings-were-repeated) · [Mars from two sites](mars-kassel.md)
 
 ## Seven minutes near the horizon
 
@@ -74,7 +74,9 @@ Nine of the 17 cataloged Mercury heights on that page fall inside the measured r
 
 In the lunar work in XI the observers prefer a check at the following noon to a Jupiter sight taken with unsecured armillary rings. They also describe resetting a clock against Regulus. These are reasons to require continuity before extrapolating an offset.
 
-The 19 clock-drift quantities in X and 33 in XI do not carry individual clock identifiers in their instrument fields. One controlled comparison is possible. On December 2, 1586, XI, pp. 16–17, six reductions of one solar transit give the clock as 180–183 seconds slow. Withhold each reduction and estimate it from the median of the other five. The largest absolute difference is 2 seconds. This tests agreement at one transit. It supplies no elapsed interval over which a constant offset and a changing rate could be distinguished. An identified run with separate checks and documented resets would be needed for that comparison. [Clock entries and withheld differences](figures/clock-comparisons.csv) · [Independent crossings](azimuth-clocks.md)
+The 19 clock-drift quantities in X and 33 in XI do not carry individual clock identifiers in their instrument fields. On December 2, 1586, XI, pp. 16–17, six reductions of one solar transit give the clock as 180–183 seconds slow. Withhold each reduction and estimate it from the median of the other five. The largest absolute difference is 2 seconds. This tests agreement at one transit. [Clock entries and withheld differences](figures/clock-comparisons.csv) · [Independent crossings](azimuth-clocks.md)
+
+Other headings and instructions identify clocks over elapsed intervals. At Wandsbek in 1598 the observers specify a solar reset and a proportional correction. In 1581 the paired clock columns allow 106 forecasts of the next difference. [Elapsed-time comparisons and the limits of each run](instrument-runs.md)
 
 ## Reproduction
 

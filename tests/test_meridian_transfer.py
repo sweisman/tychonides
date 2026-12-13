@@ -4,6 +4,7 @@ import csv
 from fractions import Fraction
 from pathlib import Path
 import sqlite3
+from contextlib import closing
 from statistics import median
 import unittest
 
@@ -59,7 +60,7 @@ class TransferTests(unittest.TestCase):
 
     @unittest.skipUnless(DB.is_file(), "needs the local catalog")
     def test_catalog_pairs(self):
-        with sqlite3.connect(DB.resolve().as_uri() + "?mode=ro", uri=True) as db:
+        with closing(sqlite3.connect(DB.resolve().as_uri() + "?mode=ro", uri=True)) as db:
             table = study.table14(db)
         longomontanus = read(study.HERE / "geographical-places-inputs.csv")
         sites = read(study.HERE / "geographical-places-identities.csv")

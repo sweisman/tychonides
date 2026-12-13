@@ -2,6 +2,7 @@
 
 from fractions import Fraction
 import sqlite3
+from contextlib import closing
 from statistics import median
 import unittest
 
@@ -53,7 +54,7 @@ class WorksheetTests(unittest.TestCase):
 
     @unittest.skipUnless(DB.is_file(), "needs local catalog")
     def test_catalog_tables(self):
-        with sqlite3.connect(DB.resolve().as_uri() + "?mode=ro", uri=True) as db:
+        with closing(sqlite3.connect(DB.resolve().as_uri() + "?mode=ro", uri=True)) as db:
             data = study.generate(db)
         self.assertEqual(len(data["augsburg"]), 60)
         self.assertEqual(

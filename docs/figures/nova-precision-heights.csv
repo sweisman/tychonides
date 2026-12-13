@@ -1,0 +1,10 @@
+date,kind,altitude_arcsec,adopted_arcsec,minus_adopted,id,adopted_id
+1572-11-14,upper,275640,275670,-30,assertion-sbrahe-progymnasmata-erara-4758cc607f656b7bfdc4,assertion-sbrahe-progymnasmata-erara-9d06d4f5bcfb737aef59
+1572-11-21,upper,275625,275670,-45,assertion-sbrahe-progymnasmata-erara-f3bf88e37d117af73a0a,assertion-sbrahe-progymnasmata-erara-9d06d4f5bcfb737aef59
+1572-11-26,upper,275640,275670,-30,assertion-sbrahe-progymnasmata-erara-6cfccd26f4bf5a95ff9f,assertion-sbrahe-progymnasmata-erara-9d06d4f5bcfb737aef59
+1573-01-04,upper,275700,275670,30,assertion-sbrahe-progymnasmata-erara-0a976e6e8ab4ab2a7bcc,assertion-sbrahe-progymnasmata-erara-9d06d4f5bcfb737aef59
+1572-11-22,lower,72580,72570,10,assertion-sbrahe-progymnasmata-erara-53b58a91f31570312873,assertion-sbrahe-progymnasmata-erara-8a65425035dc31590bab
+1572-11-27,lower,72570,72570,0,assertion-sbrahe-progymnasmata-erara-d5c4d88d322f7c35deea,assertion-sbrahe-progymnasmata-erara-8a65425035dc31590bab
+1573-01-03,lower,72580,72570,10,assertion-sbrahe-progymnasmata-erara-73b990fedc8d85404be1,assertion-sbrahe-progymnasmata-erara-8a65425035dc31590bab
+1573-03-03,lower,72570,72570,0,assertion-sbrahe-progymnasmata-erara-e435f7aa4975c0ac93d2,assertion-sbrahe-progymnasmata-erara-8a65425035dc31590bab
+1573-03-12,lower,72560,72570,-10,assertion-sbrahe-progymnasmata-erara-ad52ec222510d4ffbccc,assertion-sbrahe-progymnasmata-erara-8a65425035dc31590bab

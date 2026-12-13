@@ -20,6 +20,8 @@ Follow an observing session or inspect a single figure. Each study explains wher
 
 ### Sky explorers
 
+- [Follow two lunar markings on the reported dates](figures/withdrawal-curves.html) with the [Grimaldi and Hevelius comparison](lunar-withdrawal.md).
+- [Explore Riccioli’s entire stellar table](figures/crosswalk-catalogs.html), including candidates, ambiguous names and alternatives. [How the stars were matched](stellar-crosswalk.md)
 - [Vary the geometry of lunar libration](figures/sky-libration.html) and [compare star identifications](figures/sky-atlas.html). Read the [evidence and limits](sky-research.md).
 
 [![Mars traces a bend among the comparison stars in 1595. Open the interactive sky.](figures/mars-1595-sky.png)](mars-explorer.html)
@@ -35,6 +37,8 @@ The [explorer guide](explorer-guide.md) explains controls, scales and downloads.
 
 | Study and evidence | Open a figure |
 | --- | --- |
+| [Could Jupiter reveal the Sun’s eccentricity?](jupiter-orb.md) | [Positions from individual stars](figures/jupiter-stars.png) · [Solar displacement and 1596 forecasts](figures/jupiter-orb.png) |
+| [What could Riccioli’s tables resolve?](satellite-rates.md) | [Periods and rates](figures/satellite-rates-orbits.png) · [Disk sizes](figures/satellite-rates-disks.png) · [Jupiter’s passage](figures/satellite-rates-triangles.png) |
 | [How did planetary distances and periods compare?](planetary-checks.md) | [Mercury, Jupiter, satellites and disks](figures/planetary-checks.png) · [Source roles and the solar argument](figures/planetary-inputs.png) |
 | [How did motion determine the time of opposition?](worksheet-figures.md) | [Saturn and Jupiter](figures/worksheet-oppositions.png) |
 | [When did Mars turn back in 1595?](mars-apparent-motion.md) | [Longitude](figures/mars-1595-motion.png) · [Four lines of sight](figures/mars-1595-geometry.png) · [Sky path](figures/mars-1595-sky.png) |
@@ -54,6 +58,8 @@ The [explorer guide](explorer-guide.md) explains controls, scales and downloads.
 
 | Study and evidence | Open a figure |
 | --- | --- |
+| [How was the March 23 prediction made?](bologna-arguments.md) | [Alternative times and table arguments](figures/bologna-arguments.png) |
+| [What happens between house columns?](origanus-houses.md) | [The lookup, rounding and intermediate latitudes](figures/house-columns-lookup.png) |
 | [What could a reader learn from the Sun?](origanus.md) | [Day length, rising, time and Sunday letters](figures/origanus.png) · [Two obliquities](figures/origanus-ascensions.png) |
 | [What changed when a prediction traveled between meridians?](meridian-transfer.md) | [Bologna and Copenhagen as starting points](figures/meridian-transfer.png) |
 | [Did Riccioli’s comparison extend to the other Bologna noons?](san-petronio.md) | [The ten selected dates and 38 others](figures/bologna-noons.png) |
@@ -71,6 +77,9 @@ The [explorer guide](explorer-guide.md) explains controls, scales and downloads.
 
 | Study and evidence | Open a figure |
 | --- | --- |
+| [What did an eclipse digit measure?](eclipse-digits.md) | [Diameter, arc and area at three radius ratios](figures/eclipse-digits.png) |
+| [When did the lunar markings turn?](lunar-withdrawal.md) | [Observed intervals and calculated maxima](figures/withdrawal-comparison.png) |
+| [Where could eclipses be seen?](eclipse-return.md) | [Printed, worldwide and local counts and the intervals between dates](figures/eclipse-return.png) |
 | [What could a lunar mark or eclipse reveal?](sky-research.md) | [Geometry](figures/sky-geometry.png) · [Eclipse returns](figures/sky-returns.png) · [Contacts and magnitudes](figures/sky-contacts.png) |
 | [How does the observer’s position change the Moon’s height?](moon-parallax.md) | [Parallax](figures/moon-parallax.png) |
 | [How wide was Earth’s shadow?](eclipse-shadow.md) | [Partial eclipses](figures/eclipse-shadow.png) · [Individual accounts](figures/eclipse-shadow-logs.png) |
@@ -80,8 +89,10 @@ The [explorer guide](explorer-guide.md) explains controls, scales and downloads.
 
 | Study and evidence | Open a figure |
 | --- | --- |
+| [Could the Augsburg heights resolve 20″?](new-star-precision.md) | [Culminations and changes in pole height](figures/nova-precision-checks.png) |
 | [How did stars and comets compare?](sky-research.md) | [Stellar changes](figures/sky-stars.png) · [Comparisons and identities](figures/sky-comparisons.png) |
 | [What could observers check for themselves?](observing-checks.md) | [Kassel, Augsburg and Hven](figures/observing-checks.png) |
+| [How long did a clock correction hold?](instrument-runs.md) | [Withheld offsets and resets](figures/instrument-runs-clocks.png) · [Kassel arcs and repeated settings](figures/instrument-runs-kassel.png) |
 | [How much did the correction depend on the instrument?](worksheet-figures.md) | [Augsburg](figures/worksheet-augsburg.png) · [Saturn near the horizon](figures/worksheet-saturn.png) · [Mercury and Arcturus](figures/worksheet-arcturus.png) |
 | [Where in Cassiopeia did the new star appear?](new-star.md) | [Triangulation](figures/new-star.png) |
 | [How did a star in Aries fix the origin of right ascension?](zero-point.md) | [Determinations](figures/zero-point.png) |
@@ -96,6 +107,7 @@ The [explorer guide](explorer-guide.md) explains controls, scales and downloads.
 
 | Study and evidence | Open a figure |
 | --- | --- |
+| [Did positions survive republication?](modern-followup.md) | [Precision and time labels](figures/modern-followup-publications.png) · [Motion between sites](figures/modern-followup-instruments.png) · [Brightness and coverage](figures/modern-followup-photometry.png) · [Omitting micrometer settings](figures/modern-followup-calibration.png) |
 | [How does scale affect the distance to Mars?](modern-research.md) | [Micrometer calibration](figures/modern-mars.png) |
 | [What changes with the reference frame or illuminated limb?](modern-research.md) | [USNO frames](figures/modern-frames.png) · [Tokyo phase corrections](figures/modern-phase.png) |
 | [Which readings could two publications share?](modern-research.md) | [Instrument coverage and paired fields](figures/modern-coverage.png) |

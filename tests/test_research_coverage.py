@@ -5,7 +5,14 @@ import unittest
 from contextlib import closing
 from pathlib import Path
 
-from examples.research_coverage import changes, inventory, study_changes, study_inventory
+from examples.research_coverage import (
+    affected_questions,
+    changes,
+    inventory,
+    questions,
+    study_changes,
+    study_inventory,
+)
 
 
 class ResearchCoverage(unittest.TestCase):
@@ -21,6 +28,34 @@ class ResearchCoverage(unittest.TestCase):
                 if link.startswith("figures/") and link.endswith(".html"):
                     with self.subTest(study=name, link=link):
                         self.assertIn(f"]({link})", gallery)
+
+    def test_agenda_has_stable_numbers_results_and_sources(self):
+        docs = Path(__file__).resolve().parents[1] / "docs"
+        agenda = questions(docs)
+        self.assertEqual(list(agenda), [str(i) for i in range(1, len(agenda) + 1)])
+        self.assertIn(f"{len(agenda)} questions", (docs / "research-opportunities.md").read_text())
+        self.assertTrue(set(map(str, range(1, 44))) <= agenda.keys())
+        entries = study_inventory(docs)
+        for n, q in agenda.items():
+            with self.subTest(number=n):
+                self.assertIn(q["result"], ["Comparison", "Trial", "Limit"])
+                self.assertTrue(q["finding"] and q["remaining"])
+                self.assertIn(q["targets"][0].split("#")[0], entries.keys() | {"atlas.html"})
+        self.assertIn("figures/later-comets.csv", entries["atlas-guide.md"]["links"])
+
+    def test_changed_figure_and_new_limit(self):
+        a = {"targets": ["a.md#section"], "result": "Comparison"}
+        b = {"targets": ["b.md"], "result": "Trial"}
+        old = {
+            "studies": {"a.md": {"digest": "a", "links": {"x.csv": "first"}}},
+            "questions": {"1": a, "2": b},
+        }
+        new = {
+            "studies": {"a.md": {"digest": "a", "links": {"x.csv": "next"}}},
+            "questions": {"1": a, "2": dict(b, result="Limit")},
+        }
+        self.assertEqual(list(affected_questions(old, new)), [("1", "a.md"), ("2", "edited")])
+        self.assertEqual(list(affected_questions(new, new)), [])
 
     def test_changed_export_without_an_edit(self):
         before = {"a.md": {"digest": "same", "links": {"p.csv": "a"}}}

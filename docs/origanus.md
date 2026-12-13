@@ -28,6 +28,8 @@ The [six sets of twelve tables on pp. 299–370](figures/origanus-houses.csv) gi
 
 At finer resolution the distinction matters. For the 237-second step, half a second of time represents 7.59″ of longitude. The last seven whole arcseconds round to the time of the next degree. The chart counts those final seconds across the six sets of tables. For each of the 30 steps in Taurus on p. 336 the count is seven. Across all signs 2,139 steps carry six, seven or eight arcseconds into the next degree. We round ties upward and use the adjacent arguments throughout, leaving the printed differences available for comparison.
 
+The [second lookup](origanus-houses.md) carries Origanus’s example through to the ascendant and checks 28,800 additional steps. It also tests his advice for a latitude between tables.
+
 ## Sundays in 1700
 
 In part I, chapter III, Origanus numbers the solar cycle from 1 to 28. The year 1700 is number 1. His Julian table gives **G then F**. The Gregorian table ending in 1699 gives C then B for that cycle number. The table beginning in 1700 gives **D then C**.

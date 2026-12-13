@@ -10,7 +10,7 @@ _Finishing what Tycho Brahe started._
 
 Against the background stars, Mars slows, reverses direction, and resumes its course.
 An astronomical model must explain that whole path and its timing. Tycho Brahe’s
-measurements made the problem precise; Kepler used them to develop his account of
+measurements made the problem precise. Kepler used them to develop his account of
 planetary motion.
 
 Tychonides returns to the recorded evidence, bringing historical angles, clock
@@ -48,7 +48,7 @@ Open the [observation atlas](docs/atlas.html) to follow a comet, turn the wheel 
 
 Why did two observers disagree about [the tilt of the ecliptic](docs/observing-checks.md)? How did Tycho describe [the fading star of 1572](docs/sky-research.md#a-visual-history-of-the-star-of-1572)? How much could a small change of scale alter [a modern distance to Mars](docs/modern-research.md)?
 
-[Studies by question](docs/studies.md) · [Figures and explorers](docs/visualizations.md) · [Findings and open questions](docs/research-opportunities.md) · [Project status](docs/status.md)
+[Studies by question](docs/studies.md) · [Figures and explorers](docs/visualizations.md) · [Findings from 43 questions](docs/research-opportunities.md) · [Project status](docs/status.md)
 
 ## Quick start
 

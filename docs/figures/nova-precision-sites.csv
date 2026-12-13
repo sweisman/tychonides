@@ -1,0 +1,15 @@
+witness,star,page,witness_arcsec,tycho_arcsec,witness_minus_tycho,comparison_arcsec,claim_id,witness_id,tycho_id
+"Hagecius, first version",alf Cas,508,28020,28230,-210,,,assertion-sbrahe-progymnasmata-erara-88928f1cb8dfbe767320,assertion-sbrahe-progymnasmata-erara-1123279f4dd0ea851959
+"Hagecius, first version",eta Cas,508,25200,24780,420,,,assertion-sbrahe-progymnasmata-erara-723f69e127a7937777b6,assertion-sbrahe-progymnasmata-erara-0c8710b9d0182b06e8db
+"Hagecius, first version",gam Cas,508,17460,18120,-660,,,assertion-sbrahe-progymnasmata-erara-f24807215ec431c81f47,assertion-sbrahe-progymnasmata-erara-5915175638d4f5f6c1d1
+"Hagecius, first version",kap Cas,508,5040,5460,-420,,,assertion-sbrahe-progymnasmata-erara-ac86d813579624743330,assertion-sbrahe-progymnasmata-erara-60864d5e8948b1c87e72
+"Hagecius, first version",bet Cas,508,18900,19140,-240,,,assertion-sbrahe-progymnasmata-erara-3528a1b389598424fcd8,assertion-sbrahe-progymnasmata-erara-479a25b8ecc3760d5359
+"Hagecius, first version",alf UMi,508,91800,90840,960,,,assertion-sbrahe-progymnasmata-erara-2520cd43f72405d35890,assertion-sbrahe-progymnasmata-erara-010a451bbf9dd2ca94b1
+"Hagecius, revised",alf Cas,507,28020,28230,-210,,,assertion-sbrahe-progymnasmata-erara-b95e7cba5b6bb80ea263,assertion-sbrahe-progymnasmata-erara-1123279f4dd0ea851959
+"Hagecius, revised",gam Cas,509,18180,18120,60,,,assertion-sbrahe-progymnasmata-erara-77b6ecd5cc2248786e0e,assertion-sbrahe-progymnasmata-erara-5915175638d4f5f6c1d1
+"Hagecius, revised",kap Cas,507,5160,5460,-300,,,assertion-sbrahe-progymnasmata-erara-402fa2610ccb9bf400ea,assertion-sbrahe-progymnasmata-erara-60864d5e8948b1c87e72
+"Hagecius, revised",bet Cas,507,18900,19140,-240,,,assertion-sbrahe-progymnasmata-erara-6aab9cf4b6148bd5fca7,assertion-sbrahe-progymnasmata-erara-479a25b8ecc3760d5359
+Muñoz,alf Cas,566,28200,28230,-30,30,assertion-sbrahe-progymnasmata-erara-c31f48a5423b013d6c6c,assertion-sbrahe-progymnasmata-erara-2ac6d1ac1e1b35ac11ab,assertion-sbrahe-progymnasmata-erara-1123279f4dd0ea851959
+Muñoz,gam Cas,566,18600,18120,480,,,assertion-sbrahe-progymnasmata-erara-f35591dc60509d34d01a,assertion-sbrahe-progymnasmata-erara-5915175638d4f5f6c1d1
+Muñoz,bet Cas,566,19200,19140,60,,,assertion-sbrahe-progymnasmata-erara-e1ca299f50cb86e42f9d,assertion-sbrahe-progymnasmata-erara-479a25b8ecc3760d5359
+Muñoz,alf UMi,570,96000,90840,5160,,,assertion-sbrahe-progymnasmata-erara-8dc16395dbdc8e84b256,assertion-sbrahe-progymnasmata-erara-010a451bbf9dd2ca94b1

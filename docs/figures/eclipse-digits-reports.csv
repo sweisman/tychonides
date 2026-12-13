@@ -1,0 +1,15 @@
+id,source,page,date_as_listed,body,digits,comparison,method,limit
+assertion-sriccioli-almagestum-novum-t1-0cfa8fc1bdbf456b63d9,riccioli-almagestum-novum-t1,367,0017-02-15,Sun,12,"AN I, chapter XX item 5",Attribution disputed,Riccioli attributes to calculation
+assertion-sbrahe-progymnasmata-erara-b1e4d25462b4c74a9da9,brahe-progymnasmata-erara,2,1567-04-09,Sun,19/3,"X, 1567 note 3","Rostock, later accounts","Estimate under seven, differing computational slips"
+assertion-sbrahe-progymnasmata-erara-e445b6dd63ae45c4e6f5,brahe-progymnasmata-erara,2,1578-09-15,Moon,5/2,"Progymnasmata, eclipse table",Lunar summary,"Method unspecified, see eclipse-shadow comparison"
+assertion-sbrahe-progymnasmata-erara-e6893054a12fc26cd347,brahe-progymnasmata-erara,2,1579-02-25,Sun,35/6,"X, February 25",Different stages,"Eye at 5:27, instrument on bright part"
+assertion-sbrahe-progymnasmata-erara-725abc4b71e333ecddaf,brahe-progymnasmata-erara,2,1584-04-30,Sun,3,"X, April 30",Drawings,Timed outlines without common angular scale
+assertion-sbrahe-progymnasmata-erara-647848dbd03c2cdfdbee,brahe-progymnasmata-erara,2,1587-09-06,Moon,39/4,"Progymnasmata, eclipse table",Lunar summary,"Method unspecified, see eclipse-shadow comparison"
+assertion-sbrahe-progymnasmata-erara-cac5ff76e2300ec07e9e,brahe-progymnasmata-erara,2,1590-07-21,Sun,5,"XII, July 21",Upper limit in log,"At most four in conclusion, separate Pegel paper comparison"
+assertion-sbrahe-progymnasmata-erara-e86999bbbe94ae980e47,brahe-progymnasmata-erara,2,1591-07-10,Sun,5/2,"XII, July 10",Mixed estimates,"Slits and direct estimates, about a fifth"
+assertion-sbrahe-progymnasmata-erara-04909fd76bd0ed4d9572,brahe-progymnasmata-erara,2,1592-06-14,Moon,8,"Progymnasmata, eclipse table",Lunar summary,"Method unspecified, see eclipse-shadow comparison"
+assertion-sbrahe-progymnasmata-erara-54a21c5202b4af484210,brahe-progymnasmata-erara,2,1595-09-23,Sun,23/6,"XII, September 23",Visual drawings,"Timed outlines, distinguish additional account"
+assertion-sbrahe-progymnasmata-erara-d140668dff3c314f1077,brahe-progymnasmata-erara,2,1598-02-09,Moon,23/2,"Progymnasmata, eclipse table",Lunar summary,"Method unspecified, see eclipse-shadow comparison"
+assertion-sbrahe-progymnasmata-erara-c29902b40598f781b774,brahe-progymnasmata-erara,2,1598-02-24,Sun,28/3,"XIII, February 24",Uncertain maximum,"Cloud-limited inference at least eleven, separate Rostock report nine to ten"
+assertion-sbrahe-progymnasmata-erara-29046415cf30cc0e49ce,brahe-progymnasmata-erara,2,1599-07-11,Sun,3,"XIII, July 11",Horizon,"End observed, separate Rostock estimate about three at horizon"
+assertion-sbrahe-progymnasmata-erara-07601bb90215e4f00c66,brahe-progymnasmata-erara,2,1600-06-30,Sun,5,"XIII, June 30",Timed sequence,"Five at corrected 1:38:06, adopted middle 1:44 or 1:46"

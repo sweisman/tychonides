@@ -35,7 +35,11 @@ assumptions and uncertainty, without passing judgment on the author or model.
 
 ## Studies from the research program
 
-### New studies
+<a id="new-studies"></a>
+
+### Studies across the corpus
+
+The [43 questions](research-opportunities.md) distinguish direct comparisons, model trials and cases limited by missing evidence. They include [clock forecasts](instrument-runs.md), [a withheld year of Jupiter positions](jupiter-orb.md), [eclipse visibility](eclipse-return.md), [lunar markings](lunar-withdrawal.md), [the stellar catalogs](stellar-crosswalk.md) and [repeated meridian positions](modern-followup.md).
 
 The [study directory](studies.md) collects completed investigations by question, including [the later comets](later-comets.md), [the planetary theories](longomontanus-planets.md) and [the 778 stars](longomontanus-stars.md). The [visual directory](visualizations.md) links to the figures and their evidence.
 

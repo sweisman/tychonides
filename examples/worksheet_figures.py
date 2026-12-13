@@ -3,6 +3,7 @@
 import argparse
 import csv
 import sqlite3
+from contextlib import closing
 from collections import defaultdict
 from fractions import Fraction as F
 from pathlib import Path
@@ -511,7 +512,7 @@ def main():
     parser.add_argument("database", type=Path)
     parser.add_argument("--output", type=Path, default=FIGURES)
     args = parser.parse_args()
-    with sqlite3.connect(args.database.resolve().as_uri() + "?mode=ro", uri=True) as db:
+    with closing(sqlite3.connect(args.database.resolve().as_uri() + "?mode=ro", uri=True)) as db:
         tables = generate(db)
     args.output.mkdir(exist_ok=True, parents=True)
     for name, rows in tables.items():

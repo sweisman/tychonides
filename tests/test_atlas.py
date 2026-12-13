@@ -57,6 +57,20 @@ TEST = """
       symbol.dispatchEvent(new MouseEvent("click",{bubbles:true}));
       if(controls.querySelectorAll("select")[1].selectedIndex!==1)fail("Mars date selection");
     }
+    if(p.slug==="wheel"){
+      const slider=canvas.querySelector("input");
+      slider.value=30;
+      slider.dispatchEvent(new Event("input"));
+      const sight=()=>canvas.querySelector("output").textContent.split(" · ")[1];
+      const initial=sight();
+      change(2,5);
+      if(initial===sight()||canvas.querySelector("input").value!=="30")fail("arm length or time");
+      change(1,6);
+      if(!canvas.textContent.includes("First opposition    day 0")||
+         !canvas.textContent.includes("Interval    780.52 days"))fail("opposition phase");
+      change(0,3);
+      if(canvas.textContent.includes("First opposition    day 0"))fail("solar phase");
+    }
     if(p.slug==="triangles")for(let i=1;i<9;i++)change(1,i);
     if(p.slug==="station"&&!canvas.textContent.includes("five fitted"))fail("station fits");
     if(p.slug==="horizon"){

@@ -1,0 +1,4 @@
+volume,page,clock,reason,ids,indicated_gain_s,reported_gain_s
+X,111,greatest and middle,Later addition lacks hour figures,assertion-v10-7af1c9bc7a05ae49e990 assertion-v10-a3495c9cfbcae3f5ed55,,
+XI,252,greater,9½ to noon gives a different interval from the printed 3½ if hours,assertion-v11-08e5ff57ccdca0f87468 assertion-v11-5ac5dfec71f1246b7cc7 assertion-v11-ace60cdf518c95f017ae,2540,2550
+XII,48,unspecified,Two weights removed without resetting hands,assertion-v12-1b15a6275b03c8cd0bba,,240
