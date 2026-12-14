@@ -239,17 +239,29 @@ findings and analysis questions are described in the [evidence guide](historical
 | Lalande’s publication of the 1593 Mars observations, *Mémoires de l’Académie* (1757), p.411 ff. | An additional publication witness to Tycho’s observations | Locate the published pages and establish their relationship to Bartholin’s copy. [Citation context](historical-findings.md#earlier-mars-editions-and-manuscript-witnesses). |
 | Additional Copenhagen, Paris and Vienna manuscript witnesses described by Dreyer | Observing entries, copies, variants and calculations absent from other witnesses | Identify the manuscripts and accessible scans; define a bounded selection. |
 
-### Stellar Observing Books Awaiting Transcription
+<a id="stellar-observing-books-awaiting-transcription"></a>
 
-These books go through the separate transcription/translation pipeline before
-catalog ingestion. Their scans and unverified OCR are not direct catalog inputs.
+### Greenwich and Paris stellar observations for 1859
 
-| Planned publication | Selection | Prerequisite |
+Start the [annual aberration comparison](research-plan.md#annual-stellar-aberration-in-1859)
+by ingesting **the 1859 observations from both Greenwich and Paris**.
+The [Greenwich volume index](https://www.royalobservatorygreenwich.org/articles.php?article=932)
+lists the observing book and its introduction by observing year.
+The Paris observations for 1859 appear in
+[*Annales de l’Observatoire impérial de Paris. Observations*, tome XV](https://www.persee.fr/issue/aopo_2022-8635_1861_num_15_1),
+published in 1861. [Why 1859?](historical-findings.md#stellar-observations-and-annual-aberration)
+
+| Observing book and section | Stellar observations to ingest | Calibration and reduction evidence to retain |
 | --- | --- | --- |
-| Paris Observatory, observations for 1858, published in 1861: [Gambey mural circle, pp.225–454](https://www.persee.fr/doc/aopo_2022-8635_1861_num_14_1_1035) | Dated stellar readings, environmental columns, instrumental corrections and published coordinates | Transcription/translation of tables, headings and reduction instructions. |
-| Same Paris volume: [meridian telescope, pp.1–223](https://www.persee.fr/doc/aopo_2022-8635_1861_num_14_1_1033) | Transit clocks, wire counts, observer corrections, clock calibration and published right ascensions | Process with the mural-circle section while retaining separate instrument identities. |
-| [Greenwich observations for 1856](https://books.google.co.uk/books?id=JSVHAAAAcAAJ&pg=PP5), including the [instrument and reduction introduction](https://articles.adsabs.harvard.edu/pdf/1858GOAMM..18....1A) | Stellar sequences and calibration records from the Transit Circle and Reflex Zenith Tube | Transcription/translation; establish the numerical-table selection. |
-| Selected adjacent Greenwich years from the [digitized-volume index](https://www.royalobservatorygreenwich.org/articles.php?article=932) | Extend the selected stellar sequences | Choose exact years and editions after assessing the 1856 coverage. |
+| [Greenwich observations for 1859](https://books.google.co.uk/books?id=ZLY0AQAAMAAJ&pg=PP5) | Dated Transit Circle observations and the Reflex Zenith Tube series for γ Draconis | Each instrument’s calibration records and the [instructions for reducing the readings](https://articles.adsabs.harvard.edu/pdf/1861GOAMM..21....1A). |
+| Paris, [meridian telescope, pp. 1–156](https://www.persee.fr/doc/aopo_2022-8635_1861_num_15_1_1052) and circumpolar stars, pp. 157–158 | Transit times, wire counts and published right ascensions | Clock and observer corrections, [instrument checks and Polaris observations, pp. 1–17](https://www.persee.fr/doc/aopo_2022-8635_1861_num_15_1_1050). |
+| Paris, [Gambey mural circle, pp. 159–288](https://www.persee.fr/doc/aopo_2022-8635_1861_num_15_1_1054) | Dated stellar readings and published coordinates | Weather observations, instrumental corrections and reduction instructions. |
+
+Use the final reviewed transcriptions and translations for ingestion. Scans
+and unverified OCR remain outside the catalog. Retain headings and distinguish
+readings from corrections and published positions for each instrument.
+Check which stars and seasons the two books share before selecting another
+observing year for both sites.
 
 ### Digital Companion Collections
 

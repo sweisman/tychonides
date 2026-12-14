@@ -31,6 +31,23 @@ assumptions and uncertainty, without passing judgment on the author or model.
 | Measure what a campaign could resolve | Quantify false positives, bias, uncertainty coverage and sensitivity to competing explanations, following the [Mars and Venus experiments](planetary-parallax-recovery.md). A useful upper bound can complete the investigation. |
 | Let readers inspect the calculation | A selected figure point must resolve to the same observation, interpretation and numerical result as the analysis export. [Visualization criteria](visualization-plan.md) |
 
+### Annual stellar aberration in 1859
+
+Can Greenwich and Paris each recover the constant of annual aberration from
+[their 1859 observations](data-sources.md#greenwich-and-paris-stellar-observations-for-1859)?
+Matching the observing year lets us compare shared stars in similar seasons
+without confusing differences between sites with changes from year to year.
+[Why 1859 and how the observations relate to Main’s study](historical-findings.md#stellar-observations-and-annual-aberration)
+
+1. Trace each instrument’s readings through the published reductions. Check whether annual aberration entered directly or through clock corrections or reference-star positions. Identify shared inputs before treating the two sites as independent.
+2. Match stars by identity and map seasonal coverage at each site. Use each observation’s actual time and measured coordinate. Keep the Greenwich γ Draconis series separate if Paris lacks comparable readings.
+3. Where coverage and calibration permit, fit the seasonal displacement separately for each instrument. Compare estimates of the aberration constant in arcseconds, their uncertainties and their sensitivity to refraction and instrument offsets. Report where the readings cannot separate these effects.
+
+Subtracting the same star’s position at one site from its simultaneous
+position at the other cancels the common annual displacement when both
+positions use the same reference frame. Use those differences to check
+calibration and the changes across seasons at each site to measure aberration.
+
 <a id="planned-studies"></a>
 
 ## Studies from the research program

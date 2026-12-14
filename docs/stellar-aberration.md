@@ -48,3 +48,7 @@ With both year shifts and seasonal zero included, only 11% of the original sum o
 - **Shorter seasonal coverage.** Reducing the required solar-longitude separation to 60° admits eight series and 61 readings on 34 dates. The constant-offset fit gives +67″ ± 27″. This checks how the choice of seasonal span affects that particular fit.
 
 Run `python examples/stellar_aberration.py --figure` to regenerate the three numerical tables and figure offline. Add `--catalog downloads/tychonides.sqlite` to verify the 179 candidate readings, their roles, and their page locators against catalog 1.4.10. [Analysis script](../examples/stellar_aberration.py) · [Original observing volumes](sources.md)
+
+The [planned Greenwich and Paris comparison for 1859](research-plan.md#annual-stellar-aberration-in-1859)
+asks whether two observatories’ calibration records can separate the annual
+displacement from seasonal changes in the instruments.
