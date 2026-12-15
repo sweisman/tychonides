@@ -6,9 +6,11 @@ The [43 research questions](research-opportunities.md) now have 18 direct compar
 
 ## Next up
 
-**Can Greenwich and Paris measure annual aberration independently?** Ingest
-[both observing books for 1859](data-sources.md#greenwich-and-paris-stellar-observations-for-1859)
-and [compare the seasonal motion of stars observed at both sites](research-plan.md#annual-stellar-aberration-in-1859).
+**Can Greenwich and Paris measure annual aberration independently?** The
+[check of Robert Main’s calculation](aberration-1859.md) shows why one star
+alone leaves a seasonal ambiguity. The next step is to ingest the
+[1859 observations and calibration records](data-sources.md#greenwich-and-paris-stellar-observations-for-1859)
+and test predictions on other stars at both sites.
 
 **Which stars does the Aquarius heading cover?** The printed third class starts after Fomalhaut. The catalog assigns it to 24 earlier entries as well. [The comparison](stellar-crosswalk.md#the-test-of-local-corrections) preserves both readings. A review of the class boundary would settle which stars belong in the local correction test.
 

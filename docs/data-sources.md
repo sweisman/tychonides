@@ -243,25 +243,50 @@ findings and analysis questions are described in the [evidence guide](historical
 
 ### Greenwich and Paris stellar observations for 1859
 
-Start the [annual aberration comparison](research-plan.md#annual-stellar-aberration-in-1859)
-by ingesting **the 1859 observations from both Greenwich and Paris**.
-The [Greenwich volume index](https://www.royalobservatorygreenwich.org/articles.php?article=932)
-lists the observing book and its introduction by observing year.
-The Paris observations for 1859 appear in
-[*Annales de l’Observatoire impérial de Paris. Observations*, tome XV](https://www.persee.fr/issue/aopo_2022-8635_1861_num_15_1),
-published in 1861. [Why 1859?](historical-findings.md#stellar-observations-and-annual-aberration)
+Begin the [annual aberration study](aberration-1859.md) with **1859 at both
+observatories**. Select by observing year. The [Greenwich volume index](https://www.royalobservatorygreenwich.org/articles.php?article=932)
+lists each annual volume and its introduction separately. Paris published
+the main 1859 series in [*Annales de l’Observatoire impérial de Paris. Observations*, tome XV](https://www.persee.fr/issue/aopo_2022-8635_1861_num_15_1)
+in 1861. Two other Paris volumes supply methods and additional 1859 observations.
+[Why 1859?](historical-findings.md#stellar-observations-and-annual-aberration)
 
-| Observing book and section | Stellar observations to ingest | Calibration and reduction evidence to retain |
-| --- | --- | --- |
-| [Greenwich observations for 1859](https://books.google.co.uk/books?id=ZLY0AQAAMAAJ&pg=PP5) | Dated Transit Circle observations and the Reflex Zenith Tube series for γ Draconis | Each instrument’s calibration records and the [instructions for reducing the readings](https://articles.adsabs.harvard.edu/pdf/1861GOAMM..21....1A). |
-| Paris, [meridian telescope, pp. 1–156](https://www.persee.fr/doc/aopo_2022-8635_1861_num_15_1_1052) and circumpolar stars, pp. 157–158 | Transit times, wire counts and published right ascensions | Clock and observer corrections, [instrument checks and Polaris observations, pp. 1–17](https://www.persee.fr/doc/aopo_2022-8635_1861_num_15_1_1050). |
-| Paris, [Gambey mural circle, pp. 159–288](https://www.persee.fr/doc/aopo_2022-8635_1861_num_15_1_1054) | Dated stellar readings and published coordinates | Weather observations, instrumental corrections and reduction instructions. |
+| Book and section | What to preserve for 1859 |
+| --- | --- |
+| [Greenwich observations for 1859](https://books.google.co.uk/books?id=ZLY0AQAAMAAJ&pg=PP5) and [introduction](https://articles.adsabs.harvard.edu/pdf/1861GOAMM..21....1A) | Transit Circle stellar passages and zenith distances, clock and circle checks, and the separate Reflex Zenith Tube observations of γ Draconis. Include the settings and reversal information where printed. |
+| Paris XV, [meridian telescope, pp. 1–156](https://www.persee.fr/doc/aopo_2022-8635_1861_num_15_1_1052), and circumpolar stars, pp. 157–158 | Clock readings, wire counts, observer and diurnal aberration corrections, clock corrections and published right ascensions. Include the [instrument checks and Polaris observations, pp. 1–17](https://www.persee.fr/doc/aopo_2022-8635_1861_num_15_1_1050). |
+| Paris XV, [Gambey mural circle, pp. 159–288](https://www.persee.fr/doc/aopo_2022-8635_1861_num_15_1_1054) | Original and corrected readings, weather, refraction, collimation from fundamental stars and apparent north polar distances. Keep the derived fundamental-star positions on pp. 289–311 separate. Check the errata on p. 367. |
+| Paris XII, observations for **1856**, [Villarceau, pp. 1–89](https://www.persee.fr/doc/aopo_2022-8635_1860_num_12_1_1109) and [Le Verrier, pp. 90–140](https://www.persee.fr/doc/aopo_2022-8635_1860_num_12_1_1110) | The [1859 introduction](https://www.persee.fr/doc/aopo_2022-8635_1861_num_15_1_1047) refers back to these unchanged methods. Use them for instrument constants and reduction rules. Use the 1859 determinations for the year’s corrections. |
+| Paris XVI, observations for **1860**, [Fortin mural circle, pp. 195–228](https://www.persee.fr/doc/aopo_2022-8635_1862_num_16_1_1074) | This section spans 1858–60. Select the 1859 rows for a separate instrument check. Retain Fortin’s own correction terms. |
 
 Use the final reviewed transcriptions and translations for ingestion. Scans
-and unverified OCR remain outside the catalog. Retain headings and distinguish
-readings from corrections and published positions for each instrument.
-Check which stars and seasons the two books share before selecting another
-observing year for both sites.
+and unverified OCR remain outside the catalog. Preserve the headings, site,
+instrument, observer, clock convention, time, star identification and printed
+page for each series. Link settings, reductions and repeated publications
+of the same sight. [Main’s grouped results](aberration-1859.md#what-did-main-actually-measure)
+can check the Greenwich reductions without adding observations.
+
+### Other years and observatories
+
+These are **candidates for comparison**. The [Greenwich index](https://www.royalobservatorygreenwich.org/articles.php?article=932)
+lists annual books for every year below. The Paris volumes contain both
+meridian telescope and Gambey mural-circle sections. Confirm shared stars,
+seasonal coverage and usable calibration records before extending the sample.
+
+| Observing years at Greenwich and Paris | Paris observing books | What the additional years could test |
+| --- | --- | --- |
+| 1858 and 1860 | [XIV](https://www.persee.fr/issue/aopo_2022-8635_1861_num_14_1) and [XVI](https://www.persee.fr/issue/aopo_2022-8635_1862_num_16_1) | First extensions on either side of 1859. Repeat the prediction in a new year and check all three years of the Fortin series. Account for the Greenwich room changes in 1858. |
+| 1861–63 | [XVII](https://www.persee.fr/issue/aopo_2022-8635_1863_num_17_1), [XVIII](https://www.persee.fr/issue/aopo_2022-8635_1863_num_18_1) and [XIX](https://www.persee.fr/issue/aopo_2022-8635_1864_num_19_1?sectionId=aopo_2022-8635_1864_num_19_1_955) | Extend the span beyond Main’s fit. With 1857–60, these years cover [Chandler’s first seven-year interval](https://adsabs.harvard.edu/pdf/1901AJ.....22...57C#page=3) for studying latitude variation. |
+| 1856–57 | [XII](https://www.persee.fr/issue/aopo_2022-8635_1860_num_12_1) and [XIII](https://www.persee.fr/issue/aopo_2022-8635_1861_num_13_1) | Compare coverage around the relocation and change to the mercury support. Keep each configuration separate. |
+| 1852–55 | [X, 1852–53](https://www.persee.fr/issue/aopo_2022-8635_1866_num_10_1) and [XI, 1854–55](https://www.persee.fr/issue/aopo_2022-8635_1869_num_11_1) | Complete the early part of Main’s series. Check daytime gaps at Greenwich and the additional Fortin circle at Paris in 1852–54. |
+
+**Washington offers a third site.** The [1861 US Naval Observatory volume](https://books.google.com/books/about/Astronomical_and_Meteorological_Observat.html?id=JkRHAAAAcAAJ)
+includes transit observations and stellar reduction constants. The [1851–52 volume](https://www.govinfo.gov/content/pkg/GOVPUB-N14-602e72b811cd3a938f9b69f6af20061d/html/GOVPUB-N14-602e72b811cd3a938f9b69f6af20061d.htm)
+overlaps in 1852 and warns that clock corrections could reuse the very
+transits being evaluated. The [1853–60 appendix](https://upload.wikimedia.org/wikipedia/commons/f/f9/Results_of_observations_made_at_the_United_States_Naval_observatory_with_the_transit_instrument_and_mural_circle_in_the_years_1853_to_1860%2C_inclusive_%28IA_resultsofobserva00unitrich%29.pdf#page=11)
+includes transit results for part of 1858 and for 1859–60, with mural-circle
+results only through 1858. Its 1859 positions are reduced to 1860.0.
+An independent seasonal test would require recovering the dated observations
+and the corrections applied to them.
 
 ### Digital Companion Collections
 

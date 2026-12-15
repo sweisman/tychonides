@@ -24,21 +24,24 @@ the available dates ranges from 5.7″ to 9.6″ per series. A seasonal change i
 instrument zero can account for a shift of this size. The [aberration study](stellar-aberration.md)
 gives the readings and calibration tests.
 
-**Why pair Greenwich and Paris in 1859?** At Greenwich, 1859 was the first
-full calendar year after both the 1855 relocation of the Reflex Zenith Tube
-and the 1857–58 alterations to improve ventilation. In 1854, opening or closing
-the courtyard gates disturbed the mercury surface in the original room.
-The [instrument history](https://www.royalobservatorygreenwich.org/articles.php?article=1063)
-also records vibration after the move, so the later readings still need calibration checks.
+**Why pair Greenwich and Paris in 1859?** It was the first full calendar
+year after the 1857–58 changes to ventilation in the Greenwich Reflex
+Zenith Tube room. In the original room, moving the courtyard gates disturbed
+the mercury surface and prevented many daytime observations. [Main’s account, pp. 169–170](https://articles.adsabs.harvard.edu/pdf/1861MmRAS..29..169M)
+dates the move to 1856 and the successful suspension of the mercury trough
+to 1857. A [later observatory history](https://www.royalobservatorygreenwich.org/articles.php?article=1352)
+dates the move to 1855. [Chandler](https://adsabs.harvard.edu/pdf/1901AJ.....22...57C#page=3)
+also gives 1856. Keep the distinction visible when comparing the early years.
+[Instrument history and room alterations](https://www.royalobservatorygreenwich.org/articles.php?article=1063)
 
-Robert Main used observations of γ Draconis from 1852 through 1859 to
-[estimate the constant of aberration](https://articles.adsabs.harvard.edu/pdf/1861MmRAS..29..169M).
-His final year overlaps the [Paris meridian telescope, Gambey mural circle and calibration records](https://www.persee.fr/issue/aopo_2022-8635_1861_num_15_1).
-Main’s eight-year reduction provides a check on how the Greenwich readings
-were interpreted. It shares those observations and cannot serve as an
-independent estimate for 1859.
+Robert Main estimated the constant of aberration from γ Draconis observations
+in 1852–59. His last year overlaps the [Paris meridian telescope, Gambey
+mural circle and calibration records](https://www.persee.fr/issue/aopo_2022-8635_1861_num_15_1).
+Main’s eight-year calculation shares the Greenwich observations. It provides
+a check on their reduction. Paris offers a separate set of measurements in
+the same seasons.
 
-[Observing books selected for ingestion](data-sources.md#greenwich-and-paris-stellar-observations-for-1859) · [How the two sites will be compared](research-plan.md#annual-stellar-aberration-in-1859)
+[Observing books and other years](data-sources.md#greenwich-and-paris-stellar-observations-for-1859) · [Main’s calculation and the two-site test](aberration-1859.md)
 
 ## Mars parallax and stellar refraction experiments, 1587
 

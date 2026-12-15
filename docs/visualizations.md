@@ -98,6 +98,7 @@ The [explorer guide](explorer-guide.md) explains controls, scales and downloads.
 | [How did a star in Aries fix the origin of right ascension?](zero-point.md) | [Determinations](figures/zero-point.png) |
 | [What could an observer measure at the meridian?](meridian-stars.md) | [Stellar altitudes](figures/meridian-stars.png) |
 | [How closely did the measured star distances agree?](star-distances.md) | [Changes by pair](figures/star-distances.png) |
+| [Can one star distinguish aberration from an annual change in the instrument zero?](aberration-1859.md) | [Two predictions for Main’s 18 groups in 1859](figures/main-1859.png) |
 | [What happens to the inferred annual shift under different calibrations?](stellar-aberration.md) | [Six assumptions](figures/stellar-aberration.png) |
 | [How did Tycho allow for refraction?](refraction-tables.md) | [Three tables](figures/refraction-tables.png) |
 | [How did the observers compare the Sun with stars at similar heights?](refraction-diaries.md) | [Nine solar sights](figures/refraction-diary-comparison.png) |

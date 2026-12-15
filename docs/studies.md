@@ -57,6 +57,7 @@ Browse by subject to see how the recorded observations bear on each historical q
 
 ## Stars
 
+- **Could seasonal changes in the instrument imitate annual aberration?** Check Robert Main’s equations for γ Draconis and see the test planned for other stars at two observatories. [Greenwich and Paris in 1859](aberration-1859.md)
 - **Can the new star’s repeated heights resolve 20″?** Compare all 20 upper and lower pairs and ten determinations of the pole. [Precision at Augsburg](new-star-precision.md)
 - **Which catalog did Riccioli use?** Follow the descriptions across all 1,470 entries and compare local shifts with a uniform correction. [The full comparison](stellar-crosswalk.md) · [Explore each identification](figures/crosswalk-catalogs.html)
 - **How did the new star fade and which stars could be identified across centuries?** Compare the reports of brightness and precision, Spica’s longitude and Riccioli’s stellar groups. [The new star](sky-research.md#the-new-star-and-the-comet) · [Three catalogs](sky-research.md#three-stellar-catalogs) · [Star identifications](figures/sky-atlas.html)
