@@ -52,6 +52,26 @@ occurrences remain ambiguous until independent source evidence distinguishes the
 
 ## Selectors and Field Adapters
 
+### Stellar registers of 1859
+
+The [observatory inventory](observatories-1859.md) selects one field per
+register. In `airy-greenwich-1859`, use `central_wire` for transit and
+`apparent_zd_south` for circle. In `le-verrier-paris-xv`, use
+`observed_transit` and `circle_reading`. Match the printed name in the
+appropriate language. Count distinct source dates for each register and
+remove `printed_correction` rows from the observation count. Restrict the
+date components to 1859 before intersecting the four sets of months.
+
+The Greenwich Reflex Zenith Tube uses `apparent_north_zd`. The same field
+in `main-aberration-1861` has `setting_ids` identifying the pair of Greenwich
+settings. The Table II `group_mean` records carry `input_ids` for Table I.
+Follow these links before comparing values. A missing hour or degree in a
+compound reading leaves the numerical value unresolved. A centered dot in
+the Greenwich registers and a comma in the Paris registers introduce
+decimal fractions in the indicated unit.
+
+### Table and prose selectors
+
 Within a declarative `cell_groups` review, a prose selection can use `line`,
 `column: null` and a zero-based `expression_index` in place of a copied literal
 and character offsets. The shared materializer selects the staged occurrence in
@@ -117,6 +137,12 @@ Only explicitly listed date-only or nonnumeric labels are omitted; partial
 numeric clocks and extra components fail validation. The review still decides
 whether the value is an observing clock, a calculation epoch, or an annotated
 positional time. This selector establishes no calendar or absolute timestamp.
+
+A centered dot can also mark a decimal fraction. Where the source uses that
+convention, preserve `6ʰ38ᵐ55·93ˢ` as written and read it as 6 hours, 38 minutes
+and 55.93 seconds of time (5593/100 seconds). Check the table heading and
+surrounding entries before interpreting the dot. A global replacement would
+also change the field separators in `Nou. 18 · 1 · 30`.
 
 Stellar-separation tables can declare reusable `table_relationship_rules` and
 `table_authorities` in a review. A group selects a rule with

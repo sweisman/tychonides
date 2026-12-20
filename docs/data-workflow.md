@@ -25,7 +25,7 @@ tychonides-verify resources/catalog --assets-dir downloads --docs-root .
 
 The verifier decompresses the database once, into a temporary folder beside the
 downloaded files, and removes it afterward. Add `--keep-database PATH` to keep
-the verified database. It needs about 4 GB of free space beside the files.
+the verified database. Allow 6 GB of free space beside the downloaded files.
 
 Alternatively, place the matching manifest beside the files and run
 `tychonides-verify downloads`. The installed package is `tychonides`;
@@ -172,12 +172,12 @@ Increment the third catalog version number for data ingestion updates. When
 the catalog schema changes, increment the second number and reset the third
 to zero, including when the same release adds data.
 
-The current release is [tychonides-1.4.10](../resources/catalog/README.md).
+The current release is [tychonides-1.4.11](../resources/catalog/README.md).
 To prepare its public files from a verified working catalog:
 
 ```sh
 python -m src.publish_collection --source WORKING_CATALOG \
-  --output PUBLIC_DIRECTORY --release-id tychonides-1.4.10
+  --output PUBLIC_DIRECTORY --release-id tychonides-1.4.11
 ```
 
 Packaging adds citations, derived-value columns and the model name, removes

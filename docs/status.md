@@ -1,6 +1,6 @@
 # Project status
 
-Catalog 1.4.10 contains 711,473 quantities. The latest review distinguishes Tycho’s refraction estimate from his table prescription and revises Mars and comet calculations in the *Astronomia Danica*. [Search or download the catalog](../resources/catalog/) · [What changed](catalog-record-audits.md#brahe-and-longomontanus-in-1410)
+Catalog 1.4.11 contains 1,069,084 quantities. It adds the 1859 Greenwich and Paris registers, Main’s calculations and [selections from 39 other works and volumes](historical-acquisitions.md). [Search or download the catalog](../resources/catalog/) · [What changed](catalog-record-audits.md#historical-selections-in-1411)
 
 The [43 research questions](research-opportunities.md) now have 18 direct comparisons, 19 trials under stated assumptions and six limits. For example, [Riccioli’s stellar table](stellar-crosswalk.md) can be tested across 1,470 entries. [His March 23 solar prediction](bologna-arguments.md) still lacks a worksheet.
 
@@ -8,9 +8,9 @@ The [43 research questions](research-opportunities.md) now have 18 direct compar
 
 **Can Greenwich and Paris measure annual aberration independently?** The
 [check of Robert Main’s calculation](aberration-1859.md) shows why one star
-alone leaves a seasonal ambiguity. The next step is to ingest the
-[1859 observations and calibration records](data-sources.md#greenwich-and-paris-stellar-observations-for-1859)
-and test predictions on other stars at both sites.
+alone leaves a seasonal ambiguity. The [1859 inventory](observatories-1859.md)
+finds six months of overlapping coverage for Spica. Trace the clock and
+circle calibrations on those dates before testing predictions on other stars.
 
 **Which stars does the Aquarius heading cover?** The printed third class starts after Fomalhaut. The catalog assigns it to 24 earlier entries as well. [The comparison](stellar-crosswalk.md#the-test-of-local-corrections) preserves both readings. A review of the class boundary would settle which stars belong in the local correction test.
 

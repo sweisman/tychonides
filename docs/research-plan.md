@@ -37,9 +37,9 @@ Can Greenwich and Paris each recover the constant of annual aberration from
 [their 1859 observations](data-sources.md#greenwich-and-paris-stellar-observations-for-1859)?
 The [study and test plan](aberration-1859.md) checks Main’s published
 equations and shows how a seasonal change in one instrument could imitate
-the predicted movement of γ Draconis. The next test uses several stars at
-the two observatories in the same year. Fit each instrument separately,
-trace the clock and circle calibrations, then use one site’s estimate to
+the predicted movement of γ Draconis. The [initial overlap check](observatories-1859.md)
+identifies 16 common stars. Trace the clock and circle calibrations,
+fit each instrument separately, then use one site’s estimate to
 predict seasonal changes at the other. [Why 1859?](historical-findings.md#stellar-observations-and-annual-aberration) · [Other years and observatories](data-sources.md#other-years-and-observatories)
 
 <a id="planned-studies"></a>

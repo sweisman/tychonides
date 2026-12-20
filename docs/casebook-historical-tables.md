@@ -2,6 +2,32 @@
 
 [Historical record casebook](observation-methods.md) · [Review reference](review-reference.md)
 
+## Parallel accounts of the same reading
+
+Greenwich gives left and right micrometer settings for γ Draconis. Main
+gives a single value on each of 78 corresponding dates and then a mean for
+each group of dates. Match the date, star and printed hour first. Retain
+both settings, the published value and the published group mean. The
+[June 16 discrepancy](observatories-1859.md#how-does-mains-table-relate-to-the-greenwich-settings)
+illustrates why numerical agreement cannot identify the source rows.
+
+An author may also identify an earlier publication directly. Riccioli,
+*Almagestum Novum* I.2, pp. 11–12 and 14, gives comet tables attributed
+to Brahe. Preserve the printed attribution and cited page. Count a second
+publication separately when comparing editions. Establish independence
+before combining data from the two accounts in a trajectory fit.
+
+Hevelius gives the Danzig solar eclipse of August 21, 1645 in
+[*Selenographia*, pp. 107–108](https://data.onb.ac.at/ABO/%2BZ197066105)
+and [*Machina Coelestis* II, pp. 7–8](https://www.digitale-sammlungen.de/en/view/bsb10861030).
+Align the 20 increasing and 17 decreasing entries by their printed order.
+All 37 sundial readings agree. The later table adds corrected times for
+two entries during increasing obscuration. At 2h 26m during decreasing
+obscuration, the earlier book gives 38°44′ and the later book 38°46′.
+Both give the corrected time as 2h 26m 40s. Preserve the two altitudes
+as variants of the same record. Neither the matching time nor the later
+publication date establishes which reading to prefer.
+
 ## Ordinal degrees with explicit source support
 
 A coordinate described as minutes within a numbered degree can use ordinal rather than completed-degree notation. Preserve the printed ordinal as an `ordinal_degree` component. Conversion requires a reviewed, literal supporting coordinate in the same edition; it must agree in minutes and zodiac sign and explicitly supply one fewer completed degrees. This is a source-bound interpretation, not a general rule for every ordinal expression.

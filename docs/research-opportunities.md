@@ -8,6 +8,7 @@ The numbers keep each question in the same place in the survey. A **comparison**
 
 ## Where to start
 
+- **Two observatories.** [Spica appears in four series in six months of 1859](observatories-1859.md). Can the clock and circle calibrations be traced without assuming the annual displacement being tested?
 - **An entire catalog.** [Explore 1,470 stellar entries](figures/crosswalk-catalogs.html) and check how a correction inferred from other stars changes the result.
 - **A prediction.** [Compare 1596 with six earlier years](jupiter-orb.md) or [follow a lunar landmark](figures/withdrawal-curves.html) through a month of observations.
 - **One calculation.** [The Kassel solstices](observing-checks.md#the-two-solstices) show why a correction that changes the inferred tilt by 96″ moves the pole by 168″.

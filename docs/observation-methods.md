@@ -95,6 +95,7 @@ rule demonstrated in one passage is not automatically valid throughout a book.
 
 ### [Notation, tables, and diagrams in the historical books](casebook-historical-tables.md)
 
+- [Parallel accounts of the same reading](casebook-historical-tables.md#parallel-accounts-of-the-same-reading)
 - <a id="ordinal-degrees-with-explicit-source-support"></a>[Ordinal degrees with explicit source support](casebook-historical-tables.md#ordinal-degrees-with-explicit-source-support)
 - <a id="quantities-printed-across-adjacent-table-cells"></a>[Quantities printed across adjacent table cells](casebook-historical-tables.md#quantities-printed-across-adjacent-table-cells)
 - <a id="angular-thirds-and-fourths"></a>[Angular thirds and fourths](casebook-historical-tables.md#angular-thirds-and-fourths)

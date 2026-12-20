@@ -1,24 +1,24 @@
 # Tychonides catalog
 
-**711,473 quantities and 115,972 source groups** from Tycho Brahe’s four
-observing volumes, seven further historical books, JJMO experiments, and JPL,
+**1,069,084 quantities and 244,717 source groups** from Tycho Brahe’s four
+observing volumes, 49 other historical works and volumes, JJMO experiments, and JPL,
 USNO, Carlsberg, and Tokyo optical observations.
 The catalog also includes source references, historical calculations and
 metadata for 1,963 image versions from Las Cumbres Observatory.
 Some quantities have no group, and some groups contain no quantity.
 
-[Search all 711,473 quantities](search.html) by source, subject, reference object, date claim, printed expression, or catalog ID. Quantity type and role can be filtered separately. Each result has a stable link and shows its exact values, units, qualifications, and available citations. A group link lists the quantities that share its catalog group.
+[Search all 1,069,084 quantities](search.html) by source, subject, reference object, date claim, printed expression, or catalog ID. Quantity type and role can be filtered separately. Each result has a stable link and shows its exact values, units, qualifications, and available citations. A group link lists the quantities that share its catalog group.
 
 [Download](#download) · [Try a query](#quick-start) · [Sources and interpretation](#sources-and-interpretation) · [Reuse and citation](#reuse-and-citation)
 
 ## Download
 
-Release **tychonides-1.4.10** identifies where Tycho prescribes subtracting 4½′ to construct his stellar refraction table. It also corrects the units of two Mars anomalies and identifies the stars and uncertain fractions in Longomontanus’s comet reductions. [Edition review](../../docs/catalog-record-audits.md#brahe-and-longomontanus-in-1410) · [Changes by release](../../CHANGELOG.md)
+Release **tychonides-1.4.11** adds the [1859 Greenwich and Paris registers and Main’s calculations](../../docs/observatories-1859.md), Hevelius’s instrument and observing tables, and selections from other historical works. The [inventory](../../docs/historical-acquisitions.md) gives coverage and limits by source. [Changes by release](../../CHANGELOG.md)
 
-- **[Complete SQLite database](https://github.com/sweisman/tychonides/releases/download/tychonides-1.4.10/tychonides.sqlite.gz)** — decompress once to obtain
+- **[Complete SQLite database](https://github.com/sweisman/tychonides/releases/download/tychonides-1.4.11/tychonides.sqlite.gz)** — decompress once to obtain
   `tychonides.sqlite`. All numerical records, source identities, contextual relationships
   and interpretation versions are in this one database.
-- **[CSV](https://github.com/sweisman/tychonides/releases/download/tychonides-1.4.10/tychonides.csv.gz)** — one row per quantity, with exact values, decimal
+- **[CSV](https://github.com/sweisman/tychonides/releases/download/tychonides-1.4.11/tychonides.csv.gz)** — one row per quantity, with exact values, decimal
   conveniences and scientific qualifications. It is compressed with gzip.
 
 The repository keeps the [manifest](manifest.json) with the checksums of each

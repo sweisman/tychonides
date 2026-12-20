@@ -1,5 +1,19 @@
 # Catalog releases
 
+## 1.4.11
+
+The catalog adds 357,611 quantities in 128,745 groups from [42 historical
+works and volumes](docs/historical-acquisitions.md). The [Greenwich and Paris
+registers and Main’s calculations](docs/observatories-1859.md) contribute
+233,071 quantities for the 1859 comparison. Other selections include
+Hevelius’s observing journals, Tycho’s comet tables, medieval stellar and
+calendar tables and worked examples in navigation.
+
+Of the additions, 341,015 have exact numerical conversions and 16,596 retain
+their printed expressions pending interpretation. The new totals are
+**1,069,084 quantities and 244,717 source groups**. Schema 7 is unchanged.
+[Checks and limits](docs/catalog-record-audits.md#historical-selections-in-1411)
+
 ## 1.4.10
 
 The catalog distinguishes Tycho’s observed refraction difference from the subtraction he used to construct the stellar table. Longomontanus’s corrected anomalies for the August 1593 Mars example now use 60° sexagenae. The 1607 comet records identify the two comparison stars and the clock check, and the 1607 and 1618 reductions preserve alternative readings where a printed denominator is uncertain. Seven superseded or partial records leave the count. The release contains 711,473 quantities in 115,972 groups. [Catalog record audit](docs/catalog-record-audits.md#brahe-and-longomontanus-in-1410)

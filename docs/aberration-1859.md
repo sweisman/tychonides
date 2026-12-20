@@ -1,6 +1,6 @@
 # Can Greenwich and Paris measure annual stellar aberration independently?
 
-**The first comparison will use the 1859 observing books.** We can already check Robert Main’s published calculation and the seasons his Greenwich observations cover. Independent estimates from the two observatories await the readings and calibration records.
+**The first comparison uses the 1859 observing books.** The [inventory of common stars and instrument settings](observatories-1859.md) connects Robert Main’s published calculation to the Greenwich observations. Independent estimates from the two observatories still require a check of the calibration on each observing date.
 
 Main wanted to know why observations of γ Draconis gave a smaller annual displacement than other astronomers found. The star passes almost overhead at Greenwich. By measuring its distance north of the zenith throughout the year, he could look for a small change without looking through much atmosphere. A difficulty remains even with an excellent instrument. A seasonal change in its zero point can trace almost exactly the same curve for one star.
 
@@ -35,7 +35,7 @@ Main started with 20.4″ and solved for a correction alongside an offset in the
 
 The final equations reproduce Main’s constant at his printed precision. Rebuilding them from Table IV changes it by about 0.0024″ before rounding. For example, the weighted sum of the aberration factors is 113.430 in our sum and 113.510 in the final equations. The cause remains open. Both calculations rely on Main’s earlier reductions of the instrument readings.
 
-**A check for the 1859 book.** The six readings in Table I for June 16 through July 1 total 612.29″ and average 102.05″ to the nearest hundredth. Table II gives 102.85″ for group 96. We retain both figures and leave the published equations unchanged. The next check is to trace those six dates back to the Greenwich volume before testing any revision.
+**Group 96 in 1859.** The six readings in Table I for June 16 through July 1 total 612.29″ and average 102.05″ to the nearest hundredth. Table II gives 102.85″. We traced all six dates to the [Greenwich settings](observatories-1859.md#how-does-mains-table-relate-to-the-greenwich-settings). On June 16 the settings average 99.245″, below Main’s 99.63″. This difference goes in the wrong direction to explain the higher Table II mean. We retain both figures and leave the published equations unchanged.
 
 Main recognized the negative parallax as a warning. [Downing](https://academic.oup.com/mnras/article/42/7/325/989211) revisited 1857–75, and [Poor](https://articles.adsabs.harvard.edu/pdf/1890AJ......9..153P) regrouped observations from 1857–82. [Chandler](https://adsabs.harvard.edu/pdf/1901AJ.....22...57C) used the series to study changes in latitude as Earth’s rotation pole moves. He adopted an aberration constant for that purpose. The three analyses share Greenwich observations with Main.
 
@@ -45,7 +45,7 @@ Other instruments and sites supplied separate determinations. [Böhme and Fricke
 
 ### Start from what each instrument recorded
 
-The principal comparison pairs **Greenwich Transit Circle** observations with the **Paris meridian telescope** for transit times and the **Paris Gambey mural circle** for north polar distances. Compare the same stars where the books overlap. Analyze the Greenwich Reflex Zenith Tube separately. Its γ Draconis series remains useful even if Paris has no matching observations. We have yet to establish the overlap.
+The principal comparison pairs **Greenwich Transit Circle** observations with the **Paris meridian telescope** for transit times and the **Paris Gambey mural circle** for north polar distances. The [first 16 common stars](observatories-1859.md#a-first-check-of-common-stars) include γ Draconis, but the four series overlap for it only in February under the initial name selection. Analyze the Greenwich Reflex Zenith Tube separately.
 
 | Evidence | What could carry an assumed annual displacement into the answer? |
 | --- | --- |

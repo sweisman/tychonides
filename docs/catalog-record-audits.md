@@ -1,12 +1,33 @@
 # Audits of the catalog records
 
-The row counts describe release 1.4.10. The audit accounts below give the release, sample, source checks, corrections, and limits of each review.
+The row counts describe release 1.4.11. The audit accounts below give the release, sample, source checks, corrections, and limits of each review.
 
 [Current state of the log rows](#state-of-the-catalog-rows) · [Tycho’s four logs](#audit-of-the-tycho-log-records) · [Supplementary books and modern collections](#audit-of-the-other-works) · [Release verification](catalog-integrity-audit.md)
 
+## Historical selections in 1.4.11
+
+The [source inventory](historical-acquisitions.md) lists the sections behind
+357,611 new quantities in 128,745 groups. Of the 43 works and volumes reviewed,
+42 contribute records. Brahe’s *Triangulorum praxis* remains a reference for
+mathematical methods. The selections preserve 16,596 expressions awaiting
+numerical interpretation. An exact numerical conversion in the other 341,015
+records can still leave the sign, subject, date or scientific use open.
+
+The [1859 check](observatories-1859.md) links Main’s 78 daily entries to pairs
+of Greenwich settings by star, date and hour. The means on two dates differ
+from Main by more than 0.005″. The catalog preserves the settings and the
+printed results separately. Repeated accounts also occur in Hevelius’s
+[two publications of the 1645 solar eclipse](casebook-historical-tables.md#parallel-accounts-of-the-same-reading).
+The counts include both witnesses.
+
+The coverage comparison found no change to the earlier quantity families.
+The [release checks](data-workflow.md#what-verification-checks) cover the
+database, the CSV and supported conversions. A separate review of the
+remaining passages, diagrams and identifications is still needed.
+
 ## State of the catalog rows
 
-Tycho’s four logs contribute 151,544 quantities to release 1.4.10. Recent
+Tycho’s four logs contribute 151,544 quantities to release 1.4.11. Recent
 identifications include stars and instruments in the meridian tables,
 observing clocks, and the bodies named under changing table headings in
 the azimuth series. The table counts each quantity under its selected interpretation.
