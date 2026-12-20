@@ -2,7 +2,7 @@
 
 Both observatories recorded **Spica** in transit and on the circle in May, June, July, August, November and December. For **γ Draconis**, the four series overlap in February alone. That difference matters when the question is whether the apparent displacement changes with the seasons.
 
-This first inventory uses the [Greenwich and Paris observing books](data-sources.md#greenwich-and-paris-stellar-observations-for-1859) and [Main’s memoir](https://articles.adsabs.harvard.edu/pdf/1861MmRAS..29..169M). The records are available in [catalog 1.4.11](../resources/catalog/README.md#download).
+This first inventory uses the [Greenwich and Paris observing books](data-sources.md#greenwich-and-paris-stellar-observations-for-1859) and [Main’s memoir](https://articles.adsabs.harvard.edu/pdf/1861MmRAS..29..169M). The records are available in [catalog 1.4.12](../resources/catalog/README.md#download).
 
 ## A first check of common stars
 
@@ -47,11 +47,13 @@ June 16 starts group 96. The six Table I entries total 612.29″, giving 102.05�
 | Source | Quantities | Exact numerical values | Expressions awaiting interpretation |
 | --- | ---: | ---: | ---: |
 | Main, 1859 entries and calculation context | 366 | 366 | 0 |
-| Greenwich | 143,905 | 135,320 | 8,585 |
+| Greenwich | 144,163 | 135,638 | 8,525 |
 | Paris XV | 88,800 | 86,302 | 2,498 |
-| **Total** | **233,071** | **221,988** | **11,083** |
+| **Total** | **233,329** | **222,306** | **11,023** |
 
-Each quantity represents one printed field or compound reading. The counts include instrument checks, correction terms, earlier steps and published results of the same calculation. The 38,310 groups include calibration and reduction rows. Neither count measures independent observations. An exact conversion of a value in its printed unit gives no assurance about observing error.
+Each quantity represents one printed field or compound reading. The counts include instrument checks, correction terms, earlier steps and published results of the same calculation. The 38,564 groups include calibration and reduction rows. Neither count measures independent observations. An exact conversion of a value in its printed unit gives no assurance about observing error.
+
+Greenwich section A, column 19, contributes 170 adopted clock errors at 0h, 87 daily rates and one separate editorial proposal. A clock correction can apply to several transits. The [source checks](catalog-record-audits.md#historical-selections-in-1412) also establish numerical values for six apparent right ascensions of Polaris and 55 north polar distances. These interpretations leave the counts of stellar observations unchanged.
 
 Greenwich uses a centered decimal point and the Paris registers use a comma. A missing degree or hour, uncertain sign or qualified numeral can prevent conversion. The original expression remains available. The Paris [errata on p. 367](https://www.persee.fr/issue/aopo_2022-8635_1861_num_15_1) supply six numerical corrections or additions and one instruction to delete a collimation entry. The original fields remain separate. No earlier Greenwich observing year enters the sample. Main’s eight-year solution supplies historical context only.
 

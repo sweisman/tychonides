@@ -2,7 +2,7 @@
 
 Riccioli wanted observers to specify how they found the magnitude of an eclipse. In [*Almagestum Novum* I](https://arsastronomica.com/works/giovanni-battista-riccioli-almagestum-novum-tomus-primus-pars-prior/), book V, chapter XV, problem I, he distinguishes an estimate of width from a measurement of the chord between the horns. **A sixth of the Moon’s rim can correspond to just over one digit of width and less than 4% of its area.** That result uses Kepler’s example of a shadow three times the Moon’s diameter.
 
-[See the disk diagram and the twelve-point report for Rome](sky-research.md#a-digit-measures-a-diameter) · [Check all 14 records classified as readings](figures/eclipse-digits-reports.csv)
+[See the disk diagram and the twelve-point report for Rome](sky-research.md#a-digit-measures-a-diameter) · [Check the 13 summaries in Tycho’s table and Riccioli’s report for Rome](figures/eclipse-digits-reports.csv)
 
 ## From a missing arc to a width
 

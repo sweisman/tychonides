@@ -1,5 +1,22 @@
 # Catalog releases
 
+## 1.4.12
+
+The catalog adds **283,759 quantities in 87,139 groups** across 39
+[historical sources](docs/historical-acquisitions.md). The largest additions
+come from Clavius’s mathematical tables, Hevelius’s *Cometographia* and
+Part 2 of Riccioli’s *Almagestum Novum* I.
+
+The [1859 selection](docs/observatories-1859.md) gains 258 Greenwich clock
+entries. A check of 65 readings against the printed registers supports 61
+new numerical interpretations. Four expressions in that sample remain
+unresolved. The printed figures are unchanged.
+
+The release contains **1,352,843 quantities and 331,856 source groups**.
+Schema 7 is unchanged. The eclipse diameter example now selects its original
+14 reports by source passage.
+[Checks and limits](docs/catalog-record-audits.md#historical-selections-in-1412)
+
 ## 1.4.11
 
 The catalog adds 357,611 quantities in 128,745 groups from [42 historical

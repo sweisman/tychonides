@@ -61,12 +61,12 @@ parallax corrections remain dependencies of reduced coordinate products.
 | Ursus, [*Fundamentum Astronomicum*](https://arsastronomica.com/works/nicolaus-reimers-ursus-fundamentum-astronomicum/) (1588) | Geometry, reductions and planetary theory | [43 quantities](historical-books-ingestion.md) |
 | Riccioli, [*Astronomia Reformata*](https://arsastronomica.com/works/giovanni-battista-riccioli-astronomia-reformata/) (1665) | Collected observations, numerical theories, refraction and parallax | [114,145 quantities](historical-books-ingestion.md) |
 | Riccioli, [*Almagestum Novum*](https://arsastronomica.com/works/giovanni-battista-riccioli-almagestum-novum-tomus-primus-pars-prior/) (1651), supplied tome-I edition | Observations, astronomical tables and numerical model evidence | [35,791 quantities](historical-books-ingestion.md) |
-| [Greenwich, Paris and Main](observatories-1859.md) | Stellar registers for 1859, calibration, reductions and calculation of aberration | [233,071 quantities](historical-acquisitions.md#greenwich-and-paris-in-1859) |
-| [39 further selections including Hevelius and Brahe](historical-acquisitions.md) | Observing journals, instrument divisions, stellar and planetary tables, calendars and worked examples | [124,540 quantities](#historical-works-under-review) |
+| [Greenwich, Paris and Main](observatories-1859.md) | Stellar registers for 1859, calibration, reductions and calculation of aberration | [233,329 quantities](historical-acquisitions.md#greenwich-and-paris-in-1859) |
+| [39 further selections including Hevelius, Brahe and Clavius](historical-acquisitions.md) | Observing journals, instrument divisions, stellar and planetary tables, calendars and worked examples | [408,041 quantities](#historical-works-under-review) |
 
-The supplementary works contribute 660,738 quantities. The
+The supplementary works contribute 944,497 quantities. The
 [first seven books](historical-books-ingestion.md) contribute 303,127 and
-the [42 later additions](historical-acquisitions.md) contribute 357,611.
+the [42 later additions](historical-acquisitions.md) contribute 641,370.
 The two inventories distinguish quantity rows, contextual annotations and
 unresolved cases.
 The [book source guide](sources.md) links editions, PDFs and original witnesses.
@@ -134,7 +134,7 @@ bodies also captured comparison readings, clock and instrument entries,
 correction and reduction material, and separate notes about observing
 circumstances. [Editions and printed witnesses](sources.md)
 
-| Opera Omnia volume | Added in the 1.3.0 intake | Quantities in 1.4.11 |
+| Opera Omnia volume | Added in the 1.3.0 intake | Quantities in 1.4.12 |
 | --- | ---: | ---: |
 | X | 11,737 | 32,896 |
 | XI | 14,807 | 40,148 |
@@ -157,7 +157,7 @@ printed page citations.
 
 #### Interpretation review
 
-[Release 1.4.11](../resources/catalog/README.md#download) contains **1,069,084 quantities**. The review
+[Release 1.4.12](../resources/catalog/README.md#download) contains **1,352,843 quantities**. The review
 made for release 1.3.1 classifies 8,341 of the initially unresolved entries and establishes exact
 values for another 14,234 whose uses remain open. It also recovers the complete
 expressions for three earlier readings while preserving their original
@@ -238,7 +238,7 @@ findings and analysis questions are described in the [evidence guide](historical
 | Further works by Tycho, including cited material in *Opera Omnia* V and VIII | Mars commentary, calculations, correspondence and supplementary observations | Identify editions and cited passages; establish relationships to the logs. |
 | Hevelius and other Ars Astronomica authors | Historical observations, reductions and supporting tables | Continue the [review of the 43 volumes and shorter works](#historical-works-under-review). |
 | Origanus, daily ephemeris volumes beyond the ingested *Introductio* | Dated predictions and supporting tables | Identify the volumes and years actually available; keep predictions distinct from observations. |
-| Riccioli, *Almagestum Novum*, Tome I, Part 2 | Additional observations, tables and theories | Three comet tables are in the catalog. Check the attribution of the remaining material. |
+| Riccioli, *Almagestum Novum*, Tome I, Part 2 | Additional observations, tables and theories | The selection includes comet tables, distances and parallax calculations. Attribution remains open for some passages. |
 | Mästlin’s ephemerides and other external tables cited in the logs | Historical prediction and reduction inputs | Identify the cited editions and tables; references alone do not establish their numerical contents. |
 | Lalande’s publication of the 1593 Mars observations, *Mémoires de l’Académie* (1757), p.411 ff. | An additional publication witness to Tycho’s observations | Locate the published pages and establish their relationship to Bartholin’s copy. [Citation context](historical-findings.md#earlier-mars-editions-and-manuscript-witnesses). |
 | Additional Copenhagen, Paris and Vienna manuscript witnesses described by Dreyer | Observing entries, copies, variants and calculations absent from other witnesses | Identify the manuscripts and accessible scans; define a bounded selection. |
@@ -249,18 +249,18 @@ The [inventory by source](historical-acquisitions.md) covers 43
 works and volumes. Of these, 42 supply numerical selections. Brahe’s
 *Triangulorum praxis* supplies mathematical methods. The [1859 registers](observatories-1859.md)
 alone supply the new observations for the annual aberration study.
-The table gives the selections available in release 1.4.11.
+The table gives the selections available in release 1.4.12.
 
 | Selection | Material represented | Quantities | Awaiting numerical interpretation |
 | --- | --- | ---: | ---: |
-| Main, Greenwich and Paris XV | The 1859 stellar registers, instrument checks, reductions and Main’s calculation | 233,071 | 11,083 |
-| Hevelius, *Machina Coelestis* I and II | Instrument divisions, clock readings, angles, eclipse phases and stellar separations | 100,362 | 5,010 |
-| Brahe and Gassendi | Stellar tables, comet positions, lunar and planetary calculations and instrument geometry | 1,765 | 155 |
-| Scheiner, Wendelen, Riccioli, Gassendi and Röslin | Solar flattening, obliquity, historical periods and comet tables attributed to Brahe | 898 | 59 |
-| Scheiner, Hevelius and Wendelen | Solar geometry, the 1645 eclipse at Danzig, parallax calculations and geographical coordinates | 3,045 | 5 |
-| Medieval observing and computing traditions | Solstitial distances, stellar positions, calendar tables and planetary motion | 777 | 121 |
-| Clavius and other mathematical and astronomical works | Numerical tables, navigation, sundials and worked examples | 17,693 | 163 |
-| **Total** | **Selected material** | **357,611** | **16,596** |
+| Main, Greenwich and Paris XV | The 1859 stellar registers, instrument checks, reductions and Main’s calculation | 233,329 | 11,023 |
+| Hevelius, *Machina Coelestis* I and II | Instrument divisions, clock readings, angles, eclipse phases and stellar separations | 106,102 | 2,454 |
+| Brahe and Gassendi | Stellar tables, comet positions, lunar and planetary calculations and instrument geometry | 8,410 | 1,668 |
+| Scheiner, Wendelen, Riccioli, Gassendi and Röslin | Solar flattening, obliquity, historical periods, comet tables, astronomical distances and parallax | 18,084 | 5,494 |
+| Scheiner, Hevelius and Wendelen | Solar geometry, the 1645 eclipse at Danzig, comet tables, parallax calculations and geographical coordinates | 49,501 | 12,407 |
+| Medieval observing and computing traditions | Solstitial distances, stellar positions, calendar tables and planetary motion | 8,553 | 3,186 |
+| Clavius and other mathematical and astronomical works | Numerical tables, navigation, sundials and worked examples | 217,391 | 30,850 |
+| **Total** | **Selected material** | **641,370** | **67,082** |
 
 Each count includes separate steps in calculations, repeated publications
 and corrections. A field that cannot yet be converted keeps its source

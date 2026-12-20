@@ -40,7 +40,7 @@ comparable longitudes decrease by either 1′ or 1½′.
 
 ## Available now
 
-Release 1.4.11 contains **1,069,084 quantities** from Tycho’s four observing logs, 49 other historical works and volumes, and modern optical observations. The [1859 Greenwich and Paris registers](docs/observatories-1859.md) are now searchable. Download the SQLite database to follow relationships between readings or the CSV for one row per quantity. [Catalog](resources/catalog/) · [Search the catalog](resources/catalog/search.html) · [Sources and coverage](docs/data-sources.md)
+Release 1.4.12 contains **1,352,843 quantities** from Tycho’s four observing logs, 49 other historical works and volumes, and modern optical observations. The [1859 observing registers](docs/observatories-1859.md) include the clock corrections used at Greenwich. Download the SQLite database to follow relationships between readings or the CSV for one row per quantity. [Catalog](resources/catalog/) · [Search the catalog](resources/catalog/search.html) · [Sources and coverage](docs/data-sources.md)
 
 ### Explore the studies
 

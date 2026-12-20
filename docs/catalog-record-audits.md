@@ -1,8 +1,55 @@
 # Audits of the catalog records
 
-The row counts describe release 1.4.11. The audit accounts below give the release, sample, source checks, corrections, and limits of each review.
+The row counts describe release 1.4.12. The audit accounts below give the release, sample, source checks, corrections, and limits of each review.
 
 [Current state of the log rows](#state-of-the-catalog-rows) · [Tycho’s four logs](#audit-of-the-tycho-log-records) · [Supplementary books and modern collections](#audit-of-the-other-works) · [Release verification](catalog-integrity-audit.md)
+
+## Historical selections in 1.4.12
+
+This release adds **283,759 quantities in 87,139 groups** across 39
+sources already represented in the catalog. The five volumes of Clavius’s
+*Opera Mathematica* account for 180,550 additions, Hevelius’s *Cometographia*
+for 34,170 and Part 2 of Riccioli’s *Almagestum Novum* I for 16,102.
+
+Across releases 1.4.11 and 1.4.12 the [43 works and volumes](historical-acquisitions.md)
+supply 641,370 quantities in 215,884 groups. Of these quantities, 574,288
+have exact numerical conversions and 67,082 preserve expressions awaiting
+interpretation. The counts include intermediate calculations, corrections
+and repeated accounts. An exact conversion can still have an uncertain
+date, attribution or role.
+
+### The 1859 registers
+
+The [1859 selection](observatories-1859.md#what-the-counts-include) gains
+258 entries in Greenwich section A, column 19. The adopted clock errors
+and rates remain separate from an editorial proposal.
+
+All 65 readings checked against 25 scanned pages of the Greenwich and Paris
+registers agreed with the printed figures. This comparison covered the
+flagged passages only. The following decisions concern interpretation.
+
+- **Greenwich A, p. 144.** The May 12 panel supplies the hour for six
+  apparent right ascensions of Polaris. The catalog retains the printed
+  seconds even where they exceed 60.
+- **Greenwich B, pp. 164–194.** Sixteen north polar distances give every
+  component. Another 39 take their leading fields from a full reading in
+  the same panel for the same star and observing mode. Three negative signs
+  apply to the whole magnitude. Carrying one minute and subtracting 60
+  seconds gives the same exact total as summing the printed components.
+  The printed dates for η¹ Cassiopeiæ and 36 Draconis remain distinct from
+  proposed corrections.
+- **Four expressions remain unresolved in this sample.** Greenwich D, p. 3
+  gives only 66·50 for γ¹ Andromedæ S.P. in the direct column. The adjacent
+  entry does not establish the missing fields. In the Paris Gambey circle
+  tables on pp. 176, 180 and 272, the refraction and two polar distances
+  lack a secure rule for interpreting the figures.
+
+### Numbers in prose
+
+A separate review examined 2,740 numbers in 1,603 passages from Clavius
+and Riccioli. The context identified the purpose of 1,438 of them,
+including citations, calendar examples and table references. The remaining 1,302 lack a secure
+classification. This review added no measurements.
 
 ## Historical selections in 1.4.11
 
@@ -27,7 +74,7 @@ remaining passages, diagrams and identifications is still needed.
 
 ## State of the catalog rows
 
-Tycho’s four logs contribute 151,544 quantities to release 1.4.11. Recent
+Tycho’s four logs contribute 151,544 quantities to release 1.4.12. Recent
 identifications include stars and instruments in the meridian tables,
 observing clocks, and the bodies named under changing table headings in
 the azimuth series. The table counts each quantity under its selected interpretation.

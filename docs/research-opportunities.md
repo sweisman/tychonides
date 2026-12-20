@@ -20,7 +20,7 @@ The [current priorities](status.md#next-up) favor questions where a specific add
 
 ### Reading the evidence
 
-The survey covers the four [observing volumes X–XIII](sources.md#thesaurus-observationum), the [other historical editions](data-sources.md#ingested-historical-sources) and the [modern programs](data-sources.md#modern-observing-programs). Riccioli’s *Almagestum Novum* II supplies arguments and comparisons in prose. Only the [selected part of volume I](data-sources.md#planned-ingestions) contributes catalog quantities. The linked studies give the passages, units, selection rules, calculations and numerical downloads.
+The survey covers the four [observing volumes X–XIII](sources.md#thesaurus-observationum), the [other historical editions](data-sources.md#ingested-historical-sources) and the [modern programs](data-sources.md#modern-observing-programs). Riccioli’s *Almagestum Novum* II supplies arguments and comparisons in prose. The catalog includes numerical selections from [both parts of volume I](data-sources.md#ingested-historical-sources), including comet and parallax tables in Part 2. The linked studies give the passages, units, selection rules, calculations and numerical downloads.
 
 ## Can one reading check another?
 

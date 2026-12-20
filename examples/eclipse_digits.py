@@ -48,11 +48,15 @@ SOLAR = {
 
 
 def reports(db):
+    """Compare the Progymnasmata summaries and Riccioli's account of Rome."""
     items = []
     for uid, src, body, page, value, meta in db.execute(
         """SELECT c.id,c.source_id,c.subject,c.printed_page,c.value_exact,q.scientific_metadata_json
         FROM catalogue c JOIN quantities q USING(id)
-        WHERE c.quantity='eclipse_extent' AND c.role='recorded_reading' ORDER BY c.id"""
+        WHERE c.quantity='eclipse_extent' AND c.role='recorded_reading'
+          AND ((c.source_id='brahe-progymnasmata-erara' AND c.printed_page=2)
+            OR (c.source_id='riccioli-almagestum-novum-t1' AND c.printed_page=367))
+        ORDER BY c.id"""
     ):
         if src == "brahe-progymnasmata-erara":
             [context] = json.loads(meta)["source_date_claim_ids"]
@@ -70,15 +74,13 @@ def reports(db):
                     "Lunar summary",
                     "Method unspecified, see eclipse-shadow comparison",
                 )
-        elif src == "riccioli-almagestum-novum-t1" and page == 367:
+        else:
             when, loc, kind, note = (
                 "0017-02-15",
                 "AN I, chapter XX item 5",
                 "Attribution disputed",
                 "Riccioli attributes to calculation",
             )
-        else:
-            raise ValueError(uid)
         items.append(
             dict(
                 id=uid,

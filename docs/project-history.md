@@ -4,6 +4,7 @@ Dated publications and revisions to the studies, explorers, and catalog, most re
 
 | Date | Result |
 | --- | --- |
+| December 20, 2026 | [Catalog 1.4.12](catalog-record-audits.md#historical-selections-in-1412) adds 283,759 quantities across 39 sources. The [1859 registers](observatories-1859.md) now include Greenwich transit clock corrections and exact conversions for 61 previously unresolved readings. |
 | December 20, 2026 | [Catalog 1.4.11](catalog-record-audits.md#historical-selections-in-1411) adds 357,611 quantities from 42 works and volumes. The [1859 comparison](observatories-1859.md) matches Main’s 78 entries to Greenwich settings and finds six months of transit and circle coverage for Spica at both observatories. |
 | December 13, 2026 | [The full stellar comparison](stellar-crosswalk.md) follows 1,470 entries. [Dated lunar curves](lunar-withdrawal.md) and [eclipse visibility](eclipse-return.md) compare calculated events with printed reports. The [survey](research-opportunities.md) distinguishes comparisons, trials and missing evidence across 43 questions. |
 | December 13, 2026 | New tests follow [Jupiter’s motion into 1596](jupiter-orb.md), [clock corrections](instrument-runs.md), [satellite rates and apparent diameters](satellite-rates.md), [eclipse digits](eclipse-digits.md), [Bologna table arguments](bologna-arguments.md), [Augsburg’s new star](new-star-precision.md) and [modern meridian positions](modern-followup.md). |

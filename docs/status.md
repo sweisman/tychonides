@@ -1,6 +1,6 @@
 # Project status
 
-Catalog 1.4.11 contains 1,069,084 quantities. It adds the 1859 Greenwich and Paris registers, Main’s calculations and [selections from 39 other works and volumes](historical-acquisitions.md). [Search or download the catalog](../resources/catalog/) · [What changed](catalog-record-audits.md#historical-selections-in-1411)
+Catalog 1.4.12 contains 1,352,843 quantities. It expands the [historical selections](historical-acquisitions.md) and adds [Greenwich transit clock corrections for 1859](observatories-1859.md). The readings and reductions remain distinct. [Search or download the catalog](../resources/catalog/) · [What changed](catalog-record-audits.md#historical-selections-in-1412)
 
 The [43 research questions](research-opportunities.md) now have 18 direct comparisons, 19 trials under stated assumptions and six limits. For example, [Riccioli’s stellar table](stellar-crosswalk.md) can be tested across 1,470 entries. [His March 23 solar prediction](bologna-arguments.md) still lacks a worksheet.
 
