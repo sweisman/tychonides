@@ -47,6 +47,9 @@ eligibility. The [research plan](docs/research-plan.md) defines future work.
   Require evidence for inherited units, signs, dates, and context. Keep readings,
   reductions, predictions, and corrections distinct. Never choose a source
   match by numerical agreement or infer a reading from expected motion.
+- Check each source's notation before parsing a centered dot (`·`). It can
+  mark a decimal fraction within a unit or separate fields. Preserve the
+  original expression and leave ambiguous uses unresolved.
 - Follow the [ingestion strategy](docs/ingestion-strategy.md) and its proportional
   verification rules. Use focused checks for changed logic and the shared release
   checks for exports. Report verified totals from manifests and checkpoints.
