@@ -25,6 +25,8 @@ The [catalog download](../resources/catalog/README.md#download) includes these s
 
 ## Hevelius’s instruments and observing records
 
+The [Mars and Venus comparison](hevelius-parallax.md) uses Book II to check the circumstances of the Book III observations and Book IV to measure repeatability.
+
 | Source | Selection and limits | Quantities | Unresolved values |
 | --- | --- | ---: | ---: |
 | [Hevelius, *Machina Coelestis* I](https://archive.org/details/Machinacoelesti1Heve) | Scale divisions, instrument dimensions, worked examples and printed corrections for the octants, sextants and other instruments. | 2,169 | 207 |

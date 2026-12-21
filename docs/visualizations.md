@@ -50,6 +50,7 @@ The [explorer guide](explorer-guide.md) explains controls, scales and downloads.
 | [What shift could the winter of 1582–83 reveal?](mars-parallax-1583.md) | [Star distances](figures/mars-parallax-1583.png) |
 | [What did the two nights in 1587 add?](mars-parallax-1587.md) | [Star distances](figures/mars-parallax-1587.png) |
 | [What size of signal could each campaign detect?](planetary-parallax-recovery.md) | [Recovery curves](figures/planetary-parallax-recovery.png) |
+| [Could Hevelius repeat Tycho’s tests of Mars and Venus?](hevelius-parallax.md) | [Two nights with Venus, one evening with Mars and detection curves for both observers](figures/hevelius-parallax.png) · [Individual readings](figures/hevelius-parallax-design.csv) |
 | [How does instrument choice affect the Venus result?](venus-parallax-recovery-1590.md) | [Eleven afternoons](figures/venus-1590-parallax-recovery.png) |
 | [Why did Venus and Jupiter draw apart at dawn?](venus-jupiter-dawn-1590.md) | [Six sights](figures/venus-1590-jupiter-dawn.png) |
 | [Where did the printed tables put each planet?](printed-predictions.md) | [Planet by planet](figures/printed-predictions.png) |

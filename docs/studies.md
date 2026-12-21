@@ -6,6 +6,7 @@ Browse by subject to see how the recorded observations bear on each historical q
 
 ## Mars
 
+- **Could Hevelius repeat Tycho’s parallax test?** On the longest evening at Danzig, the two comparison stars imply opposite signs. [Mars and Venus in Hevelius’s journals](hevelius-parallax.md) · [Detection limits for both observers](hevelius-parallax.md#what-could-each-campaign-detect)
 - **How far away was Mars?** Tycho measured Mars against the same stars at different hours to look for diurnal parallax. The first campaign spans nine nights around the December 1582 opposition and includes the January 17 alignment. The second covers two nights at the 1587 opposition. Each analysis uses the stars and clocks recorded for that campaign. <a id="the-parallax-of-mars-in-1582-and-1583"></a>[1582–83 observations](mars-parallax-1583.md) · <a id="the-parallax-of-mars-in-1587"></a>[1587 observations](mars-parallax-1587.md) · [What size of shift could each campaign detect?](planetary-parallax-recovery.md)
 - **How did Tycho calculate the shift?** Two worksheets preserve six reductions using his adopted motion and distance. In the explorer, follow a star from evening to dawn and see how the result changes with the clock, Mars’s own motion, and refraction. [December and January worksheets](mars-parallax-worksheets.md) · [Mars parallax explorer](mars-explorer.html?view=parallax)
 - **Did two observatories measure the same star distances?** Bürgi at Kassel and Tycho at Uraniborg observed Mars against the same stars on seven nights in 1593 and 1595. <a id="mars-from-kassel-and-from-uraniborg"></a>[Kassel and Uraniborg](mars-kassel.md)
@@ -15,6 +16,7 @@ Browse by subject to see how the recorded observations bear on each historical q
 
 ## Venus and Mercury
 
+- **How much did the evening clock matter?** Hevelius’s two meridian heights and fourteen evening readings show how a minute of time affects the distance inferred for Venus. [Venus at Danzig](hevelius-parallax.md#venus-in-1660-and-1662)
 - **How close did Mercury come to Jupiter?** Riccioli gives both a sight and a calculation for March 3, 1643. [The two arcs](planetary-checks.md) · [Using Arcturus to check Mercury](observing-checks.md#could-arcturus-calibrate-mercury)
 - **Did Venus shift between the meridian and the western sky in March 1590?** Seven afternoons have complete pairs in Tycho’s recap. Four more can be reconstructed from the daily logs. [Seven recap pairs](venus-nightly-1590.md) · [March 27–30 in the logs](venus-four-nights-1590.md) · [Eleven-afternoon explorer](venus-explorer.html)
 - **How small a Venus parallax could those readings reveal?** The fixed stars provide independent checks on the rings before and after adjustment. The eleven-afternoon study tests how instrument choice and calibration affect the detectable shift. [Stellar calibration](venus-stellar-calibration-1590.md) · [Parallax detection limits](venus-parallax-recovery-1590.md)

@@ -8,6 +8,7 @@ The numbers keep each question in the same place in the survey. A **comparison**
 
 ## Where to start
 
+- **Tycho’s stellar distances at Danzig.** The [planetary replication](hevelius-parallax.md) found short Mars intervals and clock-sensitive Venus heights. [Hevelius’s own comparison](hevelius-parallax.md#which-claims-to-test-next) gives a stronger test. Trace the 557 entries labeled as Tycho observations or letters to their original pairs and keep the distances calculated from his coordinates separate.
 - **Two observatories.** Do [the 1859 predictions between Greenwich and Paris](annual-motion-1859.md#could-one-observatory-predict-the-other) survive when the printed clock groups, changes of minute and rates replace the assumption of a common zero for each observer and instrument position on a date?
 - **An entire catalog.** [Explore 1,470 stellar entries](figures/crosswalk-catalogs.html) and check how a correction inferred from other stars changes the result.
 - **A prediction.** [Compare 1596 with six earlier years](jupiter-orb.md) or [follow a lunar landmark](figures/withdrawal-curves.html) through a month of observations.

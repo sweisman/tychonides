@@ -18,6 +18,18 @@ interpretation. The counts include intermediate calculations, corrections
 and repeated accounts. An exact conversion can still have an uncertain
 date, attribution or role.
 
+### Venus in Hevelius’s two journals
+
+In [*Machina Coelestis* II](https://arsastronomica.com/works/johannes-hevelius-machina-coelestis-pars-posterior/),
+Book II, pp. 275–277, 34 Venus angles on November 10 and 19 on November 13
+inherit 1659 in the catalog. The headings on pp. 275 and 277 give 1660.
+The weekdays and Book III, pp. 196–198, also support 1660. The
+[parallax study](hevelius-parallax.md#what-the-journals-preserve) uses that
+year to compare the two accounts and fits only the Book III readings.
+The two accounts of November 27, 1672 also differ by 20″ on the first
+Mars–Markab distance (Book II, p. 618 and Book III, p. 183). Both values
+remain alternatives. Catalog 1.4.12 is unchanged.
+
 ### The 1859 registers
 
 The [1859 selection](observatories-1859.md#what-the-counts-include) gains

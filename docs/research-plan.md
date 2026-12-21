@@ -31,6 +31,15 @@ assumptions and uncertainty, without passing judgment on the author or model.
 | Measure what a campaign could resolve | Quantify false positives, bias, uncertainty coverage and sensitivity to competing explanations, following the [Mars and Venus experiments](planetary-parallax-recovery.md). A useful upper bound can complete the investigation. |
 | Let readers inspect the calculation | A selected figure point must resolve to the same observation, interpretation and numerical result as the analysis export. [Visualization criteria](visualization-plan.md) |
 
+### Independent repetitions of Tycho’s measurements
+
+The [Danzig comparison](hevelius-parallax.md) repeats the same-star Mars test
+and the meridian-to-evening Venus test at Hevelius’s epochs. The longest
+Mars intervals share a cloud warning. The Venus heights require a stable
+clock and relative calibration of two quadrants. The [next comparisons](hevelius-parallax.md#which-claims-to-test-next)
+begin with Book IV’s explicit distinction between observed stellar distances
+and distances calculated from Tycho’s coordinates.
+
 ### Annual stellar aberration in 1859
 
 Can Greenwich and Paris each recover the constant of annual aberration from

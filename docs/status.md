@@ -6,6 +6,12 @@ The [43 research questions](research-opportunities.md) now have 18 direct compar
 
 ## Next up
 
+**Which of Tycho’s stellar distances did Hevelius repeat?** Start with the
+[observations and letters identified in Book IV](hevelius-parallax.md#which-claims-to-test-next).
+Hevelius distinguishes those sources from distances calculated using Tycho’s
+coordinates. That distinction makes an independent check possible without the
+planetary motion and clock assumptions that limit the [Mars and Venus tests](hevelius-parallax.md).
+
 **How stable were the 1859 clocks between transits?** The
 [three-star comparison](annual-motion-1859.md#what-if-the-clock-changes-between-the-stars)
 allows a different steady drift each day. Recover the printed clock groups

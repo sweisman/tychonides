@@ -1,5 +1,7 @@
 # What planetary parallax could Tycho’s observations detect?
 
+[The same experiment at Danzig](hevelius-parallax.md#what-could-each-campaign-detect) applies these error assumptions to Hevelius’s Mars and Venus observations and tests them against stellar repeats and clock corrections.
+
 Tycho followed Mars against the same stars through the night and compared Venus near the meridian with Venus low in the west. How large a shift could those observations reveal? With a 60″ random error per reading and a 30″ error shared by readings made with the same setup, the Mars campaigns reach an 80% chance of detecting **65″** of horizontal parallax in 1582–83 and **119″** in 1587. Venus needs about **666″** even if the evening and meridian zero points are known. These are results of injecting signals at the recorded observing times. The observed Mars fits and the two Venus instruments’ readings are available separately. [Mars in 1582–83](mars-parallax-1583.md) · [Mars in 1587](mars-parallax-1587.md) · [Venus in 1590](mercury-venus-parallax.md)
 
 | Observing series | Data used | Parallax for 80% detection | Zero-signal false positives | 95% interval coverage | Detected at the dated DE441 signal | Detected at the historical reference scale |
