@@ -44,6 +44,8 @@ Release 1.4.12 contains **1,352,843 quantities** from Tycho’s four observing l
 
 ### Explore the studies
 
+Could Greenwich and Paris detect [annual stellar aberration in 1859](docs/annual-motion-1859.md) without assuming it when setting their clocks? Follow Spica through the reductions and see what changes when observers measure the separation between two stars.
+
 Open the [observation atlas](docs/atlas.html) to follow a comet, turn the wheel of Ursus or inspect a star catalog entry by entry. The [Mars](docs/mars-explorer.html?view=parallax) and [Venus](docs/venus-explorer.html) explorers let you change assumptions about instruments and refraction.
 
 Why did two observers disagree about [the tilt of the ecliptic](docs/observing-checks.md)? How did Tycho describe [the fading star of 1572](docs/sky-research.md#a-visual-history-of-the-star-of-1572)? How much could a small change of scale alter [a modern distance to Mars](docs/modern-research.md)?

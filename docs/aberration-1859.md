@@ -1,6 +1,6 @@
 # Can Greenwich and Paris measure annual stellar aberration independently?
 
-**The first comparison uses the 1859 observing books.** The [inventory of common stars and instrument settings](observatories-1859.md) connects Robert Main’s published calculation to the Greenwich observations. Independent estimates from the two observatories still require a check of the calibration on each observing date.
+**The first comparison uses the 1859 observing books.** The [inventory of common stars and instrument settings](observatories-1859.md) connects Robert Main’s published calculation to the Greenwich observations. The [1859 results](annual-motion-1859.md) trace the calibrations and test whether a scale measured at one site predicts changes in stellar separations at the other.
 
 Main wanted to know why observations of γ Draconis gave a smaller annual displacement than other astronomers found. The star passes almost overhead at Greenwich. By measuring its distance north of the zenith throughout the year, he could look for a small change without looking through much atmosphere. A difficulty remains even with an excellent instrument. A seasonal change in its zero point can trace almost exactly the same curve for one star.
 
@@ -42,6 +42,8 @@ Main recognized the negative parallax as a warning. [Downing](https://academic.o
 Other instruments and sites supplied separate determinations. [Böhme and Fricke, Table IX](https://doi.org/10.1017/S0074180900105017), list 20.489″ from Greenwich in 1911–36 and 20.511″ from Paris in 1956–61. Our question concerns what the two sites could establish **in the same year**, with the instruments and reference stars they used then.
 
 ## The two-observatory test
+
+This is the original design. The [first fits and the repeated-pair comparison](annual-motion-1859.md#the-first-fit-and-why-it-needed-a-second-test) describe where the observations required changes and which uncertainties remain.
 
 ### Start from what each instrument recorded
 

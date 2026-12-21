@@ -99,6 +99,7 @@ The [explorer guide](explorer-guide.md) explains controls, scales and downloads.
 | [What could an observer measure at the meridian?](meridian-stars.md) | [Stellar altitudes](figures/meridian-stars.png) |
 | [How closely did the measured star distances agree?](star-distances.md) | [Changes by pair](figures/star-distances.png) |
 | [Can one star distinguish aberration from an annual change in the instrument zero?](aberration-1859.md) | [Two predictions for Main’s 18 groups in 1859](figures/main-1859.png) |
+| [Can Greenwich and Paris predict each other’s changes in stellar separation?](annual-motion-1859.md) | [Four estimates and prediction errors](figures/annual-motion-1859.png) · [Values and intervals](figures/annual-motion-1859.csv) |
 | [What happens to the inferred annual shift under different calibrations?](stellar-aberration.md) | [Six assumptions](figures/stellar-aberration.png) |
 | [How did Tycho allow for refraction?](refraction-tables.md) | [Three tables](figures/refraction-tables.png) |
 | [How did the observers compare the Sun with stars at similar heights?](refraction-diaries.md) | [Nine solar sights](figures/refraction-diary-comparison.png) |

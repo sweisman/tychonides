@@ -275,7 +275,7 @@ explains how to distinguish repeated publications from independent evidence.
 
 ### Greenwich and Paris stellar observations for 1859
 
-The [annual aberration study](aberration-1859.md) uses **1859 at both
+The [annual aberration study](annual-motion-1859.md) uses **1859 at both
 observatories**. The [published selection](observatories-1859.md) includes
 Main’s 1859 entries, Greenwich and Paris XV. Paris XII and the 1859 rows in
 Paris XVI remain separate prospects. The [Greenwich volume index](https://www.royalobservatorygreenwich.org/articles.php?article=932)

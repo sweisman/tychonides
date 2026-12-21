@@ -57,7 +57,7 @@ Greenwich section A, column 19, contributes 170 adopted clock errors at 0h, 87 d
 
 Greenwich uses a centered decimal point and the Paris registers use a comma. A missing degree or hour, uncertain sign or qualified numeral can prevent conversion. The original expression remains available. The Paris [errata on p. 367](https://www.persee.fr/issue/aopo_2022-8635_1861_num_15_1) supply six numerical corrections or additions and one instruction to delete a collimation entry. The original fields remain separate. No earlier Greenwich observing year enters the sample. Main’s eight-year solution supplies historical context only.
 
-The next check is to trace the clock stars and circle zero points for the same observing sessions. Spica’s six months make a useful starting point for following those dependencies. The [two-observatory test](aberration-1859.md#the-two-observatory-test) also needs stars with different predicted displacements, a wider identification review and an explicit treatment of shared calibration.
+The [1859 study](annual-motion-1859.md) follows group 96 through Main’s equations and traces [Spica’s contributions to the clock and circle calibrations](annual-motion-1859.md#why-spica-is-a-difficult-test). It uses changes in the separation of pairs of stars to cancel a common zero within each observing session.
 
 ## Reproduce the checks
 

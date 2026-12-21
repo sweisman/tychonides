@@ -6,11 +6,11 @@ The [43 research questions](research-opportunities.md) now have 18 direct compar
 
 ## Next up
 
-**Can Greenwich and Paris measure annual aberration independently?** The
-[check of Robert Main’s calculation](aberration-1859.md) shows why one star
-alone leaves a seasonal ambiguity. The [1859 inventory](observatories-1859.md)
-finds six months of overlapping coverage for Spica. Trace the clock and
-circle calibrations on those dates before testing predictions on other stars.
+**How stable were the 1859 clocks between transits?** The
+[three-star comparison](annual-motion-1859.md#what-if-the-clock-changes-between-the-stars)
+allows a different steady drift each day. Recover the printed clock groups
+and changes of rate first to test whether abrupt adjustments between stars
+affect the predictions.
 
 **Which stars does the Aquarius heading cover?** The printed third class starts after Fomalhaut. The catalog assigns it to 24 earlier entries as well. [The comparison](stellar-crosswalk.md#the-test-of-local-corrections) preserves both readings. A review of the class boundary would settle which stars belong in the local correction test.
 
@@ -37,6 +37,7 @@ These questions from earlier studies also need further evidence.
 
 ## Milestones
 
+- In [Greenwich and Paris in 1859](annual-motion-1859.md), each observatory’s estimate of annual aberration reduces the median prediction error at the other. The four estimates range from 19.92″ to 21.98″. Uncertain clock groups and large discrepancies in the Paris circle readings limit the independence claim.
 - The [observation atlas](atlas-guide.md) links 18 interactive comparisons to the studies and their tables.
 - The [Kassel solstices](observing-checks.md) give a 96″ change in the inferred tilt. The [Bologna comparison](san-petronio.md#the-other-bologna-noons) covers 38 additional dates. Both solar calculations come within 1′ on 11 dates, nine in common.
 - [Lunar, stellar and comet studies](sky-research.md) compare observed intervals with forecasts, distinguish successive reports and trace stellar identifications.

@@ -49,6 +49,6 @@ With both year shifts and seasonal zero included, only 11% of the original sum o
 
 Run `python examples/stellar_aberration.py --figure` to regenerate the three numerical tables and figure offline. Add `--catalog downloads/tychonides.sqlite` to verify the 179 candidate readings, their roles, and their page locators against catalog 1.4.10. [Analysis script](../examples/stellar_aberration.py) · [Original observing volumes](sources.md)
 
-The [Greenwich and Paris study for 1859](aberration-1859.md)
-asks whether two observatories’ calibration records can separate the annual
-displacement from seasonal changes in the instruments.
+The [Greenwich and Paris study for 1859](annual-motion-1859.md)
+uses changes in stellar separations to cancel a shared instrument zero
+and tests the result at a second observatory.

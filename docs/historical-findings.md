@@ -41,7 +41,7 @@ Main’s eight-year calculation shares the Greenwich observations. It provides
 a check on their reduction. Paris offers a separate set of measurements in
 the same seasons.
 
-[Observing books and other years](data-sources.md#greenwich-and-paris-stellar-observations-for-1859) · [Main’s calculation and the two-site test](aberration-1859.md)
+[Observing books and other years](data-sources.md#greenwich-and-paris-stellar-observations-for-1859) · [Main’s calculation and the test design](aberration-1859.md) · [1859 results](annual-motion-1859.md)
 
 ## Mars parallax and stellar refraction experiments, 1587
 
