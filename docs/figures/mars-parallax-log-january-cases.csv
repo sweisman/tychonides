@@ -1,0 +1,36 @@
+case,star,readings,sessions,parallax_factor_range,implied_parallax_arcsec,fit_error_arcsec,session_error_arcsec
+as published,bright foot of Erichthonius,17,8,1.07,-24,35,26
+as published,lower head of Gemini,18,9,1.06,-106,61,180
+as published,upper head of Gemini,16,7,0.78,-113,55,176
+as published,heart of Leo,17,7,0.91,97,36,77
+as published,star in armpit of lower Gemini,10,4,0.96,-71,161,3059
+clock errors stated at noon,bright foot of Erichthonius,17,8,1.07,-32,35,31
+clock errors stated at noon,lower head of Gemini,18,9,1.06,-104,61,184
+clock errors stated at noon,upper head of Gemini,16,7,0.79,-112,55,174
+clock errors stated at noon,heart of Leo,17,7,0.90,115,35,60
+clock errors stated at noon,star in armpit of lower Gemini,10,4,0.96,-68,160,3309
+"clock errors stated at noon, the first night as the second",bright foot of Erichthonius,17,8,1.07,-31,35,31
+"clock errors stated at noon, the first night as the second",lower head of Gemini,18,9,1.06,-105,61,185
+"clock errors stated at noon, the first night as the second",upper head of Gemini,16,7,0.79,-112,54,174
+"clock errors stated at noon, the first night as the second",heart of Leo,17,7,0.90,116,35,59
+"clock errors stated at noon, the first night as the second",star in armpit of lower Gemini,10,4,0.96,-68,160,3309
+without the three distances with the radius,bright foot of Erichthonius,17,8,1.07,-24,35,26
+without the three distances with the radius,lower head of Gemini,15,9,1.06,-100,75,182
+without the three distances with the radius,upper head of Gemini,16,7,0.78,-113,55,176
+without the three distances with the radius,heart of Leo,17,7,0.91,97,36,77
+without the three distances with the radius,star in armpit of lower Gemini,10,4,0.96,-71,161,3059
+Mars and the star both above 20 degrees,bright foot of Erichthonius,11,6,0.75,29,56,86
+Mars and the star both above 20 degrees,lower head of Gemini,14,9,1.06,-111,79,206
+Mars and the star both above 20 degrees,upper head of Gemini,16,7,0.78,-113,55,176
+Mars and the star both above 20 degrees,heart of Leo,7,3,0.69,43,9,85
+Mars and the star both above 20 degrees,star in armpit of lower Gemini,7,3,0.96,168,92,
+no refraction,bright foot of Erichthonius,17,8,1.07,59,28,47
+no refraction,lower head of Gemini,18,9,1.06,-201,75,282
+no refraction,upper head of Gemini,16,7,0.78,-113,55,176
+no refraction,heart of Leo,17,7,0.91,107,12,17
+no refraction,star in armpit of lower Gemini,10,4,0.96,-92,171,3144
+modern refraction,bright foot of Erichthonius,17,8,1.07,26,28,26
+modern refraction,lower head of Gemini,18,9,1.06,-82,64,166
+modern refraction,upper head of Gemini,16,7,0.78,-80,56,180
+modern refraction,heart of Leo,17,7,0.91,54,13,30
+modern refraction,star in armpit of lower Gemini,10,4,0.96,-90,169,3132

@@ -1,0 +1,8 @@
+kind,night,subject,expression,stated,minutes_added,computed_hour,clock_ahead_seconds
+clock at noon,1583-01-17,observing clock,5^m^,slower,+5.00,,
+clock at noon,1583-01-18,observing clock,2′ 20″,faster,-2.33,,
+clock at noon,1583-01-19,observing clock,3′ 45″,slower,+3.75,,
+transit,1583-01-16,upper head of Gemini,10 30′ 55″,,,10 32 03,-68
+transit,1583-01-16,lower head of Gemini,10 42 55,,,10 43 52,-57
+transit,1583-01-18,upper head of Gemini,10 26′ 25″,,,10 23 48,157
+transit,1583-01-18,lower head of Gemini,10′ 38′ 12″,,,10 35 36,156

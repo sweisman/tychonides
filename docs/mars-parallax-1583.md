@@ -61,10 +61,17 @@ Between the first and last Elnath readings that night, the printed clocks put Ur
   2″.** The trial uses a Keplerian orbit in place of the real motion. With
   reading errors of 60″ and session errors of 30″ the estimate scatters by
   22″, and a parallax of 61″ would be detected four times in five.
-- **The blocks disagree by more than their scatter.** Over the nights of
-  January 16 to 19 the heart of Leo gives 97″ ± 36″ and the two heads of
-  Gemini give −106″ ± 61″ and −113″ ± 55″. The bright foot of Erichthonius
-  gives −6″ ± 23″ in November, −24″ ± 35″ in January, and 8″ ± 8″ in February.
+- **The January stars stand 207″ apart, which is 1.4 times the session error
+  of that difference.** Over the nights of January 16 to 19 the heart of Leo
+  gives 97″ and the two heads of Gemini give −106″ and −113″. Leaving out
+  each session in turn puts their errors at 77″, 180″, and 176″. The clock
+  errors that the log states at noon move the difference by 16″, and the
+  three distances taken with the radius move it by 3″. Each head’s value
+  rests on the session before sunrise on January 19.
+  [What separates the stars of January](#what-separates-the-stars-of-january)
+- **One star gives three values within 32″.** The bright foot of
+  Erichthonius gives −6″ ± 23″ in November, −24″ ± 35″ in January, and
+  8″ ± 8″ in February, with formal errors.
 - **The Tychonic theory’s path gives the same value.** Letting Mars follow the
   path of Longomontanus’s theory between sessions, with the same curves fitted
   to what is left, gives −37″ ± 47″.
@@ -158,6 +165,8 @@ scatter by 74″ about the fitted curves.
 | Heart of Leo | February 6 | 4 | 5 | 17 | parabola | −30″ ± 26″ |
 
 The errors in this table are formal ones from the scatter inside each block.
+The session errors of the January stars are
+[two to three times as large](#what-separates-the-stars-of-january).
 [Block file](figures/mars-parallax-log-blocks.csv)
 
 ### What the estimate could show
@@ -184,6 +193,87 @@ values assumed in the [recovery study](planetary-parallax-recovery.md), the
 estimate scatters by 21.7″, and a parallax of 61″ is detected in 80 percent of
 trials. The recorded distances scatter by 74″, and the session error of 48″
 is about twice the trial’s. [Trial file](figures/mars-parallax-log-trial.csv)
+
+### What separates the stars of January
+
+In the four nights from January 16 the heart of Leo gives 97″ and the two
+heads of Gemini give −106″ and −113″. The log states the error of its clock
+at three noons and names the instrument for four of the 78 distances, so each
+can be tried. The rules were fixed before any result was read. Each star is
+fitted alone, one thing is changed at a time, and each session of a night is
+left out in turn.
+
+| Case | Foot of Erichthonius | Lower head | Upper head | Heart of Leo | Leo less the mean of the heads |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| As published | −24″ | −106″ | −113″ | 97″ | 207″ ± 147″ |
+| Clock errors stated at noon | −32″ | −104″ | −112″ | 115″ | 223″ ± 140″ |
+| The same, with the first night as the second | −31″ | −105″ | −112″ | 116″ | 224″ ± 140″ |
+| Without the three distances with the radius | −24″ | −100″ | −113″ | 97″ | 204″ ± 148″ |
+| Mars and the star both above 20° | 29″ | −111″ | −113″ | 43″ | 156″ ± 160″ |
+| No refraction | 59″ | −201″ | −113″ | 107″ | 264″ ± 167″ |
+| Modern refraction | 26″ | −82″ | −80″ | 54″ | 135″ ± 126″ |
+
+The error of each difference comes from leaving out each session of a star in
+turn. As published those session errors are 26″, 180″, 176″, and 77″ for the
+four stars in the order of the table.
+
+![What is left of each star’s distances over the four nights from January 16, 1583, against the parallax factor](figures/mars-parallax-log-january.png)
+
+*Each point is one distance with its star’s parabola in time taken out, set
+against the parallax factor treated the same way. The slope of the solid line
+is the star’s parallax, and the dashed line has the slope of the log’s 286″.
+Open circles mark distances taken while Mars or the star stood below 20°, and
+squares mark the three taken with the radius. The label on the morning of
+January 19 was added after the tables were read.*
+
+- **Clock.** The log found the greater clock 5 minutes slow at the noon after
+  the night of January 17, 2 minutes 20 seconds fast after the night of
+  January 18, and 3 minutes 45 seconds slow on the 21st
+  ([pp. 244–246](https://archive.org/details/operaomniaedidit10brahuoft/page/n285/mode/1up)).
+  It states none for the night of January 16. Applying them moves no star by
+  more than 18″ and the difference by 16″. Giving the first night the 5
+  minutes of the second adds 1″ to each. The meridian crossings of the two
+  heads give a second check. By Tycho’s places of the stars and the Sun of
+  [Longomontanus’s theory](longomontanus-sun.md), the clock stood 68 and 57
+  seconds behind on the evening of January 16 and 157 and 156 seconds ahead on
+  the evening of January 18. The noon check that followed has 140 seconds.
+- **Instrument.** The log names the sextant for the first distance of
+  January 16 and the radius for three distances from the lower head after
+  6 o’clock on the morning of January 19
+  ([p. 245](https://archive.org/details/operaomniaedidit10brahuoft/page/n286/mode/1up)).
+  It names none for the other 74. Without the three, the lower head gives
+  −100″. The log does not allow the other sessions to be divided by
+  instrument. The campaign’s pages give three distances between stars,
+  [two of them on the evening of January 17](#stars), which is too few to
+  give each session an error of its own.
+- **Height.** Tycho’s table of refraction for the stars ends at 20°. Leaving
+  out the distances taken while Mars or the star stood lower takes the heart
+  of Leo to 43″ on 7 distances in 3 sessions. The heads keep 14 of 18 and
+  all 16 distances and do not change. With the modern formula in place of the
+  table, the heart of Leo gives 54″ and the heads −82″ and −80″. About a
+  third of the difference moves with the refraction.
+- **One session.** Each head’s value rests on the session before sunrise on
+  January 19. Without it the lower head gives 54″ and the upper head 14″.
+  Without any other single session the lower head stays between −159″ and
+  −13″ and the upper head between −221″ and −58″. In that session the log has
+  the distance from the upper head at 7° 34′ three times and 7° 33½′ once at
+  3½ hours. At 5 30 the evening before it has 7° 34′ twice and 7° 33½′ once.
+  Between the evenings of January 17, 18, and 19 that distance grew from
+  7° 24¼′ to 7° 34′ and then to 7° 42′. The distance from the lower head is
+  8° 1′ in the evening and 8° 3′ twice and 8° 2′ once at 3¾ hours, between
+  evenings that have 7° 47′, 8° 1′, and 8° 16′. The printed pages 244 and
+  245 have these figures as the catalog does. The rules did not single out this morning in
+  advance, and the page proposes no other reading of it.
+- **Agreement.** By their session errors the four stars stand within their
+  errors of one mean, −15″ ± 24″. The sum of their squared differences from
+  it, in units of those errors, is 2.8 on three degrees of freedom. The star
+  in the armpit of the lower Twin, with two nights, fixes no parallax once a
+  session is left out.
+
+Neither the clock nor a named instrument carries the difference. A third of
+it moves with the refraction, and the rest lies within what the sessions of
+the two heads allow.
+[Cases](figures/mars-parallax-log-january-cases.csv) · [Agreement](figures/mars-parallax-log-january-agreement.csv) · [Sessions](figures/mars-parallax-log-january-sessions.csv) · [Clock](figures/mars-parallax-log-january-clock.csv)
 
 ## Beside a modern ephemeris
 
@@ -382,7 +472,10 @@ keeps them.
 - **Instruments.** The log names the sextant for some distances and the radius
   for others. The catalog does not record the instrument for every distance,
   so the fit does not separate them. Where both instruments measured one star
-  on one night, the free offset is shared between them.
+  on one night, the free offset is shared between them. In the four nights
+  from January 16 the log names an instrument for 4 of 78 distances, and
+  [leaving out the three with the radius](#what-separates-the-stars-of-january)
+  moves the lower head by 6″.
 - **Low altitudes.** Three distances of the morning of January 19, taken with
   the radius, have Mars 2½° to 5° above the horizon. The stars stand as low as
   7°. Refraction is least certain there.
@@ -500,6 +593,20 @@ and runs offline for both campaigns. It reads Tycho’s star places from the
 ```sh
 python examples/mars_parallax_log_select.py downloads/tychonides.sqlite
 python examples/mars_parallax_log.py --output docs/figures --figure
+```
+
+The stars of January have a
+[selection script](../examples/mars_parallax_log_january_select.py) for the
+clock errors, the meridian crossings, and the distances with a named
+instrument, and an
+[analysis script](../examples/mars_parallax_log_january.py). The catalog
+carries the size of each clock error. Its sense, slower or faster, and the
+name of each instrument are the log’s words, declared in the
+[selection](../examples/mars-parallax-log-january-inputs.csv).
+
+```sh
+python examples/mars_parallax_log_january_select.py downloads/tychonides.sqlite
+python examples/mars_parallax_log_january.py --output docs/figures --figure
 ```
 
 The equation of time follows Meeus, *Astronomical Algorithms* (1998). Modern

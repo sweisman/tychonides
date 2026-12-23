@@ -1,0 +1,12 @@
+kind,id,printed_page,night,subject,expression,seconds,stated
+clock at noon,assertion-v10-209bfbfc7aaeec3e43fb,244,1583-01-17,observing clock,5^m^,300,slower
+clock at noon,assertion-v10-049b42413d33f4a8f215,245,1583-01-18,observing clock,2′ 20″,140,faster
+clock at noon,assertion-v10-ea09c3ffaba70cc14473,246,1583-01-19,observing clock,3′ 45″,225,slower
+transit,assertion-v10-5d0c4843aca52739e430,243,1583-01-16,upper head of Gemini,10 30′ 55″,37855,
+transit,assertion-v10-0478088a06b3df1d8ec2,243,1583-01-16,lower head of Gemini,10 42 55,38575,
+transit,assertion-v10-b8feac4fe29b144a43d7,244,1583-01-18,upper head of Gemini,10 26′ 25″,37585,
+transit,assertion-v10-d7995e4acc6eeb0a8a27,245,1583-01-18,lower head of Gemini,10′ 38′ 12″,38292,
+instrument,assertion-v10-2a97deee6c6649c8d870,242,1583-01-16,Mars,23 M. 29,,sextant
+instrument,assertion-v10-fc74a55828c18f78d770,245,1583-01-18,Mars,8 2½,,radius
+instrument,assertion-v10-33198de4c0b4b0e0bba2,245,1583-01-18,Mars,8 3,,radius
+instrument,assertion-v10-cd0ebf6028e163cc7e1f,245,1583-01-18,Mars,8 3½,,radius

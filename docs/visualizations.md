@@ -48,7 +48,7 @@ The [explorer guide](explorer-guide.md) explains controls, scales and downloads.
 | [What happened when one campaign was set aside?](mars-withheld.md) | [Prediction differences](figures/mars-withheld-rms.png) |
 | [What in the theory of Mars depends on the size of the system?](mars-scale-geometry.md) | [Proportion and size by author](figures/mars-scale-geometry.png) · [Fits under each correction](figures/mars-scale-geometry-fits.csv) |
 | [Did Kassel and Uraniborg agree?](mars-kassel.md) | [Nightly differences](figures/mars-kassel.png) |
-| [What shift could the winter of 1582–83 reveal?](mars-parallax-1583.md) | [Star distances](figures/mars-parallax-1583.png) · [Parallax from the log alone, both campaigns](figures/mars-parallax-log.png) |
+| [What shift could the winter of 1582–83 reveal?](mars-parallax-1583.md) | [Star distances](figures/mars-parallax-1583.png) · [Parallax from the log alone, both campaigns](figures/mars-parallax-log.png) · [The four stars of January 16 to 19](figures/mars-parallax-log-january.png) |
 | [What did the two nights in 1587 add?](mars-parallax-1587.md) | [Star distances](figures/mars-parallax-1587.png) · [Blocks of neighboring nights](figures/mars-parallax-log-blocks.csv) |
 | [What size of signal could each campaign detect?](planetary-parallax-recovery.md) | [Recovery curves](figures/planetary-parallax-recovery.png) |
 | [Could Hevelius repeat Tycho’s tests of Mars and Venus?](hevelius-parallax.md) | [Two nights with Venus, one evening with Mars and detection curves for both observers](figures/hevelius-parallax.png) · [Individual readings](figures/hevelius-parallax-design.csv) |

@@ -1,0 +1,8 @@
+case,weighted_mean_arcsec,mean_error_arcsec,squared_differences,leo_less_heads_arcsec,difference_error_arcsec
+as published,-15,24,2.8,207,147
+clock errors stated at noon,-6,27,5.3,223,140
+"clock errors stated at noon, the first night as the second",-5,27,5.6,224,140
+without the three distances with the radius,-15,24,2.8,204,148
+Mars and the star both above 20 degrees,11,55,1.0,156,160
+no refraction,98,16,3.5,264,167
+modern refraction,35,19,1.4,135,126

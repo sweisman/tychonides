@@ -8,13 +8,14 @@ Three studies begin the [calibration of the Tychonic system](research-plan.md#ca
 
 ## Next up
 
-**Why do the stars of January 1583 disagree about the parallax of Mars?** Taken
-alone, the heart of Leo gives 97″ and the two heads of Gemini give −106″ and
-−113″ in the four nights that begin on January 16. That disagreement is the
-largest part of the 48″ uncertainty of the [parallax from the log alone](mars-parallax-1583.md#from-the-log-alone).
-The study has not yet separated the sessions by instrument or by the state of
-the clock. Assigning both to each session from the log would show whether
-either carries the difference. It needs no new source.
+**Do the other blocks of 1582 and 1583 rest on single sessions?** In the four
+nights from January 16 the heart of Leo and the heads of Gemini stand 207″
+apart in the parallax of Mars. [Neither the clock errors the log states nor the instruments it names carry that](mars-parallax-1583.md#what-separates-the-stars-of-january),
+and each head’s value rests on the session before sunrise on January 19. The
+other five blocks have formal errors alone. Leaving out each of their sessions
+in turn would show how much of the 48″ uncertainty of the
+[parallax from the log alone](mars-parallax-1583.md#from-the-log-alone) comes
+from a few sessions. It needs no new source.
 
 **Which of Tycho’s stellar distances did Hevelius repeat?** Start with the
 [observations and letters identified in Book IV](hevelius-parallax.md#which-claims-to-test-next).

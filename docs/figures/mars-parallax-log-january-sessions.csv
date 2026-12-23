@@ -1,0 +1,36 @@
+star,night,session,first_clock,last_clock,readings,instrument_named,mars_altitude_deg,star_altitude_deg,parallax_factor,refraction_table_arcsec,refraction_modern_arcsec,left_after_fit_arcsec,parallax_without_session_arcsec
+bright foot of Erichthonius,1583-01-16,first,7½,7½,1,sextant,49.6,60.6,0.436,0,-27,55,-40
+bright foot of Erichthonius,1583-01-16,second,10½,10½,2,,61.0,54.3,0.020,0,-25,-30,-39
+bright foot of Erichthonius,1583-01-17,second,10 35,quarter of an hour after 11,2,,59.6,50.8,-0.048,0,-26,-5,-22
+bright foot of Erichthonius,1583-01-17,third,2 54′,3 16,5,,30.1,17.0,-0.434,-71,-69,3,-16
+bright foot of Erichthonius,1583-01-18,first,5 5′,5 5′,1,,31.0,46.2,0.633,0,-42,-3,-18
+bright foot of Erichthonius,1583-01-18,third,11 20,11 20,1,,57.8,47.2,-0.115,0,-27,-14,-25
+bright foot of Erichthonius,1583-01-18,fourth,3 10′,3 10′,1,,29.0,15.9,-0.438,-94,-73,24,-10
+bright foot of Erichthonius,1583-01-19,first,5 30′,7 16,4,,39.3,53.1,0.558,0,-34,-2,-22
+lower head of Gemini,1583-01-16,first,8,8,2,,53.1,50.4,-0.152,0,-9,-85,-125
+lower head of Gemini,1583-01-16,second,11,11,1,,59.8,62.9,0.248,0,-9,56,-111
+lower head of Gemini,1583-01-16,third,4^tam^,4^tam^,1,,23.2,29.5,0.731,0,-29,131,-142
+lower head of Gemini,1583-01-17,first,7 34,7 34,1,,50.6,47.6,-0.191,0,-9,-123,-159
+lower head of Gemini,1583-01-17,second,11¼,11¼,1,,58.5,62.3,0.294,0,-9,150,-87
+lower head of Gemini,1583-01-17,third,4 11,4 30,2,,19.9,26.1,0.732,-18,-36,44,-114
+lower head of Gemini,1583-01-18,first,5 40,5 40,1,,35.9,32.4,-0.327,0,-12,9,-100
+lower head of Gemini,1583-01-18,fourth,3¾,6⅚,5,radius,11.9,17.5,0.667,-131,-170,-59,54
+lower head of Gemini,1583-01-19,first,5 47,6 5,4,,38.9,35.4,-0.308,0,-11,39,-13
+upper head of Gemini,1583-01-16,first,8⅓,8⅓,2,,55.2,57.4,0.215,0,-8,2,-119
+upper head of Gemini,1583-01-17,first,5 M. 45,6 27,4,,37.5,38.5,0.140,0,-8,-33,-182
+upper head of Gemini,1583-01-17,second,11¾,11¾,1,,56.0,63.2,0.538,0,-10,23,-115
+upper head of Gemini,1583-01-17,third,3 50,4 0,2,,23.3,30.9,0.917,0,-38,86,-221
+upper head of Gemini,1583-01-18,first,5 30,5 30,2,,34.5,35.5,0.141,0,-8,27,-91
+upper head of Gemini,1583-01-18,fourth,3½,3½,2,,26.2,33.7,0.896,0,-31,-94,14
+upper head of Gemini,1583-01-19,first,6 13,6 28,3,,42.0,43.1,0.143,0,-8,23,-58
+heart of Leo,1583-01-16,third,5 M. 0,5 M. 0,1,,15.4,29.4,0.428,-76,-80,-34,128
+heart of Leo,1583-01-17,first,7¾,7¾,1,,51.9,16.9,-0.390,-106,-137,49,149
+heart of Leo,1583-01-17,second,12 6,12 14,2,,53.4,46.7,0.219,0,-49,-6,96
+heart of Leo,1583-01-17,third,3 24,5 6,6,,20.6,34.1,0.438,-43,-71,12,80
+heart of Leo,1583-01-18,second,8 52′,8 56,2,,58.8,27.1,-0.226,0,-83,-52,43
+heart of Leo,1583-01-18,fourth,4¾,5 0,2,,15.3,29.3,0.427,-77,-81,-1,98
+heart of Leo,1583-01-19,first,7 3,7 12,3,,48.4,12.9,-0.447,-209,-183,10,115
+star in armpit of lower Gemini,1583-01-17,second,12½,12½,1,,51.1,53.4,0.228,0,-9,446,-85
+star in armpit of lower Gemini,1583-01-17,third,4 40,4 52,3,,16.6,19.7,0.387,-48,-20,-166,168
+star in armpit of lower Gemini,1583-01-18,first,6½,6½,4,,42.8,36.6,-0.547,0,-16,-18,-4276
+star in armpit of lower Gemini,1583-01-18,fourth,4 0′,4⅙,2,,21.4,24.8,0.411,0,-16,62,-1536
