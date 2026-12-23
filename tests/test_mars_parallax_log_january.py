@@ -1,6 +1,7 @@
 """Tests for the study of the stars of January 16 to 19, 1583."""
 
 import csv
+import json
 import os
 import sqlite3
 import sys
@@ -36,6 +37,26 @@ class JanuarySelectionTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as scratch:
             chosen.write(Path(scratch) / INPUTS, chosen.FIELDS, found)
             self.assertEqual(table(Path(scratch) / INPUTS), table(EXAMPLES / INPUTS))
+
+    @unittest.skipUnless(CATALOG, "set TYCHONIDES_CATALOG to the unpacked catalog to run")
+    def test_catalog_names_an_instrument_for_these_four_alone(self):
+        nights = {
+            row[1]
+            for row in table(FIGURES / "mars-parallax-log-readings.csv")[1:]
+            if "1583-01-16" <= row[2] <= "1583-01-19"
+        }
+        self.assertEqual(len(nights), 78)
+        with closing(sqlite3.connect(f"file:{CATALOG}?mode=ro", uri=True)) as db:
+            labelled = {
+                key
+                for key, metadata in db.execute(
+                    "select id, scientific_metadata_json from quantities where source_id = ?",
+                    ("tycho-oo-10",),
+                )
+                if key in nights and json.loads(metadata).get("source_instrument_label")
+            }
+        named = {row[1] for row in table(EXAMPLES / INPUTS)[1:] if row[0] == "instrument"}
+        self.assertEqual(labelled, named)
 
     def test_named_instruments_are_readings_of_the_study(self):
         readings = {

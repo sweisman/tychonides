@@ -600,9 +600,10 @@ The stars of January have a
 clock errors, the meridian crossings, and the distances with a named
 instrument, and an
 [analysis script](../examples/mars_parallax_log_january.py). The catalog
-carries the size of each clock error. Its sense, slower or faster, and the
-name of each instrument are the log’s words, declared in the
-[selection](../examples/mars-parallax-log-january-inputs.csv).
+carries the size of each clock error, its sense, slower or faster, and the
+instrument that the log names for a distance. The
+[selection](../examples/mars-parallax-log-january-inputs.csv) reads them. The
+night that each clock error bears on is the rule of the study.
 
 ```sh
 python examples/mars_parallax_log_january_select.py downloads/tychonides.sqlite
