@@ -67,11 +67,19 @@ Between the first and last Elnath readings that night, the printed clocks put Ur
   each session in turn puts their errors at 77″, 180″, and 176″. The clock
   errors that the log states at noon move the difference by 16″, and the
   three distances taken with the radius move it by 3″. Each head’s value
-  rests on the session before sunrise on January 19.
+  changes sign without the session before sunrise on January 19.
   [What separates the stars of January](#what-separates-the-stars-of-january)
+- **Four of the ten blocks rest on one session.** Leaving out each session of
+  a block in turn, one session carries more than half of the spread for the
+  lower head of Gemini in December and in January, the heart of Leo in
+  February, and the star in the armpit of the lower Twin. The five blocks
+  where none does hold 88 distances and give −10″ with a session error of
+  38″. The log’s 286″ is 7.7 session errors from that.
+  [Which blocks rest on one session](#which-blocks-rest-on-one-session)
 - **One star gives three values within 32″.** The bright foot of
   Erichthonius gives −6″ ± 23″ in November, −24″ ± 35″ in January, and
-  8″ ± 8″ in February, with formal errors.
+  8″ ± 8″ in February, with formal errors. Its session errors are 62″, 26″,
+  and 48″, and none of the three blocks rests on one session.
 - **The Tychonic theory’s path gives the same value.** Letting Mars follow the
   path of Longomontanus’s theory between sessions, with the same curves fitted
   to what is left, gives −37″ ± 47″.
@@ -165,8 +173,8 @@ scatter by 74″ about the fitted curves.
 | Heart of Leo | February 6 | 4 | 5 | 17 | parabola | −30″ ± 26″ |
 
 The errors in this table are formal ones from the scatter inside each block.
-The session errors of the January stars are
-[two to three times as large](#what-separates-the-stars-of-january).
+The session error is larger in
+[nine of the ten blocks](#which-blocks-rest-on-one-session).
 [Block file](figures/mars-parallax-log-blocks.csv)
 
 ### What the estimate could show
@@ -252,8 +260,9 @@ January 19 was added after the tables were read.*
   all 16 distances and do not change. With the modern formula in place of the
   table, the heart of Leo gives 54″ and the heads −82″ and −80″. About a
   third of the difference moves with the refraction.
-- **One session.** Each head’s value rests on the session before sunrise on
-  January 19. Without it the lower head gives 54″ and the upper head 14″.
+- **One session.** Each head’s value changes sign without the session before
+  sunrise on January 19. Without it the lower head gives 54″ and the upper
+  head 14″.
   Without any other single session the lower head stays between −159″ and
   −13″ and the upper head between −221″ and −58″. In that session the log has
   the distance from the upper head at 7° 34′ three times and 7° 33½′ once at
@@ -267,13 +276,80 @@ January 19 was added after the tables were read.*
 - **Agreement.** By their session errors the four stars stand within their
   errors of one mean, −15″ ± 24″. The sum of their squared differences from
   it, in units of those errors, is 2.8 on three degrees of freedom. The star
-  in the armpit of the lower Twin, with two nights, fixes no parallax once a
-  session is left out.
+  in the armpit of the lower Twin, with two nights, has a session error of
+  3,059″.
 
 Neither the clock nor a named instrument carries the difference. A third of
 it moves with the refraction, and the rest lies within what the sessions of
 the two heads allow.
 [Cases](figures/mars-parallax-log-january-cases.csv) · [Agreement](figures/mars-parallax-log-january-agreement.csv) · [Sessions](figures/mars-parallax-log-january-sessions.csv) · [Clock](figures/mars-parallax-log-january-clock.csv)
+
+### Which blocks rest on one session
+
+The [January test](#what-separates-the-stars-of-january) found two blocks
+whose values change sign without one morning. The same question is put here
+to all ten blocks. The rules were fixed before any result was read.
+
+- **Sessions.** Each block is fitted alone. Each session of a night is left
+  out in turn and the block fitted again. The spread of those values is the
+  block’s session error.
+- **One session.** The heaviest session is the one whose value stands
+  farthest from the mean of those values. Its share is its squared distance
+  from that mean over the sum for all the sessions. A block rests on one
+  session where that share is above one half. Three values always give a
+  share of one half or more, so a block with fewer than four is too small for
+  the question.
+
+| Star | Nights from | Sessions | Parallax | Error of the fit | Session error | Without one session | Heaviest session | Its share | Rests on one session |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: | --- |
+| Bright foot of Erichthonius | November 23 | 5 | −6″ | 23″ | 62″ | −25″ to 54″ | November 25, first | 0.40 | no |
+| Lower head of Gemini | December 26 | 5 | 33″ | 56″ | 256″ | 15″ to 347″ | December 29, first | 0.80 | yes |
+| Upper head of Gemini | December 26 | 3 | 108″ | 277″ | 1,920″ | −2,026″ and 1,814″ | | | too few sessions |
+| Bright foot of Erichthonius | January 16 | 8 | −24″ | 35″ | 26″ | −40″ to −10″ | January 16, first | 0.34 | no |
+| Lower head of Gemini | January 16 | 9 | −106″ | 61″ | 180″ | −159″ to 54″ | January 18, fourth | 0.56 | yes |
+| Upper head of Gemini | January 16 | 7 | −113″ | 55″ | 176″ | −221″ to 14″ | January 18, fourth | 0.43 | no |
+| Heart of Leo | January 16 | 7 | 97″ | 36″ | 77″ | 43″ to 149″ | January 18, second | 0.48 | no |
+| Star in the armpit of the lower Twin | January 17 | 4 | −71″ | 161″ | 3,059″ | −4,276″ to 168″ | January 18, first | 0.65 | yes |
+| Bright foot of Erichthonius | February 6 | 5 | 8″ | 8″ | 48″ | −15″ to 46″ | February 7, first | 0.41 | no |
+| Heart of Leo | February 6 | 5 | −30″ | 26″ | 202″ | −296″ to −30″ | February 7, first | 0.72 | yes |
+
+A night carries the date on which it began, and its sessions are numbered in
+the order of the clock. The fourth session of January 18 is the one before
+sunrise on January 19. The session error is larger than the error of the fit in nine
+of the ten blocks. The foot of Erichthonius in January, with eight sessions,
+is the other.
+
+- **Four blocks rest on one session.** The lower head of Gemini in December
+  gives 347″ without the first session of December 29 and 15″ to 40″ without
+  any other. The heart of Leo in February gives −296″ without the first
+  session of February 7 and −116″ to −30″ without any other. The star in the
+  armpit of the lower Twin gives −4,276″ without the first session of
+  January 18. The lower head in January is the block of the January test.
+- **Five do not.** The three blocks of the foot of Erichthonius have shares
+  of 0.40, 0.34, and 0.41. The heart of Leo and the upper head of Gemini in
+  January have 0.48 and 0.43. The upper head’s value changes sign without the
+  session before sunrise on January 19, and that session carries less than
+  half of the spread.
+- **One block is too small.** The upper head of Gemini in December has three
+  sessions on two nights. Without the third the block fixes no parallax, and
+  the other two give 1,814″ and −2,026″.
+- **Sign.** Leaving out one session changes the sign of the value in six
+  blocks. Two of them are the foot of Erichthonius in November and February,
+  whose values are −6″ and 8″.
+- **Agreement.** By the errors of their fits, the sum of the ten blocks’
+  squared differences from one mean, in units of those errors, is 17.9 on
+  nine degrees of freedom. By their session errors it is 3.1, about a mean of
+  −10″ ± 20″. For the five blocks that do not rest on one session it is 2.7
+  on four degrees of freedom, about −9″ ± 20″.
+- **Estimate.** Fitted together, the five blocks that do not rest on one
+  session hold 88 distances in 21 sessions. They give −10″ with a session
+  error of 38″ and an error of the fit of 17″. The log’s 286″ is 296″ from
+  that, which is 7.7 times the session error, and the 12″ of DE441 is 22″
+  from it. All ten blocks give −37″ with a session error of 48″.
+
+One half is a single line drawn through the shares. The heart of Leo in
+January stands at 0.48 and the lower head at 0.56.
+[Blocks](figures/mars-parallax-log-sessions-blocks.csv) · [Each session](figures/mars-parallax-log-sessions-left-out.csv) · [Agreement](figures/mars-parallax-log-sessions-agreement.csv) · [Estimates](figures/mars-parallax-log-sessions-estimates.csv)
 
 ## Beside a modern ephemeris
 
@@ -608,6 +684,13 @@ night that each clock error bears on is the rule of the study.
 ```sh
 python examples/mars_parallax_log_january_select.py downloads/tychonides.sqlite
 python examples/mars_parallax_log_january.py --output docs/figures --figure
+```
+
+The [block script](../examples/mars_parallax_log_sessions.py) leaves out each
+session of each block and needs no selection of its own.
+
+```sh
+python examples/mars_parallax_log_sessions.py --output docs/figures
 ```
 
 The equation of time follows Meeus, *Astronomical Algorithms* (1998). Modern

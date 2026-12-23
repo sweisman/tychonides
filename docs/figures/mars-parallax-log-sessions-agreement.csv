@@ -1,0 +1,4 @@
+blocks_compared,errors,blocks,weighted_mean_arcsec,mean_error_arcsec,squared_differences,degrees_of_freedom
+all blocks,errors of the fits,10,3,7,17.9,9
+all blocks,session errors,10,-10,20,3.1,9
+blocks that do not rest on one session,session errors,5,-9,20,2.7,4

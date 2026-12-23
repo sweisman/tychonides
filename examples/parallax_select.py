@@ -17,10 +17,10 @@ Rules:
    altitude is a complete pair. The earlier clock belongs to the meridian
    reading. The two armillae declinations are ordered like the row's two
    altitude-derived declinations, whose columns are labeled.
-2. Venus days. The catalog does not link a row to its day label. The rows,
-   taken from the latest first clock to the earliest, receive the page's day
-   labels in increasing order. The catalog's own date for each value is kept
-   in the file for comparison.
+2. Venus days. The catalog dates every value of a row. A row takes the day of
+   that date, and the selection stops unless the values of a row share one
+   date and the days of the rows are the page's day labels. The date is kept
+   in the file beside the day.
 3. Riccioli. On Almagestum Novum I, p. 700, the two exact parallax entries
    for a planet and authority are its far and near values. The smaller is the
    far one.
@@ -200,10 +200,19 @@ def venus_pairs(db):
         elif event and status == "exact":
             entry = (Fraction(value), plain(expression), unit, identifier)
             events.setdefault(event, {}).setdefault(label, []).append(entry)
-    rows = [(event, found) for event, found in events.items() if EVENING_ALTITUDE in found]
-    rows.sort(key=lambda row: -min(row[1][CLOCK])[0])
+    rows = []
+    for event, found in events.items():
+        if EVENING_ALTITUDE not in found:
+            continue
+        dates = {date_claims(db, entry[3]) for entries in found.values() for entry in entries}
+        if len(dates) != 1 or not re.fullmatch(r"\d{4}-\d\d-\d\d", next(iter(dates))):
+            raise ValueError(f"The catalog gives no single date for the Venus row {event}")
+        rows.append((int(next(iter(dates))[-2:]), event, found))
+    rows.sort(key=lambda row: row[0])
+    if [row[0] for row in rows] != sorted(days):
+        raise ValueError("The catalog's dates of the Venus rows are not the page's day labels")
     lines, incomplete = [], 0
-    for day, (event, found) in zip(sorted(days), rows, strict=True):
+    for day, event, found in rows:
         if MERIDIAN_ALTITUDE not in found:
             incomplete += 1
             continue

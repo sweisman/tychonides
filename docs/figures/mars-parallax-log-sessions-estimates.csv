@@ -1,0 +1,3 @@
+blocks_fitted,blocks,sessions,readings,implied_parallax_arcsec,fit_error_arcsec,session_error_arcsec,sessions_required
+all blocks,10,28,152,-37,20,48,0
+blocks that do not rest on one session,5,21,88,-10,17,38,0

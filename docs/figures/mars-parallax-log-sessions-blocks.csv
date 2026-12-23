@@ -1,0 +1,11 @@
+star,first_night,nights,sessions,readings,trend,implied_parallax_arcsec,fit_error_arcsec,session_error_arcsec,sessions_required,least_without_one_arcsec,greatest_without_one_arcsec,sign_changes,heaviest_night,heaviest_session,without_heaviest_arcsec,heaviest_share,rests_on_one_session
+bright foot of Erichthonius,1582-11-23,3,5,23,parabola,-6,23,62,0,-25,54,3,1582-11-25,first,54,0.40,no
+lower head of Gemini,1582-12-26,3,5,13,parabola,33,56,256,0,15,347,0,1582-12-29,first,347,0.80,yes
+upper head of Gemini,1582-12-26,2,3,6,line,108,277,1920,1,-2026,1814,1,1582-12-26,first,1814,0.50,too few sessions
+bright foot of Erichthonius,1583-01-16,4,8,17,parabola,-24,35,26,0,-40,-10,0,1583-01-16,first,-40,0.34,no
+lower head of Gemini,1583-01-16,4,9,18,parabola,-106,61,180,0,-159,54,1,1583-01-18,fourth,54,0.56,yes
+upper head of Gemini,1583-01-16,4,7,16,parabola,-113,55,176,0,-221,14,1,1583-01-18,fourth,14,0.43,no
+heart of Leo,1583-01-16,4,7,17,parabola,97,36,77,0,43,149,0,1583-01-18,second,43,0.48,no
+bright foot of Erichthonius,1583-02-06,3,5,15,parabola,8,8,48,0,-15,46,2,1583-02-07,first,46,0.41,no
+heart of Leo,1583-02-06,4,5,17,parabola,-30,26,202,0,-296,-30,0,1583-02-07,first,-296,0.72,yes
+star in armpit of lower Gemini,1583-01-17,2,4,10,line,-71,161,3059,0,-4276,168,1,1583-01-18,first,-4276,0.65,yes

@@ -8,14 +8,16 @@ Three studies begin the [calibration of the Tychonic system](research-plan.md#ca
 
 ## Next up
 
-**Do the other blocks of 1582 and 1583 rest on single sessions?** In the four
-nights from January 16 the heart of Leo and the heads of Gemini stand 207″
-apart in the parallax of Mars. [Neither the clock errors the log states nor the instruments it names carry that](mars-parallax-1583.md#what-separates-the-stars-of-january),
-and each head’s value rests on the session before sunrise on January 19. The
-other five blocks have formal errors alone. Leaving out each of their sessions
-in turn would show how much of the 48″ uncertainty of the
-[parallax from the log alone](mars-parallax-1583.md#from-the-log-alone) comes
-from a few sessions. It needs no new source.
+**What do the four sessions that carry a block of 1582 and 1583 have in
+common?** Leaving out each session in turn,
+[four of the ten blocks rest on one session](mars-parallax-1583.md#which-blocks-rest-on-one-session):
+the lower head of Gemini in December and in January, the heart of Leo in
+February, and the star in the armpit of the lower Twin. The five blocks where
+no session carries half of the spread give a parallax of Mars of −10″ with a
+session error of 38″, beside −37″ ± 48″ from all ten. The pages of December
+29, January 18, and February 7 can be read for what the log says of those
+sessions: the instrument, the weather, and the order of the readings. It
+needs no new source.
 
 **Which of Tycho’s stellar distances did Hevelius repeat?** Start with the
 [observations and letters identified in Book IV](hevelius-parallax.md#which-claims-to-test-next).
