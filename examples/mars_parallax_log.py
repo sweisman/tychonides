@@ -126,6 +126,12 @@ READING_FIELDS = [
 ]
 
 
+def whole(value):
+    """A whole number of arcseconds. A zero carries no sign, whatever the rounding left."""
+    text = f"{value:.0f}"
+    return "0" if text == "-0" else text
+
+
 def local(row):
     """Julian date in apparent time at Uraniborg: a whole number at apparent noon."""
     hours = (0 if row["clock_origin"] == "noon" else 12) + float(
@@ -532,10 +538,10 @@ def campaign_study(campaign):
             "clock_expression": record["row"]["clock_expression"],
             "local_apparent_jd": f"{record['jd']:.5f}",
             "observed_arcmin": f"{record['observed'] / 60:.2f}",
-            "refraction_arcsec": f"{record['refraction']:.0f}",
+            "refraction_arcsec": whole(record["refraction"]),
             "parallax_factor": f"{record['factor']:.3f}",
             "block": block[index][1] if index in block else "",
-            "left_after_fit_arcsec": f"{remains[index]:.0f}" if index in remains else "",
+            "left_after_fit_arcsec": whole(remains[index]) if index in remains else "",
         }
         for index, record in enumerate(kept)
     ]
