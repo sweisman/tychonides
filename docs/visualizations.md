@@ -46,9 +46,10 @@ The [explorer guide](explorer-guide.md) explains controls, scales and downloads.
 | [How did the predictions change from one opposition to another?](mars-oppositions.md) | [Computed places](figures/mars-oppositions-residuals.png) · [Printed predictions](figures/mars-oppositions-predictions.png) |
 | [How did Longomontanus place Mars?](longomontanus-mars.md) | [Original epochs](figures/longomontanus-mars.png) |
 | [What happened when one campaign was set aside?](mars-withheld.md) | [Prediction differences](figures/mars-withheld-rms.png) |
+| [What in the theory of Mars depends on the size of the system?](mars-scale-geometry.md) | [Proportion and size by author](figures/mars-scale-geometry.png) · [Fits under each correction](figures/mars-scale-geometry-fits.csv) |
 | [Did Kassel and Uraniborg agree?](mars-kassel.md) | [Nightly differences](figures/mars-kassel.png) |
-| [What shift could the winter of 1582–83 reveal?](mars-parallax-1583.md) | [Star distances](figures/mars-parallax-1583.png) |
-| [What did the two nights in 1587 add?](mars-parallax-1587.md) | [Star distances](figures/mars-parallax-1587.png) |
+| [What shift could the winter of 1582–83 reveal?](mars-parallax-1583.md) | [Star distances](figures/mars-parallax-1583.png) · [Parallax from the log alone, both campaigns](figures/mars-parallax-log.png) |
+| [What did the two nights in 1587 add?](mars-parallax-1587.md) | [Star distances](figures/mars-parallax-1587.png) · [Blocks of neighboring nights](figures/mars-parallax-log-blocks.csv) |
 | [What size of signal could each campaign detect?](planetary-parallax-recovery.md) | [Recovery curves](figures/planetary-parallax-recovery.png) |
 | [Could Hevelius repeat Tycho’s tests of Mars and Venus?](hevelius-parallax.md) | [Two nights with Venus, one evening with Mars and detection curves for both observers](figures/hevelius-parallax.png) · [Individual readings](figures/hevelius-parallax-design.csv) |
 | [How does instrument choice affect the Venus result?](venus-parallax-recovery-1590.md) | [Eleven afternoons](figures/venus-1590-parallax-recovery.png) |
@@ -85,6 +86,7 @@ The [explorer guide](explorer-guide.md) explains controls, scales and downloads.
 | [How does the observer’s position change the Moon’s height?](moon-parallax.md) | [Parallax](figures/moon-parallax.png) |
 | [How wide was Earth’s shadow?](eclipse-shadow.md) | [Partial eclipses](figures/eclipse-shadow.png) · [Individual accounts](figures/eclipse-shadow-logs.png) |
 | [How did astronomers infer physical size from apparent size?](body-sizes.md) | [Diameters](figures/body-sizes.png) |
+| [Where did the Sun’s distance come from?](distance-scale.md) | [Solar distance by author](figures/distance-scale.png) · [Printed and recomputed steps](figures/distance-scale-checks.csv) |
 
 ## Stars and instruments
 

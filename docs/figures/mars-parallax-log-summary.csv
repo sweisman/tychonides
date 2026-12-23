@@ -1,0 +1,19 @@
+campaign,estimate,case,readings,blocks,implied_parallax_arcsec,standard_error_arcsec,session_error_arcsec,sessions_required,scatter_arcsec
+1582-83,readings alone,refractions from the log's table,152,10,-37,20,48,0,74
+1582-83,readings alone,no refraction,152,10,-52,23,,,82
+1582-83,readings alone,modern refraction,152,10,-29,20,,,73
+1582-83,readings alone,every clock -10 minutes,152,10,-43,21,,,75
+1582-83,readings alone,every clock +10 minutes,152,10,-28,21,,,75
+1582-83,readings alone,Mars placed half a degree farther east,152,10,-38,21,,,74
+1582-83,readings alone,without the neighboring readings,101,8,-9,26,,,83
+1582-83,"theory's path, a line for each block",refractions from the log's table,152,10,-37,20,47,0,74
+1582-83,"theory's path, a constant for each night and star",refractions from the log's table,117,21,-52,27,85,0,90
+1587,readings alone,refractions from the log's table,31,2,127,40,1230,0,67
+1587,readings alone,no refraction,31,2,-83,37,,,63
+1587,readings alone,modern refraction,31,2,76,34,,,57
+1587,readings alone,every clock -10 minutes,31,2,97,46,,,77
+1587,readings alone,every clock +10 minutes,31,2,166,36,,,60
+1587,readings alone,Mars placed half a degree farther east,31,2,132,41,,,69
+1587,readings alone,without the neighboring readings,0,,,,,,
+1587,"theory's path, a line for each block",refractions from the log's table,31,2,133,41,1214,0,69
+1587,"theory's path, a constant for each night and star",refractions from the log's table,48,9,20,41,284,0,81

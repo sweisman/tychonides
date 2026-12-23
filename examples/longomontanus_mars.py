@@ -309,6 +309,7 @@ class Theory:
             "semidiameter": semidiameter,
             "commutation": float(mm.wrapped(longitude - eccentric)),
             "from_mean_equinox": longitude,
+            "seen_distance": seen_distance,
             "longitude": (longitude + equinox) % 360,
             "node": node,
             "latitude": self.latitude(distance, eccentric - node, seen_distance),

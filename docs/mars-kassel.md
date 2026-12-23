@@ -94,6 +94,35 @@ mouth of Pegasus). [Every reading](figures/mars-kassel-readings.csv) and
 
 [Summary file](figures/mars-kassel-summary.csv)
 
+## What the two places could show
+
+Kassel and Uraniborg stand 0.087 of an Earth radius apart in a straight
+line, and 0.047 to 0.087 across the line of sight to Mars at these hours. Two
+observers that far apart see Mars in slightly different directions, by an
+amount that depends on its distance. The table sets that shift, for each
+scale of the [Sun’s distance](distance-scale.md), beside what the pairs leave.
+The proportion of Mars’s distance to the Sun’s is taken from DE441, which
+puts Mars 0.38 of the Sun’s distance away in August 1593 and 0.49 to 0.50 in
+October 1595.
+
+| Sun’s distance | Parallax of Mars, 1593 and 1595 | Shift from the two places alone | Shift with the hours between readings |
+| --- | ---: | ---: | ---: |
+| 1,150, Tycho | 473″ and 360″ to 365″ | median 24″, at most 38″ | median 86″, at most 322″ |
+| 1,288, Longomontanus | 422″ and 321″ to 326″ | median 22″, at most 34″ | median 76″, at most 288″ |
+| 23,455, modern | 23″ and 18″ | median 1.2″, at most 1.9″ | median 4.2″, at most 16″ |
+
+The 14 pairs are left with a median difference of 100″ and at most 391″
+after the computed change. The shift from the two places alone is a quarter
+of that at Tycho’s scale. The hours between a Kassel reading and its
+Uraniborg partner, up to 6.7, turn the Earth and add a larger shift: on
+October 15, 1595 it would be +307″ for the bright star of Aries and −322″ for
+Aldebaran at Tycho’s scale, where the two pairs are left with +71″ and −58″.
+A test of that kind is the single-site test of the
+[parallax campaigns](mars-parallax-1583.md) carried between two clocks.
+Kassel prints its hours to the half hour, and its distances run 1.8′ longer
+than Uraniborg’s on average, so these pairs do not separate the scales.
+[Each pair](figures/mars-kassel-baseline.csv)
+
 ## How the readings are compared
 
 Each reading is compared with a distance computed for its own instant and its

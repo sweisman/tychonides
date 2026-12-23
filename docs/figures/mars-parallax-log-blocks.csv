@@ -1,0 +1,13 @@
+campaign,star,first_night,nights,sessions,readings,trend,parallax_factor_range,implied_parallax_arcsec,standard_error_arcsec
+1582-83,bright foot of Erichthonius,1582-11-23,3,5,23,parabola,0.82,-6,23
+1582-83,lower head of Gemini,1582-12-26,3,5,13,parabola,0.59,33,56
+1582-83,upper head of Gemini,1582-12-26,2,3,6,line,0.12,108,277
+1582-83,bright foot of Erichthonius,1583-01-16,4,8,17,parabola,1.07,-24,35
+1582-83,lower head of Gemini,1583-01-16,4,9,18,parabola,1.06,-106,61
+1582-83,upper head of Gemini,1583-01-16,4,7,16,parabola,0.78,-113,55
+1582-83,heart of Leo,1583-01-16,4,7,17,parabola,0.91,97,36
+1582-83,bright foot of Erichthonius,1583-02-06,3,5,15,parabola,0.60,8,8
+1582-83,heart of Leo,1583-02-06,4,5,17,parabola,0.86,-30,26
+1582-83,star in armpit of lower Gemini,1583-01-17,2,4,10,line,0.96,-71,161
+1587,heart of Leo,1587-03-10,3,4,15,parabola,0.56,463,81
+1587,Arcturus,1587-03-10,2,3,16,line,0.93,62,24

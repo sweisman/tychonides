@@ -1,0 +1,494 @@
+group,name,argument,source_id,printed_page,id,expression,quantity,unit,value_exact
+figure,tycho eccentric radius after Copernicus,,brahe-progymnasmata-erara,97,assertion-sbrahe-progymnasmata-erara-3d931fc980a95bfacd65,1142,distance_in_semidiameters,source_semidiameter,1142
+figure,tycho apogee less perigee,,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-f2bc3d15c0bb04f7c4de,82 semidiameters,distance_in_semidiameters,source_semidiameter,82
+figure,tycho center of the eccentric,,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-b17030f901318456dda9,41 semidiameters,distance_in_semidiameters,source_semidiameter,41
+figure,tycho solar parallax,,brahe-progymnasmata-erara,414,assertion-sbrahe-progymnasmata-erara-963b3bca508b81d5e333,three minutes,parallax_angle,arcsecond,180
+figure,tycho Saturn parallax,,brahe-progymnasmata-erara,414,assertion-sbrahe-progymnasmata-erara-cadef6ecc079647ae4e0,third part of a minute,parallax_angle,arcsecond,20
+figure,"tycho greatest distance, chapter 1",,brahe-progymnasmata-erara,423,assertion-sbrahe-progymnasmata-erara-fb10363acc5b64478302,"1,182",distance_in_semidiameters,source_semidiameter,1182
+figure,tycho annual orb after Copernicus,,brahe-progymnasmata-erara,424,assertion-sbrahe-progymnasmata-erara-8e5a180934709973c1a5,"1,142",distance_in_semidiameters,source_semidiameter,1142
+figure,tycho Saturn apogee in solar radii,,brahe-progymnasmata-erara,424,assertion-sbrahe-progymnasmata-erara-c6d9038df0d9e633a222,9° 42′,source_sexagesimal_length,source_length_part,97/10
+figure,tycho Saturn from the Sun,,brahe-progymnasmata-erara,424,assertion-sbrahe-progymnasmata-erara-e50fcb1d7337fca98bbf,"11,077",distance_in_semidiameters,source_semidiameter,11077
+figure,tycho Saturn from the Earth,,brahe-progymnasmata-erara,424,assertion-sbrahe-progymnasmata-erara-d973655feaea54bc90de,"12,220",distance_in_semidiameters,source_semidiameter,12220
+figure,tycho reports Copernicus,,brahe-progymnasmata-erara,472,assertion-sbrahe-progymnasmata-erara-84f138e99c54fba4858d,1142,distance_in_semidiameters,source_semidiameter,1142
+figure,tycho reports Ptolemy,,brahe-progymnasmata-erara,472,assertion-sbrahe-progymnasmata-erara-a720cbc84fb7d6c242a0,1165,distance_in_semidiameters,source_semidiameter,1165
+figure,"tycho reports Offusius, diameters",,brahe-progymnasmata-erara,472,assertion-sbrahe-progymnasmata-erara-0ede800eddfe8e02e0dd,576,source_scalar,source_scalar,576
+figure,tycho doubles Offusius,,brahe-progymnasmata-erara,472,assertion-sbrahe-progymnasmata-erara-6ab8054162d85150d728,1152,distance_in_semidiameters,source_semidiameter,1152
+figure,tycho adopted mean,,brahe-progymnasmata-erara,472,assertion-sbrahe-progymnasmata-erara-ef350fc1cb800e63cba8,1150,distance_in_semidiameters,source_semidiameter,1150
+figure,tycho greatest,,brahe-progymnasmata-erara,474,assertion-sbrahe-progymnasmata-erara-fe4cf5ca1f473ce0a3d9,1190,distance_in_semidiameters,source_semidiameter,1190
+figure,tycho least,,brahe-progymnasmata-erara,474,assertion-sbrahe-progymnasmata-erara-9d061cd3765ec5863088,1110,distance_in_semidiameters,source_semidiameter,1110
+figure,tycho Mars,,brahe-progymnasmata-erara,476,assertion-sbrahe-progymnasmata-erara-03fae021377826ba10e3,1745,distance_in_semidiameters,source_semidiameter,1745
+figure,tycho Jupiter,,brahe-progymnasmata-erara,476,assertion-sbrahe-progymnasmata-erara-d509b283904cbcedea6e,3990,distance_in_semidiameters,source_semidiameter,3990
+figure,tycho Saturn,,brahe-progymnasmata-erara,476,assertion-sbrahe-progymnasmata-erara-27f3d2000c7ccdb9b6d7,10550,distance_in_semidiameters,source_semidiameter,10550
+figure,"tycho reports the ancients, Venus",,brahe-progymnasmata-erara,468,assertion-sbrahe-progymnasmata-erara-0bfdc1e1c8e3dbcd3836,618,distance_in_semidiameters,source_semidiameter,618
+figure,"tycho reports the ancients, Mars",,brahe-progymnasmata-erara,468,assertion-sbrahe-progymnasmata-erara-6cc45850c4fba9afb41b,4584,distance_in_semidiameters,source_semidiameter,4584
+figure,"tycho reports the ancients, Jupiter",,brahe-progymnasmata-erara,468,assertion-sbrahe-progymnasmata-erara-e53adc937b80b91832e5,10423,distance_in_semidiameters,source_semidiameter,10423
+figure,"tycho reports the ancients, Saturn",,brahe-progymnasmata-erara,468,assertion-sbrahe-progymnasmata-erara-3179423d62526937414f,18500,distance_in_semidiameters,source_semidiameter,18500
+figure,"tycho reports the ancients, fixed stars",,brahe-progymnasmata-erara,468,assertion-sbrahe-progymnasmata-erara-d7ab04aec2afbc472a73,19000,distance_in_semidiameters,source_semidiameter,19000
+figure,longomontanus Moon,,longomontanus-astronomia-danica,241,assertion-slongomontanus-astronomia-danica-826a09866aa74811e993,56 Earth-radii,distance_in_semidiameters,source_semidiameter,56
+figure,longomontanus greatest digression,,longomontanus-astronomia-danica,241,assertion-slongomontanus-astronomia-danica-1b9f3ef700fc63a13121,2° 30′,calculation_angle,arcsecond,9000
+figure,longomontanus first result,,longomontanus-astronomia-danica,241,assertion-slongomontanus-astronomia-danica-00dfbf79e8228200cd1d,1283 Earth-radii,distance_in_semidiameters,source_semidiameter,1283
+figure,longomontanus square,,longomontanus-astronomia-danica,241,assertion-slongomontanus-astronomia-danica-d4d51027d141e931fe56,"1,516,860 1188/1849",source_scalar,source_scalar,2804675328/1849
+figure,longomontanus root,,longomontanus-astronomia-danica,241,assertion-slongomontanus-astronomia-danica-b0d574d57856fc819ba4,1231 61/100,source_scalar,source_scalar,123161/100
+figure,longomontanus adopted mean,,longomontanus-astronomia-danica,241,assertion-slongomontanus-astronomia-danica-c890a2712c590942a45c,1288 Earth-radii,distance_in_semidiameters,source_semidiameter,1288
+figure,longomontanus table mean,,longomontanus-astronomia-danica,276,assertion-slongomontanus-astronomia-danica-ae4532632e10054a179a,1288 semidiameters,distance_in_semidiameters,source_semidiameter,1288
+figure,longomontanus mean to extreme,,longomontanus-astronomia-danica,276,assertion-slongomontanus-astronomia-danica-0e4b61b9a4e35b828082,46 semidiameters,distance_in_semidiameters,source_semidiameter,46
+figure,"longomontanus shadow, Sun",,longomontanus-astronomia-danica,295,assertion-slongomontanus-astronomia-danica-454cd08f4eee291e56ca,1288 semidiameters,distance_in_semidiameters,source_semidiameter,1288
+figure,"longomontanus shadow, solar semidiameter",,longomontanus-astronomia-danica,295,assertion-slongomontanus-astronomia-danica-0eb92c8742cbbcc2969d,15′ 30″,calculation_angle,arcsecond,930
+figure,"longomontanus shadow, solar radius",,longomontanus-astronomia-danica,295,assertion-slongomontanus-astronomia-danica-70446f416a317ea16740,5 807/1000 semidiameters,distance_in_semidiameters,source_semidiameter,5807/1000
+figure,"longomontanus shadow, radius less the Earth",,longomontanus-astronomia-danica,295,assertion-slongomontanus-astronomia-danica-8efa25cb72bc8f31c472,4 807/1000 semidiameters,distance_in_semidiameters,source_semidiameter,4807/1000
+figure,"longomontanus shadow, Sun to apex",,longomontanus-astronomia-danica,295,assertion-slongomontanus-astronomia-danica-c599f7ea10e79fa4d2cf,1556 semidiameters,distance_in_semidiameters,source_semidiameter,1556
+figure,"longomontanus shadow, cone",,longomontanus-astronomia-danica,295,assertion-slongomontanus-astronomia-danica-588fea2211cb8b14d284,268 semidiameters,distance_in_semidiameters,source_semidiameter,268
+figure,"longomontanus shadow, Moon to apex",,longomontanus-astronomia-danica,295,assertion-slongomontanus-astronomia-danica-05f9d2dada199a826a53,212 semidiameters,distance_in_semidiameters,source_semidiameter,212
+figure,"longomontanus shadow, Moon",,longomontanus-astronomia-danica,295,assertion-slongomontanus-astronomia-danica-9944055b785b6b2e33fd,56 semidiameters,distance_in_semidiameters,source_semidiameter,56
+figure,"longomontanus shadow, radius at the Moon",,longomontanus-astronomia-danica,295,assertion-slongomontanus-astronomia-danica-ca4145aefada410c2cac,47′ 28″,calculation_angle,arcsecond,2848
+figure,"longomontanus shadow, computed",,longomontanus-astronomia-danica,295,assertion-slongomontanus-astronomia-danica-e07b9291b1d8b393b383,48′ 34″,calculation_angle,arcsecond,2914
+figure,"longomontanus shadow, observed",,longomontanus-astronomia-danica,295,assertion-slongomontanus-astronomia-danica-4d4ba075f55fd21da0c1,44′ 10″,calculation_angle,arcsecond,2650
+figure,longomontanus greatest,,longomontanus-astronomia-danica,297,assertion-slongomontanus-astronomia-danica-7eb33e60638b85b342f8,1334,distance_in_semidiameters,source_semidiameter,1334
+figure,longomontanus least,,longomontanus-astronomia-danica,297,assertion-slongomontanus-astronomia-danica-192b75e6a20214e46756,1242,distance_in_semidiameters,source_semidiameter,1242
+figure,longomontanus uses Tycho's mean,,longomontanus-astronomia-danica,159,assertion-slongomontanus-astronomia-danica-a767b7d94e0eb89f64e7,1150,distance_in_semidiameters,source_semidiameter,1150
+figure,"longomontanus reduction, altitude",,longomontanus-astronomia-danica,183,assertion-slongomontanus-astronomia-danica-7e21609b5dcfc78cd415,35 | 22 | 30,altitude,arcsecond,127350
+figure,"longomontanus reduction, parallax",,longomontanus-astronomia-danica,183,assertion-slongomontanus-astronomia-danica-1ee4dec59905f6e2aeef,0 | 2 | 26,parallax_angle,arcsecond,146
+figure,longomontanus Venus,,longomontanus-astronomia-danica,185,assertion-slongomontanus-astronomia-danica-ece61bf5bdc2ebfef3b3,850,distance_in_semidiameters,source_semidiameter,850
+figure,longomontanus Venus altitude,,longomontanus-astronomia-danica,185,assertion-slongomontanus-astronomia-danica-783c6ca7b10ba8a0e1df,15½ degrees,altitude,arcsecond,55800
+figure,longomontanus Venus parallax,,longomontanus-astronomia-danica,185,assertion-slongomontanus-astronomia-danica-ddac95fbc2dc42f7a9d5,4 minutes,parallax_angle,arcsecond,240
+tycho parallax,maximum,0,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-dbf3c5ca04fee534edbd,2′ 54″,parallax_angle,arcsecond,174
+tycho parallax,maximum,1,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-f6aee3fd538cd605e048,2′ 54″,parallax_angle,arcsecond,174
+tycho parallax,maximum,2,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-0d6baec830c44f27af37,2′ 54″,parallax_angle,arcsecond,174
+tycho parallax,maximum,3,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-4a6183c80a0b57e33289,2′ 54″,parallax_angle,arcsecond,174
+tycho parallax,maximum,4,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-adf4ee91638f659ad97b,2′ 53″,parallax_angle,arcsecond,173
+tycho parallax,maximum,5,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-7cb762b5b4c1d1d59631,2′ 53″,parallax_angle,arcsecond,173
+tycho parallax,maximum,6,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-9d3b2bbf382be580ac2a,2′ 53″,parallax_angle,arcsecond,173
+tycho parallax,maximum,7,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-0f1b7a7e4cf5d8f8611e,2′ 52″,parallax_angle,arcsecond,172
+tycho parallax,maximum,8,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-d2d0854b4352703517f8,2′ 52″,parallax_angle,arcsecond,172
+tycho parallax,maximum,9,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-02eecf144161c1a63011,2′ 51″,parallax_angle,arcsecond,171
+tycho parallax,maximum,10,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-0dd3d1ab618b51cb6ea0,2′ 51″,parallax_angle,arcsecond,171
+tycho parallax,maximum,11,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-74f0705ef78266ad3fcd,2′ 50″,parallax_angle,arcsecond,170
+tycho parallax,maximum,12,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-93eb0f8673c0f764950e,2′ 50″,parallax_angle,arcsecond,170
+tycho parallax,maximum,13,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-670739b4cb4907a9f5c2,2′ 49″,parallax_angle,arcsecond,169
+tycho parallax,maximum,14,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-e60b4fcbf19183ed0e32,2′ 48″,parallax_angle,arcsecond,168
+tycho parallax,maximum,15,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-9ea04e7c28740b5b219f,2′ 48″,parallax_angle,arcsecond,168
+tycho parallax,maximum,16,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-ab2bd2ae56e632094d0f,2′ 47″,parallax_angle,arcsecond,167
+tycho parallax,maximum,17,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-35420631849ec9a82af4,2′ 46″,parallax_angle,arcsecond,166
+tycho parallax,maximum,18,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-31fbaa90e8c05c971fd9,2′ 46″,parallax_angle,arcsecond,166
+tycho parallax,maximum,19,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-7c72645166747b7eef3f,2′ 45″,parallax_angle,arcsecond,165
+tycho parallax,maximum,20,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-e16f95e88f49139c2bae,2′ 44″,parallax_angle,arcsecond,164
+tycho parallax,maximum,21,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-bbab228cd0a1044c3d82,2′ 43″,parallax_angle,arcsecond,163
+tycho parallax,maximum,22,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-8f03919c2e4f6b835c7b,2′ 42″,parallax_angle,arcsecond,162
+tycho parallax,maximum,23,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-78679d00cc183ecd80d8,2′ 41″,parallax_angle,arcsecond,161
+tycho parallax,maximum,24,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-d93fe06cbff97f6127c9,2′ 40″,parallax_angle,arcsecond,160
+tycho parallax,maximum,25,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-4e46b9d95d15f10ec081,2′ 38″,parallax_angle,arcsecond,158
+tycho parallax,maximum,26,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-342e1fe60cfae0563da8,2′ 37″,parallax_angle,arcsecond,157
+tycho parallax,maximum,27,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-4c638adce3f728c8fe84,2′ 35″,parallax_angle,arcsecond,155
+tycho parallax,maximum,28,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-5f136db70e512b8309dd,2′ 33″,parallax_angle,arcsecond,153
+tycho parallax,maximum,29,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-756a2b87b7c0fd02963c,2′ 31″,parallax_angle,arcsecond,151
+tycho parallax,maximum,30,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-11a4dad5e9572f6a68c1,2′ 30″,parallax_angle,arcsecond,150
+tycho parallax,maximum,31,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-1807e9650b5dc3b5edb9,2′ 28″,parallax_angle,arcsecond,148
+tycho parallax,maximum,32,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-a62c953070abd4ae028e,2′ 27″,parallax_angle,arcsecond,147
+tycho parallax,maximum,33,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-b3dda6464fe1380ed7b6,2′ 25″,parallax_angle,arcsecond,145
+tycho parallax,maximum,34,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-fb9a75fb39c3197d4c98,2′ 23″,parallax_angle,arcsecond,143
+tycho parallax,maximum,35,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-7dd91a0fda29c9776651,2′ 22″,parallax_angle,arcsecond,142
+tycho parallax,maximum,36,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-551b6ecb93ed1f76ceb8,2′ 20″,parallax_angle,arcsecond,140
+tycho parallax,maximum,37,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-33d017084de5263841a0,2′ 18″,parallax_angle,arcsecond,138
+tycho parallax,maximum,38,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-9ffd34e5b18c573a4846,2′ 17″,parallax_angle,arcsecond,137
+tycho parallax,maximum,39,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-d868b79fe785125ce2a5,2′ 15″,parallax_angle,arcsecond,135
+tycho parallax,maximum,40,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-be49bcb334cbdc23d548,2′ 13″,parallax_angle,arcsecond,133
+tycho parallax,maximum,41,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-02247c609c433a1f59a9,2′ 11″,parallax_angle,arcsecond,131
+tycho parallax,maximum,42,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-ffa5283ae5838b8bab70,2′ 9″,parallax_angle,arcsecond,129
+tycho parallax,maximum,43,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-284b6d5bfe6f9e79d38b,2′ 7″,parallax_angle,arcsecond,127
+tycho parallax,maximum,44,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-3aadbdc790f781235555,2′ 5″,parallax_angle,arcsecond,125
+tycho parallax,maximum,45,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-dcaaf1f8a55d207d8fda,2′ 3″,parallax_angle,arcsecond,123
+tycho parallax,maximum,46,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-f6fbd5a2b54e597d9533,2′ 1″,parallax_angle,arcsecond,121
+tycho parallax,maximum,47,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-05149af10ac79ecd8f90,1′ 59″,parallax_angle,arcsecond,119
+tycho parallax,maximum,48,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-b0cee8a821f6fcbaa244,1′ 57″,parallax_angle,arcsecond,117
+tycho parallax,maximum,49,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-47df78ab85f6a6e45f1d,1′ 55″,parallax_angle,arcsecond,115
+tycho parallax,maximum,50,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-9a6f37fbf7e7070d98ef,1′ 52″,parallax_angle,arcsecond,112
+tycho parallax,maximum,51,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-6dcba289b496afb7d67d,1′ 50″,parallax_angle,arcsecond,110
+tycho parallax,maximum,52,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-5e3865ec71182bfeac9a,1′ 47″,parallax_angle,arcsecond,107
+tycho parallax,maximum,53,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-9bc3bf8097044a1c16c5,1′ 45″,parallax_angle,arcsecond,105
+tycho parallax,maximum,54,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-b08449999954995a1f15,1′ 43″,parallax_angle,arcsecond,103
+tycho parallax,maximum,55,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-55284f388d72f10c40d8,1′ 40″,parallax_angle,arcsecond,100
+tycho parallax,maximum,56,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-f9fa97d82bc7efcbe1b9,1′ 38″,parallax_angle,arcsecond,98
+tycho parallax,maximum,57,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-3b4bf2d18c620df4c5b9,1′ 35″,parallax_angle,arcsecond,95
+tycho parallax,maximum,58,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-dd64d72dda31a443a7ae,1′ 32″,parallax_angle,arcsecond,92
+tycho parallax,maximum,59,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-6655b5c269653b81460c,1′ 30″,parallax_angle,arcsecond,90
+tycho parallax,maximum,60,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-d9ede9c65cc6fb1d8102,1′ 27″,parallax_angle,arcsecond,87
+tycho parallax,maximum,61,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-a76d991bb39a09bd0c8c,1′ 25″,parallax_angle,arcsecond,85
+tycho parallax,maximum,62,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-4e868def9bb094fee80f,1′ 22″,parallax_angle,arcsecond,82
+tycho parallax,maximum,63,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-c072d5d821b867dbb907,1′ 19″,parallax_angle,arcsecond,79
+tycho parallax,maximum,64,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-e74095b4317b388a647b,1′ 16″,parallax_angle,arcsecond,76
+tycho parallax,maximum,65,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-46c9b5a2bf0a2b6fa9f5,1′ 13″,parallax_angle,arcsecond,73
+tycho parallax,maximum,66,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-b3f866bd9b07263e05c2,1′ 10″,parallax_angle,arcsecond,70
+tycho parallax,maximum,67,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-25c303b71e3c0a662918,1′ 8″,parallax_angle,arcsecond,68
+tycho parallax,maximum,68,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-68483d6b8c5d277e7bf4,1′ 5″,parallax_angle,arcsecond,65
+tycho parallax,maximum,69,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-da04620ee75dd8b48772,1′ 2″,parallax_angle,arcsecond,62
+tycho parallax,maximum,70,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-b7f9dd65e2499d79f0cb,0′ 59″,parallax_angle,arcsecond,59
+tycho parallax,maximum,71,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-8f17ee17f3dfc252e611,0′ 56″,parallax_angle,arcsecond,56
+tycho parallax,maximum,72,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-00732417391dd77107d4,0′ 53″,parallax_angle,arcsecond,53
+tycho parallax,maximum,73,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-ea5b11d3b1f81dcd1295,0′ 50″,parallax_angle,arcsecond,50
+tycho parallax,maximum,74,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-02eee7e7c13eb4f61ed3,0′ 47″,parallax_angle,arcsecond,47
+tycho parallax,maximum,75,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-8387e214ce9aaaad5b65,0′ 45″,parallax_angle,arcsecond,45
+tycho parallax,maximum,76,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-25ad2fd69901f52f5fa4,0′ 42″,parallax_angle,arcsecond,42
+tycho parallax,maximum,77,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-6a5f0a4294fdba47a3fb,0′ 39″,parallax_angle,arcsecond,39
+tycho parallax,maximum,78,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-8c7a19c7d4129630d38e,0′ 36″,parallax_angle,arcsecond,36
+tycho parallax,maximum,79,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-10d3e88a54374929755f,0′ 33″,parallax_angle,arcsecond,33
+tycho parallax,maximum,80,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-f2565cfba442e7693baa,0′ 30″,parallax_angle,arcsecond,30
+tycho parallax,maximum,81,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-9eae779aa81d34c5590e,0′ 27″,parallax_angle,arcsecond,27
+tycho parallax,maximum,82,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-37b5b0cd9870edb4fba4,0′ 24″,parallax_angle,arcsecond,24
+tycho parallax,maximum,83,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-22895c84c066c1548914,0′ 21″,parallax_angle,arcsecond,21
+tycho parallax,maximum,84,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-e8f6496c39e57bdecbf3,0′ 18″,parallax_angle,arcsecond,18
+tycho parallax,maximum,85,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-0548b530a85b02d69b84,0′ 15″,parallax_angle,arcsecond,15
+tycho parallax,maximum,86,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-21373c4ec8b85c876188,0′ 12″,parallax_angle,arcsecond,12
+tycho parallax,maximum,87,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-fdb7c3eb78fcbe39bb83,0′ 9″,parallax_angle,arcsecond,9
+tycho parallax,maximum,88,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-3b2dc16119733f0fe3fc,0′ 6″,parallax_angle,arcsecond,6
+tycho parallax,maximum,89,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-f27d921143ca07d54f4f,0′ 3″,parallax_angle,arcsecond,3
+tycho parallax,maximum,90,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-c334b30a89b9d1a7770b,0′ 0″,parallax_angle,arcsecond,0
+tycho parallax,mean,0,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-d15815318caad79fbd6f,3′ 0″,parallax_angle,arcsecond,180
+tycho parallax,mean,1,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-d6d8823aec9f94c6804e,3′ 0″,parallax_angle,arcsecond,180
+tycho parallax,mean,2,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-615339164b42fa61abbb,3′ 0″,parallax_angle,arcsecond,180
+tycho parallax,mean,3,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-f4908232716b6f9765e7,3′ 0″,parallax_angle,arcsecond,180
+tycho parallax,mean,4,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-ea6f1272104af30ba584,2′ 59″,parallax_angle,arcsecond,179
+tycho parallax,mean,5,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-b558c7aa0530941a1b4a,2′ 59″,parallax_angle,arcsecond,179
+tycho parallax,mean,6,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-44d20c4ffc3a6f5a3853,2′ 59″,parallax_angle,arcsecond,179
+tycho parallax,mean,7,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-1a1748c3417f8139fe43,2′ 58″,parallax_angle,arcsecond,178
+tycho parallax,mean,8,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-c954534ca9826274c322,2′ 58″,parallax_angle,arcsecond,178
+tycho parallax,mean,9,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-a66cc90ff3f3be2959b1,2′ 57″,parallax_angle,arcsecond,177
+tycho parallax,mean,10,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-6e61adecc8fb72a48202,2′ 57″,parallax_angle,arcsecond,177
+tycho parallax,mean,11,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-cc77c6a12eccf47fa3e7,2′ 56″,parallax_angle,arcsecond,176
+tycho parallax,mean,12,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-b3b2fec6351ee042332b,2′ 56″,parallax_angle,arcsecond,176
+tycho parallax,mean,13,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-e851b5c1ada6ae13fb65,2′ 55″,parallax_angle,arcsecond,175
+tycho parallax,mean,14,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-f3fde9cca5c6bb766a02,2′ 54″,parallax_angle,arcsecond,174
+tycho parallax,mean,15,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-30766cacf52d0fb9ec9b,2′ 54″,parallax_angle,arcsecond,174
+tycho parallax,mean,16,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-db038d19d3141688c3d1,2′ 53″,parallax_angle,arcsecond,173
+tycho parallax,mean,17,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-4e3b835c0b2f67d181ee,2′ 52″,parallax_angle,arcsecond,172
+tycho parallax,mean,18,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-5d991ab5f98c2a785914,2′ 51″,parallax_angle,arcsecond,171
+tycho parallax,mean,19,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-88062693d38d65cec24e,2′ 50″,parallax_angle,arcsecond,170
+tycho parallax,mean,20,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-8ff1ecd458be0fadd631,2′ 50″,parallax_angle,arcsecond,170
+tycho parallax,mean,21,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-fe2401437030a1a79590,2′ 49″,parallax_angle,arcsecond,169
+tycho parallax,mean,22,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-d4ff6bd17eb2c9ec6cc8,2′ 48″,parallax_angle,arcsecond,168
+tycho parallax,mean,23,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-a32cad40d800b0f201ee,2′ 46″,parallax_angle,arcsecond,166
+tycho parallax,mean,24,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-a8850c8a5fb42b9652c9,2′ 45″,parallax_angle,arcsecond,165
+tycho parallax,mean,25,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-d507ac137a68d2d628c7,2′ 44″,parallax_angle,arcsecond,164
+tycho parallax,mean,26,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-c08fb60c0c66d1978c97,2′ 43″,parallax_angle,arcsecond,163
+tycho parallax,mean,27,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-a3f373a86b11a59762f1,2′ 41″,parallax_angle,arcsecond,161
+tycho parallax,mean,28,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-55082097f937fe559c2f,2′ 39″,parallax_angle,arcsecond,159
+tycho parallax,mean,29,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-7ac668625c46644cf128,2′ 37″,parallax_angle,arcsecond,157
+tycho parallax,mean,30,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-01d3afb21026e2350945,2′ 36″,parallax_angle,arcsecond,156
+tycho parallax,mean,31,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-7746e597a7da45e62c1d,2′ 34″,parallax_angle,arcsecond,154
+tycho parallax,mean,32,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-1bdb14b80d4b8064fda0,2′ 32″,parallax_angle,arcsecond,152
+tycho parallax,mean,33,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-0ac0f78c3357d74d569e,2′ 30″,parallax_angle,arcsecond,150
+tycho parallax,mean,34,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-ee8f378e2b33a12fbcba,2′ 29″,parallax_angle,arcsecond,149
+tycho parallax,mean,35,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-b6e1af69b76a1c683721,2′ 27″,parallax_angle,arcsecond,147
+tycho parallax,mean,36,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-2d51f9bde30d43d2bb92,2′ 25″,parallax_angle,arcsecond,145
+tycho parallax,mean,37,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-45ba2ad1541bcf74a5c5,2′ 23″,parallax_angle,arcsecond,143
+tycho parallax,mean,38,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-173efe8f074cbf806b97,2′ 21″,parallax_angle,arcsecond,141
+tycho parallax,mean,39,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-5d2d48f3160920b9106d,2′ 19″,parallax_angle,arcsecond,139
+tycho parallax,mean,40,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-845f151a1946d3fe7a93,2′ 18″,parallax_angle,arcsecond,138
+tycho parallax,mean,41,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-c7770ef3d39c7628a6c1,2′ 16″,parallax_angle,arcsecond,136
+tycho parallax,mean,42,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-6a4b76a2fee97abcf220,2′ 14″,parallax_angle,arcsecond,134
+tycho parallax,mean,43,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-11234ca03837ed7033c4,2′ 12″,parallax_angle,arcsecond,132
+tycho parallax,mean,44,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-934cf425259d118f6a22,2′ 9″,parallax_angle,arcsecond,129
+tycho parallax,mean,45,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-82396b92771b02b16984,2′ 7″,parallax_angle,arcsecond,127
+tycho parallax,mean,46,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-0cd3729945d0f8856f69,2′ 5″,parallax_angle,arcsecond,125
+tycho parallax,mean,47,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-e7b396baa094605710f0,2′ 3″,parallax_angle,arcsecond,123
+tycho parallax,mean,48,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-6248481b2713e4526e8d,2′ 0″,parallax_angle,arcsecond,120
+tycho parallax,mean,49,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-cc642d547e929cad40cf,1′ 58″,parallax_angle,arcsecond,118
+tycho parallax,mean,50,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-6e7a4bd0e4d5292ae0b8,1′ 56″,parallax_angle,arcsecond,116
+tycho parallax,mean,51,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-5e6e566a4ccb5e34adbe,1′ 54″,parallax_angle,arcsecond,114
+tycho parallax,mean,52,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-9d37a13696e5617d941f,1′ 51″,parallax_angle,arcsecond,111
+tycho parallax,mean,53,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-fdb189a0e5d608a55ed7,1′ 48″,parallax_angle,arcsecond,108
+tycho parallax,mean,54,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-584b2303786021302327,1′ 46″,parallax_angle,arcsecond,106
+tycho parallax,mean,55,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-4e7ebb218fc24b29efa6,1′ 43″,parallax_angle,arcsecond,103
+tycho parallax,mean,56,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-8c8557ed7a81ed29c59b,1′ 41″,parallax_angle,arcsecond,101
+tycho parallax,mean,57,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-905ffea1d6feab82ed70,1′ 39″,parallax_angle,arcsecond,99
+tycho parallax,mean,58,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-ee52aa46dd4f698fff88,1′ 36″,parallax_angle,arcsecond,96
+tycho parallax,mean,59,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-29668eee2597cfa0478c,1′ 33″,parallax_angle,arcsecond,93
+tycho parallax,mean,60,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-b17d85b69b24560a63eb,1′ 30″,parallax_angle,arcsecond,90
+tycho parallax,mean,61,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-87d654de73567690e5f8,1′ 28″,parallax_angle,arcsecond,88
+tycho parallax,mean,62,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-393ddafe149b23f80eaf,1′ 25″,parallax_angle,arcsecond,85
+tycho parallax,mean,63,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-d173b966571c187f8c91,1′ 22″,parallax_angle,arcsecond,82
+tycho parallax,mean,64,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-57fc26652ea0784a7a33,1′ 19″,parallax_angle,arcsecond,79
+tycho parallax,mean,65,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-1b88d5946b54d12d07c7,1′ 16″,parallax_angle,arcsecond,76
+tycho parallax,mean,66,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-ad57fcae0afa6efa46fc,1′ 14″,parallax_angle,arcsecond,74
+tycho parallax,mean,67,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-b2b598859364e9dc5934,1′ 11″,parallax_angle,arcsecond,71
+tycho parallax,mean,68,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-7f3ef0d5c20afe23b2ab,1′ 8″,parallax_angle,arcsecond,68
+tycho parallax,mean,69,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-0f302a6386a2be12754c,1′ 5″,parallax_angle,arcsecond,65
+tycho parallax,mean,70,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-802af77bc54f41b77fd4,1′ 2″,parallax_angle,arcsecond,62
+tycho parallax,mean,71,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-2dbcdf5f300a4e4537a8,0′ 59″,parallax_angle,arcsecond,59
+tycho parallax,mean,72,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-c57bb431ff8e1bfd6fd4,0′ 56″,parallax_angle,arcsecond,56
+tycho parallax,mean,73,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-68c30edc899fdd99eb99,0′ 53″,parallax_angle,arcsecond,53
+tycho parallax,mean,74,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-3a5a418f2e025648daa0,0′ 49″,parallax_angle,arcsecond,49
+tycho parallax,mean,75,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-3b9884eab9e3c33b927c,0′ 46″,parallax_angle,arcsecond,46
+tycho parallax,mean,76,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-88422e70d651358bf201,0′ 43″,parallax_angle,arcsecond,43
+tycho parallax,mean,77,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-98d076c79f512b99871d,0′ 40″,parallax_angle,arcsecond,40
+tycho parallax,mean,78,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-13724241faeb704bafcd,0′ 37″,parallax_angle,arcsecond,37
+tycho parallax,mean,79,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-7483e61a27b493c86b3a,0′ 34″,parallax_angle,arcsecond,34
+tycho parallax,mean,80,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-f6bcfe6e711037b4d119,0′ 31″,parallax_angle,arcsecond,31
+tycho parallax,mean,81,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-d4b3ab1cb3e6487d2395,0′ 28″,parallax_angle,arcsecond,28
+tycho parallax,mean,82,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-c22142a944fe7f899c15,0′ 25″,parallax_angle,arcsecond,25
+tycho parallax,mean,83,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-c7187048009f5907b2b4,0′ 21″,parallax_angle,arcsecond,21
+tycho parallax,mean,84,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-eb5c0d8515b3833f975d,0′ 18″,parallax_angle,arcsecond,18
+tycho parallax,mean,85,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-cc4d663e2ffd1f1a1050,0′ 15″,parallax_angle,arcsecond,15
+tycho parallax,mean,86,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-1365937be616e778571c,0′ 12″,parallax_angle,arcsecond,12
+tycho parallax,mean,87,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-761b00e8de4fbba88db1,0′ 9″,parallax_angle,arcsecond,9
+tycho parallax,mean,88,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-ad7cbd3aec0d022ea98a,0′ 6″,parallax_angle,arcsecond,6
+tycho parallax,mean,89,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-9434ac06be138b03cd90,0′ 3″,parallax_angle,arcsecond,3
+tycho parallax,mean,90,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-b47a5883692732c92bb7,0′ 0″,parallax_angle,arcsecond,0
+tycho parallax,minimum,0,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-cd3b178b78045de69a1c,3′ 7″,parallax_angle,arcsecond,187
+tycho parallax,minimum,1,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-d49a4bc0b60dc9cbce80,3′ 7″,parallax_angle,arcsecond,187
+tycho parallax,minimum,2,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-c71654799f32d4a0cd91,3′ 7″,parallax_angle,arcsecond,187
+tycho parallax,minimum,3,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-cf07dfbb38d5de43c1e6,3′ 7″,parallax_angle,arcsecond,187
+tycho parallax,minimum,4,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-074e0d92b23cd76d36d6,3′ 6″,parallax_angle,arcsecond,186
+tycho parallax,minimum,5,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-4786d1865a62ac123376,3′ 6″,parallax_angle,arcsecond,186
+tycho parallax,minimum,6,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-6abe95fedf86e75e77cf,3′ 6″,parallax_angle,arcsecond,186
+tycho parallax,minimum,7,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-30cb87b400450dfb6f52,3′ 5″,parallax_angle,arcsecond,185
+tycho parallax,minimum,8,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-895c462574aa49667f99,3′ 5″,parallax_angle,arcsecond,185
+tycho parallax,minimum,9,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-4875de5435e92040405f,3′ 4″,parallax_angle,arcsecond,184
+tycho parallax,minimum,10,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-a5d73e1e315c3286d7d9,3′ 4″,parallax_angle,arcsecond,184
+tycho parallax,minimum,11,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-d88a5a2df452016de2c0,3′ 3″,parallax_angle,arcsecond,183
+tycho parallax,minimum,12,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-a4de15c9189d4db70b62,3′ 3″,parallax_angle,arcsecond,183
+tycho parallax,minimum,13,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-b5c23f32bd255a10459f,3′ 2″,parallax_angle,arcsecond,182
+tycho parallax,minimum,14,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-017da1809e48852a5d6d,3′ 1″,parallax_angle,arcsecond,181
+tycho parallax,minimum,15,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-c459e11694ef9b0b0e3a,3′ 0″,parallax_angle,arcsecond,180
+tycho parallax,minimum,16,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-a9037c39f5cdd86fc06c,2′ 59″,parallax_angle,arcsecond,179
+tycho parallax,minimum,17,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-6e3c8aa5cab8e7719f64,2′ 58″,parallax_angle,arcsecond,178
+tycho parallax,minimum,18,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-585b6b178f00a7c6dc2f,2′ 58″,parallax_angle,arcsecond,178
+tycho parallax,minimum,19,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-a0c49349cae730d8dfcc,2′ 57″,parallax_angle,arcsecond,177
+tycho parallax,minimum,20,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-c11470e49b1fdae74a63,2′ 56″,parallax_angle,arcsecond,176
+tycho parallax,minimum,21,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-b430bbd0ebb942f9eb21,2′ 55″,parallax_angle,arcsecond,175
+tycho parallax,minimum,22,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-ae136def4e3c69f21281,2′ 53″,parallax_angle,arcsecond,173
+tycho parallax,minimum,23,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-beab4cfe3806a059975d,2′ 52″,parallax_angle,arcsecond,172
+tycho parallax,minimum,24,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-6a90bcf3dc526df0c9e3,2′ 50″,parallax_angle,arcsecond,170
+tycho parallax,minimum,25,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-ba2807d10a90fecdecca,2′ 49″,parallax_angle,arcsecond,169
+tycho parallax,minimum,26,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-2e64e5a1aa5cdff55271,2′ 47″,parallax_angle,arcsecond,167
+tycho parallax,minimum,27,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-d8435d5ddc468eff5755,2′ 45″,parallax_angle,arcsecond,165
+tycho parallax,minimum,28,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-8dd4e89394eeffc7ed03,2′ 44″,parallax_angle,arcsecond,164
+tycho parallax,minimum,29,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-57dfe583b0d788bade4e,2′ 43″,parallax_angle,arcsecond,163
+tycho parallax,minimum,30,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-b9c66ed305c7184e50ca,2′ 42″,parallax_angle,arcsecond,162
+tycho parallax,minimum,31,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-66f8a54ec6322d91dcf5,2′ 40″,parallax_angle,arcsecond,160
+tycho parallax,minimum,32,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-8db0b3d535aa3ebd9c6d,2′ 38″,parallax_angle,arcsecond,158
+tycho parallax,minimum,33,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-0f005a95e0eac739b2ef,2′ 37″,parallax_angle,arcsecond,157
+tycho parallax,minimum,34,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-4df054fbb5729f482ce3,2′ 35″,parallax_angle,arcsecond,155
+tycho parallax,minimum,35,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-6cf5020abc77a3c01568,2′ 33″,parallax_angle,arcsecond,153
+tycho parallax,minimum,36,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-61de7da409d3f46e3a98,2′ 31″,parallax_angle,arcsecond,151
+tycho parallax,minimum,37,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-ea65f13f2859a68a4ed0,2′ 29″,parallax_angle,arcsecond,149
+tycho parallax,minimum,38,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-b27df0b400584a48a80c,2′ 27″,parallax_angle,arcsecond,147
+tycho parallax,minimum,39,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-53e8063e9c4a42745685,2′ 25″,parallax_angle,arcsecond,145
+tycho parallax,minimum,40,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-7ede90751b3d17a8c8fe,2′ 23″,parallax_angle,arcsecond,143
+tycho parallax,minimum,41,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-babb4d1156310c4608e6,2′ 21″,parallax_angle,arcsecond,141
+tycho parallax,minimum,42,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-3e39779587298bad75d3,2′ 19″,parallax_angle,arcsecond,139
+tycho parallax,minimum,43,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-2b32e7158d24d2def6b0,2′ 17″,parallax_angle,arcsecond,137
+tycho parallax,minimum,44,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-7dd32acfed17f1857d20,2′ 15″,parallax_angle,arcsecond,135
+tycho parallax,minimum,45,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-59b71af062ddc75a6f86,2′ 12″,parallax_angle,arcsecond,132
+tycho parallax,minimum,46,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-d921c97ce6d5707baaca,2′ 10″,parallax_angle,arcsecond,130
+tycho parallax,minimum,47,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-93fc0b99e4c0f051c910,2′ 8″,parallax_angle,arcsecond,128
+tycho parallax,minimum,48,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-49d6e7870d33cb6ee7d1,2′ 5″,parallax_angle,arcsecond,125
+tycho parallax,minimum,49,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-77f03f7365964286a38a,2′ 3″,parallax_angle,arcsecond,123
+tycho parallax,minimum,50,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-10d86477ed2bddb27609,2′ 0″,parallax_angle,arcsecond,120
+tycho parallax,minimum,51,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-aa07431bdb1765ee637f,1′ 58″,parallax_angle,arcsecond,118
+tycho parallax,minimum,52,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-14bf9034dca7de4cc5ee,1′ 55″,parallax_angle,arcsecond,115
+tycho parallax,minimum,53,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-bb4d06121a3ca2e89d8f,1′ 52″,parallax_angle,arcsecond,112
+tycho parallax,minimum,54,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-6310e02f5a672c3bfd55,1′ 50″,parallax_angle,arcsecond,110
+tycho parallax,minimum,55,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-16cb4379de2cf7bc313f,1′ 47″,parallax_angle,arcsecond,107
+tycho parallax,minimum,56,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-da8b917f61028907994e,1′ 45″,parallax_angle,arcsecond,105
+tycho parallax,minimum,57,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-7889d825a00cec2518d0,1′ 42″,parallax_angle,arcsecond,102
+tycho parallax,minimum,58,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-4affbc4137efb9b1b1d7,1′ 39″,parallax_angle,arcsecond,99
+tycho parallax,minimum,59,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-94d05faa09a02bdadc81,1′ 36″,parallax_angle,arcsecond,96
+tycho parallax,minimum,60,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-541717836c11c930d69e,1′ 33″,parallax_angle,arcsecond,93
+tycho parallax,minimum,61,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-b2a93221b89d70cd56cd,1′ 31″,parallax_angle,arcsecond,91
+tycho parallax,minimum,62,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-506dfb47f17363450aea,1′ 28″,parallax_angle,arcsecond,88
+tycho parallax,minimum,63,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-fcc7b1a96989bed5f633,1′ 25″,parallax_angle,arcsecond,85
+tycho parallax,minimum,64,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-d4098d4de9755cc2b938,1′ 22″,parallax_angle,arcsecond,82
+tycho parallax,minimum,65,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-c9caef6dec5fb2250b54,1′ 19″,parallax_angle,arcsecond,79
+tycho parallax,minimum,66,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-a2e983f22cde996096cd,1′ 17″,parallax_angle,arcsecond,77
+tycho parallax,minimum,67,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-1244b730316ae1438cac,1′ 14″,parallax_angle,arcsecond,74
+tycho parallax,minimum,68,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-a9af1c990dffa8c94d5c,1′ 11″,parallax_angle,arcsecond,71
+tycho parallax,minimum,69,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-a5651e7bd53eb42d853f,1′ 8″,parallax_angle,arcsecond,68
+tycho parallax,minimum,70,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-6b519c8814653b2f245c,1′ 5″,parallax_angle,arcsecond,65
+tycho parallax,minimum,71,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-65f98c933bb4edcbd502,1′ 2″,parallax_angle,arcsecond,62
+tycho parallax,minimum,72,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-560ea837fd446482218a,0′ 59″,parallax_angle,arcsecond,59
+tycho parallax,minimum,73,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-75e3d82867455bcd8c2f,0′ 56″,parallax_angle,arcsecond,56
+tycho parallax,minimum,74,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-c285c70ef36c5b328b4a,0′ 52″,parallax_angle,arcsecond,52
+tycho parallax,minimum,75,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-0ff95e36695c02141a8c,0′ 48″,parallax_angle,arcsecond,48
+tycho parallax,minimum,76,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-aff955781d854012fbe4,0′ 45″,parallax_angle,arcsecond,45
+tycho parallax,minimum,77,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-c8fb05933b0167ce6a42,0′ 41″,parallax_angle,arcsecond,41
+tycho parallax,minimum,78,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-93f980ea30414144ad32,0′ 38″,parallax_angle,arcsecond,38
+tycho parallax,minimum,79,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-8f08e589d59593466463,0′ 35″,parallax_angle,arcsecond,35
+tycho parallax,minimum,80,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-da91201402abd8d269f4,0′ 32″,parallax_angle,arcsecond,32
+tycho parallax,minimum,81,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-6ca4c34335a3ff1c50eb,0′ 29″,parallax_angle,arcsecond,29
+tycho parallax,minimum,82,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-0df23ccda729d8bf6e7d,0′ 25″,parallax_angle,arcsecond,25
+tycho parallax,minimum,83,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-8f42a89581b999122cfd,0′ 22″,parallax_angle,arcsecond,22
+tycho parallax,minimum,84,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-bf67f05b89b2b28d6712,0′ 19″,parallax_angle,arcsecond,19
+tycho parallax,minimum,85,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-c36c7f8da22298dd03f2,0′ 16″,parallax_angle,arcsecond,16
+tycho parallax,minimum,86,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-312213b5e048927eae48,0′ 13″,parallax_angle,arcsecond,13
+tycho parallax,minimum,87,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-43703083f8770806dd2e,0′ 9″,parallax_angle,arcsecond,9
+tycho parallax,minimum,88,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-d7872e8703bd56794755,0′ 6″,parallax_angle,arcsecond,6
+tycho parallax,minimum,89,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-2234169ab3cae1db4e0e,0′ 3″,parallax_angle,arcsecond,3
+tycho parallax,minimum,90,brahe-progymnasmata-erara,80,assertion-sbrahe-progymnasmata-erara-db4f739e1773af10c399,0′ 0″,parallax_angle,arcsecond,0
+"tycho distance, parts",98,0,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-7454cacf15d9c573d8f7,103584,source_scalar,source_scalar,103584
+"tycho distance, parts",98,1,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-9ec2899f1a98c90c53e0,103571,source_scalar,source_scalar,103571
+"tycho distance, parts",98,2,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-7c88032cd82dad7b021a,103532,source_scalar,source_scalar,103532
+"tycho distance, parts",98,3,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-556e4892da865094a286,103466,source_scalar,source_scalar,103466
+"tycho distance, parts",98,4,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-8511a3bedadb19839380,103375,source_scalar,source_scalar,103375
+"tycho distance, parts",98,5,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-c5ec025bd6d26e62dc53,103259,source_scalar,source_scalar,103259
+"tycho distance, parts",98,6,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-c2fc29b51b73f5447c17,103119,source_scalar,source_scalar,103119
+"tycho distance, parts",98,7,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-98c284b94513cc25085f,102956,source_scalar,source_scalar,102956
+"tycho distance, parts",98,8,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-c0a365dd0d2d5edceb82,102771,source_scalar,source_scalar,102771
+"tycho distance, parts",98,9,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-10acee4b2b1d5a65d682,102566,source_scalar,source_scalar,102566
+"tycho distance, parts",98,10,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-2590c561977e1cf0421f,102341,source_scalar,source_scalar,102341
+"tycho distance, parts",98,11,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-30633211aeffbd4e4826,102098,source_scalar,source_scalar,102098
+"tycho distance, parts",98,12,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-f76f1c1636ed2dac5c04,101839,source_scalar,source_scalar,101839
+"tycho distance, parts",98,13,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-b1b904e01bf742eb72eb,101567,source_scalar,source_scalar,101567
+"tycho distance, parts",98,14,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-38cc2ec87e1d9cc6d8ad,101232,source_scalar,source_scalar,101232
+"tycho distance, parts",98,15,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-7f3655b18366fbf9fc15,100987,source_scalar,source_scalar,100987
+"tycho distance, parts",98,16,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-2b5bc8c8f54d0108c828,100684,source_scalar,source_scalar,100684
+"tycho distance, parts",98,17,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-4d0a96fadf10cd5f48d8,100376,source_scalar,source_scalar,100376
+"tycho distance, parts",98,18,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-acb27db67cae6abea9f0,100069,source_scalar,source_scalar,100069
+"tycho distance, parts",98,19,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-463ec40721f74a4120b3,99752,source_scalar,source_scalar,99752
+"tycho distance, parts",98,20,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-c5fb0c309dc207311926,99440,source_scalar,source_scalar,99440
+"tycho distance, parts",98,21,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-5abc505510f58f304536,99133,source_scalar,source_scalar,99133
+"tycho distance, parts",98,22,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-229fe23841777b1d7442,98832,source_scalar,source_scalar,98832
+"tycho distance, parts",98,23,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-c4fd2c04fa05da0f5534,98539,source_scalar,source_scalar,98539
+"tycho distance, parts",98,24,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-b6b9e88392cc061857a4,98257,source_scalar,source_scalar,98257
+"tycho distance, parts",98,25,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-7afe35a4101936f3e1c9,97988,source_scalar,source_scalar,97988
+"tycho distance, parts",98,26,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-a70426d0e48727e31ed6,97735,source_scalar,source_scalar,97735
+"tycho distance, parts",98,27,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-81c18259e240e8b18faf,97498,source_scalar,source_scalar,97498
+"tycho distance, parts",98,28,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-7336f400de3438ff6f47,97282,source_scalar,source_scalar,97282
+"tycho distance, parts",98,29,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-1ebda7541e171edba336,97086,source_scalar,source_scalar,97086
+"tycho distance, parts",98,30,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-13698dfe87316e469083,96913,source_scalar,source_scalar,96913
+"tycho distance, parts",98,31,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-e61eb558899d413375ea,96764,source_scalar,source_scalar,96764
+"tycho distance, parts",98,32,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-1d7e0a21f40deee82a62,96640,source_scalar,source_scalar,96640
+"tycho distance, parts",98,33,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-de5d49f25d6796f5d979,96543,source_scalar,source_scalar,96543
+"tycho distance, parts",98,34,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-10d3d7b8ec549f8fac72,96472,source_scalar,source_scalar,96472
+"tycho distance, parts",98,35,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-4cae4f0849ec2445eb4d,96430,source_scalar,source_scalar,96430
+"tycho distance, parts",98,36,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-cd54299c7ee5af390855,96416,source_scalar,source_scalar,96416
+"tycho distance, radii",98,0,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-c90e0337abed2dcb12b4,1182 | 56,source_sexagesimal_length,source_length_part,17744/15
+"tycho distance, radii",98,1,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-e21799903e37316adb84,1182 | 47,source_sexagesimal_length,source_length_part,70967/60
+"tycho distance, radii",98,2,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-178258d024b45de43d73,1182 | 20,source_sexagesimal_length,source_length_part,3547/3
+"tycho distance, radii",98,3,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-9b7eca864b0603d2e630,1181 | 35,source_sexagesimal_length,source_length_part,14179/12
+"tycho distance, radii",98,4,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-0ef53da2e8163365cece,1180 | 33,source_sexagesimal_length,source_length_part,23611/20
+"tycho distance, radii",98,5,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-6d3d17e1a9515b5f15f0,1178 | 7,source_sexagesimal_length,source_length_part,70687/60
+"tycho distance, radii",98,6,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-fac1c3ee665f458edfe6,1177 | 38,source_sexagesimal_length,source_length_part,35329/30
+"tycho distance, radii",98,7,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-468e31753dd47684b564,1175 | 46,source_sexagesimal_length,source_length_part,35273/30
+"tycho distance, radii",98,8,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-04cf1003738d28633a06,1173 | 39,source_sexagesimal_length,source_length_part,23473/20
+"tycho distance, radii",98,9,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-24b0d8847c00074f0e63,1171 | 18,source_sexagesimal_length,source_length_part,11713/10
+"tycho distance, radii",98,10,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-c706e75f76ddb8d0737e,1168 | 44,source_sexagesimal_length,source_length_part,17531/15
+"tycho distance, radii",98,11,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-a0872f4c870d823c32bf,1165 | 57,source_sexagesimal_length,source_length_part,23319/20
+"tycho distance, radii",98,12,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-cba9005736c946bfbb81,1163 | 0,source_sexagesimal_length,source_length_part,1163
+"tycho distance, radii",98,13,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-685d0e74c9b028d25ba6,1159 | 54,source_sexagesimal_length,source_length_part,11599/10
+"tycho distance, radii",98,14,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-d038b8475a8ec34f6a75,1156 | 39,source_sexagesimal_length,source_length_part,23133/20
+"tycho distance, radii",98,15,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-ac079e11f7b942a6fe49,1153 | 16,source_sexagesimal_length,source_length_part,17299/15
+"tycho distance, radii",98,16,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-5025775e1f1ddd0d9690,1149 | 49,source_sexagesimal_length,source_length_part,68989/60
+"tycho distance, radii",98,17,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-f84cd8592bb0394a592b,1146 | 18,source_sexagesimal_length,source_length_part,11463/10
+"tycho distance, radii",98,18,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-fc2d21b1a72cce421b23,1142 | 48,source_sexagesimal_length,source_length_part,5714/5
+"tycho distance, radii",98,19,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-c5dc144b4bb451ba09ab,1139 | 16,source_sexagesimal_length,source_length_part,17089/15
+"tycho distance, radii",98,20,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-5df50b6475e0e4ae0d14,1135 | 37,source_sexagesimal_length,source_length_part,68137/60
+"tycho distance, radii",98,21,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-ea1077e2244ffaa3cd3e,1132 | 6,source_sexagesimal_length,source_length_part,11321/10
+"tycho distance, radii",98,22,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-5f3419222f3e2588bfeb,1128 | 40,source_sexagesimal_length,source_length_part,3386/3
+"tycho distance, radii",98,23,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-4b24721bae42d7f7dd9d,1125 | 12,source_sexagesimal_length,source_length_part,5626/5
+"tycho distance, radii",98,24,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-9b7ce1d7f11edf531495,1122 | 6,source_sexagesimal_length,source_length_part,11221/10
+"tycho distance, radii",98,25,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-da23bc8f0f9e7d21c1ad,1119 | 1,source_sexagesimal_length,source_length_part,67141/60
+"tycho distance, radii",98,26,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-811142261de0c09b1d7c,1116 | 8,source_sexagesimal_length,source_length_part,16742/15
+"tycho distance, radii",98,27,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-a0409f11842783c0acc8,1113 | 26,source_sexagesimal_length,source_length_part,33403/30
+"tycho distance, radii",98,28,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-9ff72f2e76d2d6620b43,1110 | 58,source_sexagesimal_length,source_length_part,33329/30
+"tycho distance, radii",98,29,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-2edcd51541708ab6195f,1108 | 43,source_sexagesimal_length,source_length_part,66523/60
+"tycho distance, radii",98,30,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-9e9714efee781246d9b6,1106 | 45,source_sexagesimal_length,source_length_part,4427/4
+"tycho distance, radii",98,31,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-2011385407cd09c4b98a,1105 | 3,source_sexagesimal_length,source_length_part,22101/20
+"tycho distance, radii",98,32,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-ebbd80e423947ec056d4,1103 | 38,source_sexagesimal_length,source_length_part,33109/30
+"tycho distance, radii",98,33,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-94946255c762f7b0b761,1102 | 43,source_sexagesimal_length,source_length_part,66163/60
+"tycho distance, radii",98,34,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-a7da9cc7ae990f52a040,1101 | 43,source_sexagesimal_length,source_length_part,66103/60
+"tycho distance, radii",98,35,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-73e8dd5fd00c2f97a78e,1101 | 14,source_sexagesimal_length,source_length_part,33037/30
+"tycho distance, radii",98,36,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-40c0391c1971d49c7378,1101 | 4,source_sexagesimal_length,source_length_part,16516/15
+longomontanus parallax,279,0,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-50e2fc364b9ad4f3c566,2 | 40,parallax_angle,arcsecond,160
+longomontanus parallax,279,1,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-612e41e09a11ffa2c8f3,2 | 40,parallax_angle,arcsecond,160
+longomontanus parallax,279,2,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-9cde5c1f191802101314,2 | 40,parallax_angle,arcsecond,160
+longomontanus parallax,279,3,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-ccfdf9ea7c80b1133bd4,2 | 40,parallax_angle,arcsecond,160
+longomontanus parallax,279,4,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-07e988e4e9d1e996a6b0,2 | 39,parallax_angle,arcsecond,159
+longomontanus parallax,279,5,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-6f1cd1ac5ebeb27f8899,2 | 39,parallax_angle,arcsecond,159
+longomontanus parallax,279,6,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-898f01f79bc438158364,2 | 39,parallax_angle,arcsecond,159
+longomontanus parallax,279,7,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-10fed9b50fef24a6e6ec,2 | 38,parallax_angle,arcsecond,158
+longomontanus parallax,279,8,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-8604762d2a411ad2b8f9,2 | 38,parallax_angle,arcsecond,158
+longomontanus parallax,279,9,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-34a4fb9a8a7303d80b07,2 | 37,parallax_angle,arcsecond,157
+longomontanus parallax,279,10,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-fa3cac1f1cfc4443b1a1,2 | 37,parallax_angle,arcsecond,157
+longomontanus parallax,279,11,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-9b45f45866c9d2391799,2 | 36,parallax_angle,arcsecond,156
+longomontanus parallax,279,12,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-bebd940f8d652413ab9b,2 | 36,parallax_angle,arcsecond,156
+longomontanus parallax,279,13,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-0a7251d47ada8bf09d2d,2 | 35,parallax_angle,arcsecond,155
+longomontanus parallax,279,14,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-f367a835e452eba7e36a,2 | 35,parallax_angle,arcsecond,155
+longomontanus parallax,279,15,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-b0c81864a723aff2bb7e,2 | 34,parallax_angle,arcsecond,154
+longomontanus parallax,279,16,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-ca7f400db7a8601638d5,2 | 34,parallax_angle,arcsecond,154
+longomontanus parallax,279,17,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-ab6b75cad459d6184c3b,2 | 33,parallax_angle,arcsecond,153
+longomontanus parallax,279,18,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-924df4abae359d68a9ac,2 | 32,parallax_angle,arcsecond,152
+longomontanus parallax,279,19,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-4cf3c45a905bba1b5715,2 | 31,parallax_angle,arcsecond,151
+longomontanus parallax,279,20,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-87ab7126554db00b2c52,2 | 31,parallax_angle,arcsecond,151
+longomontanus parallax,279,21,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-a87b3bb06f7078bf9c4e,2 | 30,parallax_angle,arcsecond,150
+longomontanus parallax,279,22,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-e8d8aa539be1b4341d8c,2 | 29,parallax_angle,arcsecond,149
+longomontanus parallax,279,23,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-8fd4dad921f5567dffad,2 | 28,parallax_angle,arcsecond,148
+longomontanus parallax,279,24,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-816c8ae8496bc503ce1e,2 | 27,parallax_angle,arcsecond,147
+longomontanus parallax,279,25,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-2c5e458b9339300a3650,2 | 26,parallax_angle,arcsecond,146
+longomontanus parallax,279,26,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-2837d961957367536938,2 | 25,parallax_angle,arcsecond,145
+longomontanus parallax,279,27,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-818078b60c07b90711ce,2 | 24,parallax_angle,arcsecond,144
+longomontanus parallax,279,28,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-8544a31fbce1cfe9a9db,2 | 23,parallax_angle,arcsecond,143
+longomontanus parallax,279,29,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-0cd31c7865f940d23c18,2 | 21,parallax_angle,arcsecond,141
+longomontanus parallax,279,30,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-f6d0d751229cb3fb1e4f,2 | 19,parallax_angle,arcsecond,139
+longomontanus parallax,280,0,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-bcfe86184a60f485fe43,2 | 19,parallax_angle,arcsecond,139
+longomontanus parallax,280,1,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-757b415fbed7d6335e0a,2 | 17,parallax_angle,arcsecond,137
+longomontanus parallax,280,2,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-49b907d304bc6ec65a86,2 | 16,parallax_angle,arcsecond,136
+longomontanus parallax,280,3,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-11669f094646a1fee95e,2 | 14,parallax_angle,arcsecond,134
+longomontanus parallax,280,4,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-90682fd6a3494e6de467,2 | 12,parallax_angle,arcsecond,132
+longomontanus parallax,280,5,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-9d8b272b287c190bfc62,2 | 11,parallax_angle,arcsecond,131
+longomontanus parallax,280,6,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-4079fda9ce42a6e08ec3,2 | 9,parallax_angle,arcsecond,129
+longomontanus parallax,280,7,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-012ae5da9ca4ff0cfb30,2 | 7,parallax_angle,arcsecond,127
+longomontanus parallax,280,8,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-8017baf63dbb80950182,2 | 6,parallax_angle,arcsecond,126
+longomontanus parallax,280,9,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-2d3bbfce16b8062ea147,2 | 5,parallax_angle,arcsecond,125
+longomontanus parallax,280,10,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-550b3c7dbd44d5ab638d,2 | 3,parallax_angle,arcsecond,123
+longomontanus parallax,280,11,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-1ff02a647a07a63dfef4,2 | 1,parallax_angle,arcsecond,121
+longomontanus parallax,280,12,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-a81da42f4857457e5f3c,1 | 59,parallax_angle,arcsecond,119
+longomontanus parallax,280,13,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-e18fbc044429b7ba4391,1 | 57,parallax_angle,arcsecond,117
+longomontanus parallax,280,14,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-67b01eb891d9b36427a3,1 | 55,parallax_angle,arcsecond,115
+longomontanus parallax,280,15,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-0995c8ee127500e6b995,1 | 53,parallax_angle,arcsecond,113
+longomontanus parallax,280,16,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-ce6e3bffe56551877db4,1 | 51,parallax_angle,arcsecond,111
+longomontanus parallax,280,17,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-94bad825f5403675c422,1 | 49,parallax_angle,arcsecond,109
+longomontanus parallax,280,18,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-ef00f59f5ab1b7d01108,1 | 47,parallax_angle,arcsecond,107
+longomontanus parallax,280,19,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-008b73c644f27b984ca4,1 | 45,parallax_angle,arcsecond,105
+longomontanus parallax,280,20,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-b3c5da68fa5cc7d8d31d,1 | 43,parallax_angle,arcsecond,103
+longomontanus parallax,280,21,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-212c7caa4cfe30f6256f,1 | 41,parallax_angle,arcsecond,101
+longomontanus parallax,280,22,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-176bb67b4d9260287ae1,1 | 38,parallax_angle,arcsecond,98
+longomontanus parallax,280,23,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-498b8741976f1dcb0aac,1 | 36,parallax_angle,arcsecond,96
+longomontanus parallax,280,24,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-b16e428d6a6829f8b2e2,1 | 34,parallax_angle,arcsecond,94
+longomontanus parallax,280,25,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-687487b719a9ef63d7be,1 | 32,parallax_angle,arcsecond,92
+longomontanus parallax,280,26,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-06c8f23ec7919935313a,1 | 29,parallax_angle,arcsecond,89
+longomontanus parallax,280,27,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-8d5299dd4aafd34423b6,1 | 27,parallax_angle,arcsecond,87
+longomontanus parallax,280,28,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-1bd8dcf34806554e2919,1 | 25,parallax_angle,arcsecond,85
+longomontanus parallax,280,29,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-8e7d658b616037b99c0a,1 | 23,parallax_angle,arcsecond,83
+longomontanus parallax,280,30,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-46192a23ed471d3063be,1 | 20,parallax_angle,arcsecond,80
+longomontanus parallax,281,0,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-048ed852d7de34829a47,1 20,parallax_angle,arcsecond,80
+longomontanus parallax,281,1,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-2d1b5d5ca7fc410b7135,1 18,parallax_angle,arcsecond,78
+longomontanus parallax,281,2,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-2cb3b8fad2968fb2a307,1 15,parallax_angle,arcsecond,75
+longomontanus parallax,281,3,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-7a5f8862747229733fb3,1 13,parallax_angle,arcsecond,73
+longomontanus parallax,281,4,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-5319c95221c5be6b6c0f,1 10,parallax_angle,arcsecond,70
+longomontanus parallax,281,5,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-f63f504e6aa85681c1bf,1 8,parallax_angle,arcsecond,68
+longomontanus parallax,281,6,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-8e376bb219846a8d722d,1 5,parallax_angle,arcsecond,65
+longomontanus parallax,281,7,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-e400e81a16221453b356,1 3,parallax_angle,arcsecond,63
+longomontanus parallax,281,8,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-e0425690bd8bd231fd56,1 0,parallax_angle,arcsecond,60
+longomontanus parallax,281,9,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-0a8fb30a9d54447b2c45,0 58,parallax_angle,arcsecond,58
+longomontanus parallax,281,10,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-76e688b2b5449b37ae92,0 55,parallax_angle,arcsecond,55
+longomontanus parallax,281,11,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-53b5e6bb180f92e1b194,0 53,parallax_angle,arcsecond,53
+longomontanus parallax,281,12,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-58c03959a4b821cdd976,0 50,parallax_angle,arcsecond,50
+longomontanus parallax,281,13,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-3820ebd1066d6b9dd55e,0 47,parallax_angle,arcsecond,47
+longomontanus parallax,281,14,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-1ff46011fdafc397f9e4,0 44,parallax_angle,arcsecond,44
+longomontanus parallax,281,15,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-3e944955b90cbd948f07,0 41,parallax_angle,arcsecond,41
+longomontanus parallax,281,16,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-1f7a427dbb91e93ad86c,0 38,parallax_angle,arcsecond,38
+longomontanus parallax,281,17,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-7ceaf76138cb94c49a1d,0 36,parallax_angle,arcsecond,36
+longomontanus parallax,281,18,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-2c781e67497e7e9a0a59,0 33,parallax_angle,arcsecond,33
+longomontanus parallax,281,19,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-2e781f90998f3614f3e1,0 30,parallax_angle,arcsecond,30
+longomontanus parallax,281,20,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-152382f55da016d6a05c,0 28,parallax_angle,arcsecond,28
+longomontanus parallax,281,21,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-eeb5cd765635f09df33d,0 25,parallax_angle,arcsecond,25
+longomontanus parallax,281,22,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-8417fd042b7df6271330,0 22,parallax_angle,arcsecond,22
+longomontanus parallax,281,23,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-e1d5ad05b634eeb6bc03,0 19,parallax_angle,arcsecond,19
+longomontanus parallax,281,24,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-9d82ca7784a9f079b345,0 16,parallax_angle,arcsecond,16
+longomontanus parallax,281,25,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-07375a558128ba27d49b,0 13,parallax_angle,arcsecond,13
+longomontanus parallax,281,26,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-23f090d83313a29d98d0,0 16 [recte: 0 10],parallax_angle,arcsecond,10
+longomontanus parallax,281,27,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-2d58ab90f5d261c836a4,0 10,parallax_angle,arcsecond,10
+longomontanus parallax,281,28,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-13335b2ab4c64158ff4d,0 9,parallax_angle,arcsecond,9
+longomontanus parallax,281,29,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-e3c3c7aa3c05372dbbfd,0 6,parallax_angle,arcsecond,6
+longomontanus parallax,281,30,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-315462ae2c4a318bead2,0 3,parallax_angle,arcsecond,3
+longomontanus parallax,281,31,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-a1b40e0d3e695e2e40c0,0 0,parallax_angle,arcsecond,0

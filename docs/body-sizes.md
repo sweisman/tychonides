@@ -208,7 +208,7 @@ of 5.8073 and 0.2682 Earth radii. He prints 5.807 and 16.1 parts of
 60 (0.2683). The Sun’s printed radius at his distances of 1,334 and
 1,242 gives apparent semidiameters of 14′ 57.9″ and 16′ 4.4″, alongside
 his stated approximately 15′ and 16 1/15′. [*Astronomia Danica*,
-pp. 295, 297](sources.md)
+pp. 295, 297](sources.md) · [How each author arrived at the Sun’s distance](distance-scale.md)
 
 Run `python examples/planet_size_comparisons.py --catalog downloads/tychonides.sqlite`.
 Add `--rows` for all 778 cells and operands with their authorities,

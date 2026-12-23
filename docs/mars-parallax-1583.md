@@ -4,9 +4,11 @@
 would shift by several arcminutes against the stars between evening and
 morning. Around the opposition of December 1582 Tycho measured Mars against
 the same stars in the evening, late at night, and before dawn, night after
-night. This study asks what shift those measurements show. On nine nights the
-101 distances show a shift of −12″ ± 16″ at the horizon. The log’s computation
-takes 286″, and a modern ephemeris gives 12″. The
+night. This study asks what shift those measurements show. With the motion of
+Mars taken from the readings themselves, 152 distances show a shift of −37″ at
+the horizon, uncertain by 48″ from one session to the next. The log’s
+computation takes 286″. With the motion taken from a modern ephemeris, 101 of
+the distances show −12″ ± 16″, and the ephemeris itself gives 12″. The
 [plain-language guide](plain-language.md) explains the terms.
 
 The log says what these distances were for. A note of January 17 about a star
@@ -19,15 +21,24 @@ obtained from this, once the daily motion is applied” (p. 243). A parallax
 pushes a planet toward the horizon, so it would change the distance of Mars
 from a star through the night. The log’s computation for December 26, 1582
 adopts a distance of 721 Earth radii and a parallax of 3′ 39″ at an altitude
-of 40°, which is 286″ at the horizon (p. 200). The JPL DE441 ephemeris gives
-10.5″ to 13.7″ over these nights. This study computes every selected distance
-from DE441 and modern star positions and asks what parallax the measured
-distances show. It follows the method of the
-[study of the 1587 distances](mars-parallax-1587.md).
+of 40°, which is 286″ at the horizon (p. 200). This study first asks the
+readings alone: the motion of Mars comes from the same star on neighboring
+nights, and no modern ephemeris enters. It then computes every selected
+distance from the JPL DE441 ephemeris and modern star positions, by the method
+of the [study of the 1587 distances](mars-parallax-1587.md). DE441 gives a
+parallax of 10.5″ to 13.7″ over these nights.
+
+![Horizontal parallax of Mars from the readings alone, with the Tychonic theory’s path, and with the motion from DE441](figures/mars-parallax-log.png)
+
+Each row is one way of supplying the motion of Mars between sessions. A dot is
+an estimate that uses no modern ephemeris, and its bar is the change when
+whole sessions are left out in turn. The open square takes the motion from
+DE441, and its bar is the formal standard error. The dashed line is the
+parallax in the log and the solid line the parallax of DE441.
 
 ![Measured minus computed distance against the parallax factor of each distance](figures/mars-parallax-1583.png)
 
-Each point is one distance. The horizontal axis is the fraction of the
+The second figure takes the motion from DE441. Each point is one distance. The horizontal axis is the fraction of the
 horizontal parallax by which a parallax would lengthen that distance. The
 vertical axis is the measured distance minus the distance computed without
 parallax. Both are taken from the mean for the same star on the same night. A
@@ -40,8 +51,25 @@ Select a night and star to see each distance at its recorded clock, then remove 
 
 Between the first and last Elnath readings that night, the printed clocks put Uraniborg’s two positions 0.902 Earth radii apart. At the last reading, the airless calculation displaces Mars by 157.37″ at the distance implied by the campaign’s historical parallax. Only +10.35″ of that shift points along the distance from Elnath. At the DE441 distance the corresponding values are 6.69″ and +0.44″. [Step through the 13 readings](mars-explorer.html?view=diurnal&night=1582-11-25&hip=25428)
 
-- **The distances show a parallax of −12″ ± 16″.** The 101 distances are
-  fitted with one free offset for each star on each night. The log’s 286″ is
+- **The readings alone show a parallax of −37″ ± 48″.** In each run of
+  neighboring nights the distance of Mars from a star follows one smooth curve
+  in time, and the parallax is what the sessions of a night add to that curve.
+  The 152 distances form ten such blocks. The log’s 286″ is 323″ from the
+  result, which is 6.7 times the session error. The 12″ of DE441 is 49″ from
+  it. [From the log alone](#from-the-log-alone)
+- **A known parallax put into the same clocks and stars comes back within
+  2″.** The trial uses a Keplerian orbit in place of the real motion. With
+  reading errors of 60″ and session errors of 30″ the estimate scatters by
+  22″, and a parallax of 61″ would be detected four times in five.
+- **The blocks disagree by more than their scatter.** Over the nights of
+  January 16 to 19 the heart of Leo gives 97″ ± 36″ and the two heads of
+  Gemini give −106″ ± 61″ and −113″ ± 55″. The bright foot of Erichthonius
+  gives −6″ ± 23″ in November, −24″ ± 35″ in January, and 8″ ± 8″ in February.
+- **The Tychonic theory’s path gives the same value.** Letting Mars follow the
+  path of Longomontanus’s theory between sessions, with the same curves fitted
+  to what is left, gives −37″ ± 47″.
+- **With the motion from DE441 the distances show −12″ ± 16″.** The 101
+  distances are fitted with one free offset for each star on each night. The log’s 286″ is
   298″ from that value and the 12″ of DE441 is 24″ from it. The scatter about
   each star’s nightly mean is 45″ with the DE441 parallax and 100″ with the
   log’s.
@@ -65,6 +93,103 @@ Between the first and last Elnath readings that night, the printed clocks put Ur
   clocks up to 20 minutes from apparent time, as the log’s own notes at the
   following noon do. Setting each night’s clock by those altitudes gives
   −9″ ± 17″. Moving every clock by ten minutes gives −14″ and −9″.
+
+## From the log alone
+
+Between an evening and a morning session Mars moves among the stars by
+several arcminutes, so a parallax can be read from two sessions only when the
+motion is known. The log’s own plan was to take it from the readings: the
+parallax “will be obtained from this, once the daily motion is applied”
+(p. 243). The rules below were fixed before any result was read.
+
+- **Readings.** The 101 selected distances, 16 distances of two further stars
+  that the [extension](#two-more-stars-and-the-january-alignment) marks for
+  parallax, and [41 neighboring distances](../examples/mars-parallax-log-neighbors.csv)
+  of the four stars. A neighboring distance met every rule of the selection
+  except that its star was measured in one session of its night, and its
+  night lies within three days of a selected night of the same star.
+- **Blocks.** The nights of one star form a block while no more than three
+  days pass from one night to the next. A block of one night gives no motion
+  and is left out. That removes six distances.
+- **Motion.** In a block the distance, freed of parallax and refraction,
+  follows a straight line in time when the block has two nights and a
+  parabola when it has three or more. All blocks share one horizontal
+  parallax.
+- **Sky.** The direction in which a parallax acts needs the places of Mars,
+  the star, and the zenith within about half a degree. The star comes from
+  Tycho’s printed catalog, moved back from the end of 1600 at his 51″ a year.
+  Mars and the Sun come from [Longomontanus’s Tychonic theory](longomontanus-mars.md),
+  and the Sun turns the printed apparent time into an hour angle. In the first
+  estimate Mars is held at one place for each run of nights, so that the
+  theory supplies no motion.
+- **Refraction.** The log’s table for the fixed stars, which ends at 20°.
+- **Uncertainty.** Each session of a night is left out in turn and the fit
+  repeated. The formal standard error from the scatter of single distances is
+  given beside it.
+
+| Estimate or case | Distances | Blocks | Implied parallax | Standard error | Session error |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Readings alone | 152 | 10 | −37″ | 20″ | 48″ |
+| No refraction | 152 | 10 | −52″ | 23″ | |
+| Modern refraction | 152 | 10 | −29″ | 20″ | |
+| Every clock 10 minutes earlier | 152 | 10 | −43″ | 21″ | |
+| Every clock 10 minutes later | 152 | 10 | −28″ | 21″ | |
+| Mars placed half a degree farther east | 152 | 10 | −38″ | 21″ | |
+| Without the neighboring distances | 101 | 8 | −9″ | 26″ | |
+| Theory’s path, a line or parabola for each block | 152 | 10 | −37″ | 20″ | 47″ |
+| Theory’s path, a constant for each night and star | 117 | 21 | −52″ | 27″ | 85″ |
+
+The last row is the estimator of the [fit below](#the-fit) with the theory in
+place of DE441 and Tycho’s star places in place of modern ones. The distances
+scatter by 74″ about the fitted curves.
+[Every estimate and case](figures/mars-parallax-log-summary.csv) · [Each distance](figures/mars-parallax-log-readings.csv)
+
+| Star | Nights from | Nights | Sessions | Distances | Curve | Parallax from the block alone |
+| --- | --- | ---: | ---: | ---: | --- | ---: |
+| Bright foot of Erichthonius | November 23 | 3 | 5 | 23 | parabola | −6″ ± 23″ |
+| Lower head of Gemini | December 26 | 3 | 5 | 13 | parabola | 33″ ± 56″ |
+| Upper head of Gemini | December 26 | 2 | 3 | 6 | line | 108″ ± 277″ |
+| Bright foot of Erichthonius | January 16 | 4 | 8 | 17 | parabola | −24″ ± 35″ |
+| Lower head of Gemini | January 16 | 4 | 9 | 18 | parabola | −106″ ± 61″ |
+| Upper head of Gemini | January 16 | 4 | 7 | 16 | parabola | −113″ ± 55″ |
+| Heart of Leo | January 16 | 4 | 7 | 17 | parabola | 97″ ± 36″ |
+| Star in the armpit of the lower Twin | January 17 | 2 | 4 | 10 | line | −71″ ± 161″ |
+| Bright foot of Erichthonius | February 6 | 3 | 5 | 15 | parabola | 8″ ± 8″ |
+| Heart of Leo | February 6 | 4 | 5 | 17 | parabola | −30″ ± 26″ |
+
+The errors in this table are formal ones from the scatter inside each block.
+[Block file](figures/mars-parallax-log-blocks.csv)
+
+### What the estimate could show
+
+Before the readings were used, the estimate was run on distances computed for
+the same clocks and stars from a Keplerian orbit of the Earth and Mars, with a
+known parallax put in. The orbit stands in for the real motion and is used
+nowhere else.
+
+| Parallax put in | Recovered by the readings alone | By the theory’s path with curves |
+| ---: | ---: | ---: |
+| 0″ | 0.1″ | 1.0″ |
+| 12″ | 12.0″ | 13.0″ |
+| 60″ | 59.8″ | 61.0″ |
+| 120″ | 119.5″ | 120.9″ |
+| 240″ | 238.9″ | 240.8″ |
+| 300″ | 298.5″ | 300.7″ |
+
+A parabola over three or four nights therefore absorbs the curvature of
+Mars’s path at these dates. When the trial sky has modern refraction and the
+fit uses the log’s table, a parallax of zero comes back as −8.0″. With
+independent reading errors of 60″ and errors of 30″ shared by a session, the
+values assumed in the [recovery study](planetary-parallax-recovery.md), the
+estimate scatters by 21.7″, and a parallax of 61″ is detected in 80 percent of
+trials. The recorded distances scatter by 74″, and the session error of 48″
+is about twice the trial’s. [Trial file](figures/mars-parallax-log-trial.csv)
+
+## Beside a modern ephemeris
+
+The sections that follow take the motion of Mars from DE441 and the stars from
+a modern catalog. Each star has one free offset on each night, so neighboring
+nights are not needed and the fit uses the 101 selected distances.
 
 ## The nights
 
@@ -145,6 +270,9 @@ parallax is what remains, divided by the change of the parallax factor.
 [every pair](figures/mars-parallax-1583-pairs.csv) are published.
 
 ## The fit
+
+The readings alone give −37″, with a session error of 48″
+([cases](#from-the-log-alone)). The table below takes the motion from DE441.
 
 | Case | Distances | Implied parallax | Standard error |
 | --- | ---: | ---: | ---: |
@@ -269,6 +397,17 @@ keeps them.
   and the IAU 1976 precession. Annual aberration is applied to Mars and the
   stars. Nutation and the flattening of the Earth are left out. Their effect on
   a distance is below 1″. Mars is interpolated between hourly positions.
+- **The log alone.** The theory of Longomontanus was printed in 1622. Here it
+  supplies approximate directions and no motion. Moving Mars by half a degree
+  changes the result by 1″. A parabola stands for the path over three or four
+  nights, and the trial tests that with a Keplerian orbit, which has no
+  perturbations. The session error treats sessions as the independent unit.
+  Errors shared by a whole night or by one instrument would not show in it.
+- **Longomontanus.** The catalog holds no parallax of Mars from the
+  *Astronomia Danica* and no star distance or altitude of Mars. Its 1,306 rows
+  for Mars are table entries and worked computations, with 16 adopted
+  longitudes and 4 latitudes. His [distance of the Sun](distance-scale.md)
+  would put the parallax of December 26, 1582 at 254″.
 
 ## Two more stars and the January alignment
 
@@ -349,6 +488,18 @@ refractions from the [refraction study](refraction-tables.md).
 python examples/mars_parallax_1583_select.py downloads/tychonides.sqlite
 python examples/mars_parallax_1583_ephemeris.py
 python examples/mars_parallax_1583.py --output docs/figures
+```
+
+The estimate from the log alone has its own
+[selection script](../examples/mars_parallax_log_select.py) for the
+neighboring distances and its own
+[analysis script](../examples/mars_parallax_log.py), which states the rules
+and runs offline for both campaigns. It reads Tycho’s star places from the
+[inputs of the catalog comparison](../examples/stellar-catalog-places.csv).
+
+```sh
+python examples/mars_parallax_log_select.py downloads/tychonides.sqlite
+python examples/mars_parallax_log.py --output docs/figures --figure
 ```
 
 The equation of time follows Meeus, *Astronomical Algorithms* (1998). Modern

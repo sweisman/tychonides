@@ -2,9 +2,19 @@
 
 Catalog 1.4.12 contains 1,352,843 quantities. It expands the [historical selections](historical-acquisitions.md) and adds [Greenwich transit clock corrections for 1859](observatories-1859.md). The readings and reductions remain distinct. [Search or download the catalog](../resources/catalog/) · [What changed](catalog-record-audits.md#historical-selections-in-1412)
 
-The [43 research questions](research-opportunities.md) now have 18 direct comparisons, 19 trials under stated assumptions and six limits. For example, [Riccioli’s stellar table](stellar-crosswalk.md) can be tested across 1,470 entries. [His March 23 solar prediction](bologna-arguments.md) still lacks a worksheet.
+The [50 research questions](research-opportunities.md) now have 21 direct comparisons, 22 trials under stated assumptions and seven limits. For example, [Riccioli’s stellar table](stellar-crosswalk.md) can be tested across 1,470 entries. [His March 23 solar prediction](bologna-arguments.md) still lacks a worksheet.
+
+Three studies begin the [calibration of the Tychonic system](research-plan.md#calibrating-the-tychonic-system): [where the Sun’s distance came from](distance-scale.md), [what parallax of Mars the logs give without a modern ephemeris](mars-parallax-1583.md#from-the-log-alone), and [what in the theory of Mars depends on the size of the system](mars-scale-geometry.md).
 
 ## Next up
+
+**Why do the stars of January 1583 disagree about the parallax of Mars?** Taken
+alone, the heart of Leo gives 97″ and the two heads of Gemini give −106″ and
+−113″ in the four nights that begin on January 16. That disagreement is the
+largest part of the 48″ uncertainty of the [parallax from the log alone](mars-parallax-1583.md#from-the-log-alone).
+The study has not yet separated the sessions by instrument or by the state of
+the clock. Assigning both to each session from the log would show whether
+either carries the difference. It needs no new source.
 
 **Which of Tycho’s stellar distances did Hevelius repeat?** Start with the
 [observations and letters identified in Book IV](hevelius-parallax.md#which-claims-to-test-next).

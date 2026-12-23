@@ -1,0 +1,53 @@
+campaign,id,printed_page,night,session,clock_origin,origin_basis,star,hip,expression,separation_arcseconds_exact,clock_expression,clock_seconds,event_id
+1582-83,assertion-v10-058f77862517d899a49d,175,1582-11-27,first,noon,date claim: evening,foot of Erichthonius,25428,39 28½,142110,32 2,30722,event-v10-0598ebd9281e56319816
+1582-83,assertion-v10-63ddef7f6cf7ca97f0d7,175,1582-11-27,first,noon,date claim: evening,foot of Erichthonius,25428,39 28½,142110,40 54,31254,event-v10-9069acc9896ca3091649
+1582-83,assertion-v10-af4ce4fa4fd5d3ff0b39,175,1582-11-27,first,noon,date claim: evening,foot of Erichthonius,25428,39 28½,142110,29 30,30570,event-v10-49ef7daf80b0e7e127f5
+1582-83,assertion-v10-d323d5cd426cf1f2dcdd,175,1582-11-27,first,noon,date claim: evening,foot of Erichthonius,25428,39 28½,142110,37 12,31032,event-v10-d020a38eccc37d73812f
+1582-83,assertion-v10-38c81932369be7caa6a2,177,1582-12-29,third,midnight,date claim: morning,upper head of Gemini,36850,6° 16′,22560,7 6′ 0″,25560,event-v10-0b0fc292db0e6e382d5c
+1582-83,assertion-v10-481f32d550c5f3ed0746,177,1582-12-29,third,midnight,date claim: morning,upper head of Gemini,36850,6° 16′ 2″,22562,7 17 0,26220,event-v10-c6edd4aedc260bef8212
+1582-83,assertion-v10-2200e4c6f231a23b3b65,178,1582-12-30,first,noon,date claim: evening,lower head of Gemini,37826,2 43,9780,9 19½,33570,event-v10-6ec9c128c75492513628
+1582-83,assertion-v10-63a52bb1cb6be1ca066d,178,1582-12-30,first,noon,date claim: evening,lower head of Gemini,37826,2 42,9720,24′ 0″,33840,event-v10-486a1303cf17b9d1e9f0
+1582-83,assertion-v10-d0918ea75aef33feb9b2,178,1582-12-30,first,noon,date claim: evening,lower head of Gemini,37826,2 42,9720,25½,33930,event-v10-e32b97bacfb21ffc6d30
+1582-83,assertion-v10-fa7e12540bfc88f12097,178,1582-12-30,first,noon,date claim: evening,lower head of Gemini,37826,2°41′,9660,8` M. `5½,29130,event-v10-1c8a242298f0b659304e
+1582-83,assertion-v10-9b24df3e74f85e4739c0,243,1583-01-16,first,noon,date claim: evening,upper head of Gemini,36850,7 15,26100,8⅓,30000,event-v10-f788da774e397504ae02
+1582-83,assertion-v10-dde938ff9463ede11bab,243,1583-01-16,third,midnight,date claim: after_midnight,heart of Leo,49669,43^g^ 58′,158280,5 M. 0,18000,event-v10-5a6d5bc2be8967a0f8b9
+1582-83,assertion-v10-eb6838fb77c6d9d21b54,243,1583-01-16,first,noon,date claim: evening,upper head of Gemini,36850,7 17,26220,8⅓,30000,event-v10-f788da774e397504ae02
+1582-83,assertion-v10-0498c2b37d374de5ad31,245,1583-01-19,first,noon,date claim: evening,lower head of Gemini,37826,8 16,29760,5 47,20820,event-v10-84daaa6e476c2d81be8e
+1582-83,assertion-v10-06cdc114c55ca8bce7fa,245,1583-01-19,first,noon,date claim: evening,upper head of Gemini,36850,7 42,27720,6 13,22380,event-v10-135c2832585b1864f3f3
+1582-83,assertion-v10-079b1b6c6174f1a73286,245,1583-01-19,first,noon,date claim: evening,lower head of Gemini,37826,8 16½,29790,5 57,21420,event-v10-c3983adb7af6704deb6a
+1582-83,assertion-v10-0f4fe77ddc777e4cd329,245,1583-01-19,first,noon,date claim: evening,upper head of Gemini,36850,7 42,27720,6 19,22740,event-v10-bd2b1d1341ba353fc28c
+1582-83,assertion-v10-4388b58a990cff17a245,245,1583-01-19,first,noon,date claim: evening,foot of Erichthonius,25428,22 47½,82050,5 40,20400,event-v10-06b24362434b2f55bad1
+1582-83,assertion-v10-4be647378fc66cef1a2c,245,1583-01-19,first,noon,date claim: evening,heart of Leo,49669,44 32½,160350,7 3,25380,event-v10-6c74985bbfd253c2b707
+1582-83,assertion-v10-53c5cf987f40a285f4b4,245,1583-01-19,first,noon,date claim: evening,heart of Leo,49669,44 32½,160350,7 9,25740,event-v10-1819fc9ea9cedd418fe1
+1582-83,assertion-v10-57a7f2f95cd9f41c7682,245,1583-01-19,first,noon,date claim: evening,upper head of Gemini,36850,7 42,27720,6 28,23280,event-v10-a0f7d3fe69cfa95783cb
+1582-83,assertion-v10-683fb2b41e971f95553d,245,1583-01-19,first,noon,date claim: evening,lower head of Gemini,37826,8 16,29760,6 5,21900,event-v10-f5d29717a7961924bddd
+1582-83,assertion-v10-81d1ab7f70bd93a40031,245,1583-01-19,first,noon,date claim: evening,lower head of Gemini,37826,8 16,29760,6 1,21660,event-v10-34737f4f34e4dbb450e0
+1582-83,assertion-v10-a60814760db82d80890f,245,1583-01-19,first,noon,date claim: evening,foot of Erichthonius,25428,22 47½,82050,5 37,20220,event-v10-1cc3138bd730023d3960
+1582-83,assertion-v10-d40f68eeb55d1c5027ca,245,1583-01-19,first,noon,date claim: evening,heart of Leo,49669,44 32½,160350,7 12,25920,event-v10-b9bb4ca7c345f156933e
+1582-83,assertion-v10-ed0013357ea111c2b7a6,245,1583-01-19,first,noon,date claim: evening,foot of Erichthonius,25428,22 46½,81990,7 16,26160,event-v10-2a045cc3611de2e489f5
+1582-83,assertion-v10-f53a4ee61215e6cb897e,245,1583-01-19,first,noon,date claim: evening,foot of Erichthonius,25428,22 47¼,82035,5 30′,19800,event-v10-4db461c4e22231163bb9
+1582-83,assertion-v10-4617b162c4bcd923f734,247,1583-02-06,first,noon,Ad veſperas diej 6 Feb.,heart of Leo,49669,46 21,166860,6 42,24120,event-v10-a5b56459d911673e1b69
+1582-83,assertion-v10-b612bcca560387509b10,247,1583-02-06,first,noon,Ad veſperas diej 6 Feb.,heart of Leo,49669,46 21⅓,166880,6 38,23880,event-v10-45a83fa5f5ff87e9544b
+1582-83,assertion-v10-dd90bf355b480acb0a6c,247,1583-02-06,first,noon,Ad veſperas diej 6 Feb.,heart of Leo,49669,46 21⅓,166880,6 46,24360,event-v10-727c9bf44d754697ea4f
+1582-83,assertion-v10-2ead2058ca162eac7812,248,1583-02-08,first,noon,date claim: morning,heart of Leo,49669,46 17½,166650,30,45000,event-v10-8119facd0c8ed9dd4b96
+1582-83,assertion-v10-63ff547472418037c78c,248,1583-02-08,first,noon,date claim: morning,heart of Leo,49669,46 17½,166650,12 23′,44580,event-v10-7983181d303cde786adb
+1582-83,assertion-v10-a87d981ad1968076645f,248,1583-02-08,first,noon,date claim: morning,heart of Leo,49669,46 17½,166650,35,45300,event-v10-4ee2b081fe14763f9c20
+1582-83,assertion-v10-17886696edd825842d23,248,1583-02-09,first,noon,date claim: after_noon,heart of Leo,49669,46 15,166500,46,24360,event-v10-bc03448728e6ab107558
+1582-83,assertion-v10-24b93b769ff89d7b78f4,248,1583-02-09,first,noon,date claim: after_noon,heart of Leo,49669,46 15,166500,6 40,24000,event-v10-417d04924992aa171db8
+1582-83,assertion-v10-31399ea8dc916df2d845,248,1583-02-09,first,noon,date claim: after_noon,foot of Erichthonius,25428,21 7½,76050,5 47,20820,event-v10-cb5aa54e21e1bd830b7a
+1582-83,assertion-v10-686762e9a980d1dcce2c,248,1583-02-09,first,noon,date claim: after_noon,heart of Leo,49669,46 15,166500,49,24540,event-v10-f04477cd1c723cc0083a
+1582-83,assertion-v10-a883199bf0853a71d84b,248,1583-02-09,first,noon,date claim: after_noon,heart of Leo,49669,46 14,166440,6 1,21660,event-v10-34290c49cfd141bcd305
+1582-83,assertion-v10-c632adb500aa2fa64b8b,248,1583-02-09,first,noon,date claim: after_noon,foot of Erichthonius,25428,21 7½,76050,5 55,21300,event-v10-bf3c88bc3c130be832f5
+1582-83,assertion-v10-cbebde2b02072a7bf917,248,1583-02-09,first,noon,date claim: after_noon,foot of Erichthonius,25428,21 7½,76050,5 52,21120,event-v10-48d0b7cf6f12fc6c8a05
+1582-83,assertion-v10-dba54740907f188c7dd1,248,1583-02-09,first,noon,date claim: after_noon,heart of Leo,49669,46 14,166440,6 8,22080,event-v10-12d4c35f2e596b3d6988
+1587,assertion-v11-3646d173f461811ef807,187,1587-03-12,evening,noon,date claim: after_noon,heart of Leo,49669,29° 27¼′,106035,9^h^ 8^m^,32880,event-v11-45289f231cc089d31bae
+1587,assertion-v11-40dea0bf90fca2841f7a,187,1587-03-12,evening,noon,date claim: after_noon,Arcturus,69673,36° 17¼′,130635,9^h^ 20^m^,33600,event-v11-68a545b26d33b4830255
+1587,assertion-v11-52dd979e64bff97b6927,187,1587-03-12,evening,noon,date claim: after_noon,Arcturus,69673,36° 17¼′,130635,9^h^ 17^m^,33420,event-v11-5c009cdc4c0d232fbfc3
+1587,assertion-v11-69a51f066980dfcd6a32,187,1587-03-12,evening,noon,date claim: after_noon,heart of Leo,49669,29° 27½′,106050,9^h^ 5^m^,32700,event-v11-0f5d3c9ed56b0597f881
+1587,assertion-v11-7c42000bea77da7258d5,187,1587-03-12,evening,noon,date claim: after_noon,heart of Leo,49669,29° 28′,106080,9^h^ 7^m^,32820,event-v11-7c286fd44661fe2af4d5
+1587,assertion-v11-82f6a768d4e506d1f90f,187,1587-03-12,evening,noon,date claim: after_noon,heart of Leo,49669,29° 27½′,106050,9^h^ 10^m^,33000,event-v11-e45e623d29679d9b5451
+1587,assertion-v11-e4a468951ee7375edec7,187,1587-03-12,evening,noon,date claim: after_noon,Arcturus,69673,36° 17¼′,130635,9^h^ 15^m^,33300,event-v11-2af8d4a2c0a00ce0dfad
+1587,assertion-v11-12ab3b5bf318feca28ac,187,1587-03-13,evening,noon,date claim: after_noon,heart of Leo,49669,29° 1′,104460,7^h^ 42^m^,27720,event-v11-dda66f1db70cc405acbc
+1587,assertion-v11-a5f13bfbc14f9d185c24,187,1587-03-13,evening,noon,date claim: after_noon,heart of Leo,49669,29° 2′,104520,7^h^ 45^m^,27900,event-v11-b62994db98c608704781
+1587,assertion-v11-c563fd5d6561dc606308,187,1587-03-13,evening,noon,date claim: after_noon,heart of Leo,49669,29° 4′,104640,7^h^ 36^m^,27360,event-v11-610d63f3fbf5a94e4ca7
+1587,assertion-v11-f64a908b6912512841e4,187,1587-03-13,evening,noon,date claim: after_noon,heart of Leo,49669,29° 4½′,104670,7^h^ 53^m^,28380,event-v11-4eea3f6b8412662a87eb

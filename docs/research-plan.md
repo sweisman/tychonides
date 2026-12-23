@@ -52,6 +52,20 @@ rates from the printed divisions to test the assumed stability between
 transits. Trace the large Paris circle discrepancies before interpreting
 the equal-weight fit. [Why 1859?](historical-findings.md#stellar-observations-and-annual-aberration) · [Other years and observatories](data-sources.md#other-years-and-observatories)
 
+### Calibrating the Tychonic system
+
+The relative proportions of the planetary system and its absolute size are
+separate results. The proportions come from the planets’ motions. The size
+rests on one terrestrial parallax. Five studies follow that division.
+
+| Study | Question | State |
+| --- | --- | --- |
+| I | [How did Tycho and Longomontanus arrive at the Sun’s distance, and what did it set?](distance-scale.md) | Published |
+| II | What parallax of Mars do the logs give without a modern ephemeris? [1582–83](mars-parallax-1583.md#from-the-log-alone) · [1587](mars-parallax-1587.md#from-the-log-alone) · [Kassel and Uraniborg](mars-kassel.md#what-the-two-places-could-show) | Published |
+| III | [How much of the theory’s agreement with the logs depends on the size of the system?](mars-scale-geometry.md) | Published |
+| IV | What parallax of Mars does an independent photographic measurement give at the opposition of February 2027? | Waits on observations |
+| V | What distance of the Sun follows from a measured distance of Mars and the historical proportions? | Waits on Study IV |
+
 <a id="planned-studies"></a>
 
 ## Studies from the research program
@@ -60,7 +74,7 @@ the equal-weight fit. [Why 1859?](historical-findings.md#stellar-observations-an
 
 ### Studies across the corpus
 
-The [43 questions](research-opportunities.md) distinguish direct comparisons, model trials and cases limited by missing evidence. They include [clock forecasts](instrument-runs.md), [a withheld year of Jupiter positions](jupiter-orb.md), [eclipse visibility](eclipse-return.md), [lunar markings](lunar-withdrawal.md), [the stellar catalogs](stellar-crosswalk.md) and [repeated meridian positions](modern-followup.md).
+The [50 questions](research-opportunities.md) distinguish direct comparisons, model trials and cases limited by missing evidence. They include [clock forecasts](instrument-runs.md), [a withheld year of Jupiter positions](jupiter-orb.md), [eclipse visibility](eclipse-return.md), [lunar markings](lunar-withdrawal.md), [the stellar catalogs](stellar-crosswalk.md) and [repeated meridian positions](modern-followup.md).
 
 The [study directory](studies.md) collects completed investigations by question, including [the later comets](later-comets.md), [the planetary theories](longomontanus-planets.md) and [the 778 stars](longomontanus-stars.md). The [visual directory](visualizations.md) links to the figures and their evidence.
 

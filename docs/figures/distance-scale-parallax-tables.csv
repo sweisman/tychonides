@@ -1,0 +1,8 @@
+author,column,cells,distance_radii,greatest_difference_arcsec,rms_difference_arcsec,fitted_distance_radii
+Tycho,"p. 80, maximum distance",91,1182.93,1.56,0.63,1186.7
+Tycho,"p. 80, mean distance",91,1142.00,1.48,0.68,1146.0
+Tycho,"p. 80, minimum distance",91,1101.07,1.91,0.66,1104.2
+Longomontanus,p. 279,31,1288.00,1.60,0.73,1288.5
+Longomontanus,p. 280,31,1288.00,0.90,0.36,1289.4
+Longomontanus,"p. 281, 32 cells for 31 altitudes, least",31,1288.00,1.17,0.48,1286.9
+Longomontanus,"p. 281, 32 cells for 31 altitudes, greatest",31,1288.00,3.96,0.84,1287.7

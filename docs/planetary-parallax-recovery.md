@@ -48,6 +48,25 @@ The errors are independent centered Gaussian draws per reading, plus a Gaussian 
 
 The projection, clock, and refraction changes are specific to these observations. In particular, the Venus clock experiment holds the recorded altitudes fixed and changes the motion between the two epochs. The full output gives separate fitted bias, coverage, false-positive frequency, power at each injection, and the Gaussian power check. [Numerical recovery results](figures/planetary-parallax-recovery.csv)
 
+## Without a modern ephemeris
+
+The Mars experiments above take the motion between sessions from DE441. A
+second estimator takes it from the readings: the same star on neighboring
+nights fixes a line or a parabola in time, and the parallax is what the
+sessions of a night add to it. The same trial, with a Keplerian orbit in place
+of the real motion and the same 60″ reading errors and 30″ session errors,
+gives these results.
+
+| Campaign | Distances | Parallax returned for 0″ and 300″ put in | With modern refraction in the trial sky | Scatter of the estimate | Detected in 80% of trials |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Mars, 1582–83 | 152 | 0.1″ and 298.5″ | −8.0″ | 21.7″ | 61″ |
+| Mars, 1587 | 31 | −7.2″ and 290.6″ | 47.5″ | 53.0″ | 148″ |
+
+The 1587 pages supply neighboring nights for March 10 alone. With the recorded
+distances the estimator gives [−37″ for 1582–83](mars-parallax-1583.md#from-the-log-alone)
+with a session error of 48″, and [127″ for 1587](mars-parallax-1587.md#from-the-log-alone)
+with a session error of 1,230″. [Trial file](figures/mars-parallax-log-trial.csv)
+
 ## Where the records give a correction only
 
 The June 1593 Jupiter reduction at 11° altitude starts from 3,415 Earth radii and gives a 59″ altitude correction. The March 1599 Saturn example starts from 9,400 Earth radii and gives about 18″ in altitude at the recorded meridian height. The modern altitude shifts for those same geometries are 2.1″ and 0.8″. The March 1589 Mercury reductions add a 3′ declination correction at about 5° altitude. In these worked examples a distance or correction is already an input. An isolated altitude with an unknown zero leaves one equation for both the zero and the parallax. A recovery percentage would require an independently calibrated reading or repeated comparable observations with a changing projection. The 1582 daytime and nighttime Venus reductions likewise use different reference objects to carry the stellar zero point. [Jupiter and Saturn reductions](planetary-parallax-comparisons.md#what-the-outer-planet-records-contain) · [Mercury and the 1582 Venus reductions](mercury-venus-parallax.md#reproducing-the-historical-corrections)

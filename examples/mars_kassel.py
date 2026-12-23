@@ -41,6 +41,13 @@ from refraction_tables import STANDARD
 from solar_theory import equation_of_time
 
 HERE = Path(__file__).parent
+ARCSECONDS = 206264.80624709636
+PROBE = 60.0  # Horizontal parallax in arcseconds used to measure a parallax factor.
+SCALES = {  # The Sun's mean distance in semidiameters of the Earth on each scale.
+    "tycho": 1150.0,
+    "longomontanus": 1288.0,
+    "modern": AU_IN_EARTH_RADII,
+}
 STEP_MINUTES = 30  # Kassel prints its hours to the half hour.
 REVIEW_ARCMIN = 30.0  # A difference this large puts the date, hour, star, or reading in question.
 REVIEW = "date, hour, star, or reading in question"
@@ -365,6 +372,71 @@ def altitude_rows(records):
     return rows
 
 
+def parallax_factor(sky, site, jd, hip):
+    """Change of a star distance at a site per arcsecond of Mars's horizontal parallax."""
+    up = zenith(site, jd)
+    planet = of_date(sky.mars[f"{jd:.6f}"][0], jd)
+    star = raised(of_date(star_direction(sky.stars[hip], jd), jd), up, STANDARD)
+    near = planet / np.sin(PROBE / ARCSECONDS) - up
+    near /= np.linalg.norm(near)
+    return (angle(raised(near, up, STANDARD), star) - angle(raised(planet, up, STANDARD), star)) / PROBE
+
+
+def baseline_rows(sky, records, found):
+    """What a parallax of Mars would add to each pair's difference, Kassel minus Uraniborg.
+
+    The whole difference includes the turning of the Earth between the two
+    readings. The part from the two places alone puts both observers at the
+    instants of the Kassel readings.
+    """
+    rows = []
+    for pair in found:
+        held = {
+            site: [
+                record
+                for record in records
+                if not record["review"]
+                and (record["night"], record["hip"], record["site"]) == (pair["night"], pair["hip"], site)
+            ]
+            for site in SITES
+        }
+        factor = {
+            site: mean(parallax_factor(sky, site, record["jd"], pair["hip"]) for record in members)
+            for site, members in held.items()
+        }
+        together = mean(
+            parallax_factor(sky, "Kassel", record["jd"], pair["hip"])
+            - parallax_factor(sky, "Uraniborg", record["jd"], pair["hip"])
+            for record in held["Kassel"]
+        )
+        apart, across, distance = [], [], []
+        for record in held["Kassel"]:
+            direction, radii = sky.mars[f"{record['jd']:.6f}"]
+            line = zenith("Kassel", record["jd"]) - zenith("Uraniborg", record["jd"])
+            sight = of_date(direction, record["jd"])
+            apart.append(np.linalg.norm(line))
+            across.append(np.linalg.norm(line - (line @ sight) * sight))
+            distance.append(radii / AU_IN_EARTH_RADII)
+        row = {
+            "night": pair["night"],
+            "star": NAMES[pair["hip"]],
+            "kassel_minus_uraniborg_hours": f"{pair['Kassel']['hours'] - pair['Uraniborg']['hours']:.2f}",
+            "baseline_earth_radii": f"{mean(apart):.4f}",
+            "baseline_across_the_sight_earth_radii": f"{mean(across):.4f}",
+            "mars_distance_au": f"{mean(distance):.4f}",
+            "factor_difference": f"{factor['Kassel'] - factor['Uraniborg']:.3f}",
+            "factor_difference_same_instant": f"{together:.4f}",
+        }
+        for name, sun in SCALES.items():
+            parallax = float(np.arcsin(1 / (mean(distance) * sun)) * ARCSECONDS)
+            row[f"parallax_{name}_arcsec"] = f"{parallax:.1f}"
+            row[f"shift_{name}_arcsec"] = f"{parallax * (factor['Kassel'] - factor['Uraniborg']):.1f}"
+            row[f"same_instant_shift_{name}_arcsec"] = f"{parallax * together:.2f}"
+        row["left_arcsec"] = f"{pair['left']:.0f}"
+        rows.append(row)
+    return rows
+
+
 def write_csv(path, fields, rows):
     with path.open("w", encoding="utf-8", newline="") as handle:
         writer = csv.DictWriter(handle, fieldnames=fields, lineterminator="\n")
@@ -374,6 +446,8 @@ def write_csv(path, fields, rows):
 
 def write_tables(output):
     records, found, summary = study()
+    baseline = baseline_rows(Sky(), records, found)
+    write_csv(output / "mars-kassel-baseline.csv", list(baseline[0]), baseline)
     write_csv(
         output / "mars-kassel-readings.csv",
         READING_FIELDS,

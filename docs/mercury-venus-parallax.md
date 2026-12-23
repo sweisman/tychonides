@@ -16,12 +16,11 @@ observing Mercury and Venus when they are closest to Earth. [Thesaurus Observati
 
 ## The historical distance scale
 
-Tycho’s nominal 3′ horizontal solar parallax gives a Sun–Earth distance of
-1,146 Earth radii. Using the modern equatorial radius to express that distance
-in modern units gives 7.31 million km or 4.54 million miles, close to the rounded
-4.6 million miles. At one modern astronomical unit the corresponding angle is
-8.79″. The historical scale therefore makes the horizontal parallax about 20.5
-times greater for the same relative orbital geometry. [Progymnasmata, solar-parallax table and p. 414](https://arsastronomica.com/works/tycho-brahe-astronomiae-instauratae-progymnasmata/) · [JPL equatorial Earth radius](https://ssd.jpl.nasa.gov/planets/phys_par.html) · [JPL value of the astronomical unit](https://ssd.jpl.nasa.gov/astro_par.html)
+Tycho’s 3′ horizontal solar parallax corresponds to a Sun–Earth distance of
+1,146 Earth radii, where one modern astronomical unit gives 8.79″. The
+historical scale therefore makes the horizontal parallax about 20.5 times
+greater for the same relative orbital geometry. [Where the 3′ and the
+distances of 1,142 and 1,150 come from](distance-scale.md) · [JPL equatorial Earth radius](https://ssd.jpl.nasa.gov/planets/phys_par.html) · [JPL value of the astronomical unit](https://ssd.jpl.nasa.gov/astro_par.html)
 
 For distance `n` in Earth radii the horizontal angle is `asin(1/n)`. At apparent
 altitude `h` the altitude correction is `asin(cos(h)/n)` on a spherical Earth,

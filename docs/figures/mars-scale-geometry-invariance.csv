@@ -1,0 +1,5 @@
+scale,factor,instants,greatest_change_in_longitude_arcsec,greatest_change_in_latitude_arcsec,greatest_relative_change_in_distance,keplerian_greatest_change_in_longitude_arcsec,greatest_parallax_in_longitude_arcsec,greatest_horizontal_parallax_arcsec
+"Copernicus, as the log uses him",1142.0,111,2.0e-10,1.3e-11,6.7e-16,1.0e-10,274.9,486.9
+Tycho,1150.0,111,2.0e-10,1.6e-11,7.8e-16,1.0e-10,273.0,483.6
+Longomontanus,1288.0,111,2.0e-10,1.3e-11,6.7e-16,1.0e-10,243.8,431.7
+modern,23454.8,111,2.0e-10,1.3e-11,6.7e-16,1.0e-10,13.4,23.7
