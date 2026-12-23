@@ -54,7 +54,9 @@ class ScaleGeometryTests(unittest.TestCase):
         self.assertGreater(max(sizes) / min(sizes), 20)
 
     def test_leave_one_out_agrees_with_the_published_study(self):
-        published = {line["opposition"]: line for line in records(FIGURES / "mars-withheld-folds.csv")}
+        published = {
+            line["opposition"]: line for line in records(FIGURES / "mars-withheld-folds.csv")
+        }
         own = [line for line in self.tables["withheld"] if line["case"] == "as recorded"]
         self.assertEqual(len(own), 11)
         for line in own[:-1]:

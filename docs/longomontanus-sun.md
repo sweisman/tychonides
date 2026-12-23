@@ -110,7 +110,9 @@ of 3′. It gives the worked day within 5″. Over the 31 kept rows that hold a
 reduced place, its places are 8″ behind the printed ones on average and
 within 40″ of them in 26 rows. The five others are March 10, 1594 (157″), September 13, 1594
 (179″), April 26, 1583 (78″), April 29, 1587 (135″), and July 28, 1584
-(149″).
+(149″). At his own 1,288 semidiameters of the Earth the horizontal parallax
+would be 2′ 40″.
+[Which solar distance each of his reductions uses](distance-scale.md#longomontanuss-distance-of-the-sun)
 
 The reduced places stand 6.6′ ahead of DE441 at the vernal equinox and 6.2′
 behind it at the autumnal, although the altitudes are within ½′ of the DE441

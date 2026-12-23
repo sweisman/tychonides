@@ -440,6 +440,15 @@
       element("dd", value, dl);
     }
   }
+  function marsLogAlone(reading, campaign) {
+    if (!reading || !campaign) return [];
+    const signed = v => (v < 0 ? "−" : "+") + Math.abs(v) + "″";
+    return [
+      ["Left after this star’s neighboring nights, with no ephemeris",
+        signed(reading.left_arcsec)+" · parallax factor "+reading.parallax_factor.toFixed(2)],
+      ["Parallax from the log alone",
+        "This star over "+reading.nights+" nights from "+reading.first_night+": "+signed(reading.parallax_arcsec)+" ± "+reading.standard_error_arcsec+"″ · whole campaign: "+signed(campaign.implied_arcsec)+" with a session error of "+campaign.session_error_arcsec+"″"]];
+  }
   function citation(parent, r) {
     const p = element("p", null, parent);
     link(p, "Opera Omnia XII, printed p. " + r.page, data.pages[r.page]);
@@ -714,12 +723,14 @@
         ["Refraction model",marsAirModels[settings.air]],
         ["Modeled minus airless separation",settings.air==="none"?null:distance.bend.toFixed(1)+"″"],
         ["Distance after selected corrections",settings.motion || settings.air!=="none"?distance.adjusted.toFixed(1)+"″":null],
-        ["Projected parallax in the published standard-air study",r.historical_projected_arcsec.toFixed(1)+"″ using the campaign study’s "+Math.round(night.historical_horizontal_arcsec)+"″ horizontal parallax · "+r.modern_projected_arcsec.toFixed(1)+"″ using the DE441 distance"]]);
+        ["Projected parallax in the published standard-air study",r.historical_projected_arcsec.toFixed(1)+"″ using the campaign study’s "+Math.round(night.historical_horizontal_arcsec)+"″ horizontal parallax · "+r.modern_projected_arcsec.toFixed(1)+"″ using the DE441 distance"],
+        ...marsLogAlone(r.log_alone,night.log_alone)]);
       if (r.use==="alignment") element("p","The January 17 dawn reading belongs to the ruler alignment begun on January 16.",parent);
       const p=element("p",null,parent);
       link(p,"Opera Omnia "+(r.source==="tycho-oo-10"?"X":"XI")+", printed p. "+r.page,r.url);
       p.append(" · ");link(p,"Catalog record","../resources/catalog/search.html?"+new URLSearchParams({source:r.source,id:r.id}));
       p.append(" · ");link(p,"Parallax assumptions and uncertainty",r.night.startsWith("1587")?"mars-parallax-1587.html":"mars-parallax-1583.html");
+      p.append(" · ");link(p,"The parallax from the log alone",(r.night.startsWith("1587")?"mars-parallax-1587.html":"mars-parallax-1583.html")+"#from-the-log-alone");
       p.append(" · ");link(p,"Compare this star’s sessions","?"+new URLSearchParams({view:"sessions",night:r.night,hip:r.hip,air:settings.air,motion:settings.motion?"on":"off"}));
       p.append(" · ");link(p,"Observer geometry","?"+new URLSearchParams({view:"diurnal",id:r.id,air:settings.air}));
       if (settings.air!=="none") {p.append(" · ");link(p,"Refraction tables and formulas","refraction-tables.html");}
@@ -950,7 +961,7 @@
           const rows=shown.map(r=>{
             const star=night.stars[r.hip], base=star.reference_arcsec;
             const distance=marsParallaxDistance(r,fraction(r.observed_exact_arcsec),settings);
-            const {alternate_projections,clock_adjusted,geometry,...timed}=r;
+            const {alternate_projections,clock_adjusted,geometry,log_alone,...timed}=r;
             const projections=alternate_projections[settings.air] || {historical:r.historical_projected_arcsec,modern:r.modern_projected_arcsec};
             return {kind:"timed star distance",...timed,reference_arcsec:base,
               altitude_clock_refraction:clock_adjusted?marsAirModels.standard:null,
@@ -960,6 +971,12 @@
               applied_refraction_arcsec:distance.bend,selected_separation_arcsec:distance.adjusted,
               selected_offset_arcsec:distance.adjusted-base,
               historical_horizontal_arcsec:night.historical_horizontal_arcsec,
+              log_alone_left_arcsec:log_alone?.left_arcsec,log_alone_parallax_factor:log_alone?.parallax_factor,
+              log_alone_block_first_night:log_alone?.first_night,log_alone_block_nights:log_alone?.nights,
+              log_alone_block_parallax_arcsec:log_alone?.parallax_arcsec,
+              log_alone_block_standard_error_arcsec:log_alone?.standard_error_arcsec,
+              log_alone_campaign_parallax_arcsec:night.log_alone?.implied_arcsec,
+              log_alone_campaign_session_error_arcsec:night.log_alone?.session_error_arcsec,
               star_reference_ra_dec_deg:star.direction,mars_reference_ra_dec_deg:night.mars_direction};
           });
           for (const [hip,s] of Object.entries(night.stars))

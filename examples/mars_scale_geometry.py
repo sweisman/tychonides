@@ -84,7 +84,10 @@ def moment(row):
 
 def into_ecliptic(direction):
     x, y, z = direction
-    turned = (y * np.cos(log.OBLIQUITY) + z * np.sin(log.OBLIQUITY), -y * np.sin(log.OBLIQUITY) + z * np.cos(log.OBLIQUITY))
+    turned = (
+        y * np.cos(log.OBLIQUITY) + z * np.sin(log.OBLIQUITY),
+        -y * np.sin(log.OBLIQUITY) + z * np.cos(log.OBLIQUITY),
+    )
     return np.rad2deg(np.arctan2(turned[0], x)), np.rad2deg(np.arcsin(turned[1]))
 
 
@@ -118,7 +121,11 @@ def samples():
     ephemeris = lm.load_ephemeris()
     with (FIGURES / "mars-withheld-predictions.csv").open(encoding="utf-8", newline="") as handle:
         near = [
-            {**row, "weight": float(row["campaign_weight"]), "de441": float(row["de441_longitude_deg"])}
+            {
+                **row,
+                "weight": float(row["campaign_weight"]),
+                "de441": float(row["de441_longitude_deg"]),
+            }
             for row in csv.DictReader(handle)
         ]
     wide = [
@@ -173,7 +180,9 @@ class Fit:
         return mm.wrapped(self.predicted(delta) - observed) * 60
 
     def rms(self, delta, observed):
-        return float(np.sqrt(np.average(self.differences(delta, observed) ** 2, weights=self.weights)))
+        return float(
+            np.sqrt(np.average(self.differences(delta, observed) ** 2, weights=self.weights))
+        )
 
     def solve(self, observed):
         scale, delta = np.sqrt(self.weights), np.zeros(self.free)
@@ -208,7 +217,9 @@ def fit_rows(found):
                         "case": case,
                         "mean_longitude_shift_arcmin": f"{60 * delta[0]:.2f}",
                         "apogee_shift_arcmin": f"{60 * delta[1]:.2f}",
-                        "annual_orb_shift_percent": f"{100 * delta[2] / 1e3 / orb():.3f}" if free == 3 else "",
+                        "annual_orb_shift_percent": f"{100 * delta[2] / 1e3 / orb():.3f}"
+                        if free == 3
+                        else "",
                         "condition": f"{condition:.1f}",
                         "printed_rms_arcmin": f"{fit.rms(np.zeros(free), observed):.2f}",
                         "refitted_rms_arcmin": f"{fit.rms(delta, observed):.2f}",
@@ -257,7 +268,10 @@ def split_rows(found):
         weights = np.array([row["weight"] for row in rows])
         observed = np.array([row["observed"] for row in rows])
         term = np.array(
-            [horizontal(row["proportion"], SCALES["Tycho"]) * row["longitude_factor"] / 60 for row in rows]
+            [
+                horizontal(row["proportion"], SCALES["Tycho"]) * row["longitude_factor"] / 60
+                for row in rows
+            ]
         )
         fit = Fit(rows)
         for reference, values in (
@@ -295,17 +309,29 @@ def invariance_rows(found):
         for row in rows:
             place = theory.place(lm.table_days(float(row["jd_ut"])))
             turned, seen = lm.seen(
-                place["sun"], factor * place["semidiameter"], place["eccentric"], factor * place["distance"]
+                place["sun"],
+                factor * place["semidiameter"],
+                place["eccentric"],
+                factor * place["distance"],
             )
-            lifted = theory.latitude(factor * place["distance"], place["eccentric"] - place["node"], seen)
+            lifted = theory.latitude(
+                factor * place["distance"], place["eccentric"] - place["node"], seen
+            )
             longitude.append(mm.wrapped(turned - place["from_mean_equinox"]) * 3600)
             latitude.append((lifted - place["latitude"]) * 3600)
             ratio.append(seen / place["seen_distance"] / factor - 1)
             days = float(row["jd_ut"]) - 2451545.0
-            sight = mm.heliocentric_orbit(days, mm.MARS_ELEMENTS) - mm.heliocentric_orbit(days, mm.EARTH_ELEMENTS)
-            scaled = factor * mm.heliocentric_orbit(days, mm.MARS_ELEMENTS) - factor * mm.heliocentric_orbit(days, mm.EARTH_ELEMENTS)
+            sight = mm.heliocentric_orbit(days, mm.MARS_ELEMENTS) - mm.heliocentric_orbit(
+                days, mm.EARTH_ELEMENTS
+            )
+            scaled = factor * mm.heliocentric_orbit(
+                days, mm.MARS_ELEMENTS
+            ) - factor * mm.heliocentric_orbit(days, mm.EARTH_ELEMENTS)
             orbit_longitude.append(
-                mm.wrapped(np.rad2deg(np.arctan2(scaled[1], scaled[0]) - np.arctan2(sight[1], sight[0]))) * 3600
+                mm.wrapped(
+                    np.rad2deg(np.arctan2(scaled[1], scaled[0]) - np.arctan2(sight[1], sight[0]))
+                )
+                * 3600
             )
         lines.append(
             {
@@ -326,14 +352,41 @@ def invariance_rows(found):
 def proportion_rows():
     """Radius of Mars's orb in parts of the Sun's, and both in semidiameters of the Earth."""
     with (HERE / "distance-scale-inputs.csv").open(encoding="utf-8", newline="") as handle:
-        printed = {row["name"]: float(Fraction(row["value_exact"])) for row in csv.DictReader(handle) if row["group"] == "figure"}
+        printed = {
+            row["name"]: float(Fraction(row["value_exact"]))
+            for row in csv.DictReader(handle)
+            if row["group"] == "figure"
+        }
     with (HERE / "mars-parallax-worksheet-inputs.csv").open(encoding="utf-8", newline="") as handle:
-        sheet = {(row["case"], row["field"]): float(Fraction(row["value_exact"])) for row in csv.DictReader(handle)}
+        sheet = {
+            (row["case"], row["field"]): float(Fraction(row["value_exact"]))
+            for row in csv.DictReader(handle)
+        }
     cases = (
-        ("Copernicus, as the log uses him", 10000 / sheet["common", "sun_parts"], sheet["common", "sun_radii"], "Opera Omnia X, p. 203"),
-        ("Tycho", printed["tycho Mars"] / printed["tycho adopted mean"], printed["tycho adopted mean"], "Progymnasmata, p. 476"),
-        ("Longomontanus", 1 / orb(), printed["longomontanus adopted mean"], "Astronomia Danica, annual orb of Mars"),
-        ("modern", mm.MARS_ELEMENTS[0][0] / mm.EARTH_ELEMENTS[0][0], AU_IN_EARTH_RADII, "JPL approximate elements"),
+        (
+            "Copernicus, as the log uses him",
+            10000 / sheet["common", "sun_parts"],
+            sheet["common", "sun_radii"],
+            "Opera Omnia X, p. 203",
+        ),
+        (
+            "Tycho",
+            printed["tycho Mars"] / printed["tycho adopted mean"],
+            printed["tycho adopted mean"],
+            "Progymnasmata, p. 476",
+        ),
+        (
+            "Longomontanus",
+            1 / orb(),
+            printed["longomontanus adopted mean"],
+            "Astronomia Danica, annual orb of Mars",
+        ),
+        (
+            "modern",
+            mm.MARS_ELEMENTS[0][0] / mm.EARTH_ELEMENTS[0][0],
+            AU_IN_EARTH_RADII,
+            "JPL approximate elements",
+        ),
     )
     return [
         {
@@ -357,14 +410,23 @@ def correction_rows():
     night = early.Sky().planet(mm.jd_ut(date(1582, 12, 26), 20.5))[1]
     modern["1582"] = float(np.arcsin(1 / night) * ARCSECONDS)
     lines = []
-    for year, parts in (("1582", ("parallax", "longitude_parallax", "latitude_parallax")), ("1587", ("parallax", "latitude_parallax"))):
-        whole = float(inputs[f"mars_{year}_parallax"] / np.cos(np.deg2rad(inputs[f"mars_{year}_altitude"])))
+    for year, parts in (
+        ("1582", ("parallax", "longitude_parallax", "latitude_parallax")),
+        ("1587", ("parallax", "latitude_parallax")),
+    ):
+        whole = float(
+            inputs[f"mars_{year}_parallax"] / np.cos(np.deg2rad(inputs[f"mars_{year}_altitude"]))
+        )
         for part in parts:
             printed = float(inputs[f"mars_{year}_{part}"])
             lines.append(
                 {
                     "opposition": year,
-                    "correction": {"parallax": "in altitude", "longitude_parallax": "in longitude", "latitude_parallax": "in latitude"}[part],
+                    "correction": {
+                        "parallax": "in altitude",
+                        "longitude_parallax": "in longitude",
+                        "latitude_parallax": "in latitude",
+                    }[part],
                     "printed_arcsec": f"{printed:.0f}",
                     "horizontal_in_the_log_arcsec": f"{whole:.0f}",
                     "at_longomontanus_scale_arcsec": f"{printed * SCALES['Copernicus, as the log uses him'] / SCALES['Longomontanus']:.0f}",
@@ -416,7 +478,9 @@ def write_tables(output):
     tables = study()
     output.mkdir(parents=True, exist_ok=True)
     for name, lines in tables.items():
-        with (output / f"mars-scale-geometry-{name}.csv").open("w", encoding="utf-8", newline="") as handle:
+        with (output / f"mars-scale-geometry-{name}.csv").open(
+            "w", encoding="utf-8", newline=""
+        ) as handle:
             writer = csv.DictWriter(handle, fieldnames=list(lines[0]), lineterminator="\n")
             writer.writeheader()
             writer.writerows(lines)
@@ -430,20 +494,41 @@ def plot(plt, output, tables):
     places = range(len(lines), 0, -1)
     fig, axes = plt.subplots(1, 2, figsize=(9.6, 3.1), sharey=True, layout="constrained")
     panels = (
-        ("mars_orb_over_suns", "Radius of Mars\u2019s orb (the Sun\u2019s orb = 1)", "{:.4f}", False),
-        ("sun_in_earth_radii", "Radius of the Sun\u2019s orb (Earth radii, logarithmic scale)", "{:,.0f}", True),
+        (
+            "mars_orb_over_suns",
+            "Radius of Mars\u2019s orb (the Sun\u2019s orb = 1)",
+            "{:.4f}",
+            False,
+        ),
+        (
+            "sun_in_earth_radii",
+            "Radius of the Sun\u2019s orb (Earth radii, logarithmic scale)",
+            "{:,.0f}",
+            True,
+        ),
     )
     for axis, (field, label, form, logarithmic) in zip(axes, panels, strict=True):
         for place, line in zip(places, lines, strict=True):
             value = float(line[field])
             own = line["author"] != "modern"
             axis.plot(
-                value, place, "o" if own else "s", ms=8, mfc=blue if own else "white",
-                mec="white" if own else ink, mew=0.8 if own else 1.5, zorder=3,
+                value,
+                place,
+                "o" if own else "s",
+                ms=8,
+                mfc=blue if own else "white",
+                mec="white" if own else ink,
+                mew=0.8 if own else 1.5,
+                zorder=3,
             )
             axis.annotate(
-                form.format(value), (value, place), xytext=(0, 9), textcoords="offset points",
-                ha="center", fontsize=8.5, color=ink,
+                form.format(value),
+                (value, place),
+                xytext=(0, 9),
+                textcoords="offset points",
+                ha="center",
+                fontsize=8.5,
+                color=ink,
             )
         if logarithmic:
             axis.set_xscale("log")
@@ -479,7 +564,11 @@ def main():
         import matplotlib.pyplot as plt
 
         plot(plt, arguments.output, tables)
-    for name in () if arguments.quiet else ("invariance", "proportions", "corrections", "fits", "withheld", "split"):
+    for name in (
+        ()
+        if arguments.quiet
+        else ("invariance", "proportions", "corrections", "fits", "withheld", "split")
+    ):
         print(f"\n{name}")
         for line in tables[name]:
             print("  " + " | ".join(str(value) for value in line.values()))

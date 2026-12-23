@@ -64,7 +64,15 @@ PLANET_FIELDS = [
     "parallax_at_printed_arcsec",
     "de441_proportion",
 ]
-SOLAR_FIELDS = ["label", "reported_by", "printed_page", "least", "mean", "greatest", "parallax_arcsec"]
+SOLAR_FIELDS = [
+    "label",
+    "reported_by",
+    "printed_page",
+    "least",
+    "mean",
+    "greatest",
+    "parallax_arcsec",
+]
 
 
 def read(name):
@@ -212,8 +220,14 @@ def worksheets(sky):
         modern = sky.planet(mm.jd_ut(day, hours))[1] / AU_IN_EARTH_RADII
         lines.append(
             planet(
-                label, "Tycho's log", page, side / parts, sun, cells[case, "radii"],
-                side / parts * sun, modern,
+                label,
+                "Tycho's log",
+                page,
+                side / parts,
+                sun,
+                cells[case, "radii"],
+                side / parts * sun,
+                modern,
             )
         )
     return lines
@@ -223,11 +237,12 @@ def riccioli():
     """Riccioli's rows for Mars under Tycho's and Longomontanus's names."""
     found = {}
     for row in read("planet-size-comparison-cells.csv"):
-        if row["body"] == "Mars" and row["group"].startswith("Almagestum distance"):
-            if "Tycho, by me" in row["author"] or row["author"].startswith("Longomontanus"):
-                name = "Tycho" if "Tycho" in row["author"] else "Longomontanus"
-                key = (name, row["group"].rsplit(" ", 1)[-1], row["configuration"], row["condition"])
-                found[key] = float(Fraction(row["study_value"]))
+        if row["body"] != "Mars" or not row["group"].startswith("Almagestum distance"):
+            continue
+        if "Tycho, by me" in row["author"] or row["author"].startswith("Longomontanus"):
+            name = "Tycho" if "Tycho" in row["author"] else "Longomontanus"
+            key = (name, row["group"].rsplit(" ", 1)[-1], row["configuration"], row["condition"])
+            found[key] = float(Fraction(row["study_value"]))
     return found
 
 
@@ -240,9 +255,7 @@ def planets(figures, sky, mean_tycho, mean_danica):
                 f"{name}, mean", "Tycho", 476, printed / mean_tycho, mean_tycho, printed, printed
             )
         )
-    reduced = {
-        row["key"]: float(Fraction(row["value"])) for row in read("parallax-inputs.csv")
-    }
+    reduced = {row["key"]: float(Fraction(row["value"])) for row in read("parallax-inputs.csv")}
     june = reduced["jupiter_1593_mean_distance"] - reduced["jupiter_1593_distance_reduction"]
     for label, page, printed, recomputed in (
         ("Jupiter, June 29, 1593", "XII 280", reduced["jupiter_1593_distance"], june),
@@ -251,7 +264,12 @@ def planets(figures, sky, mean_tycho, mean_danica):
     ):
         lines.append(
             planet(
-                label, "Tycho's log", page, printed / mean_tycho, mean_tycho, printed,
+                label,
+                "Tycho's log",
+                page,
+                printed / mean_tycho,
+                mean_tycho,
+                printed,
                 recomputed or printed,
             )
         )
@@ -259,14 +277,24 @@ def planets(figures, sky, mean_tycho, mean_danica):
     apogee = number(figures["tycho Saturn apogee in solar radii"])
     lines.append(
         planet(
-            "Saturn's apogee from the Sun", "Tycho, after Copernicus", 424, apogee, annual,
-            number(figures["tycho Saturn from the Sun"]), apogee * annual,
+            "Saturn's apogee from the Sun",
+            "Tycho, after Copernicus",
+            424,
+            apogee,
+            annual,
+            number(figures["tycho Saturn from the Sun"]),
+            apogee * annual,
         )
     )
     lines.append(
         planet(
-            "Saturn's apogee from the Earth", "Tycho, after Copernicus", 424, apogee + 1, annual,
-            number(figures["tycho Saturn from the Earth"]), (apogee + 1) * annual,
+            "Saturn's apogee from the Earth",
+            "Tycho, after Copernicus",
+            424,
+            apogee + 1,
+            annual,
+            number(figures["tycho Saturn from the Earth"]),
+            (apogee + 1) * annual,
         )
     )
     theory = lm.theories()["as directed"]
@@ -274,13 +302,26 @@ def planets(figures, sky, mean_tycho, mean_danica):
     rows = riccioli()
     for label, proportion, key in (
         ("Mars, mean", 1 / orb, ("Longomontanus", "Earth", "mean", "at the ☉'s greatest distance")),
-        ("Mars, greatest from the Sun", theory.first(0.0)[1] / orb, ("Longomontanus", "Sun", "greatest", "")),
-        ("Mars, least from the Sun", theory.first(180.0)[1] / orb, ("Longomontanus", "Sun", "least", "")),
+        (
+            "Mars, greatest from the Sun",
+            theory.first(0.0)[1] / orb,
+            ("Longomontanus", "Sun", "greatest", ""),
+        ),
+        (
+            "Mars, least from the Sun",
+            theory.first(180.0)[1] / orb,
+            ("Longomontanus", "Sun", "least", ""),
+        ),
     ):
         lines.append(
             planet(
-                label, "Longomontanus, in Riccioli", "AN 686-687", proportion, mean_danica,
-                rows[key], proportion * mean_danica,
+                label,
+                "Longomontanus, in Riccioli",
+                "AN 686-687",
+                proportion,
+                mean_danica,
+                rows[key],
+                proportion * mean_danica,
             )
         )
     venus = number(figures["longomontanus Venus"])
@@ -288,8 +329,13 @@ def planets(figures, sky, mean_tycho, mean_danica):
     least = number(figures["longomontanus least"])
     lines.append(
         planet(
-            "Venus, December 12, 1610, if at greatest elongation", "Longomontanus", 185,
-            np.cos(np.deg2rad(apart)), least, venus, np.cos(np.deg2rad(apart)) * least,
+            "Venus, December 12, 1610, if at greatest elongation",
+            "Longomontanus",
+            185,
+            np.cos(np.deg2rad(apart)),
+            least,
+            venus,
+            np.cos(np.deg2rad(apart)) * least,
         )
     )
     return lines, rows
@@ -310,9 +356,12 @@ def sums(rows, figures):
             for state, value in (("greatest", outer + solar), ("least", inner - solar)):
                 lines.append(
                     check(
-                        f"{name}, in Riccioli", "AN 686",
+                        f"{name}, in Riccioli",
+                        "AN 686",
                         f"Mars from the Earth, {state}, Sun at {solar:g}",
-                        rows[name, "Earth", state, label], value, "Earth radii",
+                        rows[name, "Earth", state, label],
+                        value,
+                        "Earth radii",
                     )
                 )
     return lines
@@ -327,18 +376,91 @@ def checks(figures, eccentricity, radii, tycho):
 
     radius, adopted = value("tycho eccentric radius after Copernicus"), value("tycho adopted mean")
     lines = [
-        check("Tycho", 98, "apogee less perigee in the table", value("tycho apogee less perigee"), radii[0] - radii[-1], "Earth radii"),
-        check("Tycho", 98, "center of the eccentric from the Earth", value("tycho center of the eccentric"), eccentricity * radius, "Earth radii"),
-        check("Tycho", 414, "horizontal parallax at 1,142", value("tycho solar parallax"), horizontal(radius), "arcseconds"),
-        check("Tycho", 414, "horizontal parallax at 1,150", value("tycho solar parallax"), horizontal(adopted), "arcseconds"),
-        check("Tycho", 414, "Saturn's parallax at 10,550", value("tycho Saturn parallax"), horizontal(value("tycho Saturn")), "arcseconds"),
-        check("Tycho", 423, "greatest distance against the table", value("tycho greatest distance, chapter 1"), radii[0], "Earth radii"),
-        check("Tycho", 472, "Offusius's 576 diameters doubled", value("tycho doubles Offusius"), 2 * value("tycho reports Offusius, diameters"), "Earth radii"),
-        check("Tycho", 472, "midway between his Ptolemy and his Copernicus", adopted, (value("tycho reports Ptolemy") + value("tycho reports Copernicus")) / 2, "Earth radii"),
-        check("Tycho", 474, "greatest distance from 1,150", value("tycho greatest"), adopted * (1 + eccentricity), "Earth radii"),
-        check("Tycho", 474, "least distance from 1,150", value("tycho least"), adopted * (1 - eccentricity), "Earth radii"),
+        check(
+            "Tycho",
+            98,
+            "apogee less perigee in the table",
+            value("tycho apogee less perigee"),
+            radii[0] - radii[-1],
+            "Earth radii",
+        ),
+        check(
+            "Tycho",
+            98,
+            "center of the eccentric from the Earth",
+            value("tycho center of the eccentric"),
+            eccentricity * radius,
+            "Earth radii",
+        ),
+        check(
+            "Tycho",
+            414,
+            "horizontal parallax at 1,142",
+            value("tycho solar parallax"),
+            horizontal(radius),
+            "arcseconds",
+        ),
+        check(
+            "Tycho",
+            414,
+            "horizontal parallax at 1,150",
+            value("tycho solar parallax"),
+            horizontal(adopted),
+            "arcseconds",
+        ),
+        check(
+            "Tycho",
+            414,
+            "Saturn's parallax at 10,550",
+            value("tycho Saturn parallax"),
+            horizontal(value("tycho Saturn")),
+            "arcseconds",
+        ),
+        check(
+            "Tycho",
+            423,
+            "greatest distance against the table",
+            value("tycho greatest distance, chapter 1"),
+            radii[0],
+            "Earth radii",
+        ),
+        check(
+            "Tycho",
+            472,
+            "Offusius's 576 diameters doubled",
+            value("tycho doubles Offusius"),
+            2 * value("tycho reports Offusius, diameters"),
+            "Earth radii",
+        ),
+        check(
+            "Tycho",
+            472,
+            "midway between his Ptolemy and his Copernicus",
+            adopted,
+            (value("tycho reports Ptolemy") + value("tycho reports Copernicus")) / 2,
+            "Earth radii",
+        ),
+        check(
+            "Tycho",
+            474,
+            "greatest distance from 1,150",
+            value("tycho greatest"),
+            adopted * (1 + eccentricity),
+            "Earth radii",
+        ),
+        check(
+            "Tycho",
+            474,
+            "least distance from 1,150",
+            value("tycho least"),
+            adopted * (1 - eccentricity),
+            "Earth radii",
+        ),
     ]
-    moon, turn = value("longomontanus Moon"), np.deg2rad(value("longomontanus greatest digression") / 3600)
+    moon, turn = (
+        value("longomontanus Moon"),
+        np.deg2rad(value("longomontanus greatest digression") / 3600),
+    )
     mean, root = value("longomontanus adopted mean"), value("longomontanus root")
     step = value("longomontanus mean to extreme")
     semi = np.deg2rad(value("longomontanus shadow, solar semidiameter") / 3600)
@@ -351,30 +473,163 @@ def checks(figures, eccentricity, radii, tycho):
     printed = value("longomontanus reduction, parallax")
     low = value("longomontanus Venus altitude") / 3600
     lines += [
-        check("Longomontanus", 241, "Moon's distance over the tangent of 2° 30′", value("longomontanus first result"), moon / np.tan(turn), "Earth radii"),
-        check("Longomontanus", 241, "root of his square", root, np.sqrt(value("longomontanus square")), "Earth radii"),
-        check("Longomontanus", 241, "seven circumferences of the Moon's distance as diameter", root, 7 * np.pi * moon, "Earth radii"),
-        check("Longomontanus", 241, "root and the Moon's distance together", mean, root + moon, "Earth radii"),
-        check("Longomontanus", 297, "greatest distance", value("longomontanus greatest"), mean + step, "Earth radii"),
-        check("Longomontanus", 297, "least distance", value("longomontanus least"), mean - step, "Earth radii"),
-        check("Longomontanus", 276, "parallax at the least distance less the mean", 6, horizontal(mean - step) - horizontal(mean), "arcseconds"),
-        check("Longomontanus", 295, "true semidiameter of the Sun", value("longomontanus shadow, solar radius"), body, "Earth radii"),
-        check("Longomontanus", 295, "Sun to the apex of the shadow", value("longomontanus shadow, Sun to apex"), apex, "Earth radii"),
-        check("Longomontanus", 295, "length of the shadow", value("longomontanus shadow, cone"), cone, "Earth radii"),
-        check("Longomontanus", 295, "radius of the shadow at the Moon", value("longomontanus shadow, radius at the Moon"), edge * 3600, "sixtieths of a sixtieth of an Earth radius"),
-        check("Longomontanus", 295, "shadow as seen from the Earth", value("longomontanus shadow, computed"), seen, "arcseconds"),
-        check("Longomontanus", 295, "computed shadow less the observed", 264, value("longomontanus shadow, computed") - value("longomontanus shadow, observed"), "arcseconds"),
-        check("Longomontanus", 159, "Sun's distance in the argument on the fixed stars", value("longomontanus uses Tycho's mean"), adopted, "Earth radii"),
-        check("Longomontanus", 183, "parallax at 35° 22½′ and his own 1,288", printed, at_altitude(high, mean), "arcseconds"),
-        check("Longomontanus", 183, "parallax at 35° 22½′ and Tycho's 1,150", printed, at_altitude(high, adopted), "arcseconds"),
-        check("Longomontanus", 183, "parallax at 35° 22½′ and Tycho's 1,142", printed, at_altitude(high, radius), "arcseconds"),
+        check(
+            "Longomontanus",
+            241,
+            "Moon's distance over the tangent of 2° 30′",
+            value("longomontanus first result"),
+            moon / np.tan(turn),
+            "Earth radii",
+        ),
+        check(
+            "Longomontanus",
+            241,
+            "root of his square",
+            root,
+            np.sqrt(value("longomontanus square")),
+            "Earth radii",
+        ),
+        check(
+            "Longomontanus",
+            241,
+            "seven circumferences of the Moon's distance as diameter",
+            root,
+            7 * np.pi * moon,
+            "Earth radii",
+        ),
+        check(
+            "Longomontanus",
+            241,
+            "root and the Moon's distance together",
+            mean,
+            root + moon,
+            "Earth radii",
+        ),
+        check(
+            "Longomontanus",
+            297,
+            "greatest distance",
+            value("longomontanus greatest"),
+            mean + step,
+            "Earth radii",
+        ),
+        check(
+            "Longomontanus",
+            297,
+            "least distance",
+            value("longomontanus least"),
+            mean - step,
+            "Earth radii",
+        ),
+        check(
+            "Longomontanus",
+            276,
+            "parallax at the least distance less the mean",
+            6,
+            horizontal(mean - step) - horizontal(mean),
+            "arcseconds",
+        ),
+        check(
+            "Longomontanus",
+            295,
+            "true semidiameter of the Sun",
+            value("longomontanus shadow, solar radius"),
+            body,
+            "Earth radii",
+        ),
+        check(
+            "Longomontanus",
+            295,
+            "Sun to the apex of the shadow",
+            value("longomontanus shadow, Sun to apex"),
+            apex,
+            "Earth radii",
+        ),
+        check(
+            "Longomontanus",
+            295,
+            "length of the shadow",
+            value("longomontanus shadow, cone"),
+            cone,
+            "Earth radii",
+        ),
+        check(
+            "Longomontanus",
+            295,
+            "radius of the shadow at the Moon",
+            value("longomontanus shadow, radius at the Moon"),
+            edge * 3600,
+            "sixtieths of a sixtieth of an Earth radius",
+        ),
+        check(
+            "Longomontanus",
+            295,
+            "shadow as seen from the Earth",
+            value("longomontanus shadow, computed"),
+            seen,
+            "arcseconds",
+        ),
+        check(
+            "Longomontanus",
+            295,
+            "computed shadow less the observed",
+            264,
+            value("longomontanus shadow, computed") - value("longomontanus shadow, observed"),
+            "arcseconds",
+        ),
+        check(
+            "Longomontanus",
+            159,
+            "Sun's distance in the argument on the fixed stars",
+            value("longomontanus uses Tycho's mean"),
+            adopted,
+            "Earth radii",
+        ),
+        check(
+            "Longomontanus",
+            183,
+            "parallax at 35° 22½′ and his own 1,288",
+            printed,
+            at_altitude(high, mean),
+            "arcseconds",
+        ),
+        check(
+            "Longomontanus",
+            183,
+            "parallax at 35° 22½′ and Tycho's 1,150",
+            printed,
+            at_altitude(high, adopted),
+            "arcseconds",
+        ),
+        check(
+            "Longomontanus",
+            183,
+            "parallax at 35° 22½′ and Tycho's 1,142",
+            printed,
+            at_altitude(high, radius),
+            "arcseconds",
+        ),
     ]
     for case, (altitudes, cells) in tycho.items():
         lines.append(
-            check("Longomontanus", 183, f"parallax at 35° 22½′ in Tycho's table, {case} distance", printed, float(np.interp(high, altitudes, cells)), "arcseconds")
+            check(
+                "Longomontanus",
+                183,
+                f"parallax at 35° 22½′ in Tycho's table, {case} distance",
+                printed,
+                float(np.interp(high, altitudes, cells)),
+                "arcseconds",
+            )
         )
     lines.append(
-        check("Longomontanus", page("longomontanus Venus parallax"), "Venus's parallax at 15½° and 850", value("longomontanus Venus parallax"), at_altitude(low, value("longomontanus Venus")), "arcseconds")
+        check(
+            "Longomontanus",
+            page("longomontanus Venus parallax"),
+            "Venus's parallax at 15½° and 850",
+            value("longomontanus Venus parallax"),
+            at_altitude(low, value("longomontanus Venus")),
+            "arcseconds",
+        )
     )
     return lines
 
@@ -399,9 +654,30 @@ def solar(figures, radii, radius):
         row("Copernicus", "Tycho", 472, None, value("tycho reports Copernicus"), None),
         row("Offusius", "Tycho", 472, None, value("tycho doubles Offusius"), None),
         row("Tycho, table of chapter 1", "Tycho", 98, radii[-1], radius, radii[0]),
-        row("Tycho, adopted", "Tycho", 474, value("tycho least"), value("tycho adopted mean"), value("tycho greatest")),
-        row("Longomontanus, from the Moon", "Longomontanus", 241, None, value("longomontanus first result"), None),
-        row("Longomontanus, adopted", "Longomontanus", 297, value("longomontanus least"), value("longomontanus adopted mean"), value("longomontanus greatest")),
+        row(
+            "Tycho, adopted",
+            "Tycho",
+            474,
+            value("tycho least"),
+            value("tycho adopted mean"),
+            value("tycho greatest"),
+        ),
+        row(
+            "Longomontanus, from the Moon",
+            "Longomontanus",
+            241,
+            None,
+            value("longomontanus first result"),
+            None,
+        ),
+        row(
+            "Longomontanus, adopted",
+            "Longomontanus",
+            297,
+            value("longomontanus least"),
+            value("longomontanus adopted mean"),
+            value("longomontanus greatest"),
+        ),
     ]
 
 
@@ -414,7 +690,10 @@ def study():
     columns, tycho = parallax_tables(rows, radii, radius, mean_danica)
     bodies, reported = planets(figures, early.Sky(), mean_tycho, mean_danica)
     return {
-        "checks": (CHECK_FIELDS, checks(figures, eccentricity, radii, tycho) + sums(reported, figures)),
+        "checks": (
+            CHECK_FIELDS,
+            checks(figures, eccentricity, radii, tycho) + sums(reported, figures),
+        ),
         "sun-table": (TABLE_FIELDS, table),
         "parallax-tables": (PARALLAX_FIELDS, columns),
         "planets": (PLANET_FIELDS, bodies),
@@ -426,7 +705,9 @@ def write_tables(output):
     tables = study()
     output.mkdir(parents=True, exist_ok=True)
     for name, (fields, lines) in tables.items():
-        with (output / f"distance-scale-{name}.csv").open("w", encoding="utf-8", newline="") as handle:
+        with (output / f"distance-scale-{name}.csv").open(
+            "w", encoding="utf-8", newline=""
+        ) as handle:
             writer = csv.DictWriter(handle, fieldnames=fields, lineterminator="\n")
             writer.writeheader()
             writer.writerows(lines)
@@ -445,17 +726,29 @@ def plot(plt, output, tables):
             axis.plot(span, (place, place), color=quiet, lw=3, solid_capstyle="butt", zorder=1)
         own = line["label"].startswith(line["reported_by"])
         axis.plot(
-            float(line["mean"]), place, "o", ms=8, mfc=blue if own else "white",
-            mec="white" if own else ink, mew=0.8 if own else 1.5, zorder=3,
+            float(line["mean"]),
+            place,
+            "o",
+            ms=8,
+            mfc=blue if own else "white",
+            mec="white" if own else ink,
+            mew=0.8 if own else 1.5,
+            zorder=3,
         )
         axis.annotate(
-            f"{float(line['mean']):,.0f}", (float(line["mean"]), place), xytext=(0, 9),
-            textcoords="offset points", ha="center", fontsize=8.5, color=ink,
+            f"{float(line['mean']):,.0f}",
+            (float(line["mean"]), place),
+            xytext=(0, 9),
+            textcoords="offset points",
+            ha="center",
+            fontsize=8.5,
+            color=ink,
         )
     axis.set_yticks(list(places))
     axis.set_yticklabels(
         [
-            line["label"] if line["label"].startswith(line["reported_by"])
+            line["label"]
+            if line["label"].startswith(line["reported_by"])
             else f"{line['label']}, as {line['reported_by']} reports"
             for line in lines
         ]
@@ -489,7 +782,9 @@ def main():
         for line in lines:
             print("  " + " | ".join(str(line[field]) for field in fields))
     worst = max(tables["sun-table"][1], key=lambda line: abs(float(line["parts_difference"])))
-    print(f"\nsun-table: greatest difference {worst['parts_difference']} parts at {worst['degrees_from_apogee']}°")
+    print(
+        f"\nsun-table: greatest difference {worst['parts_difference']} parts at {worst['degrees_from_apogee']}°"
+    )
 
 
 if __name__ == "__main__":

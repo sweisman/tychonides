@@ -15,6 +15,7 @@ from mars_explorer_parallax import parallax_dataset
 HERE = Path(__file__).resolve().parent
 FIGURES = HERE.parent / "docs" / "figures"
 OUTPUT = FIGURES / "mars-explorer.json"
+LOG_ALONE = ("readings", "blocks", "summary")
 
 
 def read(path):
@@ -332,7 +333,11 @@ def dataset(db):
         "sky": sky_field(distances),
         "orbits": orbital_geometry(longitudes),
         "campaigns": campaigns(db, longitudes),
-        "parallax": parallax_dataset(db, read(FIGURES / "mars-parallax-worksheets.csv")),
+        "parallax": parallax_dataset(
+            db,
+            read(FIGURES / "mars-parallax-worksheets.csv"),
+            [read(FIGURES / f"mars-parallax-log-{name}.csv") for name in LOG_ALONE],
+        ),
     }
 
 

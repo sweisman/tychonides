@@ -236,7 +236,47 @@ def session_terms(sky, jd, hip, stellar_refraction, printed=None):
     )
 
 
-def parallax_dataset(db, worksheet_results):
+def attach_log_alone(nights, readings, blocks, summary):
+    """Add the published estimate that takes the motion of Mars from the log itself."""
+    campaigns = {
+        row["campaign"]: dict(
+            implied_arcsec=float(row["implied_parallax_arcsec"]),
+            session_error_arcsec=float(row["session_error_arcsec"]),
+            readings=int(row["readings"]),
+            blocks=int(row["blocks"]),
+        )
+        for row in summary
+        if row["estimate"] == "readings alone"
+        and row["case"].startswith("refractions from the log")
+    }
+    named = {(row["campaign"], row["star"], row["first_night"]): row for row in blocks}
+    fitted = {row["id"]: row for row in readings if row["block"]}
+    hips = {row["id"]: row["hip"] for row in late.read("mars-parallax-log-neighbors.csv")}
+    hips |= {r["id"]: r["hip"] for night in nights.values() for r in night["readings"]}
+    by_star = {}
+    for row in fitted.values():
+        key = (row["campaign"], row["star"], row["block"])
+        if key in named:
+            by_star[row["campaign"], hips[row["id"]], row["block"]] = named[key]
+    for key, night in nights.items():
+        night["log_alone"] = campaigns["1587" if key.startswith("1587") else "1582-83"]
+        for reading in night["readings"]:
+            row = fitted.get(reading["id"])
+            if not row:
+                continue
+            block = by_star[row["campaign"], reading["hip"], row["block"]]
+            reading["log_alone"] = dict(
+                left_arcsec=float(row["left_after_fit_arcsec"]),
+                parallax_factor=float(row["parallax_factor"]),
+                first_night=row["block"],
+                nights=int(block["nights"]),
+                trend=block["trend"],
+                parallax_arcsec=float(block["implied_parallax_arcsec"]),
+                standard_error_arcsec=float(block["standard_error_arcsec"]),
+            )
+
+
+def parallax_dataset(db, worksheet_results, log_alone=None):
     nights = {}
     stellar_refraction = late.tycho_table()
     first = late.read("mars-parallax-1583-readings.csv") + late.read(
@@ -354,4 +394,6 @@ def parallax_dataset(db, worksheet_results):
                     )
     for night, intervals in worksheet_intervals(db, worksheet_results).items():
         nights[night]["worksheets"] = intervals
+    if log_alone:
+        attach_log_alone(nights, *log_alone)
     return nights

@@ -50,7 +50,9 @@ Open the [observation atlas](docs/atlas.html) to follow a comet, turn the wheel 
 
 Why did two observers disagree about [the tilt of the ecliptic](docs/observing-checks.md)? How did Tycho describe [the fading star of 1572](docs/sky-research.md#a-visual-history-of-the-star-of-1572)? How much could a small change of scale alter [a modern distance to Mars](docs/modern-research.md)?
 
-[Studies by question](docs/studies.md) · [Figures and explorers](docs/visualizations.md) · [Findings from 43 questions](docs/research-opportunities.md) · [Project status](docs/status.md)
+Where did Tycho’s [distance of the Sun](docs/distance-scale.md) come from? What parallax of Mars do [his own readings give without a modern ephemeris](docs/mars-parallax-1583.md#from-the-log-alone), and how much of a planet’s theory [depends on the size of the system](docs/mars-scale-geometry.md)?
+
+[Studies by question](docs/studies.md) · [Figures and explorers](docs/visualizations.md) · [Findings from 50 questions](docs/research-opportunities.md) · [Project status](docs/status.md)
 
 ## Quick start
 

@@ -5,6 +5,8 @@ const studyTitles = {
   "mars-opposition-reductions": "From a measured star distance to an opposition of Mars",
   "mars-1600": "Mars at the opposition of 1600",
   "mars-withheld": "Predicting Mars with one opposition withheld",
+  "mars-scale-geometry": "What in the theory of Mars depends on the size of the system?",
+  "distance-scale": "The distance of the Sun and the planets in Tycho and Longomontanus",
   "ursus": "What can be calculated from Ursus’s Fundamentum Astronomicum?",
   "venus-nightly-1590": "From the observing nights to Tycho’s Venus recap",
   "venus-four-nights-1590": "Four more nights in Tycho’s Venus parallax experiment",
@@ -70,7 +72,8 @@ const pages = [
     "studies": [
       "mars-opposition-reductions",
       "mars-1600",
-      "mars-withheld"
+      "mars-withheld",
+      "mars-scale-geometry"
     ],
     "files": [
       6,
@@ -80,7 +83,8 @@ const pages = [
       12,
       15,
       16,
-      17
+      17,
+      131
     ]
   },
   {
@@ -117,17 +121,20 @@ const pages = [
     "slug": "triangles",
     "group": "Planetary distances",
     "title": "How does distance change the correction?",
-    "intro": "Begin with the two triangles of February 1595. Compare the distances and corrections adopted for different planets. All plots use angular units except the first distance calculation.",
+    "intro": "Begin with the two triangles of February 1595. Compare the distances and corrections adopted for different planets, then see each distance as a proportion of the Sun’s. The plots use angular units except the first distance calculation and the last step.",
     "studies": [
       "venus-triangles-1595",
       "mercury-venus-parallax",
-      "planetary-parallax-comparisons"
+      "planetary-parallax-comparisons",
+      "distance-scale"
     ],
     "files": [
       34,
       40,
       41,
-      42
+      42,
+      132,
+      133
     ]
   },
   {
@@ -345,6 +352,9 @@ const files = {
   "121": "figures/refraction-tables-comparison.csv",
   "129": "../examples/ecliptic-coordinate-cells.csv",
   "130": "figures/geographical-places.csv",
+  "131": "figures/mars-scale-geometry-rows.csv",
+  "132": "figures/distance-scale-planets.csv",
+  "133": "figures/distance-scale-solar.csv",
   "30": "../examples/venus-1590-late-crossings.csv",
   "48": "figures/venus-1595-campaign-fits.csv",
   "7": "figures/mars-opposition-stellar-steps.csv",
@@ -584,6 +594,11 @@ function opposition(){
  });
  metric(source.julian_date+" · printed "+fmt(num(source.printed_minus_log_arcmin))+"′ · refitted "+fmt(num(source.refitted_minus_log_arcmin))+"′ · DE441 "+fmt(num(source.de441_minus_log_arcmin))+"′");
  table("Selected reading",match,["julian_date","printed_page","longitude_expression","role","epoch_expression","time_basis","longitude_id"],true);
+ const scale=data(131).filter(r=>r.sample==="near the ten oppositions"&&r.longitude_id===source.longitude_id);
+ if(scale.length){
+   table("Parallax in longitude at this hour, by the size of the system",scale,["altitude_degrees","mars_distance_in_suns","parallax_in_longitude_tycho_arcsec","parallax_in_longitude_longomontanus_arcsec","parallax_in_longitude_modern_arcsec"],true);
+   note("The theory gives the same place of Mars at any size of the system. The size enters through this parallax alone, with the Sun at 1,150 Earth radii for Tycho, 1,288 for Longomontanus and 23,455 in modern measure. For most reductions the catalog does not record whether a parallax was taken out. A longitude dated to an hour when Mars had set takes none.");
+ }
  const linked=r=>match.some(m=>m.longitude_id===r);
  const inputs=data(9).filter(r=>linked(r.quantity_id));
  if(inputs.length)table("Same reading in a worksheet",inputs,null,true);
@@ -674,7 +689,15 @@ function rings(){
  table("Nightly inputs and recap choices",data(27));table("Later readings and evening recap",data(30));table("Later crossings",late);table("Stellar offsets",data(32));
 }
 function triangles(){
- const step=choose("Calculation",["Venus triangles","Adopted distances","Mercury","Outer planets"]);
+ const step=choose("Calculation",["Venus triangles","Adopted distances","Mercury","Outer planets","Sun’s distance"]);
+ if(step==="Sun’s distance"){
+  const rows=data(132);
+  plot("Each distance as a proportion of the Sun’s",rows.flatMap(r=>[point(r.proportion,r.printed_radii,"Printed",r.case+" · "+r.author),point(r.proportion,r.recomputed_radii,"Proportion × Sun’s distance",r.case+" · "+r.author)]),"Distance in parts of the Sun’s distance","Distance (Earth radii)");
+  note("Each author’s planetary distance is a proportion from the planet’s theory times one number for the Sun. The proportions come from the theories. The Sun’s distance comes from elsewhere: Tycho adopts 1,150 Earth radii, the log of 1582 takes 1,142 from Copernicus, and Longomontanus derives 1,288.");
+  table("Printed and recomputed distances",rows,["case","author","printed_page","proportion","solar_distance_used","printed_radii","recomputed_radii","at_1150_radii","at_1288_radii"],true);
+  table("The Sun’s distance by author",data(133),null,true);
+  return;
+ }
  if(step==="Venus triangles"){
   const rows=data(34),i=choose("Step",range(rows.length).map(i=>i+1));
   const r=rows[i-1];heading(r.calculation);

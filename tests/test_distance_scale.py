@@ -89,7 +89,10 @@ class DistanceScaleStudyTests(unittest.TestCase):
             proportion = float(line["proportion"])
             for scale in (1142, 1150, 1288):
                 self.assertAlmostEqual(
-                    float(line[f"at_{scale}_radii"]), proportion * scale, delta=0.06, msg=line["case"]
+                    float(line[f"at_{scale}_radii"]),
+                    proportion * scale,
+                    delta=0.06,
+                    msg=line["case"],
                 )
 
     def test_longomontanus_reduction_follows_tychos_parallax(self):

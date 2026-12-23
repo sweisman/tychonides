@@ -13,7 +13,7 @@ Tycho’s records contain a direct observing program for Mars and numerical
 diurnal-parallax calculations for Jupiter and Saturn. The tables below hold the
 recorded geometry fixed while varying the distance and the refraction rule
 independently. For Venus, the last table also varies how the planet’s motion is
-removed between the two readings. [Mercury and Venus source analysis](mercury-venus-parallax.md)
+removed between the two readings. [Mercury and Venus source analysis](mercury-venus-parallax.md) · [Where the adopted distances come from](distance-scale.md)
 
 ## What the outer-planet records contain
 

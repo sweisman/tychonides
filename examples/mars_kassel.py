@@ -379,7 +379,9 @@ def parallax_factor(sky, site, jd, hip):
     star = raised(of_date(star_direction(sky.stars[hip], jd), jd), up, STANDARD)
     near = planet / np.sin(PROBE / ARCSECONDS) - up
     near /= np.linalg.norm(near)
-    return (angle(raised(near, up, STANDARD), star) - angle(raised(planet, up, STANDARD), star)) / PROBE
+    return (
+        angle(raised(near, up, STANDARD), star) - angle(raised(planet, up, STANDARD), star)
+    ) / PROBE
 
 
 def baseline_rows(sky, records, found):
@@ -396,7 +398,8 @@ def baseline_rows(sky, records, found):
                 record
                 for record in records
                 if not record["review"]
-                and (record["night"], record["hip"], record["site"]) == (pair["night"], pair["hip"], site)
+                and (record["night"], record["hip"], record["site"])
+                == (pair["night"], pair["hip"], site)
             ]
             for site in SITES
         }
@@ -430,7 +433,9 @@ def baseline_rows(sky, records, found):
         for name, sun in SCALES.items():
             parallax = float(np.arcsin(1 / (mean(distance) * sun)) * ARCSECONDS)
             row[f"parallax_{name}_arcsec"] = f"{parallax:.1f}"
-            row[f"shift_{name}_arcsec"] = f"{parallax * (factor['Kassel'] - factor['Uraniborg']):.1f}"
+            row[f"shift_{name}_arcsec"] = (
+                f"{parallax * (factor['Kassel'] - factor['Uraniborg']):.1f}"
+            )
             row[f"same_instant_shift_{name}_arcsec"] = f"{parallax * together:.2f}"
         row["left_arcsec"] = f"{pair['left']:.0f}"
         rows.append(row)

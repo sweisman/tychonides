@@ -164,7 +164,12 @@ def parallax_table(db):
             about.update(json.loads(text))
         rows.append(
             line(
-                "tycho parallax", about["distance_case"], about["altitude_degrees"], TYCHO, 80, found
+                "tycho parallax",
+                about["distance_case"],
+                about["altitude_degrees"],
+                TYCHO,
+                80,
+                found,
             )
         )
     return sorted(rows, key=lambda row: (row["name"], Fraction(row["argument"]), row["id"]))

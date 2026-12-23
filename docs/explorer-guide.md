@@ -35,6 +35,8 @@ The [diurnal parallax view](mars-explorer.html?view=parallax) covers 166 timed s
 
 The remaining separation can include diurnal parallax, clock and instrument errors, and differences between the assumed and actual refraction. The December 26–27 and January 17–18 worksheet panels show their printed positions and the motion inferred from multi-day rates in the log. The refraction choices apply to individual timed star distances. [1582–83 readings](mars-parallax-1583.md) · [1587 readings](mars-parallax-1587.md) · [Six worksheet epochs](mars-parallax-worksheets.md)
 
+The motion that the view removes comes from DE441. Select a reading to see the same distance in the study that takes the motion of Mars from the log itself: what the reading leaves after a line or curve through the same star on neighboring nights, the parallax that star gives, and the value from the whole campaign. Of the 166 readings, 132 have a neighboring night and carry those figures. The downloaded rows give them in the columns that begin with `log_alone`. [The parallax from the log alone](mars-parallax-1583.md#from-the-log-alone) · [The pages of 1587](mars-parallax-1587.md#from-the-log-alone)
+
 In the downloaded rows, `observed_exact_arcsec` preserves the recorded distance and `corrected_arcsec` removes Mars’s motion alone. The selected settings give `selected_separation_arcsec` for the angular distance and `selected_offset_arcsec` for its value on the time plot. The signed `applied_refraction_arcsec` is modeled separation in air minus airless separation.
 
 ### Comparing the same star through the night

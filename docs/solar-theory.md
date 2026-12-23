@@ -119,7 +119,7 @@ the refraction in his solar table, added parallax, and subtracted the altitude
 of the equator. His adopted solar distance enters twice. He used it first to
 derive the refraction table and again to calculate parallax at the observed altitude.
 The study repeats his reduction on the DE441 Sun after applying modern refraction
-and parallax as seen from Uraniborg. [How Tycho derived solar refraction](refraction-solstice.md)
+and parallax as seen from Uraniborg. [How Tycho derived solar refraction](refraction-solstice.md) · [Where his solar distance came from](distance-scale.md#tychos-distance-of-the-sun)
 
 | Quantity | Tycho | Modern |
 | --- | ---: | ---: |

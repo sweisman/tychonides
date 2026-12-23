@@ -15,7 +15,7 @@ On December 26 four sextant readings from Aldebaran range from 44°40′ to 44°
 
 The spherical triangles use the stars’ printed ecliptic coordinates and the branch of each intersection drawn in the log. The observing entry also recommends 6°49½′ from Castor. A second calculation on p. 196 uses that value with a longitude difference of 3°13′ and gives latitude 4°00′00″. The recomputation gives 4°00′00.9″. The subsequent parallax worksheet carries forward the first latitude. [Printed alternatives, p. 196](https://archive.org/details/operaomniaedidit10brahuoft/page/n237/mode/1up)
 
-The distance calculation ends with a right triangle of sides 4,148 and 218 orbital parts. Its hypotenuse is 4,153.72. The printed solar scale makes 6,580 parts equal to 1,142 Earth radii, giving **720.90 Earth radii**. From the adopted 721 and the altitude, the worksheet finds the vertical parallax, then resolves it along and across the ecliptic. The calculation below uses the printed obliquity of 23°31′ and the pole’s distance from the zenith of 34°05½′. [December parallax triangle in the English edition](https://books.arsastronomica.com/Tycho_Brahe_Thesaurus_Observationum_Tomus_Primus.pdf#page=459) · [Original print, pp. 199–203](https://archive.org/details/operaomniaedidit10brahuoft/page/n240/mode/1up)
+The distance calculation ends with a right triangle of sides 4,148 and 218 orbital parts. Its hypotenuse is 4,153.72. The printed solar scale makes 6,580 parts equal to 1,142 Earth radii, giving **720.90 Earth radii**. From the adopted 721 and the altitude, the worksheet finds the vertical parallax, then resolves it along and across the ecliptic. The calculation below uses the printed obliquity of 23°31′ and the pole’s distance from the zenith of 34°05½′. [December parallax triangle in the English edition](https://books.arsastronomica.com/Tycho_Brahe_Thesaurus_Observationum_Tomus_Primus.pdf#page=459) · [Original print, pp. 199–203](https://archive.org/details/operaomniaedidit10brahuoft/page/n240/mode/1up) · [Where the 1,142 comes from](distance-scale.md#tychos-distance-of-the-sun)
 
 ## January 17–18, 1583
 
@@ -64,6 +64,8 @@ How much apparent westward motion remains after subtracting the motion estimated
 In December, westward motion is a decrease in ecliptic longitude. In January the printed construction adds the Regulus distance or subtracts the Elnath distance from a fixed stellar arc. Applying the same signs to the predicted star distances preserves the worksheet observable. The parallax prediction is the evening-to-dawn change seen from Uraniborg minus the change seen from Earth’s center. Refraction and errors in the multi-day rates can contribute to the observed remainder.
 
 For Regulus the recorded distance stays fixed at 44°06½′. Moving its evening time to 19:45 shortens the interval from 9½ hours to 9¼. The interpolated motion falls by 9.22″ and the remainder increases by that amount. At 778 Earth radii the predicted shift falls by 8.09″, and at the DE441 distance it falls by 0.38″. The printed triangles use 19:30. [Compare the two Regulus clocks](mars-explorer.html?view=worksheets&id=jan_heart_night)
+
+The same comparison extends to every star and night of the campaign, with the motion of Mars taken from neighboring nights and no modern ephemeris. [The parallax from the log alone](mars-parallax-1583.md#from-the-log-alone)
 
 ## Reproduction
 

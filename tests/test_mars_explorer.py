@@ -382,6 +382,14 @@ class MarsExplorerTests(unittest.TestCase):
         )
         for r in data["distances"]:
             self.assertEqual(bool(r["qualification"]), r["difference"] == "")
+        nights = data["parallax"]
+        self.assertEqual(nights["1582-12-26"]["log_alone"]["implied_arcsec"], -37)
+        self.assertEqual(nights["1587-03-10"]["log_alone"]["session_error_arcsec"], 1230)
+        fitted = [
+            r["log_alone"] for n in nights.values() for r in n["readings"] if "log_alone" in r
+        ]
+        self.assertEqual(len(fitted), 132)
+        self.assertTrue(all(block["nights"] >= 2 for block in fitted))
 
     @unittest.skipUnless(os.environ.get("TYCHONIDES_CATALOG"), "needs the released SQLite catalog")
     def test_regeneration_from_release(self):

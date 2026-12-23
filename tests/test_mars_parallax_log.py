@@ -94,7 +94,9 @@ class LogParallaxTests(unittest.TestCase):
         moment = self.log.local(row)
         up = sky.up(moment)
         plain = sky.planet(moment)[0]
-        self.assertAlmostEqual(sky.distance(moment, row["hip"]), sky.distance(moment, row["hip"], 0.0))
+        self.assertAlmostEqual(
+            sky.distance(moment, row["hip"]), sky.distance(moment, row["hip"], 0.0)
+        )
         shifted = plain / 1e-3 - up
         self.assertLess(shifted @ up / (shifted @ shifted) ** 0.5, plain @ up)
         longitude, latitude = self.log.tycho_places()["49669"]

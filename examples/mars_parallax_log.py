@@ -128,7 +128,9 @@ READING_FIELDS = [
 
 def local(row):
     """Julian date in apparent time at Uraniborg: a whole number at apparent noon."""
-    hours = (0 if row["clock_origin"] == "noon" else 12) + float(Fraction(row["clock_seconds"])) / 3600
+    hours = (0 if row["clock_origin"] == "noon" else 12) + float(
+        Fraction(row["clock_seconds"])
+    ) / 3600
     return mm.julian_day_number(date.fromisoformat(row["night"])) + hours / 24
 
 
@@ -136,7 +138,11 @@ def ecliptic(longitude, latitude):
     """Direction on the equator of date from an ecliptic place in degrees."""
     x, y, z = base.unit(np.deg2rad(longitude), np.deg2rad(latitude))
     return np.array(
-        [x, y * np.cos(OBLIQUITY) - z * np.sin(OBLIQUITY), y * np.sin(OBLIQUITY) + z * np.cos(OBLIQUITY)]
+        [
+            x,
+            y * np.cos(OBLIQUITY) - z * np.sin(OBLIQUITY),
+            y * np.sin(OBLIQUITY) + z * np.cos(OBLIQUITY),
+        ]
     )
 
 
@@ -233,7 +239,10 @@ def readings(campaign):
     if campaign == "1582-83":
         import mars_parallax_1583 as early
 
-        rows = [{**row, "star": early.STARS[row["hip"]]} for row in base.read("mars-parallax-1583-readings.csv")]
+        rows = [
+            {**row, "star": early.STARS[row["hip"]]}
+            for row in base.read("mars-parallax-1583-readings.csv")
+        ]
         rows += [
             row for row in base.read("mars-parallax-1583-extension.csv") if row["use"] == "parallax"
         ]
@@ -467,21 +476,48 @@ def campaign_study(campaign):
     for estimate, sky, trend in skies(campaign, rows):
         own = rows if trend else [row for row in rows if not row["neighbor"]]
         records = evaluate(sky, own, table)
-        summary.append(summary_line(campaign, estimate, "refractions from the log's table", records, trend))
+        summary.append(
+            summary_line(campaign, estimate, "refractions from the log's table", records, trend)
+        )
         if estimate == ESTIMATES[0]:
             kept = records
             for case, air in (("no refraction", None), ("modern refraction", STANDARD)):
-                summary.append(summary_line(campaign, estimate, case, evaluate(sky, rows, air), trend, False))
+                summary.append(
+                    summary_line(campaign, estimate, case, evaluate(sky, rows, air), trend, False)
+                )
             for minutes in (-base.STEP_MINUTES, base.STEP_MINUTES):
                 shifted = evaluate(sky, rows, table, lambda _row, _key, minutes=minutes: minutes)
-                summary.append(summary_line(campaign, estimate, f"every clock {minutes:+d} minutes", shifted, trend, False))
+                summary.append(
+                    summary_line(
+                        campaign,
+                        estimate,
+                        f"every clock {minutes:+d} minutes",
+                        shifted,
+                        trend,
+                        False,
+                    )
+                )
             aside = LogSky(campaign, held=holder(rows), moved=0.5)
             summary.append(
-                summary_line(campaign, estimate, "Mars placed half a degree farther east", evaluate(aside, rows, table), trend, False)
+                summary_line(
+                    campaign,
+                    estimate,
+                    "Mars placed half a degree farther east",
+                    evaluate(aside, rows, table),
+                    trend,
+                    False,
+                )
             )
             chosen = [row for row in rows if not row["neighbor"]]
             summary.append(
-                summary_line(campaign, estimate, "without the neighboring readings", evaluate(sky, chosen, table), trend, False)
+                summary_line(
+                    campaign,
+                    estimate,
+                    "without the neighboring readings",
+                    evaluate(sky, chosen, table),
+                    trend,
+                    False,
+                )
             )
     found = fit(kept)
     remains = dict(zip(found["used"], found["remains"], strict=True))
@@ -507,7 +543,12 @@ def campaign_study(campaign):
 
 
 def study():
-    tables = {"summary": (SUMMARY_FIELDS, []), "blocks": (BLOCK_FIELDS, []), "trial": (TRIAL_FIELDS, []), "readings": (READING_FIELDS, [])}
+    tables = {
+        "summary": (SUMMARY_FIELDS, []),
+        "blocks": (BLOCK_FIELDS, []),
+        "trial": (TRIAL_FIELDS, []),
+        "readings": (READING_FIELDS, []),
+    }
     for campaign in CAMPAIGNS:
         for name, lines in zip(tables, campaign_study(campaign), strict=True):
             tables[name][1].extend(lines)
@@ -518,7 +559,9 @@ def write_tables(output):
     tables = study()
     output.mkdir(parents=True, exist_ok=True)
     for name, (fields, lines) in tables.items():
-        with (output / f"mars-parallax-log-{name}.csv").open("w", encoding="utf-8", newline="") as handle:
+        with (output / f"mars-parallax-log-{name}.csv").open(
+            "w", encoding="utf-8", newline=""
+        ) as handle:
             writer = csv.DictWriter(handle, fieldnames=fields, lineterminator="\n")
             writer.writeheader()
             writer.writerows(lines)
@@ -529,7 +572,11 @@ def modern_parallax(campaign):
     """Mean horizontal parallax of Mars over a campaign's cached DE441 distances."""
     from planetary_parallax import AU_IN_EARTH_RADII
 
-    name = "mars-parallax-1583-ephemeris.csv" if campaign == "1582-83" else "mars-parallax-ephemeris.csv"
+    name = (
+        "mars-parallax-1583-ephemeris.csv"
+        if campaign == "1582-83"
+        else "mars-parallax-ephemeris.csv"
+    )
     distances = np.array([float(row["distance_au"]) for row in base.read(name)])
     return float(np.mean(np.arcsin(1 / (distances * AU_IN_EARTH_RADII))) * base.ARCSECONDS)
 
@@ -549,7 +596,12 @@ def plot(plt, output, tables):
         with (output / f"mars-parallax-{published}-summary.csv").open(encoding="utf-8") as handle:
             modern_fit = next(csv.DictReader(handle))
         rows = [
-            (line["estimate"], float(line["implied_parallax_arcsec"]), float(line["session_error_arcsec"]), True)
+            (
+                line["estimate"],
+                float(line["implied_parallax_arcsec"]),
+                float(line["session_error_arcsec"]),
+                True,
+            )
             for line in lines
         ]
         rows.append(
@@ -564,12 +616,23 @@ def plot(plt, output, tables):
             span = (max(value - error, low), min(value + error, high))
             axis.plot(span, (place, place), color=quiet, lw=3, solid_capstyle="butt", zorder=1)
             axis.plot(
-                value, place, "o" if own else "s", ms=8, mfc=blue if own else "white",
-                mec="white" if own else ink, mew=0.8 if own else 1.5, zorder=3,
+                value,
+                place,
+                "o" if own else "s",
+                ms=8,
+                mfc=blue if own else "white",
+                mec="white" if own else ink,
+                mew=0.8 if own else 1.5,
+                zorder=3,
             )
             axis.annotate(
-                f"{value:+.0f}″ ± {error:,.0f}″".replace("-", "−"), (value, place), xytext=(0, 9),
-                textcoords="offset points", ha="center", fontsize=8.5, color=ink,
+                f"{value:+.0f}″ ± {error:,.0f}″".replace("-", "−"),
+                (value, place),
+                xytext=(0, 9),
+                textcoords="offset points",
+                ha="center",
+                fontsize=8.5,
+                color=ink,
             )
         sky = LogSky(campaign)
         for value, style, label in (
@@ -577,7 +640,9 @@ def plot(plt, output, tables):
             (modern_parallax(campaign), "-", f"DE441, {modern_parallax(campaign):.0f}″"),
         ):
             axis.axvline(value, color=ink, lw=1.1, ls=style, zorder=0)
-            axis.text(value, len(rows) + 0.72, label, ha="center", va="bottom", fontsize=8.5, color=ink)
+            axis.text(
+                value, len(rows) + 0.72, label, ha="center", va="bottom", fontsize=8.5, color=ink
+            )
         axis.set_title(f"{campaign}\n", loc="left", fontsize=10.5, color=ink, fontweight="bold")
         axis.set_xlim(low, high)
         axis.set_ylim(0.4, len(rows) + 0.7)

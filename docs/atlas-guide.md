@@ -20,9 +20,9 @@ Select a histogram bar to see the paired entries. The 23 unavailable changes inc
 
 ### [A withheld opposition](atlas.html#opposition)
 
-Select a chart symbol or use the menu. In campaign II, choose the reduction marked **worksheet** to follow a star distance through right ascension to longitude in 1582. The opposition calculation itself uses a different reduction of the place. In campaign X, inspect alternative calendar readings for 1600. Only exact shared longitude identifiers open a direct link to the calculation. A campaign match has a separate label.
+Select a chart symbol or use the menu. In campaign II, choose the reduction marked **worksheet** to follow a star distance through right ascension to longitude in 1582. The opposition calculation itself uses a different reduction of the place. In campaign X, inspect alternative calendar readings for 1600. Only exact shared longitude identifiers open a direct link to the calculation. A campaign match has a separate label. A second table gives the parallax in longitude at the hour of the selected reduction for three sizes of the system.
 
-[From a measured star distance to an opposition of Mars](mars-opposition-reductions.md) · [Mars at the opposition of 1600](mars-1600.md) · [Predicting Mars with one opposition withheld](mars-withheld.md)
+[From a measured star distance to an opposition of Mars](mars-opposition-reductions.md) · [Mars at the opposition of 1600](mars-1600.md) · [Predicting Mars with one opposition withheld](mars-withheld.md) · [What in the theory of Mars depends on the size of the system?](mars-scale-geometry.md)
 
 ### [The wheel of Ursus](atlas.html#wheel)
 
@@ -38,9 +38,9 @@ Compare individual ring readings with the recap at meridian or evening. Switch t
 
 ### [Planetary parallax](atlas.html#triangles)
 
-Follow the two triangles and inspect the printed terms alongside each calculation. The Mercury and outer-planet examples show the effect of subtracting stellar refraction.
+Follow the two triangles and inspect the printed terms alongside each calculation. The Mercury and outer-planet examples show the effect of subtracting stellar refraction. Choose **Sun’s distance** to see each printed planetary distance beside its proportion times the Sun’s distance.
 
-[Two triangles for the parallax of Venus in 1595](venus-triangles-1595.md) · [Mercury and Venus parallax](mercury-venus-parallax.md) · [Planetary parallax and refraction comparisons](planetary-parallax-comparisons.md)
+[Two triangles for the parallax of Venus in 1595](venus-triangles-1595.md) · [Mercury and Venus parallax](mercury-venus-parallax.md) · [Planetary parallax and refraction comparisons](planetary-parallax-comparisons.md) · [The distance of the Sun and the planets in Tycho and Longomontanus](distance-scale.md)
 
 ### [The morning turn of Venus](atlas.html#station)
 

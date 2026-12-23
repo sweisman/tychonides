@@ -286,7 +286,7 @@ Longomontanus took four observations from Kepler’s account of Tycho’s work t
 | Sept. 26, 1591 | 64,077 | 64,076.5 | 64,076.5 | 64,131.8 | 64,059.3 |
 | March 6, 1600 | 66,586 | 66,586.6 | 66,585.5 | 66,677.0 | 66,604.5 |
 
-The rule columns use the eccentric and solar longitudes actually printed for each observation, with the apsidal directions advanced to the named date. That retains the input from which he inferred the rule. In a separate check he takes Kepler’s two radii, 62,227 and 60,291, and rescales their difference by 109,000/100,000. The result is 2,110.24 parts, against 2,110 printed. All six are historical inputs to the derivation. [Source quantities](../examples/longomontanus-mars-table-inputs.csv)
+The rule columns use the eccentric and solar longitudes actually printed for each observation, with the apsidal directions advanced to the named date. That retains the input from which he inferred the rule. In a separate check he takes Kepler’s two radii, 62,227 and 60,291, and rescales their difference by 109,000/100,000. The result is 2,110.24 parts, against 2,110 printed. All six are historical inputs to the derivation. [Source quantities](../examples/longomontanus-mars-table-inputs.csv) · [The annual orb as a proportion, apart from the size of the system](mars-scale-geometry.md#the-proportions)
 
 ## The latitude canon and the triangular calculation
 
