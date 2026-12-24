@@ -2,7 +2,6 @@
 
 import argparse
 import csv
-import hashlib
 import json
 import math
 import re
@@ -17,13 +16,13 @@ import numpy as np
 
 import mars_parallax_1587 as sky
 import planetary_parallax_recovery as recovery
+from catalog_release import require_release
 from solar_theory import equation_of_time
 
 HERE = Path(__file__).resolve().parent
 WORK = HERE.parent / "work/research/hevelius-parallax"
 FIG = HERE.parent / "docs/figures"
 SOURCE = "hevelius-machina-coelestis-vol2"
-HASH = "dd25e348790a5ddede7a07a1713f958ed40620bf9809fbc3175aed55e9778d04"
 BODY = re.compile(r"Mars|♂|Venus|♀", re.I)
 ARC = sky.ARCSECONDS
 TYCHO_AIR = sky.tycho_table()
@@ -45,9 +44,7 @@ def read(path):
 
 
 def inventory(path):
-    with path.open("rb") as handle:
-        if hashlib.file_digest(handle, "sha256").hexdigest() != HASH:
-            raise ValueError("Requires Tychonides 1.4.12")
+    require_release(path)
     WORK.mkdir(exist_ok=True, parents=True)
     rows = defaultdict(dict)
     mentions = []

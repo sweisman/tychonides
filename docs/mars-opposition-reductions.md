@@ -1,7 +1,8 @@
 # From a measured star distance to an opposition of Mars
 
 On December 30, 1582, the log gives the distance of Mars from the lower foot
-of Erichthonius as 29°13½′. With the two printed declinations, that single
+of Erichthonius as 29°13½′. The log describes that star elsewhere as shared
+with the horn of Taurus, and it is β Tauri. With the two printed declinations, that single
 distance yields a difference in right ascension of **32°58′14.3″**. The log
 gives **32°58′14″**. Several more steps lay between the instrument reading
 and a line in a table of oppositions. The observer had to place Mars among the
@@ -36,9 +37,10 @@ remaining to opposition by the sum of their daily speeds to recover the
 elapsed days. Carry the starting Mars longitude west through that interval.
 In 1582 the log gives both bodies’ positions about midnight on December 26
 and 30. The first pair of reductions gives a Mars rate of 23′54″ per day.
-Using the separate positions on an inserted leaf gives the same rate but
-moves the calculated opposition about 34½ minutes later. The leaf attributes
-its 2′ change in Mars’s starting longitude to the treatment of refraction.
+Using the separate positions on a small leaf gives the same rate but moves the
+calculated opposition about 34½ minutes later. The editor notes that the leaf
+was inserted later and is written in another hand. The leaf attributes its 2′
+change in Mars’s starting longitude to the treatment of refraction.
 [Source quantities by calculation](../examples/mars-opposition-reduction-inputs.csv)
 
 For 1591, the text gives a gap of 2°38′21″, a daily Mars motion of 18′13″,

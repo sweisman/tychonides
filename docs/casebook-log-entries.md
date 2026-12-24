@@ -14,7 +14,7 @@ attribute a later interpreter's description separately.
 An early journal can combine visual configurations with coordinates taken from
 tables. On X pp.3–4, the 1563 Leipzig entries include an explicit Dureri table
 attribution and a broader Alfonsine statement whose extent is uncertain. Keep
-that uncertainty with neighbouring numerical positions; the prose's location
+that uncertainty with neighboring numerical positions; the prose's location
 in an observational journal does not establish a direct instrument reading.
 The August 31 triangle supplies a reported longitude reduction and a strict
 southern-latitude bound, without calibrated triangle angles. October 8's
@@ -52,7 +52,7 @@ Diagram notation needs a local unit review. The Carelli figure on X p.6 uses
 dotted degree/minute pairs: 1.46 is 1°46′, or 6,360 arcseconds, rather than a
 decimal-degree value. Preserve the dotted expression and interpreted components
 together; this does not define a punctuation rule for every diagram or clock.
-Retain the neighbouring scale's labels and unlabelled-dot descriptions as
+Retain the neighboring scale's labels and unlabelled-dot descriptions as
 diagram metadata without creating unprinted planetary coordinates or an
 unstated zodiac origin. Printed placement near a dated entry alone does not
 establish the date of every figure.
@@ -100,14 +100,14 @@ preserved numeral incomplete. On X p.17, torn-leaf notes attach to the
 September 2 Moon/Venus and Mars passages. Keep the gaps and uncertain clock
 association explicit; do not reconstruct missing text. Mars's ten-arcminute
 limit describes its position relative to a line through Gemini's heads, not
-a direct stellar distance. Retain its upper-bound meaning. The neighbouring
+a direct stellar distance. Retain its upper-bound meaning. The neighboring
 lunar limb, semidiameter and no-parallax statements keep their lunar scope.
 
 Separate coordinate blocks retain their own meaning even when their rows align.
 On X p.19, the source explicitly gives the same Saturn–Venus–Mars row order in
 four side-by-side blocks: places, Stadius, Alphonsine calculation, and true
 observation with instrument correction. Use that declared order to identify the
-unlabelled rows. Preserve the source's corrected state without treating it as
+unlabeled rows. Preserve the source's corrected state without treating it as
 modern accuracy or supplying an unprinted correction amount. The following
 great-globe results are reported as much later additions in Christiani Severini's
 hand; that attribution does not identify the original observer or replace the
@@ -218,9 +218,9 @@ preceding approximate eight-hour value. Keep the reference wording, empty numeri
 components, separate observing group and its own March 4 date context. This
 source statement supports the repeated value; proximity alone would not.
 
-An unlabelled table entry can have exact numerical units and unknown attribution.
+An unlabeled table entry can have exact numerical units and unknown attribution.
 The 6°27′ under March 3 is preserved as an unassigned angle because the editor
-says it belongs to another measurement. Do not attach a neighbouring endpoint,
+says it belongs to another measurement. Do not attach a neighboring endpoint,
 the printed heading's observing date or March 4's restored 6°20′ by resemblance.
 
 Walther's reported sine values 17, 556, 560, 180 and 593 retain their native
@@ -357,7 +357,7 @@ Clock wording and clock association require separate decisions. On X p.45,
 conversion is unresolved. Preserve its exact words and ordinal-hour context;
 neither a numerical hour nor an absolute clock convention follows merely from
 recognizing the phrase as time. In mixed-target tables, a clock printed in one
-row does not time all neighbouring rows. The February 25 Moon-center comparison
+row does not time all neighboring rows. The February 25 Moon-center comparison
 has its own 8½ label, which does not time the preceding Mars distance.
 
 An edition note about an unidentified mark beside a clock numeral remains a
@@ -397,7 +397,7 @@ A rejected date differs from an alternate date. On X p.46, the marked note says
 that two distances were certainly not observed on 20 March, but supplies no
 replacement date. Preserve the note's exact marker, its scope over those rows
 and their printed placement. Keep the rejected date out of their observing-date
-claims; neither a neighbouring date nor the preceding row's clock fills the gap.
+claims; neither a neighboring date nor the preceding row's clock fills the gap.
 
 Journal order need not be chronological. On X p.47, a lunar paragraph timed at
 10h13 precedes a Venus–Mars comparison explicitly timed at 8h25; the following
@@ -434,7 +434,7 @@ cancellation extent supplies a verified quality judgment about every value.
 A book's stated starting year and an individual observation's year are
 different source claims. Preserve the title's period and later additions
 separately when local day/month headings do not establish an entry's year.
-Similarly, an explicitly dated observation of a neighbouring star or planet
+Similarly, an explicitly dated observation of a neighboring star or planet
 does not automatically redate the following planetary series. A shared
 twilight brace establishes a condition of observing, not simultaneity or
 permission to fill missing point clocks.
@@ -459,7 +459,7 @@ does not date the individual altitude observations.
 
 A calculation placed beside a journal list need not belong to its final dated
 entry. On X p.84, the small latitude subtraction stands beside three middle
-lines. Preserve its true stellar latitude, unlabelled middle term and Mars
+lines. Preserve its true stellar latitude, unlabeled middle term and Mars
 latitude without assigning a day or identifying the middle term from numerical
 agreement alone. Its unsigned arithmetic can be checked without supplying a
 missing celestial hemisphere. A tentative Radius attribution remains tentative.
@@ -603,7 +603,7 @@ their source-hour links without invented second components.
 
 On X p.175, November 26 prints a zero azimuth beside a blank separation;
 retain the zero and the absence separately. The brace marks only the two better
-Leo separations. Preserve an unlabelled angular entry's exact components while
+Leo separations. Preserve an unlabeled angular entry's exact components while
 its column placement remains unresolved. A clock running “a little more than”
 23 minutes fast supplies a lower-bound threshold, not an exact offset. Its
 three-day scope and the Corrigenda's “three preceding days” are distinct source

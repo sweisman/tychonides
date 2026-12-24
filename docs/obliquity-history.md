@@ -5,7 +5,7 @@ equator by about 23½°. That angle, the obliquity of the ecliptic, sets how
 high the Sun stands at noon in summer and how low in winter, and astronomers
 have measured it since antiquity. In the modern account it shrinks by about
 47″ a century. In 1665 Riccioli collected the values reported from Pytheas to his
-own day and concluded that the angle never changes. This study sets his table
+own day and concluded that the angle is far more probably unchangeable. This study sets his table
 beside the modern obliquity. From 880 onward the values in his table fall at
 the modern rate. His own corrections of them remove the fall. A shorter table
 that he printed in 1651 shows the same fall. The

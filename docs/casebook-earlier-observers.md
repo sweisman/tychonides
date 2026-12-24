@@ -90,7 +90,7 @@ tables for the Vienna meridian from what the observer saw. Its “four digits
 and something more” is a lower bound on a visual estimate; the Moon's
 15°18′ apparent altitude at the end is a direct reading. The 0°52′ altitude
 parallax, 16°10′ true altitude and later 10h20m end time are steps in a
-historical reduction. Retain the unlabelled `2. 56.` ecliptic-points value and
+historical reduction. Retain the unlabeled `2. 56.` ecliptic-points value and
 `0. 1. 31. 5.` lunar argument without assigning physical units. A printed
 product split by a vertical bar also remains one unresolved expression; the
 edition's arithmetic note can be cited without replacing its digits.
@@ -269,6 +269,6 @@ standard deviation. Walther's December 12, 1503 statement that precision is
 not to be sought within roughly ten arcminutes is retained as
 `stated_angular_precision`, with its approximation and instrument context
 (Snellius, *Observationes Hassiacae*, printed folio 41). It is not applied as
-a correction or automatically assigned to each neighbouring observation.
+a correction or automatically assigned to each neighboring observation.
 Source assessments such as “most careful” and “not to be given much weight”
 also remain qualifications rather than invented numerical uncertainties.

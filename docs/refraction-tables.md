@@ -86,7 +86,9 @@ solar parallax in altitude. From 0° to 24° the two agree within 1.1″ at ever
 degree except 7°, where they differ by 6.6″. At 25° and 26°, where that
 difference would be negative, Riccioli prints zero. The
 [derivation check](figures/refraction-tables-derivation.csv) lists every
-altitude. Riccioli distinguishes simple refraction from the refraction with
+altitude. Riccioli states the step himself. He corrects Tycho’s solar
+refractions by subtracting the Tychonic parallax and calls the remainder the
+simple solar refractions, as distinct from the refraction with
 parallax that Tycho tabulated. He credits his Table 40 to observations by
 Tycho, other observers, and himself. The numerical comparison alone cannot
 identify how he combined them for each entry. [*Astronomia Reformata*, book I, chapters XIV–XV and Table 40](https://arsastronomica.com/works/giovanni-battista-riccioli-astronomia-reformata/)

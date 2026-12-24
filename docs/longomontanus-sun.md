@@ -200,8 +200,9 @@ equinoxes of 1584 to 1588, the years of Tycho’s
 | Autumnal | 2.7 hours later | 3.0 to 3.2 hours later |
 
 His equinoxes fall about ¾ hour after Tycho’s in spring and ⅖ hour after
-them in autumn. His summer half-year is 186 days 17 hours 52 minutes. Tycho’s
-is 186 days 18 hours 15 minutes, and DE441 has 186 days 12 hours 33 minutes.
+them in autumn. His summer half-year is 186 days 17 hours 52 minutes. Tycho
+prints 186 days 18½ hours, his eccentric recomputed from his elements gives
+186 days 18 hours 15 minutes, and DE441 has 186 days 12 hours 33 minutes.
 Through 1588 his theory is between 7.5′ behind DE441 and 5.9′ ahead, with a
 root-mean-square difference of 4.7′. The eccentric with Tycho’s elements is
 between 7.0′ behind and 8.0′ ahead, with 5.2′.
@@ -244,7 +245,7 @@ holds each value.
 Longomontanus supposes the Sun’s apogee at the start of Aries at the
 Creation, which he sets 5,554 years before the start of 1588. He moves it
 uniformly to Tycho’s 95½° and prints the place “deduced proportionally” for
-each author beside the place that author observed. The study reproduces his
+each author beside the place he reports for that author. The study reproduces his
 deduced column within 1.1′ by moving the apogee uniformly from the mean
 equinox and adding his equation of the equinox for each year.
 
@@ -261,7 +262,9 @@ He writes that the deduced place “nowhere differs by more than ¾ of one
 degree” from the observed ones, and the largest difference in his table is
 45′. His deduced places are 22′ to 57′ behind the modern apogee.
 
-His table of the greatest equation gives 2° 5′ 26″ for Hipparchus and Ptolemy,
+His table of the greatest equation is headed as drawn from the observations
+of various astronomers, “reviewed and corrected by us”. It gives 2° 5′ 26″ for
+Hipparchus and Ptolemy,
 2° 0′ 0″ for Albategnius and Arzachel, 2° 2′ 0″ for Walther, 2° 3′ 0″ for
 Copernicus, and 2° 2′ 48″ for Tycho. They are 4.7′, 2.0′, 5.7′, 6.8′, and
 6.7′ larger than the modern greatest equation of each year. The value in

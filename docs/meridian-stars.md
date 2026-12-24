@@ -71,8 +71,8 @@ side by side by year.
 ## What the logs record
 
 A meridian altitude in the logs is a line of a small table: the star, often
-the instrument, and the reading. The entries for Spica of January 1586 are an
-example (XI, p. 97).
+the instrument, and the reading. The entries for Spica of January 15 and 24,
+1586 are an example (XI, p. 97).
 
 | Date | Instrument | Meridian altitude of Spica |
 | --- | --- | --- |
@@ -159,8 +159,9 @@ not the catalog’s star (two readings).
 The instrument columns identify seven entries formerly typed as altitudes
 as declinations. They comprise two of Spica (XI, p. 97), three of the left
 shoulder of Aquarius (p. 99), and two of Capella (p. 301). A separate row
-records a meridian altitude of Spica of 27° 0′ and explicitly credits
-Copernicus at Frombork in 1525, at a pole height of 54° 22¼′. November 8,
+records a meridian altitude of Spica of 27° 0′ and explicitly credits it to
+Copernicus at Frombork in 1525. The log reduces it with a pole height of
+54° 22¼′. November 8,
 1586, dates the log entry quoting this observation (XI, p. 125). The
 quotation supplies only the year for the observation itself.
 

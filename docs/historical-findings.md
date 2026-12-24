@@ -234,7 +234,7 @@ editorial identifications without turning them into universal aliases. See the
 On *Opera Omnia* XIII p.203, the March 23 lunar-limb distances, comparison-star
 altitudes and clocks form a lunar series. The preceding lunar meridian context
 is represented in the catalog's Mars subset, but these later readings remain queued
-under their own targets. They must not be relabelled as Mars observations.
+under their own targets. They must not be relabeled as Mars observations.
 
 On XIII p.215, the February 20 Jupiter distances and meridian altitude share a
 table with two stellar calibrations explicitly referenced for Mars. The stellar
@@ -268,7 +268,7 @@ three later qualified counterparts, the last explicitly doubtful. Consider both
 states, its separate observing clock and the witness notes together. The first
 two replacements increase their distances by 5′, whereas the third decreases
 its distance by 5′. These printed revisions do not establish a uniform
-correction to the neighbouring Mars observations. The following examination on
+correction to the neighboring Mars observations. The following examination on
 p.31 gives further Saturn reductions and adopted positions to retain as
 additional calculation states.
 
@@ -304,7 +304,7 @@ The 1601 Prague Venus reductions on XIII pp.270–271 also reconstruct altitude
 afterwards because portable altitude instruments were unavailable. Retain the
 recorded separations, reduced and adopted positions, inferred altitude and
 refraction calculations with their dependencies intact. The reconstructed
-altitude is not an instrumental reading or an altitude for the neighbouring
+altitude is not an instrumental reading or an altitude for the neighboring
 Mars observations.
 
 ## Comet parallax and instrument corrections
@@ -438,9 +438,10 @@ these records with the diaries before merging identities or counting new evidenc
 The Regiomontanus, Peuerbach and Walther collections provide a later extension
 to earlier observations, with their original observer and source lineage retained.
 
-Brahe's March 1570 comparison of the Aldebaran–northern-Taurus-horn baseline with
-Walther's 1486 measurement points specifically to Snellius, fol.32 verso
-(*Opera Omnia* X, p.27). Consider the two publications as witnesses to the historical
+On March 3, 1570, Brahe compares his distance between Aldebaran and the northern
+horn of Taurus with the one Walther measured 84 years earlier (*Opera Omnia* X,
+p.27). Dreyer's note on that page refers Walther's observation of 1486 to
+Snellius, fol.32 verso. Consider the two publications as witnesses to the historical
 calibration, preserving the distinction between Walther's inputs, the calculated
 distances and Tycho's own comparison reading.
 
@@ -553,7 +554,7 @@ lunar coordinates, and parallax corrections attributed to Reinhold's tables.
 These support the lunar and correction-comparison strands. Preserve the
 another-hand revision of the eclipse's beginning, the separately repeated lunar
 diameter claim, and the distinction between a visually estimated bright portion
-and an instrumental measurement prevented by horizon vapour. Historical applied
+and an instrumental measurement prevented by horizon vapor. Historical applied
 parallax terms are correction inputs rather than new parallax detections. See
 the [published volume](https://books.arsastronomica.com/Tycho_Brahe_Thesaurus_Observationum_Tomus_Quartus.pdf).
 
@@ -607,7 +608,7 @@ instruments. See the [Volume X preface, p.IX and note 3](https://arsastronomica.
 The same preface distinguishes Copenhagen, Paris and Vienna witnesses and reports
 calculations in the Vienna books absent from the Copenhagen books (pp.XI–XII).
 Retain those source relationships before comparing versions. Calculations,
-observational entries, later copies and an editor's reliability judgements need
+observational entries, later copies and an editor's reliability judgments need
 separate records; none supplies a measured transcription error rate.
 
 ## November 1569 instrument corrections

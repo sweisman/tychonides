@@ -1,6 +1,6 @@
 # The two horizons in Mästlin’s eclipse of July 7, 1590
 
-At Tübingen, as the Sun’s center emerged, Michael Mästlin saw the partly eclipsed Moon still raised “almost two degrees.” When the Moon’s center disappeared in the west, he reported the Sun two degrees high in the east. The Moon set before greatest eclipse. The account places these observations under the heading of refraction and explicitly mentions mountains on both horizons. [Tycho Brahe, *Opera Omnia* XIII, pp. 246–247](https://arsastronomica.com/works/tycho-brahe-thesaurus-observationum-tomus-quartus/)
+At Tübingen, as the Sun’s center emerged, Michael Mästlin saw the partly eclipsed Moon still raised “almost two degrees.” When the Moon’s center disappeared in the west, he reported the Sun two degrees high in the east. The Moon set before greatest eclipse. The report stands in Tycho’s log as an excerpt from Mästlin’s disputation on eclipses of 1596. The excerpt places these observations under the heading of refraction and explicitly mentions mountains on both horizons. [Tycho Brahe, *Opera Omnia* XIII, pp. 246–247](https://arsastronomica.com/works/tycho-brahe-thesaurus-observationum-tomus-quartus/)
 
 | At the contact | Other body | What the observer supplied |
 | --- | --- | --- |

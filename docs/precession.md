@@ -1,6 +1,6 @@
 # How Tycho obtained 51 arcseconds a year
 
-Tycho compared Spica’s longitude in 1515 and 1585. He took Copernicus’s observation, adjusted it for the latitude of the observing site, and obtained 17°03½′ in Libra. His own value was 18°03′ in Libra. The difference is 59½ arcminutes in 70 years, or **exactly 51 arcseconds per year**. Tycho also obtained 50.994″ from the difference between his tropical and sidereal years. The first calculation uses stellar positions. The second asks how far the Sun travels during the extra time it takes to return to a star. [Printed chapter II, p. 253](https://www.e-rara.ch/zut/content/pageview/84464)
+Tycho first takes the yearly motion from his two years. In the time by which his sidereal year exceeds his tropical year, he states, the Sun covers exactly 51 seconds. Dividing his printed year lengths gives 50.994″. He then confirms the figure from Spica’s longitude in 1515 and 1585. He took Copernicus’s observation, adjusted it for the latitude of the observing site, and obtained 17°03½′ in Libra. His own value was 18°03′ in Libra. The difference is 59½ arcminutes in 70 years, or **exactly 51 arcseconds per year**. The first calculation asks how far the Sun travels during the extra time it takes to return to a star. The second uses stellar positions. [Printed chapter II, p. 253](https://www.e-rara.ch/zut/content/pageview/84464)
 
 ## What the earlier observations give
 

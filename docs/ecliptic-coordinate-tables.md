@@ -2,8 +2,9 @@
 
 Tycho explains how the obliquity of the ecliptic determines the declination
 and right ascension of each of its points. Longomontanus gives corresponding
-tables, and also tabulates the point of the equator that rises or sets with
-each point of the ecliptic at a pole elevation of 56°. The comparison below
+tables. He also prints a table of the point of the equator that rises or sets
+with each point of the ecliptic at a pole elevation of 56°. He says that
+Regiomontanus constructed that table and that he rearranged it. The comparison below
 recomputes the angles at the printed row arguments. The entries are historical
 calculations. [*Progymnasmata*, pp. 81–90](sources.md) ·
 [*Astronomia Danica*, pp. 55–72](sources.md)
@@ -18,8 +19,8 @@ calculations. [*Progymnasmata*, pp. 81–90](sources.md) ·
 | Tycho, right ascension | 371 / 372 | 0.9″ | 4.3″ |
 | Longomontanus, declination | 93 / 93 | 0.4″ | 2.0″ |
 | Longomontanus, right ascension | 372 / 372 | 13.2″ | 60.0″ |
-| Longomontanus, oblique ascension | 372 / 372 | 2′ 23″ | 12′ 06″ |
-| Longomontanus, oblique descension | 369 / 372 | 2′ 25″ | 1° 40′ 13″ |
+| Regiomontanus in Longomontanus, oblique ascension | 372 / 372 | 2′ 23″ | 12′ 06″ |
+| Regiomontanus in Longomontanus, oblique descension | 369 / 372 | 2′ 25″ | 1° 40′ 13″ |
 
 Tycho divides a degree into six rows for declination, marking the whole degree
 when it changes. The calculation carries that degree through the following
@@ -34,8 +35,8 @@ The declination tables use 23° 31′ 30″, as does Tycho’s right ascension.
 
 At the March equinox the two grids share their origin. At the June solstice a solar longitude of 90° gives a declination of +23°31′30″. The same conversion gives −23°31′30″ at 270°. The chart follows these directions through the year as seen from Earth. Reproduce it with `python examples/recomputed_tables.py --plot-ecliptic docs/figures/ecliptic-equator.png`. [Chart of the ecliptic and equator](plain-language.md#two-ways-to-give-a-position)
 
-For Longomontanus’s ascensions the calculation takes 23° 32′ from his
-right-ascension example. At latitude φ the oblique ascension is
+For the ascensions that Longomontanus prints from Regiomontanus, the
+calculation takes 23° 32′ from Longomontanus’s right-ascension example. At latitude φ the oblique ascension is
 α − arcsin(tan φ tan δ), and the descension uses the sum. Angular differences
 are taken across the shortest arc. No parameter is fitted to the cells.
 

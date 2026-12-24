@@ -94,11 +94,12 @@ result of February 26, 1582, 25° 57′ 32″, is carried to the end of 1585 by
 adding 3′ 12″ “for 3 years and 10 months,” which gives 26° 0′ 44″ (p. 160).
 
 The other twelve are comparisons of two days, one with Venus east of the Sun
-in the afternoon and one with Venus west of it in the morning. The heading of
-the fourth names “a solar altitude of 6°.” The two single
-results of a pair can stand far apart: 26° 1′ 21″ and 25° 59′ 15″ in the
-third comparison (p. 172), 26° 8′ 52″ and 25° 52′ 22″ in the sixth (pp.
-177–178). Tycho takes the difference to arise “by reason of parallaxes and
+in the afternoon and one with Venus west of it in the morning. The book numbers
+these twelve in a series of their own, and the ordinals here follow that
+series. The heading of the fourth of the twelve names “a solar altitude of
+6°.” The two single results of a pair can stand far apart: 26° 1′ 21″ and
+25° 59′ 15″ in the third of the twelve (p. 172), 26° 8′ 52″ and 25° 52′ 22″
+in the sixth (pp. 177–178). Tycho takes the difference to arise “by reason of parallaxes and
 refractions” and halves it: half “added to the smaller right ascension of the
 bright star of Aries, or subtracted from the larger, shows the true right
 ascension of that star … freed from all obstacles” (p. 172).
@@ -248,7 +249,7 @@ first star in the wing of Pegasus, where the triangles on pp. 199 and 202 print
    date printed with it. Tycho’s place of the Sun from his tables is compared
    with the apparent geocentric longitude of date of DE441 at that instant. A
    place more than 10′ from DE441 is set aside.
-3. **The Sun’s part of a result.** An error in the Sun’s right ascension
+3. **The Sun’s part of a result.** A difference in the Sun’s right ascension
    passes whole into the star’s. The right ascension Tycho carries is the one
    he prints. Its difference from DE441’s has three parts: that of his place
    under the modern obliquity, between −371″ and +393″; that of his obliquity

@@ -36,7 +36,7 @@ steps are equal ratios.
   which is 1.60 diameters of the Earth. It prints 12 to 5, which is 2.4, and a
   bulk of 14 Earths. The ratio and the apparent diameter agree at 6,000
   semidiameters, 5.22 times his distance of the Sun. The modern mean distance
-  of Jupiter is 5.20 times the Sun’s. The scan of the catalogued copy reads
+  of Jupiter is 5.20 times the Sun’s. The scan of the cataloged copy reads
   3990.
 - **His apparent diameters of the Sun and the Moon are within about 6 percent
   of the modern ones.** He takes 31′ for the Sun at its mean distance, where the

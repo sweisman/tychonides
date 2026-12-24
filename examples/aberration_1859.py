@@ -11,7 +11,6 @@ import csv
 from datetime import date
 from fractions import Fraction
 from functools import lru_cache
-import hashlib
 import json
 import math
 from pathlib import Path
@@ -22,8 +21,10 @@ import astronomy as astro
 import numpy as np
 
 if __package__:
+    from .catalog_release import require_release
     from .observatories_1859 import FIELDS, GREENWICH, MAIN, NAMES, PARIS, compare
 else:
+    from catalog_release import require_release
     from observatories_1859 import FIELDS, GREENWICH, MAIN, NAMES, PARIS, compare
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -137,10 +138,7 @@ def read(db):
 
 
 def load_catalog(db_path, out):
-    with db_path.open("rb") as handle:
-        digest = hashlib.file_digest(handle, "sha256").hexdigest()
-    if digest != "dd25e348790a5ddede7a07a1713f958ed40620bf9809fbc3175aed55e9778d04":
-        raise ValueError("Study requires the verified 1.4.12 database")
+    require_release(db_path)
     with closing(sqlite3.connect(db_path.resolve().as_uri() + "?mode=ro", uri=True)) as db:
         events, extra = read(db)
     (out / "inputs.json").write_text(json.dumps([events, extra], ensure_ascii=False))

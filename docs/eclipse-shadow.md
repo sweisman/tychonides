@@ -24,8 +24,8 @@ night comes from the modern ephemeris. The
 
 ![The shadow measured from Tycho’s four partial eclipses and from the eclipse of 1642, beside the modern shadow and Tycho’s table](figures/eclipse-shadow.png)
 
-Tycho’s list of eclipses stands in the *Progymnasmata* on the leaf signed O 2,
-which a later hand numbers 114. Riccioli’s table is his eclipse 104.
+Tycho’s list of eclipses stands in the *Progymnasmata* on a page whose printed
+number reads 0 2. A later hand has written 114 above it. Riccioli’s table is his eclipse 104.
 [*Progymnasmata*, p. 114](https://arsastronomica.com/works/tycho-brahe-astronomiae-instauratae-progymnasmata/) ·
 [*Astronomia Reformata*, p. 103](https://arsastronomica.com/works/giovanni-battista-riccioli-astronomia-reformata/)
 
@@ -36,7 +36,7 @@ which a later hand numbers 114. Riccioli’s table is his eclipse 104.
   on average. The modern shadow on those nights averages 39′ 51″. The four
   differences are +19″, +89″, −78″, and −62″, with a mean of −8″ and a
   standard error of 39″.
-- **They contradict his own table.** His printed table gives 43′ 02″ for the
+- **They differ from his own table by 3′ 19″.** His printed table gives 43′ 02″ for the
   same nights, 3′ 19″ more than the digits show. With the table’s shadow the
   four eclipses would have covered 3.7, 10.3, 10.0, and 13.1 digits. The list
   has 2½, 9¾, 8, and 11½. The table makes the eclipse of 1598 total, and the
@@ -47,9 +47,9 @@ which a later hand numbers 114. Riccioli’s table is his eclipse 104.
   44′ 42″.
 - **The two kinds of timing disagree.** The length of the partial eclipse
   gives 44′ 49″ from thirteen observers, and the length of the total phase
-  gives 42′ 08″ from twelve. A wider shadow lengthens both, so the difference
-  of 2′ 41″ is an error of the timings. It is larger than the difference
-  between the shadows being compared.
+  gives 42′ 08″ from twelve. A wider shadow lengthens both, so no single
+  sharp-edged shadow gives both lengths. The two differ by 2′ 41″, which is
+  larger than the difference between the shadows being compared.
 - **Tycho’s logs show the same two differences.** At his own station he timed
   four eclipses from beginning to end, from 1577 to 1584. The partial eclipse
   lasted 8, −1, 9, and 14 minutes longer than the modern shadow gives. Those

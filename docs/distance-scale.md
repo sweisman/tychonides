@@ -14,7 +14,7 @@ The figures come from Tycho’s
 [*Astronomiae Instauratae Progymnasmata*](https://arsastronomica.com/works/tycho-brahe-astronomiae-instauratae-progymnasmata/),
 pp. 80, 97–98, 414, 423–424, and 468–476, and from Longomontanus’s
 [*Astronomia Danica*](https://arsastronomica.com/works/longomontanus-astronomia-danica/),
-pp. 159, 183–185, 241, 276–281, and 295–297, as held in catalog 1.4.12. A
+pp. 159, 183–185, 241, 276–281, and 295–297, as held in the current catalog. A
 distance is in semidiameters of the Earth throughout. The figures that either
 author gives for Ptolemy, Copernicus, or others are kept under the author who
 reports them.
@@ -121,8 +121,9 @@ cell of the middle column. A distance of 1,142 gives 3′ 0.6″ and 1,150 gives
 
 The chapter on the sizes of the bodies returns to the distance. Tycho writes
 that Copernicus “wished” it to be 1,142, “a figure that we too, for the most
-part, have used in what precedes”, that Ptolemy set it at 1,165, and that he
-prefers 1,150, “roughly intermediate” and “inclining toward the latter”. The
+part, have used in what precedes”, and that Ptolemy set it at 1,165. He
+prefers 1,150, “roughly intermediate” between the two and inclining toward
+Copernicus’s figure. The
 midpoint of the two figures is 1,153½. He then cites Johann Franz Offusius,
 who put the Sun 576 diameters of the Earth away. Doubled, that is 1,152
 semidiameters, and Tycho sets aside the two “as being of themselves
@@ -220,15 +221,18 @@ and does not replace his theory of Venus. [Copenhagen readings](venus-copenhagen
 ## From the Sun’s distance to a planet’s
 
 Tycho states the rule in the chapter on the new star. Copernicus puts
-Saturn’s apogee at 9° 42′ in parts of which the radius of the Sun’s orb is
-one, and “half the annual orbit, according to the same author, amounts to
+Saturn’s apogee at 9 parts 42 minutes, or 9.7, where the radius of the Sun’s
+orb is one part, and “half the annual orbit, according to the same author, amounts to
 1,142 semidiameters of the Earth”, so Saturn at its farthest is 11,077 from
 the Sun and about 12,220 from the Earth (p. 424). The products are 11,077.4
 and 12,219.4.
 
 The table applies the same rule to each distance in the two books and in the
 logs. The last two columns show what the printed proportion would give on the
-other scales.
+other scales. The log reduction of June 29, 1593 does not multiply by 1,150.
+It subtracts 575 from Jupiter’s mean distance of 3,990 and names the 575 the
+semidiameter of the annual orb, which is half of 1,150. The proportion in
+that row is the printed 3,415 divided by 1,150.
 
 | Distance | Proportion | Sun’s distance used | Printed | Recomputed | At 1,150 | At 1,288 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -263,10 +267,12 @@ Tycho, 1,890 and 1,190 make 3,080, and 1,600 less 1,190 is 410. Seven of the
 eight sums agree exactly. Tycho’s greatest distance with the Sun at 1,110 is
 printed 3,001 where the sum is 3,000. [Riccioli, *Almagestum Novum* I, pp. 686–687](sources.md)
 
-Tycho also reports the distances of the ancients, which place each planet’s
-sphere directly above the last: Venus at 618, Mars at 4,584, Jupiter at
-10,423, Saturn at 18,500, and the fixed stars at 19,000 (p. 468). His own
-Mars at 1,745 is 0.38 of that figure.
+Tycho also reports the distances that al-Battani gives according to the
+Ptolemaic hypotheses, with al-Farghani’s figures beside them (p. 468). The
+mean distances are Venus at 618, Mars at 4,584, Jupiter at 10,423, and Saturn
+at about 15,800. Saturn at its greatest apogee is about 18,500, and the sphere
+of the fixed stars follows at 19,000. Tycho’s own Mars at 1,745 is 0.38 of
+al-Battani’s figure.
 
 ### The same proportion on three scales
 

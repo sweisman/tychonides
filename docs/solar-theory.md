@@ -40,7 +40,7 @@ his construction uses.
 - **His summer half-year is six hours longer than the ephemeris gives.** He prints 186 days 18½ hours
   from the vernal to the autumnal equinox. DE441 gives 186 days 12½ hours for
   the same five years.
-- **His construction is carried out correctly.** Recomputed from his three
+- **Recomputing his construction reproduces his printed elements.** Recomputed from his three
   intervals, the apogee is 95.51° from the middle of Taurus and 95.44° from the
   middle of Leo, with eccentricity 0.03585 from both. He prints Cancer 5° 30′
   and 5° 27′, and 0.03584.

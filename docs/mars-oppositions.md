@@ -9,12 +9,16 @@ the terms.
 Longomontanus tabulates fourteen oppositions of Mars from 1580 to 1610. Tycho’s
 logs cover the first ten. This study repeats the
 [1595 comparison](mars-apparent-motion.md) at each of them, with one set of
-rules. Tycho’s reduced longitudes are the reference throughout, and the study
+rules. The log’s reduced longitudes are the reference throughout, and the study
 asks three questions:
 
-1. How close does a modern ephemeris come to Tycho’s reduced longitudes?
+1. How close does a modern ephemeris come to the log’s reduced longitudes?
 2. How do Ptolemaic, Copernican, and Tychonic constructions follow each passage?
-3. How close were the table predictions Tycho printed beside his reductions?
+3. How close were the table predictions that the log prints beside its reductions?
+
+Most of the reductions are Tycho’s. Four of the six rows of December 1597 rest
+on the observations of David Fabricius, as the
+[inputs](#inputs-and-reproduction) describe.
 
 ![Model minus log at six oppositions](figures/mars-oppositions-residuals.png)
 
@@ -58,8 +62,8 @@ page.
 
 Each historical curve passes through Longomontanus’s observed opposition
 longitude at his printed time and uses the apsidal direction implied by his
-row. The table gives the RMS difference from the log on rows with a usable
-hour, for the five oppositions with at least eleven dated nights.
+row: the mean longitude plus the precession, less the anomaly. The
+table gives the RMS difference from the log on rows with a usable hour, for the five oppositions with at least eleven dated nights.
 
 | Opposition | Ptolemaic equant | Copernican circles | Tychonic, Longomontanus | Modern Keplerian elements | JPL DE441 |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -81,11 +85,12 @@ rows sit close to opposition, where every anchored curve agrees.
 
 What these tables support, and what they do not:
 
-- **They do not rank the world systems.** Longomontanus derived the Tychonic
-  parameters from these same oppositions, so its curve is fitted to this data
-  and the other two are not.
+- **They do not rank the world systems.** Longomontanus sets these same
+  oppositions beside his theory and reports that the greatest difference stays
+  almost everywhere within 3′. The Tychonic curve is therefore not independent
+  of this data as the other two are.
 - **The numbers move with a shared assumption.** Shifting the apsidal line by
-  10° or 20° changes the 1593 values to between 0.36° and 0.84° (Ptolemaic),
+  10° or 20° changes the 1593 values to between 0.35° and 0.84° (Ptolemaic),
   0.26° and 0.73° (Copernican), and 0.11° and 0.32° (Tychonic), over all rows.
   The [sensitivity file](figures/mars-oppositions-sensitivity.csv) gives every
   opposition.
@@ -103,7 +108,7 @@ What these tables support, and what they do not:
 | 1593 Aug 25 | 11.5° | 11.2° | 10.3° | 10.6° |
 | 1595 Oct 31 | 14.8° | 14.3° | 15.2° | 16.0° |
 
-## The predictions Tycho printed
+## The predictions in the log
 
 The logs print table predictions beside the reductions and name the table:
 Alphonsine, Copernicus, or Prutenic. Each is compared with the log’s reduction
@@ -269,9 +274,13 @@ one by one with their reasons.
 
 The inputs, rules, and conventions are those of the
 [1595 study](mars-apparent-motion.md#inputs-and-reproduction). Local time is
-converted with the longitude of Uraniborg for every opposition. In December
-1597 Tycho observed from Wandsbek, about ten minutes of time to the west, which
-moves Mars by less than 0.2′.
+converted with the longitude of Uraniborg for every opposition. Of the six rows
+of December 1597, two come from observations at Wandsbek, about ten minutes of
+time west of Uraniborg, which moves Mars by less than 0.2′. Four come from
+David Fabricius’s observations at Resterhafe in East Frisia. Two of those four
+are Fabricius’s own reductions, on leaves in his hand, and two are the log’s
+repetition of his calculation. The Prutenic comparison of 1597 stands with
+Fabricius’s reductions. *Opera Omnia* XIII, pp. 111–112, 150–151, and 154.
 
 Under the project’s [model-comparison protocol](research-plan.md#model-comparison-protocol)
 this is a prediction with published parameters. Nothing is refitted and no

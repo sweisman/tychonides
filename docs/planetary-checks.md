@@ -12,14 +12,14 @@ Riccioli explains that describing every new configuration of Jupiter’s satelli
 
 Divide 360° by the period in hours and subtract the result from the printed hourly motion. The numbers below are **arcseconds of orbital motion per hour**, in the order of Riccioli’s satellites from the inside out. They describe motion around Jupiter. The figure places each difference at the elongation given by the same authority in Jovian semidiameters.
 
-| Satellite | Galileo | Marius | *Hodiernæ* |
+| Satellite | Galileo | Marius | Hodierna |
 | --- | ---: | ---: | ---: |
 | I | +45.88 | −2.07 | +0.23 |
 | II | −7.50 | −13.43 | +0.31 |
 | III | +25.12 | +52.61 | +0.16 |
 | IV | +46.12 | −12.64 | +0.06 |
 
-The periods attributed to *Hodiernæ* give all four hourly entries within a third of an arcsecond per hour. The precision of the printed rates differs. Galileo’s first rate, for instance, is approximate and given to minutes. For a period of 1 day 18h30m the calculated rate is 8°28′14.12″ per hour, compared with about 8°29′. The decimal places above show arithmetic differences.
+The periods attributed to Hodierna, whose name is printed in the genitive *Hodiernæ*, give all four hourly entries within a third of an arcsecond per hour. The precision of the printed rates differs. Galileo’s first rate, for instance, is approximate and given to minutes. For a period of 1 day 18h30m the calculated rate is 8°28′14.12″ per hour, compared with about 8°29′. The decimal places above show arithmetic differences.
 
 The [source-linked comparison](figures/jovian-periods.csv) keeps the six period authorities separate. It links *Sim. Mario* with *Mario* and the two printed spellings of Wendelin. Wendelin’s four fractions span several columns, leaving their unit ambiguous. None has a corresponding hourly rate here. [Compare both possible units, the stated precision and the evidence for disk sizes](satellite-rates.md).
 
@@ -66,7 +66,7 @@ Near opposition the Sun advances while the planet moves back. Add the two daily 
 | Saturn, February 15, p. 29 | 27′40″ | 64′23″ | 10h18m47.6s | 10h20m |
 | Jupiter, October 15, p. 43 | 1°39′12″ | 1°07′23″ | 35h19m55.8s | 35h20m |
 
-For Saturn, carrying the noon position of Virgo 4°31′40″ backward at 5′15″ per day gives 4°33′55.4″. The stated place is 4°33⅚′, or at most 4°34′. The note mentions an inclination arc of 2′05″. The simple elapsed-motion calculation already comes within 5.4″ of the first stated result. It does not establish where that arc entered, so the comparison makes no further addition.
+For Saturn, the worksheet starts from the observed longitude at 12 hours on February 15, Virgo 4°31′40″. Carrying it back 10 hours 20 minutes at 5′15″ per day gives 4°33′55.4″. The stated place is 4°33⅚′, or at most 4°34′. The note mentions an inclination arc of 2′05″. The simple elapsed-motion calculation already comes within 5.4″ of the first stated result. It does not establish where that arc entered, so the comparison makes no further addition.
 
 For Jupiter, interpret the compact entry as Taurus 6°06′50″ and carry it forward at 8′15″ per day. The result is Taurus 5°54′41.3″, against the printed 5°54′40″. The observers then subtract 40″ for latitude to obtain 5°54′00″. The calculation uses the stated gap. If the omitted seconds in 4°27′ are taken as zero, the gap from the two positions is 38″ greater. [Compare both intervals and the motions near opposition](worksheet-figures.md). It does not turn the unusual superscript on the following date into a new clock reading. [Worksheet arithmetic](figures/outer-opposition-times.csv) · [Parallel reductions for Mars](mars-opposition-reductions.md)
 

@@ -34,7 +34,7 @@ Only six years supply both windows. The discussion dates the two observations be
 
 ## The Augsburg instrument
 
-In [*Opera Omnia* X, pp. 19–20](sources.md#thesaurus-observationum), the note on November 11, 1569 compares distances measured with the instrument with distances on a globe. The three excesses follow directly from the printed pairs.
+In [*Opera Omnia* X, pp. 19–20](sources.md#thesaurus-observationum), a note on the observations of November 11, 1569 compares distances measured with the instrument with distances on a globe. The edition records that the note and its table were written in the hand of Christianus Severini (Longomontanus). The three excesses follow directly from the printed pairs.
 
 | Pair | Instrument | Globe | Subtract |
 | --- | ---: | ---: | ---: |

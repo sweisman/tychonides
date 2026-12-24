@@ -7,8 +7,8 @@ The Earth’s shadow is as wide as the Moon’s and the Sun’s distances requir
 This study makes both checks. The Sun in his table swells twice as much
 through the year as the modern Sun does, and the appendix of the same book
 gives half of his swing. His shadow is 4′ narrower than his own Moon and his
-own 3′ solar parallax require. Longomontanus reprinted both columns twenty
-years later, worked out the wider shadow himself, and ascribed the difference
+own 3′ solar parallax require. Longomontanus reprinted both columns in the
+*Astronomia Danica*, worked out the wider shadow himself, and ascribed the difference
 to the air. By 1665 the Sun in Riccioli’s table changes size as the modern
 Sun does. The
 [plain-language guide](plain-language.md) explains the terms.
@@ -18,7 +18,9 @@ and with geometry. What an observation would need is set out
 [below](#what-a-measurement-would-need).
 
 Tycho’s values come from the *Progymnasmata*: the table of semidiameters, the
-table of the Moon’s distances, and the appendix that Tycho’s heirs added.
+table of the Moon’s distances, and the appendix, which speaks for Tycho’s
+heirs. The edition’s introduction attributes the appendix to Kepler, who saw
+the book through the press.
 Longomontanus’s come from his chapter on the shadow and its table of
 semidiameters in eclipses, and Riccioli’s from his table of distances,
 parallaxes, and semidiameters.
@@ -30,7 +32,8 @@ parallaxes, and semidiameters.
   semidiameter of 15′ 0″ at apogee and 16′ 0″ at perigee. The modern Sun of
   1590 ranges from 15′ 44″ to 16′ 16″, which is 3.4%.
 - **The change in apparent size depends on the change in distance.** An eccentric circle with Tycho’s offset of 0.03584 gives a 7.4% increase in angular size from apogee to perigee. For 1590 the modern orbital eccentricity is 0.01688 (1.688%). The corresponding size increase is about 3.4%, from the distance ratio `(1 + e)/(1 − e)`. [Source of the modern eccentricity](longomontanus-sun.md#elements)
-- **The appendix of the same book halves it.** Tycho’s heirs report that the
+- **The appendix of the same book halves it.** The appendix, written in the
+  name of Tycho’s heirs, reports that the
   old eccentricity is exactly double the eccentricity of the eccentric, and
   that the Sun’s diameter varies by no more than one minute and is no greater
   than 31′ at perigee. That is a swing of 3.3%.
@@ -49,7 +52,8 @@ parallaxes, and semidiameters.
   the Earth’s atmosphere widens it. Read through the same relation, that is a
   solar parallax of 58″. The modern 8.8″ lies below what the method can show
   without an allowance for the air.
-- **Longomontanus reprints Tycho’s Sun and shadow.** In his table of 1622 the
+- **Longomontanus reprints Tycho’s Sun and shadow.** In his table, read here
+  in the edition of 1640, the
   Sun’s column agrees with Tycho’s in all 31 rows, and the shadow’s in the 30
   rows that have a value in both.
 - **Longomontanus computes the cone and finds the same gap.** From his own
@@ -99,7 +103,7 @@ third takes the appendix’s 31′ at perigee and its one minute of variation.
 Longomontanus kept Tycho’s column unchanged, twenty years after the appendix.
 Riccioli’s column has the modern swing, and each of its values is about 14″
 smaller than the modern one. The [study of the Sun’s diameter](sun-diameter.md)
-follows the Sun’s size through the 28 authors of Riccioli’s table and through
+follows the Sun’s size through the 28 rows of Riccioli’s table and through
 his own measurements.
 
 Tycho found his eccentricity from the Sun’s unequal motion through the
@@ -153,9 +157,9 @@ and the last are the 65½ and 55 8/60 radii of his own book. The
 
 ### Copernicus’s own shadow
 
-Copernicus’s rows come from *De revolutionibus*, Book IV, chapters 21 to 23.
-He builds the shadow from the same cone. With the Sun at 1,179 radii and the
-Moon at 62, his demonstration gives a shadow of 42′ 32″, and the relation
+Copernicus’s rows come from *De revolutionibus*, Book IV, chapters 19 and 21
+to 23. He builds the shadow from the same cone. With the Sun at 1,179 radii
+and the Moon at 62, his demonstration in chapter 19 gives a shadow of 42′ 32″, and the relation
 above gives 42′ 28″. For the Moon’s other distances he takes the shadow in a
 fixed ratio to the Moon’s diameter, 403 to 150. That gives 40′ 18″ when the
 Moon is most remote and 47′ 52″ when it is nearest. The cone does not keep a
@@ -171,7 +175,8 @@ of Copernicus.
 
 ## Longomontanus on the same shadow
 
-Longomontanus was Tycho’s assistant, and his *Astronomia Danica* of 1622
+Longomontanus was Tycho’s assistant. His *Astronomia Danica*, first published
+in 1622 and read here in the edition of 1640,
 carries a table of semidiameters in eclipses. Its columns for the Sun and the
 shadow are Tycho’s: all 31 values of the Sun agree, and so do the 30 values of
 the shadow that both tables give. His chapter also does what this study does.
@@ -196,7 +201,7 @@ of the Sun, the Moon, and the Earth, because the thinning of the shadow
 disturbs the reckoning.
 
 So the printed shadow comes from eclipses and not from the distances, and the
-gap of about 4′ was known to the author of the table. The modern account
+gap of about 4′ was known to Longomontanus, who reprinted the table. The modern account
 differs from his explanation. In it the atmosphere widens the shadow, by
 about 49″ at the mean, and the gap lies in the distances. Between the cone
 from Tycho’s numbers at the mean, 48′ 51″, and the modern shadow with the
@@ -304,7 +309,7 @@ each row. Tycho’s eccentricity and solar parallax come from the
 [solar-theory inputs](../examples/solar-theory-inputs.csv). Copernicus’s
 distances, sizes, and shadows are constants of the analysis script, from
 [*De revolutionibus* (Nuremberg, 1543)](https://commons.wikimedia.org/wiki/File:Nicolai_Copernici_torinensis_De_revolutionibus_orbium_coelestium.djvu),
-Book IV, chapters 21 to 23. The
+Book IV, chapters 19 and 21 to 23. The
 [analysis script](../examples/semidiameters.py) runs offline and writes the
 table file, the [Sun’s sizes](figures/semidiameters-sun.csv), the Moon table,
 the [shadow table](figures/semidiameters-shadow.csv),

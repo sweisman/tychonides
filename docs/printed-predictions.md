@@ -49,10 +49,10 @@ latitude on October 23 (X, p. 65). Apart from those two, no difference exceeds
 [check file](figures/printed-predictions-ephemeris-check.csv) holds these
 numbers.
 
-Venus and Saturn have no row, because the log prints no date of theirs with
-the hour of every value. Venus has one date with a printed hour, September 27,
-1591, but the log prints a second longitude for that day without an hour, 3°
-from the first. The [longitudes](#longitudes) section gives both. Saturn’s log
+Venus and Saturn have no row. Venus has one date with a printed hour,
+September 27, 1591, but the log prints two longitudes of Venus under that
+hour, 3° apart, and the study does not choose between them. The
+[longitudes](#longitudes) section gives both. Saturn’s log
 values carry no hour. Saturn moves at most 3′ in twelve hours, so noon serves:
 there DE441 lies a median of 2.5′ from the log’s longitude of Saturn on 18
 dates, and within 3′ on 15 of them.
@@ -164,7 +164,7 @@ pages (*Opera Omnia* XI, pp. 77 and 293).
 For September 27, 1591, the log prints its own longitude of Venus twice, and
 the two values differ by 3°. The entry for the day on *Opera Omnia* XII p. 153
 has 0° 31′ 43″ of Sagittarius at 6h 11m in the evening. The collected table on
-p. 156 has 3° 31′ 43″ of Sagittarius and no hour. DE441 lies 3.6′ from the
+p. 156 has 3° 31′ 43″ of Sagittarius at the same hour, 6h 11m. DE441 lies 3.6′ from the
 first at its hour. The study counts each value as printed and does not choose
 between the two, so its log value for the day is their mean. The Alphonsine
 and Copernican longitudes of that day, each printed on both pages, fall 122′

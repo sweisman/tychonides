@@ -134,7 +134,7 @@ bodies also captured comparison readings, clock and instrument entries,
 correction and reduction material, and separate notes about observing
 circumstances. [Editions and printed witnesses](sources.md)
 
-| Opera Omnia volume | Added in the 1.3.0 intake | Quantities in 1.4.12 |
+| Opera Omnia volume | Added in the 1.3.0 intake | Quantities in 1.4.13 |
 | --- | ---: | ---: |
 | X | 11,737 | 32,896 |
 | XI | 14,807 | 40,148 |
@@ -157,7 +157,7 @@ printed page citations.
 
 #### Interpretation review
 
-[Release 1.4.12](../resources/catalog/README.md#download) contains **1,352,843 quantities**. The review
+[Release 1.4.13](../resources/catalog/README.md#download) contains **1,352,843 quantities**. The review
 made for release 1.3.1 classifies 8,341 of the initially unresolved entries and establishes exact
 values for another 14,234 whose uses remain open. It also recovers the complete
 expressions for three earlier readings while preserving their original
@@ -249,7 +249,7 @@ The [inventory by source](historical-acquisitions.md) covers 43
 works and volumes. Of these, 42 supply numerical selections. Brahe’s
 *Triangulorum praxis* supplies mathematical methods. The [1859 registers](observatories-1859.md)
 alone supply the new observations for the annual aberration study.
-The table gives the selections available in release 1.4.12.
+The table gives the selections available in release 1.4.13.
 
 | Selection | Material represented | Quantities | Awaiting numerical interpretation |
 | --- | --- | ---: | ---: |

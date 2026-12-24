@@ -40,9 +40,9 @@ printed altitude.
 | *Progymnasmata*, pp. 157–158, February 26, 1582, 3:35 p.m. | 815 | 48½° | 2′48″ | 167.7″ | 8.3″ |
 | *Progymnasmata*, p. 160, March 20, 1582, 2:25 p.m. | 623 | 57° | 3′00″ | 180.3″ | 9.0″ |
 | *Progymnasmata*, pp. 161–162, same day, 8:11 p.m. | 623 | 23½° | 5′04″ | 303.6″ | 15.2″ |
-| *Thesaurus Observationum* XII, p. 463, February 3–5 reduction | 343 | 12° | 9′20″ | 588.2″ | — |
-| *Thesaurus Observationum* XII, p. 468, March reduction | 348 | 3° | 9′52″ | 591.9″ | — |
-| Longomontanus, *Astronomia Danica*, p. 185, December 12, 1610 | about 850 | 15½° in the calculation | about 4′ | 233.8″ | — |
+| *Thesaurus Observationum* III (*Opera Omnia* XII), p. 463, February 3–5 reduction | 343 | 12° | 9′20″ | 588.2″ | — |
+| *Thesaurus Observationum* III (*Opera Omnia* XII), p. 468, March reduction | 348 | 3° | 9′52″ | 591.9″ | — |
+| Longomontanus, *Astronomia Danica*, pp. 185–186, December 12, 1610 | about 850 | 15½° in the calculation | about 4′ | 233.8″ | — |
 
 The p. 463 Venus example also gives sides 1,112 and 822 with included angle
 10° in the triangle used to find the distance. The cosine rule gives 334.5
@@ -94,7 +94,7 @@ below subtracts the meridian declination from the evening declination within
 each method. The 850-radius column uses Longomontanus’s adopted distance as a
 fixed historical scale comparison across the seven pairs, with the recorded
 geometry. His distance applies to his 1610 example. The modern columns use
-Horizons ranges and declinations for each 1590 date. [Thesaurus Observationum III, *Opera Omnia* XII, p. 69](https://arsastronomica.com/works/tycho-brahe-thesaurus-observationum-tomus-tertius/) · [Astronomia Danica, p. 185](https://arsastronomica.com/works/longomontanus-astronomia-danica/)
+Horizons ranges and declinations for each 1590 date. [Thesaurus Observationum III, *Opera Omnia* XII, p. 69](https://arsastronomica.com/works/tycho-brahe-thesaurus-observationum-tomus-tertius/) · [Astronomia Danica, p. 186](https://arsastronomica.com/works/longomontanus-astronomia-danica/)
 
 | March day (Julian) | Recorded change from altitudes | Recorded change by armillae | Historical parallax shift at 850 Earth radii | Modern orbital change | Modern parallax shift |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -148,7 +148,7 @@ with the meridian term set to zero above the table range. This mean gives equal 
 parallax and these two refraction prescriptions give changes of −34.6″ and about
 +51″ beyond orbital motion. The tangent approximation is specific to the
 near-elongation geometry. It supplies no distance measurement independent of
-the adopted solar scale. [Thesaurus Observationum III, *Opera Omnia* XII, pp. 51–52](https://arsastronomica.com/works/tycho-brahe-thesaurus-observationum-tomus-tertius/) · [Progymnasmata, solar and stellar refraction tables](https://arsastronomica.com/works/tycho-brahe-astronomiae-instauratae-progymnasmata/) · [Astronomia Danica, p. 185](https://arsastronomica.com/works/longomontanus-astronomia-danica/)
+the adopted solar scale. [Thesaurus Observationum III, *Opera Omnia* XII, pp. 51–52](https://arsastronomica.com/works/tycho-brahe-thesaurus-observationum-tomus-tertius/) · [Progymnasmata, solar and stellar refraction tables](https://arsastronomica.com/works/tycho-brahe-astronomiae-instauratae-progymnasmata/) · [Astronomia Danica, p. 186](https://arsastronomica.com/works/longomontanus-astronomia-danica/)
 
 ### What the pairs resolve
 

@@ -686,6 +686,46 @@ degrees 46 seconds.” The stated rate gives 5° 46′ in that time. The scan
 reads *5 gr. 46 sec.*, as the edition does. This is a slip of the unit in the
 print. The catalog keeps 5 degrees 46 seconds as printed.
 
+### Astronomia Danica: the precession column of the fourteen oppositions of Mars, p.342
+
+On printed p.342 the table of fourteen oppositions of Mars has a column headed
+*Præc. æq.* Beneath the heading stands the unit line *o I II*, for degrees,
+minutes, and seconds, level with the unit lines of the columns beside it. The
+edition read that line as the value of row I, “0 · 1 11”, and set each
+printed value one row lower. The value of row XIV was absent from it. The scan
+shows one value in each of the fourteen rows. The edition was corrected on
+December 24, 2026.
+
+| Row | Year | Printed | Edition before the correction |
+| --- | --- | --- | --- |
+| I | 1580 | 27 57 50 | 0 · 1 11 |
+| II | 1582 | 27 59 10 | 27 57 50 |
+| III | 1585 | 28 1 5 | 27 59 10 |
+| IV | 1587 | 28 3 0 | 28 1 5 |
+| V | 1589 | 28 5 0 | 28 3 0 |
+| VI | 1591 | 28 6 45 | 28 5 0 |
+| VII | 1593 | 28 8 40 | 28 6 45 |
+| VIII | 1595 | 28 10 25 | 28 8 40 |
+| IX | 1597 | 28 12 20 | 28 10 25 |
+| X | 1600 | 28 14 5 | 28 12 20 |
+| XI | 1602 | 28 15 55 | 28 14 5 |
+| XII | 1604 | 28 17 50 | 28 15 55 |
+| XIII | 1608 | 28 21 45 | 28 17 50 |
+| XIV | 1610 | 28 23 50 | 28 21 45 |
+
+The largest step of the printed column, 3′ 55″, falls between the rows of
+1604 and 1608, the longest interval between two oppositions of the table.
+This was an error of the edition, not of the print. Releases through 1.4.12
+hold the column as the edition had it, and release 1.4.13 holds the printed
+values. The [theory of Mars](longomontanus-mars.md) and the pages that take
+the direction of the apsides from this table were computed again with them.
+In the rows after the first the direction moves by 1′ 20″ to 3′ 55″. With the printed column
+the [coded first inequality](mars-apparent-motion.md#checks-against-printed-values)
+comes within 0.6′ of Longomontanus’s computed longitude on thirteen rows and
+1.9′ below it for 1580. With the earlier column it stood 0.6′ to 4.1′ below
+on every row.
+[Printed p.342](https://archive.org/details/astronomiadanica00long/page/n357/mode/1up)
+
 ## Snellius
 
 ### Observationes Hassiacae: day of a lunar eclipse in a table, p.21

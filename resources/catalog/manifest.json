@@ -1,5 +1,5 @@
 {
-  "release_id": "tychonides-1.4.12",
+  "release_id": "tychonides-1.4.13",
   "schema_version": 7,
   "status": "research_catalogue",
   "index_contract": 1,
@@ -10,7 +10,7 @@
   "images": 1963,
   "artifacts": 23,
   "controls": 923,
-  "interpretations": 1437740,
+  "interpretations": 1437754,
   "quantities_by_source": {
     "airy-greenwich-1859": 144163,
     "al-battani-de-scientia-stellarum": 1533,
@@ -83,14 +83,14 @@
   "code_license": "AGPL-3.0-or-later",
   "data_license": "CC0-1.0",
   "license_scope": "Project contributions; third-party sources retain their terms",
-  "sqlite_sha256": "dd25e348790a5ddede7a07a1713f958ed40620bf9809fbc3175aed55e9778d04",
-  "csv_sha256": "ae8c8082337c550c5859e4c8a62adbed2bfda7fdccc2090063015f868fccec3f",
+  "sqlite_sha256": "0ed23e24669ccc8de29da47f9655b8439e0d34c0b0816581457be7dccf08b52c",
+  "csv_sha256": "071792207ec5f549068e4f21e441ca9535a0fd7c5d4df5ad542bd7f2956fdc2d",
   "output_hashes": {
-    "tychonides.sqlite.gz": "704ea4377ab6aa437cff77ca58877b0e3a087764cbd127be2e90006f32044690",
-    "tychonides.csv.gz": "acfd8343136a6faae88de16e561cad37e5f401c684c3496f66863ad2a8fc4e84"
+    "tychonides.sqlite.gz": "bc7d0594e1bfa730f1504a660f905b550a311bb4d61e4868c99e3c4b9b96985d",
+    "tychonides.csv.gz": "633f8ee32c717e362a1286bf3d6ca8af3a9d3938df609a755987f1c193f27b6b"
   },
   "download_urls": {
-    "tychonides.sqlite.gz": "https://github.com/sweisman/tychonides/releases/download/tychonides-1.4.12/tychonides.sqlite.gz",
-    "tychonides.csv.gz": "https://github.com/sweisman/tychonides/releases/download/tychonides-1.4.12/tychonides.csv.gz"
+    "tychonides.sqlite.gz": "https://github.com/sweisman/tychonides/releases/download/tychonides-1.4.13/tychonides.sqlite.gz",
+    "tychonides.csv.gz": "https://github.com/sweisman/tychonides/releases/download/tychonides-1.4.13/tychonides.csv.gz"
   }
 }

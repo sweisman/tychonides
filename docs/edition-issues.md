@@ -11,7 +11,9 @@ Keep these causes distinct:
 - A publication/layout problem that obscures column relationships or omits content.
 - An error or variant already present in the printed historical source.
 - A parser, provenance-map, matching, or normalization defect in Tychonides.
-- An error in Pafko's quotation or numerical conversion.
+- An error in a quotation or numerical conversion in Pafko's transcription of
+  the Mars observations, which the [source inventory](data-sources.md)
+  describes.
 
 Use **suspected**, **confirmed**, or **rejected** issue states, with evidence for transitions. A discrepancy alone is a suspected problem, not proof that the translation is wrong. Agreement with Pafko or a modern ephemeris cannot decide which source witness is correct. Unclear print remains unresolved pending stronger evidence.
 

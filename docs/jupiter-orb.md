@@ -1,6 +1,6 @@
 # Could Jupiter’s place reveal the Sun’s eccentricity?
 
-On December 12, 1596 the observers at Hven saw an opportunity. Jupiter was almost stationary against the stars. The Sun was near perigee. If the shape of the Sun’s path affected Jupiter’s apparent place, a comparison with observations at other seasons might show it. They also worried about a two-minute disagreement in one star distance.
+On December 12, 1596 the observers at Hven saw an opportunity. Jupiter was almost stationary against the stars. The Sun was near perigee. If the eccentricity of the Sun’s path affected Jupiter’s apparent place, a comparison with observations at other seasons might show it. They also worried about a two-minute disagreement in one star distance.
 
 **The star distances resolve the disagreement more readily than the orbit.** A calculation with the two stars favors the December 13 distances, as the observers concluded. In a trial with two small circles, changing the Sun’s eccentricity moves a December prediction by 25′ if Jupiter’s own circles stay fixed. Allowing those circles to be estimated anew reduces the difference between the two December 12 forecasts to 15″. In a simpler construction the two explanations give exactly the same directions.
 
@@ -47,7 +47,7 @@ The [rotations](figures/jupiter-rotation.csv) include all 22 selected places for
 
 ## The annual displacement
 
-In the [*Progymnasmata*](https://arsastronomica.com/works/tycho-brahe-astronomiae-instauratae-progymnasmata/), pp. 477–480 and 684, Tycho describes how the motion of the center of a planet’s orbit gives the displacement associated with the annual orb. With Earth at the origin, add the vector *S* from Earth to Sun to the vector *P* from Sun to planet. A calculation with Earth at −*S* and the planet at *P* gives the same sight line. The [daily shift at an observing station](planetary-parallax-comparisons.md) is separate.
+In the [*Progymnasmata*](https://arsastronomica.com/works/tycho-brahe-astronomiae-instauratae-progymnasmata/), pp. 477–480, Tycho describes how the center of a planet’s orbit moves round with the Sun. On p. 684 he explains what Copernicus calls the parallax of the orb, the displacement associated with the annual orb. With Earth at the origin, add the vector *S* from Earth to Sun to the vector *P* from Sun to planet. A calculation with Earth at −*S* and the planet at *P* gives the same sight line. The [daily shift at an observing station](planetary-parallax-comparisons.md) is separate.
 
 The [screen of XII](figures/jupiter-screen.csv) accounts for **62 Jupiter longitude reductions**. The existing [selection](../examples/four-planet-log.csv) supplies 38 on 27 dates. Ten lack a printed zodiac sign, seven lack a unique complete date and seven share a date with an adopted value. The adopted place itself lies outside the 62. Repeated reductions share one date’s weight.
 
@@ -67,7 +67,7 @@ On the last date, changing direction alone contributes just +0.69′ at the smal
 
 ## Predicting 1596 from six earlier years
 
-The first calculation starts from the measured longitude. For a separate prediction, estimate the orbit using **only 1590–95**. The Sun follows Tycho’s year and apogee, with the epoch set by ten equinoxes of 1584–88. The planetary trial borrows the two small circles in Tycho’s **Saturn** diagram. Applying its 3-to-1 radii and rotation rule to Jupiter is a hypothesis. No Jupiter constants are taken from that diagram.
+The first calculation starts from the measured longitude. For a separate prediction, estimate the orbit using **only 1590–95**. The Sun follows Tycho’s year and apogee, with the epoch set by ten equinoxes of 1584–88. The planetary trial borrows the two small circles in the **Saturn** diagram of the *Progymnasmata*, where Tycho also cites the figures of a manuscript treatise by Copernicus on his hypotheses. Applying the 3-to-1 radii and rotation rule to Jupiter is a hypothesis of this study. No Jupiter constants are taken from that diagram.
 
 Let *u* turn uniformly on a unit circle and *b* be a fixed vector. The larger small circle contributes *b* and the smaller contributes −conjugate(*b*) × *u*² / 3. They oppose each other at the apsides and reinforce at quadrature. Fit the direction on January 1, 1593 at local noon, angular speed, both components of *b* and optionally *k* by least squares on wrapped longitude differences. The paths are projected in the ecliptic. No inclination or extra diurnal correction is fitted.
 

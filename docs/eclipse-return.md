@@ -17,7 +17,7 @@ The places in the solar entries explain the apparent paradox. Two point to the M
 
 ## How the list changed
 
-The [*Almagestum Novum* I, pp. 389–392](https://arsastronomica.com/works/giovanni-battista-riccioli-almagestum-novum-tomus-primus-pars-prior/) gives inclusive spans for each ephemeris. The [list of 501 predictions in 1485–1700](sky-research.md#how-often-does-an-eclipse-appear-in-ricciolis-list) includes dates without a numerical extent. Its 28 blank years remain blank in the printed series. No minimum eclipse frequency follows from them.
+The [*Almagestum Novum* I, pp. 388–392](https://arsastronomica.com/works/giovanni-battista-riccioli-almagestum-novum-tomus-primus-pars-prior/) gives inclusive spans for each ephemeris on p. 388, and the list follows on pp. 389–392. The [list of 501 predictions in 1485–1700](sky-research.md#how-often-does-an-eclipse-appear-in-ricciolis-list) includes dates without a numerical extent. Its 28 blank years remain blank in the printed series. No minimum eclipse frequency follows from them.
 
 | Years | Place | Tables |
 | --- | --- | --- |

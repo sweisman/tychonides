@@ -47,7 +47,7 @@ Explicit row labels override a generic column title: an altitude-labeled column 
 
 ## Interplanetary comparisons and calibration scope
 
-A Mars comparison can appear in another planet’s section. XII p.224 gives four Mercury–Mars separations together with southern Mercury declinations, Mercury altitudes and azimuths. Preserve both separation endpoints and identify whose coordinate is recorded. The neighbouring Orion meridian angles are clock calibrations, not additional interplanetary separations.
+A Mars comparison can appear in another planet’s section. XII p.224 gives four Mercury–Mars separations together with southern Mercury declinations, Mercury altitudes and azimuths. Preserve both separation endpoints and identify whose coordinate is recorded. The neighboring Orion meridian angles are clock calibrations, not additional interplanetary separations.
 
 An earlier Sun clock check marked A.M. has its own temporal scope. It supplies neither an offset to apply nor a morning label for later readings. A computed stellar transit remains an expected calibration; an adopted separation at a central epoch remains distinct from the original timed observations. Agreement with one raw value does not establish an averaging method or justify changing that observation’s clock.
 
@@ -176,7 +176,7 @@ where the final edition leaves that denominator unresolved. Keep the proposed
 scan reading separate from the incomplete canonical clock; do not substitute
 zero or silently complete the expression.
 
-Inline Pone values on the same page are adopted separations, distinct from the
+Inline values labeled *Pone* (“put” or “set”) on the same page are adopted separations, distinct from the
 original timed measurements. “Set here” supplies no exact adoption epoch. The
 mouth–outer-wing Pegasus calibration has its own reliability note, identified by
 a marked footnote as added later in another hand. Bind that attribution through
@@ -469,7 +469,7 @@ that expression with its interpretation unresolved rather than choosing a
 replacement degree or a modern longitude.
 
 On XI pp.184–186, distinguish the dated input `5ᴰ 0ᴴ 15ᴹ` from an elapsed
-duration: its day and clock are separate source claims. The neighbouring bare
+duration: its day and clock are separate source claims. The neighboring bare
 `10 11⅔` has no assigned component units. The refraction expressions `1½`,
 `1 40` and `1 30` likewise lack units in the source; their angular purpose does
 not establish the component places. Preserve their distance/declination labels
@@ -542,7 +542,7 @@ separate dispute about the comparison star's identity.
 
 Side annotations can cross the edition's column boundaries. In the October 30
 sequence on XII p.294, “altitude of Mars, by the steel instrument” labels 26°41′,
-while the neighbouring 7°24⅓′ and 7°24½′ remain declinations with no instrument
+while the neighboring 7°24⅓′ and 7°24½′ remain declinations with no instrument
 established by that annotation. The explicit brace pairs the transit's original
 and corrected clocks; it does not supply a general correction rule for the night.
 A plural Moon-nearness warning beside the later Aries distances has a shared
@@ -552,11 +552,11 @@ whole observing sequence.
 
 Keep source confidence local to its printed target. XII p.294 places *bona*
 after one Mars–Aries separation, while the evening's weather description remains
-unfavourable. Neither statement supplies a numerical uncertainty or replaces
+unfavorable. Neither statement supplies a numerical uncertainty or replaces
 the other. The subsequent calculation's claim of agreement with both reference
 directions supplies one combined right ascension, without individual route
 outputs or numerical weights. Its codex-K footnote identifies the calculation's
-manuscript source; a neighbouring note disputes a later comparison star's
+manuscript source; a neighboring note disputes a later comparison star's
 identity. These notes do not identify the observer or qualify every nearby row.
 
 Detached date notes can qualify an earlier heading across intervening records.

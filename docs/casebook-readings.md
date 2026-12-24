@@ -85,7 +85,7 @@ arcseconds. A standalone S component does not require an invented minute place.
 Queried coefficients retain the ratio unit without an adopted value; editorial
 coefficient replacements remain linked and unapplied. If a printed heading and
 the number of components conflict, preserve the full expression without choosing
-units from neighbouring values or expected smoothness.
+units from neighboring values or expected smoothness.
 
 Mean-motion tables can share one printed increment between longitude and anomaly,
 or one elapsed argument among several planets. Preserve that occurrence once
@@ -212,7 +212,7 @@ records or equate an annotation's attachment with its physical location.
 
 Resolve contextual clock and instrument references within their stated source
 scope. Equal local labels in different passages do not establish identity.
-Supplementary quantities from an already catalogued session reuse its observing
+Supplementary quantities from an already cataloged session reuse its observing
 group through an explicit source-bound association. The compiler checks the
 edition and target and retains that group's clock and epoch links; adding a
 missed quantity does not create another observation.
@@ -394,7 +394,7 @@ explicitly unapplied.
 
 Origanus also expresses a lunation in days followed by sexagesimal fractions
 of a day through a sixth place. Preserve the day scale for all six places,
-separately from a neighbouring expression in hours, minutes and seconds of
+separately from a neighboring expression in hours, minutes and seconds of
 time. A table headed only “minutes” or “Scrup.” does not by itself establish
 the denominator: preserve a native value and the unresolved scale rather
 than choosing a base from the sequence of numbers.
@@ -556,9 +556,12 @@ names identify the associated event; the tabulated longitude belongs to the
 ecliptic point. Preserve the printed reference numbers and names independently
 where the two tables disagree.
 
-The canonical catalog in *Theory* I, ch. IV, pp. 202–217, instead gives
+The canonical catalog in *Theory* I, ch. IV, pp. 202–217, which the chapter
+heading describes as the fixed stars observed at Uraniborg, instead gives
 adopted stellar longitudes, latitudes and magnitude classes for reference epoch
-1600. Its heading explicitly defines latitude B as north and A as south.
+1600. Its rows mark each latitude B or A. The printed heading gives only
+`Latitudo. G. M.`, and the reading of B as north (*borealis*) and A as south
+(*australis*) is the edition's column note.
 Keep that convention local to this catalog and retain each constellation and
 entry designation. Store the reference epoch separately from observing dates.
 Blank fields remain incomplete; composite sign labels, queried numerals and
@@ -637,7 +640,7 @@ interpretation and must not inherit an angular unit merely from that punctuation
 Visual equality to a descriptive stellar baseline can be preserved as a
 relationship while its angular scale and stellar identifications remain
 unresolved. Likewise, retain a comparative fraction's literal value and wording
-with its geometric meaning unassigned. An unlabelled schematic can support
+with its geometric meaning unassigned. An unlabeled schematic can support
 that context without supplying named vertices or measurable angles.
 
 A calculated conjunction can report one longitude shared by two planets.
@@ -690,7 +693,7 @@ A page can mix direct measurements, reductions, means, recalculations, and calib
 An appendix's title year need not date every entry. Fabricius's appendix to
 1598 includes explicitly dated 1597 observations, followed by 1598 observations
 and then a return to 1597. Preserve the local dates and source order. Separate
-clock claims for different planets remain separate; a neighbouring fixed-quadrant
+clock claims for different planets remain separate; a neighboring fixed-quadrant
 stellar calibration can be untimed. A derived stellar declination and its stated
 agreement with a table do not supply a second measurement or an unstated hemisphere.
 
@@ -713,7 +716,7 @@ the first note's approximate clock.
 An editorial cancellation note can govern one cell rather than a whole row.
 On XIII p.143, the note to the 24°41⅙′ Procyon separation reports cancellation
 of that distance. Preserve the canceled value and its source role without
-extending cancellation to the neighbouring clock, altitude or angular reading.
+extending cancellation to the neighboring clock, altitude or angular reading.
 
 Known angular units and an unknown measurement type are separate questions.
 Retain such a value as an `unclassified_angle` with
@@ -779,7 +782,7 @@ with its unstated inputs rather than manufacture an arithmetic disagreement.
 
 Specific findings worth testing elsewhere:
 
-- A second reading can continue in the same cell or an unlabelled following row.
+- A second reading can continue in the same cell or an unlabeled following row.
 - A declination label can appear inside a horizontal row rather than in a column heading.
 - A later reduction can share a clock with an earlier direct reading.
 - Two parallel columns can contain separate reductions rather than repeated observations.

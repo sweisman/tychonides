@@ -2,7 +2,7 @@
 
 Both observatories recorded **Spica** in transit and on the circle in May, June, July, August, November and December. For **γ Draconis**, the four series overlap in February alone. That difference matters when the question is whether the apparent displacement changes with the seasons.
 
-This first inventory uses the [Greenwich and Paris observing books](data-sources.md#greenwich-and-paris-stellar-observations-for-1859) and [Main’s memoir](https://articles.adsabs.harvard.edu/pdf/1861MmRAS..29..169M). The records are available in [catalog 1.4.12](../resources/catalog/README.md#download).
+This first inventory uses the [Greenwich and Paris observing books](data-sources.md#greenwich-and-paris-stellar-observations-for-1859) and [Main’s memoir](https://articles.adsabs.harvard.edu/pdf/1861MmRAS..29..169M). The records are available in the [current catalog](../resources/catalog/README.md#download).
 
 ## A first check of common stars
 

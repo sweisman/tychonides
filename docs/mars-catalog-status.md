@@ -80,7 +80,7 @@ separately; they do not acquire a modern time scale by conversion.
 
 Recorded readings, adopted inputs, reductions, predictions and historical
 corrections remain distinct. Printed corrections and witness alternatives do
-not overwrite their originals. An unlabelled coordinate is not assumed raw;
+not overwrite their originals. An unlabeled coordinate is not assumed raw;
 an already reduced result must not receive the same correction again. Historical
 parallax calculations are not independent parallax detections. See the
 [correction comparison design](correction-comparisons.md).

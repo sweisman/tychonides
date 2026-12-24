@@ -70,7 +70,7 @@ establishes a rounding rule, a transcription error or an observational error.
 
 XII p.307 compares tables using eccentricities stated as 12 and 9½. Preserve
 those bare parameters without silently supplying a reference whole or identifying
-them with modern elliptical eccentricity. The unlabelled argument numbers in the
+them with modern elliptical eccentricity. The unlabeled argument numbers in the
 proposed end-of-table rows likewise retain their numbers without assumed degrees.
 By contrast, the 70 35 and 60 46 rows occupy the angular lookup columns that
 continue the explicit degree arguments; they are distinct from the following
@@ -118,7 +118,7 @@ raw observations or silently correct the edition.
 XII p.309 repeats the northern calculations and then collates observed and
 calculated latitude summaries. Keep every printed instance and its role. A
 statement that a calculated value agrees with observation supplies no missing
-observed number. An unlabelled numerical cell need not receive an angular unit.
+observed number. An unlabeled numerical cell need not receive an angular unit.
 
 The earlier 1580 observed summary is qualified as doubtful, obtained only with
 the Radius, and perhaps insufficiently adjusted for parallax. Preserve those
@@ -282,7 +282,7 @@ the hemisphere of an unmarked Mars observation.
 On XII p.283 the July 2 brackets pair nine recorded times with explicitly
 corrected values. Preserve each original, its corrected variant and the printed
 grouping. Do not turn a corrected value into an offset, a second observing
-occasion or a correction to a neighbouring declination. Source 12-hour notation,
+occasion or a correction to a neighboring declination. Source 12-hour notation,
 fractional minutes and explicit seconds remain intact until their conventions
 are established. The source's evening qualification does not settle a civil
 timestamp. Clear air and interfering moonlight remain qualitative conditions.
@@ -293,7 +293,7 @@ it supplies no recorded star declination or calibration value.
 
 XII p.283 names a steel instrument and a revolving quadrant for the July 22
 meridian altitudes. Preserve both labels and values, with their local scope.
-Neither instrument label identifies the source of the neighbouring two-value
+Neither instrument label identifies the source of the neighboring two-value
 declination entry. The later 3h18m30 and 3h36 clocks have no stated corrections;
 nearby corrected times do not supply them.
 
@@ -450,14 +450,14 @@ becoming exact center-to-center separations or modern photometry.
 
 Mixed-object tables require a subject for each column. On XII p.411 the
 separations concern the Moon's eastern limb and Mars, the paired declinations
-concern the Moon, and a separate altitude column concerns Mars. Keep unlabelled
+concern the Moon, and a separate altitude column concerns Mars. Keep unlabeled
 lunar declination columns in source order without assigning limbs or hemispheres.
 A local limb annotation can qualify one altitude without resolving a later
 reading's identity. Repeated headers in a split edition table require independent
 layout review before treating them as renewed source labels.
 
 An adopted result can favor one comparison star without stating its weights
-or how another route was moved to the same epoch. XII p.412 favours Regulus
+or how another route was moved to the same epoch. XII p.412 favors Regulus
 while preserving separate source epochs and unsigned intermediate declinations.
 Keep the adopted northern declination separate from those earlier values. A
 printed calculation-side argument retains its stated unit even when its
@@ -702,7 +702,7 @@ label without a number supplies context, not an extra equal-valued reading.
 On March 26 the last Gemini-foot altitude has its own clock; the earlier and
 later Mars distances remain untimed. The explicit statement that the Mars
 meridian altitude was not taken records an absence. Its suggested recovery
-from neighbouring observations supplies no measured or interpolated value.
+from neighboring observations supplies no measured or interpolated value.
 
 In the April 6–7 tables on XIII p.225, leading meridian altitudes and the last
 April 6 neck-of-Leo repeat have blank clock cells. Preserve those blanks while
@@ -878,7 +878,7 @@ convenient reading or transfer it to Mars.
 
 Date labels and observing series can cross a printed page boundary. Verify both
 native pages, preserve each quantity's actual page and carry the supported date
-through an unlabelled continuation. A clock beside “meridian altitude” need not
+through an unlabeled continuation. A clock beside “meridian altitude” need not
 be reclassified as an explicit report of crossing the meridian. Date labels can
 also be italicized inside brackets; requiring the literal substring `[DIE `
 would miss some September headings on XII p.444.
@@ -962,7 +962,7 @@ retain the duration and its relation to the current account without subtracting
 it to invent an observing date or creating an extra group. An explicit absence
 statement, such as the observer's being away in 1596, differs from an omission
 claim or missing source text. A diagram beside mixed planetary passages retains
-that layout context without an assumed subject for each unlabelled line.
+that layout context without an assumed subject for each unlabeled line.
 
 Printed date order can differ from chronological order. Preserve the source
 sequence and each date label without silently repairing either. In XIII
@@ -978,7 +978,7 @@ one half but no securely identified diameter; the coefficient is not the full
 separation. Twice-as-far wording with an editorial question retains two without
 an assumed interpolation formula. Likewise, second- and third-hour labels can
 share one report without a chosen single clock or an invented mean time. A
-neighbouring planet's clock does not time an untimed Mars alignment, and a
+neighboring planet's clock does not time an untimed Mars alignment, and a
 retrospectively inferred sunset position remains distinct from a raw reading.
 
 Paired dotted day labels belong to their collective source report. On XIII

@@ -4,7 +4,7 @@
 because the Sun and the Earth are nearer to each other then. How much larger
 shows how much the Sun’s distance changes through the year. Astronomers from
 Ptolemy to Tycho took the change from the Sun’s uneven motion, which gives
-twice the change of the modern heliocentric account. In 1665 Riccioli printed the Sun’s size according to 28 authors, with
+twice the change of the modern heliocentric account. In 1665 Riccioli printed the Sun’s size in a table of 28 rows by author, with
 three measurements that he and Grimaldi made in a dark room at Bologna. This
 study sets all of them beside the modern Sun. The authors fall into two
 groups, one near the modern change and one near twice that. Tycho and
@@ -97,8 +97,10 @@ The modern Sun’s diameter at its mean distance is 31′ 59″. Tycho’s 31′
 smaller and Kepler’s 30′ 30″ is 89″ smaller. Copernicus’s 32′ 44″ is 45″
 larger. The 31′ 40″ of Cassini and of Riccioli is 19″ smaller.
 
-Longomontanus’s own table of 1622 gives the Sun semidiameters of 15′ and 16′,
-which are Tycho’s. Riccioli credits him with 32′ 08″ at perigee.
+Longomontanus’s table of semidiameters gives the Sun 15′ and 16′, which are
+Tycho’s. In the same chapter his own demonstration gives a semidiameter of
+16 1/15′ at perigee, and he sets Tycho’s 16′ apart as taken from experience.
+Twice 16 1/15′ is the 32′ 08″ that Riccioli credits to him.
 
 ## Three measurements at Bologna
 
@@ -144,8 +146,8 @@ Riccioli reports the same result from the gnomon. From a mean diameter of
 - **The table is a compilation.** The attributions are Riccioli’s. He refers
   to the *Almagestum Novum* for the places and gives no year for any row. One
   row was compared with its source. For Copernicus the table has 31′ 40″ at
-  the greatest distance, and *De revolutionibus* (1543, Book IV, chapter 21)
-  prints 31′ 48″. The 33′ 54″ at the least distance agrees. With 31′ 48″ the
+  the greatest distance. *De revolutionibus* (1543) assumes 31′ 40″ in Book IV,
+  chapter 19, and prints 31′ 48″ in chapter 21. The 33′ 54″ at the least distance agrees. With 31′ 48″ the
   eccentricity is 0.0320 in place of 0.0341.
 - **Three measurements.** Riccioli chose them from many as the most careful.
   The study cannot test that choice.

@@ -1,7 +1,8 @@
 # The parallax of Mars in the distances of 1587
 
-**In plain terms.** If Mars were as near as Tycho’s log assumes, it would
-shift by several arcminutes against the stars between rising and setting. On
+**In plain terms.** If Mars were as near as the Copernican hypothesis puts it,
+it would shift by several arcminutes against the stars between rising and
+setting. A note in Tycho’s log of 1587 proposes that test. On
 two nights in 1587 Tycho measured Mars against the stars from evening to
 morning. This study asks what shift those measurements show. They do not
 settle it: three whole sessions of measurements are offset by one to four
@@ -15,7 +16,11 @@ Select a star to follow the measured distance from evening through dawn. The exp
 On two nights around the opposition of March 1587, Tycho measured the distance
 of Mars from fixed stars with Mars low in the east, near the meridian, and low
 in the west. A parallax pushes a planet toward the horizon, so it would change
-those distances through the night. The log applies a parallax of 3′ 55″ to Mars
+those distances through the night. A note after the morning session of
+March 10 says that these observations, compared with those of the preceding
+evening, can serve “in investigating the parallax of ♂”, to “make a test
+whether it is so near the earth as the Copernican hypothesis would have it”
+(*Opera Omnia* XI, p. 187). The log applies a parallax of 3′ 55″ to Mars
 at its meridian altitude of 39° at this opposition, which is 302″ at the
 horizon. This study first asks the readings alone, with the motion of Mars
 taken from the same star on neighboring nights and no modern ephemeris. It
@@ -75,8 +80,8 @@ parallax.
   would move it by 4½′, and one of 13″ by 12″. Three whole sessions stand 1¼′
   to 4¼′ from the computed distances.
 - **Refraction is as large as the signal.** Between sessions, refraction
-  changes the five distances by 26″ to 185″. With the log’s own table of
-  refractions for the fixed stars, which ends at an altitude of 20°, the fit
+  changes the five distances by 26″ to 185″. With Tycho’s table of
+  refractions for the fixed stars from the *Progymnasmata*, which ends at an altitude of 20°, the fit
   gives 22″ ± 41″.
 
 ## From the log alone
@@ -120,7 +125,7 @@ followed toward its setting on March 10.
 
 In the trial with a Keplerian orbit and a known parallax, the readings alone
 return a parallax 7″ to 9″ below the one put in. With modern refraction in the
-trial sky and the log’s table in the fit, a parallax of zero comes back as
+trial sky and Tycho’s table in the fit, a parallax of zero comes back as
 48″. With reading errors of 60″ and session errors of 30″ the estimate
 scatters by 53″, and a parallax of 148″ is detected in 80 percent of trials.
 [Trial file](figures/mars-parallax-log-trial.csv)
@@ -167,7 +172,7 @@ The readings alone give 127″, with a session error of 1,230″
 | Every clock 10 minutes later | 48 | 12″ | 30″ |
 | Clocks toward setting 10 minutes later | 48 | −8″ | 34″ |
 | Cold air, −10 °C and 1030 hPa | 48 | −9″ | 36″ |
-| Refractions from the log’s table for the fixed stars | 48 | 22″ | 41″ |
+| Refractions from Tycho’s table for the fixed stars | 48 | 22″ | 41″ |
 | Mean of the five pairs | | 62″ | 108″ |
 
 The standard errors assume independent errors of one size. The disagreement

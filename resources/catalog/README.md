@@ -13,12 +13,12 @@ Some quantities have no group, and some groups contain no quantity.
 
 ## Download
 
-Release **tychonides-1.4.12** adds 283,759 quantities, including mathematical tables by Clavius, comet tables by Hevelius and the [Greenwich transit clock corrections for 1859](../../docs/observatories-1859.md). The [inventory](../../docs/historical-acquisitions.md) gives coverage and limits by source. [Changes by release](../../CHANGELOG.md)
+Release **tychonides-1.4.13** corrects fourteen values in [Longomontanus’s table of the oppositions of Mars](../../docs/edition-findings.md#astronomia-danica-the-precession-column-of-the-fourteen-oppositions-of-mars-p342). Release 1.4.12 added 283,759 quantities, including mathematical tables by Clavius, comet tables by Hevelius and the [Greenwich transit clock corrections for 1859](../../docs/observatories-1859.md). The [inventory](../../docs/historical-acquisitions.md) gives coverage and limits by source. [Changes by release](../../CHANGELOG.md)
 
-- **[Complete SQLite database](https://github.com/sweisman/tychonides/releases/download/tychonides-1.4.12/tychonides.sqlite.gz)** — decompress once to obtain
+- **[Complete SQLite database](https://github.com/sweisman/tychonides/releases/download/tychonides-1.4.13/tychonides.sqlite.gz)** — decompress once to obtain
   `tychonides.sqlite`. All numerical records, source identities, contextual relationships
   and interpretation versions are in this one database.
-- **[CSV](https://github.com/sweisman/tychonides/releases/download/tychonides-1.4.12/tychonides.csv.gz)** — one row per quantity, with exact values, decimal
+- **[CSV](https://github.com/sweisman/tychonides/releases/download/tychonides-1.4.13/tychonides.csv.gz)** — one row per quantity, with exact values, decimal
   conveniences and scientific qualifications. It is compressed with gzip.
 
 The repository keeps the [manifest](manifest.json) with the checksums of each

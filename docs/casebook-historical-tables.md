@@ -32,7 +32,7 @@ publication date establishes which reading to prefer.
 
 A coordinate described as minutes within a numbered degree can use ordinal rather than completed-degree notation. Preserve the printed ordinal as an `ordinal_degree` component. Conversion requires a reviewed, literal supporting coordinate in the same edition; it must agree in minutes and zodiac sign and explicitly supply one fewer completed degrees. This is a source-bound interpretation, not a general rule for every ordinal expression.
 
-For example, Snellius’s account of the 1457 Melk eclipse (folio 12 recto–verso) gives the computed Sun at 48′ of the 20th degree of Virgo and later states 19°48′ of Virgo. The normalized record retains ordinal 20, 19°48′ within Virgo and 169°48′ from zodiac zero. These are two publication occurrences of the same supplied position, not independent observations.
+For example, the account of the 1457 Melk eclipse by Peuerbach and Regiomontanus, as Snellius reprints it (*Observationes Hassiacae*, folio 12 recto–verso), gives the computed Sun at 48′ of the 20th degree of Virgo and later states 19°48′ of Virgo. The normalized record retains ordinal 20, 19°48′ within Virgo and 169°48′ from zodiac zero. These are two publication occurrences of the same supplied position, not independent observations.
 
 ## Quantities printed across adjacent table cells
 
@@ -363,8 +363,8 @@ whole component does not authorize carrying an overflowing following place.
 Computed charts preserve each printed coordinate label once. A coordinate
 shared by braced bodies retains the joint label; an English expansion is not
 another reading. Distinct positions printed for the same body remain distinct.
-In Longomontanus's appendix charts, p.41, the descriptions explicitly expand
-the Sun's and Moon's `9.47` labels as 9°47′. Those labels therefore use reviewed
+In Longomontanus's appendix charts, p.41, the edition's chart descriptions
+read the Sun's and Moon's printed `9.47` labels as 9°47′. Those labels therefore use reviewed
 degree/minute components; a dot alone supplies no general decimal or
 sexagesimal rule. Chart epochs, conjectured appearance times and recorded
 observing clocks remain separate, even where their dates coincide.
@@ -427,14 +427,14 @@ function tabulated separately.
 The stellar tables on pp.225–233 distinguish rising amplitude, ascensional
 difference, oblique ascension and oblique descension for each calculation.
 Only the amplitude columns carry the local `B`/`M` direction labels. An
-unlabelled amplitude retains an unsigned magnitude, including a nonzero
-amplitude near the equator; a neighbouring row does not establish its direction.
+unlabeled amplitude retains an unsigned magnitude, including a nonzero
+amplitude near the equator; a neighboring row does not establish its direction.
 Missing entries remain missing. A value above 360° and its stated editorial
 alternative remain separate; ingestion does not reduce or replace the original.
 
 When a worked example's explicit unit conflicts with nearby headings, retain
 each literal interpretation and the discrepancy. On p.216 the Frankfurt latitude
-is written with a seconds mark where neighbouring headings use minutes. This
+is written with a seconds mark where neighboring headings use minutes. This
 does not authorize changing either expression or assigning the discrepancy to
 the printed book or its edition without specific evidence.
 

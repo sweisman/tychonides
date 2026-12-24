@@ -120,7 +120,7 @@ Suppose two stars, A and B, pass on one date and again on another. Measure their
 
 ### Selection and geometry
 
-The [verified selection](catalog-record-audits.md#the-1859-registers) comes from Tychonides 1.4.12. The audit of 65 flagged fields on 25 pages established a limited source check. The numerical experiment also requires dates, identity, observing mode and calibration history.
+The [verified selection](catalog-record-audits.md#the-1859-registers) comes from the current Tychonides release. The audit of 65 flagged fields on 25 pages established a limited source check. The numerical experiment also requires dates, identity, observing mode and calibration history.
 
 1. Start with the [16 plain labels](observatories-1859.md) and extend within each site to literal Greek-letter designations with a constellation name. Require corresponding transit and circle information for direction. No additional cross-site identities are inferred. Exclude decorated, reflected and lower passages, missing observers, mixed rows and unresolved required fields. Omit repeated entries for the same label, series and date rather than assign them extra weight. For example, β Verseau occurs twice on December 8 on [p. 282](https://www.persee.fr/doc/aopo_2022-8635_1861_num_15_1_1054?pageId=T3_282) and [p. 283](https://www.persee.fr/doc/aopo_2022-8635_1861_num_15_1_1054?pageId=T3_283). Neither entry is reassigned. Retain the Paris errata separately. The six numerical errata concern clock or right ascension fields outside the early readings and nadir entries. We use no adopted Paris stellar collimations.
 2. Use a fixed rough direction from the median transit and polar distance, rounded to 0.1°. Restrict declination to −20° through +65° to limit low-altitude and polar geometry. Require at least 90° between solar longitudes along the shorter arc in each series. This leaves 13 of the original 16 in all four. Antares and Fomalhaut fall south of the declination limit. The Greenwich meridian observations of γ Draconis span only 55° in transit and 57° on the circle. The [coverage table](figures/annual-motion-1859-coverage.csv) gives monthly counts after the field and direction checks, the maximum span in degrees and the result of the 90° test. Additional labels rely on consistent use within a register and remain subject to identification errors.
@@ -240,7 +240,7 @@ The best next check is to recover the exact clock-group boundaries and changes o
 
 ## Reproduction
 
-Install the [analysis dependencies](../pyproject.toml) and use the [1.4.12 SQLite download](../resources/catalog/README.md). The [offline script](../examples/aberration_1859.py) verifies the database checksum, opens it read-only and writes detailed working tables. The optional figure switch regenerates the [chart](figures/annual-motion-1859.png), [numerical summary](figures/annual-motion-1859.csv) and [monthly coverage](figures/annual-motion-1859-coverage.csv).
+Install the [analysis dependencies](../pyproject.toml) and use the [SQLite download of the current release](../resources/catalog/README.md). The [offline script](../examples/aberration_1859.py) verifies the database checksum, opens it read-only and writes detailed working tables. The optional figure switch regenerates the [chart](figures/annual-motion-1859.png), [numerical summary](figures/annual-motion-1859.csv) and [monthly coverage](figures/annual-motion-1859-coverage.csv).
 
 ```sh
 python examples/aberration_1859.py downloads/tychonides.sqlite --figure

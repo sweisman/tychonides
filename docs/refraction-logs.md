@@ -2,7 +2,7 @@
 
 **In plain terms.** The air bends light, so a body near the horizon is seen
 higher than it would be without air. Tycho printed a larger correction for the Sun and a smaller one for the stars. His solar correction depends on the distance he adopted for the Sun. His logs hold series
-that he observed in order to find it: Spica rising on six mornings of autumn
+that he observed in order to find the refraction: Spica rising on six mornings of autumn
 1586, and the Sun setting and rising on three days at the equinox of March
 1587. This study measures the lift in those readings, with the place of each
 body taken from modern data. From 4° to 18° above the horizon Spica’s 41

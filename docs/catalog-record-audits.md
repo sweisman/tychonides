@@ -1,8 +1,35 @@
 # Audits of the catalog records
 
-The row counts describe release 1.4.12. The audit accounts below give the release, sample, source checks, corrections, and limits of each review.
+The row counts describe release 1.4.13. The audit accounts below give the release, sample, source checks, corrections, and limits of each review.
 
 [Current state of the log rows](#state-of-the-catalog-rows) · [Tycho’s four logs](#audit-of-the-tycho-log-records) · [Supplementary books and modern collections](#audit-of-the-other-works) · [Release verification](catalog-integrity-audit.md)
+
+## The precession column in 1.4.13
+
+Release 1.4.13 changes fourteen readings and adds none. They are the cells of
+the column *Præc. æq.* in Longomontanus’s table of fourteen oppositions of
+Mars, *Astronomia Danica* p. 342. The
+[edition finding](edition-findings.md#astronomia-danica-the-precession-column-of-the-fourteen-oppositions-of-mars-p342)
+sets the printed values beside the earlier ones.
+
+- **Source check.** Each of the fourteen cells was read on the scan of the
+  printed page and agrees with the corrected edition. The corrected edition
+  differs from the earlier one in these fourteen cells and nowhere else.
+- **Binding.** Each record keeps its identifier. It is tied to its row by the
+  row numeral of its own table context and not by its value.
+- **History.** The earlier interpretation of each reading stays in the
+  database beside the new one. The quantity and group counts are those of
+  1.4.12.
+- **Studies.** The [opposition studies](mars-oppositions.md) and the
+  [theory of Mars](longomontanus-mars.md) were computed again. The
+  [selection](../examples/mars_select.py) run on the corrected catalog changes
+  these fourteen cells of its opposition table and no other input.
+- **Limits.** The table context of each row keeps its cells as they were first
+  read, so it still quotes the earlier precession cell. A selection reads the
+  cell from its reading. The other columns of the table were not read again on
+  the scan in this pass. With the printed column the coded first inequality
+  stands 1.9′ below Longomontanus’s computed longitude for 1580, and the
+  cause is not established.
 
 ## Historical selections in 1.4.12
 

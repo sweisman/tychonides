@@ -70,7 +70,8 @@ positive values reproduce within 14″. [*Astronomia Reformata*, pp. 57–59](ht
 
 ## Cassini’s June 11 calculations
 
-Riccioli also sent the June 11 observations to Cassini. Cassini’s table gives
+Riccioli also sent the observations to Cassini. Cassini’s table, headed for
+June 11, 1589, gives
 34 refractions at 18 altitudes, from 18°45′ to the horizon. Each falls below
 Tycho’s interpolated solar table, by 4′15″ to 16′45″. At 7°, his two
 refractions are 4′48″ and 5′06″. Riccioli’s copy of the second declination

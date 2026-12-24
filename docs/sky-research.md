@@ -108,7 +108,7 @@ The year with six entries, 1620, has four solar and two lunar. In the expressly 
 
 ### How early was Hevelius?
 
-In *Astronomia Reformata* III, chapter XVI, Riccioli compares the predicted greatest withdrawal of *Mare Crisium* from the limb with Grimaldi’s observations. His 1,212 monthly entries for *Palus Mæotis* supply **longitudes**. Only the comparison in prose gives the dates used here. The [intervals and evidence](figures/sky-limits.csv) retain the link to each monthly argument, including **two** forecasts in July 1652.
+In *Astronomia Reformata* III, chapter XVI, Riccioli tests Hevelius’s table against Grimaldi’s observations. The table predicts the greatest withdrawal from the limb of the marking that Hevelius calls *Palus Mæotis* and Riccioli calls *Mare Crisium*. Hevelius’s 1,212 monthly entries supply **longitudes**. Only the comparison in prose gives the dates used here. The [intervals and evidence](figures/sky-limits.csv) retain the link to each monthly argument, including **two** forecasts in July 1652.
 
 | Forecast year | Reports supporting the date | Later limit | No comparison |
 | --- | ---: | ---: | ---: |

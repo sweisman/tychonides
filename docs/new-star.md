@@ -227,8 +227,9 @@ which three of them exceed it down to refraction (p. 364).
 
 Tycho computes what each distance would be at the star’s lowest and highest
 points on the meridian if it stood at the Moon’s nearest distance, 52 radii of
-the Earth, or at the Sun’s greatest, 1,182 radii (pp. 429–436). Those distances
-give parallaxes at the horizon of 1° 6′ 7″ and 2′ 54½″.
+the Earth, or at the Sun’s greatest, 1,182 radii (pp. 429–436). Computed
+here, those distances give parallaxes at the horizon of 1° 6′ 7″ and 2′ 54½″.
+The passage does not print these two figures.
 
 | Star | Moon, below | Moon, above | Change | Sun, below | Sun, above | Change |
 | --- | --- | --- | --- | --- | --- | --- |

@@ -32,9 +32,9 @@ shows each curve minus the log. [*Astronomia Danica*, Theorics, book II, chapter
 
 | Construction | First station | Second station | Retrograde span | Projected distance at the anchor | RMS, all rows | RMS, rows with a usable hour |
 | --- | --- | --- | ---: | ---: | ---: | ---: |
-| Ptolemaic equant | Sep 23 | Dec 2 | 14.84° | 0.484 | 0.50° | 0.44° |
+| Ptolemaic equant | Sep 23 | Dec 2 | 14.83° | 0.484 | 0.50° | 0.44° |
 | Copernican circles | Sep 23 | Dec 2 | 14.26° | 0.493 | 0.67° | 0.57° |
-| Tychonic, Longomontanus | Sep 24 | Dec 3 | 15.23° | 0.504 | 0.27° | 0.21° |
+| Tychonic, Longomontanus | Sep 24 | Dec 3 | 15.22° | 0.503 | 0.27° | 0.21° |
 | Modern Keplerian elements | Sep 24 | Dec 4 | 16.01° | 0.496 | 0.06° | 0.05° |
 | JPL DE441 ephemeris | | | | | 0.04° | 0.02° |
 
@@ -56,10 +56,11 @@ The table describes one passage. It does not rank the world systems.
 
 - **The order depends on a shared assumption.** All three historical curves use
   the apsidal direction from Longomontanus’s row. Moving that line 20° earlier
-  gives 0.24° for the Copernican curve, 0.28° for the Ptolemaic, and 0.32° for
+  gives 0.24° for the Copernican curve, 0.28° for the Ptolemaic, and 0.31° for
   the Tychonic.
-- **The Tychonic parameters are not independent of the data.** Longomontanus
-  derived them from a set of oppositions that includes this one.
+- **The Tychonic parameters may not be independent of the data.** Longomontanus
+  sets his theory beside a table of oppositions that includes this one. The
+  chapter does not say which observations the parameters were drawn from.
 - **The residuals are not independent of each other.** Each historical curve
   stays on one side of the log for weeks. Sixteen dates on a single swing carry
   far fewer than sixteen independent tests, and no uncertainty is attached.
@@ -68,21 +69,21 @@ The table describes one passage. It does not rank the world systems.
 
 | Variant | Ptolemaic | Copernican | Tychonic | Modern Keplerian |
 | --- | ---: | ---: | ---: | ---: |
-| Baseline | 0.502° | 0.673° | 0.271° | 0.060° |
-| Every row at local noon | 0.508° | 0.676° | 0.289° | 0.129° |
-| Printed hours 30 minutes later | 0.504° | 0.674° | 0.272° | 0.062° |
-| Printed hours 30 minutes earlier | 0.501° | 0.672° | 0.269° | 0.057° |
-| Mean Sun opposite Mars at the anchor | 0.416° | 0.613° | 0.271° | 0.060° |
-| Apsidal line 20° earlier | 0.282° | 0.242° | 0.315° | 0.060° |
-| Apsidal line 10° earlier | 0.285° | 0.415° | 0.124° | 0.060° |
-| Apsidal line 10° later | 0.771° | 0.944° | 0.537° | 0.060° |
-| Copernican Earth circle 0.65495 | 0.502° | 0.869° | 0.271° | 0.060° |
-| Copernican small circles 1,484 and 371 | 0.502° | 0.592° | 0.271° | 0.060° |
-| Tychonic radius rule with mean anomalies | 0.502° | 0.673° | 0.418° | 0.060° |
-| Tychonic constant annual radius | 0.502° | 0.673° | 0.338° | 0.060° |
-| Tychonic uniform Sun and constant radius | 0.502° | 0.673° | 0.382° | 0.060° |
-| Without the September 7 globe estimates | 0.518° | 0.689° | 0.265° | 0.057° |
-| Without the log’s computed opposition of October 29 | 0.519° | 0.695° | 0.279° | 0.061° |
+| Baseline | 0.503° | 0.674° | 0.271° | 0.060° |
+| Every row at local noon | 0.509° | 0.677° | 0.290° | 0.129° |
+| Printed hours 30 minutes later | 0.504° | 0.675° | 0.273° | 0.062° |
+| Printed hours 30 minutes earlier | 0.502° | 0.673° | 0.270° | 0.057° |
+| Mean Sun opposite Mars at the anchor | 0.417° | 0.613° | 0.271° | 0.060° |
+| Apsidal line 20° earlier | 0.282° | 0.242° | 0.314° | 0.060° |
+| Apsidal line 10° earlier | 0.286° | 0.416° | 0.124° | 0.060° |
+| Apsidal line 10° later | 0.772° | 0.944° | 0.538° | 0.060° |
+| Copernican Earth circle 0.65495 | 0.503° | 0.870° | 0.271° | 0.060° |
+| Copernican small circles 1,484 and 371 | 0.503° | 0.592° | 0.271° | 0.060° |
+| Tychonic radius rule with mean anomalies | 0.503° | 0.674° | 0.418° | 0.060° |
+| Tychonic constant annual radius | 0.503° | 0.674° | 0.338° | 0.060° |
+| Tychonic uniform Sun and constant radius | 0.503° | 0.674° | 0.383° | 0.060° |
+| Without the September 7 globe estimates | 0.519° | 0.690° | 0.266° | 0.057° |
+| Without the log’s computed opposition of October 29 | 0.520° | 0.696° | 0.280° | 0.061° |
 
 Each cell is the RMS difference over all rows, from the
 [sensitivity file](figures/mars-1595-sensitivity.csv). The first release of this
@@ -104,7 +105,7 @@ motion is visible.
 | Formulation | Calculation |
 | --- | --- |
 | **Ptolemaic** | An epicycle center travels around a deferent of radius 60. Earth and the equant sit 6 units on opposite sides of the deferent center. The epicycle radius is 39½ and its absolute direction follows the mean Sun. Mars reverses when the component of motion on the epicycle temporarily outweighs that of its center. [Ptolemy, *Almagest*, X.7–8 and XI](https://classicalliberalarts.com/resources/PTOLEMY_ALMAGEST_ENGLISH.pdf) |
-| **Copernican** | Earth follows the annual circle in Copernicus’s worked Mars construction. Mars’s eccentric circle uses the offset 1,460 and small-circle radius 500 per 10,000, and the Earth circle has radius 6,580 on the same scale. The line of sight swings backward when Earth overtakes Mars. [Copernicus, *De Revolutionibus*, V.16–17](https://de.wikisource.org/wiki/Nicolaus_Coppernicus_aus_Thorn_%C3%BCber_die_Kreisbewegungen_der_Weltk%C3%B6rper/F%C3%BCnftes_Buch_Teil_B) |
+| **Copernican** | Earth follows the annual circle in Copernicus’s worked Mars construction. Mars’s eccentric circle uses the offset 1,460 and small-circle radius 500 per 10,000, and the Earth circle has radius 6,580 on the same scale. The line of sight swings backward when Earth overtakes Mars. [Copernicus, *De Revolutionibus*, V.16 and V.19](https://de.wikisource.org/wiki/Nicolaus_Coppernicus_aus_Thorn_%C3%BCber_die_Kreisbewegungen_der_Weltk%C3%B6rper/F%C3%BCnftes_Buch_Teil_B) |
 | **Tychonic** | The plotted Sun carries the center of Mars’s motion around a fixed Earth. The calculation uses the equivalent eccentric for the solar longitude. Longomontanus constructs it with an Earth-centered circle of radius 28 parts and an epicycle of radius 1 part. The two small circles have radii 14,840 and 3,710 per 100,000. The annual radius varies under his rule for the solar and Martian anomalies. [*Astronomia Danica*, Theorics, book II, chapters VIII–IX](https://arsastronomica.com/works/longomontanus-astronomia-danica/) |
 | **Modern heliocentric** | Earth and Mars follow inclined, eccentric paths computed from JPL’s long-span Keplerian elements and rates, with the Earth–Moon barycenter representing Earth. Kepler’s equation sets the position along each ellipse. The track is rotated by a constant to the anchor. [JPL Table 2a and formulas](https://ssd.jpl.nasa.gov/planets/approx_pos.html) |
 
@@ -116,7 +117,7 @@ relative to the Sun. The curves here differ because their published orbit
 constructions and parameters differ. A unit test in the repository checks the
 equality for the coded Tychonic curve.
 
-## The predictions Tycho printed
+## The predictions in the log
 
 The log prints table predictions beside its own reductions. This is a different
 test from the curves above. A printed prediction carries its table’s own epoch
@@ -157,9 +158,8 @@ numbers printed in the sources.
 
 - **Longomontanus’s computed longitudes.** His table prints a computed longitude
   for each of fourteen oppositions. The coded first inequality, fed his printed
-  anomaly, comes out lower on every row: by 0.6′ to 2.3′ on thirteen rows and by
-  4.1′ for 1608. The cause is not identified, so the Tychonic curve is a close
-  rendering of his table and not an exact one.
+  mean longitude, anomaly, and precession, comes within 0.6′ of it on thirteen
+  rows, from 0.6′ lower to 0.5′ higher. For 1580 it comes out 1.9′ lower.
 - **Observed opposition longitudes.** At his printed times, counted from noon at
   Uraniborg, DE441 differs from his fourteen observed longitudes by −1.5′ to
   +4.8′, with a mean of +1.8′.
@@ -167,14 +167,12 @@ numbers printed in the sources.
   46m on October 29 with Mars at 17°56′05″ Taurus. The coded solar model and
   Tychonic curve put it 0.7 hours earlier and 1.4′ lower.
 
-Three cells of the opposition table are not used as catalogued, and each is
+Two cells of the opposition table are not used as cataloged, and each is
 listed for a check against the printed page:
 
-- Row I has a precession cell that does not fit the column. Its apsidal
-  direction comes from a straight line through the other rows.
 - Row V has a computed longitude in a different sign from its observed
   longitude. The check compares the two within the sign.
-- Row X is catalogued in June 1600. The table’s own mean-longitude column places
+- Row X is cataloged in June 1600. The table’s own mean-longitude column places
   it in January, and the study uses January 18.
 
 ## How the path looks against the sky
@@ -225,7 +223,7 @@ rows, and rows without a printed hour, are evaluated at local noon. Local time
 becomes UT with the longitude of Uraniborg. The equation of time and Tycho’s
 clock corrections are not applied.
 
-**Curves.** The historical curves share the apsidal direction 148°55′20″, from
+**Curves.** The historical curves share the apsidal direction 148°57′05″, from
 the mean longitude, anomaly, and precession in Longomontanus’s row, and periods
 of 686.98 and 365.2422 days. Each has one free phase, fixed at the anchor. The
 Sun of the Tychonic curve and the mean Sun of the other two come from one

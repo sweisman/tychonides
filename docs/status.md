@@ -1,6 +1,6 @@
 # Project status
 
-Catalog 1.4.12 contains 1,352,843 quantities. It expands the [historical selections](historical-acquisitions.md) and adds [Greenwich transit clock corrections for 1859](observatories-1859.md). The readings and reductions remain distinct. [Search or download the catalog](../resources/catalog/) · [What changed](catalog-record-audits.md#historical-selections-in-1412)
+Catalog 1.4.13 contains 1,352,843 quantities. It corrects the [precession column of Longomontanus’s oppositions of Mars](edition-findings.md#astronomia-danica-the-precession-column-of-the-fourteen-oppositions-of-mars-p342). Release 1.4.12 expanded the [historical selections](historical-acquisitions.md) and added [Greenwich transit clock corrections for 1859](observatories-1859.md). The readings and reductions remain distinct. [Search or download the catalog](../resources/catalog/) · [What changed](catalog-record-audits.md#the-precession-column-in-1413)
 
 The [50 research questions](research-opportunities.md) now have 21 direct comparisons, 22 trials under stated assumptions and seven limits. For example, [Riccioli’s stellar table](stellar-crosswalk.md) can be tested across 1,470 entries. [His March 23 solar prediction](bologna-arguments.md) still lacks a worksheet.
 

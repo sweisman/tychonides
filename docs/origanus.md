@@ -1,6 +1,6 @@
 # What could a reader learn from the Sun?
 
-David Origanus shows how a reader at 54° north could find the length of a winter day with two entries in a table and a single proportion. A reader at 51° could use a different table to turn the Sun’s position into a time argument. Running the calculations in both directions reveals which digits a reader could recover.
+David Origanus shows how a reader at 54° north could find the length of a day with the Sun in Scorpio, using two entries in a table and a single proportion. A reader at 51° could use a different table to turn the Sun’s position into a time argument. Running the calculations in both directions reveals which digits a reader could recover.
 
 [Length of day](#length-of-day) · [Time from noon](#time-from-noon) · [Sunday letters](#sundays-in-1700) · [Rising and setting](#where-the-sun-rose) · [*Ephemerides Brandenburgicae*, introduction](https://arsastronomica.com/works/david-origanus-ephemerides-brandenburgicae/)
 

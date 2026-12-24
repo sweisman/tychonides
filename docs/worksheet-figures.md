@@ -1,12 +1,12 @@
 # How much does one worksheet choice change the result?
 
-Tycho warns that his instrument behaves differently at short separations. Other entries in the [observing logs](sources.md#thesaurus-observationum) let us test a rapid change in Saturn’s position, an attempt to use a star to check Mercury and the timing of two oppositions. These plots extend the [observing checks](observing-checks.md) and [planetary calculations](planetary-checks.md).
+A note in Tycho’s log says that the instrument used at Augsburg behaves differently at short separations. The edition records that the note and its table were written in the hand of Christianus Severini (Longomontanus). Other entries in the [observing logs](sources.md#thesaurus-observationum) let us test a rapid change in Saturn’s position, an attempt to use a star to check Mercury and the timing of two oppositions. These plots extend the [observing checks](observing-checks.md) and [planetary calculations](planetary-checks.md).
 
 ## Which way should the correction go at Augsburg?
 
 ![All 60 corrections are negative. Three supplementary additions lie above zero at 5, 10 and 20 degrees.](figures/worksheet-augsburg.png)
 
-In X, pp. 19–20, changing from the table to the short-distance examples raises the corrected angle by **16′27″ at 5°**, **26′55″ at about 10°** and **46′50″ at about 20°**. Each comparison uses the same nominal argument. The shading marks the region of Tycho’s warning. He reports variation even at similar angles, so the sign for an individual sight can remain uncertain. [Signed corrections and additions](figures/worksheet-augsburg.csv)
+In X, pp. 19–20, changing from the table to the short-distance examples raises the corrected angle by **16′27″ at 5°**, **26′55″ at about 10°** and **46′50″ at about 20°**. Each comparison uses the same nominal argument. The shading marks the region that the note describes. The note reports variation even at similar angles, so the sign for an individual sight can remain uncertain. [Signed corrections and additions](figures/worksheet-augsburg.csv)
 
 ## How fast did Saturn’s separation change?
 

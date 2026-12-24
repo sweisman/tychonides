@@ -1,5 +1,22 @@
 # Catalog releases
 
+## 1.4.13
+
+The catalog corrects the precession column of
+[Longomontanus’s table of fourteen oppositions of Mars](docs/edition-findings.md#astronomia-danica-the-precession-column-of-the-fourteen-oppositions-of-mars-p342),
+*Astronomia Danica* p. 342. The edition had read the unit line under the
+column heading as the value of the first row and set each printed value one
+row low. The fourteen readings now hold the values printed in their rows.
+Their earlier interpretations remain in the database.
+
+The [Mars studies](docs/mars-oppositions.md) that take the direction of the
+apsides from this table were computed again. Their comparisons with the logs
+move in the last printed place.
+
+The release contains **1,352,843 quantities and 331,856 source groups**, as
+1.4.12 does. Schema 7 is unchanged.
+[Checks and limits](docs/catalog-record-audits.md#the-precession-column-in-1413)
+
 ## 1.4.12
 
 The catalog adds **283,759 quantities in 87,139 groups** across 39

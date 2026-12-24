@@ -1,7 +1,7 @@
 # The parallax of Mars in the distances of 1582 and 1583
 
-**In plain terms.** If Mars were as near as Tycho’s log takes it to be, it
-would shift by several arcminutes against the stars between evening and
+**In plain terms.** If Mars were as near as the Copernican distance used in
+Tycho’s log puts it, it would shift by several arcminutes against the stars between evening and
 morning. Around the opposition of December 1582 Tycho measured Mars against
 the same stars in the evening, late at night, and before dawn, night after
 night. This study asks what shift those measurements show. With the motion of
@@ -13,15 +13,16 @@ the distances show −12″ ± 16″, and the ephemeris itself gives 12″. The
 
 The log says what these distances were for. A note of January 17 about a star
 in the armpit of the lower Twin reads: “the distance compared morning and
-evening will show the parallax of ♂” (*Opera Omnia* X, p. 244). Another note
-of that night has Mars on the line from the foot of Erichthonius to the heart
+evening will show the parallax of ♂” (*Opera Omnia* X, p. 244). A note at the
+end of the entry for January 16, one night earlier, has Mars on the line from the foot of Erichthonius to the heart
 of Leo, measured from the foot “on the preceding evening near rising, and now
 from the heart of ♌ near setting”, so that “the parallax of longitude will be
 obtained from this, once the daily motion is applied” (p. 243). A parallax
 pushes a planet toward the horizon, so it would change the distance of Mars
 from a star through the night. The log’s computation for December 26, 1582
-adopts a distance of 721 Earth radii and a parallax of 3′ 39″ at an altitude
-of 40°, which is 286″ at the horizon (p. 200). This study first asks the
+takes the distance of Mars “according to Copernicus” as 721 Earth radii. It
+finds a parallax of 3′ 39″ at an altitude of 40°, which is 286″ at the horizon
+(p. 200). This study first asks the
 readings alone: the motion of Mars comes from the same star on neighboring
 nights, and no modern ephemeris enters. It then computes every selected
 distance from the JPL DE441 ephemeris and modern star positions, by the method
@@ -137,7 +138,8 @@ parallax “will be obtained from this, once the daily motion is applied”
   and the Sun turns the printed apparent time into an hour angle. In the first
   estimate Mars is held at one place for each run of nights, so that the
   theory supplies no motion.
-- **Refraction.** The log’s table for the fixed stars, which ends at 20°.
+- **Refraction.** Tycho’s table for the fixed stars, printed in the
+  *Progymnasmata* (p. 280), which ends at 20°.
 - **Uncertainty.** Each session of a night is left out in turn and the fit
   repeated. The formal standard error from the scatter of single distances is
   given beside it.
@@ -195,7 +197,7 @@ nowhere else.
 
 A parabola over three or four nights therefore absorbs the curvature of
 Mars’s path at these dates. When the trial sky has modern refraction and the
-fit uses the log’s table, a parallax of zero comes back as −8.0″. With
+fit uses Tycho’s table, a parallax of zero comes back as −8.0″. With
 independent reading errors of 60″ and errors of 30″ shared by a session, the
 values assumed in the [recovery study](planetary-parallax-recovery.md), the
 estimate scatters by 21.7″, and a parallax of 61″ is detected in 80 percent of
@@ -449,7 +451,7 @@ The readings alone give −37″, with a session error of 48″
 | Clocks losing a minute an hour | 101 | −11″ | 20″ |
 | Clocks set by the log’s altitudes of Mars | 101 | −9″ | 17″ |
 | Cold air, −10 °C and 1030 hPa | 101 | −10″ | 17″ |
-| Refractions from the log’s table for the fixed stars | 101 | −26″ | 18″ |
+| Refractions from Tycho’s table for the fixed stars | 101 | −26″ | 18″ |
 | Mean of the 23 pairs | | 33″ | 36″ |
 
 The standard errors assume independent errors of one size. The heads of Gemini

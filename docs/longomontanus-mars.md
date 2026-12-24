@@ -15,7 +15,7 @@ ephemeris is measured from them first. Longomontanus’s theory is then run from
 the epochs, mean motions, epicycles, and annual orb that he prints. His three
 worked examples and his table of fourteen oppositions are recomputed the same
 way.
-[*Astronomia Danica*, pp. 341–361, 381–389, and 401](https://arsastronomica.com/works/longomontanus-astronomia-danica/)
+[*Astronomia Danica*, pp. 341–363, 381–389, and 401](https://arsastronomica.com/works/longomontanus-astronomia-danica/)
 
 ![The theory of Mars in the Astronomia Danica, from its own epochs](figures/longomontanus-mars.png)
 
@@ -50,7 +50,7 @@ more than 30′ from DE441 fall outside the lower panel.
   13.8′ from it.
 - **He gives two least sizes for the annual orb.** He derives 630,275 and
   then directs that 631,000 “will always be placed in the calculation of
-  Mars” (p. 361). With 631,000 the theory stands 9.0′ from the logs, and with
+  Mars” (p. 363). With 631,000 the theory stands 9.0′ from the logs, and with
   630,275 it stands 10.0′.
 - **The latitudes agree more closely.** Over 75 latitudes the theory stands
   within 3′ of the log in 54 rows and DE441 in 66. Every ten days the theory’s
@@ -60,7 +60,10 @@ more than 30′ from DE441 fall outside the lower panel.
 
 Mars moves on an orb around the Sun, and the Sun moves around the Earth on the
 annual orb. The steps below are those of his worked example of 1587
-(pp. 381–382).
+(pp. 381–382). For the triangle of the annual orb he draws the figure in the
+Copernican form, “following Copernicus here”, with the Earth on the annual
+orb. He writes that in whatever form it is done the value and the
+demonstration are the same. This page states the steps in the Tychonic form.
 
 1. **Mean motions.** The mean longitude, the apogee, and the northern node
    move uniformly from their places at the epoch of Christ, counted from the
@@ -82,9 +85,11 @@ annual orb. The steps below are those of his worked example of 1587
    (p. 384), and the latitude follows from the distances by the triangles he
    prescribes for Mars (p. 401).
 
-He passes over the reduction of the inclined orb to the ecliptic, which he
-writes does not “extend as far as 4 minutes” (p. 347). The study passes over
-it as well. The printed hour of each row is used as it stands, as his example
+He passes over a third inequality of the annual orb, which the inclination of
+the eccentric causes and which he sets apart from the reduction to the
+ecliptic. He writes that it does not “extend as far as 4 minutes” where it is
+greatest (p. 347). The study passes over it as well, and it also leaves out
+the reduction to the ecliptic. The printed hour of each row is used as it stands, as his example
 does.
 
 ## His worked examples
@@ -187,12 +192,13 @@ least semidiameter 631,000.
   place in the root mean square, and 13.8′ at the opposition of 1591.
 - **The anomalies.** In the twelve rows from 1580 to 1604 the printed anomaly
   is 12′ to 16′ less than the epochs give. In the rows of 1608 and 1610 it
-  agrees within 1′. In thirteen rows the printed simple longitude with its
-  precession stands 0.3′ to 4.0′ behind the mean longitude from the epochs.
-- **Two cells.** The computed place of 1589 is printed under Virgo where the
+  agrees within 1′. In all fourteen rows the printed simple longitude with its
+  precession stands within 1.2′ of the mean longitude from the epochs: 1.1′
+  ahead of it in 1580, less in each later row to 1597, and within 0.3′ from
+  1597 on.
+- **One cell.** The computed place of 1589 is printed under Virgo where the
   observed place and the printed difference belong to Scorpio. The study
-  compares that row within the sign. The precession of the row of 1580 is
-  printed as “0 · 1 11” where every other row has about 28°.
+  compares that row within the sign.
 
 ## The theory beside the logs
 
@@ -341,8 +347,9 @@ that follows Mars, which the modern elements do not have. The
   rows are set apart.
 - **The log’s own reductions.** Each longitude is a reduction or an adopted
   value that the log prints. The study takes it as printed.
-- **The reduction to the ecliptic** is passed over, as he directs. He writes
-  that it does not reach 4′, and it is 0.9′ at most on the eccentric.
+- **The reduction to the ecliptic** is left out of the study. It is 0.9′ at
+  most on the eccentric. The 4′ that he names on p. 347 belongs to a
+  different effect of the inclination, which he passes over.
 - **The grid** compares the theory with DE441 at instants when Mars may not
   have been visible.
 - **The modern elements** are mean elements. The theory is compared with DE441

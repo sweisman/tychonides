@@ -69,7 +69,7 @@ the leaf; it does not claim an independent reading of its damaged page numeral.
 
 An ending page note can describe text above it. Apply it to the identified PDF page, rather than only to following lines. Keep a provisional page map separate from `preferred_source_page` and its `page_basis`; a reviewed correction must not erase the earlier mapping. For example, several Mars entries on printed p. 458 initially mapped to p. 457.
 
-An explicit, input-bound review may identify a particular unlabelled table cell as a declination. Record that supplementary extraction as `source_bound_review_column`, take its wording and figures only from the final edition, and validate the review's workbook and edition fingerprints before matching. This does not establish a general column rule for other pages.
+An explicit, input-bound review may identify a particular unlabeled table cell as a declination. Record that supplementary extraction as `source_bound_review_column`, take its wording and figures only from the final edition, and validate the review's workbook and edition fingerprints before matching. This does not establish a general column rule for other pages.
 
 Preserve incomplete print. Volume XII, printed p. 452 has a second parallel declination written “17…” at 8h18⅙ on 30 October 1595. Keep its identity and partial expression, but leave the normalized magnitude null. Neither a workbook numerical cell, the other column, nor a predicted position can complete it.
 
@@ -87,7 +87,7 @@ Public releases require a field whitelist containing reviewed measurements and b
 
 Keep source assertions, scientific measurements and event groupings separate. One session can state repeated separations, accompanying altitudes, raw clocks, comparison-star hour angles, expected transit times and arithmetic reductions. Counting all those quantities as independent observations inflates the dataset. Preserve their links and roles before making a scientific selection.
 
-An unlabelled numeric continuation requires its column geometry and inherited label, not a plausible magnitude. In X p.385 the value at 6h55 belongs to the altitude column while the separation cell is blank. Preserve the blank. The expected and observed Aldebaran transit clocks are distinct, and the following clock-verification statement has a bounded scope. An instrument named for that transit does not automatically apply to the neighbouring Mars pointings.
+An unlabeled numeric continuation requires its column geometry and inherited label, not a plausible magnitude. In X p.385 the value at 6h55 belongs to the altitude column while the separation cell is blank. Preserve the blank. The expected and observed Aldebaran transit clocks are distinct, and the following clock-verification statement has a bounded scope. An instrument named for that transit does not automatically apply to the neighboring Mars pointings.
 
 Bind reviews to edition and interval fingerprints. Count inspected intervals as a union so overlapping reviews cannot inflate coverage; checking a date heading elsewhere does not certify all intervening lines. Exact rational normalization must retain the complete printed number, including fractional minutes, and must not depend on JSON field order. Arithmetic checks of historical reductions should flag disagreement while leaving the stated historical output intact.
 
@@ -120,7 +120,7 @@ of Tycho's Bohemian observations places such solar longitudes beside reductions
 from measured altitudes. Retain the label and date context, leave the model
 unidentified, and keep the prediction distinct from the reduced observation.
 Where an edition explicitly notes an absent degree figure, preserve the surviving
-minute component as an incomplete angle; neither zero degrees nor a neighbouring
+minute component as an incomplete angle; neither zero degrees nor a neighboring
 degree value follows automatically. A later quotation of the next day's altitude
 is another publication occurrence of that reading, not an independent observation.
 
@@ -182,7 +182,7 @@ A single reduction table can contain different epochs. On 11 November, the sourc
 uses 4:48 for the separation and 4:40 for the declination. Preserve both input groups;
 the final coordinate group has no invented common epoch. Quality words in a
 nonnumeric cell remain qualifications with explicit scope, rather than missing
-declinations supplied from neighbouring rows. A statement that Venus lay on the
+declinations supplied from neighboring rows. A statement that Venus lay on the
 horizon supplies no measured zero altitude.
 
 A correction sum can differ at a finer scale than the printed output: 44°32¾′ plus
@@ -215,9 +215,9 @@ date, observing clock or numerical correction.
 
 A calculation's named date may differ from its surrounding observation heading. On XII p.140, a reduction explicitly says 12 May beneath a 13 May observation group. Preserve separate date contexts and calculation epochs; do not reconcile them through an assumed astronomical day boundary. Explicit 13-/14-hour calculation epochs also do not fill missing hours in earlier corrected-clock expressions. A corrected-only transit time has no invented original clock or correction parent.
 
-Triangular calculation tables need an intermediate-quantity role. Preserve each source column's letter labels and angular numbers, including repeated labels and unlabelled entries. A label such as CA or BAC does not by itself establish celestial endpoints, a coordinate type or the author's exact formula. Keep those links and transformations unresolved until the relevant geometry is identified.
+Triangular calculation tables need an intermediate-quantity role. Preserve each source column's letter labels and angular numbers, including repeated labels and unlabeled entries. A label such as CA or BAC does not by itself establish celestial endpoints, a coordinate type or the author's exact formula. Keep those links and transformations unresolved until the relevant geometry is identified.
 
-Apply source reliability warnings to the quantities they name. On XII p.141, the warning against trusting the 21 May distances from the heart of Scorpio does not automatically invalidate the later Ophiuchus or Vulture distances, the declination, or every reading that night. Retain the warned values and their scope; a qualitative warning does not supply a numerical uncertainty. The estimated ten-degree vapour boundary describes atmospheric conditions, not Mars's altitude.
+Apply source reliability warnings to the quantities they name. On XII p.141, the warning against trusting the 21 May distances from the heart of Scorpio does not automatically invalidate the later Ophiuchus or Vulture distances, the declination, or every reading that night. Retain the warned values and their scope; a qualitative warning does not supply a numerical uncertainty. The estimated ten-degree vapor boundary describes atmospheric conditions, not Mars's altitude.
 
 Diagrams can preserve useful source geometry without supplying measurable angles. Register native labels, vertices, edges and the source's stated purpose; leave angular scale, projection, modern star identities and links to other diagrams unresolved. The XII p.141 triangle labels Mars, the hand of Ophiuchus and the bright Vulture star for a refraction argument. Its drawn proportions are not observational measurements.
 

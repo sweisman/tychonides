@@ -3,9 +3,9 @@
 **In plain terms.** The Moon is near enough that an observer on the Earth’s
 surface sees it lower in the sky than it would stand from the Earth’s center,
 by up to about a degree. That drop is the Moon’s parallax, and it measures the
-Moon’s distance. On some nights Tycho’s observers set a quadrant to a chosen
-compass direction, waited for the edge of the Moon to reach it, and read how
-high the Moon stood. This study takes those readings and asks how large a
+Moon’s distance. On some nights Tycho’s observers recorded how high the edge of
+the Moon stood together with its compass direction. Most of the directions are
+whole or half degrees, as if the quadrant was set first and the Moon awaited. This study takes those readings and asks how large a
 parallax they show, beside the parallax of a modern ephemeris and beside the
 distances that Tycho printed in his own table of the Moon. The
 [plain-language guide](plain-language.md) explains the terms.
