@@ -46,15 +46,17 @@ The first and last columns differ by 27′37″, close to the reported 27⅔′ 
 
 ### The distance columns
 
-In the vertical circle, if *h* is the true altitude and *d* the geocentric distance in Earth radii, the parallax is atan2(cos *h*, *d* − sin *h*). This is the angle between the two lines of sight before resolving it along longitude and latitude. Compare all **837 lunar and 93 solar** entries in *Astronomia Danica*, pp. 279–281. The three panels repeat 30° and 60°. The solar column uses *d* = 1,288.
+Longomontanus constructs his table from the angle at the center of the Earth on [p. 276](https://archive.org/details/astronomiadanica00long/page/n291/mode/1up). How does the parallax change as the Moon moves farther away? If *h* is the true altitude and *d* the geocentric distance in Earth radii, the parallax in the vertical circle is atan2(cos *h*, *d* − sin *h*). This is the angle between the two lines of sight before resolving it along longitude and latitude. The comparison covers all **837 lunar and 93 solar** entries in *Astronomia Danica*, pp. 279–281. The three panels repeat 30° and 60°. The [solar column](distance-scale.md#the-table-of-parallaxes-and-the-extremes) uses *d* = 1,288.
 
 ![Lunar parallax curves by distance, and a grid of printed minus computed angles including the Sun. Differences above three arcseconds in magnitude share the end colors.](figures/sky-geometry.png)
 
 | Distance | Sun | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Within 1″ out of 93 | 86 | 85 | 82 | 83 | 74 | 82 | 60 | 68 | 68 | 61 |
+| Within 1″ out of 93 | 86 | 84 | 82 | 83 | 74 | 82 | 60 | 68 | 68 | 61 |
 
-The largest absolute difference is +62.54″ at 58° and 58 radii. The [full differences](figures/sky-parallax.csv) preserve the printed numbers. The edition’s alternatives at 52 radii are conjectural, 5′52″ for 6′52″ at 85°, and 1′09″ for 1′10″ at 89°. The separate solar variant is 10″ for 16″ at 86°. No change is selected by proximity to the formula.
+The spike near the right edge comes from [p. 281](https://archive.org/details/astronomiadanica00long/page/n296/mode/1up). For the Moon at 52 Earth radii and 89° altitude, the table gives **10′9″**. The triangle gives 1′10.58″. The printed value exceeds it by **538.42″**, the largest difference in the table. The next largest is +62.54″ at 58° and 58 radii.
+
+The new translation proposes about 1′11″ at 89°, within 0.42″ of the calculation. It also proposes 5′52″ for the printed 6′52″ at 85° in the same column and 11″ for the Sun’s 16″ at 86°. The [full comparison](figures/sky-parallax.csv) keeps all three alternatives separate. The figure and counts use the print.
 
 ## Eclipses and a disappearing star
 
@@ -219,6 +221,8 @@ These exceptions distinguish printed versions worth comparing. Shared calibratio
 ## Reproduction
 
 Use the [catalog download](../resources/catalog/README.md) and the [editions and source guide](sources.md). The [analysis script](../examples/sky_measurements.py) reads SQLite in read-only mode. The parallax [panel layout](../examples/sky_parallax_cells.csv) uses the edition’s printed rows with angles expressed in arcseconds. The script checks the complete multiset for each page and distance against the catalog. This recovers the layout without assigning individual row identities by numerical agreement. [Additional stellar candidates](../examples/sky_star_candidates.csv) supplement the named examples in the script.
+
+For catalog 1.4.13 the script applies the [five reviewed records on p. 281](../examples/danica-edition-readings.csv) by identifier, column, role and reading. It also accepts the revised catalog values directly. The `conjectural` flag marks the one alternative that the editor qualifies as approximate. See the [audit of the printed readings](catalog-record-audits.md#danica-and-the-new-translation).
 
 The dated libration judgments and reported comet pairs are taken from the cited arguments. *Almagestum Novum* II supplies comparative testimony. These are research comparisons, with no new independent observations implied. The figures and tables also reuse the [paired stellar positions](../examples/stellar-catalog-places.csv), [new-star determinations](../examples/new-star-places.csv), [comet distances](../examples/comet-1577-distances.csv) and the Tübingen grid linked above.
 

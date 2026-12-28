@@ -104,7 +104,7 @@ class DistanceScaleStudyTests(unittest.TestCase):
     def test_solar_tables_follow_their_stated_distances(self):
         for line in self.lines("parallax-tables"):
             if line["column"] == "p. 281":
-                self.assertAlmostEqual(float(line["greatest_difference_arcsec"]), 4.83)
+                self.assertAlmostEqual(float(line["greatest_difference_arcsec"]), 4.82)
             else:
                 self.assertLess(float(line["greatest_difference_arcsec"]), 2.0, line["column"])
         flagged = [
@@ -113,6 +113,43 @@ class DistanceScaleStudyTests(unittest.TestCase):
             if abs(float(line["parts_difference"])) > 1.5
         ]
         self.assertEqual(flagged, [70, 90])
+
+    def test_danica_solar_columns_agree_with_the_sky_study(self):
+        import distance_scale as scale
+
+        solar = [
+            r for r in records(FIGURES / "sky-parallax.csv") if r["distance_earth_radii"] == "1288"
+        ]
+        inputs = [
+            r
+            for r in records(EXAMPLES / "distance-scale-inputs.csv")
+            if r["group"] == "longomontanus parallax"
+        ]
+        self.assertEqual(
+            [(r["page"], r["altitude_deg"], r["printed_arcsec"]) for r in solar],
+            [(r["name"], r["argument"], r["value_exact"]) for r in inputs],
+        )
+        for line in self.lines("parallax-tables"):
+            if line["author"] != "Longomontanus":
+                continue
+            rows = [r for r in solar if line["column"].startswith("p. " + r["page"])]
+            trial = "editorial" in line["column"]
+            values = [int((trial and r["editorial_arcsec"]) or r["printed_arcsec"]) for r in rows]
+            gaps = [x - float(r["model_arcsec"]) for x, r in zip(values, rows, strict=True)]
+            self.assertEqual(len(gaps), 31)
+            self.assertEqual(line["greatest_difference_arcsec"], f"{max(map(abs, gaps)):.2f}")
+            self.assertEqual(
+                line["rms_difference_arcsec"], f"{(sum(x * x for x in gaps) / 31) ** 0.5:.2f}"
+            )
+
+            def loss(distance, rows=rows, values=values):
+                return sum(
+                    (v - scale.true_altitude_parallax(float(r["altitude_deg"]), distance)) ** 2
+                    for r, v in zip(rows, values, strict=True)
+                )
+
+            best = float(line["fitted_distance_radii"])
+            self.assertLess(loss(best), min(loss(best - 0.1), loss(best + 0.1)))
 
     def test_riccioli_sums(self):
         sums = [line for line in self.lines("checks") if line["author"].endswith("in Riccioli")]

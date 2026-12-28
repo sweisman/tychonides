@@ -178,14 +178,16 @@ of the first two pages appears again on the next page. The
 [row identifications](../examples/danica-solar-rows.csv) follow the printed
 altitudes. At 86° the [printed table](https://archive.org/details/astronomiadanica00long)
 gives 16″. An editorial note in the retranslation proposes 11″.
-The parallax calculated for 1,288 Earth radii is 11.17″ there.
+Longomontanus starts from the true zenith distance at Earth’s center on
+p. 276. Using that [same triangle for the Sun and Moon](sky-research.md#the-distance-columns)
+gives 11.18″ at 86° for a distance of 1,288 Earth radii.
 
 | Page | Altitudes | Cells | Greatest difference |
 | --- | --- | ---: | ---: |
-| 279 | 0° to 30° | 31 | 1.6″ |
-| 280 | 30° to 60° | 31 | 0.9″ |
-| 281, as printed | 60° to 90° | 31 | 4.83″ |
-| 281, with the proposed 11″ at 86° | 60° to 90° | 31 | 0.96″ |
+| 279 | 0° to 30° | 31 | 1.55″ |
+| 280 | 30° to 60° | 31 | 0.96″ |
+| 281, as printed | 60° to 90° | 31 | 4.82″ |
+| 281, with the proposed 11″ at 86° | 60° to 90° | 31 | 0.97″ |
 
 ### The shadow of the Earth
 

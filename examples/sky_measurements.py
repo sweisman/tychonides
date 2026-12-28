@@ -12,6 +12,11 @@ from datetime import date
 from fractions import Fraction
 from pathlib import Path
 
+if __package__:
+    from .danica_readings import reading, revisions
+else:
+    from danica_readings import reading, revisions
+
 HERE = Path(__file__).resolve().parent
 FIGURES = HERE.parent / "docs/figures"
 T, U, B, L, A, R = (
@@ -57,23 +62,48 @@ def parallax_rows(db):
     # Panel and distance alone do not recover the ordering of the individual rows.
     # Retain the printed layout, and check the multiset in each panel and column.
     catalog = Counter()
-    variants = []
+    reviewed = {k: r for k, r in revisions().items() if r["page"] == "281"}
+    printed_cells = {}
+    alternate = {}
     for row, ctx in records(db, L, 279, 281, "parallax_angle"):
-        if row["role"] == "editorial_variant":
-            variants.append(row["expression"])
-            continue
         column = ctx["source_table_column"]["distance_as_printed"] or "Sun"
-        printed = tuple(int(x) for x in row["expression"].replace("|", " ").split()[:2])
-        catalog[row["printed_page"], column, printed[0] * 60 + printed[1]] += 1
-    alternate = {(85, 52): 352, (86, 1288): 10, (89, 52): 69}
-    if sorted(variants) != ["0 10", "1 9?", "5 52?"]:
-        raise ValueError("Recheck the edition variants")
+        if row["id"] in reviewed:
+            cell = reviewed.pop(row["id"])
+            distance = 1288 if column == "Sun" else int(column)
+            altitude = int(cell["argument"].removesuffix("°"))
+            if cell["subject"] != row["subject"] or cell["heading"] != (
+                "Mean parallax of the Sun" if column == "Sun" else f"{column} semidiameters"
+            ):
+                raise ValueError("Danica parallax column changed")
+            _, seconds = reading(
+                row["id"],
+                row["expression"],
+                row["value_exact"],
+                row["printed_page"],
+                f"{altitude}°",
+                row["role"],
+            )
+            if row["role"] == "editorial_variant":
+                alternate[altitude, distance] = int(seconds)
+                continue
+            value = int(seconds)
+            printed_cells[altitude, distance] = value
+        elif row["role"] == "historical_input":
+            minutes, seconds = row["expression"].replace("|", " ").split()[:2]
+            value = int(minutes) * 60 + int(seconds)
+        else:
+            raise ValueError("Unreviewed Danica parallax entry")
+        catalog[row["printed_page"], column, value] += 1
+    if reviewed or set(alternate) != {(85, 52), (86, 1288), (89, 52)}:
+        raise ValueError("Recheck the Danica parallax revisions")
     result = []
     for panel in read(HERE / "sky_parallax_cells.csv"):
         p = int(panel.pop("page"))
         h = int(panel.pop("altitude"))
         for key, s in panel.items():
             d = 1288 if key == "Sun" else int(key)
+            if (h, d) in printed_cells and int(s) != printed_cells.pop((h, d)):
+                raise ValueError("Printed Danica parallax moved to a different row")
             catalog[p, key, int(s)] -= 1
             theory = parallax(h, d)
             result.append(
@@ -85,10 +115,11 @@ def parallax_rows(db):
                     model_arcsec=round(theory, 4),
                     printed_minus_model_arcsec=round(int(s) - theory, 4),
                     editorial_arcsec=alternate.get((h, d), ""),
-                    conjectural=(h, d) in ((85, 52), (89, 52)),
+                    # The editor qualifies only the last alternative as approximate.
+                    conjectural=(h, d) == (89, 52),
                 )
             )
-    if any(catalog.values()) or len(result) != 930:
+    if printed_cells or any(catalog.values()) or len(result) != 930:
         raise ValueError(
             f"Unreconciled parallax entries {[(k, v) for k, v in catalog.items() if v][:6]}"
         )
@@ -727,6 +758,18 @@ def plot(data, out):
         )
     ax.text(0, 68, "52 Earth radii", color=blue)
     ax.text(0, 51, "60 Earth radii", color=rust)
+    last = next(
+        r for r in data["parallax"] if r["distance_earth_radii"] == 52 and r["altitude_deg"] == 89
+    )
+    minutes, seconds = divmod(last["printed_arcsec"], 60)
+    ax.annotate(
+        f"Printed at 89°\n{minutes}′{seconds:02d}″ at 52 Earth radii",
+        xy=(89, last["printed_arcsec"] / 60),
+        xytext=(88, 36),
+        ha="right",
+        color=blue,
+        arrowprops={"arrowstyle": "->", "color": blue},
+    )
     ax.set(ylim=(0, 75), xlim=(0, 90), ylabel="Printed angle (arcmin)", xlabel="Altitude (degrees)")
     grid = np.array(
         [

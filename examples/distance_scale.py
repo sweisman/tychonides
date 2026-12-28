@@ -27,6 +27,7 @@ import mars_model as mm
 import mars_parallax_1583 as early
 import numpy as np
 from planetary_parallax import AU_IN_EARTH_RADII
+from sky_measurements import parallax as true_altitude_parallax
 
 HERE = Path(__file__).parent
 ARCSECONDS = 206264.80624709636
@@ -136,14 +137,29 @@ def sun_table(rows, radius):
     return lines, eccentricity, radii
 
 
-def fitted(altitudes, printed):
-    """The distance whose parallaxes fit a column best, by least squares."""
-    cosines = np.cos(np.deg2rad(altitudes))
-    return float(ARCSECONDS * (cosines @ cosines) / (np.array(printed) @ cosines))
+def fitted(altitudes, printed, *, true_altitude):
+    """Fit inverse distance by the small-angle rule, then refine for true altitude."""
+    angles = np.deg2rad(altitudes)
+    cosines = np.cos(angles)
+    distance = float(ARCSECONDS * (cosines @ cosines) / (np.array(printed) @ cosines))
+    if not true_altitude:
+        return distance
+    # Danica p. 276 gives the angle at Earth's center. Use the derivative
+    # of atan2(cos h, d - sin h) with respect to d for each least-squares step.
+    for _ in range(8):
+        gaps = np.array(printed) - [true_altitude_parallax(h, distance) for h in altitudes]
+        slope = -ARCSECONDS * cosines / (distance**2 - 2 * distance * np.sin(angles) + 1)
+        step = (gaps @ slope) / (slope @ slope)
+        distance += step
+        if abs(step) < 1e-8:
+            return distance
+    raise ValueError("Danica solar distance fit did not converge")
 
 
 def column_line(author, column, altitudes, printed, radii):
-    gaps = np.array(printed) - [at_altitude(h, radii) for h in altitudes]
+    true_altitude = author == "Longomontanus"
+    model = true_altitude_parallax if true_altitude else at_altitude
+    gaps = np.array(printed) - [model(h, radii) for h in altitudes]
     return {
         "author": author,
         "column": column,
@@ -151,7 +167,7 @@ def column_line(author, column, altitudes, printed, radii):
         "distance_radii": f"{radii:.2f}",
         "greatest_difference_arcsec": f"{np.max(np.abs(gaps)):.2f}",
         "rms_difference_arcsec": f"{np.sqrt(np.mean(gaps**2)):.2f}",
-        "fitted_distance_radii": f"{fitted(altitudes, printed):.1f}",
+        "fitted_distance_radii": f"{fitted(altitudes, printed, true_altitude=true_altitude):.1f}",
     }
 
 

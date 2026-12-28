@@ -50,6 +50,7 @@ Browse by subject to see how the recorded observations bear on each historical q
 
 ## Moon and eclipses
 
+- **How did the Moon’s distance affect parallax?** [Nine lunar distances and one solar column](sky-research.md#the-distance-columns) show how Longomontanus’s triangle compares with 930 printed angles. [Flamsteed’s half Moon](flamsteed-parallax.md#when-should-the-moon-have-appeared-half-full) tests how closely an observer could time quadrature.
 - **How much did parallax affect a comparison of meridians?** [An occultation of Mars at three sites](flamsteed-parallax.md#the-occultation-of-mars) · [The Moon’s distance from two stars in Leo](flamsteed-parallax.md#other-nights-at-greenwich)
 
 - **What did an eclipse digit measure?** Follow Kepler’s arc calculation and compare the summarized magnitudes with the logs. [Eclipse measures](eclipse-digits.md)

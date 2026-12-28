@@ -52,6 +52,7 @@ The [explorer guide](explorer-guide.md) explains controls, scales and downloads.
 | [What did the two nights in 1587 add?](mars-parallax-1587.md) | [Star distances](figures/mars-parallax-1587.png) · [Blocks of neighboring nights](figures/mars-parallax-log-blocks.csv) |
 | [What size of signal could each campaign detect?](planetary-parallax-recovery.md) | [Recovery curves](figures/planetary-parallax-recovery.png) |
 | [Could Hevelius repeat Tycho’s tests of Mars and Venus?](hevelius-parallax.md) | [Two nights with Venus, one evening with Mars and detection curves for both observers](figures/hevelius-parallax.png) · [Individual readings](figures/hevelius-parallax-design.csv) |
+| [Could Flamsteed find the Sun’s parallax through Mars?](flamsteed-parallax.md) | [Evening and morning changes](figures/flamsteed/intervals.csv) · [Fits and sensitivity tests](figures/flamsteed/fits.csv) · [Two scales on one sextant](figures/flamsteed/offsets.csv) |
 | [How does instrument choice affect the Venus result?](venus-parallax-recovery-1590.md) | [Eleven afternoons](figures/venus-1590-parallax-recovery.png) |
 | [Why did Venus and Jupiter draw apart at dawn?](venus-jupiter-dawn-1590.md) | [Six sights](figures/venus-1590-jupiter-dawn.png) |
 | [Where did the printed tables put each planet?](printed-predictions.md) | [Planet by planet](figures/printed-predictions.png) |
@@ -82,7 +83,7 @@ The [explorer guide](explorer-guide.md) explains controls, scales and downloads.
 | [What did an eclipse digit measure?](eclipse-digits.md) | [Diameter, arc and area at three radius ratios](figures/eclipse-digits.png) |
 | [When did the lunar markings turn?](lunar-withdrawal.md) | [Observed intervals and calculated maxima](figures/withdrawal-comparison.png) |
 | [Where could eclipses be seen?](eclipse-return.md) | [Printed, worldwide and local counts and the intervals between dates](figures/eclipse-return.png) |
-| [What could a lunar mark or eclipse reveal?](sky-research.md) | [Geometry](figures/sky-geometry.png) · [Eclipse returns](figures/sky-returns.png) · [Contacts and magnitudes](figures/sky-contacts.png) |
+| [What could a lunar mark or eclipse reveal?](sky-research.md) | [Parallax at nine lunar distances](figures/sky-geometry.png) · [Printed and calculated angles](figures/sky-parallax.csv) · [Eclipse returns](figures/sky-returns.png) · [Contacts and magnitudes](figures/sky-contacts.png) |
 | [How does the observer’s position change the Moon’s height?](moon-parallax.md) | [Parallax](figures/moon-parallax.png) |
 | [How wide was Earth’s shadow?](eclipse-shadow.md) | [Partial eclipses](figures/eclipse-shadow.png) · [Individual accounts](figures/eclipse-shadow-logs.png) |
 | [How did astronomers infer physical size from apparent size?](body-sizes.md) | [Diameters](figures/body-sizes.png) |

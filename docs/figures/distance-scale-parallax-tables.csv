@@ -2,7 +2,7 @@ author,column,cells,distance_radii,greatest_difference_arcsec,rms_difference_arc
 Tycho,"p. 80, maximum distance",91,1182.93,1.56,0.63,1186.7
 Tycho,"p. 80, mean distance",91,1142.00,1.48,0.68,1146.0
 Tycho,"p. 80, minimum distance",91,1101.07,1.91,0.66,1104.2
-Longomontanus,p. 279,31,1288.00,1.60,0.73,1288.5
-Longomontanus,p. 280,31,1288.00,0.90,0.36,1289.4
-Longomontanus,p. 281,31,1288.00,4.83,0.97,1285.7
-Longomontanus,p. 281 with editorial alternative at 86°,31,1288.00,0.96,0.43,1286.7
+Longomontanus,p. 279,31,1288.00,1.55,0.72,1288.7
+Longomontanus,p. 280,31,1288.00,0.96,0.38,1290.1
+Longomontanus,p. 281,31,1288.00,4.82,0.96,1286.6
+Longomontanus,p. 281 with editorial alternative at 86°,31,1288.00,0.97,0.43,1287.7

@@ -2,9 +2,13 @@
 
 import json
 import math
+import os
+import sqlite3
 import unittest
 from collections import Counter
+from contextlib import closing
 from datetime import date
+from pathlib import Path
 
 from examples import sky_measurements as sky
 
@@ -35,14 +39,42 @@ class SkyGeometry(unittest.TestCase):
             Counter(r["distance_earth_radii"] for r in rows),
             {str(d): 93 for d in [1288, *range(52, 61)]},
         )
+        alternatives = [
+            (
+                r["altitude_deg"],
+                r["distance_earth_radii"],
+                r["printed_arcsec"],
+                r["editorial_arcsec"],
+                r["conjectural"],
+            )
+            for r in rows
+            if r["editorial_arcsec"]
+        ]
         self.assertEqual(
-            [r["editorial_arcsec"] for r in rows if r["editorial_arcsec"]], ["352", "10", "69"]
+            alternatives,
+            [
+                ("85", "52", "412", "352", "False"),
+                ("86", "1288", "16", "11", "False"),
+                ("89", "52", "609", "71", "True"),
+            ],
         )
+        self.assertEqual(max(abs(float(r["printed_minus_model_arcsec"])) for r in rows), 538.4156)
         for r in rows:
             model = sky.parallax(int(r["altitude_deg"]), int(r["distance_earth_radii"]))
             self.assertAlmostEqual(
                 float(r["printed_minus_model_arcsec"]), int(r["printed_arcsec"]) - model, places=4
             )
+
+    @unittest.skipUnless(os.getenv("TYCHONIDES_CATALOG"), "Needs a local catalog")
+    def test_catalog_parallax_panels_match_study(self):
+        path = Path(os.environ["TYCHONIDES_CATALOG"]).resolve()
+        with closing(sqlite3.connect(path.as_uri() + "?mode=ro", uri=True)) as db:
+            db.row_factory = sqlite3.Row
+            rows = sky.parallax_rows(db)
+        self.assertEqual(
+            [{key: str(value) for key, value in row.items()} for row in rows],
+            published("parallax"),
+        )
 
     def test_occultation_crossings(self):
         rows = list(sky.occultation())
