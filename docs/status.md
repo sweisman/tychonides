@@ -8,18 +8,9 @@ Three studies begin the [calibration of the Tychonic system](research-plan.md#ca
 
 ## Next up
 
-**Why do the Greenwich scales disagree?** On the same 30 pointings, [a common historical calculation](diurnal-mars.md) gives 21.0″ and 5.6″ for the Sun. [Flamsteed’s January 1679 test](flamsteed-parallax.md) gives a difference of 36.1″ in fitted Mars parallax even for the same pointings. The [fixed-star comparison](flamsteed-parallax.md#do-the-scales-also-disagree-on-fixed-stars) finds differences of up to 36″ without any planetary motion. The Mars offsets change sign over the night. [Source review](catalog-record-audits.md#flamsteeds-first-volume)
+**When did Flamsteed make the paired readings?** The [optical distance program](optical-program.md) excludes radar and radar-calibrated planetary ephemerides. A [correction from fixed stars](optical-scale.md) improves agreement on other stars but makes it worse on Mars. [Nineteen printed headings](optical-scale.md#a-problem-with-year-headings) resolve all 237 fixed-star pairs apparently predating the diagonal scale. Check the later dates and the instrument orientation before inferring wear.
 
-**What do the four sessions that carry a block of 1582 and 1583 have in
-common?** Leaving out each session in turn,
-[four of the ten blocks rest on one session](mars-parallax-1583.md#which-blocks-rest-on-one-session):
-the lower head of Gemini in December and in January, the heart of Leo in
-February, and the star in the armpit of the lower Twin. The five blocks where
-no session carries half of the spread give a parallax of Mars of −10″ with a
-session error of 38″, beside −37″ ± 48″ from all ten. The pages of December
-29, January 18, and February 7 can be read for what the log says of those
-sessions: the instrument, the weather, and the order of the readings. It
-needs no new source.
+**Can simultaneous photographs give an independent distance?** The [four influential sessions in Tycho’s logs](optical-scale.md#which-of-tychos-sessions-matter-together) change the sign of the fit when omitted together. A [two-site photographic test](optical-baseline.md) avoids estimating overnight motion. The first requirements are surveyed sites, synchronized clocks and independent reference stars.
 
 **Which of Tycho’s stellar distances did Hevelius repeat?** Start with the
 [observations and letters identified in Book IV](hevelius-parallax.md#which-claims-to-test-next).

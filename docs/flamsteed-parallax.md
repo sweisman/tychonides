@@ -62,6 +62,8 @@ Subtract the diagonal reading from the screw arc for a single pointing. This can
 
 The [individual offsets](figures/flamsteed/offsets.csv) reach tens of arcseconds even on fixed stars. The morning and evening Mars medians differ by **54″**. A constant offset would cancel in the change for each star. The fixed-star sample spans several observing sessions, so it cannot supply a correction for either part of that night.
 
+The [wider comparison](optical-scale.md) tests all 3,066 eligible fixed-star settings and holds back whole tables when predicting the differences on Mars. The [Derby micrometer and engraved diagrams](optical-scale.md#was-the-derby-instrument-different) bear on the separate 1672 claim.
+
 ## Other nights at Greenwich
 
 | Journal date | Body and stars | Screw, ″ | Diagonals, ″ | Modern reference, ″ |

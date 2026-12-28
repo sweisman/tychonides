@@ -42,7 +42,7 @@ and distances calculated from Tycho’s coordinates.
 
 [The comparison with Tycho](diurnal-mars.md) applies the same planetary theory and four refraction rules to both observers. It tests how far the readings can distinguish two proposed solar distances without relying on a modern ephemeris.
 
-[Flamsteed’s deliberate parallax experiments](flamsteed-parallax.md) add long evening-to-morning intervals. The two readings of a Greenwich setting disagree enough to change the sign of the fitted Mars displacement in 1679. [Recomputing the screw conversions](flamsteed-parallax.md#can-the-screw-conversion-explain-the-difference) changes the estimate by about 1″. The scales differ by −24″ to +36″ on 28 comparable fixed-star settings. Look for changes within other sessions that cover both sides of the meridian.
+[Flamsteed’s deliberate parallax experiments](flamsteed-parallax.md) add long evening-to-morning intervals. The two readings of a Greenwich setting disagree enough to change the sign of the fitted Mars displacement in 1679. [Recomputing the screw conversions](flamsteed-parallax.md#can-the-screw-conversion-explain-the-difference) changes the estimate by about 1″. The scales differ by −24″ to +36″ on 28 comparable fixed-star settings. [Three reviewed nights](optical-scale.md#what-changes-through-the-night) show changes of both signs. Check printed dates before testing the effect of wear.
 
 ### Annual stellar aberration in 1859
 
@@ -62,12 +62,14 @@ The relative proportions of the planetary system and its absolute size are
 separate results. The proportions come from the planets’ motions. The size
 rests on one terrestrial parallax. Five studies follow that division.
 
+The [optical distance program](optical-program.md) tests which observations can establish the scale independently. It excludes radar ranges and radar-calibrated ephemerides at every stage. The [instrument comparisons](optical-scale.md) use paired readings to test proposed corrections before applying them to a distance.
+
 | Study | Question | State |
 | --- | --- | --- |
 | I | [How did Tycho and Longomontanus arrive at the Sun’s distance, and what did it set?](distance-scale.md) | Published |
 | II | What parallax of Mars do the logs give without a modern ephemeris? [1582–83](mars-parallax-1583.md#from-the-log-alone) · [1587](mars-parallax-1587.md#from-the-log-alone) · [Kassel and Uraniborg](mars-kassel.md#what-the-two-places-could-show) | Published |
 | III | [How much of the theory’s agreement with the logs depends on the size of the system?](mars-scale-geometry.md) | Published |
-| IV | What parallax of Mars does an independent photographic measurement give at the opposition of February 2027? | Waits on observations |
+| IV | What parallax of Mars does an independent photographic measurement give at the opposition of February 2027? | [Photographic protocol and synthetic trials](optical-baseline.md) ready. Awaiting observations. |
 | V | What distance of the Sun follows from a measured distance of Mars and the historical proportions? | Waits on Study IV |
 
 <a id="planned-studies"></a>

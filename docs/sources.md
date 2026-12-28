@@ -86,6 +86,8 @@ The [comparison with Tycho](diurnal-mars.md) also cites Flamsteed’s
 printed in Francis Baily’s *An Account of the Revd. John Flamsteed* (1835),
 pp. 23, 27, 32–33 and 58. These supply historical claims alongside the volume I measurements.
 
+The [optical study](optical-scale.md) compares the two Munich copies of volume I, including the Derby figures, and distinguishes Flamsteed’s accounts from Forbes’s reconstruction. The [other optical observers](optical-program.md#other-observers) include Cassini’s reductions for Paris and Cayenne and the contact times of 1769 collected by Mignard.
+
 ## Additional observations, ephemerides and theories
 
 These works extend the observation catalog and historical comparisons after the

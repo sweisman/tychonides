@@ -355,6 +355,8 @@ One half is a single line drawn through the shares. The heart of Leo in
 January stands at 0.48 and the lower head at 0.56.
 [Blocks](figures/mars-parallax-log-sessions-blocks.csv) · [Each session](figures/mars-parallax-log-sessions-left-out.csv) · [Agreement](figures/mars-parallax-log-sessions-agreement.csv) · [Estimates](figures/mars-parallax-log-sessions-estimates.csv)
 
+A [review of the four influential sessions](optical-scale.md#which-of-tychos-sessions-matter-together) follows the instruments, weather and clock notes in the log. Omitting the four together across all stars gives +40″ ± 41″. This measures sensitivity to the choice of sessions.
+
 ## Beside a modern ephemeris
 
 The sections that follow take the motion of Mars from DE441 and the stars from

@@ -12,6 +12,7 @@
 | --- | --- |
 | [Status](status.md) | What are the objectives, what has been done to date, and what comes next? |
 | [Studies](studies.md) | Which analyses are finished, what did they find, and how can I rerun them? |
+| [Optical distance program](optical-program.md) | How far can measurements of angles, clocks and terrestrial baselines take us without radar? |
 | [Visualizations](visualizations.md) | Which figures and interactive views can I explore? |
 | [Findings and open questions](research-opportunities.md) | What did the comparison show, and what would settle the remaining questions? |
 | [In plain terms](plain-language.md) | What do longitude, right ascension, parallax, refraction, and ephemeris mean, and what rule do the studies follow? |

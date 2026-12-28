@@ -236,8 +236,8 @@ keeps them.
   stars. Nutation and the flattening of the Earth are left out. Their effect on
   a distance is below 1″.
 - **The log alone.** The three-day rule and the rule for clock origins were
-  fixed before the result. A wider rule would bring in February 27 and
-  further mornings and was not tried. The theory of Longomontanus was printed
+  fixed before the result. A [separate trial with February 21 and 27](optical-scale.md#the-missing-neighboring-night-in-1587)
+  gives a negative fit under all three extensions. The theory of Longomontanus was printed
   in 1622 and supplies approximate directions only in the first estimate.
 
 ## Inputs and reproduction

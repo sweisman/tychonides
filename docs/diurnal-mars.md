@@ -6,6 +6,8 @@ Could Mars come closer to Earth than the Sun? Tycho watched Mars against the sam
 
 [Compare the observations and change the corrections](figures/diurnal-mars.html) · [Every star interval](figures/diurnal-mars-intervals.csv) · [Results by campaign](figures/diurnal-mars-fits.csv)
 
+The [optical distance program](optical-program.md) follows the instrument and geometry questions further. On γ Leonis the [changing gap between the two scales](optical-scale.md#what-changes-through-the-night) accounts for the full 50.9″ disagreement in overnight change.
+
 ## What did Flamsteed claim?
 
 In his [letter of November 16, 1672](https://doi.org/10.1098/rstl.1672.0056), Flamsteed reported that the parallax of Mars fell below 30″ and put the Sun’s at **no more than 10″**. A smaller solar parallax means a more distant Sun. A value of 8.79″ therefore satisfies his limit. In his [later account, pp. 32–33](https://www.e-rara.ch/download/pdf/13662665.pdf#page=31), he recalled **25″ for Mars**, equal to its apparent diameter, and repeated the solar limit. He left the attainable precision open to question.

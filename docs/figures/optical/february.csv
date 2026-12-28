@@ -1,0 +1,4 @@
+neighbors,degree,readings,parallax,gain,extra_ids
+21,1,8,-304.11688598,1.07844361,assertion-v11-1e65089d2c8ede5387d1 assertion-v11-5ce6f7e09f38b6a22e4e
+27,1,9,-356.27650179,0.97723825,assertion-v11-4d5bd92426b445569b07 assertion-v11-749eb49218c63ef8d15e assertion-v11-d316e0301eb03f374649
+21 27,2,11,-324.71290349,1.03344916,assertion-v11-1e65089d2c8ede5387d1 assertion-v11-5ce6f7e09f38b6a22e4e assertion-v11-4d5bd92426b445569b07 assertion-v11-749eb49218c63ef8d15e assertion-v11-d316e0301eb03f374649
