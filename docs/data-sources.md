@@ -55,7 +55,8 @@ parallax corrections remain dependencies of reduced coordinate products.
 | Tycho Brahe, *Thesaurus Observationum*, Opera Omnia X–XIII | Mercury, seven comet accounts, fixed-star observations and catalogs, follow-up readings of the new star of 1572, and supporting records | [Available: 50,647 additional quantities](#full-log-coverage) |
 | [Wayne Pafko, Mars transcription](https://www.pafko.com/tycho/) | Independent transcription used to reconcile entries in Tycho’s books | 923 linked validation controls; not an additional observing program |
 | Tycho Brahe, [*Astronomiae Instauratae Progymnasmata*](https://arsastronomica.com/works/tycho-brahe-astronomiae-instauratae-progymnasmata/) (1610 edition) | Observations, refraction tables, reference coordinates and distance investigations | [22,903 quantities](historical-books-ingestion.md) |
-| Longomontanus, [*Astronomia Danica*](https://arsastronomica.com/works/longomontanus-astronomia-danica/) (1640) | Observations, planetary parameters and historical model formulations | [35,329 quantities](historical-books-ingestion.md) |
+| Longomontanus, [*Astronomia Danica*](https://arsastronomica.com/works/longomontanus-astronomia-danica/) (1640) | Observations, planetary parameters and historical model formulations | [35,323 quantities](catalog-record-audits.md#danica-and-the-new-translation) |
+| John Flamsteed, [*Historia Coelestis Britannica*, volume I](sources.md#john-flamsteed) (1725) | Observations of stars, planets, the Moon, the Sun, Jupiter’s satellites and comets, with calibration tables, reductions and corrections | [69,220 quantities](catalog-record-audits.md#flamsteeds-first-volume) |
 | Origanus, [*Ephemerides Brandenburgicae*](https://arsastronomica.com/works/david-origanus-ephemerides-brandenburgicae/) (1609), supplied introductory edition | Calendars, conventions, tables and astronomical examples; no claim of complete daily ephemeris volumes | [88,727 quantities](historical-books-ingestion.md) |
 | Snellius, [*Observationes Hassiacae*](https://arsastronomica.com/works/willebrord-snellius-observationes-hassiacae/) (1618) | Hessian observations and records attributed to other astronomers | [6,189 quantities](historical-books-ingestion.md) |
 | Ursus, [*Fundamentum Astronomicum*](https://arsastronomica.com/works/nicolaus-reimers-ursus-fundamentum-astronomicum/) (1588) | Geometry, reductions and planetary theory | [43 quantities](historical-books-ingestion.md) |
@@ -64,16 +65,15 @@ parallax corrections remain dependencies of reduced coordinate products.
 | [Greenwich, Paris and Main](observatories-1859.md) | Stellar registers for 1859, calibration, reductions and calculation of aberration | [233,329 quantities](historical-acquisitions.md#greenwich-and-paris-in-1859) |
 | [39 further selections including Hevelius, Brahe and Clavius](historical-acquisitions.md) | Observing journals, instrument divisions, stellar and planetary tables, calendars and worked examples | [408,041 quantities](#historical-works-under-review) |
 
-The supplementary works contribute 944,497 quantities. The
-[first seven books](historical-books-ingestion.md) contribute 303,127 and
-the [42 later additions](historical-acquisitions.md) contribute 641,370.
-The two inventories distinguish quantity rows, contextual annotations and
-unresolved cases.
+The supplementary works contribute 1,013,711 quantities. The
+[first seven books](historical-books-ingestion.md) contribute 303,121,
+the [42 additions in 1.4.11 and 1.4.12](historical-acquisitions.md) contribute 641,370
+and [Flamsteed’s first volume](catalog-record-audits.md#flamsteeds-first-volume) contributes 69,220.
 The [book source guide](sources.md) links editions, PDFs and original witnesses.
 The [historical evidence guide](historical-findings.md) identifies relevant sections
 and distinguishes new observations from repeated accounts of earlier evidence.
 
-The [new Danica translation and Flamsteed’s first volume](catalog-record-audits.md#danica-and-the-new-translation) are under review separately from these release totals. [Flamsteed’s observations](sources.md#john-flamsteed) include measurements of stars, planets, the Moon, the Sun, Jupiter’s satellites and comets, with calibration tables, reductions and corrections.
+The [Danica review](catalog-record-audits.md#danica-and-the-new-translation) separates printed readings from editorial alternatives. In [Flamsteed’s selection](../resources/catalog/search.html?source=flamsteed-historia-coelestis-vol1), 67,715 entries have exact numerical magnitudes and 1,505 retain expressions awaiting interpretation. A setting and its conversion to an angle can describe the same observation.
 
 ### Jupiter and Moon coverage
 
@@ -136,7 +136,7 @@ bodies also captured comparison readings, clock and instrument entries,
 correction and reduction material, and separate notes about observing
 circumstances. [Editions and printed witnesses](sources.md)
 
-| Opera Omnia volume | Added in the 1.3.0 intake | Quantities in 1.4.13 |
+| Opera Omnia volume | Added in the 1.3.0 intake | Quantities in 1.4.15 |
 | --- | ---: | ---: |
 | X | 11,737 | 32,896 |
 | XI | 14,807 | 40,148 |
@@ -159,7 +159,7 @@ printed page citations.
 
 #### Interpretation review
 
-[Release 1.4.13](../resources/catalog/README.md#download) contains **1,352,843 quantities**. The review
+[Release 1.4.15](../resources/catalog/README.md#download) contains **1,422,057 quantities**. The review
 made for release 1.3.1 classifies 8,341 of the initially unresolved entries and establishes exact
 values for another 14,234 whose uses remain open. It also recovers the complete
 expressions for three earlier readings while preserving their original
@@ -251,7 +251,7 @@ The [inventory by source](historical-acquisitions.md) covers 43
 works and volumes. Of these, 42 supply numerical selections. Brahe’s
 *Triangulorum praxis* supplies mathematical methods. The [1859 registers](observatories-1859.md)
 alone supply the new observations for the annual aberration study.
-The table gives the selections available in release 1.4.13.
+The table gives the selections available in release 1.4.15.
 
 | Selection | Material represented | Quantities | Awaiting numerical interpretation |
 | --- | --- | ---: | ---: |

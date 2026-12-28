@@ -3,8 +3,10 @@
 For a compact list of historical and modern collections and their availability,
 see the [data sources directory](data-sources.md).
 
-The catalog combines the Mars, Jupiter, and Moon selections from Tycho’s four
-observing volumes with [seven supplementary editions](historical-books-ingestion.md).
+The catalog combines Tycho’s four observing volumes with
+[seven supplementary editions](historical-books-ingestion.md),
+[42 further numerical selections](historical-acquisitions.md) and
+[Flamsteed’s first volume](#john-flamsteed).
 The published books contain the angular readings, recorded times, observing
 comments, and historical calculations used in Tychonides.
 

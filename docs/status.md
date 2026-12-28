@@ -1,6 +1,6 @@
 # Project status
 
-Catalog 1.4.13 contains 1,352,843 quantities. It corrects the [precession column of Longomontanus’s oppositions of Mars](edition-findings.md#astronomia-danica-the-precession-column-of-the-fourteen-oppositions-of-mars-p342). Release 1.4.12 expanded the [historical selections](historical-acquisitions.md) and added [Greenwich transit clock corrections for 1859](observatories-1859.md). The readings and reductions remain distinct. [Search or download the catalog](../resources/catalog/) · [What changed](catalog-record-audits.md#the-precession-column-in-1413)
+Catalog 1.4.15 contains 1,422,057 quantities. It adds [Flamsteed’s first volume](catalog-record-audits.md#flamsteeds-first-volume) and updates [Longomontanus’s tables](catalog-record-audits.md#danica-and-the-new-translation) from the new translation. The [comparison of 930 lunar and solar angles](sky-research.md#the-distance-columns) shows how the printed readings differ from the calculation and the editor’s alternatives. [Search or download the catalog](../resources/catalog/) · [What changed](../CHANGELOG.md)
 
 The [51 research questions](research-opportunities.md) now have 21 direct comparisons, 23 trials under stated assumptions and seven limits. For example, [Riccioli’s stellar table](stellar-crosswalk.md) can be tested across 1,470 entries. [His March 23 solar prediction](bologna-arguments.md) still lacks a worksheet.
 

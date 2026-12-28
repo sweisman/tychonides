@@ -1,5 +1,20 @@
 # Catalog releases
 
+## 1.4.15
+
+[Flamsteed’s first volume](docs/catalog-record-audits.md#flamsteeds-first-volume)
+adds 69,220 quantities in 16,969 groups. The [Greenwich study](docs/flamsteed-parallax.md)
+compares two readings of the same instrument in the search for the parallax of Mars.
+
+The [new translation of the *Astronomia Danica*](docs/catalog-record-audits.md#danica-and-the-new-translation)
+led to 253 revised interpretations. Seven empty terminal cells leave the count
+and one printed Jupiter difference enters it. The [solar and lunar comparison](docs/sky-research.md#the-distance-columns)
+uses the true altitude and keeps the printed angles separate from editorial alternatives.
+
+The release contains **1,422,057 quantities and 348,825 source groups**,
+a net increase of 69,214 quantities over 1.4.13. Schema 7 is unchanged.
+Version 1.4.14 was an unpublished candidate.
+
 ## 1.4.13
 
 The catalog corrects the precession column of

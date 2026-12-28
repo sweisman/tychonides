@@ -1,12 +1,12 @@
 # Audits of the catalog records
 
-The row counts describe release 1.4.13. The audit accounts below give the release, sample, source checks, corrections, and limits of each review.
+The current counts describe [release 1.4.15](../resources/catalog/README.md#download). The audit accounts below give the release, sample, source checks, corrections, and limits of each review.
 
 [Current state of the log rows](#state-of-the-catalog-rows) · [Tycho’s four logs](#audit-of-the-tycho-log-records) · [Supplementary books and modern collections](#audit-of-the-other-works) · [Release verification](catalog-integrity-audit.md)
 
 ## Danica and the new translation
 
-The new translation changes how some parts of the 1640 tables are read. The revised study inputs come from a local 1.4.15 candidate that includes Flamsteed’s first volume. Its SQLite and CSV files agree on all 1,422,057 quantities. The release checks independently recomputed 288,323 values from readings with explicit unit marks. The published download remains 1.4.13.
+The new translation changes how some parts of the 1640 tables are read. Catalog 1.4.15 includes these revisions and Flamsteed’s first volume. Its SQLite and CSV files agree on all 1,422,057 quantities. The release checks independently recomputed 288,323 values from readings with explicit unit marks.
 
 | Printed page and column | Earlier interpretation | Printed value | Editorial alternative in the new translation |
 | --- | --- | --- | --- |
@@ -25,11 +25,11 @@ The print also explains apparent disagreements. On p. 263 the last three eclipti
 
 The comparison covered all 35,329 earlier identifiers. The [difference-column audit](../examples/danica-differences.csv) follows each of eleven columns in order on pp. 364, 370–371, 375, 431–432, 439–440 and 442. On [p. 364](https://archive.org/details/astronomiadanica00long/page/n379/mode/1up), for example, the first difference stands between 0° and 1°. Ten columns have 30 such intervals apiece. The last difference column on [p. 371](https://archive.org/details/astronomiadanica00long/page/n386/mode/1up) instead has 31 entries level with the degree rows. The difference on the 29° row is 40″ and the one on the 30° row is 39″.
 
-Of the 331 printed differences, 232 keep their values and 98 change at their recorded positions. The 31st row on p. 371 adds one record. Seven former terminal cells in other columns have no printed entry and leave the count. Together the two reviews revise 253 interpretations and bring the local Danica selection to 35,323 quantities. The screen does not certify all prose, signs or additions in the new translation.
+Of the 331 printed differences, 232 keep their values and 98 change at their recorded positions. The 31st row on p. 371 adds one record. Seven former terminal cells in other columns have no printed entry and leave the count. Together the two reviews revise 253 interpretations and bring the Danica selection to 35,323 quantities. The screen does not certify all prose, signs or additions in the new translation.
 
 ## Flamsteed’s first volume
 
-The local selection from [volume I](sources.md#john-flamsteed) includes 69,220 numerical entries in 16,969 groups and 1,483 distinct date records. Of the 4,742 entries initially without a single magnitude, the review assigns values to 3,237. The resulting 67,715 exact magnitudes include 27,190 angular values, 20,961 clock values and 19,564 numbers on their own scales. These include table arguments and day labels. A clock fragment can have a precise magnitude without identifying a complete time. A screw setting and the corresponding arc describe the same pointing.
+The [catalog selection](../resources/catalog/search.html?source=flamsteed-historia-coelestis-vol1) from [volume I](sources.md#john-flamsteed) includes 69,220 numerical entries in 16,969 groups and 1,483 distinct date records. Of the 4,742 entries initially without a single magnitude, the review assigns values to 3,237. The resulting 67,715 exact magnitudes include 27,190 angular values, 20,961 clock values and 19,564 numbers on their own scales. These include table arguments and day labels. A clock fragment can have a precise magnitude without identifying a complete time. A screw setting and the corresponding arc describe the same pointing.
 
 The [printed readings](../examples/flamsteed-witnesses.csv) identify 245 entries by catalog ID, printed page, image number in the [Munich copy](https://www.digitale-sammlungen.de/en/view/bsb10485039), edition line and column. The 234 entries in the conversion tables include broken or open zeroes. The first degree heading on [p. 391](https://www.digitale-sammlungen.de/en/view/bsb10485039?page=465) reads 10°. At 24°05′ on [p. 392](https://www.digitale-sammlungen.de/en/view/bsb10485039?page=466), the [second Munich copy](https://www.digitale-sammlungen.de/en/view/bsb10866142?page=462) gives 576 turns and 56 hundredths where an ink spot covers the first digit of the hundredths. Eleven further readings concern Mars, the Moon and the reduced places. The original queries remain in the source expressions. The interpretation records the witness used.
 

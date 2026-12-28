@@ -1,24 +1,24 @@
 # Tychonides catalog
 
-**1,352,843 quantities and 331,856 source groups** from Tycho Brahe’s four
-observing volumes, 49 other historical works and volumes, JJMO experiments, and JPL,
+**1,422,057 quantities and 348,825 source groups** from Tycho Brahe’s four
+observing volumes, 50 other historical works and volumes, JJMO experiments, and JPL,
 USNO, Carlsberg, and Tokyo optical observations.
 The catalog also includes source references, historical calculations and
 metadata for 1,963 image versions from Las Cumbres Observatory.
 Some quantities have no group, and some groups contain no quantity.
 
-[Search all 1,352,843 quantities](search.html) by source, subject, reference object, date claim, printed expression, or catalog ID. Quantity type and role can be filtered separately. Each result has a stable link and shows its exact values, units, qualifications, and available citations. A group link lists the quantities that share its catalog group.
+[Search all 1,422,057 quantities](search.html) by source, subject, reference object, date claim, printed expression, or catalog ID. Quantity type and role can be filtered separately. Each result has a stable link and shows its exact values, units, qualifications, and available citations. A group link lists the quantities that share its catalog group.
 
 [Download](#download) · [Try a query](#quick-start) · [Sources and interpretation](#sources-and-interpretation) · [Reuse and citation](#reuse-and-citation)
 
 ## Download
 
-Release **tychonides-1.4.13** corrects fourteen values in [Longomontanus’s table of the oppositions of Mars](../../docs/edition-findings.md#astronomia-danica-the-precession-column-of-the-fourteen-oppositions-of-mars-p342). Release 1.4.12 added 283,759 quantities, including mathematical tables by Clavius, comet tables by Hevelius and the [Greenwich transit clock corrections for 1859](../../docs/observatories-1859.md). The [inventory](../../docs/historical-acquisitions.md) gives coverage and limits by source. [Changes by release](../../CHANGELOG.md)
+Release **tychonides-1.4.15** adds [Flamsteed’s first volume](../../docs/catalog-record-audits.md#flamsteeds-first-volume) and updates the [*Astronomia Danica* tables](../../docs/catalog-record-audits.md#danica-and-the-new-translation). Browse [Flamsteed’s entries](search.html?source=flamsteed-historia-coelestis-vol1) or see how the [Greenwich measurements](../../docs/flamsteed-parallax.md) bear on the distance of Mars. The [inventory](../../docs/data-sources.md) gives coverage and limits by source. [Changes by release](../../CHANGELOG.md)
 
-- **[Complete SQLite database](https://github.com/sweisman/tychonides/releases/download/tychonides-1.4.13/tychonides.sqlite.gz)** — decompress once to obtain
+- **[Complete SQLite database](https://github.com/sweisman/tychonides/releases/download/tychonides-1.4.15/tychonides.sqlite.gz)** — decompress once to obtain
   `tychonides.sqlite`. All numerical records, source identities, contextual relationships
   and interpretation versions are in this one database.
-- **[CSV](https://github.com/sweisman/tychonides/releases/download/tychonides-1.4.13/tychonides.csv.gz)** — one row per quantity, with exact values, decimal
+- **[CSV](https://github.com/sweisman/tychonides/releases/download/tychonides-1.4.15/tychonides.csv.gz)** — one row per quantity, with exact values, decimal
   conveniences and scientific qualifications. It is compressed with gzip.
 
 The repository keeps the [manifest](manifest.json) with the checksums of each
