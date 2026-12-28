@@ -4,10 +4,24 @@ These findings document discrepancies in the [published editions](sources.md) an
 
 Browse findings for [Origanus](#origanus), the [Progymnasmata](#progymnasmata),
 the [Thesaurus Observationum](#thesaurus-observationum),
-[Riccioli](#riccioli), [Longomontanus](#longomontanus) and
+[Riccioli](#riccioli), [Longomontanus](#longomontanus), [Flamsteed](#flamsteed) and
 [Snellius](#snellius). Each entry retains
 its source scope and interpretation limits; inclusion here does not imply a
 confirmed translation error or an automatically applied correction.
+
+## Flamsteed
+
+On p. 396 of *Historia Coelestis Britannica*, I, the refraction table headed 1698
+has two panels. The edition queries the units digit in two seconds columns.
+The [first Munich copy](https://www.digitale-sammlungen.de/en/view/bsb10485039?page=470)
+and the [second](https://www.digitale-sammlungen.de/en/view/bsb10866142?page=466)
+both show open zeroes. In the right panel, at 59° from the zenith, the
+seconds cell marked `2[?]″` reads 20″, giving 1′20″. In the left panel at
+75°, `0[?]″` reads 00″, giving 3′00″. These are high-confidence readings
+of the print. The [study table](../examples/flamsteed-refraction.csv) keeps
+the queried expressions, blank catalog values and witness readings in
+separate fields. The [diurnal parallax comparison](diurnal-mars.md) uses
+the witness readings for interpolation.
 
 ## Origanus
 

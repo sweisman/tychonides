@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How far did Mars shift? | Tychonides</title>
+<style>
+:root{background:#f9f7f1;color:#17334a;font:16px/1.48 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+body{max-width:1050px;margin:auto;padding:1.6rem 4vw}
+a{color:#006663;text-underline-offset:.16em}
+h1{font:normal clamp(2.1rem,5vw,3.6rem)/1.06 Georgia,serif;margin:.5em 0 .25em}
+p{max-width:84ch}
+nav,.controls,.legend,#links{display:flex;flex-wrap:wrap;gap:.5rem 1.3rem}
+.controls{gap:.65rem;margin:1.35rem 0}
+label{flex:1 0 auto;font-size:.88rem;font-weight:650;max-width:100%}
+select,button{font:inherit;font-weight:400;color:inherit;cursor:pointer}
+select{display:block;width:100%;max-width:100%;border:1px solid #97acad;border-radius:5px;padding:.6rem;background:white;margin-top:.25rem}
+:focus-visible{outline:3px solid #bd560f;outline-offset:2px}
+#summary{font-weight:600;border-left:4px solid #006663;padding-left:.8rem}
+#detail{padding:1rem 1.2rem;background:#142f44;color:#fff;border-radius:8px;line-height:1.7}
+#detail strong{display:block;color:#ffda95}
+#links{gap:.2rem .8rem;margin-top:.3rem;font-size:.85rem}
+#links a{color:#a5e5de}
+.obs{color:#923707}.pred{color:#006663}
+.legend{margin:1.25rem 0 .55rem;font-size:.93rem}
+#points button,.axis{box-sizing:border-box;width:100%;display:grid;grid-template-columns:16rem 1fr 10rem;align-items:center;gap:1rem;text-align:left;padding:.57rem .5rem}
+#points button{border:none;border-top:1px solid #d2d9d5;background:transparent;font-size:.92rem}
+#points button:hover,#points button[aria-pressed=true]{background:#e2efec}
+.axis{font-size:.8rem;color:#455f70}
+.axis span:nth-child(2){display:flex;justify-content:space-between}
+.line{position:relative;display:block;height:1.25rem;background:linear-gradient(90deg,transparent 49.8%,#779498 49.8% 50.2%,transparent 50.2%)}
+.line:before,.line i{position:absolute;top:50%;height:1px;background:#b6c7c5;width:100%;content:""}
+.line i{height:2px;background:#6f848a}
+.line b,.line em{position:absolute;top:50%;transform:translate(-50%,-50%);width:.72rem;height:.72rem;border-radius:50%;background:#ad450f}
+.line em{border-radius:0;transform:translate(-50%,-50%) rotate(45deg);border:2px solid #006663;background:transparent;width:.82rem;height:.82rem}
+.nums{text-align:right;display:grid;grid-template-columns:1fr 1fr;gap:.75rem}
+small{display:block;color:#445f71;margin:1.2rem 0}
+@media(max-width:760px){#points button,.axis{grid-template-columns:1fr auto;gap:.3rem .5rem;padding:.6rem .25rem}
+.line,.axis span:nth-child(2){grid-column:1/-1;grid-row:2}.axis span:last-child{grid-column:2;grid-row:1}.nums{min-width:8rem}
+.controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}select{padding:.48rem .15rem}}
+@media(max-width:480px){.controls{grid-template-columns:1fr}#points button{font-size:.83rem}}
+</style>
+</head>
+<body>
+<nav><a href="../diurnal-mars.html">Read the study</a><a href="diurnal-mars-intervals.csv" download>Star intervals (CSV)</a><a href="diurnal-mars-fits.csv" download>All fits (CSV)</a></nav>
+<h1>How far did Mars shift?</h1>
+<p>Compare Mars with the same star on opposite sides of midnight. Try a different distance to the Sun and watch the predicted displacement change. Switch between the screw and the diagonal lines to read the same Greenwich pointings twice.</p>
+<div class="controls">
+<label>Observations<select id="sample">
+<option value="screw_arc">Greenwich · paired screw</option>
+<option value="diagonal">Greenwich · diagonals</option>
+<option value="all">Greenwich · all screw</option>
+<option value="1582-83">Uraniborg · 1582–83</option>
+<option value="1587">Uraniborg · 1587</option>
+<option value="Derby">Derby · 1672</option>
+</select></label>
+<label>Refraction<select id="air">
+<option>Flamsteed</option><option>Tycho</option><option>Bennett</option><option value="none">None</option>
+</select></label>
+<label>Annual orb in millionths<select id="orbit">
+<option value="as directed">631,000 · directed</option><option value="as derived">630,275 · derived</option>
+</select></label>
+<label>Solar parallax<select id="solar">
+<option value="10">10″ · upper limit</option><option value="8.79">8.79″ · trial</option>
+<option value="179.360724">179.36″ · Tycho</option><option value="0">0″ · no shift</option>
+</select></label>
+</div>
+<p id="summary" role="status">Loading the measured intervals…</p>
+<section id="detail" aria-live="polite"></section>
+<div id="chart" hidden>
+<div class="legend"><strong class="obs">● Measured change after corrections</strong><strong class="pred">◇ Predicted shift</strong><span>Pick a row to see its readings.</span></div>
+<div class="axis"><span>Old Style date and star</span><span id="axis"></span><span class="nums"><b>Net (″)</b><b>Trial (″)</b></span></div>
+<div id="points"></div>
+</div>
+<small>Angles are in arcseconds. Positive means farther from the star in the morning. Each row uses local apparent time and the relative distances of Longomontanus. The scale adjusts to the sample. The two Greenwich scales share pointings. A negative fit means the change runs opposite to the parallax prediction.</small>
+<nav><a href="../diurnal-mars.html#calculation-and-limits">Sources and assumptions</a><a href="diurnal-mars-omissions.csv" download>Omit one night (CSV)</a><a id="share" href="">Link to this comparison</a></nav>
+<script>
+"use strict";
+const el = id => document.getElementById(id);
+const controls = ["sample", "air", "orbit", "solar"];
+const params = new URLSearchParams(location.search);
+const fmt = x => Number(x).toFixed(2).replace("-", "−") + "″";
+let selected = params.get("pair"), data = [];
+function remember() {
+  const url = new URL(location.href);
+  controls.forEach(k => url.searchParams.set(k,el(k).value));
+  url.searchParams.set("pair", selected || "");
+  el("share").href = url;
+  history.replaceState(null,"",url);
+}
+function describe(r) {
+  selected = r.day + "-" + r.star;
+  for (const button of el("points").children) button.setAttribute("aria-pressed",button.dataset.pair === selected);
+  const title = document.createElement("strong");
+  title.textContent = r.day + " · " + r.star + " · " + r.evening + " evening and " + r.morning + " morning readings";
+  const links = document.createElement("div");
+  links.id = "links";
+  r.settings.split(" ").forEach((id,i) => {
+    const a = document.createElement("a");
+    a.href = "../../resources/catalog/search.html?q=" + encodeURIComponent(id);
+    a.textContent = (i < +r.evening ? "Evening " : "Morning ") + (i < +r.evening ? i+1 : i+1-r.evening);
+    links.append(a);
+  });
+  el("detail").replaceChildren(title,"Measured change " + fmt(r.observed) + " minus motion (" +
+    fmt(r.motion) + ") and refraction (" + fmt(r.air) + ") leaves " + fmt(r.remainder) +
+    ". The trial predicts " + fmt(r.trial) + ". The difference is " + fmt(r.remainder-r.trial) + ".",links);
+  remember();
+}
+function render() {
+  const sample = el("sample").value;
+  const derby = sample === "Derby";
+  for (const id of controls.slice(1)) el(id).disabled = derby;
+  el("chart").hidden = derby;
+  el("points").replaceChildren();
+  if (derby) {
+    selected = "";
+    el("summary").textContent = "The comparison stars are uncertain.";
+    el("detail").textContent = "On September 26, 1672, both printed star labels occur in both distance ranges. Flamsteed later recalled 25″ for Mars. Assigning the stars by the size of the readings would prejudge the result.";
+    remember();
+    return;
+  }
+  const rows = data.filter(r => r.path === el("orbit").value && r.air_model === el("air").value &&
+    (r.campaign === sample || (sample === "all" ? r.field === "screw_arc" : r.paired === "1" && sample === r.field)));
+  let xy=0, xx=0, error=0, extent=0;
+  for (const r of rows) {
+    r.trial = r.signal * el("solar").value;
+    xy += r.signal*r.remainder;
+    xx += r.signal*r.signal;
+    error += (r.remainder-r.trial)**2;
+    extent = Math.max(extent,Math.abs(r.trial),Math.abs(r.remainder));
+  }
+  const limit = Math.ceil((extent+5)/20)*20;
+  el("axis").innerHTML = "<b>−"+limit+"″</b><b>0</b><b>+"+limit+"″</b>";
+  el("summary").textContent = rows.length + " star intervals over " + new Set(rows.map(r=>r.day)).size +
+    " nights. Fitted solar parallax " + fmt(xy/xx) + ". Root mean square difference at the trial distance " + fmt(Math.sqrt(error/rows.length)) + ".";
+  for (const r of rows) {
+    const button = document.createElement("button");
+    button.dataset.pair = r.day + "-" + r.star;
+    const x = 50 + r.remainder*50/limit, y = 50 + r.trial*50/limit;
+    button.innerHTML = '<span></span><span class="line" aria-hidden="true"><i style="left:'+Math.min(x,y)+'%;width:'+Math.abs(x-y)+'%"></i><b style="left:'+x+'%"></b><em style="left:'+y+'%"></em></span><span class="nums"><b class="obs">'+fmt(r.remainder)+'</b><b class="pred">'+fmt(r.trial)+'</b></span>';
+    button.firstChild.textContent = r.day + " · " + r.star;
+    button.setAttribute("aria-label",button.firstChild.textContent + ", remainder " + fmt(r.remainder) + ", prediction " + fmt(r.trial));
+    button.onclick = () => describe(r);
+    el("points").append(button);
+  }
+  describe(rows.find(r=>r.day+"-"+r.star===selected) || rows[0]);
+}
+async function start() {
+  const response = await fetch("diurnal-mars-intervals.csv");
+  if (!response.ok) throw Error();
+  const [head,...lines] = (await response.text()).trim().split(/\r?\n/);
+  const keys = head.split(",");
+  data = lines.map(line => {
+    const fields = line.split(",");
+    if (fields.length !== keys.length || line.includes('"')) throw Error();
+    return Object.fromEntries(keys.map((k,i)=>[k,fields[i]]));
+  });
+  for (const k of controls) {
+    if ([...el(k).options].some(o => o.value===params.get(k))) el(k).value=params.get(k);
+    el(k).onchange=render;
+  }
+  render();
+}
+start().catch(()=>el("summary").textContent="Could not load the intervals. Open the CSV above to inspect each measurement.");
+</script>
+</body>
+</html>

@@ -295,6 +295,8 @@ proportion and the Sun’s distance alone.
 The [campaign of 1582 and 1583](mars-parallax-1583.md) is the measurement
 that these predictions were to be tested against.
 
+The [diurnal parallax comparison](diurnal-mars.md) carries the proportions in the *Astronomia Danica* to the clocks of both Tycho and Flamsteed. It asks how far the star distances distinguish a solar parallax of 10″ from one of 8.79″.
+
 ## Observed, inherited, and deduced
 
 | Quantity | Value | Kind | What the author gives for it |

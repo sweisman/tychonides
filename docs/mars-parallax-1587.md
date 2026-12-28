@@ -46,6 +46,8 @@ parallax. Both are taken from the mean for the same star on the same night. A
 parallax puts the points on a line through the center whose slope is the
 parallax.
 
+The [comparison with Flamsteed](diurnal-mars.md) tests four of these five star intervals with a later refraction table. The second Regulus session crosses midnight and falls outside that comparison.
+
 ## Main results
 
 - **The readings alone do not fix the parallax.** Only the night of March 10

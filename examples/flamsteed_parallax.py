@@ -366,8 +366,8 @@ def prediction(spline, day, seconds, hip, air=sky.STANDARD):
     )
 
 
-def observations(data, shift=0, air=sky.STANDARD):
-    cache = positions()
+def pointings(data):
+    """Read the timed instrument settings independently of a planetary theory."""
     for day, start, stop, hour in PANELS:
         previous = None
         for n in range(start, stop + 1):
@@ -388,7 +388,6 @@ def observations(data, shift=0, air=sky.STANDARD):
                 value, uid = r.get(field, (None, None))
                 if value is None:
                     continue
-                g = prediction(cache[day], day, seconds + shift, HIP[r["ref"]], air)
                 yield dict(
                     day=day,
                     line=n,
@@ -400,8 +399,15 @@ def observations(data, shift=0, air=sky.STANDARD):
                     clock=clock_id,
                     value=value,
                     limb={"near": -1, "far": 1, None: 0}[r["limb"]],
-                    **g,
                 )
+
+
+def observations(data, shift=0, air=sky.STANDARD):
+    cache = positions()
+    for r in pointings(data):
+        day = r["day"]
+        g = prediction(cache[day], day, r["seconds"] + shift, HIP[r["star"]], air)
+        yield dict(r, **g)
 
 
 def intervals(observations):

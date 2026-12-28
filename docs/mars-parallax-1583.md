@@ -46,6 +46,8 @@ parallax. Both are taken from the mean for the same star on the same night. A
 parallax puts the points on a line through the center whose slope is the
 parallax.
 
+The [comparison with Flamsteed](diurnal-mars.md) takes just the outer sessions on opposite sides of midnight and tests a later refraction table. It fits one solar distance across the nights.
+
 ## Main results
 
 Select a night and star to see each distance at its recorded clock, then remove Mars’s motion to compare readings at a common epoch. [Explore the November 25 Elnath readings](mars-explorer.html?view=parallax&night=1582-11-25&hip=25428)

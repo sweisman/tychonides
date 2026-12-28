@@ -6,6 +6,8 @@ Browse by subject to see how the recorded observations bear on each historical q
 
 ## Mars
 
+- **Would Flamsteed’s corrections have let Tycho measure the Sun’s distance?** [From Tycho to Flamsteed, 1582–1681](diurnal-mars.md) tests their evening and morning readings with one Earth-centered theory. [Vary the distance and refraction](figures/diurnal-mars.html)
+
 - **Could Flamsteed find the Sun’s parallax through Mars?** In January 1679, two readings of the same settings give +34.1″ and −2.1″ for Mars. [The Greenwich experiment](flamsteed-parallax.md) · [The Derby micrometer](flamsteed-parallax.md#towneley-and-derby-in-1672)
 
 - **Could Hevelius repeat Tycho’s parallax test?** On the longest evening at Danzig, the two comparison stars imply opposite signs. [Mars and Venus in Hevelius’s journals](hevelius-parallax.md) · [Detection limits for both observers](hevelius-parallax.md#what-could-each-campaign-detect)

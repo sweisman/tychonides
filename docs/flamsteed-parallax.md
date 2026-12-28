@@ -6,6 +6,8 @@ John Flamsteed invited Edmond Halley to watch him measure Mars on January 14, 16
 
 Flamsteed, [*Historia Coelestis Britannica*, I](https://www.digitale-sammlungen.de/en/view/bsb10485039), pp. 149–150, gives his reasons for choosing each star. Dates here follow the Old Style journal. The estimates below are new calculations from the [selected readings](../examples/flamsteed-inputs.csv).
 
+The [comparison with Tycho](diurnal-mars.md) repeats the diurnal method with the Earth-centered tables of Longomontanus for both observers. It asks how the choice of refraction table and instrument scale affects the inferred distance of the Sun.
+
 ## What the three stars test
 
 Flamsteed favored short arcs to reduce differential refraction. The bright star in the neck of Leo, γ, had nearly the planet’s declination. At equal distances from the meridian both objects would undergo much the same refraction on each side. Regulus lay near the planet’s vertical in the evening and at nearly the same altitude as Mars in the morning. This made the two geometries quite different. The southern star in the neck, taken here as η from the evening label, offered a check with little difference in ecliptic latitude.
@@ -74,6 +76,8 @@ In December (pp. 146–147), the lower horn is identified with the southern one.
 The Moon offers a large signal with the same technique (pp. 274–275). For each star and each half of the night, average the readings of the nearer limb and of the farther limb separately, then give each limb half the weight. This cancels a constant apparent semidiameter. Changes of radius between settings, unequal limb definition and clock corrections remain possible sources of error. Both scales recover the size of the lunar effect. Their difference alone exceeds the expected horizontal parallax of Mars.
 
 ## Towneley and Derby in 1672
+
+In [November 1672](https://doi.org/10.1098/rstl.1672.0056) Flamsteed reported a Mars parallax under 30″ and a solar parallax at most 10″. His [later account, p. 32](https://www.e-rara.ch/download/pdf/13662665.pdf#page=31) gives 25″ for Mars. [What proportion connects the two claims?](diurnal-mars.md#what-did-flamsteed-claim)
 
 Flamsteed describes Peter Gifford’s September 18 measurements at Towneley and his own subsequent work at Derby (pp. 15–16). The three Towneley conversions for Mars–S, Mars–A and A–S imply 0.8297 to 0.8300 arcsecond per micrometer part. The third measures two stars. It supplies a check on the instrument scale.
 

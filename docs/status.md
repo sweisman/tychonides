@@ -2,13 +2,13 @@
 
 Catalog 1.4.15 contains 1,422,057 quantities. It adds [Flamsteed’s first volume](catalog-record-audits.md#flamsteeds-first-volume) and updates [Longomontanus’s tables](catalog-record-audits.md#danica-and-the-new-translation) from the new translation. The [comparison of 930 lunar and solar angles](sky-research.md#the-distance-columns) shows how the printed readings differ from the calculation and the editor’s alternatives. [Search or download the catalog](../resources/catalog/) · [What changed](../CHANGELOG.md)
 
-The [51 research questions](research-opportunities.md) now have 21 direct comparisons, 23 trials under stated assumptions and seven limits. For example, [Riccioli’s stellar table](stellar-crosswalk.md) can be tested across 1,470 entries. [His March 23 solar prediction](bologna-arguments.md) still lacks a worksheet.
+The [52 research questions](research-opportunities.md) now have 21 direct comparisons, 24 trials under stated assumptions and seven limits. For example, [Riccioli’s stellar table](stellar-crosswalk.md) can be tested across 1,470 entries. [His March 23 solar prediction](bologna-arguments.md) still lacks a worksheet.
 
 Three studies begin the [calibration of the Tychonic system](research-plan.md#calibrating-the-tychonic-system): [where the Sun’s distance came from](distance-scale.md), [what parallax of Mars the logs give without a modern ephemeris](mars-parallax-1583.md#from-the-log-alone), and [what in the theory of Mars depends on the size of the system](mars-scale-geometry.md).
 
 ## Next up
 
-**Why do the Greenwich scales disagree?** [Flamsteed’s January 1679 test](flamsteed-parallax.md) gives a difference of 36.1″ in fitted Mars parallax even for the same pointings. The [fixed-star comparison](flamsteed-parallax.md#do-the-scales-also-disagree-on-fixed-stars) finds differences of up to 36″ without any planetary motion. The Mars offsets change sign over the night. [Source review](catalog-record-audits.md#flamsteeds-first-volume)
+**Why do the Greenwich scales disagree?** On the same 30 pointings, [a common historical calculation](diurnal-mars.md) gives 21.0″ and 5.6″ for the Sun. [Flamsteed’s January 1679 test](flamsteed-parallax.md) gives a difference of 36.1″ in fitted Mars parallax even for the same pointings. The [fixed-star comparison](flamsteed-parallax.md#do-the-scales-also-disagree-on-fixed-stars) finds differences of up to 36″ without any planetary motion. The Mars offsets change sign over the night. [Source review](catalog-record-audits.md#flamsteeds-first-volume)
 
 **What do the four sessions that carry a block of 1582 and 1583 have in
 common?** Leaving out each session in turn,

@@ -80,6 +80,12 @@ The [retranslation review](catalog-record-audits.md#danica-and-the-new-translati
 
 *Historia Coelestis Britannica*, volume I (1725), translated by Scott Weisman for Ars Astronomica (2026). The [original printed volume](https://www.digitale-sammlungen.de/en/view/bsb10485039) includes earlier observations and correspondence, the Greenwich journals, instrument and refraction tables, computed places and errata. The [parallax study](flamsteed-parallax.md) gives printed pages for each comparison.
 
+The [comparison with Tycho](diurnal-mars.md) also cites Flamsteed’s
+[November 16, 1672 letter](https://doi.org/10.1098/rstl.1672.0056) and his
+[autobiographical account](https://www.e-rara.ch/download/pdf/13662665.pdf#page=31),
+printed in Francis Baily’s *An Account of the Revd. John Flamsteed* (1835),
+pp. 23, 27, 32–33 and 58. These supply historical claims alongside the volume I measurements.
+
 ## Additional observations, ephemerides and theories
 
 These works extend the observation catalog and historical comparisons after the
