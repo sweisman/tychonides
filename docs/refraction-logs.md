@@ -86,6 +86,8 @@ declination to a lift.
   at noon of March 11 the clock “was moving 3½ m slower than it should”
   (p. 133).
 
+The [historical reduction of Spica](refraction-parallax.md#six-mornings-with-spica) uses the log’s own declination and measures changes within each morning. It transfers the resulting five bands to Mars at Uraniborg and Greenwich.
+
 ## The Sun
 
 The declination measure uses 73 rows: 22 of the evening of March 3, 46 of the

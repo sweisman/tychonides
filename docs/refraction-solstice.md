@@ -50,6 +50,8 @@ the horizon, without a numerical altitude. June 12 was clearer. The ranges
 above are the observed spread of differences, and shared readings limit their
 use as independent measures of uncertainty. [Source readings](../examples/refraction-solstice-input.csv)
 
+[Vary the distance at both noon and the low sight](refraction-parallax.md#the-sun-enters-twice). At 7° the change from 10″ to 180″ of assumed solar parallax raises the inferred refraction by 62″ when both steps are repeated.
+
 ## Riccioli’s fourteen morning azimuths
 
 Riccioli asked Albert Curtz for the solstice observations Tycho had relied on.

@@ -66,6 +66,16 @@ The text also calls AC four diameters. Read literally as 16 quarters, this gives
 
 A second check uses the scales Hortensius reports for 1632. One fifth of a 5′15″ star gap gives 63″. With a solar diameter of 34′ the two projections give 2,040″ × 4/130 and 2,040″ × 6/195, both **62.77″**. The two fractions are identical after cancellation. Their agreement does not test the adopted solar diameter. [Angular scales and triangle calculations](figures/satellite-rates-geometry.csv)
 
+## Can Flamsteed’s clocks test a delay in the light?
+
+A predicted revolution and a timed disappearance of a satellite are different quantities. In [Flamsteed’s first volume](sources.md#john-flamsteed), the catalog has 263 pendulum entries and 263 corrected times for Jupiter’s satellites. Pairing by the line of the printed table gives **258** matches. Only 75 of these explicitly give hours, minutes and seconds on both sides. Forty-seven also have a date context, representing 41 contexts. We do not silently carry hours through blank places. [Clock pairs and missing fields](figures/optical/greenwich-clocks.csv) · [How to reproduce the selection](hevelius-angles.md#reproduction)
+
+For the complete pairs the median absolute difference between corrected and pendulum times is **606 seconds**. This is the size of an applied adjustment. It measures neither the remaining uncertainty nor a light delay. The numerical time fields alone do not establish the satellite, immersion or emersion, shadow or disk crossing, and revolution number for every event. A run of clock readings can describe one phenomenon.
+
+For a test, freeze the identifications from the prose and fix the time basis before comparing predictions. For one satellite and one kind of event, fit epoch plus revolution number times period. Compare it with a second prediction adding a coefficient times the changing observer–Jupiter distance in units of the mean solar distance. Over a short interval a linear change in distance is absorbed exactly by the epoch and period. Withhold observations on the other side of a reversal in the distance change. Check clock corrections separately, and give each event only one weight. A delay per unit of relative distance would still require an independent length or speed to set the physical scale.
+
+For a solar eclipse, distinguish the instant light leaves the Sun, the later instant when a ray meets the Moon and the time it would have reached the observer. The missing rays are those intercepted along their path. A single eclipse does not independently time both ends of the Sun–Earth journey. [What the eclipse clocks can measure](equation-of-time.md)
+
 ## Reproduction
 
 Run `python examples/satellite_rates.py downloads/tychonides.sqlite --plot` with the [catalog](../resources/catalog/README.md). The [script](../examples/satellite_rates.py) matches the printed satellite order and authority, linking *Sim. Mario* to *Mario* and the abbreviated and full spellings of Wendelin. Unprinted quantities stay empty. See the [planetary comparisons](planetary-checks.md) and [physical size calculations](body-sizes.md).

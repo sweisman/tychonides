@@ -289,7 +289,7 @@ def vector(t, params, compound):
     return u + b - (np.conj(b) * u * u / 3 if compound else 0)
 
 
-def solve(sun, rows):
+def solve(sun, rows, *, scales=SCALES):
     jd = np.array([r["jd_ut"] for r in rows])
     t = (jd - EPOCH) / 365.25
     observed = np.exp(1j * np.array([r["degrees"] for r in rows]) * DEG)
@@ -302,7 +302,7 @@ def solve(sun, rows):
 
     summaries, values = [], []
     for compound in (False, True):
-        for scale, fixed in {**SCALES, "free": None}.items():
+        for scale, fixed in {**scales, "free": None}.items():
             if not compound and fixed:
                 continue
             # Initialize with a straight line through unwrapped XII places, in date order.

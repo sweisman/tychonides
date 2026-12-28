@@ -64,6 +64,8 @@ The [individual offsets](figures/flamsteed/offsets.csv) reach tens of arcseconds
 
 The [wider comparison](optical-scale.md) tests all 3,066 eligible fixed-star settings and holds back whole tables when predicting the differences on Mars. The [Derby micrometer and engraved diagrams](optical-scale.md#was-the-derby-instrument-different) bear on the separate 1672 claim.
 
+With the same stars, clocks and Danish planetary theory, the [correction from Tycho’s Spica measurements](refraction-parallax.md#apply-the-same-tests-to-flamsteed) gives solar fits of 35.1″ and 19.7″ across the 1679 and 1681 paired Mars settings.
+
 ## Other nights at Greenwich
 
 | Journal date | Body and stars | Screw, ″ | Diagonals, ″ | Modern reference, ″ |
@@ -80,6 +82,8 @@ The Moon offers a large signal with the same technique (pp. 274–275). For each
 ## Towneley and Derby in 1672
 
 In [November 1672](https://doi.org/10.1098/rstl.1672.0056) Flamsteed reported a Mars parallax under 30″ and a solar parallax at most 10″. His [later account, p. 32](https://www.e-rara.ch/download/pdf/13662665.pdf#page=31) gives 25″ for Mars. [What proportion connects the two claims?](diurnal-mars.md#what-did-flamsteed-claim)
+
+In the [published extract of the same letter](https://upload.wikimedia.org/wikipedia/commons/b/b4/The_Philosophical_transactions_of_the_Royal_society_of_London%2C_from_their_commencement_in_1665%2C_in_the_year_1800_%28IA_philosophicaltra02royarich%29.pdf#page=42), Flamsteed checks the comparison stars against Tycho. He reports differences of at least 5′ in stellar positions and remarks how difficult it was to aim plain sights at a faint star. Tycho himself [flagged a similar difficulty in 1583](refraction-parallax.md#the-observations-tycho-questioned). An error in a catalog position and an error in a change measured against the same star are different. A constant offset cancels in the change.
 
 Flamsteed describes Peter Gifford’s September 18 measurements at Towneley and his own subsequent work at Derby (pp. 15–16). The three Towneley conversions for Mars–S, Mars–A and A–S imply 0.8297 to 0.8300 arcsecond per micrometer part. The third measures two stars. It supplies a check on the instrument scale.
 

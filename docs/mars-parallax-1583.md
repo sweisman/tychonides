@@ -357,6 +357,12 @@ January stands at 0.48 and the lower head at 0.56.
 
 A [review of the four influential sessions](optical-scale.md#which-of-tychos-sessions-matter-together) follows the instruments, weather and clock notes in the log. Omitting the four together across all stars gives +40″ ± 41″. This measures sensitivity to the choice of sessions.
 
+The [ten refraction trials](refraction-parallax.md#can-the-mars-observations-carry-286-seconds) keep these log-based motion estimates separate from modern planetary positions. The trials include a curve built from Tycho’s own measurements of Spica.
+
+### Predict a missing session
+
+Using the same 152 distances, [predict each group from the other sessions of its star](mars-sessions.md#the-ten-nights-with-observations-on-both-sides). With Tycho’s stellar table, 38 groups have observations on both sides. The prediction errors are 183.6″ RMS on his adopted solar scale and 108.6″ at twenty times that distance, compared with 107.6″ with no parallax. These are errors in the measured separation. The near tie at the smaller shifts leaves the absolute scale unresolved.
+
 ## Beside a modern ephemeris
 
 The sections that follow take the motion of Mars from DE441 and the stars from
@@ -605,7 +611,10 @@ shoulders retain those less specific names. With one offset per star and
 night, the fits give these horizontal parallaxes. The uncertainties are
 internal standard errors and include the scatter of the readings. The log
 specifically mentions wind shaking the instrument during the January 18
-series for the armpit.
+series for the armpit. In the separate 152-reading calculation with motion
+from neighboring nights, [omitting just the four entries he questioned](refraction-parallax.md#the-observations-tycho-questioned)
+changes the result from −37.1″ ± 47.6″ to −37.6″ ± 65.4″ with his stellar
+table. All other stars from that evening remain in the fit.
 
 | Sample | Readings | Horizontal parallax |
 | --- | ---: | ---: |

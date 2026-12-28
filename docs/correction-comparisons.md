@@ -19,6 +19,8 @@ do not manufacture its underlying instrument reading. A recoverable historical
 correction can be undone as an explicit derivation; an uncertain reduction remains
 uncertain. A missing correction is distinct from an explicit zero correction.
 
+The [Uraniborg and Greenwich comparison](refraction-parallax.md) separates corrections inferred from Tycho’s individual Spica sights, the observing log’s table, the printed solar and stellar tables, later observations and modern atmospheric formulas. A correction assigned to Mars alone requires separate justification.
+
 ## Where refraction enters the studies
 
 The ten-foot armilla measured the Sun’s apparent declination while a quadrant measured its altitude. Tycho inferred how far the Sun was lifted along the vertical circle and added the downward parallax appropriate to his adopted solar distance. To go back from an observed solar altitude to a geocentric one, his reduction subtracts the tabulated refraction and adds parallax. Both operations depend on the same historical distance assumption. [Two sights at 7° worked through](refraction-solstice.md) · [Printed refraction tables](refraction-tables.md)

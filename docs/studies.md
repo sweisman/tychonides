@@ -1,10 +1,18 @@
 # Studies
 
-Browse by subject to see how the recorded observations bear on each historical question. The studies compare historical calculations and, where available, modern predictions with the same recorded quantity. Each gives the source readings and explains what the comparison can resolve. [Figures and explorers](visualizations.md) · [Observation atlas](atlas-guide.md) · [Findings and open questions](research-opportunities.md) · [Catalog](../resources/catalog/) · [Astronomical terms](plain-language.md) · [Project status](status.md)
+Browse by subject to see how the recorded observations bear on each historical question. The studies compare historical calculations and, where available, modern predictions with the same recorded quantity. Each gives the source readings and explains what the comparison can resolve. [Figures and explorers](visualizations.md) · [Observation atlas](atlas-guide.md) · [Findings and open questions](research-opportunities.md) · [Next studies and revisions](research-plan.md#next-studies-and-revisions) · [Catalog](../resources/catalog/) · [Astronomical terms](plain-language.md) · [Project status](status.md)
 
 [Mars](#mars) · [Venus and Mercury](#venus-and-mercury) · [Planetary models and distances](#planetary-models-and-distances) · [Sun](#sun) · [Moon and eclipses](#moon-and-eclipses) · [Stars](#stars) · [Comets](#comets) · [Instruments and tables](#instruments-and-tables) · [Modern observations](#modern-observations)
 
 ## Mars
+
+- **How did Tycho check the refraction affecting Mars?** Follow [two experiments with stars on March 10, 1587](march-refraction.md). Compare the proposed correction with [Hevelius’s measurements of Regulus and Spica](hevelius-angles.md#regulus-and-spica) and work through [five pairs of longitudes before and after correction](mars-scale-geometry.md#five-pairs-at-the-same-hour).
+- **Could earlier observations predict both turns in 1595?** [Leave the entire retrograde passage out of the fit](mars-apparent-motion.md#can-the-earlier-observations-predict-the-loop) and compare the dates, duration and arc.
+
+- **Why did Tycho think he could tell whether Mars came nearer than the Sun?** Compare [two quadrants on the same night](tycho-mars.md#how-tycho-judged-a-measurement) and [his conclusions of 1584 and 1588](tycho-mars.md#what-tycho-concluded-about-mars). Follow [his warning about wind and a faint star](refraction-parallax.md#the-observations-tycho-questioned) into the calculation.
+- **What would Tycho’s system predict for our cameras?** [Teach the geometry through Mars](tycho-mars.md) and compare six scales for February 2027. Use the [signed measurement](optical-baseline.md#keep-the-sign-of-the-shift) before solving for a distance.
+- **How well could Tycho repeat a measurement?** [Compare nine groups with the same clock label](mars-sessions.md), then cover a session and predict its angles. See why the stars disagree in March 1587 and [test Flamsteed’s overnight changes](mars-sessions.md#what-would-flamsteed-have-seen).
+- **Could refraction hide the displacement?** [Tycho’s 41 Spica sights and his June solar experiment](refraction-parallax.md) give checks on the corrections. Apply ten treatments to the same readings in 1582–83, [1587](refraction-parallax.md#what-changed-in-1587) and at Greenwich.
 
 - **Can a fixed star calibrate a planetary measurement?** The [Greenwich sextant study](optical-scale.md) compares 7,652 paired readings. Correcting the Mars readings by the discrepancy on fixed stars makes the two scales disagree more. Follow the [optical distance program](optical-program.md) from historical observations to a [photographic test at two sites](optical-baseline.md).
 
@@ -32,6 +40,9 @@ Browse by subject to see how the recorded observations bear on each historical q
 
 ## Planetary models and distances
 
+- **Which of Jupiter’s distances fits the angle to Aldebaran?** Test the same proportions against [two Hessian observations in 1597](jupiter-orb.md#what-did-the-hessian-observers-see-in-1597).
+
+- **Did the inner and outer planets change scale together?** Compare [five planets under four assumptions about the Sun](planet-scales.md). Test [two lengths for Jupiter and three clock rules](jupiter-orb.md#which-jupiter-distance-predicts-1596) against the longitudes of 1596.
 - **Could Jupiter’s place reveal the shape of the Sun’s orbit?** Check the distances to Markab and Aldebaran, then use six years to predict the next. [Star distances and annual displacement](jupiter-orb.md)
 - **How did Jupiter and Saturn reach opposition in the worksheets?** Follow two stars into Jupiter’s right ascension and the relative motions into an elapsed time. [The reductions](planetary-checks.md#when-did-saturn-and-jupiter-reach-opposition) · [The two motions](worksheet-figures.md) · [The parallax of the orb](planetary-checks.md#what-was-the-parallax-of-the-orb)
 - **What could the printed precision resolve?** Compare the periods with hourly motions and reconstruct a diameter from the time Jupiter took to pass a star. [Satellite rates and telescope measurements](satellite-rates.md)
@@ -69,6 +80,8 @@ Browse by subject to see how the recorded observations bear on each historical q
 - **How were eclipse times and horizons recorded?** Tycho’s lunar eclipse records test the conversion between apparent and mean solar time. Mästlin’s account of July 7, 1590 gives the heights of the eclipsed Moon and rising Sun at opposite horizons. <a id="the-equation-of-time-in-tychos-eclipses-of-the-moon"></a>[The equation of time](equation-of-time.md) · <a id="the-two-horizons-in-mästlins-eclipse"></a>[Mästlin’s two horizons](maestlin-eclipse.md)
 
 ## Stars
+
+- **Could Hevelius repeat Tycho’s stellar distances?** [Compare 446 headings in Book IV](hevelius-angles.md) and check the star names separately. Ask whether [a change of axes predicts the positions of 703 stars](precession.md#can-one-rotation-predict-other-stars) a century apart.
 
 - **Could seasonal changes in the instrument imitate annual aberration?** Check [Robert Main’s equations for γ Draconis](aberration-1859.md), trace his daily means to the Greenwich settings and [compare the seasonal coverage of 16 stars at Greenwich and Paris in 1859](observatories-1859.md).
 - **Can one observatory predict the annual changes at the other?** [Greenwich and Paris in 1859](annual-motion-1859.md) follows Spica through the clock and circle reductions and compares repeated pairs of stars before applying the stellar calibrations.

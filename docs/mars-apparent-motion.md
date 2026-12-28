@@ -92,6 +92,24 @@ baseline now places the mean Sun with the same solar model the Tychonic curve
 uses, because the Ptolemaic and Copernican constructions refer Mars to the mean
 Sun and true opposition is defined by the true Sun.
 
+## Can the earlier observations predict the loop?
+
+Tycho’s log shows when Mars turned west and returned eastward. Can we recover that passage without using a single 1595 longitude to set the orbit? Take [Longomontanus’s printed theory](longomontanus-mars.md) as directed. In the second trial adjust only its mean longitude and apogee at epoch using the 92 selected printed-hour longitudes of 1580–94. Give each date equal total weight. Keep every later row out of the fit. Published theory can itself inherit information from the later observations.
+
+| Trial | First turn | Second turn | Days westward | Westward arc | Error on 16 dates | Error on 10 timed dates |
+| --- | --- | --- | ---: | ---: | ---: | ---: |
+| Printed theory | Sept. 24 | Dec. 3 | 70.85 | 15.377° | 15.30′ | 12.57′ |
+| Adjusted on earlier years | Sept. 24 | Dec. 3 | 70.83 | 15.368° | 15.84′ | 13.08′ |
+| Omit January 24, 1585 from the adjustment | Sept. 24 | Dec. 3 | 70.83 | 15.368° | 15.79′ | 13.02′ |
+
+The third trial leaves out [both disputed determinations from one night](mars-scale-geometry.md#what-did-the-observers-disagree-about-in-1585). Fitting the remaining 90 entries changes the individual predictions in 1595 by at most **6.63″** compared with the 92-entry adjustment. This checks sensitivity to the entire date without choosing a preferred reading.
+
+The stations are calculated on Julian dates. Day zero is local midnight starting August 1. Search the daily curve through December for changes of direction, then find the extrema between adjacent days. The error columns are root mean squares of predicted minus recorded longitudes. The first uses 21 entries, taking nominal noon where the hour is open. The second uses the 12 with interpretable hours, retaining the date weights. They include calculated opposition places. See the [traces from the instruments](mars-1595-measurements.md).
+
+The widest recorded span, from September 18 to December 6, is 15.694°. It exceeds the predicted arcs by about 19′. The largest and smallest sampled values do not date the true stations. The printed theory reproduces a reversal of roughly the right extent, and adjusting the earlier epochs does little to improve it. The two constructions with the same relative vectors below necessarily predict the same reversal.
+
+[Predictions for every entry](figures/optical/loop-1595.csv) · [Station times and fitted angles](figures/optical/loop-stations.csv) · [Reproduce without a modern ephemeris](march-refraction.md#reproduction)
+
 ## Four ways to draw the same reversal
 
 ![Four model planes showing three dated lines of sight from Earth to Mars](figures/mars-1595-geometry.png)

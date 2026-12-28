@@ -4,7 +4,7 @@ On December 12, 1596 the observers at Hven saw an opportunity. Jupiter was almos
 
 **The star distances resolve the disagreement more readily than the orbit.** A calculation with the two stars favors the December 13 distances, as the observers concluded. In a trial with two small circles, changing the Sun’s eccentricity moves a December prediction by 25′ if Jupiter’s own circles stay fixed. Allowing those circles to be estimated anew reduces the difference between the two December 12 forecasts to 15″. In a simpler construction the two explanations give exactly the same directions.
 
-[Star distances](#which-star-gave-the-discrepant-place) · [Oppositions](#two-reductions-to-opposition) · [Annual geometry](#the-annual-displacement) · [Forecasts](#predicting-1596-from-six-earlier-years) · [Reproduction](#reproduction)
+[Star distances](#which-star-gave-the-discrepant-place) · [Oppositions](#two-reductions-to-opposition) · [Annual geometry](#the-annual-displacement) · [Forecasts](#predicting-1596-from-six-earlier-years) · [Distance and clocks](#which-jupiter-distance-predicts-1596) · [Reproduction](#reproduction)
 
 ## Which star gave the discrepant place?
 
@@ -83,7 +83,59 @@ For a translated circle, *P* = *u* + *b*. The eccentric term in *S* is a constan
 
 [Model coefficients](figures/jupiter-models.csv) · [Individual forecasts](figures/jupiter-forecasts.csv) · [Nominal clock trials](figures/jupiter-clocks.csv)
 
+## Which Jupiter distance predicts 1596?
+
+Tycho gives **3,990 Earth radii** for Jupiter’s distance from Earth. A [June 1593 worksheet](distance-scale.md#from-the-suns-distance-to-a-planets) uses it explicitly. But he also gives an apparent diameter of 2¾′ and a true diameter of 12/5 of Earth’s. Working his [chord calculation](body-sizes.md#the-fourteen-bodies) backward gives (12/5) / sin(165″ / 2) = **6,000.43 Earth radii**. Keep both numbers in view.
+
+Can either length stand for Jupiter’s primary radius in the two-circle experiment? This is an additional assumption. A distance from Earth and a radius about the Sun describe different segments. For comparison, take the [four mean proportions in Riccioli](planet-scales.md) in the same way. For each choice keep *k* fixed, fit the other four coefficients to 38 reductions on 27 dates in 1590–95 and predict 22 reductions on 19 dates in 1596. Give each date equal total weight. The last line estimates *k* too.
+
+These trials use Tycho’s eccentric Sun and full time table. The two error columns give root mean square differences in **longitude**, in arcminutes.
+
+| Lengths used for *k* | *k* | 1590–95 | 1596 |
+| --- | ---: | ---: | ---: |
+| 575 / 3,990 | 0.14411 | 74.08′ | 316.35′ |
+| 1,150 / 3,990 | 0.28822 | 156.11′ | 737.46′ |
+| 1,150 / 6,000.43 from the disk | 0.19165 | 8.61′ | 12.51′ |
+| Riccioli’s four alternatives | 0.19138–0.19589 | 8.66′–10.30′ | 14.20′–18.88′ |
+| Estimated from 1590–95 | 0.19220 | 8.56′ | 9.23′ |
+
+**The proportion from the disk comes close to the one inferred from motion.** On the 1,150 scale the fitted ratio gives 1,150 / 0.19220482 ≈ **5,983** Earth radii. The angular diameter required for a body 12/5 the size of Earth at that distance would be **165.5″**. At 3,990 the same body would have to span **248.1″**. Compare both with Tycho’s approximate **165″**.
+
+The decimals in 6,000.43 show the calculation’s arithmetic. Allow the apparent diameter to change by just 7.5″ either way, half a quarter minute. Keeping 12/5 fixed gives distances from **5,740 to 6,286**. This illustrates sensitivity. Tycho also gave the size ratio as approximate, so the interval cannot be read as measured uncertainty.
+
+We already knew the fitted ratio when we made this comparison. The test is retrospective and depends on the assumed path. It gives no reason to change the printed 3,990. Multiplying every orbital length by twenty leaves *k* and every predicted longitude unchanged. To determine the scale we would need an independent length, such as a terrestrial baseline for parallax.
+
+### How much does Tycho’s equation of time change it?
+
+Try three readings of the clock. Take the labels as even time, subtract [Tycho’s signed full equation](equation-of-time.md#the-table), or apply his [obliquity table](equation-of-time.md#tychos-second-table-and-longomontanuss-rule). He discusses the latter for the Moon. Its use here is experimental. Apply the same clock rule to the equinoxes that set the solar epoch. At each Jupiter sight, update the Sun’s longitude and the time correction four times. Use those same times for both solar paths.
+
+For the disk proportion and eccentric Sun the errors in 1596 are **12.510′, 12.507′ and 12.549′**, respectively. Across all eight choices of *k* and both paths, the largest range between clocks for any one case is about **0.119′** (7.1″). The choice of hour for entries without a recorded time matters more. Neither clock effect explains the gap between the two Jupiter lengths.
+
+[All 48 trials](figures/optical/jupiter-scales.csv) · [Calculation with historical clocks](../examples/jupiter_scales.py)
+
+## What did the Hessian observers see in 1597?
+
+Use the two-circle fits above unchanged. The [Hessian reports](planetary-checks.md#which-observations-reappear-in-riccioli) give distances **to Aldebaran**, so a longitude alone needs one more step. First allow Jupiter to have any latitude. For Aldebaran at latitude β and a longitude difference Δ, the least possible separation on Jupiter’s meridian is arcsin(|cos β sin Δ|) for these longitudes. Next use the latitude from [Longomontanus’s Jupiter tables](longomontanus-planets.md) to predict the whole angle. Use Tycho’s Aldebaran (Taurus 14 in the catalog crosswalk) with 3 × 51″ removed from its 1600 longitude.
+
+On September 13 Snellius reports 13°02′ and 13°02½′. October 2 gives 13°05′. The table gives **predicted minus recorded separation in arcminutes**, using the first September reading. The second makes every September difference 0.5′ smaller. Riccioli’s report supplies no additional observation here.
+
+| Longitude used with Danish latitude | Sept. 13 | Oct. 2 |
+| --- | ---: | ---: |
+| 575 / 3,990 | −465.9′ | −459.6′ |
+| 1,150 / 3,990 | +1,667.3′ | +1,823.6′ |
+| 1,150 / 6,000.43 | −35.4′ | −36.5′ |
+| Proportion fitted in 1590–95 | −26.1′ | −26.7′ |
+| Danish longitude as well | −15.0′ | −8.0′ |
+
+The **1,150 / 3,990** experiment fails even the minimum-angle test. No latitude brings its longitude within the measured separation. The disk proportion again does much better but misses by more than half a degree. This tests the use of the length as a primary radius, with the other orbital choices held to their earlier fits. It supplies no absolute distance.
+
+The nominal calculation reads September 13 at 2h45m after midnight and October 2 at 1h14m before noon as Julian local labels in the forecast clock convention. The exact site and day assignments remain open. The [full calculation](figures/optical/jupiter-1597.csv) also shifts the day by −11, −10, −1 and +1, covering an earlier calendar conversion and adjacent labels. Every trial with 1,150 / 3,990 still exceeds the observed separation by over 1,500′ even at minimum. No site correction, refraction or diurnal parallax has been inferred for these settings. [Reproduce the 1597 trials](march-refraction.md#reproduction)
+
 ## Reproduction
+
+```sh
+python examples/jupiter_scales.py docs/figures/optical/jupiter-scales.csv
+```
 
 Use the [worksheet coordinates](../examples/jupiter-worksheets.csv) from XII, p. 43 and XIII, pp. 33–43 with the [calculation](../examples/jupiter_orb.py). Colons separate degrees, minutes and seconds. The hours are approximate local times from midnight on the Julian date, including representative times within observing runs. They locate the forecasts in time. The March elapsed-time calculation uses the stated fractions of an hour. The [tests](../tests/test_jupiter_orb.py) change the entire 1596 sample and check that the fitted elements stay fixed.
 

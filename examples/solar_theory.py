@@ -261,16 +261,16 @@ def element_rows(basis, year, lengths):
 class Model:
     """An eccentric with Tycho's adopted elements, anchored on the printed equinoxes."""
 
-    def __init__(self, items, equinoxes):
+    def __init__(self, items, equinoxes, *, instant=printed_instant):
         self.apogee = np.deg2rad(number(items["apogee from 15 Taurus"]))
         self.eccentricity = number(items["adopted eccentricity"]) / 100000
         self.rate = 2 * np.pi / (number(items["tropical year"]) / 86400)
-        self.start = printed_instant(equinoxes[0])
+        self.start = instant(equinoxes[0])
         gaps = []
         for row in equinoxes:
             seen = np.deg2rad(TARGETS[row["item"]]) - self.apogee
             mean = self.apogee + seen + np.arcsin(self.eccentricity * np.sin(seen))
-            elapsed = printed_instant(row) - self.start
+            elapsed = instant(row) - self.start
             gaps.append(mm.wrapped(np.rad2deg(mean - self.rate * elapsed)))
         self.mean_at_start = np.deg2rad(float(np.mean(gaps)))
         self.anchor_spread_arcmin = float(np.ptp(gaps) * 60)

@@ -280,6 +280,8 @@ at about 15,800. Saturn at its greatest apogee is about 18,500, and the sphere
 of the fixed stars follows at 19,000. Tycho’s own Mars at 1,745 is 0.38 of
 al-Battani’s figure.
 
+A [comparison across five planets](planet-scales.md) divides out the change in solar distance in four of Riccioli’s columns. Jupiter stands out. The worksheet’s 3,990 and the 6,000 implied by Tycho’s disk figures lead to [different predictions for 1596](jupiter-orb.md#which-jupiter-distance-predicts-1596) if used as primary radii. The observations test that extra assumption.
+
 ### The same proportion on three scales
 
 The horizontal parallax of Mars on December 26, 1582 follows from the

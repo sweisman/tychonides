@@ -54,6 +54,34 @@ def plate(pixels, directions, center, axis):
     return ray, float(np.sqrt(np.mean(np.square(residuals))))
 
 
+def signed_pair(sites, rays):
+    """First-order angular displacement parallel and perpendicular to a two-site baseline."""
+    sites = np.asarray(sites, dtype=float)
+    rays = unit(rays)
+    if sites.shape != (2, 3) or rays.shape != (2, 3) or not np.isfinite(sites).all():
+        raise ValueError("Use exactly two sites and two directions")
+    if rays[0] @ rays[1] <= 0:
+        raise ValueError("Directions must share a field")
+    center = unit(rays[0] + rays[1])
+    chord = sites[1] - sites[0]
+    projected = chord - (chord @ center) * center
+    length = np.linalg.norm(projected)
+    if length < 1e-10:
+        raise ValueError("No transverse baseline")
+    tangent = projected / length
+    delta = rays[0] - rays[1]
+    # Convert the chord on the unit sphere to its angle. Keep zero and either sign.
+    angle = 2 * np.arctan2(np.linalg.norm(delta), np.linalg.norm(rays[0] + rays[1]))
+    shift = delta * (ARC / np.sinc(angle / (2 * np.pi)))
+    along = shift @ tangent
+    return dict(
+        projected=length,
+        along=along,
+        cross=shift @ np.cross(center, tangent),
+        parallax=along / length,
+    )
+
+
 def intersect(sites, rays):
     """Solve all line projections by SVD. A physical solution is forward on every ray."""
     sites = np.asarray(sites, dtype=float)
@@ -148,11 +176,12 @@ def reduce_groups(file, kind):
         def columns(names, rows=rows):
             return np.array([[float(r[k]) for k in names.split()] for r in rows])
 
-        if kind == "sites":
+        if kind in ("sites", "pair"):
             if len({r["epoch"] for r in rows}) != 1 or not rows[0]["epoch"].strip():
                 raise ValueError("Use one synchronized epoch per group")
-            result = intersect(columns("x y z"), columns("dx dy dz"))
-            result.pop("point")
+            solve = signed_pair if kind == "pair" else intersect
+            result = solve(columns("x y z"), columns("dx dy dz"))
+            result.pop("point", None)
         else:
             result = single(*columns("hour factor angle").T)
         yield dict(group=group, **result)
@@ -164,13 +193,14 @@ if __name__ == "__main__":
     mode = p.add_mutually_exclusive_group(required=True)
     mode.add_argument("--synthetic", action="store_true")
     mode.add_argument("--sites", type=Path)
+    mode.add_argument("--pair", type=Path)
     mode.add_argument("--single", type=Path)
     args = p.parse_args()
-    rows = list(
-        trials()
-        if args.synthetic
-        else reduce_groups(args.sites or args.single, "sites" if args.sites else "single")
-    )
+    if args.synthetic:
+        rows = list(trials())
+    else:
+        kind = next(k for k in ("pair", "sites", "single") if getattr(args, k))
+        rows = list(reduce_groups(getattr(args, kind), kind))
     if not rows:
         p.error("No groups found")
     args.output.parent.mkdir(parents=True, exist_ok=True)

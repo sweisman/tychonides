@@ -67,6 +67,12 @@ distances the estimator gives [−37″ for 1582–83](mars-parallax-1583.md#fro
 with a session error of 48″, and [127″ for 1587](mars-parallax-1587.md#from-the-log-alone)
 with a session error of 1,230″. [Trial file](figures/mars-parallax-log-trial.csv)
 
+The 60″ and 30″ errors are assumptions in the simulation. In [nine groups
+with the same star and recorded time](mars-sessions.md#how-closely-could-he-repeat-a-sight),
+the median range is 30″ and the largest is 300″. Ranges within a group
+cannot measure a common shift of the whole session. [Predicting omitted
+sessions](mars-sessions.md) checks how errors carry over between nights.
+
 ## Where the records give a correction only
 
 The June 1593 Jupiter reduction at 11° altitude starts from 3,415 Earth radii and gives a 59″ altitude correction. The March 1599 Saturn example starts from 9,400 Earth radii and gives about 18″ in altitude at the recorded meridian height. The modern altitude shifts for those same geometries are 2.1″ and 0.8″. The March 1589 Mercury reductions add a 3′ declination correction at about 5° altitude. In these worked examples a distance or correction is already an input. An isolated altitude with an unknown zero leaves one equation for both the zero and the parallax. A recovery percentage would require an independently calibrated reading or repeated comparable observations with a changing projection. The 1582 daytime and nighttime Venus reductions likewise use different reference objects to carry the stellar zero point. [Jupiter and Saturn reductions](planetary-parallax-comparisons.md#what-the-outer-planet-records-contain) · [Mercury and the 1582 Venus reductions](mercury-venus-parallax.md#reproducing-the-historical-corrections)

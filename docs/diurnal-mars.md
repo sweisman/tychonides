@@ -1,6 +1,6 @@
 # Measuring Mars by diurnal parallax, from Tycho to Flamsteed, 1582–1681
 
-Could Mars come closer to Earth than the Sun? Tycho watched Mars against the same stars at different hours to find out. Almost a century later, John Flamsteed used the same change of viewpoint to ask how far away the Sun was. If we give Tycho the benefit of Flamsteed’s later table of atmospheric refraction, how much can his own observations tell us?
+Could Mars come closer to Earth than the Sun? Tycho watched Mars against the same stars at different hours to find out. Almost a century later, John Flamsteed used the same change of viewpoint to ask how far away the Sun was. How does the answer change when we use Tycho’s measurements of refraction, his printed table or Flamsteed’s later one?
 
 **Tycho’s readings can distinguish a shift of several arcminutes from a small one. They do not give a stable distance on the smaller scale.** At Greenwich, even the choice of which scale to read on the same sextant changes the inferred solar parallax from 21.0″ to 5.6″. Those are new calculations from the observations. Flamsteed’s own claim concerned another night at Derby.
 
@@ -26,9 +26,9 @@ Here the Sun goes around Earth and Mars goes around the Sun in the geometry of t
 
 ## Why did Tycho expect a clear answer?
 
-Tycho’s [December 26, 1582 worksheet](mars-parallax-worksheets.md#december-2627-1582) put Mars at 0.6313 of the mean Sun distance. Using 1,142 Earth radii for the Sun placed Mars at 721. The predicted horizontal parallax was about **286″ for Mars against 181″ for the Sun**. Tycho claimed to read some angles to 15″ or 30″. A difference of 105″ looked accessible. Keep exactly his proportion and try a solar parallax of 8.79″. The expected Mars parallax becomes 13.9″ and the difference only **5.1″**, before projection onto a particular star distance. [How the adopted scale enters](distance-scale.md#the-same-proportion-on-three-scales)
+Tycho’s [December 26, 1582 worksheet](mars-parallax-worksheets.md#december-2627-1582) put Mars at 0.6313 of the mean Sun distance. Using 1,142 Earth radii for the Sun placed Mars at 721. The predicted horizontal parallax was about **286″ for Mars against 181″ for the Sun**. In his 1588 letter to Peucer, Tycho credited his instruments with measurements to 15″ or 30″ (*Opera Omnia* VII, p. 129). A difference of 105″ looked accessible. [His instrument checks](tycho-mars.md#how-tycho-judged-a-measurement) show how he judged individual sights. Keep exactly his proportion and try a solar parallax of 8.79″. The expected Mars parallax becomes 13.9″ and the difference only **5.1″**, before projection onto a particular star distance. [How the adopted scale enters](distance-scale.md#the-same-proportion-on-three-scales)
 
-Tycho’s conclusion changed. In 1584 he placed Mars beyond the Sun even at opposition. In 1588 he placed it nearer, as both his own system and Copernicus’s allowed. [Ann Blair compares the letters on pp. 365–366](https://dash.harvard.edu/server/api/core/bitstreams/7312037c-7b4b-6bd4-e053-0100007fdf3b/content#page=12). Historians have suggested several reasons, including the treatment of [refraction in 1587](https://astronomy.edwardworthlibrary.ie/astronomy-and-astronomers/the-brahe-system/). The surviving readings let us test sensitivity to that correction. They cannot establish why he changed his mind.
+Tycho’s conclusion changed. In 1584 he placed Mars beyond the Sun even at opposition. In 1588 he placed it nearer, as both his own system and Copernicus’s allowed. [Ann Blair compares the letters on pp. 365–366](https://dash.harvard.edu/server/api/core/bitstreams/7312037c-7b4b-6bd4-e053-0100007fdf3b/content#page=12). Historians have suggested several reasons, including the treatment of [refraction in 1587](https://astronomy.edwardworthlibrary.ie/astronomy-and-astronomers/the-brahe-system/). In a [new calculation of the 1587 observations](refraction-parallax.md#what-changed-in-1587), giving Mars extra refraction reverses which trial fits better. The session uncertainty is larger than the difference between trials. The calculation cannot establish why he changed his mind.
 
 There is a check that needs no tabulated motion for Mars. Estimate its motion from neighboring nights in Tycho’s own log. [The 152 distances of 1582–83](mars-parallax-1583.md#from-the-log-alone) then give a **Mars** parallax of −37″ with a 48″ session error. This is a separate selection and quantity from the solar estimates below.
 
@@ -50,6 +50,10 @@ The table gives **fitted solar horizontal parallax** in arcseconds. Each column 
 Flamsteed favored short arcs and stars for which refraction would largely cancel. Even so, the later table changes each Greenwich fit by about **21″** compared with Tycho’s. Changing the least radius of the annual orb from the value Longomontanus directs to the one he derives moves these four fits by only **1.5″ to 1.9″** with Flamsteed’s table. This tests two variants of one planetary theory. It cannot measure the full error in Mars’s motion.
 
 The choice of nights matters too. With Flamsteed’s table the 1582–83 result moves from −22.6″ to +20.5″ if January 18 is left out. In 1587, the two nights separately imply −206.0″ and +26.7″. Adding the [eleven screw readings of December 1676](figures/diurnal-mars.html?sample=all) moves Greenwich’s screw fit from 21.0″ to 32.1″. That night lacks matching diagonals. [Leave out each night in turn](figures/diurnal-mars-omissions.csv)
+
+The [extended refraction test](refraction-parallax.md#apply-the-same-tests-to-flamsteed) also uses Tycho’s original Spica observations and the log’s separate table, then tries assigning different corrections to the planet and the stars.
+
+The [six Greenwich changes on each scale](mars-sessions.md#what-would-flamsteed-have-seen) also allow a direct prediction without fitting a parallax. With Flamsteed’s refraction rule, the screw gives 204.4″ RMS error at 1,150 Earth radii for the Sun and 19.5″ at 23,000. The diagonals give 225.4″ and 26.8″. The test depends on the motion in the Danish tables. Both readings share the same pointings.
 
 ## Could the more distant observations be mistaken?
 

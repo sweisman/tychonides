@@ -46,6 +46,8 @@ parallax. Both are taken from the mean for the same star on the same night. A
 parallax puts the points on a line through the center whose slope is the
 parallax.
 
+[Using Tycho’s measured bending of starlight](refraction-parallax.md#what-changed-in-1587) gives +79″ with a 586″ session error for the same 31 distances. The larger trial of 302″ fits better than 25″ when Mars alone receives half or all of the solar table’s excess over the stellar one. The log leaves the treatment of the two rays open.
+
 The [comparison with Flamsteed](diurnal-mars.md) tests four of these five star intervals with a later refraction table. The second Regulus session crosses midnight and falls outside that comparison.
 
 ## Main results
@@ -87,6 +89,8 @@ The [comparison with Flamsteed](diurnal-mars.md) tests four of these five star i
   gives 22″ ± 41″.
 
 ## From the log alone
+
+The log also records [two experiments to find the refraction of Mars](march-refraction.md). Arcturus reached the height Mars had occupied earlier. Spica and Regulus supplied an angle the observers proposed correcting. The reconstruction follows these checks separately so that the reader can distinguish what they proposed from the atmospheric assumptions used below.
 
 The method and its rules are those of the
 [campaign of 1582 and 1583](mars-parallax-1583.md#from-the-log-alone), fixed
@@ -131,6 +135,10 @@ trial sky and Tycho’s table in the fit, a parallax of zero comes back as
 48″. With reading errors of 60″ and session errors of 30″ the estimate
 scatters by 53″, and a parallax of 148″ is detected in 80 percent of trials.
 [Trial file](figures/mars-parallax-log-trial.csv)
+
+### What does each star contribute?
+
+[Withhold one session at a time](mars-sessions.md#why-the-answer-changes-in-1587). The three predictions between known dates reduce to two independent differences after estimating motion. Regulus and Arcturus favor opposite distances with Tycho’s stellar table. Correcting for the unequal sensitivity of the predictions to reading errors makes the comparison depend on whether we use that table or his own Spica observations.
 
 ## Beside a modern ephemeris
 

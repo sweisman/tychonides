@@ -59,6 +59,8 @@ The *Nautical Almanac* also supplies a combined solar correction. A navigator si
 
 There are also direct modern measurements. In Barbados, observers photographed 14 sunsets over a sea horizon, measured the Sun’s upper limb and the horizon, and estimated variation at 14 apparent altitudes from 0.01° to 4.5°. The authors discuss the measurement uncertainty above 2°. The series measures the Sun alone and ends below the 10° comparison. [Sampson et al., *Applied Optics* (2008)](https://opg.optica.org/ao/abstract.cfm?uri=ao-47-34-H91)
 
+[Compare the printed corrections with the original Spica sights and the Mars observations](refraction-parallax.md). The [lunar horizon row](refraction-parallax.md#what-did-newton-actually-correct) also allows a check on Newton’s description of Tycho’s table.
+
 ## Tycho’s tables in the later books
 
 Longomontanus prints 46 solar, 46 lunar, and 21 stellar entries on p. 285.

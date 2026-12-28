@@ -25,7 +25,7 @@ one. The left panel is the proportion. The right panel is the size.
 ## Main results
 
 - **Multiplying every length by one number leaves the place of Mars where it
-  was.** At 111 dated instants, the theory’s lengths were multiplied by 1,142,
+  was.** At 111 dated entries, the theory’s lengths were multiplied by 1,142,
   1,150, 1,288, and 23,455. The longitude and latitude of Mars from the
   Earth’s center change by less than a billionth of an arcsecond, which is
   the rounding of the arithmetic.
@@ -218,11 +218,49 @@ the hour angle would show the same way. Most of the difference between the
 theory and the log, about 9′, does not move with the correction.
 [Split file](figures/mars-scale-geometry-split.csv)
 
+## Which corrections are written down?
+
+Tycho’s observers sometimes wrote down two longitudes for a single hour. We can ask which adjustments stand between them without adopting any planetary distance. Start with the [111 timed longitudes](figures/optical/mars-audit.csv) on 82 dates. The catalog identifies 104 as reductions and seven as adopted values. Every one has an epoch on its group. In 68 the quantity also identifies that very epoch, in 42 there is no separate link and on December 19, 1593 two identifiers give the same 6h20m.
+
+For each longitude look for a Mars correction with the same date context. There are 24 such longitudes, of which 15 share a nonempty event identifier with a correction. The audit checks those 24 against the worksheets and includes six more from the [1595 measurement study](mars-1595-measurements.md). Two further entries on January 24, 1585 record a disagreement. That brings the review to **32 of 111**. Of the 79 still unclassified as to correction, 29 occur on dates with more than one place. Only ten of the 111 share a date identifier with a catalog entry labeled as a measured Mars separation. A missing link says nothing about whether a sight was taken.
+
+### What did the observers disagree about in 1585?
+
+Two reductions on [January 24, 1585, X, p. 387](https://archive.org/details/operaomniaedidit10brahuoft/page/n428/mode/1up) share a clock identifier in the catalog. The printed page shows why counting them as two independent sights at the same instant would be unsafe.
+
+- The later annotation following the armillary comparisons with Aldebaran assumes that star’s right ascension of 63°02′40″ and gives Mars at 23°58′24″ Leo.
+- The writer says this disagrees with the comparison through Regulus at **7¼ hours**, for which the expected place is 24°04′30″ Leo. The difference is **6′06″**. That clock explicitly describes the Regulus observation. Its use as the epoch of the Aldebaran calculation is uncertain.
+- A separate marginal note gives 24°07′34″ Leo with Regulus placed at 24°03′28″. Keep this third value distinct from the expectation in the later annotation.
+
+Nothing in that subtraction specifies a parallax correction. The printed **7¼** is retained in the original trial. [Omitting both rows](mars-apparent-motion.md#can-the-earlier-observations-predict-the-loop) tests how far that assumption affects the forecast.
+
+The same page gives a particularly useful check on the observer’s care. From 7h36m to 4h12m after midnight the distance from the lowest star in Leo’s neck falls from 2°04⅓′ to 1°54¾′. That is **9′35″ in 8h36m**. The note in manuscript V gives 9½′, conditional on the same instrument having been used. The observers also warn of severe shaking in the weather after the preceding series with the lower head of Gemini. Keep the warning attached to that series. The change in the angle to the neck star includes Mars’s motion as well as any atmospheric or parallactic shift.
+
+### Five pairs at the same hour
+
+In these five pairs the worksheet identifies a direction of change and both longitudes survive. Each row represents one calculation. The final two columns give **Danish theory minus recorded longitude**, in arcminutes, before and after the step. No adjustment is fitted to these five pairs.
+
+| Date | Kind of addition | Stated | Change between places | Before | After |
+| --- | --- | ---: | ---: | ---: | ---: |
+| [Dec. 10, 1593](https://books.arsastronomica.com/Tycho_Brahe_Thesaurus_Observationum_Tomus_Tertius.pdf#page=814) | Parallax | 60″ | 60″ | +11.79′ | +10.79′ |
+| [Dec. 13, 1593](https://books.arsastronomica.com/Tycho_Brahe_Thesaurus_Observationum_Tomus_Tertius.pdf#page=816) | Parallax | 70″ | 70″ | +13.13′ | +11.97′ |
+| [Nov. 29, 1594](https://books.arsastronomica.com/Tycho_Brahe_Thesaurus_Observationum_Tomus_Tertius.pdf#page=949) | Refraction and parallax | 315″ | 315″ | +5.46′ | +0.21′ |
+| [Dec. 10, 1594](https://books.arsastronomica.com/Tycho_Brahe_Thesaurus_Observationum_Tomus_Tertius.pdf#page=950) | Refraction and parallax | 143″ | 146″ | +6.01′ | +3.58′ |
+| [Oct. 27, 1595](mars-1595-measurements.md) | Parallax | 60″ | 60″ | −12.01′ | −13.01′ |
+
+On November 29 the worksheet gives 9′30″ for refraction and 1′50″ for parallax at 5°30′ altitude. Their difference **7′40″ in altitude** becomes **5′15″ added in longitude** and 6′ subtracted in latitude. An earlier calculation had already added a correction to a distance from Spica. The observers judged this night less certain than December 10.
+
+On December 10 they explicitly instruct the reader to take **stellar refraction** at 8½° and subtract the mean parallax of the Sun. The numerical steps give 6′30″ less 1′30″, leaving 5′ in altitude. Adding the resulting 2′23″ in longitude to 26°02′34″ Scorpio gives 26°04′57″. The final place is printed to the minute, 26°05′. The 3″ difference is consistent with rounding. The instruction and the number used both deserve to be preserved. Neither converts the subtraction into a measurement of solar parallax.
+
+The two terms really do appear combined in this procedure. A given remainder can be produced by increasing both by the same amount. An independent stellar check such as [the March 1587 experiment](march-refraction.md) is consequently important. Agreement with a planetary table cannot identify the two terms separately.
+
+On [December 19, 1593](https://books.arsastronomica.com/Tycho_Brahe_Thesaurus_Observationum_Tomus_Tertius.pdf#page=818) the worksheet changes the time as well. In [December 1597](https://books.arsastronomica.com/Tycho_Brahe_Thesaurus_Observationum_Tomus_Quartus.pdf#page=405) a nearby parallax applies to latitude. Neither supplies another same-hour pair of longitudes.
+
+[Five differences and source IDs](figures/optical/mars-steps.csv) · [Reproduction](hevelius-angles.md#reproduction) for the audit and [historical calculation](march-refraction.md#reproduction) for the comparisons. No radar or modern planetary ephemeris enters this section.
+
 ## Limits
 
-- **Which longitudes were corrected.** The catalog marks a parallax in three
-  reductions. For the others the cases bracket the possibilities and the
-  share in the last table is an average over rows.
+- **Which longitudes were corrected.** The [worksheet audit](#which-corrections-are-written-down) distinguishes explicit additions, mixed terms and changes of epoch. For the 79 unclassified rows the trials bracket different assumptions. The fitted share is an average over rows.
 - **The theory supplies the geometry.** The altitude of Mars and its parallax
   factor come from Longomontanus’s places of Mars and the Sun, which stand
   about 9′ from the log.

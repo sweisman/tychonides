@@ -4,7 +4,7 @@ Tycho asked whether Mars could come closer than the Sun. Flamsteed tried to use 
 
 **Evidence rule.** This program excludes radar observations and radar-calibrated planetary ephemerides, including indirect use as a calibration, prior, reference distance or test of accuracy. An older study may contain a separate modern comparison. Only the explicitly identified historical or observation-only portion enters here. Record the measurement first, then the correction, the estimated motion, the geometrical projection and any ratio used to infer a solar distance. A mathematical change of coordinates alone cannot test the physical cause of the motion.
 
-[New optical comparisons](optical-scale.md) · [Photographic protocol and simulator](optical-baseline.md) · [Research milestones](research-plan.md#calibrating-the-tychonic-system)
+[Tycho’s system and predictions](tycho-mars.md) · [Refraction tests](refraction-parallax.md) · [New optical comparisons](optical-scale.md) · [Photographic protocol and simulator](optical-baseline.md) · [Next studies and revisions](research-plan.md#next-studies-and-revisions)
 
 The 54 entries below track 12 results, 19 trials, eight leads and 15 open tasks. Their numbering is local to this program. A **result** answers the stated test within its limits. A **trial** depends on a specified choice. A **lead** locates evidence still to be reduced. An **open** item names a missing observation, source or calculation. A source link by itself does not certify a transcription or an independent distance.
 
@@ -13,12 +13,12 @@ The 54 entries below track 12 results, 19 trials, eight leads and 15 open tasks.
 | No. | Test | Evidence and remaining work |
 | ---: | --- | --- |
 | 1 | Weight of the moving arm | **Trial.** [Three tilt rules](optical-scale.md#does-tilt-predict-the-discrepancy) increase error on both withheld nights. Seek recorded orientation. |
-| 2 | Wear | **Open.** The [printed headings](optical-scale.md#a-problem-with-year-headings) resolve 237 unexpectedly early date labels. Check the later dates and match the same divisions and orientation before estimating a trend. |
+| 2 | Wear | **Open.** The [printed headings](optical-scale.md#a-problem-with-year-headings) resolve 237 unexpectedly early date labels. A [prediction from earlier years](optical-scale.md#can-the-previous-years-predict-the-next-setting) worsens agreement on Mars. Verify later headings, divisions and orientation before estimating a trend. |
 | 3 | Backlash | **Open.** Need the final direction of approach to each setting. Successive angles alone do not supply it. |
 | 4 | Diagonal divisions | **Trial.** [Degree bands](optical-scale.md#can-the-fixed-stars-calibrate-the-planet-readings) test relative error. Fine marks require repeated measurements and an independent angle. |
 | 5 | Fixed stars | **Result.** 3,066 printed pairs. The correction improves held-out star comparisons but worsens Mars. |
 | 6 | Evening and morning | **Result.** [Three reviewed nights](optical-scale.md#what-changes-through-the-night) give changes of +54″, +42″ and −9″ in the median gap. |
-| 7 | Atmosphere | **Trial.** [Four refraction rules](diurnal-mars.md#reading-both-campaigns-the-same-way) alter the fit. A temperature dependence needs dated measurements at the instrument. |
+| 7 | Atmosphere | **Trial.** [Six overnight changes](mars-sessions.md#what-would-flamsteed-have-seen) favor the longer distance on both scales using Flamsteed’s table. Transferring the solar excess to Mars reverses the comparison and leaves large errors. A temperature dependence needs measurements at the instrument. |
 | 8 | Moon | **Result.** The paired gap changes by 42″. An independent lunar displacement still needs the Moon’s motion from nearby observations. |
 | 9 | Observers | **Open.** The January attribution is joint. Seek a log naming the reader of each scale. |
 
@@ -28,7 +28,7 @@ The 54 entries below track 12 results, 19 trials, eight leads and 15 open tasks.
 | ---: | --- | --- |
 | 10 | Derby stars | **Result.** [Figures 30 and 31](optical-scale.md#what-the-diagrams-resolve) differ in the letter attached to the comparison star. An independent key is still missing. |
 | 11 | Micrometer scale | **Trial.** [Fifteen conversions](optical-scale.md#was-the-derby-instrument-different) separate the smaller telescope. Seek a calibration against an independently measured angle. |
-| 12 | September 1672 reduction | **Open.** The contact limb is known. Check the time interpolation, labeled triangles and Hecker’s motion against a worksheet. |
+| 12 | September 1672 reduction | **Open.** The [July letter](optical-scale.md#what-the-diagrams-resolve) gives a plan. The contact limb is known. Check the time interpolation, labeled triangles and Hecker’s motion against a worksheet. |
 | 13 | 22″, 25″ and below 30″ | **Result.** [The reconstruction, recollection and contemporary bound](optical-scale.md#what-the-diagrams-resolve) have different origins. They are not three observations. |
 | 14 | Mars to Sun | **Trial.** The Danish ratio gives 9.91″ or 11.26″ for the two point estimates. Which ratio Flamsteed used is open. |
 | 15 | Greenwich reductions | **Trial.** [Recalculate from settings](diurnal-mars.md) for 1676, 1679 and 1681. Compare with original working sheets when available. |
@@ -43,8 +43,8 @@ The 54 entries below track 12 results, 19 trials, eight leads and 15 open tasks.
 | 19 | Instrument errors | **Open.** [January](mars-parallax-1583.md#what-separates-the-stars-of-january) names an instrument on only four of 78 distances. Seek additional contemporary calibration pairs. |
 | 20 | Overnight drift | **Open.** Three stellar distances in the campaign cannot calibrate each session. Seek observations of the same stars on both sides of midnight. |
 | 21 | February 1587 | **Trial.** [Three extensions](optical-scale.md#the-missing-neighboring-night-in-1587) all give a negative fit. Retain the original daypart rule. |
-| 22 | Corrections already applied | **Open.** Trace the printed steps for the 111 dated Mars longitudes in the [geometry study](mars-scale-geometry.md). Use only documented signs and operations. |
-| 23 | Change of conclusion | **Lead.** The [1584 and 1588 letters](diurnal-mars.md#why-did-tycho-expect-a-clear-answer) establish the change. Check intermediate arguments without inferring motive from a fit. |
+| 22 | Corrections already applied | **Open.** The [111 longitudes](mars-scale-geometry.md#which-corrections-are-written-down) include five pairs with a documented change at the same hour. Trace the 79 unclassified entries to their worksheets. |
+| 23 | Change of conclusion | **Lead.** The [1584 and 1588 letters](diurnal-mars.md#why-did-tycho-expect-a-clear-answer) establish the change. The [stellar experiments and both Mars rays](march-refraction.md) show how much refraction could cancel. The final applied corrections and reasons for the change remain open. |
 | 24 | Dependence on solar size | **Result.** [The December worksheet](distance-scale.md#the-same-proportion-on-three-scales) takes the solar distance as input. Its predicted displacement cannot also determine that input independently. |
 | 25 | Comparison-star choice | **Trial.** [Short arcs and similar altitudes](optical-scale.md#do-short-arcs-and-similar-altitudes-help) leave just one interval across both campaigns. Short arcs alone still give both signs on omitting a night. |
 
@@ -58,7 +58,7 @@ The 54 entries below track 12 results, 19 trials, eight leads and 15 open tasks.
 | 29 | Distinguishable predictions | **Result.** Identical relative trajectories are degenerate for these separations. Test independent trajectories on withheld epochs. |
 | 30 | Dependencies | **Trial.** The [evidence chain](#what-establishes-the-distance) identifies each imported scale. Complete the same audit for the later campaigns before pooling. |
 | 31 | Fit motion and parallax together | **Result.** The Uraniborg refits estimate a trend for each star block and a common parallax. A single Greenwich interval cannot estimate both a free slope and parallax. |
-| 32 | Shared errors | **Trial.** Whole-session exclusions and [residual trials](optical-scale.md#how-often-would-a-small-shift-stand-out) quantify two sensitivities. A persistent systematic offset remains outside their coverage. |
+| 32 | Shared errors | **Trial.** [Predict omitted groups](mars-sessions.md) and compare [residual trials](optical-scale.md#how-often-would-a-small-shift-stand-out). The 1587 predictions contain only two independent differences after estimating motion. A persistent systematic offset remains outside their coverage. |
 | 33 | Recovery | **Trial.** The test threshold uses a separate set of null draws. A genuinely blinded observational reduction still needs independently held inputs. |
 
 ## Other observers
@@ -66,13 +66,13 @@ The 54 entries below track 12 results, 19 trials, eight leads and 15 open tasks.
 | No. | Test | Evidence and remaining work |
 | ---: | --- | --- |
 | 34 | Cassini and Richer | **Trial.** Compare the two calculations below. Trace the underlying observing days before interpreting their agreement. |
-| 35 | Hevelius | **Lead.** Trace the [557 labels for observations and letters](hevelius-parallax.md#which-claims-to-test-next). Exclude separations derived from Tycho’s catalog coordinates from the independent group. |
+| 35 | Hevelius | **Lead.** The [557 labels for observations and letters](hevelius-angles.md) yield 446 comparable headings. Trace the original settings for the named pairs and repeat the [low-altitude test](hevelius-angles.md#did-the-angle-change-as-regulus-set). |
 | 36 | Gassendi and Horrocks | **Lead.** Separate [Mercury in 1631](https://britastro.org/2016/some-historical-transits-of-mercury) and [Venus in 1639](https://skyandtelescope.org/astronomy-news/observing-news/transits-of-venus-in-history-1631-1716/). Recover timings, disk scales and any physical-size assumption. |
 | 37 | Halley | **Lead.** [The duration method](https://www.sil.si.edu/exhibitions/chasing-venus/measuring.htm) needs the difference of two durations, projected station geometry and relative angular speed. |
 | 38 | Venus transits | **Trial.** Five durations for 1769 below. [Chappe’s 1761 campaign](https://vt2004.imcce.fr/CDs/CD-VT-histoire/html_english/venus-1761-chappe.html) needs a second site and consistent contact definitions. |
 | 39 | Nineteenth-century Mars | **Lead.** [Gill at Ascension, 1877](https://academic.oup.com/mnras/article/41/6/317/1031380). Trace heliometer reversals, comparison stars and nightly motion separately. |
-| 40 | Eros | **Lead.** [Greenwich 1900–01](https://upload.wikimedia.org/wikipedia/commons/f/f6/Observations_of_the_planet_Eros_1900-1901_%28IA_observationsofpl00greerich%29.pdf#page=79) and [the 1930–31 commission report](https://www.cambridge.org/core/journals/transactions-of-the-international-astronomical-union/article/34-commission-de-la-parallaxe-solaire/4EC678C810BCA5F64BF53322F2F14AAD). Link multiple images on a plate and track shared comparison stars. |
-| 41 | Lunar controls | **Lead.** [Historical lunar and solar tables](sky-research.md#the-distance-columns) test a trigonometric conversion. A new distance requires independent directions and a baseline. |
+| 40 | Eros | **Lead.** [Greenwich 1900–01](https://upload.wikimedia.org/wikipedia/commons/f/f6/Observations_of_the_planet_Eros_1900-1901_%28IA_observationsofpl00greerich%29.pdf#page=79) and [the 1930–31 commission report](https://www.cambridge.org/core/journals/transactions-of-the-international-astronomical-union/article/34-commission-de-la-parallaxe-solaire/4EC678C810BCA5F64BF53322F2F14AAD). The [seven-plate comparison](#what-can-the-later-instruments-check) tests a change of star list. Track the stars shared between plates. |
+| 41 | Lunar controls | **Lead.** [Historical lunar and solar tables](sky-research.md#the-distance-columns) test a trigonometric conversion. The [eclipse shadow](semidiameters.md#how-sensitively-does-the-shadow-measure-solar-distance) is sensitive to the assumed lunar distance. A new distance requires independent directions and a baseline. |
 | 42 | Historical sequence | **Open.** Keep common tables and repeated publications grouped. Do not average incompatible quantities or a bound with a point estimate. |
 
 ### Paris and Cayenne in 1672
@@ -87,23 +87,33 @@ For the second, Cassini estimated motion from successive nights and compared it 
 
 Subtract the local second contact from the third at each station, allowing for midnight. [Mignard’s table 10](https://www-n.oca.eu/Mignard/Transits/Data/venus_contact.pdf#page=30) supplies just the contact times. We use none of his computed coefficients or reference parallaxes. The [durations](figures/optical/contacts.csv) range from 5h30m04 at Tahiti to 5h53m19 at Kola. Vardö and Kola differ by five seconds. The ten possible differences share five clocks and span at most four independent contrasts. The calculation removes a constant clock offset but leaves rate, contact judgment and atmosphere unresolved.
 
+How much error would erase a difference? If all four contact judgments can be displaced by up to *e* seconds in the unfavorable directions, the duration difference can change by 4*e*. Equal and opposite clock-rate errors of *r* seconds per day change the difference by *r* times the sum of the durations in days. For Vardö and Kola the thresholds are **1.25 seconds per contact** or **10.19 seconds per day per clock**. For Kola and Tahiti they are 348.75 seconds or 2,939.49 seconds per day. These thresholds describe separate extreme cases. The actual errors remain unknown. The small and large differences answer different questions until we know the projected paths. [All ten comparisons](figures/optical/contact-limits.csv) · [Reproduce](march-refraction.md#reproduction)
+
+### What can the later instruments check?
+
+The [1881 report on Gill’s Mars expedition](https://academic.oup.com/mnras/article/41/6/317/1031380) describes checking a standard distance on both sides of three other measurements in the stellar triangulation. A useful test is the difference between the two standards before applying any adjustment to Mars. A standard observed twice bounds a change between those two settings only. A drift, a reversal effect and an offset between measuring a planet’s disk and a star require different comparisons.
+
+For Greenwich, take the October 26, 1900 entry in [the Eros plate list, Table I, p. 3](https://upload.wikimedia.org/wikipedia/commons/f/f6/Observations_of_the_planet_Eros_1900-1901_%28IA_observationsofpl00greerich%29.pdf#page=99). Seven 13-inch plates, 5183–5187, 5189 and 5190, carry **26 exposures**. Each plate has two reductions in [Table X, p. 149](https://upload.wikimedia.org/wikipedia/commons/f/f6/Observations_of_the_planet_Eros_1900-1901_%28IA_observationsofpl00greerich%29.pdf#page=245). Subtract the correction from reference stars from the correction from comparison stars on the *same plate*. The common tabular position cancels. Keep all seven pairs. The Thompson plates on this date lack the matching reference-star column.
+
+Multiply the right ascension difference in seconds of time by 15 cos(52.8°) and combine it in quadrature with the declination difference in arcseconds. Switching the star list shifts the derived position by **0.038″ to 0.273″**, median **0.157″**. The two reductions share the planet image. The 26 exposures give neither 26 independent calibrations nor a fresh distance. Recover star identities and plate constants before comparing evening with morning. [Seven plate calculations](figures/optical/eros-plates.csv) · [Reproduction](march-refraction.md#reproduction). The input columns use milliseconds of time and hundredths of an arcsecond.
+
 ## Photographic experiment
 
 | No. | Test | Evidence and remaining work |
 | ---: | --- | --- |
-| 43 | February 2027 preparation | **Trial.** [Synthetic baseline comparison and observing protocol](optical-baseline.md) are ready. Actual sites, weather windows, clocks and images remain open. |
+| 43 | February 2027 preparation | **Trial.** [Conditional predictions](tycho-mars.md#what-should-two-cameras-see-in-february-2027), the [observing protocol](optical-baseline.md) and a [camera distortion test](optical-baseline.md#can-a-camera-imitate-the-expected-shift) are ready. Actual sites, weather windows, clocks and images remain open. |
 | 44 | Single site | **Trial.** Fit a smooth trend and a measured vertical projection. Reject indistinguishable columns. Await a timed sequence. |
-| 45 | Simultaneous sites | **Trial.** Intersect rays and measure their miss. Await synchronized observations. |
+| 45 | Simultaneous sites | **Trial.** Keep the [signed displacement and cross component](optical-baseline.md#keep-the-sign-of-the-shift), then intersect the rays. Await synchronized observations. |
 | 46 | Image scale | **Trial.** Check each reference star in turn against the others. Audit the origin of real star coordinates and optical distortion. |
 | 47 | Distance in Earth radii | **Open.** Exact synthetic recoveries check the solver. A physical distance requires surveyed sites and calibrated rays. |
-| 48 | Sun distance by theory | **Open.** Divide the observed Mars distance by the contemporaneous relative distance under each separately documented theory. |
+| 48 | Sun distance by theory | **Open.** The [Danish ratios](figures/optical/mars-2027.csv) are ready for a conditional conversion. Other theories need separate ratios. Await an observed Mars distance. |
 | 49 | Independent comparison | **Open.** Preserve predictions, exclusions and uncertainty estimates before comparing independent optical determinations. |
 
 ## What establishes the distance?
 
 | No. | Synthesis | Dependence to preserve |
 | ---: | --- | --- |
-| 50 | Historical distance scale | **Open.** Record date, object, observer, baseline, angular observable, adopted ratio and source of uncertainty with every estimate. |
+| 50 | Historical distance scale | **Open.** [Five planets on four scales](planet-scales.md) separate the proportions from the solar multiplier. The [1597 Jupiter angles](jupiter-orb.md#what-did-the-hessian-observers-see-in-1597) constrain proportions. Trace the observer, baseline, measurement and uncertainty behind each absolute scale. |
 | 51 | Instrument limits | **Trial.** [Greenwich checks](optical-scale.md) measure disagreement. [Uraniborg trials](optical-scale.md#how-often-would-a-small-shift-stand-out) measure sensitivity. Neither alone calibrates absolute accuracy. |
 | 52 | Circularity audit | **Trial.** Follow the paths below. Flag any input obtained from the distance being tested. |
 | 53 | Motion of Earth | **Result.** Overnight angles alone cannot separate two coordinate descriptions of identical relative motion. A broader physical comparison requires independent predictions. |

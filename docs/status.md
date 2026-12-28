@@ -8,15 +8,19 @@ Three studies begin the [calibration of the Tychonic system](research-plan.md#ca
 
 ## Next up
 
-**When did Flamsteed make the paired readings?** The [optical distance program](optical-program.md) excludes radar and radar-calibrated planetary ephemerides. A [correction from fixed stars](optical-scale.md) improves agreement on other stars but makes it worse on Mars. [Nineteen printed headings](optical-scale.md#a-problem-with-year-headings) resolve all 237 fixed-star pairs apparently predating the diagonal scale. Check the later dates and the instrument orientation before inferring wear.
+The [15 research priorities](research-plan.md#next-studies-and-revisions) link each result to the observation or source that could take it further.
 
-**Can simultaneous photographs give an independent distance?** The [four influential sessions in Tycho’s logs](optical-scale.md#which-of-tychos-sessions-matter-together) change the sign of the fit when omitted together. A [two-site photographic test](optical-baseline.md) avoids estimating overnight motion. The first requirements are surveyed sites, synchronized clocks and independent reference stars.
+**Where did a distance enter the Mars longitudes?** The most useful immediate archival check is to follow the [79 unclassified entries](mars-scale-geometry.md#which-corrections-are-written-down) into the surrounding calculations. Start with the 29 on dates with multiple places. The [January 1585 disagreement](mars-scale-geometry.md#what-did-the-observers-disagree-about-in-1585) shows why a shared clock can be misleading. The documented pairs show why a change of time or a correction in latitude can be mistaken for a shift in longitude.
 
-**Which of Tycho’s stellar distances did Hevelius repeat?** Start with the
-[observations and letters identified in Book IV](hevelius-parallax.md#which-claims-to-test-next).
-Hevelius distinguishes those sources from distances calculated using Tycho’s
-coordinates. That distinction makes an independent check possible without the
-planetary motion and clock assumptions that limit the [Mars and Venus tests](hevelius-parallax.md).
+**Can another observer check Tycho’s refraction rule?** As Regulus descended at Danzig, [four angles from Arcturus](hevelius-angles.md#did-the-angle-change-as-regulus-set) shrank by 35″ overall. Tycho’s table predicts 40″, yet the Spica measurements leave less spread across all four corrected settings. The [627 candidate pairs](hevelius-angles.md#is-there-another-timed-series) yield no second timed stellar sequence. Check other instruments and intervening lines.
+
+**How large a shift could the two sites resolve?** The [February 2027 calculations](tycho-mars.md#what-should-two-cameras-see-in-february-2027) give a large difference between Tycho’s scale and the longer trials. A rehearsal on a common star field can test orientation, clocks, image centers and [differential refraction](refraction-parallax.md) before the Mars exposures. Measure the [signed displacement of withheld stars](optical-baseline.md#keep-the-sign-of-the-shift) to establish the precision available on the actual baseline. A [simulated distortion](optical-baseline.md#can-a-camera-imitate-the-expected-shift) gives nine shifts of the same sign while the sideways check reads zero.
+
+**When did Flamsteed make the paired readings?** The [optical distance program](optical-program.md) excludes radar and radar-calibrated planetary ephemerides. A [correction from earlier years of stellar settings](optical-scale.md#can-the-previous-years-predict-the-next-setting) improves agreement on other stars but makes it worse on Mars. [Nineteen printed headings](optical-scale.md#a-problem-with-year-headings) resolve all 237 fixed-star pairs apparently predating the diagonal scale. Check the later dates and the instrument orientation before inferring wear.
+
+**What did Tycho correct in 1587?** [Regulus and Arcturus](mars-sessions.md#why-the-answer-changes-in-1587) favor opposite distances in predictions with his stellar table. The [March 10 experiments](march-refraction.md) show how the observers sought the correction. Find the final adjustment on each ray. The [1594 reductions](mars-scale-geometry.md#five-pairs-at-the-same-hour) document how refraction and parallax could enter together.
+
+**Which of Tycho’s stellar distances did Hevelius repeat?** The [Book IV comparisons](hevelius-angles.md) separate reported observations and letters from distances calculated using Tycho’s coordinates. Trace the other named pairs to original settings as for Regulus and Spica. Check for reused reductions before counting independent comparisons.
 
 **How stable were the 1859 clocks between transits?** The
 [three-star comparison](annual-motion-1859.md#what-if-the-clock-changes-between-the-stars)

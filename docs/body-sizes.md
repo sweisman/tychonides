@@ -46,12 +46,15 @@ steps are equal ratios.
   ones.** They are 2′ 10″ for Mercury against 6.7″, 3′ 15″ for Venus against
   16.7″, 1′ 40″ for Mars against 6.1″, 2′ 45″ for Jupiter against 37.0″, and
   1′ 50″ for Saturn against 16.8″.
-- **His distance of the Sun is one-twentieth of the modern one, and his
-  planets keep the proportions of their orbits.** He puts the Sun at 1,150
+- **His solar distance is about one-twentieth of the modern value.
+  The proportions for Mars and Saturn change much less.** He puts the Sun at 1,150
   semidiameters of the Earth, where the modern figure is 23,455. His Mars is
   at 1.517 times the Sun’s distance and his Saturn at 9.17 times, against
   modern mean distances of 1.524 and 9.54. His Moon is at 60 semidiameters
-  against a modern mean of 60.27.
+  against a modern mean of 60.27. [Jupiter needs separate treatment](planet-scales.md).
+  His 3,990 gives 3.47 solar distances. His disk figures imply 5.22.
+  [The longitudes of 1596](jupiter-orb.md#which-jupiter-distance-predicts-1596)
+  test what happens if either stands for the radius of Jupiter’s path.
 - **In the true sizes of the planets the two differences work against each
   other.** His Mercury is 0.375 of the Earth’s diameter against a modern
   0.383, his Mars 0.42 against 0.53, and his Venus 0.55 against 0.95. His

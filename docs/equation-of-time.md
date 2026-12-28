@@ -45,9 +45,9 @@ The list of eclipses and the table stand in the first part of the
   Universal Time.
   The longitude of Uraniborg is worth 50.8 minutes. Read as a longitude, the
   eclipses put Uraniborg at 11.6° ± 0.4° east, where it stands at 12.7°.
-- **The table has the modern shape.** Its 179 legible cells stand a constant
-  7.6 minutes above the modern equation of time, because the table takes
-  nothing off at the first point of Aries. With that constant removed the
+- **The table has the modern shape.** Its 179 legible cells average
+  7.6 minutes above the modern equation of time. The entry at the boundary
+  of Pisces and Aries is partly unreadable. With the mean removed the
   cells differ from the modern values by 0.44 minutes in the root mean square
   and by 1.0 minute at most. The table is printed to the half minute.
 - **Three rows of the list do not match an eclipse as printed.** They are
@@ -140,9 +140,16 @@ The study turns each cell into the minutes by which the Sun’s time runs ahead
 of even time. It sets beside it the modern equation of time for the Sun at the
 same place in 1590. The mean difference is 7.58 minutes. An old table of the
 equation of time has no fixed zero, because even time may be started from any
-moment. Tycho’s takes nothing off when the Sun enters Aries. The modern
-equation of time at that place is −7.6 minutes, so the whole table stands that
-much higher.
+moment. Tycho’s full table comes close to zero at the start of Aries,
+where the modern equation is −7.6 minutes.
+
+The [entry for 30° Pisces](../resources/catalog/search.html?source=brahe-progymnasmata-erara&id=assertion-sbrahe-progymnasmata-erara-f29e4f555c34a4d2740b)
+under “add” reads `[?]½` in the edition. It is excluded from the 179-cell
+comparison. When a calculation needs a value there, interpolate from one
+minute to add at 28° Pisces to zero to subtract at 2° Aries. That gives
+**−0.5 minute** in the signed convention. It leaves the printed reading open.
+[Applying both time tables to Jupiter](jupiter-orb.md#how-much-does-tychos-equation-of-time-change-it)
+tests what these clock choices do to a prediction.
 
 With the constant removed, the cells differ from the modern values by 0.44
 minutes in the root mean square. The largest difference is 1.0 minute, at the
@@ -151,6 +158,14 @@ minute, so rounding accounts for 0.14 to 0.29 minutes of that. Tycho’s
 eccentricity of the Sun is 0.03585, where the modern Sun gives 0.0338, as the
 [study of his solar theory](solar-theory.md) shows. That difference alone
 moves the equation of time by up to half a minute.
+
+## What would two successive noons tell us?
+
+A constant choice of zero disappears when we time successive crossings of the meridian. If *E* is apparent minus even time, the interval on an even clock is 24 hours **minus the change in E**. Calculate a year of intervals from January 1, 1587 using the same eccentric solar path in both trials. Iterate the time of each apparent noon four times from its label. In one trial use Tycho’s full table, and in the other use just the obliquity table as a deliberate comparison.
+
+The [365 predicted intervals](figures/optical/solar-noons.csv) depart from 24 hours by −30 to +46 seconds with the full table and −20 to +22 seconds with the second. The median absolute difference is **8.6 seconds per day**. The largest is 29.6 seconds beginning July 26. Interpolation between rounded cells produces plateaus and sharp changes in the daily differences. These fine details belong to the tables. [Reproduce the predictions](march-refraction.md#reproduction)
+
+Could Flamsteed’s clocks decide between the two? Of 457 solar rows with corrected time in [the clock comparison](figures/optical/greenwich-clocks.csv), only 49 have a date context and hours, minutes and seconds explicit on both readings. They span 20 date contexts. These columns do not identify a continuous independently rated clock running from one solar noon to the next. Resetting the clock by the Sun or using a computed equation in the correction would compromise the test. [Tycho’s actual clock checks](instrument-runs.md) show the size of the problem.
 
 ## The phases timed in the logs
 
@@ -268,9 +283,9 @@ At 15° Taurus the Sun’s longitude is 45°. With Tycho’s obliquity of 23°31
 
 The two tables can also be read at exactly the same printed argument. At
 **14° Taurus**, Tycho’s full solar table gives **11 min** to subtract and
-his obliquity table gives **9 min 54 s** to subtract. The full table uses
-its own zero at the start of Aries, so subtracting one printed entry from
-the other also retains that choice of zero. [Full solar table](figures/equation-of-time-table.csv) · [Obliquity table](figures/equation-of-time-oblique.csv)
+his obliquity table gives **9 min 54 s** to subtract. The obliquity table gives zero
+at the start of Aries. Subtracting the two entries retains any difference
+between the tables’ starting points. [Full solar table](figures/equation-of-time-table.csv) · [Obliquity table](figures/equation-of-time-oblique.csv)
 
 | Comparison | Root mean square | Largest |
 | --- | ---: | ---: |

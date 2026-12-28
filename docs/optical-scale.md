@@ -51,6 +51,20 @@ Checking every complete date label before December 1677 on the paired fixed-star
 
 The date-independent comparison above is unaffected. The dated comparison still gives the same median discrepancies for stars and Mars. Another 667 star pairs lack complete dates under the selection rule. The later date labels have not had the same systematic review. These year counts cannot establish an annual wear rate. The paired columns alone also lack a recorded direction of the final screw movement. The order of successive angles cannot establish whether the observer backed up and approached the mark again.
 
+### Can the previous years predict the next setting?
+
+For each setting with a date label, use only fixed stars from **earlier labeled years** on the same instrument in the same degree band. Take one median screw-minus-diagonal gap per date, then the median of those medians. Require three earlier dates. Subtract this prediction from the gap on the later setting. This trial retains the heading corrections above. An error in another year label can still move a setting between samples.
+
+| Target | Settings | Median absolute gap before | After | RMS before | After |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Fixed stars | 1,524 | 17″ | 16″ | 95.5″ | 94.6″ |
+| Mars | 213 | 13″ | 15.25″ | 21.3″ | 21.6″ |
+| Jupiter | 291 | 12″ | 19″ | 21.5″ | 23.8″ |
+| Saturn | 280 | 12″ | 15.1″ | 18.9″ | 23.5″ |
+| Venus | 788 | 13″ | 17.6″ | 21.3″ | 23.7″ |
+
+The stellar improvement does not carry over to these four planets, even with the years separated. Keep both readings of the instrument. Matching a degree band leaves the particular division, orientation and direction of approach uncontrolled. No annual wear rate follows from this test. [All 3,306 eligible settings, including Mercury and comets](figures/optical/greenwich-transfer.csv) · [Reproduction](march-refraction.md#reproduction)
+
 ## Does tilt predict the discrepancy?
 
 Use the two reviewed Mars nights and the same 30 pointings as the [historical distance study](diurnal-mars.md). Take directions from Tycho’s stellar catalog and Longomontanus’s tables, with the local vertical from apparent time. These give an approximate orientation of the sight lines. They do not fix the mechanical loading.
@@ -77,6 +91,8 @@ For each Derby reading, divide the converted angle by the number of parts. Predi
 The margin points to [figures 30 and 31, second Munich copy](https://www.digitale-sammlungen.de/en/view/bsb10866142?page=55). The evening triangle labels the stars *p* and *s*. The second triangle labels them *A* and *s*. The [adjacent text and numerical rows](https://www.digitale-sammlungen.de/en/view/bsb10866142?page=34) use *p* and *s* in the second series. The stellar list below distinguishes P, S and A as 27, 28 and 29. Even the evening block includes an A–s entry. The diagrams add evidence of a label conflict. They supply no unique key for changing the rows. Their drawn lengths have no role in this calculation.
 
 The [November letter](https://doi.org/10.1098/rstl.1672.0056) gives a bound below 30″ for Mars. [Flamsteed’s recollection](https://www.e-rara.ch/download/pdf/13662665.pdf#page=31) gives 25″. [Eric Forbes, pp. 126–129](https://adsabs.harvard.edu/pdf/1976JHA.....7..124F#page=3), reconstructs 22″ and attributes the motion to Hecker’s tables. His triangle uses a star separation of 32′23″. The September 28 p–s line gives 32′27″. Keep these accounts distinct until the stars, limb corrections, epochs and reductions can be traced together.
+
+A [July 27, 1672 letter to Oldenburg](https://makingscience.royalsociety.org/items/el_f1_89/letter-from-john-flamsteed-to-henry-oldenburg-dated-at-derby) identifies a plan for the September observations using Hecker and Streete. The Royal Society lists the associated figure as LBO/5/313. It predates the observations. It could help identify the intended stars, but cannot certify the September settings or the reduction ultimately used.
 
 Multiplying by the [Danish distance ratio](diurnal-mars.md#what-did-flamsteed-claim) of 0.4503 gives 9.91″ from 22″ and 11.26″ from 25″. Neither multiplication identifies Flamsteed’s actual ratio. Mistaking one scale for another or fitting the star names to the desired parallax would settle the question in advance.
 
@@ -130,6 +146,8 @@ Use the original 1582–83 clocks and fitted residuals. Give all residuals in on
 | Above threshold | 5.1% | 13.8% | 35.1% | 87.8% | 100% | 100% |
 
 [Simulation results](figures/optical/recovery.csv). These are conditional frequencies for a fixed design. Fitted residuals can understate error at influential sessions. Persistent bias, changes of the fitted trend on omission and correlations between sessions are absent. The much wider omission errors above are a reason to retain both checks.
+
+The [separate refraction study](refraction-parallax.md) tests whether a change of correction can account for the 286″ prediction. It includes Tycho’s Spica measurements and applies the same rules to Flamsteed’s observations.
 
 ## Which evidence requires a moving Earth?
 

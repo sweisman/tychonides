@@ -26,6 +26,19 @@ class Baseline(unittest.TestCase):
             with self.assertRaises(ValueError):
                 ob.intersect(sites, broken)
 
+    def test_signed_pair_and_cross_check(self):
+        sites = np.array([[-0.25, 0, 0], [0.25, 0, 0]])
+        rays = [np.array([0.25, 0, 20000]), np.array([-0.25, 0, 20000])]
+        result = ob.signed_pair(sites, rays)
+        self.assertAlmostEqual(result["projected"], 0.5)
+        self.assertAlmostEqual(result["parallax"], ob.ARC / 20000, places=6)
+        self.assertAlmostEqual(result["cross"], 0.0)
+        self.assertAlmostEqual(ob.signed_pair(sites, rays[::-1])["parallax"], -result["parallax"])
+        self.assertEqual(ob.signed_pair(sites, [rays[0]] * 2)["parallax"], 0.0)
+        self.assertAlmostEqual(ob.signed_pair(sites[::-1], rays[::-1])["along"], result["along"])
+        with self.assertRaises(ValueError):
+            ob.signed_pair([[0, 0, 0], [0, 0, 1]], rays)
+
     def test_synchronized_inputs(self):
         with tempfile.TemporaryDirectory() as temp:
             file = Path(temp) / "sites.csv"

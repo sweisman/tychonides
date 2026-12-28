@@ -37,7 +37,8 @@ The [explorer guide](explorer-guide.md) explains controls, scales and downloads.
 
 | Study and evidence | Open a figure |
 | --- | --- |
-| [Could Jupiter reveal the Sun’s eccentricity?](jupiter-orb.md) | [Positions from individual stars](figures/jupiter-stars.png) · [Solar displacement and 1596 forecasts](figures/jupiter-orb.png) |
+| [Did the planetary distances change together?](planet-scales.md) | [Four scales](figures/optical/planet-scales.csv) · [Jupiter predictions with three clocks](figures/optical/jupiter-scales.csv) |
+| [Could Jupiter reveal the Sun’s eccentricity?](jupiter-orb.md) | [Positions from individual stars](figures/jupiter-stars.png) · [Solar displacement and 1596 forecasts](figures/jupiter-orb.png) · [1597 angles](figures/optical/jupiter-1597.csv) |
 | [What could Riccioli’s tables resolve?](satellite-rates.md) | [Periods and rates](figures/satellite-rates-orbits.png) · [Disk sizes](figures/satellite-rates-disks.png) · [Jupiter’s passage](figures/satellite-rates-triangles.png) |
 | [How did planetary distances and periods compare?](planetary-checks.md) | [Mercury, Jupiter, satellites and disks](figures/planetary-checks.png) · [Source roles and the solar argument](figures/planetary-inputs.png) |
 | [How did motion determine the time of opposition?](worksheet-figures.md) | [Saturn and Jupiter](figures/worksheet-oppositions.png) |
@@ -46,7 +47,7 @@ The [explorer guide](explorer-guide.md) explains controls, scales and downloads.
 | [How did the predictions change from one opposition to another?](mars-oppositions.md) | [Computed places](figures/mars-oppositions-residuals.png) · [Printed predictions](figures/mars-oppositions-predictions.png) |
 | [How did Longomontanus place Mars?](longomontanus-mars.md) | [Original epochs](figures/longomontanus-mars.png) |
 | [What happened when one campaign was set aside?](mars-withheld.md) | [Prediction differences](figures/mars-withheld-rms.png) |
-| [What in the theory of Mars depends on the size of the system?](mars-scale-geometry.md) | [Proportion and size by author](figures/mars-scale-geometry.png) · [Fits under each correction](figures/mars-scale-geometry-fits.csv) |
+| [What in the theory of Mars depends on the size of the system?](mars-scale-geometry.md) | [Proportion and size by author](figures/mars-scale-geometry.png) · [Fits under each correction](figures/mars-scale-geometry-fits.csv) · [111 longitudes](figures/optical/mars-audit.csv) · [Five observed changes](figures/optical/mars-steps.csv) |
 | [Did Kassel and Uraniborg agree?](mars-kassel.md) | [Nightly differences](figures/mars-kassel.png) |
 | [What shift could the winter of 1582–83 reveal?](mars-parallax-1583.md) | [Star distances](figures/mars-parallax-1583.png) · [Parallax from the log alone, both campaigns](figures/mars-parallax-log.png) · [The four stars of January 16 to 19](figures/mars-parallax-log-january.png) |
 | [What did the two nights in 1587 add?](mars-parallax-1587.md) | [Star distances](figures/mars-parallax-1587.png) · [Blocks of neighboring nights](figures/mars-parallax-log-blocks.csv) |
@@ -107,6 +108,10 @@ The [explorer guide](explorer-guide.md) explains controls, scales and downloads.
 | [Can one star distinguish aberration from an annual change in the instrument zero?](aberration-1859.md) | [Two predictions for Main’s 18 groups in 1859](figures/main-1859.png) |
 | [Can Greenwich and Paris predict each other’s changes in stellar separation?](annual-motion-1859.md) | [Four estimates and prediction errors](figures/annual-motion-1859.png) · [Values and intervals](figures/annual-motion-1859.csv) |
 | [What happens to the inferred annual shift under different calibrations?](stellar-aberration.md) | [Six assumptions](figures/stellar-aberration.png) |
+| [How well do other sessions predict a missing angle?](mars-sessions.md) | [Repeated readings](figures/optical/sessions-clocks.csv) · [Prediction errors](figures/optical/sessions-errors.csv) · [Greenwich](figures/optical/sessions-greenwich.csv) · [Comparisons](figures/optical/sessions-scores.csv) |
+| [How did Tycho check the refraction of Mars?](march-refraction.md) | [Stellar experiments](figures/optical/march-controls.csv) · [Mars and both sight lines](figures/optical/march-rays.csv) |
+| [Could Hevelius reproduce Tycho’s angles?](hevelius-angles.md) | [Book IV comparisons](figures/optical/hevelius-blocks.csv) · [Regulus and Spica](figures/optical/regulus-spica.csv) · [Four settings at Danzig](figures/optical/danzig-controls.csv) · [627 candidate pairs](figures/optical/danzig-pairs.csv) |
+| [Could refraction conceal parallax?](refraction-parallax.md) | [Spica and the two Mars trials](figures/optical/air-comparison.png) · [Individual sight lines](figures/optical/air-directions.csv) · [1587 campaign](figures/optical/air-mars-1587.csv) · [Greenwich comparison](figures/optical/air-greenwich.csv) |
 | [How did Tycho allow for refraction?](refraction-tables.md) | [Three tables](figures/refraction-tables.png) |
 | [How did the observers compare the Sun with stars at similar heights?](refraction-diaries.md) | [Nine solar sights](figures/refraction-diary-comparison.png) |
 | [How much did the apparent height change near the horizon?](refraction-logs.md) | [Sun and Spica](figures/refraction-logs.png) |

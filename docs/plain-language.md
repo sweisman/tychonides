@@ -12,6 +12,13 @@ reference in every study that has them. Every account of where a planet should
 have been is measured by how far it falls from the recorded place. That holds
 for the tables of Tycho’s day and for a modern ephemeris alike.
 
+The notes matter too. When Tycho measured the same angle three times and
+got exactly the same answer, he still thought the instrument read too high.
+[How did he know?](tycho-mars.md#how-tycho-judged-a-measurement)
+Look for what he was trying to find out, which readings he trusted and
+what he concluded. A new calculation from the same entries may answer
+a different question.
+
 Three things follow from the rule.
 
 - **The modern ephemeris is tested, not trusted.** It uses none of Tycho’s
@@ -132,6 +139,12 @@ up and down.
 
 The low Sun appears higher because of refraction and lower because of parallax. Tycho used a ten-foot armilla and a quadrant to measure its apparent lift near the summer solstice. To estimate refraction he added back the drop he expected from the Sun’s distance, about 3′ at the horizon. His solar table therefore depends on that distance. At 10° the solar and stellar tables differ by 4½′. The June observations show how he made the calculation, while the finished table draws on several years. [One pair of sights worked by hand](refraction-solstice.md) · [The printed tables](refraction-tables.md) · [The separate Mars parallax test](mars-parallax-1587.md)
 
+Try an experiment. Hold up a finger and look at it with one eye, then the
+other. Its apparent position against a distant wall changes. Move the finger
+farther away and try again. Two observers photographing Mars use the same
+idea. [See what the cameras would measure](tycho-mars.md#what-should-two-cameras-see-in-february-2027).
+A second check asks [how the air shifts the stars themselves](refraction-parallax.md#six-mornings-with-spica).
+
 ## The Sun’s time and even time
 
 A sundial, or a clock set by the Sun each noon, keeps **apparent time**. The
@@ -148,15 +161,15 @@ The Mars studies compare three old constructions of the planet’s motion.
 
 - **Ptolemy.** The Sun and planets circle the Earth.
 - **Copernicus.** The planets circle the Sun, and the Earth is one of them.
-- **Tycho.** The Sun circles the Earth, and the other planets circle the Sun.
+- **Tycho.** Earth rests. The sky makes its daily circuit. The Sun and Moon
+  circle Earth, and the other planets circle the Sun.
 
-In outline, Tycho’s arrangement and Copernicus’s place the Earth, the Sun, and
-the planets at the same angles and relative distances. They differ in which
-body is taken to stand still. A planet’s position seen from the Earth is therefore
-the same in both, and no position in this catalog can separate them. The
-differences the Mars studies find between the constructions come from their
-detailed circles and constants. For that reason those studies do not rank the
-systems.
+[Tycho concluded that Mars can come nearer than the Sun](tycho-mars.md#what-tycho-concluded-about-mars).
+Both his arrangement and Copernicus’s allow this. Draw the same triangle
+between Earth, Sun and Mars in each picture. An observer on Earth sees
+the same angle in both. Historical tables can still disagree about when Mars
+turns back or how far it is from us. The details of their circles and the
+numbers used to draw them matter.
 
 ## Where to go next
 

@@ -4,11 +4,17 @@ Tychonides investigates celestial motion through Tycho Brahe’s observations an
 astronomical theories used to interpret them. Mars provides a common thread through
 orbital geometry, historical model comparison, observational accuracy and distance.
 
-Each study starts with a question Tycho or another astronomer asked, or a claim
-they made, and examines what their recorded observations can resolve. A modern
-heliocentric calculation may provide a comparison for the same observable.
+Begin with the question Tycho or another astronomer posed. Follow the choice
+of instrument, object and hour, the checks the observer made, and the
+readings they trusted or questioned. Reconstruct the calculation where
+possible. Give the author’s conclusion, its date and the reasons offered
+for it. Where that conclusion changed, show what the evidence can tell us
+about the change. Label any new inference from the records separately.
+A modern heliocentric calculation may provide a comparison for the same observable.
 The text, tables, and figures report differences in stated units, with the
 assumptions and uncertainty, without passing judgment on the author or model.
+
+When a source supplies comparable observations, test Tycho’s predictions against them alongside the source author’s reduction. Identify which geometry, scale, star positions, clocks and refraction come from Tycho, which come from a later calculator, and which are new trials. Use a common observable and retain the author’s original figures. A transfer across centuries needs an explicit epoch and a check on which inputs can be carried over. The [Mars teaching study](tycho-mars.md) and [refraction tests](refraction-parallax.md) illustrate this with Flamsteed’s observations.
 
 <a id="research-strands"></a>
 
@@ -18,6 +24,38 @@ assumptions and uncertainty, without passing judgment on the author or model.
 - Measure what a campaign can distinguish. For diurnal parallax, use the observer’s changing position on Earth, the recorded clocks, comparison stars, and instrument settings. For orbital triangulation, identify the assumed orbit and its scale.
 - Examine how the result changes with refraction, shared calibration, time conventions, and the choice of historical or modern correction. Keep repeated readings and publications linked to their source observation.
 - Connect each public figure or explorer point to the readings and calculations behind it. [Published studies](studies.md) · [Current priorities and missing evidence](status.md#next-up)
+
+## Next studies and revisions
+
+The February 2027 Mars campaign has a fixed observing window. The historical tests below can proceed independently. These 15 priorities draw on the overlapping [52 questions across the catalog](research-opportunities.md) and [54 optical investigations](optical-program.md). The optical tests exclude radar and radar-calibrated ephemerides. Where an older study includes a modern comparison, the links here identify the historical calculation.
+
+### Before the Mars opposition
+
+1. **Rehearse the two-site measurement.** In the [camera simulation](optical-baseline.md#can-a-camera-imitate-the-expected-shift), a distorted field gives a positive shift on all nine withheld stars with no detectable sideways error. Repeat with the actual cameras at different orientations. Plot signed displacement along and across the baseline against detector position. Set the precision criterion before measuring Mars.
+2. **Measure Mars before converting to a solar distance.** The [six forecasts](tycho-mars.md#what-should-two-cameras-see-in-february-2027) and [signed measurement protocol](optical-baseline.md) are ready. Actual photographs, synchronized shutters and surveyed sites are required. Retain failed pairs and separate the Mars measurement from any ratio used to infer the distance of the Sun.
+
+### Studies that can start with the existing records
+
+3. **Which angles could Hevelius reproduce?** Of 557 entries attributed to observations and letters, 549 have a numerical counterpart across [446 headings](hevelius-angles.md). Regulus and Spica lead back to Tycho’s actual settings. Trace the remaining named pairs to dated passages. Keep the 4,490 calculated distances separate.
+4. **What did Tycho correct in March 1587?** [Two stellar experiments](march-refraction.md) identify his method. The [two comparisons of Mars](mars-sessions.md#why-the-answer-changes-in-1587) still favor different distances. Seek the final adjustments on each ray and intermediate evidence between the [1584 and 1588 letters](tycho-mars.md#what-tycho-concluded-about-mars).
+5. **Which longitudes already assume a distance?** The [audit of 111 records](mars-scale-geometry.md#which-corrections-are-written-down) links 32 to specific reviews, including five pairs before and after a stated operation. Examine the other 79 for changes of hour, latitude corrections and combinations of refraction with parallax before widening the comparison.
+6. **Does the Greenwich discrepancy follow the instrument?** Using [earlier years to predict 3,306 settings](optical-scale.md#can-the-previous-years-predict-the-next-setting) improves the median on stars but worsens it on Mars. Verify later year headings and identify the same divisions, orientation and direction of approach.
+7. **Does Jupiter’s proportion travel?** The [1597 test against Aldebaran](jupiter-orb.md#what-did-the-hessian-observers-see-in-1597) carries the earlier fits forward unchanged. Resolve the site and clock labels. Keep Earth distances distinct from orbital radii when extending the [five-planet comparison](planet-scales.md).
+8. **Can the Moon set the scale?** Changing the assumed lunar distance by four Earth radii changes the [solar parallax inferred from the shadow](semidiameters.md#how-sensitively-does-the-shadow-measure-solar-distance) by 246″. Obtain an eclipse-specific lunar distance, motion and limb definition before inferring a solar distance from contacts.
+9. **Can the theory predict both turns of Mars?** A [fit using only earlier years](mars-apparent-motion.md#can-the-earlier-observations-predict-the-loop) predicts 70.83 days of westward motion in 1595. Test independently specified theories on the same arc. The printed parameters may themselves incorporate later observations.
+10. **What moved relative to what in precession?** [Omitting each constellation in turn](precession.md#can-one-rotation-predict-other-stars) tests a rotation on 703 positions. The separate test of 7,482 stellar angles is sensitive to shared catalog sources. Repeat with independent observations before interpreting the physical cause.
+
+### Tests needing more evidence
+
+11. **Can the equation of time predict successive noons?** [365 predicted intervals](equation-of-time.md#what-would-two-successive-noons-tell-us) distinguish the full and obliquity tables. Only 49 solar clock pairs have explicit complete times and a date context. Establish rates independent of the Sun and check the incomplete Pisces reading.
+12. **How did Flamsteed derive his limit?** The [July 1672 plan and printed diagrams](optical-scale.md#what-the-diagrams-resolve) leave the September calculation open. Locate the Derby worksheet and figure key, identify the star and reconstruct the interpolation and distance ratio.
+13. **Can the satellites test light propagation?** [47 dated clock pairs](satellite-rates.md#can-flamsteeds-clocks-test-a-delay-in-the-light) have both complete readings. Identify the satellite, disappearance or return, event count and clock rate. Fit a period on one interval, then predict others on both sides of closest approach.
+14. **How much depends on the transit observer?** [Five stations in 1769](optical-program.md#five-clocks-in-1769) give ten differences and bounds on timing errors that could erase them. Recover contact definitions, independent clock rates and observations by different people at the same site for 1761 and 1769. Reconstruct projected paths and speeds.
+15. **What can later optical instruments resolve?** [Gill’s stellar standards and seven Greenwich plates](optical-program.md#what-can-the-later-instruments-check) identify calibration checks. Changing the Eros star list moves a position by a median 0.157″. Recover the Mars reversals, plate constants and star identities before combining stations.
+
+### What to prepare first
+
+**Start with the [Mars worksheets](mars-scale-geometry.md#five-pairs-at-the-same-hour).** Review the unclassified longitudes on dates with repeated places first. They can show how observers actually applied a correction without requiring a new distance estimate. [Four Danzig angles](hevelius-angles.md#did-the-angle-change-as-regulus-set) give different answers depending on whether we judge the endpoints or the whole sequence. A second timed series can test Tycho’s correction against his measured Spica curve without a planetary orbit. Plot the change in separation against the lower star’s altitude, keeping the delay between instruments and repeated settings visible. The [screen of 627 pairs](hevelius-angles.md#is-there-another-timed-series) identifies only one repeated stellar group, so extend the search to other instruments and nonadjacent settings.
 
 ## Next research milestones
 
@@ -36,9 +74,7 @@ assumptions and uncertainty, without passing judgment on the author or model.
 The [Danzig comparison](hevelius-parallax.md) repeats the same-star Mars test
 and the meridian-to-evening Venus test at Hevelius’s epochs. The longest
 Mars intervals share a cloud warning. The Venus heights require a stable
-clock and relative calibration of two quadrants. The [next comparisons](hevelius-parallax.md#which-claims-to-test-next)
-begin with Book IV’s explicit distinction between observed stellar distances
-and distances calculated from Tycho’s coordinates.
+clock and relative calibration of two quadrants. The [stellar comparison](hevelius-angles.md) uses Book IV’s distinction between observed and computed distances. The [journal test](hevelius-angles.md#did-the-angle-change-as-regulus-set) pairs a sextant angle with the following altitude.
 
 [The comparison with Tycho](diurnal-mars.md) applies the same planetary theory and four refraction rules to both observers. It tests how far the readings can distinguish two proposed solar distances without relying on a modern ephemeris.
 
@@ -69,7 +105,7 @@ The [optical distance program](optical-program.md) tests which observations can 
 | I | [How did Tycho and Longomontanus arrive at the Sun’s distance, and what did it set?](distance-scale.md) | Published |
 | II | What parallax of Mars do the logs give without a modern ephemeris? [1582–83](mars-parallax-1583.md#from-the-log-alone) · [1587](mars-parallax-1587.md#from-the-log-alone) · [Kassel and Uraniborg](mars-kassel.md#what-the-two-places-could-show) | Published |
 | III | [How much of the theory’s agreement with the logs depends on the size of the system?](mars-scale-geometry.md) | Published |
-| IV | What parallax of Mars does an independent photographic measurement give at the opposition of February 2027? | [Photographic protocol and synthetic trials](optical-baseline.md) ready. Awaiting observations. |
+| IV | What parallax of Mars does an independent photographic measurement give at the opposition of February 2027? | [Conditional forecasts](tycho-mars.md#what-should-two-cameras-see-in-february-2027), [camera simulation](optical-baseline.md#can-a-camera-imitate-the-expected-shift) and [signed measurement protocol](optical-baseline.md) ready. Awaiting observations. |
 | V | What distance of the Sun follows from a measured distance of Mars and the historical proportions? | Waits on Study IV |
 
 <a id="planned-studies"></a>

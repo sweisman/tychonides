@@ -173,6 +173,17 @@ placed the most remote Moon at 58 8/60 radii, where Copernicus has 65½. That
 widens the cone by 7′ 38″, and his printed shadow is 2′ 42″ wider than that
 of Copernicus.
 
+## How sensitively does the shadow measure solar distance?
+
+Take Longomontanus’s 44′10″ radius reported from Denmark and a solar semidiameter of 15′30″. The angular cone approximation gives solar parallax = shadow radius + solar semidiameter − lunar horizontal parallax. Try both the 56 Earth radii he uses for the Moon and a 60-radius sensitivity trial. The latter illustrates the leverage of a lunar distance. It need not describe this eclipse.
+
+| Assumed Moon | Implied solar parallax | Shadow excess at a Sun of 1,150 | At 1,288 | At 23,000 |
+| --- | ---: | ---: | ---: | ---: |
+| 56 | −103.5″ | +282.9″ | +263.6″ | +112.5″ |
+| 60 | +142.1″ | +37.3″ | +18.1″ | −133.1″ |
+
+The first line has no positive solution with the stated inputs. Even moving the solar limb and shadow edge together by 30″ each changes the implied value by only 60″. Changing the assumed lunar distance by four radii changes it by **246″**. The apparent shadow can absorb errors in the lunar distance, limb definition and atmosphere. These are trials on a reported radius. An independent calculation from contacts would need measured lunar motion and an eclipse-specific distance. [All 54 combinations](figures/optical/shadow-limits.csv) · [Reproduce](march-refraction.md#reproduction)
+
 ## Longomontanus on the same shadow
 
 Longomontanus was Tycho’s assistant. His *Astronomia Danica*, first published
