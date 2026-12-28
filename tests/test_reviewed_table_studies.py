@@ -51,6 +51,13 @@ class ReviewedTableStudies(unittest.TestCase):
         result = list(rows())
         group = [r for r in result if r["table"] == "Origanus Tychonic"]
         self.assertEqual(sum(r["printed_minus_reference"] is None for r in group), 40)
+        boundary = [
+            r
+            for r in result
+            if r["table"] == "Longomontanus oblique_descension" and r["argument_degrees"] == 270
+        ]
+        self.assertEqual(sorted(r["printed"] for r in boundary), [827520, 1187520])
+        self.assertEqual(boundary[0]["reference"], boundary[1]["reference"])
         (alternative,) = [r for r in result if r["unamended_minus_reference"] is not None]
         self.assertAlmostEqual(
             alternative["unamended_minus_reference"] - alternative["printed_minus_reference"], 600

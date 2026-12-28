@@ -480,6 +480,19 @@
     "url": "https://archive.org/details/den-kbd-pil-130018157889-001",
     "bibliography_evidence_url": "https://archive.org/details/den-kbd-pil-130018157889-001"
   },
+  "flamsteed-historia-coelestis-vol1": {
+    "id": "flamsteed-historia-coelestis-vol1",
+    "work_id": "flamsteed-historia-coelestis",
+    "edition_id": "vol1-1725",
+    "collection_kind": "historical_book",
+    "author": "John Flamsteed",
+    "title": "Historia Coelestis Britannica, Volume I",
+    "publisher": "Ars Astronomica (English edition)",
+    "date": "1725",
+    "date_kind": "original_publication_year",
+    "url": "https://www.digitale-sammlungen.de/en/view/bsb10485039",
+    "bibliography_evidence_url": "https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10485039-1"
+  },
   "hevelius-machina-coelestis-vol1": {
     "id": "hevelius-machina-coelestis-vol1",
     "work_id": "hevelius-machina-coelestis",

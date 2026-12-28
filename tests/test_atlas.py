@@ -79,6 +79,9 @@ TEST = """
     }
     if(p.slug==="tables"){
       for(let i=1;i<6;i++)change(1,i);
+      if(!canvas.textContent.includes("Difference (°)"))fail("descension full scale");
+      change(3,1);
+      if(!canvas.textContent.includes("Difference (″)"))fail("descension detail scale");
       change(0,1);
       change(2,1);
       change(0,0);
@@ -95,7 +98,7 @@ TEST = """
     }
   }
   const cells=data(129).map(r=>({...r,...coordinate(r)}));
-  const maxima=[2.3,4.3,2,60,726,6013];
+  const maxima=[2.3,4.3,2,60,726,360295];
   unique(cells.map(r=>r.table)).forEach((s,i)=>{
     const diffs=cells.filter(r=>r.table===s&&r.status==="exact").map(r=>Math.abs(+r.difference_arcsec));
     if(Math.abs(Math.max(...diffs)-maxima[i])>.51)fail(s+" "+Math.max(...diffs));

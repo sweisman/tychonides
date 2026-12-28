@@ -13,16 +13,14 @@ pp. 159, 183, 185, 241, 276-281, and 295-297. The rules:
   selection stops.
 - Tycho's table of solar parallaxes on p. 80 is taken whole. Each cell carries
   its altitude and its distance column in the catalog.
-- Tycho's table of the Sun's distance on p. 98 and the solar column of
-  Longomontanus's table of parallaxes on pp. 279-281 are taken whole. The
-  catalog holds their cells without the row each stands in. Every one of
-  these columns falls steadily down the page, so the cells of a column on a
-  page are numbered from the largest to the smallest. A misprint larger than
-  the step between two rows would be misplaced by this rule.
+- Tycho's distance columns on p. 98 are ordered by decreasing magnitude.
+  Longomontanus's solar parallaxes are keyed to the printed altitude in
+  danica-solar-rows.csv. The editorial alternative has its own group.
 - An author's figure for an earlier author is kept under the author who
   reports it.
 """
 
+import csv
 import json
 import sqlite3
 import sys
@@ -30,6 +28,7 @@ from contextlib import closing
 from fractions import Fraction
 from pathlib import Path
 
+from danica_readings import reading
 from mars_select import clean, write
 
 HERE = Path(__file__).resolve().parent
@@ -148,9 +147,35 @@ def figure(db, wanted):
     raise LookupError(f"no catalog row for {wanted}")
 
 
+def solar_reading(row, found):
+    """Apply the two documented p. 281 revisions when using the 1.4.13 catalog."""
+    if (row["page"], row["altitude"]) != ("281", "86"):
+        return found
+    identity, expression, quantity, unit, value = found
+    new, seconds = reading(identity, expression, value, 281, "86°", row["role"])
+    return identity, new, quantity, unit, seconds
+
+
 def column(db, group, book, page, subject, quantity):
-    """The cells of one column on one page, numbered from the largest to the smallest."""
+    """Return the printed rows where available, otherwise Tycho's decreasing order."""
     found = [row for row in db.execute(CELLS, (book, page, subject, quantity)) if row[4]]
+    if book == DANICA:
+        with (HERE / "danica-solar-rows.csv").open(encoding="utf-8") as stream:
+            mapped = [r for r in csv.DictReader(stream) if int(r["page"]) == page]
+        by_id = {r[0]: r for r in found}
+        if by_id.keys() != {r["id"] for r in mapped} or len(mapped) != len(found):
+            raise ValueError(f"Check solar row identities on page {page}")
+        return [
+            line(
+                group if row["role"] == "historical_input" else "solar editorial variant",
+                str(page),
+                row["altitude"],
+                book,
+                page,
+                solar_reading(row, by_id[row["id"]]),
+            )
+            for row in mapped
+        ]
     found.sort(key=lambda row: (-Fraction(row[4]), row[0]))
     return [line(group, str(page), order, book, page, row) for order, row in enumerate(found)]
 

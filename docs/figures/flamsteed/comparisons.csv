@@ -1,0 +1,43 @@
+comparison,target,field,lines,result,unit
+Dichotomy,Moon,from interval minus stated prediction,1793–1799,60.0,seconds of time
+Dichotomy,Moon,concave at 9:30 minus prediction,1793–1799,3600.0,seconds of time
+Dichotomy,Moon,still concave about 10 minus prediction,1793–1799,5400.0,seconds of time
+Mars in the places table,Regulus,observed,"25387, 25390",505.0,arcsec
+Mars in the places table,Regulus,refracted,"25387, 25390",480.0,arcsec
+Mars in the places table,Leo n,observed,"25388, 25391",470.0,arcsec
+Mars in the places table,Leo n,refracted,"25388, 25391",470.0,arcsec
+Mars in the places table,Leo gamma,observed,"25389, 25392",500.0,arcsec
+Mars in the places table,Leo gamma,refracted,"25389, 25392",510.0,arcsec
+Limb minus center,Regulus,far limb,25905,960.0,arcsec
+Limb minus center,Leo epsilon,far limb,25906,960.0,arcsec
+Towneley conversion,Mars–S,micrometer,1060,0.8299120234604106,arcsec per part
+Towneley conversion,Mars–A,micrometer,1061,0.83,arcsec per part
+Towneley conversion,A–S,micrometer,1062,0.8296529968454258,arcsec per part
+Southern latitude difference,28 S minus 27 P,Tycho (conditional),1128–1129,720.0,arcsec
+Southern latitude difference,28 S minus 27 P,Hevelius,1128–1129,1020.0,arcsec
+Derby center,p,remote limb,1087,722.0,arcsec
+Derby center,s,remote limb,1088,1719.0,arcsec
+Derby center,p,remote limb,1090,1720.0,arcsec
+Derby center,s,remote limb,1091,717.0,arcsec
+Derby center,p,remote limb,1100,737.0,arcsec
+Derby center,s,remote limb,1101,1798.0,arcsec
+Derby center,s,remote limb,1102,732.0,arcsec
+Derby center,p,remote limb,1103,1805.0,arcsec
+Comet distance change,δ Andromedae,diagonal,"7792-7793, 7794-7795",667.5,arcsec
+Comet distance change,δ Andromedae,screw_arc,"7792-7793, 7794-7795",675.0,arcsec
+Comet distance change,bright Side of Perseus,diagonal,"8069-8070, 8074-8075",-577.5,arcsec
+Comet distance change,bright Side of Perseus,screw_arc,"8069-8070, 8074-8075",-584.0,arcsec
+Comet distance change,α Ursae Majoris,diagonal,"8071-8072, 8076-8077",820.0,arcsec
+Comet distance change,α Ursae Majoris,screw_arc,"8071-8072, 8076-8077",786.0,arcsec
+clock difference,Oxford,immersion,13008–13032,258.0,seconds of time
+meridian difference,Oxford,immersion,13008–13032,297.0,seconds of time
+implied adjustment,Oxford,immersion,13008–13032,39.0,seconds of time
+clock difference,Oxford,emersion,13008–13032,310.0,seconds of time
+meridian difference,Oxford,emersion,13008–13032,299.0,seconds of time
+implied adjustment,Oxford,emersion,13008–13032,-11.0,seconds of time
+clock difference,Danzig,immersion,13008–13032,4844.0,seconds of time
+meridian difference,Danzig,immersion,13008–13032,4490.0,seconds of time
+implied adjustment,Danzig,immersion,13008–13032,-354.0,seconds of time
+clock difference,Danzig,emersion,13008–13032,5438.0,seconds of time
+meridian difference,Danzig,emersion,13008–13032,4481.0,seconds of time
+implied adjustment,Danzig,emersion,13008–13032,-957.0,seconds of time

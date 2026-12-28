@@ -4,6 +4,39 @@ The row counts describe release 1.4.13. The audit accounts below give the releas
 
 [Current state of the log rows](#state-of-the-catalog-rows) · [Tycho’s four logs](#audit-of-the-tycho-log-records) · [Supplementary books and modern collections](#audit-of-the-other-works) · [Release verification](catalog-integrity-audit.md)
 
+## Danica and the new translation
+
+The new translation changes how some parts of the 1640 tables are read. The revised study inputs come from a local 1.4.15 candidate that includes Flamsteed’s first volume. Its SQLite and CSV files agree on all 1,422,057 quantities. The release checks independently recomputed 288,323 values from readings with explicit unit marks. The published download remains 1.4.13.
+
+| Printed page and column | Earlier interpretation | Printed value | Editorial alternative in the new translation |
+| --- | --- | --- | --- |
+| 281, Sun at 86° | 10″ | 16″ | 11″ |
+| 281, Moon at 52 Earth radii and 85° | 6′52″ | 6′52″ | 5′52″ |
+| 281, Moon at 52 Earth radii and 89° | 1′10″ | 10′9″ | about 1′11″ |
+| 374, Jupiter, excess at perigee, row 23 | 0°51′5″ | 0°50′5″ | — |
+
+The [printed witness](https://archive.org/details/astronomiadanica00long) supports the primary values. The three alternatives remain separate records. The first [155 revised readings](../examples/danica-edition-readings.csv) keep their identifiers and previous readings. Other changes include the oblique descension on p. 72, the latitude of Morsburg on p. 200 and three mean motions on p. 360. The last entry in the Sagittarius descension column reads 329°52′. The editor proposes 229°52′, which is also the reading at the start of Capricorn. The table keeps the print.
+
+The mean motions for common and leap years on [pp. 358–359](https://archive.org/details/astronomiadanica00long/page/n373/mode/2up) account for 96 changes. Saturn has three places, degrees through seconds. Jupiter and Mars each add a count of signs before the degrees. The earlier extraction grouped every value in threes, joining parts of adjacent columns. The revised readings keep each longitude and anomaly separate. In January, for instance, Jupiter’s longitude has zero signs and 2°34′37″, or 9,277 arcseconds.
+
+On p. 394 two [southern latitude limits for Mars](longomontanus-mars.md#the-latitude-canon-and-the-triangular-calculation) change by one minute each. A southern Saturn limit changes on p. 396, the Mercury argument on p. 429 and a Venus difference on p. 434. The remaining 43 changes concern the reflection tables of Venus (35 on p. 452 and one on p. 453) and Mercury (seven on p. 456). The Venus entry at 25°, sign 9, retains the printed 3°34′. The [solar calculation](distance-scale.md#the-table-of-parallaxes-and-the-extremes) uses 93 printed rows in altitude order. Its additional record is the proposed reading at 86°. The fourteen corrected precessions on p. 342 and the 59 [comet ephemeris positions](longomontanus-comets.md) agree with the new edition. The two 1607 declinations described as nearly 44° and nearly 11° retain that qualification.
+
+The print also explains apparent disagreements. On p. 263 the last three ecliptic entries have the tens digit of the minutes set beside the degrees. The new edition’s note supports the earlier grouping. The difference column on p. 369 is headed degrees and minutes in the print. The first six values for minutes 25–30 on p. 429 have a separate seconds and thirds heading. The catalog retains the literal scales where the printed and translated units differ.
+
+The comparison covered all 35,329 earlier identifiers. The [difference-column audit](../examples/danica-differences.csv) follows each of eleven columns in order on pp. 364, 370–371, 375, 431–432, 439–440 and 442. On [p. 364](https://archive.org/details/astronomiadanica00long/page/n379/mode/1up), for example, the first difference stands between 0° and 1°. Ten columns have 30 such intervals apiece. The last difference column on [p. 371](https://archive.org/details/astronomiadanica00long/page/n386/mode/1up) instead has 31 entries level with the degree rows. The difference on the 29° row is 40″ and the one on the 30° row is 39″.
+
+Of the 331 printed differences, 232 keep their values and 98 change at their recorded positions. The 31st row on p. 371 adds one record. Seven former terminal cells in other columns have no printed entry and leave the count. Together the two reviews revise 253 interpretations and bring the local Danica selection to 35,323 quantities. The screen does not certify all prose, signs or additions in the new translation.
+
+## Flamsteed’s first volume
+
+The local selection from [volume I](sources.md#john-flamsteed) includes 69,220 numerical entries in 16,969 groups and 1,483 distinct date records. Of the 4,742 entries initially without a single magnitude, the review assigns values to 3,237. The resulting 67,715 exact magnitudes include 27,190 angular values, 20,961 clock values and 19,564 numbers on their own scales. These include table arguments and day labels. A clock fragment can have a precise magnitude without identifying a complete time. A screw setting and the corresponding arc describe the same pointing.
+
+The [printed readings](../examples/flamsteed-witnesses.csv) identify 245 entries by catalog ID, printed page, image number in the [Munich copy](https://www.digitale-sammlungen.de/en/view/bsb10485039), edition line and column. The 234 entries in the conversion tables include broken or open zeroes. The first degree heading on [p. 391](https://www.digitale-sammlungen.de/en/view/bsb10485039?page=465) reads 10°. At 24°05′ on [p. 392](https://www.digitale-sammlungen.de/en/view/bsb10485039?page=466), the [second Munich copy](https://www.digitale-sammlungen.de/en/view/bsb10866142?page=462) gives 576 turns and 56 hundredths where an ink spot covers the first digit of the hundredths. Eleven further readings concern Mars, the Moon and the reduced places. The original queries remain in the source expressions. The interpretation records the witness used.
+
+The 1,505 entries without a single magnitude include 1,279 queried figures, 135 other errata, 49 compound native expressions, 11 centered dots, nine ranges or lists, nine incomplete fractions, nine other compound or unscaled readings and four latitudes with conflicting units. An open sort read as zero in a particular table supplies no rule for interpreting a query elsewhere.
+
+The two exports agree, and the marked-value check recomputed 29,078 entries. Classification and conversion are separate checks. In 5,060 entries the numerical expression has no settled observational or computational role. This count overlaps the entries with unresolved notation. The [parallax study](flamsteed-parallax.md) identifies its own stars, limbs, times and reductions. Outside those selections the endpoint labels, prose quantities and connections between errata and original rows still warrant review. These totals refer to the source export. They do not establish exhaustive prose coverage.
+
 ## The precession column in 1.4.13
 
 Release 1.4.13 changes fourteen readings and adds none. They are the cells of

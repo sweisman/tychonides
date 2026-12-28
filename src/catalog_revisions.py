@@ -730,6 +730,27 @@ def apply_edition_readings(db, decisions: Iterable[dict], editions: Mapping):
         basis = reviewed_basis(decision, editions, parts or [new])
         lines = editions[decision["source_id"]]["lines"]
         cited = [flat(lines[number_ - 1]) for number_ in decision["basis"]["lines"]]
+        if "column" in decision:
+            # A numeral in a neighboring field can coincide with the earlier
+            # reading. Bind both the heading and the complete cell by position.
+            from .edition_tables import cells
+
+            column = decision["column"]
+            rows = [cells(line) for line in cited]
+            if (
+                basis["kind"] != "printed_table_column"
+                or len(rows) != 2
+                or len(rows[0]) != len(rows[1])
+                or type(column) is not int
+                or not 1 <= column <= len(rows[0])
+                or parts
+                or leaving
+                or [row[column - 1] for row in rows] != [basis["source_label"], new]
+            ):
+                raise ValueError(
+                    "Edition column does not match its heading and cell: " + identifier
+                )
+            cited = [new]
         if "parts" in decision and (
             len(parts) < 2
             or not all(parts)

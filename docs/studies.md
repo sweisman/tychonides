@@ -6,6 +6,8 @@ Browse by subject to see how the recorded observations bear on each historical q
 
 ## Mars
 
+- **Could Flamsteed find the Sun’s parallax through Mars?** In January 1679, two readings of the same settings give +34.1″ and −2.1″ for Mars. [The Greenwich experiment](flamsteed-parallax.md) · [The Derby micrometer](flamsteed-parallax.md#towneley-and-derby-in-1672)
+
 - **Could Hevelius repeat Tycho’s parallax test?** On the longest evening at Danzig, the two comparison stars imply opposite signs. [Mars and Venus in Hevelius’s journals](hevelius-parallax.md) · [Detection limits for both observers](hevelius-parallax.md#what-could-each-campaign-detect)
 - **How far away was Mars?** Tycho measured Mars against the same stars at different hours to look for diurnal parallax. The first campaign spans nine nights around the December 1582 opposition and includes the January 17 alignment. The second covers two nights at the 1587 opposition. Each analysis uses the stars and clocks recorded for that campaign. With the motion of Mars taken from the same star on neighboring nights and no modern ephemeris, the first campaign gives −37″ ± 48″ where the log’s computation takes 286″. In January its stars stand 207″ ± 147″ apart, and the clock errors and instruments the log states move that by 16″ and 3″. Four of its ten runs of nights rest on one session, and the five where no session carries half of the spread give −10″ ± 38″. The second supplies neighboring nights for one of its two nights and does not fix a value. <a id="the-parallax-of-mars-in-1582-and-1583"></a>[1582–83 observations](mars-parallax-1583.md) · <a id="the-parallax-of-mars-in-1587"></a>[1587 observations](mars-parallax-1587.md) · [What size of shift could each campaign detect?](planetary-parallax-recovery.md)
 - **How did Tycho calculate the shift?** Two worksheets preserve six reductions using his adopted motion and distance. In the explorer, follow a star from evening to dawn and see how the result changes with the clock, Mars’s own motion, and refraction. [December and January worksheets](mars-parallax-worksheets.md) · [Mars parallax explorer](mars-explorer.html?view=parallax)
@@ -48,6 +50,8 @@ Browse by subject to see how the recorded observations bear on each historical q
 
 ## Moon and eclipses
 
+- **How much did parallax affect a comparison of meridians?** [An occultation of Mars at three sites](flamsteed-parallax.md#the-occultation-of-mars) · [The Moon’s distance from two stars in Leo](flamsteed-parallax.md#other-nights-at-greenwich)
+
 - **What did an eclipse digit measure?** Follow Kepler’s arc calculation and compare the summarized magnitudes with the logs. [Eclipse measures](eclipse-digits.md)
 - **Where could the predicted eclipses be seen?** Separate worldwide events from those above the horizon at the town of the ephemeris. [The changing sites, calendars and intervals](eclipse-return.md)
 - **How precisely could Grimaldi time a lunar marking?** Compare his reports with calculated changes at the lunar limb. [Dated comparisons](lunar-withdrawal.md) · [Follow the markings](figures/withdrawal-curves.html)
@@ -73,6 +77,8 @@ Browse by subject to see how the recorded observations bear on each historical q
 
 ## Comets
 
+- **What changed across midnight at Greenwich?** [The comet experiments of 1681 and 1683](flamsteed-parallax.md#two-comet-experiments) compare two ways of reading the same arc.
+
 Some later comet orbits incorporate observations from the same apparition. Each study identifies the overlap it could establish.
 
 - **Did Louvain and Hven see the same path in 1577?** [Six comparisons in Riccioli](sky-research.md#did-the-comet-take-the-same-path-at-two-sites) · [Observed and constructed tracks](atlas.html#tracks)
@@ -80,6 +86,8 @@ Some later comet orbits incorporate observations from the same apparition. Each 
 - **How did Longomontanus test the distances of two comets?** He compared directions from Copenhagen and Prague in 1607 and evening-to-morning observations in 1618. [The comets of 1607 and 1618](longomontanus-comets.md)
 
 ## Instruments and tables
+
+- **What was a hundredth of a turn worth?** [Flamsteed’s sextant table](flamsteed-parallax.md#can-the-screw-conversion-explain-the-difference) gives an independent check on the reduction of the screw settings for Saturn, Mars and the Moon.
 
 - **How long did a clock correction last?** Withhold the next check in a run, follow the Wandsbek reset and compare seasonal arcs and repeated sights at Kassel. [Clock and instrument comparisons](instrument-runs.md)
 - **How repeatable were the readings?** Compare Bürgi’s sextant settings and six clock checks with Tycho’s tests of the Augsburg instrument and refraction near the horizon. [Observing checks](observing-checks.md) · [Angles and clocks on the worksheets](worksheet-figures.md)

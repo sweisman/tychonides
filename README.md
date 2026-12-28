@@ -52,7 +52,7 @@ Why did two observers disagree about [the tilt of the ecliptic](docs/observing-c
 
 Where did Tycho’s [distance of the Sun](docs/distance-scale.md) come from? What parallax of Mars do [his own readings give without a modern ephemeris](docs/mars-parallax-1583.md#from-the-log-alone), and how much of a planet’s theory [depends on the size of the system](docs/mars-scale-geometry.md)?
 
-[Studies by question](docs/studies.md) · [Figures and explorers](docs/visualizations.md) · [Findings from 50 questions](docs/research-opportunities.md) · [Project status](docs/status.md)
+[Studies by question](docs/studies.md) · [Figures and explorers](docs/visualizations.md) · [Findings from 51 questions](docs/research-opportunities.md) · [Project status](docs/status.md)
 
 ## Quick start
 

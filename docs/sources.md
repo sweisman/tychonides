@@ -72,6 +72,12 @@ uses the revised 1640 edition, rather than the 1622 first edition. The
 of parameters, tables and diagrams. Its observations, constructed opposition
 positions and model calculations remain distinct forms of evidence.
 
+The [retranslation review](catalog-record-audits.md#danica-and-the-new-translation) distinguishes printed readings from proposed corrections.
+
+## John Flamsteed
+
+*Historia Coelestis Britannica*, volume I (1725), translated by Scott Weisman for Ars Astronomica (2026). The [original printed volume](https://www.digitale-sammlungen.de/en/view/bsb10485039) includes earlier observations and correspondence, the Greenwich journals, instrument and refraction tables, computed places and errata. The [parallax study](flamsteed-parallax.md) gives printed pages for each comparison.
+
 ## Additional observations, ephemerides and theories
 
 These works extend the observation catalog and historical comparisons after the

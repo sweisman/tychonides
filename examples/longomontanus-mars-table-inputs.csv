@@ -86,7 +86,7 @@ latitude table,0.15,proportion,assertion-slongomontanus-astronomia-danica-5cd9de
 latitude table,0.15,south,assertion-slongomontanus-astronomia-danica-ac1d94a2d6845c5bc2de,394,1 | 6,3960,arcsecond
 latitude table,0.16,north,assertion-slongomontanus-astronomia-danica-3d371303b896e1c73a26,394,1 | 10,4200,arcsecond
 latitude table,0.16,proportion,assertion-slongomontanus-astronomia-danica-63eaa48f371a2e8268c5,394,16 | 29,989/3600,ratio
-latitude table,0.16,south,assertion-slongomontanus-astronomia-danica-3f20904b998a5f7d40a3,394,1 | 6,3960,arcsecond
+latitude table,0.16,south,assertion-slongomontanus-astronomia-danica-3f20904b998a5f7d40a3,394,1° 7′,4020,arcsecond
 latitude table,0.17,north,assertion-slongomontanus-astronomia-danica-61d1118efcb94440dcad,394,1 | 10,4200,arcsecond
 latitude table,0.17,proportion,assertion-slongomontanus-astronomia-danica-1009c91ef4df43e457cf,394,17 | 29,1049/3600,ratio
 latitude table,0.17,south,assertion-slongomontanus-astronomia-danica-51dde46efed060ac4a5e,394,1 | 7,4020,arcsecond
@@ -101,7 +101,7 @@ latitude table,0.20,proportion,assertion-slongomontanus-astronomia-danica-35139f
 latitude table,0.20,south,assertion-slongomontanus-astronomia-danica-75add0dc1478feefa219,394,1 | 7,4020,arcsecond
 latitude table,0.21,north,assertion-slongomontanus-astronomia-danica-146254285cd6085c117f,394,1 | 10,4200,arcsecond
 latitude table,0.21,proportion,assertion-slongomontanus-astronomia-danica-8812a9a18401c5fda5ba,394,21 | 29,1289/3600,ratio
-latitude table,0.21,south,assertion-slongomontanus-astronomia-danica-8300824869fb5ab49d33,394,1 | 7,4020,arcsecond
+latitude table,0.21,south,assertion-slongomontanus-astronomia-danica-8300824869fb5ab49d33,394,1° 8′,4080,arcsecond
 latitude table,0.22,north,assertion-slongomontanus-astronomia-danica-f75a7147bff8bf39d2da,394,1 | 11,4260,arcsecond
 latitude table,0.22,proportion,assertion-slongomontanus-astronomia-danica-ed0cd32dee2c5f3a7744,394,22 | 28,337/900,ratio
 latitude table,0.22,south,assertion-slongomontanus-astronomia-danica-7935cfa2fbd76004bc94,394,1 | 8,4080,arcsecond

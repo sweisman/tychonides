@@ -398,21 +398,21 @@ tycho parallax,minimum,90,brahe-progymnasmata-erara,80,assertion-sbrahe-progymna
 "tycho distance, radii",98,34,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-a7da9cc7ae990f52a040,1101 | 43,source_sexagesimal_length,source_length_part,66103/60
 "tycho distance, radii",98,35,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-73e8dd5fd00c2f97a78e,1101 | 14,source_sexagesimal_length,source_length_part,33037/30
 "tycho distance, radii",98,36,brahe-progymnasmata-erara,98,assertion-sbrahe-progymnasmata-erara-40c0391c1971d49c7378,1101 | 4,source_sexagesimal_length,source_length_part,16516/15
-longomontanus parallax,279,0,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-50e2fc364b9ad4f3c566,2 | 40,parallax_angle,arcsecond,160
-longomontanus parallax,279,1,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-612e41e09a11ffa2c8f3,2 | 40,parallax_angle,arcsecond,160
-longomontanus parallax,279,2,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-9cde5c1f191802101314,2 | 40,parallax_angle,arcsecond,160
-longomontanus parallax,279,3,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-ccfdf9ea7c80b1133bd4,2 | 40,parallax_angle,arcsecond,160
+longomontanus parallax,279,0,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-612e41e09a11ffa2c8f3,2 | 40,parallax_angle,arcsecond,160
+longomontanus parallax,279,1,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-9cde5c1f191802101314,2 | 40,parallax_angle,arcsecond,160
+longomontanus parallax,279,2,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-ccfdf9ea7c80b1133bd4,2 | 40,parallax_angle,arcsecond,160
+longomontanus parallax,279,3,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-50e2fc364b9ad4f3c566,2 | 40,parallax_angle,arcsecond,160
 longomontanus parallax,279,4,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-07e988e4e9d1e996a6b0,2 | 39,parallax_angle,arcsecond,159
-longomontanus parallax,279,5,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-6f1cd1ac5ebeb27f8899,2 | 39,parallax_angle,arcsecond,159
-longomontanus parallax,279,6,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-898f01f79bc438158364,2 | 39,parallax_angle,arcsecond,159
+longomontanus parallax,279,5,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-898f01f79bc438158364,2 | 39,parallax_angle,arcsecond,159
+longomontanus parallax,279,6,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-6f1cd1ac5ebeb27f8899,2 | 39,parallax_angle,arcsecond,159
 longomontanus parallax,279,7,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-10fed9b50fef24a6e6ec,2 | 38,parallax_angle,arcsecond,158
 longomontanus parallax,279,8,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-8604762d2a411ad2b8f9,2 | 38,parallax_angle,arcsecond,158
 longomontanus parallax,279,9,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-34a4fb9a8a7303d80b07,2 | 37,parallax_angle,arcsecond,157
 longomontanus parallax,279,10,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-fa3cac1f1cfc4443b1a1,2 | 37,parallax_angle,arcsecond,157
-longomontanus parallax,279,11,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-9b45f45866c9d2391799,2 | 36,parallax_angle,arcsecond,156
-longomontanus parallax,279,12,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-bebd940f8d652413ab9b,2 | 36,parallax_angle,arcsecond,156
-longomontanus parallax,279,13,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-0a7251d47ada8bf09d2d,2 | 35,parallax_angle,arcsecond,155
-longomontanus parallax,279,14,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-f367a835e452eba7e36a,2 | 35,parallax_angle,arcsecond,155
+longomontanus parallax,279,11,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-bebd940f8d652413ab9b,2 | 36,parallax_angle,arcsecond,156
+longomontanus parallax,279,12,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-9b45f45866c9d2391799,2 | 36,parallax_angle,arcsecond,156
+longomontanus parallax,279,13,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-f367a835e452eba7e36a,2 | 35,parallax_angle,arcsecond,155
+longomontanus parallax,279,14,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-0a7251d47ada8bf09d2d,2 | 35,parallax_angle,arcsecond,155
 longomontanus parallax,279,15,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-b0c81864a723aff2bb7e,2 | 34,parallax_angle,arcsecond,154
 longomontanus parallax,279,16,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-ca7f400db7a8601638d5,2 | 34,parallax_angle,arcsecond,154
 longomontanus parallax,279,17,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-ab6b75cad459d6184c3b,2 | 33,parallax_angle,arcsecond,153
@@ -429,66 +429,66 @@ longomontanus parallax,279,27,longomontanus-astronomia-danica,279,assertion-slon
 longomontanus parallax,279,28,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-8544a31fbce1cfe9a9db,2 | 23,parallax_angle,arcsecond,143
 longomontanus parallax,279,29,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-0cd31c7865f940d23c18,2 | 21,parallax_angle,arcsecond,141
 longomontanus parallax,279,30,longomontanus-astronomia-danica,279,assertion-slongomontanus-astronomia-danica-f6d0d751229cb3fb1e4f,2 | 19,parallax_angle,arcsecond,139
-longomontanus parallax,280,0,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-bcfe86184a60f485fe43,2 | 19,parallax_angle,arcsecond,139
-longomontanus parallax,280,1,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-757b415fbed7d6335e0a,2 | 17,parallax_angle,arcsecond,137
-longomontanus parallax,280,2,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-49b907d304bc6ec65a86,2 | 16,parallax_angle,arcsecond,136
-longomontanus parallax,280,3,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-11669f094646a1fee95e,2 | 14,parallax_angle,arcsecond,134
-longomontanus parallax,280,4,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-90682fd6a3494e6de467,2 | 12,parallax_angle,arcsecond,132
-longomontanus parallax,280,5,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-9d8b272b287c190bfc62,2 | 11,parallax_angle,arcsecond,131
-longomontanus parallax,280,6,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-4079fda9ce42a6e08ec3,2 | 9,parallax_angle,arcsecond,129
-longomontanus parallax,280,7,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-012ae5da9ca4ff0cfb30,2 | 7,parallax_angle,arcsecond,127
-longomontanus parallax,280,8,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-8017baf63dbb80950182,2 | 6,parallax_angle,arcsecond,126
-longomontanus parallax,280,9,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-2d3bbfce16b8062ea147,2 | 5,parallax_angle,arcsecond,125
-longomontanus parallax,280,10,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-550b3c7dbd44d5ab638d,2 | 3,parallax_angle,arcsecond,123
-longomontanus parallax,280,11,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-1ff02a647a07a63dfef4,2 | 1,parallax_angle,arcsecond,121
-longomontanus parallax,280,12,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-a81da42f4857457e5f3c,1 | 59,parallax_angle,arcsecond,119
-longomontanus parallax,280,13,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-e18fbc044429b7ba4391,1 | 57,parallax_angle,arcsecond,117
-longomontanus parallax,280,14,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-67b01eb891d9b36427a3,1 | 55,parallax_angle,arcsecond,115
-longomontanus parallax,280,15,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-0995c8ee127500e6b995,1 | 53,parallax_angle,arcsecond,113
-longomontanus parallax,280,16,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-ce6e3bffe56551877db4,1 | 51,parallax_angle,arcsecond,111
-longomontanus parallax,280,17,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-94bad825f5403675c422,1 | 49,parallax_angle,arcsecond,109
-longomontanus parallax,280,18,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-ef00f59f5ab1b7d01108,1 | 47,parallax_angle,arcsecond,107
-longomontanus parallax,280,19,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-008b73c644f27b984ca4,1 | 45,parallax_angle,arcsecond,105
-longomontanus parallax,280,20,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-b3c5da68fa5cc7d8d31d,1 | 43,parallax_angle,arcsecond,103
-longomontanus parallax,280,21,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-212c7caa4cfe30f6256f,1 | 41,parallax_angle,arcsecond,101
-longomontanus parallax,280,22,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-176bb67b4d9260287ae1,1 | 38,parallax_angle,arcsecond,98
-longomontanus parallax,280,23,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-498b8741976f1dcb0aac,1 | 36,parallax_angle,arcsecond,96
-longomontanus parallax,280,24,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-b16e428d6a6829f8b2e2,1 | 34,parallax_angle,arcsecond,94
-longomontanus parallax,280,25,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-687487b719a9ef63d7be,1 | 32,parallax_angle,arcsecond,92
-longomontanus parallax,280,26,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-06c8f23ec7919935313a,1 | 29,parallax_angle,arcsecond,89
-longomontanus parallax,280,27,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-8d5299dd4aafd34423b6,1 | 27,parallax_angle,arcsecond,87
-longomontanus parallax,280,28,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-1bd8dcf34806554e2919,1 | 25,parallax_angle,arcsecond,85
-longomontanus parallax,280,29,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-8e7d658b616037b99c0a,1 | 23,parallax_angle,arcsecond,83
-longomontanus parallax,280,30,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-46192a23ed471d3063be,1 | 20,parallax_angle,arcsecond,80
-longomontanus parallax,281,0,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-048ed852d7de34829a47,1 20,parallax_angle,arcsecond,80
-longomontanus parallax,281,1,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-2d1b5d5ca7fc410b7135,1 18,parallax_angle,arcsecond,78
-longomontanus parallax,281,2,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-2cb3b8fad2968fb2a307,1 15,parallax_angle,arcsecond,75
-longomontanus parallax,281,3,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-7a5f8862747229733fb3,1 13,parallax_angle,arcsecond,73
-longomontanus parallax,281,4,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-5319c95221c5be6b6c0f,1 10,parallax_angle,arcsecond,70
-longomontanus parallax,281,5,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-f63f504e6aa85681c1bf,1 8,parallax_angle,arcsecond,68
-longomontanus parallax,281,6,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-8e376bb219846a8d722d,1 5,parallax_angle,arcsecond,65
-longomontanus parallax,281,7,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-e400e81a16221453b356,1 3,parallax_angle,arcsecond,63
-longomontanus parallax,281,8,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-e0425690bd8bd231fd56,1 0,parallax_angle,arcsecond,60
-longomontanus parallax,281,9,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-0a8fb30a9d54447b2c45,0 58,parallax_angle,arcsecond,58
-longomontanus parallax,281,10,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-76e688b2b5449b37ae92,0 55,parallax_angle,arcsecond,55
-longomontanus parallax,281,11,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-53b5e6bb180f92e1b194,0 53,parallax_angle,arcsecond,53
-longomontanus parallax,281,12,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-58c03959a4b821cdd976,0 50,parallax_angle,arcsecond,50
-longomontanus parallax,281,13,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-3820ebd1066d6b9dd55e,0 47,parallax_angle,arcsecond,47
-longomontanus parallax,281,14,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-1ff46011fdafc397f9e4,0 44,parallax_angle,arcsecond,44
-longomontanus parallax,281,15,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-3e944955b90cbd948f07,0 41,parallax_angle,arcsecond,41
-longomontanus parallax,281,16,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-1f7a427dbb91e93ad86c,0 38,parallax_angle,arcsecond,38
-longomontanus parallax,281,17,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-7ceaf76138cb94c49a1d,0 36,parallax_angle,arcsecond,36
-longomontanus parallax,281,18,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-2c781e67497e7e9a0a59,0 33,parallax_angle,arcsecond,33
-longomontanus parallax,281,19,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-2e781f90998f3614f3e1,0 30,parallax_angle,arcsecond,30
-longomontanus parallax,281,20,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-152382f55da016d6a05c,0 28,parallax_angle,arcsecond,28
-longomontanus parallax,281,21,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-eeb5cd765635f09df33d,0 25,parallax_angle,arcsecond,25
-longomontanus parallax,281,22,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-8417fd042b7df6271330,0 22,parallax_angle,arcsecond,22
-longomontanus parallax,281,23,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-e1d5ad05b634eeb6bc03,0 19,parallax_angle,arcsecond,19
-longomontanus parallax,281,24,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-9d82ca7784a9f079b345,0 16,parallax_angle,arcsecond,16
-longomontanus parallax,281,25,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-07375a558128ba27d49b,0 13,parallax_angle,arcsecond,13
-longomontanus parallax,281,26,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-23f090d83313a29d98d0,0 16 [recte: 0 10],parallax_angle,arcsecond,10
-longomontanus parallax,281,27,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-2d58ab90f5d261c836a4,0 10,parallax_angle,arcsecond,10
-longomontanus parallax,281,28,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-13335b2ab4c64158ff4d,0 9,parallax_angle,arcsecond,9
-longomontanus parallax,281,29,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-e3c3c7aa3c05372dbbfd,0 6,parallax_angle,arcsecond,6
-longomontanus parallax,281,30,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-315462ae2c4a318bead2,0 3,parallax_angle,arcsecond,3
-longomontanus parallax,281,31,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-a1b40e0d3e695e2e40c0,0 0,parallax_angle,arcsecond,0
+longomontanus parallax,280,30,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-bcfe86184a60f485fe43,2 | 19,parallax_angle,arcsecond,139
+longomontanus parallax,280,31,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-757b415fbed7d6335e0a,2 | 17,parallax_angle,arcsecond,137
+longomontanus parallax,280,32,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-49b907d304bc6ec65a86,2 | 16,parallax_angle,arcsecond,136
+longomontanus parallax,280,33,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-11669f094646a1fee95e,2 | 14,parallax_angle,arcsecond,134
+longomontanus parallax,280,34,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-90682fd6a3494e6de467,2 | 12,parallax_angle,arcsecond,132
+longomontanus parallax,280,35,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-9d8b272b287c190bfc62,2 | 11,parallax_angle,arcsecond,131
+longomontanus parallax,280,36,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-4079fda9ce42a6e08ec3,2 | 9,parallax_angle,arcsecond,129
+longomontanus parallax,280,37,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-012ae5da9ca4ff0cfb30,2 | 7,parallax_angle,arcsecond,127
+longomontanus parallax,280,38,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-8017baf63dbb80950182,2 | 6,parallax_angle,arcsecond,126
+longomontanus parallax,280,39,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-2d3bbfce16b8062ea147,2 | 5,parallax_angle,arcsecond,125
+longomontanus parallax,280,40,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-550b3c7dbd44d5ab638d,2 | 3,parallax_angle,arcsecond,123
+longomontanus parallax,280,41,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-1ff02a647a07a63dfef4,2 | 1,parallax_angle,arcsecond,121
+longomontanus parallax,280,42,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-a81da42f4857457e5f3c,1 | 59,parallax_angle,arcsecond,119
+longomontanus parallax,280,43,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-e18fbc044429b7ba4391,1 | 57,parallax_angle,arcsecond,117
+longomontanus parallax,280,44,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-67b01eb891d9b36427a3,1 | 55,parallax_angle,arcsecond,115
+longomontanus parallax,280,45,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-0995c8ee127500e6b995,1 | 53,parallax_angle,arcsecond,113
+longomontanus parallax,280,46,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-ce6e3bffe56551877db4,1 | 51,parallax_angle,arcsecond,111
+longomontanus parallax,280,47,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-94bad825f5403675c422,1 | 49,parallax_angle,arcsecond,109
+longomontanus parallax,280,48,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-ef00f59f5ab1b7d01108,1 | 47,parallax_angle,arcsecond,107
+longomontanus parallax,280,49,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-008b73c644f27b984ca4,1 | 45,parallax_angle,arcsecond,105
+longomontanus parallax,280,50,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-b3c5da68fa5cc7d8d31d,1 | 43,parallax_angle,arcsecond,103
+longomontanus parallax,280,51,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-212c7caa4cfe30f6256f,1 | 41,parallax_angle,arcsecond,101
+longomontanus parallax,280,52,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-176bb67b4d9260287ae1,1 | 38,parallax_angle,arcsecond,98
+longomontanus parallax,280,53,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-498b8741976f1dcb0aac,1 | 36,parallax_angle,arcsecond,96
+longomontanus parallax,280,54,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-b16e428d6a6829f8b2e2,1 | 34,parallax_angle,arcsecond,94
+longomontanus parallax,280,55,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-687487b719a9ef63d7be,1 | 32,parallax_angle,arcsecond,92
+longomontanus parallax,280,56,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-06c8f23ec7919935313a,1 | 29,parallax_angle,arcsecond,89
+longomontanus parallax,280,57,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-8d5299dd4aafd34423b6,1 | 27,parallax_angle,arcsecond,87
+longomontanus parallax,280,58,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-1bd8dcf34806554e2919,1 | 25,parallax_angle,arcsecond,85
+longomontanus parallax,280,59,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-8e7d658b616037b99c0a,1 | 23,parallax_angle,arcsecond,83
+longomontanus parallax,280,60,longomontanus-astronomia-danica,280,assertion-slongomontanus-astronomia-danica-46192a23ed471d3063be,1 | 20,parallax_angle,arcsecond,80
+longomontanus parallax,281,60,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-048ed852d7de34829a47,1 20,parallax_angle,arcsecond,80
+longomontanus parallax,281,61,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-2d1b5d5ca7fc410b7135,1 18,parallax_angle,arcsecond,78
+longomontanus parallax,281,62,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-2cb3b8fad2968fb2a307,1 15,parallax_angle,arcsecond,75
+longomontanus parallax,281,63,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-7a5f8862747229733fb3,1 13,parallax_angle,arcsecond,73
+longomontanus parallax,281,64,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-5319c95221c5be6b6c0f,1 10,parallax_angle,arcsecond,70
+longomontanus parallax,281,65,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-f63f504e6aa85681c1bf,1 8,parallax_angle,arcsecond,68
+longomontanus parallax,281,66,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-8e376bb219846a8d722d,1 5,parallax_angle,arcsecond,65
+longomontanus parallax,281,67,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-e400e81a16221453b356,1 3,parallax_angle,arcsecond,63
+longomontanus parallax,281,68,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-e0425690bd8bd231fd56,1 0,parallax_angle,arcsecond,60
+longomontanus parallax,281,69,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-0a8fb30a9d54447b2c45,0 58,parallax_angle,arcsecond,58
+longomontanus parallax,281,70,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-76e688b2b5449b37ae92,0 55,parallax_angle,arcsecond,55
+longomontanus parallax,281,71,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-53b5e6bb180f92e1b194,0 53,parallax_angle,arcsecond,53
+longomontanus parallax,281,72,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-58c03959a4b821cdd976,0 50,parallax_angle,arcsecond,50
+longomontanus parallax,281,73,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-3820ebd1066d6b9dd55e,0 47,parallax_angle,arcsecond,47
+longomontanus parallax,281,74,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-1ff46011fdafc397f9e4,0 44,parallax_angle,arcsecond,44
+longomontanus parallax,281,75,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-3e944955b90cbd948f07,0 41,parallax_angle,arcsecond,41
+longomontanus parallax,281,76,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-1f7a427dbb91e93ad86c,0 38,parallax_angle,arcsecond,38
+longomontanus parallax,281,77,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-7ceaf76138cb94c49a1d,0 36,parallax_angle,arcsecond,36
+longomontanus parallax,281,78,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-2c781e67497e7e9a0a59,0 33,parallax_angle,arcsecond,33
+longomontanus parallax,281,79,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-2e781f90998f3614f3e1,0 30,parallax_angle,arcsecond,30
+longomontanus parallax,281,80,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-152382f55da016d6a05c,0 28,parallax_angle,arcsecond,28
+longomontanus parallax,281,81,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-eeb5cd765635f09df33d,0 25,parallax_angle,arcsecond,25
+longomontanus parallax,281,82,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-8417fd042b7df6271330,0 22,parallax_angle,arcsecond,22
+longomontanus parallax,281,83,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-e1d5ad05b634eeb6bc03,0 19,parallax_angle,arcsecond,19
+longomontanus parallax,281,84,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-9d82ca7784a9f079b345,0 16,parallax_angle,arcsecond,16
+longomontanus parallax,281,85,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-07375a558128ba27d49b,0 13,parallax_angle,arcsecond,13
+solar editorial variant,281,86,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-2d58ab90f5d261c836a4,0′ 11″,parallax_angle,arcsecond,11
+longomontanus parallax,281,86,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-23f090d83313a29d98d0,0′ 16″,parallax_angle,arcsecond,16
+longomontanus parallax,281,87,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-13335b2ab4c64158ff4d,0 9,parallax_angle,arcsecond,9
+longomontanus parallax,281,88,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-e3c3c7aa3c05372dbbfd,0 6,parallax_angle,arcsecond,6
+longomontanus parallax,281,89,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-315462ae2c4a318bead2,0 3,parallax_angle,arcsecond,3
+longomontanus parallax,281,90,longomontanus-astronomia-danica,281,assertion-slongomontanus-astronomia-danica-a1b40e0d3e695e2e40c0,0 0,parallax_angle,arcsecond,0

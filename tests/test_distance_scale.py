@@ -52,7 +52,8 @@ class DistanceScaleSelectionTests(unittest.TestCase):
                 "tycho parallax": 273,
                 "tycho distance, parts": 37,
                 "tycho distance, radii": 37,
-                "longomontanus parallax": 94,
+                "longomontanus parallax": 93,
+                "solar editorial variant": 1,
             },
         )
         self.assertEqual(len({row["id"] for row in rows}), len(rows))
@@ -102,7 +103,9 @@ class DistanceScaleStudyTests(unittest.TestCase):
 
     def test_solar_tables_follow_their_stated_distances(self):
         for line in self.lines("parallax-tables"):
-            if not line["column"].endswith("greatest"):
+            if line["column"] == "p. 281":
+                self.assertAlmostEqual(float(line["greatest_difference_arcsec"]), 4.83)
+            else:
                 self.assertLess(float(line["greatest_difference_arcsec"]), 2.0, line["column"])
         flagged = [
             line["degrees_from_apogee"]

@@ -73,6 +73,8 @@ The [book source guide](sources.md) links editions, PDFs and original witnesses.
 The [historical evidence guide](historical-findings.md) identifies relevant sections
 and distinguishes new observations from repeated accounts of earlier evidence.
 
+The [new Danica translation and Flamsteed’s first volume](catalog-record-audits.md#danica-and-the-new-translation) are under review separately from these release totals. [Flamsteed’s observations](sources.md#john-flamsteed) include measurements of stars, planets, the Moon, the Sun, Jupiter’s satellites and comets, with calibration tables, reductions and corrections.
+
 ### Jupiter and Moon coverage
 
 The catalog extends coverage of the four-volume observing logs from Mars to

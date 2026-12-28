@@ -173,15 +173,19 @@ way, and “this inequality from the mean nowhere amounts to more than 6
 seconds”. The parallax of 1,242 exceeds that of 1,288 by 5.9″. The greatest
 and least distances on p. 297 are 1,334 and 1,242.
 
-The catalog holds the 94 cells of the solar column without the altitude each
-belongs to, so each page’s cells are compared in order of size with the
-parallaxes of 1,288 at whole degrees.
+The three pages each give 31 solar parallaxes. The last altitude on each
+of the first two pages appears again on the next page. The
+[row identifications](../examples/danica-solar-rows.csv) follow the printed
+altitudes. At 86° the [printed table](https://archive.org/details/astronomiadanica00long)
+gives 16″. An editorial note in the retranslation proposes 11″.
+The parallax calculated for 1,288 Earth radii is 11.17″ there.
 
 | Page | Altitudes | Cells | Greatest difference |
 | --- | --- | ---: | ---: |
 | 279 | 0° to 30° | 31 | 1.6″ |
 | 280 | 30° to 60° | 31 | 0.9″ |
-| 281 | 60° to 90° | 32 | 1.2″ to 4.0″, by which cell is left out |
+| 281, as printed | 60° to 90° | 31 | 4.83″ |
+| 281, with the proposed 11″ at 86° | 60° to 90° | 31 | 0.96″ |
 
 ### The shadow of the Earth
 
@@ -332,19 +336,17 @@ distance is one.
 Longomontanus’s mean proportion for Mars, 1.5268, stands beside a modern
 1.5237. [His elements beside modern elements](longomontanus-mars.md#his-elements-beside-modern-elements) · [What in the theory depends on the size of the system](mars-scale-geometry.md)
 
+For two later tests of solar parallax, see [Flamsteed’s observation of the half Moon in 1675](flamsteed-parallax.md#when-should-the-moon-have-appeared-half-full) and [his measurements of Mars in 1679](flamsteed-parallax.md). The former gives a timing constraint. In the latter, two ways of reading one instrument give different distances.
+
 ## Limits
 
 - **Reported figures.** Ptolemy, Copernicus, Offusius, and the ancients appear
   as Tycho reports them. Their own books are not in the catalog, and the
   eclipse argument that Tycho credits to Copernicus is not examined here.
-- **Rows without arguments.** The catalog holds the cells of Tycho’s table of
-  p. 98 and of Longomontanus’s solar column without the row each stands in.
-  The study numbers the cells of a column from the largest to the smallest. A
-  misprint larger than the step between rows would be misplaced. Tycho’s
-  table of p. 80 carries its altitudes in the catalog.
-- **One extra cell.** Page 281 of the *Astronomia Danica* has 32 solar cells
-  for 31 altitudes. The comparison leaves out each cell in turn and reports
-  the range.
+- **Row identification.** Tycho’s table on p. 80 carries its altitudes in
+  the catalog. The columns on p. 98 still use decreasing order of magnitude,
+  which could misplace a misprint larger than one step. For Longomontanus
+  the two readings at 86° occupy the same row. Each comparison uses one of them.
 - **Proportions from printed distances.** Where a book prints a planet’s
   distance without its proportion, the proportion here is the quotient. It
   does not test the proportion.
@@ -359,6 +361,8 @@ Longomontanus’s mean proportion for Mars, 1.5268, stands beside a modern
 
 The [selection script](../examples/distance_scale_select.py) reads the
 catalog and writes the [selected figures and cells](../examples/distance-scale-inputs.csv).
+For catalog 1.4.13 it applies the [two edition changes at 86°](catalog-record-audits.md#danica-and-the-new-translation)
+by identifier, altitude, role, previous expression and value. It also accepts the revised readings directly.
 The [analysis script](../examples/distance_scale.py) then runs offline. It
 also reads the inputs of the [Mars worksheets](../examples/mars-parallax-worksheet-inputs.csv),
 the [planetary reductions](../examples/parallax-inputs.csv), and

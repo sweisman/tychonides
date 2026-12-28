@@ -19,6 +19,14 @@ from src.schema_docs import render, validate_schema_docs
 
 
 class ReleaseValidationTests(unittest.TestCase):
+    def test_catalog_digest_does_not_load_the_whole_file(self):
+        data = bytes(range(256)) * 4097
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "catalog.bin"
+            path.write_bytes(data)
+            with patch.object(Path, "read_bytes", side_effect=AssertionError("whole file")):
+                self.assertEqual(digest(path), sha256(data).hexdigest())
+
     def test_registered_books_use_historical_vocabulary_without_a_tycho_prefix(self):
         from src.vocabulary import load_vocabulary, validate_vocabulary
 

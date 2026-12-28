@@ -8,6 +8,8 @@ Four minutes of time correspond to one degree of longitude. At Uraniborg the tab
 
 Longomontanus describes a prime meridian associated by some geographers with the Fortunate Isles. He names Copenhagen explicitly as the reference for the time column. The comparison subtracts Copenhagen’s printed longitude from each printed longitude and its modern longitude from each modern one. This gives the same observable on both sides without requiring a choice of island or a modern longitude for the old prime meridian. [*Astronomia Danica*, pp. 197–200](https://arsastronomica.com/works/longomontanus-astronomia-danica/)
 
+On [p. 200](https://archive.org/details/astronomiadanica00long/page/n215/mode/1up) the latitude of Morsburg is 51°23′. The earlier reading was 47°23′. The revised edition suggests Merseburg in brackets. The identification remains open here, so the row enters the time check and stays outside the regional comparisons.
+
 ## Comparison by region
 
 Of the 184 rows, 161 have named modern counterparts used in the comparison, including Copenhagen. The table below omits Copenhagen, where the relative longitude is zero by construction. A further row gives the ancient site of Babylon as a conditional identification. The other 22 names retain their entries and time tests. The historical coordinates played no part in choosing between namesakes. Town coordinates represent present settlement locations. Where the source omits the observing station or acquisition method, the difference includes that uncertainty. [Place identifications and individual gazetteer records](../examples/geographical-places-identities.csv)

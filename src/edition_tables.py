@@ -127,6 +127,100 @@ def native_fraction(text):
     return whole + Fraction(numerator, denominator)
 
 
+def sign_relative_reading(expression):
+    """A named zodiac sign supplies an origin, separate from the printed arc."""
+    from .normalization import ZODIAC_SIGNS
+
+    for index, (name, glyph) in enumerate(ZODIAC_SIGNS.items()):
+        match = re.fullmatch(
+            rf"(?:{glyph}(?:\s*\[{name}\])?|{name}\s*\[{glyph}\])\s*(\d.*)", expression
+        )
+        if match:
+            parsed = marked_reading(match[1], "arc")
+            if not parsed or "degree" not in parsed[0]:
+                return None
+            parts, norm = parsed
+            angle = Fraction(norm["magnitude_degrees"])
+            if angle > 30:
+                return None
+            norm.update(
+                zodiac_sign=name,
+                longitude_origin="start_of_named_sign",
+                zodiac_longitude_degrees=str(30 * index + angle),
+            )
+            return parts, norm
+    return None
+
+
+def postfix_fraction(expression, kind):
+    """Use only in a register where a fraction follows the final unit mark."""
+    match = re.fullmatch(
+        r"(.*?)(\d+)([°′″]|\^[hms]\^)\s*([¼½¾⅓⅔⅕⅖⅗⅘⅙⅚⅛⅜⅝⅞]|\d+/[1-9]\d*)",
+        expression,
+    )
+    if not match or not 0 < native_fraction(match[4]) < 1:
+        return None
+    return marked_reading(f"{match[1]}{match[2]} {native_fraction(match[4])}{match[3]}", kind)
+
+
+def marked_reading(expression, kind):
+    """Interpret a whole marked field, including a printed fragment of a clock or arc.
+
+    Return only the printed places. Callers must retain the source expression
+    and establish any omitted higher places separately from the table context.
+    """
+    from .numeric_integrity import (
+        explicit_angular_components,
+        explicit_angular_subunits,
+        explicit_time_components,
+    )
+
+    sign = expression.strip()[:1]
+    signed = sign in ("+", "-", "−")
+    text = expression.strip()[1:].strip() if signed else expression.strip()
+    if kind == "counted_arc":
+        # A sign is 30 degrees. The same superscript can mark clock seconds,
+        # so require the table's scale and an explicit following degree.
+        match = re.fullmatch(r"(\d+)\^s\^\s*(.+)", text)
+        angular = explicit_angular_components(match[2]) if match else None
+        if not angular or "degree" not in angular:
+            return None
+        parts = {"sign_count": match[1], **angular}
+    elif kind == "arc":
+        parts = explicit_angular_components(text) or explicit_angular_subunits(text)
+    elif kind == "clock":
+        parts = explicit_time_components(text)
+    else:
+        raise ValueError("Expected arc, counted_arc or clock")
+    if not parts:
+        return None
+    try:
+        values = {u: native_fraction(v) for u, v in parts.items()}
+    except ValueError:
+        return None
+    last = next(reversed(values))
+    if any(
+        (u != last and value.denominator != 1)
+        or (u not in ("sign_count", "degree", "hour") and value >= 60)
+        or (kind == "counted_arc" and u == "degree" and value >= 30)
+        for u, value in values.items()
+    ):
+        return None
+    total = sum(
+        value * (108000 if u == "sign_count" else UNITS[u][1]) for u, value in values.items()
+    )
+    norm = dict(
+        status="exact",
+        unit=UNITS[last][0],
+        magnitude=str(total),
+        signed_magnitude=str(total if sign == "+" else -total) if signed else None,
+        least_component_unit=last,
+    )
+    if kind in ("arc", "counted_arc"):
+        norm["magnitude_degrees"] = str(total / 3600)
+    return {k: str(v) for k, v in values.items()}, norm
+
+
 class Edition:
     """The private page ledger and reviews are both bound to the same edition."""
 

@@ -32,7 +32,7 @@ panel,degree,annual_anomaly,latitude,printed_arcmin,geometry_arcmin,printed_minu
 0,15,15,north,70.0,69.717,0.283
 0,15,15,south,66.0,63.93,2.07
 0,16,16,north,70.0,69.795,0.205
-0,16,16,south,66.0,64.004,1.996
+0,16,16,south,67.0,64.004,2.996
 0,17,17,north,70.0,69.877,0.123
 0,17,17,south,67.0,64.083,2.917
 0,18,18,north,70.0,69.965,0.035
@@ -42,7 +42,7 @@ panel,degree,annual_anomaly,latitude,printed_arcmin,geometry_arcmin,printed_minu
 0,20,20,north,70.0,70.155,-0.155
 0,20,20,south,67.0,64.35,2.65
 0,21,21,north,70.0,70.258,-0.258
-0,21,21,south,67.0,64.449,2.551
+0,21,21,south,68.0,64.449,3.551
 0,22,22,north,71.0,70.367,0.633
 0,22,22,south,68.0,64.554,3.446
 0,23,23,north,71.0,70.481,0.519

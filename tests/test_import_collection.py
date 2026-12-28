@@ -542,7 +542,10 @@ class WorkingCatalogueMergeTests(unittest.TestCase):
                 )
             output = root / "merged"
             with patch("src.import_collection.WORK_ROOT", root):
-                merge_catalogue_set([*inputs, inputs[0]], output)
+                first = merge_catalogue_set([*inputs, inputs[0]], output)
+                self.assertEqual(first, json.loads((output / "manifest.json").read_bytes()))
+                # Replacing an existing bundle still follows the recoverable transaction.
+                self.assertEqual(merge_catalogue_set(inputs, output), first)
             with closing(sqlite3.connect(output / "tychonides.sqlite")) as db:
                 payload = json.loads(db.execute("SELECT data_json FROM source_loci").fetchone()[0])
                 self.assertEqual(payload["page_basis"], "reviewed_quantity_citation")

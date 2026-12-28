@@ -110,7 +110,7 @@ Select **Show the winter height** to compare the required lift at about 11° wit
 
 ### [Angles and local times](atlas.html#tables)
 
-Choose an ecliptic table and a row to inspect the formula. The separate place map uses the printed coordinates and lets you switch between time offset and conversion difference.
+Choose an ecliptic table and a row to inspect the formula. In the oblique descensions, compare the two rows at 270°. The printed readings differ by 100° and the calculation is the same. The full plot uses degrees. Choose **Except 30° Sagittarius** to see the other differences in arcseconds. Both entries remain in the table. The separate place map uses the printed coordinates and lets you switch between time offset and conversion difference.
 
 [The ecliptic coordinate tables of Tycho and Longomontanus](ecliptic-coordinate-tables.md) · [Copenhagen and the 184 places in the *Astronomia Danica*](geographical-places.md)
 

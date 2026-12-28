@@ -165,25 +165,20 @@ def parallax_tables(rows, radii, radius, mean):
         tycho[case] = (altitudes, [number(r) for r in cells])
         lines.append(column_line("Tycho", f"p. 80, {case} distance", *tycho[case], distance))
     for page, span in PAGE_ALTITUDES.items():
-        cells = [
-            number(r) for r in rows if r["group"] == "longomontanus parallax" and r["name"] == page
-        ]
-        heights = sorted(span)
-        if len(cells) == len(heights):
-            lines.append(column_line("Longomontanus", f"p. {page}", heights, cells, mean))
-            continue
-        # One cell more than there are altitudes: leave out each cell in turn.
-        trials = [
-            column_line(
-                "Longomontanus", f"p. {page}", heights, cells[:skip] + cells[skip + 1 :], mean
-            )
-            for skip in range(len(cells))
-        ]
-        trials.sort(key=lambda line: float(line["greatest_difference_arcsec"]))
-        best, worst = trials[0], trials[-1]
-        best["column"] = f"p. {page}, {len(cells)} cells for {len(heights)} altitudes, least"
-        worst["column"] = f"p. {page}, {len(cells)} cells for {len(heights)} altitudes, greatest"
-        lines += [best, worst]
+        selected = [r for r in rows if r["name"] == page]
+        printed = [r for r in selected if r["group"] == "longomontanus parallax"]
+        heights = [int(r["argument"]) for r in printed]
+        if heights != list(span):
+            raise ValueError(f"Missing or duplicate solar altitude on p. {page}")
+        cells = [number(r) for r in printed]
+        lines.append(column_line("Longomontanus", f"p. {page}", heights, cells, mean))
+        for row in selected:
+            if row["group"] == "solar editorial variant":
+                altitude = int(row["argument"])
+                alternative = cells.copy()
+                alternative[heights.index(altitude)] = number(row)
+                label = f"p. {page} with editorial alternative at {altitude}°"
+                lines.append(column_line("Longomontanus", label, heights, alternative, mean))
     return lines, tycho
 
 

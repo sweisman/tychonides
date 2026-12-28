@@ -8,6 +8,7 @@ from fractions import Fraction
 from pathlib import Path
 from statistics import median
 
+from danica_readings import reading
 from lunar_inequalities import read, write
 
 HERE = Path(__file__).resolve().parent
@@ -45,6 +46,12 @@ def select(db):
         """):
         field, expected = QUANTITIES[quantity]
         native = re.sub(r"\[\^ed\d+\]", "", native)
+        if native == "Morsburg [Moersburg]" and page == 200:
+            native = "Morsburg [Merseburg]"
+        if field == "latitude" and native == "Morsburg [Merseburg]":
+            expression, value = reading(
+                identifier, expression, value, page, native, "historical_input"
+            )
         row = places[native]
         if unit != expected or field in row or indicator not in {"S", "A", "O"}:
             raise ValueError(f"Unexpected column or unit for {native}")

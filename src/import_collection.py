@@ -15,7 +15,7 @@ import tempfile
 
 from .catalog_release import adapt_source_quantities, encoded, write_catalogue
 from .core import digest
-from .recovery import write_json_atomic
+from .recovery import sync_directory, write_json_atomic
 from .release_transaction import publish
 from .release_validation import validate_release
 
@@ -275,7 +275,11 @@ def merge_catalogue_set(
         fingerprints.update(
             {directory / name: checksum for name, checksum in manifest["output_hashes"].items()}
         )
-    output.mkdir(parents=True, exist_ok=True)
+    # For a new bundle, stage beside the destination. The verified directory
+    # can then be installed atomically without two more full-sized copies.
+    creating = not output.exists()
+    parent = output.parent if creating else output
+    parent.mkdir(parents=True, exist_ok=True)
 
     def build(stage):
         stage.mkdir()
@@ -360,7 +364,7 @@ def merge_catalogue_set(
         validate_release(stage)
         return manifest
 
-    with tempfile.TemporaryDirectory(prefix=".merge-", dir=output) as temporary:
+    with tempfile.TemporaryDirectory(prefix=".merge-", dir=parent) as temporary:
         root = Path(temporary)
         manifest = build(root / "first")
         if repeat and build(root / "repeat")["output_hashes"] != manifest["output_hashes"]:
@@ -369,7 +373,11 @@ def merge_catalogue_set(
             raise ValueError("An input changed during merge")
         manifest["repeat_outputs_identical"] = repeat
         write_json_atomic(root / "first/manifest.json", manifest)
-        publish(root / "first", output, manifest)
+        if creating:
+            (root / "first").rename(output)
+            sync_directory(parent)
+        else:
+            publish(root / "first", output, manifest)
     return manifest
 
 

@@ -2,11 +2,13 @@
 
 Catalog 1.4.13 contains 1,352,843 quantities. It corrects the [precession column of Longomontanus’s oppositions of Mars](edition-findings.md#astronomia-danica-the-precession-column-of-the-fourteen-oppositions-of-mars-p342). Release 1.4.12 expanded the [historical selections](historical-acquisitions.md) and added [Greenwich transit clock corrections for 1859](observatories-1859.md). The readings and reductions remain distinct. [Search or download the catalog](../resources/catalog/) · [What changed](catalog-record-audits.md#the-precession-column-in-1413)
 
-The [50 research questions](research-opportunities.md) now have 21 direct comparisons, 22 trials under stated assumptions and seven limits. For example, [Riccioli’s stellar table](stellar-crosswalk.md) can be tested across 1,470 entries. [His March 23 solar prediction](bologna-arguments.md) still lacks a worksheet.
+The [51 research questions](research-opportunities.md) now have 21 direct comparisons, 23 trials under stated assumptions and seven limits. For example, [Riccioli’s stellar table](stellar-crosswalk.md) can be tested across 1,470 entries. [His March 23 solar prediction](bologna-arguments.md) still lacks a worksheet.
 
 Three studies begin the [calibration of the Tychonic system](research-plan.md#calibrating-the-tychonic-system): [where the Sun’s distance came from](distance-scale.md), [what parallax of Mars the logs give without a modern ephemeris](mars-parallax-1583.md#from-the-log-alone), and [what in the theory of Mars depends on the size of the system](mars-scale-geometry.md).
 
 ## Next up
+
+**Why do the Greenwich scales disagree?** [Flamsteed’s January 1679 test](flamsteed-parallax.md) gives a difference of 36.1″ in fitted Mars parallax even for the same pointings. The [fixed-star comparison](flamsteed-parallax.md#do-the-scales-also-disagree-on-fixed-stars) finds differences of up to 36″ without any planetary motion. The Mars offsets change sign over the night. [Source review](catalog-record-audits.md#flamsteeds-first-volume)
 
 **What do the four sessions that carry a block of 1582 and 1583 have in
 common?** Leaving out each session in turn,

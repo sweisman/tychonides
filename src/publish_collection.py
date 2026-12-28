@@ -106,6 +106,141 @@ def pack(path):
             shutil.copyfileobj(incoming, compressed)
 
 
+def project_database(source_database, stage, release_id):
+    """Project a verified working database into a private staging directory."""
+    if any(stage.iterdir()):
+        raise ValueError("Public projection requires an empty staging directory")
+    shutil.copyfile(source_database, stage / "tychonides.sqlite")
+    with closing(sqlite3.connect(stage / "tychonides.sqlite")) as db:
+        enrich_catalogue(db, load_registry())
+        create_indexes(db)
+        with db:
+            revise_counted_sign_boundaries(db)
+            db.execute(
+                "UPDATE artifacts SET content=NULL, redistribution_status='source_terms_apply_reference_only'"
+            )
+            for sid, frame, version, payload in db.execute(
+                "SELECT source_id,frame_id,version_id,metadata_json FROM images"
+            ).fetchall():
+                clean = {k: v for k, v in json.loads(payload).items() if k in IMAGE_FIELDS}
+                db.execute(
+                    "UPDATE images SET metadata_json=? WHERE source_id=? AND frame_id=? AND version_id=?",
+                    (encoded(clean), sid, frame, version),
+                )
+            for key in (
+                "publication_status",
+                "release_id",
+                "historical_release",
+                "modern_quantities",
+                "external_image_versions",
+                "historical_subset_release",
+                "historical_subset_version",
+                "historical_subset_version_kind",
+            ):
+                db.execute("DELETE FROM metadata WHERE key=?", (key,))
+            # Entries written for the first Mars selection keep that name. The counts
+            # under the catalogue's own name cover every current interpretation.
+            selection = {
+                key: json.loads(value)
+                for key, value in db.execute(
+                    "SELECT key,value_json FROM metadata WHERE key IN (?,?,?,?,?) ORDER BY key",
+                    SELECTION_FIELDS,
+                ).fetchall()
+            }
+            db.execute("DELETE FROM metadata WHERE key IN (?,?,?,?,?)", SELECTION_FIELDS)
+            meta = dict(
+                publication_status="research_catalogue",
+                release_id=release_id,
+                normalization_counts=dict(
+                    db.execute(
+                        """
+                        SELECT i.status,count(*) FROM interpretations i WHERE i.version=
+                         (SELECT MAX(version) FROM interpretations x
+                          WHERE x.quantity_id=i.quantity_id)
+                        GROUP BY i.status ORDER BY i.status
+                        """
+                    )
+                ),
+                **({"first_mars_selection": selection} if selection else {}),
+                code_license="AGPL-3.0-or-later",
+                data_license="CC0-1.0",
+                license_scope="Project contributions; third-party sources retain their terms",
+                image_pixels_included=False,
+                source_artifact_bytes_included=False,
+            )
+            db.execute(
+                "UPDATE metadata SET value_json=? WHERE key='schema_version'",
+                (str(PUBLIC_SCHEMA),),
+            )
+            for key, value in meta.items():
+                db.execute("INSERT INTO metadata VALUES (?,?)", (key, encoded(value)))
+        counts = {
+            key: db.execute("SELECT count(*) FROM " + table).fetchone()[0]
+            for key, table in [
+                ("quantities", "quantities"),
+                ("groups", "groups"),
+                ("sources", "sources"),
+                ("images", "images"),
+                ("artifacts", "artifacts"),
+                ("controls", "control_links"),
+                ("interpretations", "interpretations"),
+            ]
+        }
+        per_source = dict(
+            db.execute("SELECT source_id,count(*) FROM quantities GROUP BY source_id")
+        )
+        for (table,) in db.execute("SELECT name FROM sqlite_master WHERE type='table'").fetchall():
+            for row in db.execute(f'SELECT * FROM "{table}"'):
+                if any(isinstance(v, str) and PRIVATE.search(v) for v in row):
+                    raise ValueError("Private material remains in public projection: " + table)
+        db.row_factory = sqlite3.Row
+        from .csv_projection import project_csv
+
+        columns = public_columns()
+        with (stage / "tychonides.csv").open("w", encoding="utf-8", newline="") as outgoing:
+            writer = csv.DictWriter(outgoing, fieldnames=columns)
+            writer.writeheader()
+            writer.writerows(project_csv(db, columns))
+        db.commit()
+        db.execute("PRAGMA page_size=4096")
+        # Write a compact copy in the stage. An in-place VACUUM also needs
+        # a rollback journal that can approach the size of the entire catalog.
+        compact = stage / "compacted.sqlite"
+        db.execute("VACUUM INTO ?", (str(compact),))
+    compact.replace(stage / "tychonides.sqlite")
+    with (stage / "tychonides.csv").open(encoding="utf-8") as stream:
+        if any(PRIVATE.search(line) for line in stream):
+            raise ValueError("Private material remains in CSV")
+    return dict(counts=counts, per_source=per_source, license_scope=meta["license_scope"])
+
+
+def pack_projection(stage, release_id, *, counts, per_source, license_scope):
+    """Compress both projections. The caller must validate the staged release."""
+    for name in ("tychonides.sqlite", "tychonides.csv"):
+        pack(stage / name)
+    manifest = dict(
+        release_id=release_id,
+        schema_version=PUBLIC_SCHEMA,
+        status="research_catalogue",
+        index_contract=1,
+        vocabulary_contract=1,
+        **counts,
+        quantities_by_source=per_source,
+        code_license="AGPL-3.0-or-later",
+        data_license="CC0-1.0",
+        license_scope=license_scope,
+        sqlite_sha256=digest(stage / "tychonides.sqlite"),
+        csv_sha256=digest(stage / "tychonides.csv"),
+        output_hashes={name: digest(stage / name) for name in RELEASE_FILES},
+        download_urls={
+            name: f"https://github.com/sweisman/tychonides/releases/download/{release_id}/{name}"
+            for name in RELEASE_FILES
+        },
+    )
+    write_json_atomic(stage / "manifest.json", manifest)
+    return manifest
+
+
 def publish_collection(source, output, release_id=None):
     if release_id is None:
         import tomllib
@@ -125,127 +260,8 @@ def publish_collection(source, output, release_id=None):
     output.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(prefix=".public-", dir=output) as directory:
         stage = Path(directory)
-        shutil.copyfile(source / source_database, stage / "tychonides.sqlite")
-        with closing(sqlite3.connect(stage / "tychonides.sqlite")) as db:
-            enrich_catalogue(db, load_registry())
-            create_indexes(db)
-            with db:
-                revise_counted_sign_boundaries(db)
-                db.execute(
-                    "UPDATE artifacts SET content=NULL, redistribution_status='source_terms_apply_reference_only'"
-                )
-                for sid, frame, version, payload in db.execute(
-                    "SELECT source_id,frame_id,version_id,metadata_json FROM images"
-                ).fetchall():
-                    clean = {k: v for k, v in json.loads(payload).items() if k in IMAGE_FIELDS}
-                    db.execute(
-                        "UPDATE images SET metadata_json=? WHERE source_id=? AND frame_id=? AND version_id=?",
-                        (encoded(clean), sid, frame, version),
-                    )
-                for key in (
-                    "publication_status",
-                    "release_id",
-                    "historical_release",
-                    "modern_quantities",
-                    "external_image_versions",
-                    "historical_subset_release",
-                    "historical_subset_version",
-                    "historical_subset_version_kind",
-                ):
-                    db.execute("DELETE FROM metadata WHERE key=?", (key,))
-                # Entries written for the first Mars selection keep that name. The counts
-                # under the catalogue's own name cover every current interpretation.
-                selection = {
-                    key: json.loads(value)
-                    for key, value in db.execute(
-                        "SELECT key,value_json FROM metadata WHERE key IN (?,?,?,?,?) ORDER BY key",
-                        SELECTION_FIELDS,
-                    ).fetchall()
-                }
-                db.execute("DELETE FROM metadata WHERE key IN (?,?,?,?,?)", SELECTION_FIELDS)
-                meta = dict(
-                    publication_status="research_catalogue",
-                    release_id=release_id,
-                    normalization_counts=dict(
-                        db.execute(
-                            """
-                            SELECT i.status,count(*) FROM interpretations i WHERE i.version=
-                             (SELECT MAX(version) FROM interpretations x
-                              WHERE x.quantity_id=i.quantity_id)
-                            GROUP BY i.status ORDER BY i.status
-                            """
-                        )
-                    ),
-                    **({"first_mars_selection": selection} if selection else {}),
-                    code_license="AGPL-3.0-or-later",
-                    data_license="CC0-1.0",
-                    license_scope="Project contributions; third-party sources retain their terms",
-                    image_pixels_included=False,
-                    source_artifact_bytes_included=False,
-                )
-                db.execute(
-                    "UPDATE metadata SET value_json=? WHERE key='schema_version'",
-                    (str(PUBLIC_SCHEMA),),
-                )
-                for key, value in meta.items():
-                    db.execute("INSERT INTO metadata VALUES (?,?)", (key, encoded(value)))
-            counts = {
-                key: db.execute("SELECT count(*) FROM " + table).fetchone()[0]
-                for key, table in [
-                    ("quantities", "quantities"),
-                    ("groups", "groups"),
-                    ("sources", "sources"),
-                    ("images", "images"),
-                    ("artifacts", "artifacts"),
-                    ("controls", "control_links"),
-                    ("interpretations", "interpretations"),
-                ]
-            }
-            per_source = dict(
-                db.execute("SELECT source_id,count(*) FROM quantities GROUP BY source_id")
-            )
-            for (table,) in db.execute(
-                "SELECT name FROM sqlite_master WHERE type='table'"
-            ).fetchall():
-                for row in db.execute(f'SELECT * FROM "{table}"'):
-                    if any(isinstance(v, str) and PRIVATE.search(v) for v in row):
-                        raise ValueError("Private material remains in public projection: " + table)
-            db.row_factory = sqlite3.Row
-            from .csv_projection import project_csv
-
-            columns = public_columns()
-            with (stage / "tychonides.csv").open("w", encoding="utf-8", newline="") as outgoing:
-                writer = csv.DictWriter(outgoing, fieldnames=columns)
-                writer.writeheader()
-                writer.writerows(project_csv(db, columns))
-            db.commit()
-            db.execute("PRAGMA page_size=4096")
-            db.execute("VACUUM")
-        with (stage / "tychonides.csv").open(encoding="utf-8") as stream:
-            if any(PRIVATE.search(line) for line in stream):
-                raise ValueError("Private material remains in CSV")
-        for name in ("tychonides.sqlite", "tychonides.csv"):
-            pack(stage / name)
-        manifest = dict(
-            release_id=release_id,
-            schema_version=PUBLIC_SCHEMA,
-            status="research_catalogue",
-            index_contract=1,
-            vocabulary_contract=1,
-            **counts,
-            quantities_by_source=per_source,
-            code_license="AGPL-3.0-or-later",
-            data_license="CC0-1.0",
-            license_scope=meta["license_scope"],
-            sqlite_sha256=digest(stage / "tychonides.sqlite"),
-            csv_sha256=digest(stage / "tychonides.csv"),
-            output_hashes={name: digest(stage / name) for name in RELEASE_FILES},
-            download_urls={
-                name: f"https://github.com/sweisman/tychonides/releases/download/{release_id}/{name}"
-                for name in RELEASE_FILES
-            },
-        )
-        write_json_atomic(stage / "manifest.json", manifest)
+        projection = project_database(source / source_database, stage, release_id)
+        manifest = pack_projection(stage, release_id, **projection)
         validate_release(stage)
         if any(digest(source / n) != checksum for n, checksum in original_hashes.items()):
             raise ValueError("Working input changed during publication")

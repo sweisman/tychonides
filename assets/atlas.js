@@ -1016,8 +1016,19 @@ function tables(){
   metric(r.degrees+"° calculated · "+r.expression+" printed");
   if(r.difference_arcsec==="—")note("This cell lacks a numerical interpretation.");
   else note("Calculated minus printed, on the shortest arc, is "+r.difference_arcsec+"″. The parameters are those of the study.");
-  link(canvas,"Inspect the printed cell","../resources/catalog/search.html?id="+encodeURIComponent(r.id));
-  plot("Differences across this table",rows.map(z=>point(z.argument_degrees,z.difference_arcsec,"Calculated minus printed",z.expression)),"Argument (°)","Difference (″)",{marks:[num(r.argument_degrees)]});
+  const sagittarius="assertion-slongomontanus-astronomia-danica-8424ae77eda00ce7f091";
+  if(r.id===sagittarius){
+    note("The last entry for Sagittarius reads 329°52′. The first entry for Capricorn gives 229°52′ for the same point. The table keeps both readings.");
+    link(canvas,"Inspect page 72","https://archive.org/details/astronomiadanica00long/page/n87/mode/1up");
+  }else link(canvas,"Inspect the printed cell","../resources/catalog/search.html?id="+encodeURIComponent(r.id));
+  const boundary=rows.some(z=>z.id===sagittarius);
+  const detail=boundary&&choose("Plot range",["All cells","Except 30° Sagittarius"])==="Except 30° Sagittarius";
+  const shown=detail?rows.filter(z=>z.id!==sagittarius):rows;
+  const degrees=boundary&&!detail;
+  if(boundary)note("The two cells at 270° differ by 100°. Use Plot range to examine the other differences in arcseconds. The table below keeps both entries.");
+  plot(detail?"Differences except 30° Sagittarius":"Differences across this table",
+       shown.map(z=>point(z.argument_degrees,degrees?num(z.difference_arcsec)/3600:z.difference_arcsec,"Calculated minus printed",z.expression)),
+       "Argument (°)",degrees?"Difference (°)":"Difference (″)",{marks:[num(r.argument_degrees)]});
   table("All entries, including unresolved cells",rows);
  }
 }

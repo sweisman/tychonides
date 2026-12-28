@@ -27,6 +27,12 @@ class HistoricalStudyTests(unittest.TestCase):
             self.assertEqual(as_csv(table), m.read(m.OUTPUT / f"mars-{name}.csv"))
         self.assertEqual(len(results["annual-orb"]), 4)
         self.assertEqual(len(results["latitude-canon"]), 372)
+        south = {
+            row["annual_anomaly"]: row["printed_arcmin"]
+            for row in results["latitude-canon"]
+            if row["latitude"] == "south" and row["panel"] == 0
+        }
+        self.assertEqual((south[16], south[21]), (67, 68))
 
     def test_each_daily_result_and_both_venus_declinations(self):
         import zero_point_days as z
@@ -145,5 +151,8 @@ class HistoricalStudyTests(unittest.TestCase):
         self.assertEqual(as_csv(rows), g.read(g.OUTPUT / "geographical-places.csv"))
         self.assertEqual(as_csv(regions), g.read(g.OUTPUT / "geographical-regions.csv"))
         self.assertEqual(len(rows), 184)
+        (morsburg,) = (r for r in rows if r["native_place"] == "Morsburg [Merseburg]")
+        self.assertAlmostEqual(morsburg["historical_latitude_deg"], 51 + 23 / 60, places=5)
+        self.assertFalse(morsburg["region"])
         self.assertEqual(sum(bool(r["alternate_latitude_difference_arcmin"]) for r in rows), 1)
         self.assertEqual(sum(r["time_minus_longitude_conversion_seconds"] == "0" for r in rows), 50)

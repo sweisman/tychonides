@@ -9,6 +9,7 @@ from datetime import date
 from fractions import Fraction
 from pathlib import Path
 
+from danica_readings import reading, revisions
 import longomontanus_mars as mars
 from lunar_inequalities import read, write
 
@@ -19,13 +20,25 @@ OUTPUT = HERE.parent / "docs/figures"
 
 def select(db):
     rows = []
-    for key, page, expression, data in db.execute(
-        "SELECT c.id,c.printed_page,c.expression,s.value_json FROM catalogue c "
+    for key, page, expression, current, role, data in db.execute(
+        "SELECT c.id,c.printed_page,c.expression,c.value_exact,c.role,s.value_json FROM catalogue c "
         "JOIN quantity_contexts q ON q.id=c.id JOIN contexts s USING(context_id,scope_id) "
         "WHERE c.source_id='longomontanus-astronomia-danica' AND "
         "json_extract(s.value_json,'$.study')='mars-orb-tables'"
     ):
         ctx = json.loads(data)
+        value = ctx["reviewed_value_exact"]
+        if key in revisions():
+            if (ctx["table_section"], ctx["column_meaning"], ctx["reviewed_unit"]) != (
+                "latitude table",
+                "south",
+                "arcsecond",
+            ):
+                raise ValueError(f"Unexpected Mars table revision for {key}")
+            # The context identifies the original selection. Its stored value
+            # predates the new reading of the southern limit on page 394.
+            argument = ctx["row_argument"].removeprefix("0.")
+            expression, value = reading(key, expression, current, page, argument, role)
         rows.append(
             dict(
                 section=ctx["table_section"],
@@ -34,7 +47,7 @@ def select(db):
                 id=key,
                 page=page,
                 expression=expression,
-                value_exact=ctx["reviewed_value_exact"],
+                value_exact=value,
                 unit=ctx["reviewed_unit"],
             )
         )

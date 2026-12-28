@@ -1,0 +1,339 @@
+id,page,column,left_degree,placement,action,reading,arcsec,previous_arcsec
+assertion-slongomontanus-astronomia-danica-17b1c42ecccc6febf5d3,364,3,0,interval,unchanged,6′ 35″,395,395
+assertion-slongomontanus-astronomia-danica-510bae515558239efe8b,364,3,1,interval,unchanged,6′ 35″,395,395
+assertion-slongomontanus-astronomia-danica-c5e0e43eb984539ff543,364,3,2,interval,unchanged,6′ 35″,395,395
+assertion-slongomontanus-astronomia-danica-1ed1b2b73a0450a2c269,364,3,3,interval,unchanged,6′ 35″,395,395
+assertion-slongomontanus-astronomia-danica-ff827222f08bc62eb600,364,3,4,interval,unchanged,6′ 35″,395,395
+assertion-slongomontanus-astronomia-danica-acb110ddb0e00118d1c6,364,3,5,interval,revised,6′ 34″,394,395
+assertion-slongomontanus-astronomia-danica-66cdddab905857d0490e,364,3,6,interval,unchanged,6′ 34″,394,394
+assertion-slongomontanus-astronomia-danica-dfd0c72f492c5d5fd4f0,364,3,7,interval,revised,6′ 33″,393,394
+assertion-slongomontanus-astronomia-danica-0368a4e64973a05c96bf,364,3,8,interval,revised,6′ 32″,392,393
+assertion-slongomontanus-astronomia-danica-bf23079a2bcb39cac815,364,3,9,interval,revised,6′ 31″,391,392
+assertion-slongomontanus-astronomia-danica-13dedd3b07b8c3433b00,364,3,10,interval,revised,6′ 30″,390,391
+assertion-slongomontanus-astronomia-danica-f02227b7e3fb4aadd9f9,364,3,11,interval,revised,6′ 29″,389,390
+assertion-slongomontanus-astronomia-danica-9f84faa8ecd7002c6f9b,364,3,12,interval,revised,6′ 28″,388,389
+assertion-slongomontanus-astronomia-danica-65b002a11616bac5ecf6,364,3,13,interval,revised,6′ 27″,387,388
+assertion-slongomontanus-astronomia-danica-c975fb88a198acd13268,364,3,14,interval,revised,6′ 25″,385,387
+assertion-slongomontanus-astronomia-danica-f47b174045fed055f2fa,364,3,15,interval,revised,6′ 22″,382,385
+assertion-slongomontanus-astronomia-danica-1ae2f93032ac587804d2,364,3,16,interval,revised,6′ 21″,381,382
+assertion-slongomontanus-astronomia-danica-511095ac86daaa5d6e38,364,3,17,interval,revised,6′ 20″,380,381
+assertion-slongomontanus-astronomia-danica-7aa6a17a06964bcc45ee,364,3,18,interval,revised,6′ 18″,378,380
+assertion-slongomontanus-astronomia-danica-b74dd030b8420804617d,364,3,19,interval,revised,6′ 16″,376,378
+assertion-slongomontanus-astronomia-danica-9d44b7313f8320aa584c,364,3,20,interval,revised,6′ 15″,375,376
+assertion-slongomontanus-astronomia-danica-bfff4a750dd5e9e0dcbc,364,3,21,interval,revised,6′ 12″,372,375
+assertion-slongomontanus-astronomia-danica-7ea00fcdaf3d7b8e5c0e,364,3,22,interval,revised,6′ 9″,369,372
+assertion-slongomontanus-astronomia-danica-e4dbf6ffa0004179b66f,364,3,23,interval,revised,6′ 7″,367,369
+assertion-slongomontanus-astronomia-danica-0d79d03a9933abe57295,364,3,24,interval,revised,6′ 5″,365,367
+assertion-slongomontanus-astronomia-danica-2a99a7442f1587078626,364,3,25,interval,revised,6′ 2″,362,365
+assertion-slongomontanus-astronomia-danica-bce33031634dd90cd18f,364,3,26,interval,revised,5′ 0″,300,362
+assertion-slongomontanus-astronomia-danica-54cb722ec7dcec87767c,364,3,27,interval,revised,5′ 57″,357,360
+assertion-slongomontanus-astronomia-danica-ef0690a1eb1ba3a236ef,364,3,28,interval,revised,5′ 54″,354,357
+assertion-slongomontanus-astronomia-danica-f97212394ceba3aeeb44,364,3,29,interval,revised,5′ 51″,351,354
+assertion-slongomontanus-astronomia-danica-c93b4d79b4656966a32a,364,3,30,blank,retired,,,351
+assertion-slongomontanus-astronomia-danica-db398096ce2dcfdf1189,364,7,0,interval,unchanged,5′ 22″,322,322
+assertion-slongomontanus-astronomia-danica-9db0ccf68d29522e22fa,364,7,1,interval,unchanged,5′ 22″,322,322
+assertion-slongomontanus-astronomia-danica-b04066436106c77a9817,364,7,2,interval,unchanged,5′ 21″,321,321
+assertion-slongomontanus-astronomia-danica-8e99d8ae950301c2d05e,364,7,3,interval,unchanged,5′ 20″,320,320
+assertion-slongomontanus-astronomia-danica-7d9f55c1a058b5625347,364,7,4,interval,unchanged,5′ 20″,320,320
+assertion-slongomontanus-astronomia-danica-c8b90e9d1e7390cabaad,364,7,5,interval,unchanged,5′ 20″,320,320
+assertion-slongomontanus-astronomia-danica-755d14e5788115c33f17,364,7,6,interval,unchanged,5′ 19″,319,319
+assertion-slongomontanus-astronomia-danica-8ae1fe00e6e49a0089fd,364,7,7,interval,unchanged,5′ 19″,319,319
+assertion-slongomontanus-astronomia-danica-d2a9c84afe6d82fcbb49,364,7,8,interval,unchanged,5′ 18″,318,318
+assertion-slongomontanus-astronomia-danica-7a4d6ab924a7685bdb1f,364,7,9,interval,unchanged,5′ 18″,318,318
+assertion-slongomontanus-astronomia-danica-7d9a1371c168c07ab9bc,364,7,10,interval,revised,5′ 17″,317,318
+assertion-slongomontanus-astronomia-danica-51952473f2e7e02b6da5,364,7,11,interval,unchanged,5′ 17″,317,317
+assertion-slongomontanus-astronomia-danica-cc5d20edd9775ec7d97f,364,7,12,interval,revised,5′ 16″,316,317
+assertion-slongomontanus-astronomia-danica-d9440e169c9f5996576e,364,7,13,interval,unchanged,5′ 16″,316,316
+assertion-slongomontanus-astronomia-danica-e85a3520beab22dd2c58,364,7,14,interval,revised,5′ 15″,315,316
+assertion-slongomontanus-astronomia-danica-340d4c2db771c73524fe,364,7,15,interval,revised,5′ 14″,314,315
+assertion-slongomontanus-astronomia-danica-2c3c04e738e55c1c181b,364,7,16,interval,revised,5′ 12″,312,314
+assertion-slongomontanus-astronomia-danica-f7c288469de1aed56628,364,7,17,interval,revised,5′ 10″,310,312
+assertion-slongomontanus-astronomia-danica-39e199a17a86531495f6,364,7,18,interval,revised,5′ 9″,309,310
+assertion-slongomontanus-astronomia-danica-c60a768f5a80d21419e3,364,7,19,interval,revised,5′ 8″,308,309
+assertion-slongomontanus-astronomia-danica-533b8cdde78a1c6b1f0f,364,7,20,interval,revised,5′ 7″,307,308
+assertion-slongomontanus-astronomia-danica-f186a9549c1f9f9b9600,364,7,21,interval,revised,5′ 5″,305,307
+assertion-slongomontanus-astronomia-danica-6c39c350b04d3f55085f,364,7,22,interval,revised,5′ 3″,303,305
+assertion-slongomontanus-astronomia-danica-c6f73f7455b0fab7adee,364,7,23,interval,revised,5′ 0″,300,303
+assertion-slongomontanus-astronomia-danica-cbddd4e7e377915a368d,364,7,24,interval,revised,4′ 59″,299,300
+assertion-slongomontanus-astronomia-danica-c9a7d9f09574fc83b349,364,7,25,interval,revised,4′ 58″,298,299
+assertion-slongomontanus-astronomia-danica-aea8438ce4d95a8fc7e7,364,7,26,interval,revised,4′ 56″,296,298
+assertion-slongomontanus-astronomia-danica-47669101050aed204a87,364,7,27,interval,revised,4′ 55″,295,296
+assertion-slongomontanus-astronomia-danica-0f1c630e570a5665e60c,364,7,28,interval,revised,4′ 53″,293,295
+assertion-slongomontanus-astronomia-danica-ecec2a76a379f7966d6e,364,7,29,interval,revised,4′ 50″,290,293
+assertion-slongomontanus-astronomia-danica-626a568f0c9972405c02,364,7,30,blank,retired,,,290
+assertion-slongomontanus-astronomia-danica-3727ce6a188a304192ab,364,9,0,interval,unchanged,36″,36,36
+assertion-slongomontanus-astronomia-danica-98c7c205d1bac3be4591,364,9,1,interval,unchanged,36″,36,36
+assertion-slongomontanus-astronomia-danica-043480aeec3d12791c71,364,9,2,interval,unchanged,35″,35,35
+assertion-slongomontanus-astronomia-danica-dcedeb972f11a0ee98b3,364,9,3,interval,unchanged,35″,35,35
+assertion-slongomontanus-astronomia-danica-744dcddd6c6efb38e72b,364,9,4,interval,unchanged,35″,35,35
+assertion-slongomontanus-astronomia-danica-af734e0ab4ed7515cfc6,364,9,5,interval,unchanged,35″,35,35
+assertion-slongomontanus-astronomia-danica-dd4af456c543a4871c53,364,9,6,interval,unchanged,35″,35,35
+assertion-slongomontanus-astronomia-danica-cb9d77e709bd80e9e40e,364,9,7,interval,unchanged,35″,35,35
+assertion-slongomontanus-astronomia-danica-5e3334e6d9a374973e2b,364,9,8,interval,revised,36″,36,35
+assertion-slongomontanus-astronomia-danica-6b6b3456d4cb1ad818da,364,9,9,interval,revised,35″,35,36
+assertion-slongomontanus-astronomia-danica-f728c71d3f433d9481f2,364,9,10,interval,unchanged,35″,35,35
+assertion-slongomontanus-astronomia-danica-97e1a2f9a11cb7ad0881,364,9,11,interval,unchanged,35″,35,35
+assertion-slongomontanus-astronomia-danica-693564b43399333609db,364,9,12,interval,unchanged,35″,35,35
+assertion-slongomontanus-astronomia-danica-afc78d89feeb01819fe3,364,9,13,interval,unchanged,35″,35,35
+assertion-slongomontanus-astronomia-danica-67c915df0fdd22c4fac9,364,9,14,interval,unchanged,35″,35,35
+assertion-slongomontanus-astronomia-danica-20f4627e4bd8c1a9cfc8,364,9,15,interval,revised,34″,34,35
+assertion-slongomontanus-astronomia-danica-c454d454980c61a435f0,364,9,16,interval,revised,35″,35,34
+assertion-slongomontanus-astronomia-danica-56711888422f067ed9ba,364,9,17,interval,unchanged,35″,35,35
+assertion-slongomontanus-astronomia-danica-c173062af9309f94fab2,364,9,18,interval,unchanged,35″,35,35
+assertion-slongomontanus-astronomia-danica-edb7b7d0a52cae9f7c6a,364,9,19,interval,revised,34″,34,35
+assertion-slongomontanus-astronomia-danica-9c80400a49c8ee803606,364,9,20,interval,revised,35″,35,34
+assertion-slongomontanus-astronomia-danica-f06f361362fc62ef3196,364,9,21,interval,revised,34″,34,35
+assertion-slongomontanus-astronomia-danica-d6b7c50f71ff336ecbe4,364,9,22,interval,unchanged,34″,34,34
+assertion-slongomontanus-astronomia-danica-c4fdbc86311b8bbd4835,364,9,23,interval,unchanged,34″,34,34
+assertion-slongomontanus-astronomia-danica-a2387d66b12d57c6bb92,364,9,24,interval,unchanged,34″,34,34
+assertion-slongomontanus-astronomia-danica-377332a995ae201e12da,364,9,25,interval,unchanged,34″,34,34
+assertion-slongomontanus-astronomia-danica-0b59a9e92d6ce3cf2d25,364,9,26,interval,revised,33″,33,34
+assertion-slongomontanus-astronomia-danica-083a389f9bbee0d37dec,364,9,27,interval,unchanged,33″,33,33
+assertion-slongomontanus-astronomia-danica-3ded5d3f09bb2623bab4,364,9,28,interval,unchanged,33″,33,33
+assertion-slongomontanus-astronomia-danica-0460dd7bc5a0cec7daaf,364,9,29,interval,unchanged,33″,33,33
+assertion-slongomontanus-astronomia-danica-a8a5dd8d15304c0d6be8,364,9,30,blank,retired,,,33
+assertion-slongomontanus-astronomia-danica-c39a9f47cf52bb417bd3,370,9,0,interval,unchanged,46″,46,46
+assertion-slongomontanus-astronomia-danica-4dbcf43ff6791c1a11a6,370,9,1,interval,unchanged,46″,46,46
+assertion-slongomontanus-astronomia-danica-261fa1dfa0809a204735,370,9,2,interval,unchanged,45″,45,45
+assertion-slongomontanus-astronomia-danica-552597ae9d8cd6f3e243,370,9,3,interval,unchanged,45″,45,45
+assertion-slongomontanus-astronomia-danica-cd0bc58ef55087448e0b,370,9,4,interval,unchanged,45″,45,45
+assertion-slongomontanus-astronomia-danica-fb61eb7386a430dbb006,370,9,5,interval,revised,46″,46,45
+assertion-slongomontanus-astronomia-danica-3dbc5bb6caff84e441d8,370,9,6,interval,unchanged,46″,46,46
+assertion-slongomontanus-astronomia-danica-11f2a1b939d939051c54,370,9,7,interval,unchanged,46″,46,46
+assertion-slongomontanus-astronomia-danica-40c5938f68a785bdca44,370,9,8,interval,unchanged,46″,46,46
+assertion-slongomontanus-astronomia-danica-4c27c4d8f659e83537df,370,9,9,interval,unchanged,46″,46,46
+assertion-slongomontanus-astronomia-danica-5ff686c15d278325a19f,370,9,10,interval,unchanged,46″,46,46
+assertion-slongomontanus-astronomia-danica-d7f959a9a5c5c8c2c1d0,370,9,11,interval,unchanged,46″,46,46
+assertion-slongomontanus-astronomia-danica-f01e67ba4caf5f99d967,370,9,12,interval,unchanged,46″,46,46
+assertion-slongomontanus-astronomia-danica-00e6d44a6578c4155c08,370,9,13,interval,revised,45″,45,46
+assertion-slongomontanus-astronomia-danica-ebee79062b282d2ad729,370,9,14,interval,unchanged,45″,45,45
+assertion-slongomontanus-astronomia-danica-971ef59f3dfb47d73f5b,370,9,15,interval,revised,46″,46,45
+assertion-slongomontanus-astronomia-danica-6511fa415224bf378302,370,9,16,interval,unchanged,46″,46,46
+assertion-slongomontanus-astronomia-danica-ef72f31d508150718e97,370,9,17,interval,revised,45″,45,46
+assertion-slongomontanus-astronomia-danica-9c81873b42b72d43e23b,370,9,18,interval,unchanged,45″,45,45
+assertion-slongomontanus-astronomia-danica-ce01a85f986007f81355,370,9,19,interval,unchanged,45″,45,45
+assertion-slongomontanus-astronomia-danica-9ad394656f5d2b6aa29e,370,9,20,interval,unchanged,45″,45,45
+assertion-slongomontanus-astronomia-danica-120eae52f29027349911,370,9,21,interval,unchanged,45″,45,45
+assertion-slongomontanus-astronomia-danica-833997d7a2b6e6ea6043,370,9,22,interval,unchanged,45″,45,45
+assertion-slongomontanus-astronomia-danica-1c1b79b5e25adb14fc6b,370,9,23,interval,unchanged,45″,45,45
+assertion-slongomontanus-astronomia-danica-6755f4a53969797a99b8,370,9,24,interval,unchanged,45″,45,45
+assertion-slongomontanus-astronomia-danica-da2fb1a74b82fbcb52cf,370,9,25,interval,unchanged,45″,45,45
+assertion-slongomontanus-astronomia-danica-ea2316e170a5ebb09453,370,9,26,interval,unchanged,45″,45,45
+assertion-slongomontanus-astronomia-danica-194fae5f6884d4b9ecc5,370,9,27,interval,unchanged,45″,45,45
+assertion-slongomontanus-astronomia-danica-84b6d1beb3e8de6f073f,370,9,28,interval,unchanged,45″,45,45
+assertion-slongomontanus-astronomia-danica-9a5c9bea00a340e62137,370,9,29,interval,unchanged,44″,44,44
+assertion-slongomontanus-astronomia-danica-658a49ed4249e5d6a1d6,371,9,0,row,unchanged,44″,44,44
+assertion-slongomontanus-astronomia-danica-146425cff06353d0ae80,371,9,1,row,unchanged,45″,45,45
+assertion-slongomontanus-astronomia-danica-a2ab2b5e74268d6ac15e,371,9,2,row,unchanged,44″,44,44
+assertion-slongomontanus-astronomia-danica-2c121a6fa31b4e1c7bf4,371,9,3,row,unchanged,44″,44,44
+assertion-slongomontanus-astronomia-danica-9619a179f0308199fc31,371,9,4,row,unchanged,44″,44,44
+assertion-slongomontanus-astronomia-danica-cb3464d38c5aa4ab0baa,371,9,5,row,unchanged,44″,44,44
+assertion-slongomontanus-astronomia-danica-4117fb64963a0c1ab7ff,371,9,6,row,unchanged,44″,44,44
+assertion-slongomontanus-astronomia-danica-43c1e4c54206b1b05d08,371,9,7,row,unchanged,44″,44,44
+assertion-slongomontanus-astronomia-danica-224cd70226e8ee1be6a2,371,9,8,row,unchanged,44″,44,44
+assertion-slongomontanus-astronomia-danica-a723ab032b2df1c6b26c,371,9,9,row,unchanged,43″,43,43
+assertion-slongomontanus-astronomia-danica-1c6c1ac22ee787823c82,371,9,10,row,unchanged,43″,43,43
+assertion-slongomontanus-astronomia-danica-254610cbffab166bb341,371,9,11,row,unchanged,43″,43,43
+assertion-slongomontanus-astronomia-danica-dc21f303f01761103d3c,371,9,12,row,unchanged,43″,43,43
+assertion-slongomontanus-astronomia-danica-881eea29d34b13e26a10,371,9,13,row,unchanged,43″,43,43
+assertion-slongomontanus-astronomia-danica-ee6f1de1eee49e1c359a,371,9,14,row,unchanged,42″,42,42
+assertion-slongomontanus-astronomia-danica-288951912052c652570b,371,9,15,row,unchanged,42″,42,42
+assertion-slongomontanus-astronomia-danica-cc8bb853144ab0fd713d,371,9,16,row,unchanged,42″,42,42
+assertion-slongomontanus-astronomia-danica-f6bab4a7cf9d5e6d8afb,371,9,17,row,unchanged,42″,42,42
+assertion-slongomontanus-astronomia-danica-af2eb58d1b14f3045945,371,9,18,row,unchanged,42″,42,42
+assertion-slongomontanus-astronomia-danica-9181a6ddfbcc8356b70e,371,9,19,row,unchanged,41″,41,41
+assertion-slongomontanus-astronomia-danica-050d902f7f9bd689b1bf,371,9,20,row,unchanged,41″,41,41
+assertion-slongomontanus-astronomia-danica-786abed2c03908673338,371,9,21,row,unchanged,41″,41,41
+assertion-slongomontanus-astronomia-danica-e3161e59cd8982bb2e8b,371,9,22,row,unchanged,41″,41,41
+assertion-slongomontanus-astronomia-danica-e4bb5e424274e1cd9232,371,9,23,row,unchanged,41″,41,41
+assertion-slongomontanus-astronomia-danica-5f00b31b9a4143a7f315,371,9,24,row,unchanged,40″,40,40
+assertion-slongomontanus-astronomia-danica-f27d938a53d287476141,371,9,25,row,unchanged,40″,40,40
+assertion-slongomontanus-astronomia-danica-7fb7f77b15234cc63ebf,371,9,26,row,unchanged,40″,40,40
+assertion-slongomontanus-astronomia-danica-607a2f41baea137100e3,371,9,27,row,unchanged,40″,40,40
+assertion-slongomontanus-astronomia-danica-b2492bf137edbd8fe9bf,371,9,28,row,unchanged,40″,40,40
+assertion-slongomontanus-astronomia-danica-7065b06aa9ad994f65be,371,9,29,row,revised,40″,40,39
+assertion-slongomontanus-astronomia-danica-c01071644342277b7c51,371,9,30,row,added,39″,39,
+assertion-slongomontanus-astronomia-danica-1f2c1fc94950ad57873e,375,3,0,interval,unchanged,5′ 6″,306,306
+assertion-slongomontanus-astronomia-danica-c0dd8df08fa34e5e90cb,375,3,1,interval,unchanged,5′ 10″,310,310
+assertion-slongomontanus-astronomia-danica-094e5c183905c67293e4,375,3,2,interval,unchanged,5′ 13″,313,313
+assertion-slongomontanus-astronomia-danica-d4dac30c684e9fc9ac14,375,3,3,interval,unchanged,5′ 16″,316,316
+assertion-slongomontanus-astronomia-danica-df04c14f88ee23239760,375,3,4,interval,unchanged,5′ 17″,317,317
+assertion-slongomontanus-astronomia-danica-02bc9b7e94d8fe03cc42,375,3,5,interval,unchanged,5′ 19″,319,319
+assertion-slongomontanus-astronomia-danica-e79e463cd5cb3cf27afc,375,3,6,interval,unchanged,5′ 24″,324,324
+assertion-slongomontanus-astronomia-danica-dbb74920fed92e8282d4,375,3,7,interval,unchanged,5′ 29″,329,329
+assertion-slongomontanus-astronomia-danica-b66e4c7fb8202ac228b8,375,3,8,interval,unchanged,5′ 34″,334,334
+assertion-slongomontanus-astronomia-danica-26aaaf535fb31ab7b10f,375,3,9,interval,unchanged,5′ 37″,337,337
+assertion-slongomontanus-astronomia-danica-1c0a50554ec8c8e41222,375,3,10,interval,unchanged,5′ 38″,338,338
+assertion-slongomontanus-astronomia-danica-9f82f78ca65f7f8b2d73,375,3,11,interval,unchanged,5′ 39″,339,339
+assertion-slongomontanus-astronomia-danica-be92fbdd09c713897921,375,3,12,interval,unchanged,5′ 40″,340,340
+assertion-slongomontanus-astronomia-danica-7e52e9320d311ac1a0c0,375,3,13,interval,unchanged,5′ 40″,340,340
+assertion-slongomontanus-astronomia-danica-f1f2dd5686e65daf7045,375,3,14,interval,unchanged,5′ 42″,342,342
+assertion-slongomontanus-astronomia-danica-79741fdb11c312687266,375,3,15,interval,unchanged,5′ 44″,344,344
+assertion-slongomontanus-astronomia-danica-4e98076b7c2f0e71ada0,375,3,16,interval,unchanged,5′ 46″,346,346
+assertion-slongomontanus-astronomia-danica-9fd2b1e5f1cd2fdb0a55,375,3,17,interval,unchanged,5′ 48″,348,348
+assertion-slongomontanus-astronomia-danica-e4b1f40b800c9171bf00,375,3,18,interval,unchanged,5′ 51″,351,351
+assertion-slongomontanus-astronomia-danica-1d99d616f3120f088e74,375,3,19,interval,unchanged,5′ 54″,354,354
+assertion-slongomontanus-astronomia-danica-49edbdaf813b6bbd8c69,375,3,20,interval,unchanged,5′ 56″,356,356
+assertion-slongomontanus-astronomia-danica-40c89465ffcdc11435ba,375,3,21,interval,unchanged,5′ 56″,356,356
+assertion-slongomontanus-astronomia-danica-e4eaddd9623c4d057ca6,375,3,22,interval,unchanged,5′ 57″,357,357
+assertion-slongomontanus-astronomia-danica-008ccce4b1a408386cb9,375,3,23,interval,unchanged,5′ 57″,357,357
+assertion-slongomontanus-astronomia-danica-da323802f6fe5477ad76,375,3,24,interval,unchanged,5′ 58″,358,358
+assertion-slongomontanus-astronomia-danica-238c172eb41a1c7fb15c,375,3,25,interval,unchanged,5′ 58″,358,358
+assertion-slongomontanus-astronomia-danica-d895e3373f36bf288e3d,375,3,26,interval,revised,5′ 59″,359,358
+assertion-slongomontanus-astronomia-danica-7f7760817ce49684843a,375,3,27,interval,unchanged,5′ 59″,359,359
+assertion-slongomontanus-astronomia-danica-3b49762f0483c1a59ccd,375,3,28,interval,revised,6′ 0″,360,359
+assertion-slongomontanus-astronomia-danica-2b5ce670970b9008ff20,375,3,29,interval,revised,6′ 1″,361,360
+assertion-slongomontanus-astronomia-danica-ac3abd99ec4030a1c9d0,431,9,0,interval,unchanged,0′ 28″,28,28
+assertion-slongomontanus-astronomia-danica-7812ab693ed5d5131f27,431,9,1,interval,unchanged,0′ 28″,28,28
+assertion-slongomontanus-astronomia-danica-7c051915773a3721c43f,431,9,2,interval,unchanged,0′ 28″,28,28
+assertion-slongomontanus-astronomia-danica-8934ec9e0609620caa6c,431,9,3,interval,unchanged,0′ 28″,28,28
+assertion-slongomontanus-astronomia-danica-24e9534d1a75368490db,431,9,4,interval,unchanged,0′ 28″,28,28
+assertion-slongomontanus-astronomia-danica-b7eea44437410cb227c6,431,9,5,interval,unchanged,0′ 28″,28,28
+assertion-slongomontanus-astronomia-danica-278956d1a06134da00dd,431,9,6,interval,unchanged,0′ 28″,28,28
+assertion-slongomontanus-astronomia-danica-e2f32c541948e047dfd8,431,9,7,interval,unchanged,0′ 28″,28,28
+assertion-slongomontanus-astronomia-danica-0f6e52f63726c87c7391,431,9,8,interval,unchanged,0′ 28″,28,28
+assertion-slongomontanus-astronomia-danica-df2031dd9d7560ac9974,431,9,9,interval,unchanged,0′ 28″,28,28
+assertion-slongomontanus-astronomia-danica-f5d9b704f07acd341130,431,9,10,interval,unchanged,0′ 28″,28,28
+assertion-slongomontanus-astronomia-danica-2d81673d0bf7b8670c1b,431,9,11,interval,unchanged,0′ 28″,28,28
+assertion-slongomontanus-astronomia-danica-70c007106f2cbb62c8d2,431,9,12,interval,unchanged,0′ 28″,28,28
+assertion-slongomontanus-astronomia-danica-0b75aa9687fa239e6198,431,9,13,interval,unchanged,0′ 28″,28,28
+assertion-slongomontanus-astronomia-danica-4984062a8b4519a4410b,431,9,14,interval,unchanged,0′ 28″,28,28
+assertion-slongomontanus-astronomia-danica-e92910e8f901ba5a2f10,431,9,15,interval,unchanged,0′ 28″,28,28
+assertion-slongomontanus-astronomia-danica-9fcb92c68eaa553b6950,431,9,16,interval,unchanged,0′ 28″,28,28
+assertion-slongomontanus-astronomia-danica-fc97db6bfa520c2d6f29,431,9,17,interval,unchanged,0′ 28″,28,28
+assertion-slongomontanus-astronomia-danica-da7633c9bf7b726de2e8,431,9,18,interval,revised,0′ 29″,29,28
+assertion-slongomontanus-astronomia-danica-1e0890a61357075ed701,431,9,19,interval,unchanged,0′ 29″,29,29
+assertion-slongomontanus-astronomia-danica-16a8cdf5714b6e4fac47,431,9,20,interval,unchanged,0′ 29″,29,29
+assertion-slongomontanus-astronomia-danica-6527a3917b6d868d8f58,431,9,21,interval,unchanged,0′ 29″,29,29
+assertion-slongomontanus-astronomia-danica-2dc99f10f4569be4614b,431,9,22,interval,unchanged,0′ 29″,29,29
+assertion-slongomontanus-astronomia-danica-267aeb4ac9499eb6ccc0,431,9,23,interval,revised,0′ 30″,30,29
+assertion-slongomontanus-astronomia-danica-745c1e0cd2fbbc4cc12f,431,9,24,interval,unchanged,0′ 30″,30,30
+assertion-slongomontanus-astronomia-danica-56dd11eed476c1cac8db,431,9,25,interval,unchanged,0′ 30″,30,30
+assertion-slongomontanus-astronomia-danica-ad5ef3b02daa32180e65,431,9,26,interval,unchanged,0′ 30″,30,30
+assertion-slongomontanus-astronomia-danica-9dee7d0b19be89b85cd9,431,9,27,interval,unchanged,0′ 30″,30,30
+assertion-slongomontanus-astronomia-danica-61276bbc9a5be15d3cfa,431,9,28,interval,unchanged,0′ 31″,31,31
+assertion-slongomontanus-astronomia-danica-b13d0dabc294f66adc53,431,9,29,interval,unchanged,0′ 31″,31,31
+assertion-slongomontanus-astronomia-danica-31810c32d565910604b8,432,9,0,interval,unchanged,0′ 31″,31,31
+assertion-slongomontanus-astronomia-danica-078f27e464086a9f86e1,432,9,1,interval,unchanged,0′ 31″,31,31
+assertion-slongomontanus-astronomia-danica-de3235bc556c27d17aaf,432,9,2,interval,unchanged,0′ 31″,31,31
+assertion-slongomontanus-astronomia-danica-3980a666067d26a118d5,432,9,3,interval,unchanged,0′ 31″,31,31
+assertion-slongomontanus-astronomia-danica-224fc4d1b391942e0425,432,9,4,interval,unchanged,0′ 31″,31,31
+assertion-slongomontanus-astronomia-danica-a00069f7685a15d40066,432,9,5,interval,unchanged,0′ 31″,31,31
+assertion-slongomontanus-astronomia-danica-c0325e2ec87d64649373,432,9,6,interval,unchanged,0′ 31″,31,31
+assertion-slongomontanus-astronomia-danica-e98e2b50b3f991f2b464,432,9,7,interval,unchanged,0′ 31″,31,31
+assertion-slongomontanus-astronomia-danica-734ee4903f2ee8a30061,432,9,8,interval,unchanged,0′ 31″,31,31
+assertion-slongomontanus-astronomia-danica-08e4e061ce5e906ea9d3,432,9,9,interval,unchanged,0′ 31″,31,31
+assertion-slongomontanus-astronomia-danica-19c7e40e06b7b3b594d0,432,9,10,interval,unchanged,0′ 31″,31,31
+assertion-slongomontanus-astronomia-danica-b84bc88df778bd13f15c,432,9,11,interval,revised,0′ 32″,32,31
+assertion-slongomontanus-astronomia-danica-c3e48d7708bf36d740bc,432,9,12,interval,unchanged,0′ 32″,32,32
+assertion-slongomontanus-astronomia-danica-bc9559d37d65ed62480a,432,9,13,interval,unchanged,0′ 32″,32,32
+assertion-slongomontanus-astronomia-danica-1acb9ed5c2bc4440b218,432,9,14,interval,unchanged,0′ 32″,32,32
+assertion-slongomontanus-astronomia-danica-cd430b5dd44ef54023da,432,9,15,interval,unchanged,0′ 32″,32,32
+assertion-slongomontanus-astronomia-danica-e77ad5b8b98d64591ec3,432,9,16,interval,revised,0′ 33″,33,32
+assertion-slongomontanus-astronomia-danica-c572806d176b358e18f5,432,9,17,interval,unchanged,0′ 33″,33,33
+assertion-slongomontanus-astronomia-danica-466e1dd8b31908893350,432,9,18,interval,unchanged,0′ 33″,33,33
+assertion-slongomontanus-astronomia-danica-1c8e3315ac7c0d4370ea,432,9,19,interval,unchanged,0′ 33″,33,33
+assertion-slongomontanus-astronomia-danica-379bffbe935ac22a6d1a,432,9,20,interval,revised,0′ 34″,34,33
+assertion-slongomontanus-astronomia-danica-504835695194b8aee234,432,9,21,interval,unchanged,0′ 34″,34,34
+assertion-slongomontanus-astronomia-danica-66f4c8653435f340f2b6,432,9,22,interval,unchanged,0′ 34″,34,34
+assertion-slongomontanus-astronomia-danica-a2961794e7a69110a786,432,9,23,interval,unchanged,0′ 34″,34,34
+assertion-slongomontanus-astronomia-danica-26ee6f2b970d1ec98897,432,9,24,interval,unchanged,0′ 34″,34,34
+assertion-slongomontanus-astronomia-danica-19296c7992a83b10947c,432,9,25,interval,revised,0′ 35″,35,34
+assertion-slongomontanus-astronomia-danica-15d89b3194a557881cd5,432,9,26,interval,unchanged,0′ 35″,35,35
+assertion-slongomontanus-astronomia-danica-70a946635d1a22c6a68a,432,9,27,interval,unchanged,0′ 35″,35,35
+assertion-slongomontanus-astronomia-danica-9f6ea93798aa8b6825a6,432,9,28,interval,revised,0′ 36″,36,35
+assertion-slongomontanus-astronomia-danica-26a60774429079253718,432,9,29,interval,unchanged,0′ 36″,36,36
+assertion-slongomontanus-astronomia-danica-c42edb5dfe9094f3563f,432,9,30,blank,retired,,,36
+assertion-slongomontanus-astronomia-danica-5cf5891323e36b7d0e6d,439,3,0,interval,unchanged,2′ 28″,148,148
+assertion-slongomontanus-astronomia-danica-f0c76ab1ca3c64442ae9,439,3,1,interval,unchanged,2′ 28″,148,148
+assertion-slongomontanus-astronomia-danica-68770242b967137c5358,439,3,2,interval,unchanged,2′ 28″,148,148
+assertion-slongomontanus-astronomia-danica-013a5b12af654025ff86,439,3,3,interval,unchanged,2′ 28″,148,148
+assertion-slongomontanus-astronomia-danica-4b6306e8ea9402ebe966,439,3,4,interval,unchanged,2′ 28″,148,148
+assertion-slongomontanus-astronomia-danica-76e0364d06b384cc1460,439,3,5,interval,unchanged,2′ 28″,148,148
+assertion-slongomontanus-astronomia-danica-cc2969bab3110d595d84,439,3,6,interval,unchanged,2′ 28″,148,148
+assertion-slongomontanus-astronomia-danica-cbfc29a4d7a823ba903b,439,3,7,interval,unchanged,2′ 28″,148,148
+assertion-slongomontanus-astronomia-danica-4215a49592eeecf9fc5b,439,3,8,interval,unchanged,2′ 28″,148,148
+assertion-slongomontanus-astronomia-danica-60171c322c52b24c1095,439,3,9,interval,revised,2′ 29″,149,148
+assertion-slongomontanus-astronomia-danica-4ae0c4d773588dc946a3,439,3,10,interval,unchanged,2′ 29″,149,149
+assertion-slongomontanus-astronomia-danica-0da112d240f98cf6e321,439,3,11,interval,revised,2′ 27″,147,149
+assertion-slongomontanus-astronomia-danica-a543634ca859ffa6302a,439,3,12,interval,unchanged,2′ 27″,147,147
+assertion-slongomontanus-astronomia-danica-be71bda3a591cbdb3e9b,439,3,13,interval,revised,2′ 23″,143,147
+assertion-slongomontanus-astronomia-danica-0deba54abc6ceb6a8343,439,3,14,interval,revised,2′ 19″,139,143
+assertion-slongomontanus-astronomia-danica-18400792c0a0c5997c91,439,3,15,interval,revised,2′ 14″,134,139
+assertion-slongomontanus-astronomia-danica-a50dee5dfb01c409b8c7,439,3,16,interval,revised,2′ 13″,133,134
+assertion-slongomontanus-astronomia-danica-e123924c912a4d74ea29,439,3,17,interval,revised,2′ 10″,130,133
+assertion-slongomontanus-astronomia-danica-c8b85b924a6b0da8652a,439,3,18,interval,revised,2′ 5″,125,130
+assertion-slongomontanus-astronomia-danica-a1436f952b6d252d89fe,439,3,19,interval,revised,2′ 3″,123,125
+assertion-slongomontanus-astronomia-danica-a9ab84784f197616880c,439,3,20,interval,revised,2′ 0″,120,123
+assertion-slongomontanus-astronomia-danica-b32bbd106624df597a62,439,3,21,interval,revised,1′ 56″,116,120
+assertion-slongomontanus-astronomia-danica-005965921fcd9236a0c1,439,3,22,interval,revised,1′ 52″,112,116
+assertion-slongomontanus-astronomia-danica-f8771dde90dc337a3508,439,3,23,interval,revised,1′ 44″,104,112
+assertion-slongomontanus-astronomia-danica-a187ac17c5b3cf4953a0,439,3,24,interval,revised,1′ 40″,100,104
+assertion-slongomontanus-astronomia-danica-f5323873f627f0c13006,439,3,25,interval,revised,1′ 38″,98,100
+assertion-slongomontanus-astronomia-danica-a6c2b9fe9dd939355ca9,439,3,26,interval,revised,1′ 33″,93,98
+assertion-slongomontanus-astronomia-danica-42d99d70d1dcc5d03139,439,3,27,interval,revised,1′ 27″,87,93
+assertion-slongomontanus-astronomia-danica-9aa35b63edc6be79eb98,439,3,28,interval,revised,1′ 22″,82,87
+assertion-slongomontanus-astronomia-danica-3b0d27396e4ef8a5a7de,439,3,29,interval,revised,1′ 17″,77,82
+assertion-slongomontanus-astronomia-danica-32bdfe9562795816eec3,439,3,30,blank,retired,,,77
+assertion-slongomontanus-astronomia-danica-4bb750b3f034596264a2,440,3,0,interval,unchanged,1′ 12″,72,72
+assertion-slongomontanus-astronomia-danica-33a13620f65509a04d02,440,3,1,interval,unchanged,1′ 10″,70,70
+assertion-slongomontanus-astronomia-danica-158c880d2b42fd9b8dd8,440,3,2,interval,unchanged,1′ 9″,69,69
+assertion-slongomontanus-astronomia-danica-b8a473443ad726c2eecc,440,3,3,interval,unchanged,1′ 7″,67,67
+assertion-slongomontanus-astronomia-danica-a3faa293f23e7db9980d,440,3,4,interval,unchanged,1′ 6″,66,66
+assertion-slongomontanus-astronomia-danica-8f3c9b0f49ae6a3a9bbf,440,3,5,interval,unchanged,1′ 5″,65,65
+assertion-slongomontanus-astronomia-danica-932dad8cba434a3ba27c,440,3,6,interval,unchanged,1′ 4″,64,64
+assertion-slongomontanus-astronomia-danica-b5e4bf85781a530ae92b,440,3,7,interval,unchanged,1′ 4″,64,64
+assertion-slongomontanus-astronomia-danica-9bae98783b7ff4ad9e59,440,3,8,interval,unchanged,1′ 3″,63,63
+assertion-slongomontanus-astronomia-danica-65a67a6d3fb336acbfba,440,3,9,interval,unchanged,1′ 2″,62,62
+assertion-slongomontanus-astronomia-danica-537de7f5dbc50b4c8fa6,440,3,10,interval,unchanged,1′ 1″,61,61
+assertion-slongomontanus-astronomia-danica-d53fbfbbc54187d1cbb4,440,3,11,interval,unchanged,1′ 0″,60,60
+assertion-slongomontanus-astronomia-danica-9ba017e2c346386e6a33,440,3,12,interval,unchanged,0′ 59″,59,59
+assertion-slongomontanus-astronomia-danica-9228ecc09f68ee5c215b,440,3,13,interval,unchanged,0′ 58″,58,58
+assertion-slongomontanus-astronomia-danica-05d70bcb24e4d6383e3f,440,3,14,interval,unchanged,0′ 56″,56,56
+assertion-slongomontanus-astronomia-danica-b21de46b60c5d162f447,440,3,15,interval,unchanged,0′ 50″,50,50
+assertion-slongomontanus-astronomia-danica-dc850be3db86113608b9,440,3,16,interval,unchanged,0′ 46″,46,46
+assertion-slongomontanus-astronomia-danica-34cd22d9eec6cad19e59,440,3,17,interval,unchanged,0′ 31″,31,31
+assertion-slongomontanus-astronomia-danica-ad4dfe7b5604d72d9d68,440,3,18,interval,unchanged,0′ 0″,0,0
+assertion-slongomontanus-astronomia-danica-4a5f0638bd2f3dee481a,440,3,19,interval,revised,0′ 4″,4,0
+assertion-slongomontanus-astronomia-danica-0808b6e06f6fd3bec9a2,440,3,20,interval,revised,0′ 6″,6,4
+assertion-slongomontanus-astronomia-danica-2fb3b4fffd24c4f9c1af,440,3,21,interval,revised,0′ 8″,8,6
+assertion-slongomontanus-astronomia-danica-02c0d53aabe930a93741,440,3,22,interval,revised,0′ 11″,11,8
+assertion-slongomontanus-astronomia-danica-7d0e42f8aacace104c67,440,3,23,interval,revised,0′ 18″,18,11
+assertion-slongomontanus-astronomia-danica-09fae8acd5a946a15cac,440,3,24,interval,revised,0′ 22″,22,18
+assertion-slongomontanus-astronomia-danica-0898458a84f9429fb306,440,3,25,interval,revised,0′ 26″,26,22
+assertion-slongomontanus-astronomia-danica-b71d880ff7690ab92169,440,3,26,interval,revised,0′ 30″,30,26
+assertion-slongomontanus-astronomia-danica-e65e8da45dcdb27d6385,440,3,27,interval,revised,0′ 34″,34,30
+assertion-slongomontanus-astronomia-danica-478207bd3289a42265c6,440,3,28,interval,revised,0′ 40″,40,34
+assertion-slongomontanus-astronomia-danica-17cc6937177757ac917d,440,3,29,interval,revised,0′ 45″,45,40
+assertion-slongomontanus-astronomia-danica-77b8a8555bc1079a6d03,440,3,30,blank,retired,,,45
+assertion-slongomontanus-astronomia-danica-5637a8145165382b757d,442,7,0,interval,unchanged,22′ 34″,1354,1354
+assertion-slongomontanus-astronomia-danica-4d89bd2ddad965d75457,442,7,1,interval,unchanged,23′ 2″,1382,1382
+assertion-slongomontanus-astronomia-danica-a765c80d93cfad8dd75c,442,7,2,interval,unchanged,23′ 37″,1417,1417
+assertion-slongomontanus-astronomia-danica-bbce1653d2a564803f8f,442,7,3,interval,unchanged,24′ 2″,1442,1442
+assertion-slongomontanus-astronomia-danica-523747033b157161d368,442,7,4,interval,unchanged,24′ 24″,1464,1464
+assertion-slongomontanus-astronomia-danica-1a96f6e218fe9690aed3,442,7,5,interval,unchanged,24′ 44″,1484,1484
+assertion-slongomontanus-astronomia-danica-22ae00540ed021dbb04c,442,7,6,interval,unchanged,25′ 19″,1519,1519
+assertion-slongomontanus-astronomia-danica-07a79f9adc6a521b07ed,442,7,7,interval,unchanged,25′ 54″,1554,1554
+assertion-slongomontanus-astronomia-danica-85986c9be79bcfae38c9,442,7,8,interval,unchanged,26′ 32″,1592,1592
+assertion-slongomontanus-astronomia-danica-284edd16f8e2a80fabb4,442,7,9,interval,unchanged,27′ 13″,1633,1633
+assertion-slongomontanus-astronomia-danica-9b48cb5b15713e185049,442,7,10,interval,unchanged,27′ 54″,1674,1674
+assertion-slongomontanus-astronomia-danica-6c700240b40845e400a0,442,7,11,interval,unchanged,28′ 35″,1715,1715
+assertion-slongomontanus-astronomia-danica-03736a142d6c81a2ce24,442,7,12,interval,unchanged,29′ 11″,1751,1751
+assertion-slongomontanus-astronomia-danica-2198ff837c5ad61288e1,442,7,13,interval,unchanged,29′ 41″,1781,1781
+assertion-slongomontanus-astronomia-danica-c31030b319ccfd6ac954,442,7,14,interval,unchanged,30′ 6″,1806,1806
+assertion-slongomontanus-astronomia-danica-dc2ceb4d9f324c106ed6,442,7,15,interval,unchanged,30′ 26″,1826,1826
+assertion-slongomontanus-astronomia-danica-0ed867cea6317b31ef1d,442,7,16,interval,unchanged,30′ 46″,1846,1846
+assertion-slongomontanus-astronomia-danica-81dff6d93112dd73e88c,442,7,17,interval,unchanged,31′ 7″,1867,1867
+assertion-slongomontanus-astronomia-danica-fc473f92218766b7f056,442,7,18,interval,unchanged,31′ 27″,1887,1887
+assertion-slongomontanus-astronomia-danica-63987ebe0dabfcd16de3,442,7,19,interval,unchanged,31′ 48″,1908,1908
+assertion-slongomontanus-astronomia-danica-c0a86dad6517a9733612,442,7,20,interval,unchanged,32′ 17″,1937,1937
+assertion-slongomontanus-astronomia-danica-58be19eb40324e91c00c,442,7,21,interval,unchanged,32′ 36″,1956,1956
+assertion-slongomontanus-astronomia-danica-d6c0203d91a2c73430ec,442,7,22,interval,unchanged,32′ 56″,1976,1976
+assertion-slongomontanus-astronomia-danica-0cb2094e974239ca4158,442,7,23,interval,unchanged,33′ 10″,1990,1990
+assertion-slongomontanus-astronomia-danica-50dcc90da21513cb34ca,442,7,24,interval,unchanged,33′ 20″,2000,2000
+assertion-slongomontanus-astronomia-danica-fdcf3b53a570b870d87e,442,7,25,interval,unchanged,33′ 30″,2010,2010
+assertion-slongomontanus-astronomia-danica-c78b5026becf505af61f,442,7,26,interval,unchanged,33′ 35″,2015,2015
+assertion-slongomontanus-astronomia-danica-eb18a38fd77344f5d4ea,442,7,27,interval,revised,33′ 39″,2019,2015
+assertion-slongomontanus-astronomia-danica-49ba3dfb4050de20779b,442,7,28,interval,revised,33′ 40″,2020,2019
+assertion-slongomontanus-astronomia-danica-e1569a3d28b44769db1c,442,7,29,interval,revised,33′ 41″,2021,2020
+assertion-slongomontanus-astronomia-danica-88f274bb148414fd2228,442,7,30,blank,retired,,,2021

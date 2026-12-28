@@ -20,7 +20,7 @@ calculations. [*Progymnasmata*, pp. 81–90](sources.md) ·
 | Longomontanus, declination | 93 / 93 | 0.4″ | 2.0″ |
 | Longomontanus, right ascension | 372 / 372 | 13.2″ | 60.0″ |
 | Regiomontanus in Longomontanus, oblique ascension | 372 / 372 | 2′ 23″ | 12′ 06″ |
-| Regiomontanus in Longomontanus, oblique descension | 369 / 372 | 2′ 25″ | 1° 40′ 13″ |
+| Regiomontanus in Longomontanus, oblique descension | 369 / 372 | 2′ 25″ | 100° 04′ 55″ |
 
 Tycho divides a degree into six rows for declination, marking the whole degree
 when it changes. The calculation carries that degree through the following
@@ -40,7 +40,14 @@ calculation takes 23° 32′ from Longomontanus’s right-ascension example. At 
 α − arcsin(tan φ tan δ), and the descension uses the sum. Angular differences
 are taken across the shortest arc. No parameter is fitted to the cells.
 
-The largest differences refer to the catalog’s selected numerical readings.
+The two cells for 270° illustrate how a single printed digit can change the
+largest difference. [Page 72](https://archive.org/details/astronomiadanica00long/page/n87/mode/1up)
+gives 329°52′ at 30° Sagittarius and 229°52′ at 0° Capricorn. The revised
+edition proposes the second reading for both. The comparison keeps both
+printed cells. They differ from the calculation by +100°04′55″ and +4′55″.
+Using 229°52′ twice would reduce the largest absolute difference to 1°40′13″
+without changing the median to the nearest second.
+
 At longitude 172°, Tycho’s p. 88 gives 172° 39′ 25″. An earlier edition marked
 the seconds uncertain and proposed 25″. At longitude 356°, Longomontanus’s
 p. 72 prints 353° 69′ and the edition proposes 353° 59′. The earlier edition
@@ -58,4 +65,4 @@ Instrument scatter and uncertainties of observing time do not enter it.
 
 Run `python examples/recomputed_tables.py --catalog downloads/tychonides.sqlite`.
 With `--rows` the calculation prints each signed difference and its catalog
-ID. With release 1.4.10 the catalog check verifies the cell readings, their arguments, obliquities and site latitude where applicable.
+ID. The catalog check accepts the [documented earlier or revised reading](../examples/danica-edition-readings.csv) for the Sagittarius cell. It uses the revised reading for the calculation and checks the argument, obliquity and site latitude where study contexts are available.

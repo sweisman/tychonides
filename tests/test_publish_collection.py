@@ -17,6 +17,17 @@ from src.release_validation import validate_release
 
 
 class PrivacyScanTests(unittest.TestCase):
+    def test_projection_never_overwrites_a_working_database(self):
+        from src.publish_collection import project_database
+
+        with tempfile.TemporaryDirectory() as directory:
+            stage = Path(directory)
+            working = stage / "tychonides.sqlite"
+            working.write_bytes(b"original")
+            with self.assertRaisesRegex(ValueError, "empty staging directory"):
+                project_database(working, stage, "test")
+            self.assertEqual(working.read_bytes(), b"original")
+
     def test_distinguishes_the_water_bearer_from_credentials(self):
         self.assertIsNone(
             PRIVATE.search("The left Hand of the Water-bearer [Sinistra manus Aquarii]")
@@ -216,6 +227,16 @@ class PublicCollectionTests(unittest.TestCase):
             self.assertNotIn(b"/home/private", data)
             path = root / "check.sqlite"
             path.write_bytes(data)
+            self.assertEqual(
+                validate_release(root / "public", existing_database=path),
+                validate_release(root / "public"),
+            )
+            with self.assertRaisesRegex(ValueError, "Existing database checksum mismatch"):
+                validate_release(
+                    root / "public", existing_database=root / "working/tychonides.sqlite"
+                )
+            with self.assertRaisesRegex(ValueError, "Choose either"):
+                validate_release(root / "public", keep_database=path, existing_database=path)
             with closing(sqlite3.connect(path)) as db:
                 plan = db.execute(
                     "EXPLAIN QUERY PLAN SELECT id FROM quantity_contexts WHERE context_id=? AND scope_id=?",

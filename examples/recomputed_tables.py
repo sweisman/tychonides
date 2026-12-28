@@ -13,6 +13,7 @@ from collections import defaultdict
 from fractions import Fraction
 from pathlib import Path
 from statistics import mean, median
+from danica_readings import reading, revisions
 from checked_study_context import check_context, has_study_contexts
 
 from equation_of_time import (
@@ -117,6 +118,12 @@ def rows(database=None):
                         "SELECT printed_page, quantity, expression, unit, value_exact, status FROM catalogue WHERE id=?",
                         (row["id"],),
                     ).fetchone()
+                    if check and row["id"] in revisions():
+                        page, quantity, expression, unit, value, status = check
+                        expression, value = reading(
+                            row["id"], expression, value, page, "30°", "historical_input"
+                        )
+                        check = page, quantity, expression, unit, value, status
                     if check != (
                         int(row["page"]),
                         row["quantity"],

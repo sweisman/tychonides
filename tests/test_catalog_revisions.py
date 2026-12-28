@@ -925,6 +925,31 @@ class EditionReadingTests(DatabaseCase):
             apply_edition_readings(db, [decision], EDITIONS)
         self.assertEqual(self.current(db, "sum"), ("6° 24⅓′", 1, "23060", "exact", "arcsecond"))
 
+    def test_table_revision_binds_the_heading_and_value_in_one_column(self):
+        lines = ["| Angle | Difference |", "| 6° 24¼′ | 6° 24⅓′ |"]
+        sha = hashlib.sha256("\n".join(lines).encode()).hexdigest()
+        editions = {SOURCE: dict(sha256=sha, lines=lines)}
+        decision = completing(
+            "sum",
+            source_expression="6° 24¼′",
+            expression="6° 24⅓′",
+            components=dict(degree="6", arcminute="24 1/3"),
+            edition_sha256=sha,
+            basis=dict(
+                kind="printed_table_column",
+                label="Difference",
+                lines=[1, 2],
+                statement="The neighboring angle also contains the earlier figure.",
+            ),
+        )
+        for column in (0, 1, 3, True):
+            with self.assertRaises(ValueError):
+                apply_edition_readings(self.database(), [dict(decision, column=column)], editions)
+        db = self.database()
+        with db:
+            apply_edition_readings(db, [dict(decision, column=2)], editions)
+        self.assertEqual(self.current(db, "sum"), ("6° 24⅓′", 1, "23060", "exact", "arcsecond"))
+
     def test_the_end_of_a_longer_number_is_not_the_earlier_reading(self):
         db = self.database()
         with db:

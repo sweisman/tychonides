@@ -287,6 +287,35 @@ They require a fingerprint of the prior interpretation and unique evidence on th
 reading's source line. Qualification reviews cannot remove flags or alter values,
 units, endpoints or roles.
 
+### Unit marks on a clock or arc
+
+In a reviewed column, `edition_tables.marked_reading(expression, kind)`
+takes `clock`, `arc` or `counted_arc`. It returns the printed components
+and exact magnitude, or `None` if the unit sequence or fractional notation
+is unresolved. Keep the original expression in either case.
+
+Use `counted_arc` only when a heading identifies an initial count of
+30° signs. The monthly columns of Jupiter and Mars in the
+[*Astronomia Danica*, pp. 358–359](catalog-record-audits.md#danica-and-the-new-translation)
+use this scale. The adjacent columns of Saturn give degrees, minutes and
+seconds. Flamsteed uses the superscript *s* for seconds in clock readings.
+A clock minute without its hour remains a component until a particular
+sequence supplies that hour.
+
+A named sign has its own origin. Use `sign_relative_reading` for a glyph with a
+degree value, optionally accompanied by its matching name. Keep the within-sign
+arc and the full longitude separately. For a fraction printed after the last
+unit in a reviewed register, `postfix_fraction` attaches it to that unit only.
+The four points in Flamsteed’s tables retain their place in the expression.
+The editor leaves their purpose open. A centered dot requires a separate decision.
+
+For a correction to a complete pipe-table cell, a `printed_table_column`
+decision can supply a one-based `column` and cite the header and data lines
+in that order. Both rows must have the same width. Match the full heading and
+cell there. This avoids treating a figure in a different column as a surviving
+reading. Count the ruled intervals and the degree rows separately, as in the
+[Danica difference columns](catalog-record-audits.md#danica-and-the-new-translation).
+
 ## Interpretation and Source Updates
 
 An interpretation review can revise the direction of an already identified

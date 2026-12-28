@@ -238,8 +238,15 @@ def validate_csv(db, path, columns, count):
         raise ValueError("Release quantity counts or identities differ")
 
 
-def validate_release(directory, assets_dir=None, keep_database=None):
-    """Verify a release. A compressed database is unpacked once and kept at keep_database if given."""
+def validate_release(directory, assets_dir=None, keep_database=None, *, existing_database=None):
+    """Verify a release, optionally retaining or reusing a checked decompression.
+
+    With an existing database, verify the uncompressed digest of the archive
+    and separately check the supplied file. Neither its path nor its origin
+    provides evidence of equivalence.
+    """
+    if existing_database is not None and keep_database is not None:
+        raise ValueError("Choose either an existing database or a destination for extraction")
     directory = Path(directory).resolve()
     assets = Path(assets_dir).resolve() if assets_dir is not None else directory
     if (directory / ".pending-release").exists():
@@ -285,7 +292,15 @@ def validate_release(directory, assets_dir=None, keep_database=None):
         prefix=".tychonides-verify-", dir=scratch_directory(assets)
     ) as temporary:
         database = assets / database_name
-        if compressed:
+        if existing_database is not None:
+            if not compressed:
+                raise ValueError("An existing decompression requires a compressed release")
+            database = Path(existing_database).resolve()
+            if unpacked_digest(assets / database_name) != manifest["sqlite_sha256"]:
+                raise ValueError("Uncompressed database checksum mismatch")
+            if digest(database) != manifest["sqlite_sha256"]:
+                raise ValueError("Existing database checksum mismatch")
+        elif compressed:
             database = Path(temporary) / "tychonides.sqlite"
             with (
                 gzip.open(assets / database_name, "rb") as incoming,
