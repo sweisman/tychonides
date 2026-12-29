@@ -1,0 +1,7 @@
+sample,n,dates,original_clock_matches,longitude_arcmin,apogee_arcmin,rms_arcmin
+original,111,82,6,0.6510393,8.9477667,8.4291232
+align_midnight,111,82,6,0.6612424,8.8085209,8.4205281
+same_epoch,100,82,6,0.6529494,8.9212632,8.4314277
+keep_working,93,76,6,0.60933,9.5475711,8.7457478
+keep_summary,93,77,6,0.6446639,9.0579857,8.6856327
+omit_both,75,61,6,0.3915871,8.5854201,9.5781844

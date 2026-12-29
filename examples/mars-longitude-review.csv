@@ -1,0 +1,80 @@
+id,pdf_page,stage,related,relation,note
+assertion-v10-0caacbebc0486fab9d13,205,conversion,,,Longitude following equatorial work. No isolated longitude correction established.
+assertion-v10-c6a9066c35fbd715334c,206,combined,,,Mean by construction on a globe. Also compared with tables.
+assertion-v10-4f9e766afeadbe4434f6,396,conversion,,,Longitude following equatorial work. No isolated longitude correction established.
+assertion-v10-e9e994b277f7663215d0,450,triangle,,,From Aldebaran. The longitude reappears as an input on PDF 456.
+assertion-v10-0442a61ec47acfcb5e8c,453,opposition,,,Place at a calculated opposition. Do not count as a fresh sight.
+assertion-v10-ede656f5a822029865f9,458,opposition,,,Other hand on PDF 457 raises longitude by two minutes through stellar reference. Epoch also changes.
+assertion-v10-f3894f19db8512d09a2f,455,opposition,,,Place at a calculated opposition. Do not count as a fresh sight.
+assertion-v10-a9e5d266b217159f88dd,748,conversion,,,Longitude following equatorial work. No isolated longitude correction established.
+assertion-v10-0dbc201d1f8391b8970c,911,paired,,,Reduction and comparison on one page. Equal entries cannot be assigned individually from the expression.
+assertion-v10-14ce862ac4154b111aff,911,paired,assertion-v10-0dbc201d1f8391b8970c,same epoch,Reduction and comparison on one page. Equal entries cannot be assigned individually from the expression.
+assertion-v10-087b96ceff2304f4f3b2,924,conversion,,,From the Gemini head. See the separate two-minute reference warning on PDF 926.
+assertion-v10-42c92e3eec418c910924,924,comparison,assertion-v10-087b96ceff2304f4f3b2,same epoch,Observation column beside planetary tables. Check the calculation at the same hour.
+assertion-v10-0f3381d0ffbca6bdc3dd,926,conversion,,,From the Gemini head. See the separate two-minute reference warning on PDF 926.
+assertion-v10-196b23e26dc00d76f21c,926,comparison,assertion-v10-0f3381d0ffbca6bdc3dd,same epoch,Observation column beside planetary tables. Check the calculation at the same hour.
+assertion-v10-3bf57ab2a2cc46c7bc8b,932,conversion,,,Longitude following equatorial work. No isolated longitude correction established.
+assertion-v10-4d7768e3d017137d48b0,948,conversion,,,Right ascension to longitude before comparison.
+assertion-v10-8f9f952505f5137e4588,948,comparison,assertion-v10-4d7768e3d017137d48b0,same epoch,Observation column beside planetary tables. Check the calculation at the same hour.
+assertion-v10-6524aacfdfda94093713,949,conversion,,,Right ascension to longitude before comparison.
+assertion-v10-8831051db605f8ed612f,949,comparison,assertion-v10-6524aacfdfda94093713,same epoch,Observation column beside planetary tables. Check the calculation at the same hour.
+assertion-v10-ab40d0bf03f0e7ea505b,950,combined,,,Conclusion for the station discussion. Compare the more precise tabular place above.
+assertion-v10-6e1322bb4a1316ea5765,952,comparison,,,Observation or Tychonic column of comparison. Individual correction unresolved.
+assertion-v10-bb8a24afdae265d24a04,953,conversion,,,Right ascension to longitude before comparison.
+assertion-v10-db3b9296d620edac65c5,954,comparison,assertion-v10-bb8a24afdae265d24a04,same epoch,Observation column beside planetary tables. Check the calculation at the same hour.
+assertion-v10-36988a97a0750e81df19,961,conversion,,,Longitude following equatorial work. No isolated longitude correction established.
+assertion-v11-f80660e8256c975db49c,611,conversion,,,Longitude following equatorial work. No isolated longitude correction established.
+assertion-v11-495fe34cb213edaebdd1,612,conversion,,,Longitude following equatorial work. No isolated longitude correction established.
+assertion-v11-24118b269c619c507788,625,opposition,,,Place at a calculated opposition. Do not count as a fresh sight.
+assertion-v11-ceeed2a03c5dc845adef,628,conversion,,,Before Regulus repeat. Previous opposition parallax on PDF 627 concerns latitude.
+assertion-v11-0348d7c921237b70e9c5,1274,conversion,,,Longitude following equatorial work. No isolated longitude correction established.
+assertion-v11-d8f0d8fcba26f771d6fe,1280,comparison,assertion-v11-0348d7c921237b70e9c5,same epoch,Observation column beside planetary tables. Check the calculation at the same hour.
+assertion-v11-8fa49d877ca4066a0c0d,1280,comparison,assertion-v11-8ff50e080039bc7e902b,same epoch,Observation column beside planetary tables. Check the calculation at the same hour.
+assertion-v11-8ff50e080039bc7e902b,1274,conversion,,,Longitude following equatorial work. No isolated longitude correction established.
+assertion-v11-e651510f3ea8e342ddc4,1280,comparison,,,Observation or Tychonic column of comparison. Individual correction unresolved.
+assertion-v11-f4d41da404b7c19ed1a2,1281,opposition,,,Place at a calculated opposition. Do not count as a fresh sight.
+assertion-v11-2548886149d33b343724,1280,comparison,,,Observation or Tychonic column of comparison. Individual correction unresolved.
+assertion-v11-deb080d51628f564e061,1280,comparison,,,Observation or Tychonic column of comparison. Individual correction unresolved.
+assertion-v11-58744290285531281f87,1280,comparison,,,Observation or Tychonic column of comparison. Individual correction unresolved.
+assertion-v11-515e504b5221ba159a07,1280,comparison,,,Observation or Tychonic column of comparison. Individual correction unresolved.
+assertion-v11-4fe291974f019a6f79df,1280,comparison,,,Observation or Tychonic column of comparison. Individual correction unresolved.
+assertion-v11-480e0600888a3c85cdc3,1280,comparison,,,Observation or Tychonic column of comparison. Individual correction unresolved.
+assertion-v12-b531b0b7f399635dd188,441,comparison,,,Summary against planetary tables. No separate longitude subtraction identified.
+assertion-v12-8ab00c1d901050895ebb,441,comparison,,,Summary against planetary tables. No separate longitude subtraction identified.
+assertion-v12-82b66b4b1c45961d8050,439,selected,,,Chosen local places. Refraction treatment stated on PDF 438. Keep the Paduan correction separate.
+assertion-v12-7b18f81a539a443ea329,439,selected,,,Chosen local places. Refraction treatment stated on PDF 438. Keep the Paduan correction separate.
+assertion-v12-fc9b462e64d21bb69c68,441,comparison,,,Summary against planetary tables. No separate longitude subtraction identified.
+assertion-v12-502f8e9e8500e2094440,442,comparison,,,Summary against planetary tables. No separate longitude subtraction identified.
+assertion-v12-6861bbd161a39fc7ca2a,628,comparison,,,Observation or Tychonic column of comparison. Individual correction unresolved.
+assertion-v12-fc7d56e4eb7731e9008e,629,conversion,,,Longitude following equatorial work. No isolated longitude correction established.
+assertion-v12-5c5b778a6db75d556ca1,796,comparison,assertion-v12-b4248e324541e71b5dc2,clock convention,Morning recast from previous noon. Check date and twelve-hour offset against the detailed computation.
+assertion-v12-b4248e324541e71b5dc2,772,conversion,,,Morning computation. See collection on PDF 796.
+assertion-v12-b7c104bbbe82b2afbc83,796,comparison,assertion-v12-94dce412074347f7f6a6,clock convention,Morning recast from previous noon. Check date and twelve-hour offset against the detailed computation.
+assertion-v12-94dce412074347f7f6a6,773,conversion,,,Morning computation. See collection on PDF 796.
+assertion-v12-40755103ef48662a8a87,796,comparison,assertion-v12-877a664badac854067d3,clock convention,Morning recast from previous noon. Check date and twelve-hour offset against the detailed computation.
+assertion-v12-877a664badac854067d3,774,conversion,,,Morning computation. See collection on PDF 796.
+assertion-v12-ff74ce13b52b463e68fe,796,comparison,assertion-v12-42456a6cbd7e6d6bd4b5,clock convention,Morning recast from previous noon. Check date and twelve-hour offset against the detailed computation.
+assertion-v12-42456a6cbd7e6d6bd4b5,776,conversion,,,Clock cord broken on PDF 775. Times require equatorial distances.
+assertion-v12-095c99f5e5894f825eba,796,comparison,assertion-v12-1522117bc221a3032739,clock convention,Morning recast from previous noon. Check date and twelve-hour offset against the detailed computation.
+assertion-v12-1522117bc221a3032739,779,conversion,,,Morning computation. See collection on PDF 796.
+assertion-v12-3ce9cb463e1fc5672a9c,796,comparison,assertion-v12-fbe3dab39b09cef04667,clock convention,Morning recast from previous noon. Check date and twelve-hour offset against the detailed computation.
+assertion-v12-29ea0a79b64a6671b08b,796,comparison,assertion-v12-e43edf3b126d869dcc12,clock convention,Evening heading extends past midnight. Check the half hour on PDF 783.
+assertion-v12-e43edf3b126d869dcc12,783,combined,,,Evening series extends past midnight. Combined right ascension at half an hour.
+assertion-v12-fbe3dab39b09cef04667,780,conversion,,,Morning computation. See collection on PDF 796.
+assertion-v12-0fec23284c77d1b68084,796,comparison,,,See PDF 791 for the corresponding calculation. No second selected longitude at this date.
+assertion-v12-2fba24d65e98c5766f90,793,alternative,,,Wing solution at another hour. Keep separate from the adopted place.
+assertion-v12-786ce100e0ed1e13b90e,796,comparison,assertion-v12-fe4ec2beed747dc9f939,same epoch,Summary of the adopted place. Check the detailed calculation separately.
+assertion-v12-fe4ec2beed747dc9f939,792,conversion,,,Detailed longitude. Compare the collected observation on PDF 796.
+assertion-v12-c2b87ea71b2371907177,796,comparison,assertion-v12-a31fd62a20afc5980f4e,same epoch,Summary of the adopted place. Check the detailed calculation separately.
+assertion-v12-dd354b6b06d00dbfd2e3,794,alternative,,,Wing solution at another hour. Keep separate from the adopted place.
+assertion-v12-0a647639f401e3a9b80d,796,comparison,assertion-v12-0e779869f7c133c65908,same epoch,Summary of the adopted place. Check the detailed calculation separately.
+assertion-v12-0e779869f7c133c65908,795,conversion,,,Detailed longitude. Compare the collected observation on PDF 796.
+assertion-v12-3e8f091f9a82377c43f0,799,conversion,,,Longitude following equatorial work. No isolated longitude correction established.
+assertion-v12-6e379bd4b6bd19586dba,805,conversion,,,Longitude following equatorial work. No isolated longitude correction established.
+assertion-v12-9f2155c245ad798060ae,820,included,,,Parallax explicitly included beside longitude. No separate amount or sign specified.
+assertion-v12-8a12d611c269f3d3912d,947,conversion,,,Longitude following equatorial work. No isolated longitude correction established.
+assertion-v12-09c2af6eedf28042c349,1203,conversion,,,Longitude following equatorial work. No isolated longitude correction established.
+assertion-v12-71146f59348c632e9b0c,1205,conversion,,,Longitude following equatorial work. No isolated longitude correction established.
+assertion-v13-4d229a35ab9d91f32051,136,conversion,,,Longitude following equatorial work. No isolated longitude correction established.
+assertion-v13-b2ca9fa00f6689f400c6,140,conversion,,,Longitude following equatorial work. No isolated longitude correction established.
+assertion-v13-29709473cadf2666d522,404,conversion,,,Longitude following equatorial work. No isolated longitude correction established.

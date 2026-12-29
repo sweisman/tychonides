@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>From a sight to a distance · Tychonides</title>
+<style>
+:root{--ink:#14354a;--muted:#415a64;--green:#09625d;--gold:#9e5226;--line:#d5dcd4}
+*{box-sizing:border-box}
+body{margin:0;background:#f8f7f1;color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+header{background:#15364a;color:white}
+.wrap{width:min(1050px,92%);margin:auto}
+header div{padding:14px 0;display:flex;align-items:center;justify-content:space-between}
+.brand{font:24px Georgia,serif;color:white;text-decoration:none}
+header a{color:white}
+h1,h2,h3{font:normal 1.5rem/1.14 Georgia,serif;text-wrap:balance;margin:0}
+h1{font-size:clamp(2.3rem,5vw,3.6rem);margin-top:2rem;letter-spacing:-.03em}
+h2{font-size:clamp(1.6rem,3vw,2.25rem)}
+p{margin:.6rem 0 1rem;max-width:74ch}
+a{color:var(--green);text-underline-offset:.2em}
+nav{display:flex;gap:.4rem;flex-wrap:wrap;margin:1.4rem 0 1.7rem}
+nav a,button{padding:.58rem .9rem;border-radius:.45rem;background:transparent;border:1px solid #94ada7;font-weight:550;text-decoration:none;font-size:.91rem;cursor:pointer;color:var(--green)}
+nav a[aria-current],nav a:hover,button:hover{background:var(--green);color:white}
+:focus-visible{outline:3px solid #bf6d32;outline-offset:3px}
+article{padding-bottom:1.4rem}
+.split{display:grid;grid-template-columns:1fr 1.52fr;gap:1rem;margin:1.4rem 0}
+.controls,.chart{border-radius:.6rem;padding:1.4rem;border:1px solid var(--line);background:#fffefa;min-width:0}
+.controls{background:#eef3eb}
+label{display:block;font-size:.9rem;font-weight:650;margin-bottom:.48rem}
+input,select,button{font-family:inherit;font-size:.97rem}
+select,input{width:100%;display:block;min-width:0;color:var(--ink);border-radius:.32rem;border:1px solid #a8bdb7;padding:.65rem .42rem;margin:0 0 1.1rem;background:white;accent-color:var(--green)}
+input{padding:0;margin:.8rem 0}
+small,.detail{color:var(--muted);font-size:.9rem}
+.result{font:1.8rem/1.3 Georgia,serif;color:var(--green);display:block;margin-top:.55rem}
+.row{margin:.9rem 0;display:grid;grid-template-columns:7.4rem 1fr 5.3rem;align-items:center;gap:.6rem;font-size:.92rem;font-variant-numeric:tabular-nums}
+.track{background:#e4ece7;border-radius:2px;height:.8rem}
+.fill{display:block;height:100%;background:var(--green);border-radius:2px}
+.row b{text-align:right}
+.row:nth-child(even) .fill{background:var(--gold)}
+.chart p:last-child,.controls p:last-child{margin-bottom:0}
+#route{display:grid;gap:.32rem;text-align:center;margin-bottom:.9rem}
+#route div{padding:.52rem;border:1px solid #c6d8ce;border-radius:.35rem;background:#eef5f0}
+#route .assumed{background:#fff0df;border-color:#e3bd91;color:#793809}
+section{border-left:3px solid #a96030;padding:.2rem 0 .2rem 1rem}
+section p{margin:.3rem 0}
+footer{padding:1rem 0 2.7rem;border-top:1px solid var(--line);font-size:.93rem}
+[hidden]{display:none!important}
+@media(max-width:730px){
+.split{grid-template-columns:minmax(0,1fr)}
+.controls,.chart{padding:1rem}
+.row{font-size:.85rem;grid-template-columns:5.8rem 1fr 4.7rem;gap:.4rem}
+nav a{flex:1 1 100%;text-align:center}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="studies.md">Tychonides</a><a href="visualizations.md">More explorers</a></div></header>
+<main class="wrap">
+<h1>From a sight to a distance</h1>
+<p>What did the observer see? What did the calculator supply? Change one step and watch what happens to the answer.</p>
+<nav aria-label="Experiments">
+<a href="#measurement">1 · Follow the measurement</a>
+<a href="#circularity">2 · Find the circularity</a>
+<a href="#scale">3 · Build the solar system</a>
+</nav>
+<noscript>Turn on JavaScript to run the experiments.</noscript>
+<article id="measurement">
+<h2>How much should come off the height of Mars?</h2>
+<p>Tycho’s observers subtracted one correction from another. The air lifted Mars. Parallax lowered it. The worksheet gives the amount left over in arcseconds (″). There are 60″ in one arcminute.</p>
+<div class="split">
+<div class="controls">
+<label for="night">Uraniborg worksheet</label>
+<select id="night"><option value="1">December 10, 1594 · 8½° high</option><option value="0">November 29, 1594 · 5½° high</option></select>
+<label for="air">Lift from the air</label>
+<select id="air"><option>Worksheet</option><option>Tycho’s Spica readings</option><option>Tycho’s printed table</option><option>Flamsteed’s table</option><option>Bennett, standard air</option></select>
+<label for="term">Parallax term used in the worksheet</label>
+<select id="term"><option value="1">Full amount</option><option value=".05">One twentieth</option><option value="0">Leave out</option></select>
+<button id="swap">Try Spica and one twentieth</button>
+</div>
+<div class="chart" aria-live="polite">
+<h3>Two effects in opposite directions</h3>
+<div id="bars"></div><output id="net" class="result"></output><p id="difference"></p>
+<small>Bar lengths show magnitudes on one scale. The last bar is the amount to take off the observed height.</small>
+</div>
+</div>
+<section><strong>Try a second night.</strong><p>Use Spica and one twentieth on December 10, then change only the night. A close agreement on the first worksheet breaks down on the second. Spica was observed eight years earlier. Its readings cannot recover the weather on these dates.</p></section>
+<p class="detail">These are trials with the printed correction terms. Their meaning and the conversion to longitude are explained in <a href="hven-reductions.md">Tycho’s worksheets</a>. <a href="figures/optical/hven-reductions-trials.csv">Download the trials</a>.</p>
+</article>
+<article id="circularity" hidden>
+<h2>Could a clock give the stars their annual motion?</h2>
+<p>Two stars cross a telescope a few minutes apart. Setting the clock ahead by one second changes both readings equally. It leaves the interval alone. A changing clock rate can still alter that interval.</p>
+<div class="split">
+<div class="controls">
+<label for="observatory">1859 register</label><select id="observatory"><option>Greenwich</option><option>Paris</option></select>
+<label for="path">Which numbers enter the calculation?</label>
+<select id="path"><option>Early clock readings</option><option>Published positions</option><option>Table positions alone</option><option>No table entries on any of four sights</option></select>
+<p class="detail">Each comparison follows two stars on two dates. The first three paths use the same observations. The fourth changes the sample.</p>
+</div>
+<div class="chart" aria-live="polite"><div id="route"></div><output class="result" id="signal"></output><p id="warning"></p></div>
+</div>
+<section><strong>Where is the circle?</strong><p>Choose the table alone. If an annual correction helped generate those positions, recovering it from the same positions is circular. Its presence in the earlier timings needs a separate explanation. An empty table cell tells us little about how the clock was set that night.</p></section>
+<p class="detail">The output is the fitted strength of an annual pattern. <a href="stellar-controls.md">Read the independence tests</a> · <a href="figures/optical/reference-tests.csv">Download the fits</a>.</p>
+</article>
+<article id="scale" hidden>
+<h2>Which distances change together?</h2>
+<p>Choose the proportions, then move the Sun. The bars show mean distances from Earth in Earth radii. Each planet keeps the same ratio to the Sun until you switch authors.</p>
+<div class="split">
+<div class="controls">
+<label for="author">Printed proportions</label><select id="author"><option>Tycho</option><option>Riccioli’s own column</option></select>
+<label for="sun">Mean Sun distance in Earth radii</label>
+<output id="sunvalue" class="result"></output>
+<input type="range" min="1100" max="25000" value="1150" step="1" id="sun">
+<label for="preset">Set the distance</label>
+<select id="preset"><option value="1150">Tycho · 1,150</option><option value="1288">Longomontanus · 1,288</option><option value="7300">Riccioli · 7,300</option><option value="19644">Newton · 10.5″</option><option value="23000">Twenty times Tycho</option><option value="23466">Eros · 8.790″</option><option value="">Custom distance</option></select>
+</div>
+<div class="chart" aria-live="polite">
+<h3>Mean distance from Earth</h3>
+<div id="planets"></div>
+<output id="parallax" class="result"></output><p class="detail" id="ratio"></p>
+</div></div>
+<section><strong>Try twenty times Tycho.</strong><p>Stretch all lengths together and the directions from Earth’s center stay the same. Earth’s radius stays fixed, so moving to the surface changes the viewing angle by a smaller amount. A parallax observation can test that change.</p></section>
+<p class="detail">Each bar uses the same fixed maximum of 240,000 Earth radii. Mercury and Venus share the Sun’s distance in Tycho’s chosen configurations. These entries describe configurations that can occur on different dates. <a href="planet-scales.md">Original columns</a> · <a href="optical-ladder.md">Where the distances came from</a> · <a href="figures/optical/planet-scales.csv">Data</a>.</p>
+</article>
+</main>
+<footer class="wrap">Tychonides · <a href="studies.md">Studies</a> · <a href="blind-mars.md">Rehearse the two-site observation</a></footer>
+<script>
+"use strict";
+const get=id=>document.getElementById(id);
+const index=id=>get(id).selectedIndex;
+const fmt=n=>Math.round(n).toLocaleString("en-US");
+function bar(id,label,value,maximum,text) {
+ const row=document.createElement("div");
+ row.className="row";
+ row.innerHTML='<span></span><div class="track"><span class="fill"></span></div><b></b>';
+ row.firstChild.textContent=label;
+ row.lastChild.textContent=text;
+ row.querySelector(".fill").style.width=(100*value/maximum)+"%";
+ get(id).append(row);
+}
+function measurement(){
+ const n=Number(get("night").value);
+ const air=[[570,508.7556634,570,487,548.8843528],[390,305.565152,382.5,319.5,375.993087]][n][index("air")];
+ const p=[110,90][n]*Number(get("term").value),net=air-p,diff=net-[460,300][n];
+ get("bars").replaceChildren();
+ for(const [name,v] of [["Air lifts",air],["Parallax lowers",p],["Take off",net]])
+   bar("bars",name,v,600,v.toFixed(1)+"″");
+ get("net").textContent=air.toFixed(1)+"″ − "+p.toFixed(1)+"″ = "+net.toFixed(1)+"″";
+ get("difference").textContent="The worksheet took off "+[460,300][n]+"″. "+(Math.abs(diff)<.05?"Your result agrees.":"You took off "+Math.abs(diff).toFixed(1)+"″ "+(diff>0?"more.":"less."));
+}
+function clock(){
+ const city=index("observatory"),path=index("path");
+ const count=path===3?[14,22][city]:[820,20437][city];
+ const value=[[21.334199,20.3988702,20.4653857],[19.0844474,19.0564484,20.2792336]][city][path];
+ const route=get("route");
+ route.replaceChildren();
+ const stages=[["First available timings","Compare stellar intervals"],["First available timings","Instrument and clock corrections","Compare published positions"],["Tabulated stellar positions","Compare the table with itself"],["Early timings without tabular entries","Compare stellar intervals"]][path];
+ for(const [i,label] of stages.entries()){
+  if(i) route.append("↓");
+  const box=document.createElement("div");
+  box.textContent=label;
+  if(path===2||path===1&&i===1) box.className="assumed";
+  route.append(box);
+ }
+ get("signal").textContent=(path===3?["Insufficient information","Unstable fit"][city]:value.toFixed(2)+"″")+" · "+fmt(count)+" comparisons";
+ get("warning").textContent=["A shared clock reset cancels. Earlier calibration and changing rates may remain.","The fitted annual pattern changes only slightly. Check how the clock was calibrated.","The annual pattern in the prediction returns by construction. No independent stellar timing enters the measured intervals here.",["Only six independent combinations of nine fitted terms remain.","The fit gives 76.55″. Removing one star at a time can reverse the sign or make the fit impossible."][city]][path];
+}
+function scale(){
+ const sun=Number(get("sun").value),base=[[1150,1150,1150,1745,3990,10550],[7300,7690,7350,11120,37266,69656]][index("author")];
+ get("planets").replaceChildren();
+ ["Sun","Mercury","Venus","Mars","Jupiter","Saturn"].forEach((name,i)=>{
+  const value=base[i]*sun/base[0];
+  bar("planets",name,value,240000,fmt(value));
+ });
+ get("sunvalue").textContent=fmt(sun)+" Earth radii";
+ get("parallax").textContent=(Math.asin(1/sun)*648000/Math.PI).toFixed(3)+"″ solar parallax";
+ get("ratio").textContent="Jupiter stays at "+(base[4]/base[0]).toFixed(3)+" times the Sun’s distance with these proportions.";
+}
+function display(){
+ const id=["measurement","circularity","scale"].find(k=>"#"+k===location.hash)||"measurement";
+ for(const pane of document.querySelectorAll("article")) pane.hidden=pane.id!==id;
+ for(const a of document.querySelectorAll("nav a")){
+  if(a.hash==="#"+id) a.setAttribute("aria-current","page");
+  else a.removeAttribute("aria-current");
+ }
+}
+for(const a of document.querySelectorAll("nav a")) a.addEventListener("click",e=>{
+ if(e.ctrlKey||e.metaKey||e.shiftKey)return;
+ e.preventDefault();history.pushState(null,"",a.hash);display();
+});
+if(location.protocol!=="file:") for(const a of document.querySelectorAll('a[href$=".md"]'))a.href=a.href.replace(/\.md$/,".html");
+for(const id of ["night","air","term"])get(id).onchange=measurement;
+get("swap").onclick=()=>{get("air").selectedIndex=1;get("term").value=".05";measurement()};
+for(const id of ["observatory","path"])get(id).onchange=clock;
+get("author").onchange=scale;
+get("sun").oninput=()=>{get("preset").value="";scale()};
+get("preset").onchange=()=>{if(get("preset").value) get("sun").value=get("preset").value;scale()};
+window.addEventListener("hashchange",display);
+window.addEventListener("popstate",display);
+display();measurement();clock();scale();
+</script>
+</body>
+</html>

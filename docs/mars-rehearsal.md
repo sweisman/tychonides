@@ -4,6 +4,8 @@
 
 **This is a simulation for February 2027.** No stations, weather, cameras or measured Mars positions enter the results. We try three possible shifts, including zero. A double prime (″) means an arcsecond, one 3,600th of a degree. Keep the sign of the shift throughout.
 
+[Run the blind rehearsal](blind-mars.md) to see how a camera can pass the star checks while giving the wrong shift for a disk.
+
 ## How 130 arcseconds could look like seven
 
 Take the [February 19 example](tycho-mars.md#what-should-two-cameras-see-in-february-2027). Apply Tycho’s adopted distance scale to Longomontanus’s theory. Place the stations half an Earth radius apart across the line of sight. Choose a deliberately difficult view with the center of the field only **13° above the horizon** at both stations. In this geometry each observer’s local vertical tilts toward a different side of the star field.

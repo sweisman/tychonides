@@ -1,0 +1,14 @@
+pair,volume,page,day,role,subject,reference,tycho,hevelius,hevelius_page,block,difference,id
+Procyon / Regulus,10,14,1568-01-19,calibration,Canis Minor,heart of Leo,133200,134490,305,92322,1290,assertion-v10-092b6566b5cfc3980962
+Castor / Pollux,10,29,,calibration,one head of Gemini,other head of Gemini,16260,16350,354,98498,90,assertion-v10-196f0ed8594262b16fc1
+Pollux / Regulus,10,197,1582-12-30,historical_input,southern head of Gemini,heart of Leo,133260,133200,356,98703,-60,assertion-v10-429cb10f810ebea3690f
+Castor / Pollux,10,243,1583-01-17,calibration,upper head of Gemini,lower head of Gemini,16290,16350,354,98498,60,assertion-v10-42f5d04bae22a35af480
+Castor / Pollux,10,29,,calibration,one head of Gemini,other head of Gemini,15900,16350,354,98498,450,assertion-v10-4bebe2680c6c1f845089
+Pollux / Regulus,13,47,1596-03-14,repeated_reading,Regulus,lower head of Gemini,133185,133200,356,98703,15,assertion-v13-014fe0649f59c470d0c5
+Castor / Pollux,13,106,1597-10-21,calibration,northern head of Gemini,southern head of Gemini,15000,16350,354,98498,1350,assertion-v13-0af0af581bd17ca1eced
+Pollux / Regulus,13,47,1596-03-14,repeated_reading,Regulus,lower head of Gemini,133185,133200,356,98703,15,assertion-v13-4869637ba53dc5d16181
+Pollux / Regulus,13,220,1600-01-20,calibration,heart of Leo,lower head of Gemini,133080,133200,356,98703,120,assertion-v13-63df1a9bda30e65acaa9
+Pollux / Regulus,13,47,1596-03-14,calibration,Regulus,lower head of Gemini,133200,133200,356,98703,0,assertion-v13-84af863098c1cf852e7f
+Pollux / Regulus,13,220,1600-01-20,expected_calibration,heart of Leo,lower head of Gemini,133180,133200,356,98703,20,assertion-v13-a51538cbed48aaa6d92b
+Procyon / Regulus,13,220,1600-01-20,calibration,heart of Leo,Canis Minor,134280,134490,305,92322,210,assertion-v13-eaf2ffdd66a4574eae0b
+Procyon / Regulus,13,220,1600-01-20,expected_calibration,heart of Leo,Canis Minor,134370,134490,305,92322,120,assertion-v13-fdafcd5aed8053c858bb

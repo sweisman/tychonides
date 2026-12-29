@@ -6,6 +6,8 @@ Tycho asked what the visible disks and distances of the planets implied about th
 
 [Tycho’s chapter, pp. 472–476](body-sizes.md#the-fourteen-bodies) · [Riccioli, *Astronomia Reformata*, p. 374](https://arsastronomica.com/works/giovanni-battista-riccioli-astronomia-reformata/) · [All 72 distances and ratios](figures/optical/planet-scales.csv)
 
+[Change the proportions and scale](observation-lab.html#scale) or [trace the solar angles through Eros](optical-ladder.md).
+
 ## Compare the same kind of distance
 
 These are distances **from Earth**, in Earth radii. Use the mean column throughout this table. For Mercury and Venus Tycho considered the configuration in which each is as far from Earth as the Sun is. This says nothing directly about the radius of its path around the Sun. For Jupiter and Saturn the mean and the greatest distance also answer different questions. No common observing date is implied.

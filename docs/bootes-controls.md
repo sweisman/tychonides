@@ -4,6 +4,8 @@ Tycho tried to check the air by watching a star where Mars had been. [Flamsteed�
 
 Two did, by about 20 to 30 arcseconds. A third changed by **more than a degree**. That last result makes it essential to check the star names. An especially useful comparison comes from a different part of the book. Flamsteed also observed Yed and Spica when **both stars returned to almost exactly the same heights in different seasons**.
 
+Compare [three more pairs in Aries](stellar-controls.md#could-flamsteed-predict-another-night). On six nights the two scales disagree by different amounts even though both share the same view.
+
 ## Begin with Spica
 
 Imagine laying one sight of a sextant on Yed and the other on Spica. Read the angle first from the fine diagonal lines and then from the turning screw. The two scales share the same view. A double prime (″) means an arcsecond, one sixtieth of an arcminute (′).

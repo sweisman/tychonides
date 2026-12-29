@@ -4,6 +4,8 @@ Robert Main started with 20.4 arcseconds for annual aberration and solved for a 
 
 **We can make the first test with a fictitious star and Main’s actual equations.** With zero annual signal the equations give 0.001″ after rounding. A daily pointing change could produce a much larger answer. The measured level adjustment at Greenwich accounts for only a small fraction of it.
 
+[Follow each path through the clock calculation](observation-lab.html#circularity) or [remove the tabular references](stellar-controls.md#remove-the-reference-entries) to see which comparisons survive.
+
 ## Before and after setting the clock
 
 Suppose two stars cross the north–south line five minutes apart. Setting the clock ahead by a second changes neither that interval nor its comparison with the interval in June. If the clock runs faster between those stars, however, the gap changes. What happened in the actual registers?

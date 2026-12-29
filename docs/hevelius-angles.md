@@ -6,6 +6,8 @@ In Book IV of [*Machina Coelestis* II](https://www.digitale-sammlungen.de/en/vie
 
 [All comparisons by heading](figures/optical/hevelius-blocks.csv) · [Entries and source identifiers](figures/optical/hevelius-entries.csv) · [Tycho’s original log entries](figures/optical/regulus-spica.csv)
 
+[Three more pairs](stellar-controls.md#what-did-hevelius-reproduce) show why the distinction matters. One value in the letters column matches a calibration target in the log.
+
 ## Regulus and Spica
 
 Start with the stars named in the heading. Keep all numerical settings under it. The [Hevelius column](../resources/catalog/search.html?source=hevelius-machina-coelestis-vol2&id=assertion-shevelius-machina-coelestis-vol2-a7f25cfe72fc923a2551) has eleven values from 54°01′40″ to 54°02′10″. The median is 54°01′55″.

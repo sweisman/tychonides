@@ -1,0 +1,16 @@
+label,input,arcsec,earth_radii,relative_to_1150
+Copernicus via Tycho,radius,180.6171914,1142,0.9930435
+Tycho,radius,179.3607237,1150,1.0
+Longomontanus,radius,160.1434992,1288,1.12
+Flamsteed ceiling,angle,10,20626.4806328,17.9360701
+Cassini Mars,angle,9.5,21712.0848758,18.8800738
+Newton first edition,angle,20,10313.2403285,8.9680351
+Newton third edition,angle,10.5,19644.2672701,17.0819715
+Euler Venus,angle,8.82,23386.0324614,20.3356804
+Lalande Venus,angle,8.5,24266.4478006,21.101259
+Encke Venus,angle,8.5776,24046.9136246,20.9103597
+Airy Venus,angle,8.754,23562.3493613,20.4889994
+Stone Venus,angle,8.884,23217.5603682,20.1891829
+Hinks Eros,angle,8.806,23423.2121633,20.3680106
+Spencer Jones Eros,angle,8.79,23465.8482718,20.4050855
+Twentyfold trial,radius,8.9680351,23000,20.0

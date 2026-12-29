@@ -6,6 +6,8 @@ Follow an observing session or inspect a single figure. Each study explains wher
 
 ## Interactive views
 
+[From a sight to a distance](observation-lab.html) contains three experiments. [Follow Tycho’s corrections](observation-lab.html#measurement) on two nights, [trace the possible circularity](observation-lab.html#circularity) in Greenwich and Paris clocks, or [build the solar system](observation-lab.html#scale) with Tycho’s or Riccioli’s proportions. [Mars worksheets](mars-worksheets.md) · [Stellar controls](stellar-controls.md) · [Optical distances and solar noons](optical-ladder.md)
+
 [Where did the shift go?](figures/refraction-checks.html) Follow ten Mars sightings on the night of March 10, 1587. Switch the atmospheric correction and compare two distances with the recorded angles.
 
 ### Observation atlas
@@ -36,6 +38,8 @@ Follow an observing session or inspect a single figure. Each study explains wher
 The [explorer guide](explorer-guide.md) explains controls, scales and downloads. The tables below link to the study at left and the full-size plot at right.
 
 ## Mars and Venus
+
+[Blind Mars rehearsal](blind-mars.md) · [Practice fields](figures/optical/blind-fields.csv) · [Forecasts to keep separate](figures/optical/blind-key.csv) · [Results after the reveal](figures/optical/blind-results.csv)
 
 | Study and evidence | Open a figure |
 | --- | --- |

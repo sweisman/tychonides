@@ -222,7 +222,7 @@ theory and the log, about 9′, does not move with the correction.
 
 Tycho’s observers sometimes wrote down two longitudes for a single hour. We can ask which adjustments stand between them without adopting any planetary distance. Start with the [111 timed longitudes](figures/optical/mars-audit.csv) on 82 dates. The catalog identifies 104 as reductions and seven as adopted values. Every one has an epoch on its group. In 68 the quantity also identifies that very epoch, in 42 there is no separate link and on December 19, 1593 two identifiers give the same 6h20m.
 
-For each longitude look for a Mars correction with the same date context. There are 24 such longitudes, of which 15 share a nonempty event identifier with a correction. The audit checks those 24 against the worksheets and includes six more from the [1595 measurement study](mars-1595-measurements.md). Two further entries on January 24, 1585 record a disagreement. That brings the review to **32 of 111**. Of the 79 still unclassified as to correction, 29 occur on dates with more than one place. Only ten of the 111 share a date identifier with a catalog entry labeled as a measured Mars separation. A missing link says nothing about whether a sight was taken.
+For each longitude look for a Mars correction with the same date context. There are 24 such longitudes, of which 15 share a nonempty event identifier with a correction. The audit checks those 24 against the worksheets and includes six more from the [1595 measurement study](mars-1595-measurements.md). Two further entries on January 24, 1585 record a disagreement. That brings the review to **32 of 111**. Of the 79 left by that first screen, 29 occur on dates with more than one place. The [second review](mars-worksheets.md) traces all 79 to the printed calculations and tests 18 linked pairs. Only ten of the 111 share a date identifier with a catalog entry labeled as a measured Mars separation. A missing link says nothing about whether a sight was taken.
 
 ### What did the observers disagree about in 1585?
 
@@ -260,7 +260,7 @@ On [December 19, 1593](https://books.arsastronomica.com/Tycho_Brahe_Thesaurus_Ob
 
 ## Limits
 
-- **Which longitudes were corrected.** The [worksheet audit](#which-corrections-are-written-down) distinguishes explicit additions, mixed terms and changes of epoch. For the 79 unclassified rows the trials bracket different assumptions. The fitted share is an average over rows.
+- **Which longitudes were corrected.** The [worksheet audit](#which-corrections-are-written-down) distinguishes explicit additions, mixed terms and changes of epoch. For the other 79 rows the original trials bracket different assumptions. [Separate refits](mars-worksheets.md#does-repetition-change-the-danish-fit) test the effect of counting the same calculation twice. The fitted share is an average over rows.
 - **The theory supplies the geometry.** The altitude of Mars and its parallax
   factor come from Longomontanus’s places of Mars and the Sun, which stand
   about 9′ from the log.

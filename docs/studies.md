@@ -6,6 +6,9 @@ Browse by subject to see how the recorded observations bear on each historical q
 
 ## Mars
 
+- **Can we measure the shift before seeing a forecast?** [Run the blind two-site rehearsal](blind-mars.md). Three simulated fields give almost the same answer for very different reasons.
+- **When does the same observation appear twice?** [Trace 79 more Mars longitudes](mars-worksheets.md) through the worksheets and comparison tables. [Change the two corrections](observation-lab.html#measurement) by hand.
+
 - **Can a large parallax almost disappear?** [Follow ten sightings of Mars](figures/refraction-checks.html), then [test the air with stars](refraction-checks.md). Compare Tycho’s own mornings with Spica, Flamsteed’s reductions and one star seen twice at Greenwich.
 - **What did Tycho measure directly?** [Compare two mornings with Spica](hven-reductions.md) and follow both corrections through two Mars worksheets.
 - **Did Flamsteed have the same check on Mars night?** [Rebuild March 9, 1681](leo-controls.md) from 20 settings between stars. Predict the last pair from three other nights and compare the two scales on the sextant.
@@ -45,6 +48,8 @@ Browse by subject to see how the recorded observations bear on each historical q
 
 ## Planetary models and distances
 
+- **Where did the factor of twenty come from?** [Compare the optical evidence from Tycho through Eros](optical-ladder.md) and [change the scale of the planets](observation-lab.html#scale).
+
 - **Which of Jupiter’s distances fits the angle to Aldebaran?** Test the same proportions against [two Hessian observations in 1597](jupiter-orb.md#what-did-the-hessian-observers-see-in-1597).
 
 - **Did the inner and outer planets change scale together?** Compare [five planets under four assumptions about the Sun](planet-scales.md). Test [two lengths for Jupiter and three clock rules](jupiter-orb.md#which-jupiter-distance-predicts-1596) against the longitudes of 1596.
@@ -60,6 +65,8 @@ Browse by subject to see how the recorded observations bear on each historical q
 - **How did distance enter a calculation?** The planetary reductions use assumed distances to correct apparent positions. Tycho also combined distance with apparent diameter to find a body’s physical size. <a id="mars-jupiter-and-saturn-corrections"></a>[Parallax and refraction for Mars, Jupiter, and Saturn](planetary-parallax-comparisons.md) · <a id="tychos-sizes-and-distances-of-the-heavenly-bodies"></a>[Tycho’s sizes and distances](body-sizes.md)
 
 ## Sun
+
+- **Can three noons cancel a clock error?** [Compare neighboring intervals](optical-ladder.md#can-the-equation-of-time-supply-a-separate-check) using two historical time corrections.
 
 - **Which steps survive for March 23, 1656?** Trace three accounts of the Bologna observation and test the clock and table arguments. [Riccioli’s solar calculation](bologna-arguments.md)
 - **Why did the Landgrave’s tilt differ from Tycho’s?** Compare the two solstice heights in Snellius’s example with six other years at Kassel. [The two solstices](observing-checks.md) · [Where did the Sun rise?](origanus.md#where-the-sun-rose)
@@ -85,6 +92,8 @@ Browse by subject to see how the recorded observations bear on each historical q
 - **How were eclipse times and horizons recorded?** Tycho’s lunar eclipse records test the conversion between apparent and mean solar time. Mästlin’s account of July 7, 1590 gives the heights of the eclipsed Moon and rising Sun at opposite horizons. <a id="the-equation-of-time-in-tychos-eclipses-of-the-moon"></a>[The equation of time](equation-of-time.md) · <a id="the-two-horizons-in-mästlins-eclipse"></a>[Mästlin’s two horizons](maestlin-eclipse.md)
 
 ## Stars
+
+- **Can the stars check the instrument?** [Hevelius and the 90″ adjustment to Mars](stellar-controls.md) · [Flamsteed’s two scales on six nights](stellar-controls.md#could-flamsteed-predict-another-night) · [The 1859 clocks with reference entries removed](stellar-controls.md#how-independent-were-the-observatory-clocks) · [Follow the calibration](observation-lab.html#circularity).
 
 - **Could Hevelius repeat Tycho’s stellar distances?** [Compare 446 headings in Book IV](hevelius-angles.md) and check the star names separately. Ask whether [a change of axes predicts the positions of 703 stars](precession.md#can-one-rotation-predict-other-stars) a century apart.
 

@@ -13,6 +13,8 @@ Suppose the observers could have seen a star at just that height and measured th
 
 Changing either number alone makes a difference of roughly a minute and a half. Changing both almost restores the original answer. **The same final place can conceal very different inputs.** The last three rows are experiments with the arithmetic. We have no independent observation of the actual lift on this ray in December. The 4.5″ is a deliberate trial with the term in the worksheet. It has no standing here as a measured parallax of either Mars or the Sun.
 
+[Change the corrections on both worksheets](observation-lab.html#measurement) to compare the nights directly.
+
 ## Try the other worksheet
 
 On [November 29](https://books.arsastronomica.com/Tycho_Brahe_Thesaurus_Observationum_Tomus_Tertius.pdf#page=949) Mars stood lower, at 5½°. The observers called that morning less certain. They subtracted a parallax of 1′50″ from 9′30″ of refraction. The earlier calculation on that page also adjusted a distance to Spica. Here we start immediately before the final combined correction. We keep the two calculations on the page separate.

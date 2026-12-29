@@ -28,6 +28,8 @@ The list of eclipses and the table stand in the first part of the
 *Progymnasmata*.
 [*Progymnasmata*, pp. 113–114](https://arsastronomica.com/works/tycho-brahe-astronomiae-instauratae-progymnasmata/)
 
+[Try three noons](optical-ladder.md#can-the-equation-of-time-supply-a-separate-check). Subtracting neighboring intervals cancels a fixed gain per day. The historical clock records still need an independent rate check.
+
 ## Main results
 
 - **The printed hours follow the Sun.** For the 15 eclipses timed on Hven from
