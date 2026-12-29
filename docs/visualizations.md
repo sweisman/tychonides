@@ -6,6 +6,8 @@ Follow an observing session or inspect a single figure. Each study explains wher
 
 ## Interactive views
 
+[Where did the shift go?](figures/refraction-checks.html) Follow ten Mars sightings on the night of March 10, 1587. Switch the atmospheric correction and compare two distances with the recorded angles.
+
 ### Observation atlas
 
 [Open the atlas](atlas.html) or use the [guide to all 18 views](atlas-guide.md). Each view has controls for the comparison and links to its data.
@@ -55,6 +57,7 @@ The [explorer guide](explorer-guide.md) explains controls, scales and downloads.
 | [Could Hevelius repeat Tycho’s tests of Mars and Venus?](hevelius-parallax.md) | [Two nights with Venus, one evening with Mars and detection curves for both observers](figures/hevelius-parallax.png) · [Individual readings](figures/hevelius-parallax-design.csv) |
 | [Can the two Greenwich scales calibrate each other?](optical-scale.md) | [Fixed-star controls](figures/optical/table-control.csv) · [Predictions by tilt](figures/optical/prediction.csv) · [Synthetic photographic baselines](figures/optical/baselines.csv) |
 | [How much could Tycho and Flamsteed distinguish?](diurnal-mars.md) | [Change the distance, refraction and planetary tables](figures/diurnal-mars.html) · [Star intervals](figures/diurnal-mars-intervals.csv) · [Solar fits](figures/diurnal-mars-fits.csv) · [Omit one night](figures/diurnal-mars-omissions.csv) |
+| [Did Flamsteed check the air on Mars night?](leo-controls.md) | [Printed years](figures/optical/leo-controls-headings.csv) · [Changes to predictions](figures/optical/leo-controls-impact.csv) · [Incomplete dates](figures/optical/leo-missing-pages.csv) · [Eight Boötes settings](figures/optical/leo-missing-bootes.csv) · [Stellar readings](figures/optical/leo-controls-stars.csv) · [Morning predictions](figures/optical/leo-controls-predictions.csv) · [Mars settings](figures/optical/leo-controls-mars.csv) |
 | [Could Flamsteed find the Sun’s parallax through Mars?](flamsteed-parallax.md) | [Evening and morning changes](figures/flamsteed/intervals.csv) · [Fits and sensitivity tests](figures/flamsteed/fits.csv) · [Two scales on one sextant](figures/flamsteed/offsets.csv) |
 | [How does instrument choice affect the Venus result?](venus-parallax-recovery-1590.md) | [Eleven afternoons](figures/venus-1590-parallax-recovery.png) |
 | [Why did Venus and Jupiter draw apart at dawn?](venus-jupiter-dawn-1590.md) | [Six sights](figures/venus-1590-jupiter-dawn.png) |
@@ -107,8 +110,12 @@ The [explorer guide](explorer-guide.md) explains controls, scales and downloads.
 | [How closely did the measured star distances agree?](star-distances.md) | [Changes by pair](figures/star-distances.png) |
 | [Can one star distinguish aberration from an annual change in the instrument zero?](aberration-1859.md) | [Two predictions for Main’s 18 groups in 1859](figures/main-1859.png) |
 | [Can Greenwich and Paris predict each other’s changes in stellar separation?](annual-motion-1859.md) | [Four estimates and prediction errors](figures/annual-motion-1859.png) · [Values and intervals](figures/annual-motion-1859.csv) |
-| [What happens to the inferred annual shift under different calibrations?](stellar-aberration.md) | [Six assumptions](figures/stellar-aberration.png) |
+| [What happens to the inferred annual shift under different calibrations?](stellar-aberration.md) | [Six assumptions](figures/stellar-aberration.png) · [Tycho’s directions for 41 sights](figures/optical/tycho-season-rows.csv) · [Seasonal and daily changes](figures/optical/tycho-season-fits.csv) |
+| [Could air explain Bradley’s moving stars?](bradley-refraction.md) | [Four stars compared](figures/optical/bradley-ranges.svg) · [Reported and predicted ranges](figures/optical/bradley-ranges.csv) · [Two stars through a year](figures/optical/bradley-angles.csv) · [Fitted changes](figures/optical/bradley-fits.csv) · [Airy’s water telescope](figures/optical/bradley-water.csv) |
+| [How much did seasonal refraction change the measured gaps?](annual-air.md) | [Two 1859 comparisons](figures/optical/annual-air.png) · [Worked examples](figures/optical/annual-air-examples.csv) · [Coverage](figures/optical/annual-air-coverage.csv) · [Prediction errors](figures/optical/annual-air-fits.csv) |
+| [Could a daily shift imitate the annual one?](anomalous-refraction.md) | [Fitted shifts, local hours and errors on other dates](figures/optical/anomalous-fits.csv) |
 | [How well do other sessions predict a missing angle?](mars-sessions.md) | [Repeated readings](figures/optical/sessions-clocks.csv) · [Prediction errors](figures/optical/sessions-errors.csv) · [Greenwich](figures/optical/sessions-greenwich.csv) · [Comparisons](figures/optical/sessions-scores.csv) |
+| [How much of the shift came from the air?](refraction-checks.md) | [Two distances](figures/optical/march-shifts.svg) · [Change the correction](figures/refraction-checks.html) · [One star seen twice](figures/optical/polar-passages.svg) · [Stellar pairs](figures/optical/polar-pairs.csv) · [Results](figures/optical/air-checks.csv) |
 | [How did Tycho check the refraction of Mars?](march-refraction.md) | [Stellar experiments](figures/optical/march-controls.csv) · [Mars and both sight lines](figures/optical/march-rays.csv) |
 | [Could Hevelius reproduce Tycho’s angles?](hevelius-angles.md) | [Book IV comparisons](figures/optical/hevelius-blocks.csv) · [Regulus and Spica](figures/optical/regulus-spica.csv) · [Four settings at Danzig](figures/optical/danzig-controls.csv) · [627 candidate pairs](figures/optical/danzig-pairs.csv) |
 | [Could refraction conceal parallax?](refraction-parallax.md) | [Spica and the two Mars trials](figures/optical/air-comparison.png) · [Individual sight lines](figures/optical/air-directions.csv) · [1587 campaign](figures/optical/air-mars-1587.csv) · [Greenwich comparison](figures/optical/air-greenwich.csv) |

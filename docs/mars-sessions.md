@@ -45,6 +45,8 @@ With Tycho’s stellar rule, 18 and 20 times his distance give 108.8″ and 108.
 
 Before comparing the predictions, look at [how Tycho’s observers checked the refraction of Mars](march-refraction.md). On March 10 they matched an earlier height of Mars with Arcturus and measured Spica against Regulus. The calculation there follows both rays at each setting. The errors below include the additional uncertainty of predicting the planet’s motion.
 
+For the ten late Arcturus readings, the [direct calculation](refraction-checks.md#two-ways-to-ask-how-much-disappeared) gives a mean shift of just +13″ on Tycho’s scale. The two distances still predict angles 221.5″ apart. Here the starting angle comes from other nights. Moving the trial distance changes the corrections on those nights too. That is why the difference between the two errors below is slightly different, 227.2″.
+
 These are **all three** groups with observations on both sides. A positive error means the log gives a wider angle than the prediction. The last two columns use Tycho’s stellar table.
 
 | Night beginning | Star and session | Readings | Error at 1,150 | Error at 23,000 |

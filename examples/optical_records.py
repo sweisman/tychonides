@@ -277,41 +277,54 @@ def jupiter():
 
 def rays():
     log = sessions.log
-    sky = sessions.sky
-    ctx = log.LogSky("1587")
-    laws = sessions.ref.models()
     near_level = [
         r for r in log.readings("1587") if r["hip"] == "65474" and r["night"] == "1587-03-10"
     ]
-    for r in sessions.selected("1587") + near_level:
+    rules = ("Tycho", "readings", "solar")
+    for _, _, result in project_rays(
+        sessions.selected("1587") + near_level, "tycho", rules, sessions.ref.models()
+    ):
+        yield result
+
+
+def project_rays(rows, scale, rules, laws):
+    """Return the sight, geocentric separation and shifts on the measured arc."""
+    log = sessions.log
+    sky = sessions.sky
+    ctx = log.LogSky("1587")
+    for r in rows:
         up, mars, star = sessions.sight(ctx, r)
         p = sessions.angles(sessions.plan.spatial_ratio(log.theory_place(round(log.local(r), 6))))[
-            "tycho"
+            scale
         ]
         local = base.unit(mars - up * np.sin(p / sky.ARCSECONDS))
         true = sky.angle(mars, star)
         near = sky.angle(local, star)
-        for name in ("Tycho", "readings", "solar"):
+        for name in rules:
             m, s = laws[name]
             planet = sky.raised(local, up, m)
             ref = sky.raised(star, up, s)
             apparent = sky.angle(planet, ref)
-            yield dict(
-                night=r["night"],
-                session=r["session"],
-                hip=r["hip"],
-                page=r["printed_page"],
-                id=r["id"],
-                law=name,
-                measured=r["separation_arcseconds_exact"],
-                parallax=near - true,
-                mars_height=float(np.rad2deg(np.arcsin(local @ up))),
-                star_height=float(np.rad2deg(np.arcsin(star @ up))),
-                mars_lift=sky.angle(planet, local),
-                star_lift=sky.angle(ref, star),
-                mars_effect=sky.angle(planet, star) - near,
-                star_effect=apparent - sky.angle(planet, star),
-                net=apparent - true,
+            yield (
+                r,
+                true,
+                dict(
+                    night=r["night"],
+                    session=r["session"],
+                    hip=r["hip"],
+                    page=r["printed_page"],
+                    id=r["id"],
+                    law=name,
+                    measured=r["separation_arcseconds_exact"],
+                    parallax=near - true,
+                    mars_height=float(np.rad2deg(np.arcsin(local @ up))),
+                    star_height=float(np.rad2deg(np.arcsin(star @ up))),
+                    mars_lift=sky.angle(planet, local),
+                    star_lift=sky.angle(ref, star),
+                    mars_effect=sky.angle(planet, star) - near,
+                    star_effect=apparent - sky.angle(planet, star),
+                    net=apparent - true,
+                ),
             )
 
 

@@ -107,6 +107,8 @@ Report each free estimate and its 95% interval in arcseconds. For each pair of s
 
 Agreement would test a particular prediction of annual aberration. A unique physical explanation would require testing other models that make distinct predictions for the same readings.
 
+The [test of seasonal refraction](annual-air.md) asks whether changes in the air can imitate the displacement. For two high stars at Greenwich the measured gap changes by 16.49″, while the observatory’s correction changes the difference by 0.06″. Even a flexible seasonal model leaves a pattern on dates withheld from the fit. The effect of direction-dependent air currents, clock changes and shared calibration remains open under the decision rule above.
+
 ## Reproduce the calculations
 
 Run `python examples/main_aberration.py --figure` with the project’s [analysis dependencies](../pyproject.toml). The script works offline. The historical calculation and the illustration use separate inputs.

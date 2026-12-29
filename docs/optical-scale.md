@@ -51,6 +51,8 @@ Checking every complete date label before December 1677 on the paired fixed-star
 
 The date-independent comparison above is unaffected. The dated comparison still gives the same median discrepancies for stars and Mars. Another 667 star pairs lack complete dates under the selection rule. The later date labels have not had the same systematic review. These year counts cannot establish an annual wear rate. The paired columns alone also lack a recorded direction of the final screw movement. The order of successive angles cannot establish whether the observer backed up and approached the mark again.
 
+The [Mars-night review](leo-controls.md) checks a further 16 year headings. It finds no dated pair of stellar readings on January 14, 1679. Of 13 candidates for March 9, 1681, eleven stand. A search of every March 9 adds a morning comparison of Altair and Rasalhague, bringing the dated count to twelve. [Checking the 667 incomplete dates](leo-controls.md#what-did-the-667-incomplete-dates-conceal) adds eight from [p. 59](https://www.digitale-sammlungen.de/en/view/bsb10485039?page=123), giving **20 settings that night**. Even then the stars and Mars occupy different parts of the sextant arc. The revised years change 30 stellar predictions and two Mars predictions in the test excluding the same date and table. Its reported medians stay the same.
+
 ### Can the previous years predict the next setting?
 
 For each setting with a date label, use only fixed stars from **earlier labeled years** on the same instrument in the same degree band. Take one median screw-minus-diagonal gap per date, then the median of those medians. Require three earlier dates. Subtract this prediction from the gap on the later setting. This trial retains the heading corrections above. An error in another year label can still move a setting between samples.
@@ -64,6 +66,8 @@ For each setting with a date label, use only fixed stars from **earlier labeled 
 | Venus | 788 | 13″ | 17.6″ | 21.3″ | 23.7″ |
 
 The stellar improvement does not carry over to these four planets, even with the years separated. Keep both readings of the instrument. Matching a degree band leaves the particular division, orientation and direction of approach uncontrolled. No annual wear rate follows from this test. [All 3,306 eligible settings, including Mercury and comets](figures/optical/greenwich-transfer.csv) · [Reproduction](march-refraction.md#reproduction)
+
+**Sensitivity to the later year review.** The table above reproduces the original 19-heading calculation. Applying the [16 further headings](leo-controls.md#reproduce-the-comparison) gives 1,569 stellar predictions with a median absolute residual of 15″ and 210 Mars predictions with 16″. Jupiter gives 19.5″, Saturn 16.25″ and Venus 17.875″. The earlier-year sample depends on which settings count as earlier. The [counts and changes by body](figures/optical/leo-controls-impact.csv) retain both versions for comparison.
 
 ## Does tilt predict the discrepancy?
 

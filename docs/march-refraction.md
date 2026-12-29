@@ -57,7 +57,17 @@ Use the [dated Mars direction and distance ratio](mars-sessions.md#how-the-test-
 | Arcturus, evening | −14 | 60 | 238 | −65 |
 | Arcturus, toward setting | +235 | 249 | 0 | +13 |
 
-**The atmosphere can cancel much of the expected effect.** In the last group a 235″ displacement becomes 13″. Using the Spica measurements changes that 13″ to 67″. Transferring the whole solar correction to Mars gives −225″. The solar correction itself contains an assumed solar parallax. The record does not establish its use here. See how the choice affects [predictions for sessions left out of the fit](mars-sessions.md#why-the-answer-changes-in-1587).
+### What nearly disappears?
+
+Picture Arcturus high above a setting Mars. Moving the observer from Earth’s center to Uraniborg makes Mars appear lower. The gap widens. Air lifts the lower object more, narrowing the gap again. The 249″ in the table measures a vertical lift. The gap runs at an angle to the vertical, so only 222″ of that lift closes the gap.
+
+![Two predictions for the same ten angles. From the same starting angle the nearer Mars finishes 13 arcseconds wider and the farther Mars finishes 208.5 arcseconds narrower.](figures/optical/march-shifts.svg)
+
+**The average on Tycho’s scale is +235″ − 222″ = +13″.** That is the change from the angle calculated at Earth’s center without air. The first sight gives +101″ and the last −86″. No individual sight gives a change as small as the mean.
+
+Now put Mars twenty times farther away. The widening falls to 12″, but light still travels through nearly the same air. The gap ends up about 208″ narrower than the starting angle. **The two predictions still differ by 221.5″.** [Try all ten sights](figures/refraction-checks.html) and [compare the angles with the log](refraction-checks.md#what-the-instrument-actually-read).
+
+Using the Spica measurements changes the nearer prediction to +67″. Transferring the whole solar correction to Mars gives −225″. The solar correction already includes a term for the Sun’s parallax. The record does not establish its use here. See how the choice affects [predictions for sessions left out of the fit](mars-sessions.md#why-the-answer-changes-in-1587).
 
 For a check with two stationary stars, [follow Regulus down toward the horizon at Danzig](hevelius-angles.md#did-the-angle-change-as-regulus-set). The observer there recorded an angle and a height in succession. The change in angle tests the slope of the correction even if the instrument zero is uncertain.
 

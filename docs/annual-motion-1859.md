@@ -12,6 +12,8 @@ Robert Main wanted to understand why γ Draconis gave a smaller annual displacem
 
 Only observations printed under **1859** enter the fits at either site. By then changes to the mercury support and ventilation had reduced the difficulties of earlier Greenwich years. Airy dates the move of the tube to November 1855 and Main gives 1856. Their descriptions agree about the disturbance and the suspension. The earlier instrument history matters for understanding the method. Main's eight-year solution shares these observations and adds no independent evidence here. [Airy, pp. xv–xvi](https://articles.adsabs.harvard.edu/pdf/1861GOAMM..21....1A#page=15) · [Main, pp. 169–172](https://articles.adsabs.harvard.edu/pdf/1861MmRAS..29..169M)
 
+The same star also passed low in the north. The [two Transit Circle passages of December 21](refraction-checks.md#one-star-seen-twice) give a separate check on refraction. Their angles from the zenith imply 250.79″ of combined lift. Greenwich’s reductions account for 248.60″. These circle readings are separate from Main’s zenith tube observations.
+
 ### Reversing the instrument
 
 Airy calibrated the micrometers against timed passages across wires, converting time to angle using the star's polar distance. That introduces an angular scale and an adopted direction. A fixed scale error changes the inferred amplitude. It cannot, by itself, make a constant separation oscillate.
@@ -231,6 +233,8 @@ For each series, 100 realizations at each of zero, +20.49552″ and −20.49552�
 A fourth zero-signal experiment combines the inherited term with a seasonal within-session drift, refraction changes, a declination-dependent response and a 14-month term. The mean fitted scales are −1.18″, −0.41″, −0.87″ and −0.36″. This example illustrates remaining biases. The simulations do not reproduce every historical observation decision, temperature history, instrument fault or large printed discrepancy.
 
 ## What the year establishes
+
+A [separate calendar test](annual-air.md) starts before the historical refraction corrections. It gives the atmosphere its own annual cycles in two functions of height, and allows seasonal instrument effects on the clocks. Adding a pattern that varies by stellar direction improves the median prediction on both sets of withheld dates in all four registers. The comparison uses the same 1859 records with a different selection and a uniform calendar phase. An independent year of observations would test whether these results carry over.
 
 The records give **positive evidence for annual stellar aberration without requiring an assumed amplitude in the clock or circle zero**. Several stars move differently under the same calibration. The geographical comparison, the signs and timing, and the tests before and after historical corrections are stronger together than Main's single star or Spica alone. The amplitude agrees with the conventional reference within the conditional intervals. The evidence leaves room for differences of several arcseconds between sites.
 

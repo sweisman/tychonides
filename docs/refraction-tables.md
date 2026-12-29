@@ -51,6 +51,10 @@ air (10 °C, 1010 hPa). The gray band spans warm air (20 °C, 1000 hPa) to cold 
 - **Above 20° his star altitudes carry no refraction correction.** Modern
   refraction there falls from 2′42″ at 20° to 1′00″ at 45°.
 
+### Which rule follows the observations?
+
+[Try the tables on the same stars](refraction-checks.md). At Uraniborg a curve from five mornings predicts the sixth better overall than Tycho’s printed stellar table. At Greenwich, compare the same star high and low. On three stars seen at close dates the observatory’s corrections leave a typical disagreement under 1″. A table can work well at one site and still need a local check at another.
+
 ## What a navigator subtracts
 
 At 10° apparent altitude, Bowditch gives about **5.3′** of atmospheric refraction. Tycho prints **10.0′ for the Sun** and **5.5′ for fixed stars**. In a marine sextant sight the navigator first corrects the instrument’s index error and the dip of the visible horizon. Refraction lifts the image, so its correction lowers the altitude. The modern tables use the same mean atmospheric bending for sunlight and starlight at the same altitude. Pressure and air temperature can change the correction.

@@ -47,6 +47,12 @@ Adding 90″ gives exactly the Danzig median. Adding 100″ misses it by 10″. 
 
 Then open [the worksheet of December 10, 1594](mars-scale-geometry.md#five-pairs-at-the-same-hour). Here the observers specify the operation. Subtract 1′30″ of mean solar parallax from 6′30″ of stellar refraction. Explain how the remaining 5′ in altitude becomes 2′23″ in longitude and why the assumed solar parallax cannot also count as a measurement.
 
+### A second exercise with Mars
+
+Set the [ten-sight comparison](figures/refraction-checks.html?law=none&sight=0) to **No bending**. Moving the observer to Uraniborg widens the angle to Arcturus by 235″ on Tycho’s scale and 12″ at twenty times the distance. Now suppose the air closes each gap by about 220″. Which gap will finish wider than it started? Which will finish narrower? How far apart will the answers be?
+
+Switch to **Tycho’s stellar table**. The changes average +13″ and −208.5″. They still differ by 221.5″. Select the first and last sights to see another reason the average is small. Then [check the atmosphere with one star seen twice](refraction-checks.md#one-star-seen-twice). No distance to Mars enters that calculation.
+
 ## How later astronomers used Tycho
 
 - **Flamsteed** compared his star positions with Tycho’s in 1672. He reported differences of at least five arcminutes in the positions he discussed and expressed admiration for what Tycho had achieved aiming plain sights at faint stars. [The Derby letter](https://doi.org/10.1098/rstl.1672.0056) · [The comparison in the journal](flamsteed-parallax.md#towneley-and-derby-in-1672)

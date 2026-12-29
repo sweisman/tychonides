@@ -1,0 +1,146 @@
+test,metric,n,rule,arcsec
+close dates,median of star median absolute differences,3,none,250.79
+year unadjusted,median absolute difference,18,none,275.03
+year adjusted,median absolute difference,18,none,296.735
+Spica,RMS difference,41,none,319.248355
+Spica,RMS centered,41,none,106.9582183
+tycho,mean parallax,10,none,235.2850637
+tycho,mean air,10,none,-0.0
+tycho,mean net,10,none,235.2850637
+tycho,mean predicted,10,none,129740.5201874
+tycho,mean measured,10,none,128919.5
+x20,mean parallax,10,none,11.7587431
+x20,mean air,10,none,-0.0
+x20,mean net,10,none,11.7587431
+x20,mean predicted,10,none,129516.9938668
+x20,mean measured,10,none,128919.5
+Regulus,morning minus evening correction,2,none,0.0
+n (eta?),morning minus evening correction,2,none,0.0
+gamma,morning minus evening correction,2,none,0.0
+close dates,median of star median absolute differences,3,Tycho,30.7611667
+year unadjusted,median absolute difference,18,Tycho,37.4227708
+year adjusted,median absolute difference,18,Tycho,20.55025
+Spica,RMS difference,41,Tycho,67.8555969
+Spica,RMS centered,41,Tycho,22.8298096
+tycho,mean parallax,10,Tycho,235.2850637
+tycho,mean air,10,Tycho,-222.2836353
+tycho,mean net,10,Tycho,13.0014284
+tycho,mean predicted,10,Tycho,129518.2365521
+tycho,mean measured,10,Tycho,128919.5
+x20,mean parallax,10,Tycho,11.7587431
+x20,mean air,10,Tycho,-220.2580012
+x20,mean net,10,Tycho,-208.4992581
+x20,mean predicted,10,Tycho,129296.7358656
+x20,mean measured,10,Tycho,128919.5
+Regulus,morning minus evening correction,2,Tycho,0.0
+n (eta?),morning minus evening correction,2,Tycho,0.0
+gamma,morning minus evening correction,2,Tycho,0.0
+close dates,median of star median absolute differences,3,readings,87.4533577
+year unadjusted,median absolute difference,18,readings,48.9826131
+year adjusted,median absolute difference,18,readings,72.5047993
+Spica,RMS difference,41,readings,31.9548899
+Spica,RMS centered,41,readings,15.3275062
+tycho,mean parallax,10,readings,235.2850637
+tycho,mean air,10,readings,-168.3498474
+tycho,mean net,10,readings,66.9352163
+tycho,mean predicted,10,readings,129572.17034
+tycho,mean measured,10,readings,128919.5
+x20,mean parallax,10,readings,11.7587431
+x20,mean air,10,readings,-166.6608017
+x20,mean net,10,readings,-154.9020586
+x20,mean predicted,10,readings,129350.3330651
+x20,mean measured,10,readings,128919.5
+Regulus,morning minus evening correction,2,readings,0.0
+n (eta?),morning minus evening correction,2,readings,0.0
+gamma,morning minus evening correction,2,readings,0.0
+close dates,median of star median absolute differences,3,Flamsteed,42.5807489
+year unadjusted,median absolute difference,18,Flamsteed,21.2188335
+year adjusted,median absolute difference,18,Flamsteed,42.5488868
+Spica,RMS difference,41,Flamsteed,34.8836349
+Spica,RMS centered,41,Flamsteed,24.1071935
+tycho,mean parallax,10,Flamsteed,235.2850637
+tycho,mean air,10,Flamsteed,-160.2093316
+tycho,mean net,10,Flamsteed,75.0757321
+tycho,mean predicted,10,Flamsteed,129580.3108558
+tycho,mean measured,10,Flamsteed,128919.5
+x20,mean parallax,10,Flamsteed,11.7587431
+x20,mean air,10,Flamsteed,-158.9486748
+x20,mean net,10,Flamsteed,-147.1899317
+x20,mean predicted,10,Flamsteed,129358.045192
+x20,mean measured,10,Flamsteed,128919.5
+Regulus,morning minus evening correction,2,Flamsteed,-34.2546666
+n (eta?),morning minus evening correction,2,Flamsteed,-14.3963077
+gamma,morning minus evening correction,2,Flamsteed,-4.399114
+close dates,median of star median absolute differences,3,Bennett,6.8323789
+year unadjusted,median absolute difference,18,Bennett,29.9229893
+year adjusted,median absolute difference,18,Bennett,3.4732806
+Spica,RMS difference,41,Bennett,66.105526
+Spica,RMS centered,41,Bennett,20.2834076
+tycho,mean parallax,10,Bennett,235.2850637
+tycho,mean air,10,Bennett,-189.6827905
+tycho,mean net,10,Bennett,45.6022732
+tycho,mean predicted,10,Bennett,129550.8373969
+tycho,mean measured,10,Bennett,128919.5
+x20,mean parallax,10,Bennett,11.7587431
+x20,mean air,10,Bennett,-188.2433623
+x20,mean net,10,Bennett,-176.4846192
+x20,mean predicted,10,Bennett,129328.7505044
+x20,mean measured,10,Bennett,128919.5
+Regulus,morning minus evening correction,2,Bennett,-39.792481
+n (eta?),morning minus evening correction,2,Bennett,-15.9754471
+gamma,morning minus evening correction,2,Bennett,-4.2107404
+close dates,median of star median absolute differences,3,warm,11.2865067
+year unadjusted,median absolute difference,18,warm,14.5632571
+year adjusted,median absolute difference,18,warm,8.2286363
+Spica,RMS difference,41,warm,54.3460718
+Spica,RMS centered,41,warm,22.850325
+tycho,mean parallax,10,warm,235.2850637
+tycho,mean air,10,warm,-181.4622383
+tycho,mean net,10,warm,53.8228254
+tycho,mean predicted,10,warm,129559.057949
+tycho,mean measured,10,warm,128919.5
+x20,mean parallax,10,warm,11.7587431
+x20,mean air,10,warm,-180.0844743
+x20,mean net,10,warm,-168.3257312
+x20,mean predicted,10,warm,129336.9093924
+x20,mean measured,10,warm,128919.5
+Regulus,morning minus evening correction,2,warm,-38.0608226
+n (eta?),morning minus evening correction,2,warm,-15.2800131
+gamma,morning minus evening correction,2,warm,-4.0279358
+close dates,median of star median absolute differences,3,cold,24.0379819
+year unadjusted,median absolute difference,18,cold,60.5575158
+year adjusted,median absolute difference,18,cold,31.7137038
+Spica,RMS difference,41,cold,96.8996603
+Spica,RMS centered,41,cold,16.9246315
+tycho,mean parallax,10,cold,235.2850637
+tycho,mean air,10,cold,-207.9775887
+tycho,mean net,10,cold,27.307475
+tycho,mean predicted,10,cold,129532.5425987
+tycho,mean measured,10,cold,128919.5
+x20,mean parallax,10,cold,11.7587431
+x20,mean air,10,cold,-206.4011566
+x20,mean net,10,cold,-194.6424135
+x20,mean predicted,10,cold,129310.5927101
+x20,mean measured,10,cold,128919.5
+Regulus,morning minus evening correction,2,cold,-43.6485683
+n (eta?),morning minus evening correction,2,cold,-17.5241258
+gamma,morning minus evening correction,2,cold,-4.61767
+close dates,median of star median absolute differences,3,Greenwich,0.86
+year unadjusted,median absolute difference,18,Greenwich,32.265
+year adjusted,median absolute difference,18,Greenwich,1.1025
+Sun,median absolute difference,32,none,375.0
+Sun checked,median absolute difference,28,none,350.0
+Sun,median absolute difference,32,Tycho,60.0
+Sun checked,median absolute difference,28,Tycho,60.0
+Sun,median absolute difference,32,readings,38.9004515
+Sun checked,median absolute difference,28,readings,34.7621301
+Sun,median absolute difference,32,Flamsteed,35.0
+Sun checked,median absolute difference,28,Flamsteed,28.5
+Sun,median absolute difference,32,Bennett,60.4858034
+Sun checked,median absolute difference,28,Bennett,60.4858034
+Sun,median absolute difference,32,warm,43.3229686
+Sun checked,median absolute difference,28,warm,43.3229686
+Sun,median absolute difference,32,cold,102.5358927
+Sun checked,median absolute difference,28,cold,102.5358927
+Sun,median absolute difference,32,solar,330.0
+Sun checked,median absolute difference,28,solar,330.0

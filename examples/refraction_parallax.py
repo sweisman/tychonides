@@ -29,6 +29,22 @@ def spica_bands(rows):
         )
 
 
+def empirical_law(rows, stars):
+    """Interpolate measured bands and retain the same table anchors for every fold."""
+    bands = list(spica_bands(rows))
+    if any(not b["count"] for b in bands):
+        raise ValueError("A Spica band has no training observations")
+    x = [3, *[b["height"] for b in bands], 19]
+    y = [stars(3), *[b["lift"] for b in bands], stars(19)]
+
+    def empirical(height):
+        if not 3 < height < 19:
+            return stars(height)
+        return float(np.interp(height, x, y))
+
+    return empirical
+
+
 def models():
     sun, stars = rl.printed_tables()
     flam = dm.flamsteed_table(dm.read_table())
@@ -45,14 +61,7 @@ def models():
             return stars(height)
         return float(np.interp(height, [0, *h, 16], [stars(0), *lift, stars(16)]))
 
-    bands = list(spica_bands(list(spica())))
-    x = [3, *[b["height"] for b in bands], 19]
-    y = [stars(3), *[b["lift"] for b in bands], stars(19)]
-
-    def empirical(height):
-        if not 3 < height < 19:
-            return stars(height)
-        return float(np.interp(height, x, y))
+    empirical = empirical_law(list(spica()), stars)
 
     def atmosphere(state):
         return lambda height: float(rt.bennett(height, *state))

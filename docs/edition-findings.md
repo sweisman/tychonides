@@ -23,6 +23,19 @@ the queried expressions, blank catalog values and witness readings in
 separate fields. The [diurnal parallax comparison](diurnal-mars.md) uses
 the witness readings for interpolation.
 
+### Solar refractions in June 1678
+
+Four rows on printed pp. 369–373 disagree when the observed zenith distance and the printed refraction are subtracted from the computed zenith distance. The Munich witness shows the numerals in question.
+
+| Page and edition line | Observed | Computed | Printed refraction | Remainder |
+| --- | ---: | ---: | ---: | ---: |
+| [369](https://www.digitale-sammlungen.de/en/view/bsb10485039?page=443), 23430 | 89°50′ | 90°25⅚′ | 34½′ | +1′20″ |
+| [371](https://www.digitale-sammlungen.de/en/view/bsb10485039?page=445), 23530 | 78°00′ | 78°00½′ | 2½′ | −2′ |
+| [373](https://www.digitale-sammlungen.de/en/view/bsb10485039?page=447), 23618 | 89°10′ | 49°33′ | 23′ | −40° |
+| [373](https://www.digitale-sammlungen.de/en/view/bsb10485039?page=447), 23647 | 85°00′ | 85°08⅔′ | 18⅔′ | −10′ |
+
+The subtraction alone cannot determine which field to change. The [row audit](figures/optical/solar-reductions.csv) retains the discrepancies. The [comparison with the later table](refraction-checks.md#a-second-record-from-greenwich) also gives the result using only complete rows whose subtraction checks.
+
 ## Origanus
 
 ### Origanus: proportional-table coverage

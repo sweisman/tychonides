@@ -25,6 +25,12 @@ The signal here is a hypothetical **Mars** parallax. A solar distance enters onl
 5. **Reduce independently.** Use synchronized station pairs and keep repeated exposures on one night together. Repeat the solution by leaving out each station, exposure group or reference star when enough remain. Report signed disparities, inconsistent rays and upper bounds as well as successful intersections. Repeat the analysis with each night withheld. A third site supplies an additional check.
 6. **Test a single site separately.** Measure the same tangent coordinate through a long night and on adjacent nights. Record the direction of the local vertical against the star field. Fit smooth motion and the component of parallax together. Compare with the simultaneous result only after both solutions have been fixed.
 
+### Check the air before measuring Mars
+
+Repeat [Tycho’s comparison at matched heights](march-refraction.md#the-comparison-at-the-same-height) at each site. Observe a star field as it passes through the planned Mars altitudes. Reserve stars near the expected position of Mars and at different heights and colors. Fit the field without them. Plot their signed errors along the local vertical and along the projected baseline, before and after each correction. Keep results from the two sites separate before differencing them.
+
+A large common lift can leave a tiny gap between nearby stars. A height-dependent error can survive the calibration. [The same star high and low](refraction-checks.md#one-star-seen-twice) illustrates the difference. Keep the correction chosen from stars fixed when comparing the Mars predictions.
+
 ## Can a camera imitate the expected shift?
 
 Try a rehearsal with **no planetary displacement**. Put 25 artificial stars on a square grid. Use two sites half an Earth radius apart in projection at field center, with one camera rotated 90°. In turn remove each of the nine interior stars from both calibrations, fit a separate affine plate on the remaining 24 stars in each camera and treat the omitted star as Mars. All nine shifts are zero to the precision of the [control table](figures/optical/plate-controls.csv).

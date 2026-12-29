@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where did the shift go? | Tychonides</title>
+<style>
+:root{font:16px/1.5 system-ui,sans-serif;color:#17334a;background:#f9f7f1;font-variant-numeric:tabular-nums}
+body{margin:auto;max-width:880px;padding:1.6rem 4vw 3rem}
+h1,h2{font-family:Georgia,serif;line-height:1.15;margin:.6em 0 .3em}
+h1{font-size:clamp(2rem,6vw,3.1rem)}
+p{max-width:74ch;margin:.7rem 0}
+a{color:#00655e;text-underline-offset:.18em}
+select,button{font:inherit;color:inherit;background:white;border:1px solid #91a69f;border-radius:6px;padding:.42em .5em;cursor:pointer}
+select{max-width:100%}
+label{display:grid;gap:.35em;font-weight:600}
+label select{font-weight:400}
+:focus-visible{outline:3px solid #b45725;outline-offset:2px}
+form,nav,footer{display:flex;align-items:end;gap:.75em;flex-wrap:wrap}
+form{margin:1.3em 0 .8em}
+#chart{display:block;width:100%;background:#fff;border-radius:10px}
+#result{border-left:4px solid #00736c;padding:.25rem 1rem;background:#e4efeb;margin:.9em 0}
+#steps{display:grid;grid-template-columns:repeat(10,1fr);gap:.25em;margin:.75em 0}
+#steps button{padding:.5em .1em;font-size:.92rem}
+#steps small{display:block}
+button[aria-pressed=true]{color:white;background:#17334a}
+button:disabled{opacity:.5;cursor:auto}
+table{width:100%;border-collapse:collapse;font-size:clamp(.84rem,3vw,1rem)}
+th,td{text-align:right;padding:.35em .2em;border-bottom:1px solid #c5d1cb}
+th:first-child,td:first-child{text-align:left}
+footer{margin-top:1.6em;border-top:1px solid #c5d1cb;padding-top:.9em}
+@media(max-width:650px){#steps{grid-template-columns:repeat(5,1fr)}}
+</style>
+<nav><a href="../refraction-checks.html">Tychonides · Check the air with stars</a> / Uraniborg · Night of March 10, 1587</nav>
+<h1>Where did the shift go?</h1>
+<p>Tycho’s observers measured the angle between Mars and Arcturus ten times as Mars sank. How would that angle change if the entire planetary system were twenty times farther away?</p>
+<p>Start at zero, the calculated angle from Earth’s center without air. Follow each arrow in turn. Right means a wider angle. Left means a narrower angle. One arcsecond (″) is 1/60 of an arcminute.</p>
+<noscript>Turn on JavaScript for the controls or read the <a href="../refraction-checks.html">worked comparison</a>.</noscript>
+<p id="loading" role="status">Loading the ten sights…</p>
+<main hidden>
+<form>
+<label>Atmosphere for both distances
+<select id="law">
+<option value="Tycho">Tycho’s stellar table</option>
+<option value="readings">Tycho’s Spica observations</option>
+<option value="Flamsteed">Flamsteed’s table</option>
+<option value="Bennett">Bennett · standard</option>
+<option value="warm">Bennett · warm</option>
+<option value="cold">Bennett · cold</option>
+<option value="none">No bending</option>
+</select></label>
+<label>Sighting<select id="sight"><option value="0">Mean of ten</option></select></label>
+<button type="button" id="back" aria-label="Previous sight">←</button>
+<button type="button" id="next" aria-label="Next sight">→</button>
+</form>
+<svg xmlns="http://www.w3.org/2000/svg" id="chart" role="img" aria-labelledby="chartTitle chartDesc"></svg>
+<div id="result" aria-live="polite"></div>
+<h2>What happened as Mars set?</h2>
+<p>Each button shows the net change on Tycho’s distance scale. Select a sight to see both predictions. Times are local apparent time after midnight.</p>
+<div id="steps"></div>
+<h2>Compare with the log</h2>
+<p id="observed"></p>
+<table>
+<thead><tr><th>Angle or change</th><th>Tycho</th><th>20× farther</th></tr></thead>
+<tbody></tbody>
+</table>
+<p id="detail"></p>
+<p>Both trials keep the same directions from the Danish tables. For each sight the calculation moves the observer to Uraniborg, then bends both rays toward the zenith. It recomputes the angle between the rays at each step. The lift of Mars alone need not equal the change in the angle.</p>
+<p>Absolute predictions also depend on the calculated place of Mars and the star. <a href="../mars-sessions.html#why-the-answer-changes-in-1587">See what happens when other nights predict the motion.</a></p>
+<footer><a id="link">Link to this view</a><a id="download" download="mars-shifts.svg">Save chart</a><a href="optical/march-shifts.csv">Download data</a><a href="../march-refraction.html">Read the log study</a></footer>
+</main>
+<script>
+"use strict";
+const $=id=>document.getElementById(id), law=$("law"), sight=$("sight"), chart=$("chart");
+const signed=(n,d=1)=>(n<-(.5*10**-d)?"−":n>=.5*10**-d?"+":"")+Math.abs(n).toFixed(d)+"″";
+const clock=n=>[Math.floor(n/3600),Math.floor(n%3600/60),n%60].map(x=>String(x).padStart(2,"0")).join(":");
+const dms=n=>{
+  const v=Math.round(n*10);
+  return Math.floor(v/36000)+"° "+Math.floor(v%36000/600)+"′ "+(v%600/10).toFixed(1)+"″";
+};
+let rows,download;
+function plot(a,b,description){
+  const w=chart.clientWidth<560?390:750,small=w===390, h=small?433:419;
+  const margin=small?30:52, x=n=>margin+(w-2*margin)*(n+400)/700;
+  const text=(px,y,t,color="#17334a",size=small?14:16,anchor="start",weight=400)=>
+    '<text x="'+px+'" y="'+y+'" fill="'+color+'" font-size="'+size+'" text-anchor="'+anchor+'" font-weight="'+weight+'">'+t+'</text>';
+  let out='<title id="chartTitle">Change in Mars–Arcturus separation</title><desc id="chartDesc">'+description+'</desc><rect width="100%" height="100%" fill="white"/><g font-family="system-ui,sans-serif">';
+  out+=text(16,25,"10 Mar 1587 · "+sight.selectedOptions[0].textContent,"#17334a",small?14:17,"start",650);
+  out+=text(16,48,law.selectedOptions[0].textContent+" · change in arcseconds","#456175",small?13:15);
+  for(let n=-400;n<=300;n+=100){
+    out+='<path d="M'+x(n)+' 75 V'+(h-14)+'" stroke="'+(n?"#e6ebe9":"#6c8590")+'" stroke-dasharray="'+(n?"2 4":"5 4")+'"/>';
+    out+=text(x(n),70,n===0?"0":signed(n,0),"#456175",small?12:14,"middle");
+  }
+  function arrow(start,end,y,c){
+    const p=x(start),q=x(end),d=Math.sign(q-p);
+    const length=Math.min(10,Math.abs(q-p));
+    return Math.abs(q-p)<.01?'<circle cx="'+p+'" cy="'+y+'" r="3" fill="'+c+'"/>':
+      '<path d="M'+p+' '+y+' H'+(q-d*length*.7)+'" stroke="'+c+'" stroke-width="5"/><path d="M'+q+' '+y+' l'+(-d*length)+' -7 v14 Z" fill="'+c+'"/>';
+  }
+  [a,b].forEach((r,i)=>{
+    const y=98+i*(small?173:165);
+    out+=text(16,y,i?"20× farther":"Tycho’s distance","#17334a",small?16:19,"start",700);
+    out+=text(w-16,y,"Net "+signed(r.net),"#17334a",small?16:19,"end",700);
+    out+=text(16,y+26,"1   Parallax   "+signed(r.parallax),"#a24419");
+    out+=arrow(0,r.parallax,y+43,"#b45224");
+    out+='<path d="M'+x(r.parallax)+' '+(y+43)+' v55" stroke="#718796" stroke-dasharray="3 3"/>';
+    out+=text(16,y+81,"2   Air   "+signed(r.air),"#00655e");
+    out+=arrow(r.parallax,r.net,y+98,"#00776d");
+    out+='<path d="M'+x(r.net)+' '+(y+100)+' v24" stroke="#17334a"/><circle cx="'+x(r.net)+'" cy="'+(y+124)+'" r="6" fill="#17334a"/>';
+  });
+  chart.setAttribute("viewBox","0 0 "+w+" "+h);
+  chart.innerHTML=out+"</g>";
+  if(download) URL.revokeObjectURL(download);
+  download=URL.createObjectURL(new Blob([new XMLSerializer().serializeToString(chart)],{type:"image/svg+xml"}));
+  $("download").href=download;
+}
+function render(){
+  const index=Number(sight.value);
+  const group=scale=>rows.filter(r=>r.scale===scale && r.law===law.value);
+  const ty=group("tycho"),far=group("x20");
+  function select(g){
+    if(index)return g[index-1];
+    return Object.fromEntries(["net","parallax","air","predicted","vacuum","measured","mars_lift","star_lift"].map(k=>[k,g.reduce((s,r)=>s+r[k],0)/g.length]));
+  }
+  const a=select(ty),b=select(far),gap=(a.net-b.net).toFixed(1)+"″";
+  const description="The two predictions differ by "+gap+". The change from the starting angle is "+signed(a.net)+" at Tycho’s distance and "+signed(b.net)+" at twenty times that distance.";
+  plot(a,b,description);
+  $("result").textContent=description+(index?"":" The mean combines "+ty.filter(r=>r.net>0).length+" widenings and "+ty.filter(r=>r.net<0).length+" narrowings on Tycho’s scale.");
+  $("observed").textContent=(index?"Observed separation":"Mean observed separation")+" — "+dms(a.measured)+". ";
+  const source=document.createElement("a");
+  source.textContent=index?"Catalog reading · XI, p. "+a.page:"All ten readings · XI, pp. 186–187";
+  source.href=index?"../../resources/catalog/search.html?source=tycho-oo-11&id="+encodeURIComponent(a.id):"optical/march-shifts.csv";
+  $("observed").append(source);
+  const table=document.querySelector("tbody");
+  table.replaceChildren();
+  for(const [label,get] of [["Starting angle",r=>dms(r.vacuum)],["Parallax",r=>signed(r.parallax)],["Air on both rays",r=>signed(r.air)],["Net change",r=>signed(r.net)],["Predicted angle",r=>dms(r.predicted)],["Observed − predicted",r=>signed(r.measured-r.predicted)]]){
+    const tr=table.insertRow();
+    for(const value of [label,get(a),get(b)])tr.insertCell().textContent=value;
+  }
+  $("detail").textContent="On Tycho’s scale the vertical lifts are "+a.mars_lift.toFixed(1)+"″ for Mars and "+a.star_lift.toFixed(1)+"″ for Arcturus. Together they change the separation by "+signed(a.air)+".";
+  for(const [i,r] of ty.entries()){
+    const button=$("steps").children[i];
+    button.setAttribute("aria-pressed",String(i+1===index));
+    button.innerHTML="<small>"+clock(r.clock).slice(0,5)+"</small>"+signed(r.net,0);
+    button.setAttribute("aria-label","Sight "+(i+1)+" at "+clock(r.clock)+", net "+signed(r.net));
+  }
+  $("back").disabled=index===0;
+  $("next").disabled=index===10;
+  const url=new URL(location.href);
+  url.search=new URLSearchParams({law:law.value,sight:index});
+  history.replaceState(null,"",url);
+  $("link").href=url;
+}
+async function setup(){
+  const response=await fetch("optical/march-shifts.csv");
+  if(!response.ok)throw Error(response.status);
+  // This generated table contains no embedded separators or quoted fields.
+  const [header,...lines]=(await response.text()).trim().split(/\r?\n/);
+  const keys=header.split(",");
+  rows=lines.map(line=>{
+    const cells=line.split(",");
+    if(cells.length!==keys.length)throw Error("Unexpected column count");
+    return Object.fromEntries(keys.map((key,i)=>[key,Number.isFinite(+cells[i])?+cells[i]:cells[i]]));
+  });
+  const first=rows.filter(r=>r.scale==="tycho" && r.law==="Tycho");
+  if(first.length!==10 || rows.some(r=>r.origin!=="midnight"))throw Error("Check the source clocks");
+  for(const option of law.options)for(const scale of ["tycho","x20"]){
+    const group=rows.filter(r=>r.law===option.value && r.scale===scale);
+    if(group.length!==10 || group.some((r,i)=>r.id!==first[i].id || Math.abs(r.net-r.air-r.parallax)>1e-5))throw Error("Check the paired observations");
+  }
+  const move=i=>{sight.value=String(i);render()};
+  first.forEach((r,i)=>{
+    sight.add(new Option((i+1)+" · "+clock(r.clock),i+1));
+    const b=document.createElement("button");
+    b.onclick=()=>move(i+1);
+    $("steps").append(b);
+  });
+  const params=new URLSearchParams(location.search);
+  for(const el of [law,sight]){
+    if([...el.options].some(o=>o.value===params.get(el.id)))el.value=params.get(el.id);
+    el.onchange=render;
+  }
+  $("back").onclick=()=>move(Number(sight.value)-1);
+  $("next").onclick=()=>move(Number(sight.value)+1);
+  document.querySelector("main").hidden=false;
+  render();
+  $("loading").hidden=true;
+  window.addEventListener("resize",render);
+}
+setup().catch(e=>{
+  console.error(e);
+  document.querySelector("main").hidden=true;
+  $("loading").innerHTML='The chart needs its <a href="optical/march-shifts.csv">data table</a>. Open this page through the website or read the <a href="../refraction-checks.html">worked example</a>.';
+});
+</script>
+</html>

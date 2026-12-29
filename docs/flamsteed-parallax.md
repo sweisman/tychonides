@@ -40,6 +40,8 @@ The separate *Places of Mars* table, p. 398, gives distances at apparent times 8
 
 For Regulus, the calculators add 40″ in the evening and 15″ in the morning. Their correction therefore reduces the change by 25″. For *n*, the [printed row](https://www.digitale-sammlungen.de/en/view/bsb10485039?page=480) gives 9°27′30″ in the evening. Both corrections are +10″, so the change stays the same. The summary epochs and the journal’s individual clocks serve different calculations. Counting the summary again in the fit would give these pointings extra weight.
 
+Did the calculators allow enough for the air? [Compare the six printed changes with three tables](refraction-checks.md#what-did-flamsteeds-calculators-change). For γ Leonis the published correction adds 10″ to the overnight change. Applying the 1698 table at the summary hours would subtract 4.4″. The disagreement matters when looking for a shift of only a few tens of arcseconds. The [solar observations of June 1678](refraction-checks.md#a-second-record-from-greenwich) provide a separate record of how refraction was calculated.
+
 The *Places of the Moon*, p. 406, gives two distances at 8h41m on January 23, 1681. For both Regulus and ε Leonis the calculators subtract 16′ from the far limb to reach the center. The heading describes the resulting places as still requiring correction for parallax and refraction.
 
 ## Can the screw conversion explain the difference?
@@ -51,6 +53,8 @@ For each readable pair of screw count and tabulated arc, take the whole minute n
 Of the 17 short Mars settings checked in January 1679, 16 agree within 1.5″. The third evening setting on γ Leonis differs by 9.5″. Replacing the published arcs with these conversions at the usable clocks gives **33.1″** for Mars. In March 1681 the same calculation gives 26.1″. The conversions explain little of the January difference between the two scales.
 
 ## Do the scales also disagree on fixed stars?
+
+On March 9, 1681, a [recovered star comparison](leo-controls.md#predict-the-morning-pair) follows the Mars measurements before dawn. Between January 23 and March 9, Rasalhague and Altair appeared to move apart by 5″ on the diagonal and 18″ on the screw. Tycho’s stellar table gives zero change from refraction at these heights. Flamsteed’s later table gives 20″. Which rule comes closer depends on which scale we read.
 
 Subtract the diagonal reading from the screw arc for a single pointing. This cancels the sky position, including the motion of Mars, without an ephemeris. The comparison uses the whole degree bands spanned by the short Mars arcs. In Part II, take each fixed-star row with an exact angle and an explicit degree on both scales, selecting on the diagonal alone from 9° up to but excluding 13°. The Mars rows are the paired settings used in the fit.
 

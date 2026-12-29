@@ -140,6 +140,8 @@ refraction and 1.1′ below Tycho’s table for the stars.
 [Every row of Spica](figures/refraction-logs-spica.csv) is published, and the
 [band file](figures/refraction-logs-bands.csv) holds both bodies.
 
+The [test on omitted mornings](refraction-checks.md#can-tychos-observations-predict-another-morning) uses the log’s own declination of Spica. Each morning is predicted from the other five. The 41 readings give a root mean square difference of 32.0″ in declination, falling to 15.3″ when each morning is allowed its own zero.
+
 ## The log’s table for Spica
 
 The table is headed “Of the declination and right ascension of Spica ♍, its

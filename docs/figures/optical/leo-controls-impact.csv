@@ -1,0 +1,21 @@
+test,body,before,after,removed,added,changed,median_abs_before,median_abs_after
+earlier,Comet of 1680–81,52,52,0,0,30,25.5,25.25
+earlier,Comet of 1682,52,52,0,0,19,10.0,10.5
+earlier,Comet of 1683,48,48,0,0,10,13.25,13.25
+earlier,Fixed stars,1524,1569,76,121,832,16.0,15.0
+earlier,Jupiter,291,289,2,0,122,19.0,19.5
+earlier,Mars,213,210,3,0,81,15.25,16.0
+earlier,Mercury,58,56,2,0,21,26.25,25.0
+earlier,Saturn,280,275,5,0,97,15.125,16.25
+earlier,Venus,788,778,10,0,286,17.625,17.875
+controls,Comet of 1680–81,62,62,0,0,0,25.0,25.0
+controls,Comet of 1682,52,52,0,0,0,9.5,9.5
+controls,Comet of 1683,48,48,0,0,0,13.0,13.0
+controls,Fixed stars,2395,2395,0,0,30,14.0,14.0
+controls,Jupiter,496,496,0,0,4,15.25,15.25
+controls,Mars,302,302,0,0,2,16.0,16.0
+controls,Mercury,84,84,0,0,0,28.0,28.0
+controls,Moon,1628,1628,0,0,1,13.0,13.0
+controls,Saturn,383,383,0,0,0,13.0,13.0
+controls,Sun,110,110,0,0,0,26.0,26.0
+controls,Venus,942,942,0,0,9,16.0,16.0

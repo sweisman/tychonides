@@ -137,6 +137,8 @@ up and down.
   [The parallax from the log alone](mars-parallax-1583.md#from-the-log-alone) ·
   [Where the Sun’s distance came from](distance-scale.md)
 
+**Could the two effects hide each other?** Suppose Mars appears lower and the gap to a higher star widens by 235″. If the air then closes the gap by 222″, only 13″ of widening remains. Now move Mars much farther away. The widening shrinks, but the air still closes the gap. The final angle can be **smaller** than the one you started with. [Try the ten sights](figures/refraction-checks.html) or [see why Tycho measured stars](refraction-checks.md).
+
 The low Sun appears higher because of refraction and lower because of parallax. Tycho used a ten-foot armilla and a quadrant to measure its apparent lift near the summer solstice. To estimate refraction he added back the drop he expected from the Sun’s distance, about 3′ at the horizon. His solar table therefore depends on that distance. At 10° the solar and stellar tables differ by 4½′. The June observations show how he made the calculation, while the finished table draws on several years. [One pair of sights worked by hand](refraction-solstice.md) · [The printed tables](refraction-tables.md) · [The separate Mars parallax test](mars-parallax-1587.md)
 
 Try an experiment. Hold up a finger and look at it with one eye, then the
@@ -144,6 +146,18 @@ other. Its apparent position against a distant wall changes. Move the finger
 farther away and try again. Two observers photographing Mars use the same
 idea. [See what the cameras would measure](tycho-mars.md#what-should-two-cameras-see-in-february-2027).
 A second check asks [how the air shifts the stars themselves](refraction-parallax.md#six-mornings-with-spica).
+
+## Why would a star shift every year?
+
+James Bradley watched a star pass almost overhead. By March it passed farther south. By September it had come north again. **An annual displacement** describes that repeating observation. Several explanations could give a yearly rhythm.
+
+- **Parallax** is a change of viewpoint. For Mars we can compare two places on Earth or the views at two hours of a day. The latter is diurnal parallax. For a star the proposed annual test uses different vantage points months apart. The closer the object, the larger the angle for the same baseline.
+- **Annual aberration** is the name for the pattern Bradley attributed to the observer’s changing velocity and the travel time of light. In a circular orbit, position and velocity point at right angles. The predicted extremes come about a quarter of a year apart for the two effects. Aberration depends on the direction of the star and can be shared by stars at very different distances.
+- **Refraction** tends to lift an object toward the point overhead. A star just north of that point shifts south, one just south shifts north. Ordinary bending becomes very small overhead. A tilted layer of air or a change in the instrument can behave differently.
+
+Even a **daily** error deserves a test. A star crosses the meridian roughly four minutes earlier each night. A telescope that shifts as it warms through the day could show a yearly pattern when we watch the same star. Compare a second star that crosses hours later. Does the same rule still predict the sign, the date and the size of its shift?
+
+[Try Bradley’s two stars](bradley-refraction.md) · [Check the air in 1859](annual-air.md) · [Measure the bending with one star high and low](refraction-checks.md#one-star-seen-twice)
 
 ## The Sun’s time and even time
 

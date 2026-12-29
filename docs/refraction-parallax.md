@@ -10,6 +10,12 @@ Tycho measured the bending of light himself. He watched Spica rise, compared the
 
 At left the declination of Spica comes from Tycho’s own log. At right each pair of points uses the same 152 readings, with motion refitted on neighboring nights. The two numbers are trial **Mars** parallaxes. Tycho’s [December 1582 worksheet](mars-parallax-worksheets.md#december-2627-1582) gives about 286″. The 25″ trial asks whether a shift the size of [Flamsteed’s later recollection](diurnal-mars.md#what-did-flamsteed-claim) would stand out in Tycho’s data. Mars was at different distances in the two campaigns. Neither value is a measurement for every night.
 
+## Read one angle first
+
+Imagine a low Mars and a star high above it. The observer’s position makes Mars appear lower, opening the gap. The atmosphere raises the lower object more, closing the gap. The instrument records where the two rays finally arrive. A narrow gap alone cannot tell us how much each ray moved.
+
+[Follow the two changes on March 10](refraction-checks.md#two-ways-to-ask-how-much-disappeared). If we knew how much the air bent each ray we could undo its effect. Tycho’s observers tried to find that out by watching stars at the heights Mars had occupied. A later observer could also [see the same star twice](refraction-checks.md#one-star-seen-twice) and check the bending without choosing a planetary distance.
+
 ## Where the ambiguity enters
 
 For an object at altitude *h*, a first approximation to its apparent height above its geocentric position is
@@ -51,6 +57,8 @@ For a second check, predict the displacement **in declination**, the axis actual
 | Bennett, standard air | 66.1″ | 20.3″ |
 
 The [two Spica curves](figures/optical/air-spica-tests.csv) use the same material being checked. Their small errors measure internal consistency. The stellar and solar tables differ by a constant 4½′ in vertical lift at every whole degree from 1° to 20°. Removing a zero absorbs most of that difference. **The star follows the change with height much better than it determines the absolute zero.** With a free multiplier on the stellar table’s predicted declination change, the best value is 1.008, ranging from 0.933 to 1.082 when one morning is omitted. The later [comparison with a modern position of Spica](refraction-logs.md#main-results) uses a different reference declination. It is excluded from these calculations.
+
+How well does a curve from **other** mornings work? [Leave each morning out in turn](refraction-checks.md#can-tychos-observations-predict-another-morning). The five-band error at the original zero rises from 23.6″ to 32.0″. Tycho’s measurements still predict the missing readings more closely overall than his printed stellar table. They travel less well to [Greenwich in 1859](refraction-checks.md#does-the-result-repeat).
 
 ## What did Newton actually correct?
 
@@ -125,7 +133,7 @@ Then give **each individual sight** its own choice of correction. Fix the weight
 
 ## What changed in 1587?
 
-On March 10 Tycho’s observers [matched the altitude of Mars with Arcturus and measured Spica against Regulus](march-refraction.md). They explicitly sought the refraction affecting Mars. In a reconstruction with the Danish theory and the Sun at 1,150 Earth radii, parallax widens the Mars–Arcturus angle toward setting by **235″**. Tycho’s stellar table leaves only **13″** of widening. This is one group of sightings. The following comparison asks what the whole campaign can distinguish.
+On March 10 Tycho’s observers [matched the altitude of Mars with Arcturus and measured Spica against Regulus](march-refraction.md). They explicitly sought the refraction affecting Mars. In a reconstruction with the Danish theory and the Sun at 1,150 Earth radii, parallax widens the Mars–Arcturus angle toward setting by **235″**. The atmosphere closes the gap by **222″** on average, leaving **13″** of widening. With a twentyfold distance the same rule gives a **208.5″ narrowing**. That is why [a small net change can coexist with a large difference between predictions](figures/refraction-checks.html). These are averages over ten settings. The following comparison asks what the whole campaign can distinguish.
 
 On the morning following March 10 Tycho explicitly proposed testing whether Mars came as near as the Copernican hypothesis required. In that campaign the log used 3′55″ of parallax at an altitude of 39°, equivalent to about **302″ at the horizon**. Did his own observations of Spica, made the year before, change the answer?
 

@@ -55,6 +55,8 @@ The [extended refraction test](refraction-parallax.md#apply-the-same-tests-to-fl
 
 The [six Greenwich changes on each scale](mars-sessions.md#what-would-flamsteed-have-seen) also allow a direct prediction without fitting a parallax. With Flamsteed’s refraction rule, the screw gives 204.4″ RMS error at 1,150 Earth radii for the Sun and 19.5″ at 23,000. The diagonals give 225.4″ and 26.8″. The test depends on the motion in the Danish tables. Both readings share the same pointings.
 
+The evening and morning corrections can each be large and still leave the overnight change untouched. For the star marked *n* in the January 1679 summary the calculators added 10″ twice. For Regulus they added 40″ and 15″, reducing the overnight change by 25″. [Compare the printed reductions with the later table](refraction-checks.md#what-did-flamsteeds-calculators-change). The summary uses its own hours and is kept separate from the individual settings here.
+
 ## Could the more distant observations be mistaken?
 
 Yes. A more distant Mars gives less parallax, and a star at an unfavorable angle shows only part of the shift. The annual-orb calculation places Mars at about 0.45 of the Sun’s mean distance at Derby and 0.69 on each of the paired Greenwich nights. An error of several arcseconds matters more in those later comparisons.

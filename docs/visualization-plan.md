@@ -12,7 +12,7 @@ The [observation atlas](atlas-guide.md) connects 18 views to the studies and the
 | --- | --- |
 | Follow one measurement into a reduction | [Mars at opposition](atlas.html#opposition), [Venus on the rings](atlas.html#rings) and [two stars in Copenhagen](atlas.html#sextant) |
 | Distinguish reported observations from constructed positions | [Three comet tracks](atlas.html#tracks), [intrinsic motion](atlas.html#motion) and [Saturn’s handles](atlas.html#saturn) |
-| Change an assumption in a calculation | [The wheel of Ursus](atlas.html#wheel), [parallax triangles](atlas.html#triangles) and [the atmosphere](atlas.html#air) |
+| Change an assumption in a calculation | [The wheel of Ursus](atlas.html#wheel), [parallax triangles](atlas.html#triangles), [the atmosphere](atlas.html#air) and [ten Mars angles under seven atmospheric rules](figures/refraction-checks.html) |
 | Check which dates enter a comparison | [Four planets](atlas.html#planets), [Venus near a station](atlas.html#station) and [two lunar ephemerides](atlas.html#moon) |
 | Inspect a division, a definition or an interval | [Daily lunar motion](atlas.html#rates), [the lunar disk](atlas.html#disk) and [two horizons](atlas.html#horizon) |
 | Check the effect of a local reference | [Riccioli’s 1,470 entries](figures/crosswalk-catalogs.html) and [the lunar markings on 38 dates](figures/withdrawal-curves.html) |

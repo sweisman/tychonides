@@ -26,7 +26,9 @@ horizon. This study first asks the readings alone, with the motion of Mars
 taken from the same star on neighboring nights and no modern ephemeris. It
 then computes every distance of the two nights from the JPL DE441 ephemeris
 and modern star positions and asks what parallax the measured distances show.
-DE441 gives a parallax of 13″.
+DE441 gives a horizontal parallax of 13″.
+
+A second 13″ occurs in the [March 10 reconstruction with Tycho’s stellar table](refraction-checks.md#what-the-instrument-actually-read). It is the average widening of the Mars–Arcturus angle after parallax and refraction act together. The numerical match is coincidental. The two calculations ask different questions.
 
 ![Horizontal parallax of Mars from the readings alone, with the Tychonic theory’s path, and with the motion from DE441](figures/mars-parallax-log.png)
 
