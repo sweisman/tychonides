@@ -35,6 +35,8 @@ The [Mars-night check](leo-controls.md) finds an additional **202 paired setting
 
 A [separate check of the 667 incomplete dates](leo-controls.md#what-did-the-667-incomplete-dates-conceal) examines [35 pages](figures/optical/leo-missing-pages.csv) for the two Mars nights. The Boötes heading on [Part II, p. 59](https://www.digitale-sammlungen.de/en/view/bsb10485039?page=123) adds [eight settings](figures/optical/leo-missing-bootes.csv) to the twelve on March 9, 1681. None adds a January 14 setting. Observations lacking either scale remain outside this check.
 
+For line 7465 the [paired settings](../examples/greenwich-pairs.csv) carry 1681. On [Part II, p. 97](https://www.digitale-sammlungen.de/en/view/bsb10485039?page=161) a new MDCLXXXII heading and the Monday sign at May 15 agree in [a second copy](https://www.digitale-sammlungen.de/en/view/bsb10866142?page=159) of the same printing. The [Yed and Spica comparison](bootes-controls.md) uses May 15, 1682 for that setting. The catalog retains its released dates.
+
 The [catalog selection](../resources/catalog/search.html?source=flamsteed-historia-coelestis-vol1) from [volume I](sources.md#john-flamsteed) includes 69,220 numerical entries in 16,969 groups and 1,483 distinct date records. Of the 4,742 entries initially without a single magnitude, the review assigns values to 3,237. The resulting 67,715 exact magnitudes include 27,190 angular values, 20,961 clock values and 19,564 numbers on their own scales. These include table arguments and day labels. A clock fragment can have a precise magnitude without identifying a complete time. A screw setting and the corresponding arc describe the same pointing.
 
 The [printed readings](../examples/flamsteed-witnesses.csv) identify 245 entries by catalog ID, printed page, image number in the [Munich copy](https://www.digitale-sammlungen.de/en/view/bsb10485039), edition line and column. The 234 entries in the conversion tables include broken or open zeroes. The first degree heading on [p. 391](https://www.digitale-sammlungen.de/en/view/bsb10485039?page=465) reads 10°. At 24°05′ on [p. 392](https://www.digitale-sammlungen.de/en/view/bsb10485039?page=466), the [second Munich copy](https://www.digitale-sammlungen.de/en/view/bsb10866142?page=462) gives 576 turns and 56 hundredths where an ink spot covers the first digit of the hundredths. Eleven further readings concern Mars, the Moon and the reduced places. The original queries remain in the source expressions. The interpretation records the witness used.
@@ -101,6 +103,8 @@ remain alternatives. Catalog 1.4.12 is unchanged.
 The [1859 selection](observatories-1859.md#what-the-counts-include) gains
 258 entries in Greenwich section A, column 19. The adopted clock errors
 and rates remain separate from an editorial proposal.
+
+A [separate arithmetic check](calibration-1859.md) flags five of 3,600 combinations of passage time, individual clock correction and reference position. Two differ by 20 seconds of time each, at [Greenwich A, p. 61, row 15](https://books.google.co.uk/books?id=ZLY0AQAAMAAJ&pg=PA61) and [Paris, p. 116](https://www.persee.fr/doc/aopo_2022-8635_1861_num_15_1_1052?pageId=T3_116). The Greenwich reference column is faint. The sums alone cannot identify a faulty field. The [five discrepancies and other checks](figures/optical/calibration-1859-clocks.csv) preserve the individual readings.
 
 All 65 readings checked against 25 scanned pages of the Greenwich and Paris
 registers agreed with the printed figures. This comparison covered the

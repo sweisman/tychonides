@@ -73,6 +73,8 @@ These tests fit the annual sky term and slow drift to identical sets of 423 Gree
 
 Each star returns at almost the same height. A fixed table therefore contributes nearly the same correction on both dates. The circle sample used for repeated pairs starts above 20° altitude, beyond [Tycho’s measured Spica bands](refraction-checks.md#can-tychos-observations-predict-another-morning). Those readings supply no independent interpolation here. The historical reductions change with observing conditions. Airy describes the [external thermometer and Bessel tables](https://articles.adsabs.harvard.edu/pdf/1861GOAMM..21....1A#page=56). Paris describes [Caillet’s refraction and the Gambey reductions](https://www.persee.fr/doc/aopo_2022-8635_1861_num_15_1_1047?pageId=T1_22).
 
+[Work backward from these four readings](required-refraction.md) to see how much extra bending would cancel the annual part. Then let each observing session have a different strength of refraction. The annual estimate stays near 20″, but less of its pattern can be distinguished from bending.
+
 ## What could still imitate the pattern?
 
 With both seasons and sky fitted, restricting both visits to six hours gives 21.22″ and 22.09″ on the two circles. Restricting the stars instead to within 5° in declination gives 20.34″ and 19.19″. Allowing an additional yearly tilt of both reference axes gives 21.08″ and 22.73″. Letting the sky pattern itself shift in time moves its phase by less than seven days in each of the four registers.

@@ -7,12 +7,15 @@ Browse by subject to see how the recorded observations bear on each historical q
 ## Mars
 
 - **Can a large parallax almost disappear?** [Follow ten sightings of Mars](figures/refraction-checks.html), then [test the air with stars](refraction-checks.md). Compare Tycho’s own mornings with Spica, Flamsteed’s reductions and one star seen twice at Greenwich.
+- **What did Tycho measure directly?** [Compare two mornings with Spica](hven-reductions.md) and follow both corrections through two Mars worksheets.
 - **Did Flamsteed have the same check on Mars night?** [Rebuild March 9, 1681](leo-controls.md) from 20 settings between stars. Predict the last pair from three other nights and compare the two scales on the sextant.
+- **What happened when Flamsteed measured the same stars again?** [Follow three Boötes labels and the return of Spica](bootes-controls.md). One pair changed even at nearly the same heights.
 - **How did Tycho check the refraction affecting Mars?** Follow [two experiments with stars on March 10, 1587](march-refraction.md). Compare the proposed correction with [Hevelius’s measurements of Regulus and Spica](hevelius-angles.md#regulus-and-spica) and work through [five pairs of longitudes before and after correction](mars-scale-geometry.md#five-pairs-at-the-same-hour).
 - **Could earlier observations predict both turns in 1595?** [Leave the entire retrograde passage out of the fit](mars-apparent-motion.md#can-the-earlier-observations-predict-the-loop) and compare the dates, duration and arc.
 
 - **Why did Tycho think he could tell whether Mars came nearer than the Sun?** Compare [two quadrants on the same night](tycho-mars.md#how-tycho-judged-a-measurement) and [his conclusions of 1584 and 1588](tycho-mars.md#what-tycho-concluded-about-mars). Follow [his warning about wind and a faint star](refraction-parallax.md#the-observations-tycho-questioned) into the calculation.
 - **What would Tycho’s system predict for our cameras?** [Teach the geometry through Mars](tycho-mars.md) and compare six scales for February 2027. Use the [signed measurement](optical-baseline.md#keep-the-sign-of-the-shift) before solving for a distance.
+- **Could the cameras give the wrong distance?** [Rehearse the February observation](mars-rehearsal.md) with simulated air, clocks and a displaced image of Mars.
 - **How well could Tycho repeat a measurement?** [Compare nine groups with the same clock label](mars-sessions.md), then cover a session and predict its angles. See why the stars disagree in March 1587 and [test Flamsteed’s overnight changes](mars-sessions.md#what-would-flamsteed-have-seen).
 - **Could refraction hide the displacement?** [Tycho’s 41 Spica sights and his June solar experiment](refraction-parallax.md) give checks on the corrections. Apply ten treatments to the same readings in 1582–83, [1587](refraction-parallax.md#what-changed-in-1587) and at Greenwich.
 
@@ -87,7 +90,10 @@ Browse by subject to see how the recorded observations bear on each historical q
 
 - **Could a daily error look like an annual shift?** A star crosses the meridian about four minutes earlier each night. Try [Tycho’s own tables at Hven](stellar-aberration.md#what-could-tychos-own-tables-distinguish), then [predict the motion of four more stars from Bradley’s first two](bradley-refraction.md).
 - **How much did the air change the readings?** [Compare stars at similar heights](annual-air.md) in Greenwich and Paris. A [daily shift near midnight](anomalous-refraction.md) can fit the clocks almost as well as the annual pattern. The measured heights give a second test.
+- **How much bending would explain the annual shift?** [Work backward from the readings](required-refraction.md) and give each session its own atmospheric correction.
+- **Do a few favorite stars decide the answer?** [Give each pair equal weight](stellar-sampling.md) and find the nights when the daily and annual explanations disagree most.
 - **Could seasonal changes in the instrument imitate annual aberration?** Check [Robert Main’s equations for γ Draconis](aberration-1859.md), trace his daily means to the Greenwich settings and [compare the seasonal coverage of 16 stars at Greenwich and Paris in 1859](observatories-1859.md).
+- **Did the calculation put the answer in?** [Trace the clock corrections and measured tilt](calibration-1859.md), then put artificial observations through Main’s equations.
 - **Can one observatory predict the annual changes at the other?** [Greenwich and Paris in 1859](annual-motion-1859.md) follows Spica through the clock and circle reductions and compares repeated pairs of stars before applying the stellar calibrations.
 - **Can the new star’s repeated heights resolve 20″?** Compare all 20 upper and lower pairs and ten determinations of the pole. [Precision at Augsburg](new-star-precision.md)
 - **Which catalog did Riccioli use?** Follow the descriptions across all 1,470 entries and compare local shifts with a uniform correction. [The full comparison](stellar-crosswalk.md) · [Explore each identification](figures/crosswalk-catalogs.html)

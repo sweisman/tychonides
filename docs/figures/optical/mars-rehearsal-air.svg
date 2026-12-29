@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="352" viewBox="0 0 820 352" role="img" aria-labelledby="title desc">
+<title id="title">A simulated 130 arcsecond shift at 13 degrees altitude</title>
+<desc id="desc">Comparing only planet directions gives 1 to 46 arcseconds. Fitting 24 ideal stars recovers about 130 for all four rules.</desc>
+<rect width="820" height="352" fill="#fffefa"/>
+<g font-family="sans-serif" font-size="18" fill="#17354a">
+<text x="22" y="33" font-size="23" font-weight="bold">How much of the shift survives at 13°?</text>
+<text x="22" y="63">Simulation · 130.19″ before bending · half an Earth radius across the view</text>
+<circle cx="30" cy="94" r="6" fill="#963908"/>
+<text x="48" y="100">Mars directions alone</text>
+<rect x="316" y="88" width="12" height="12" fill="#06645e"/>
+<text x="344" y="100">Mars against the same 24 stars</text>
+<path d="M194 119V308" stroke="#d0d9d8"/>
+<text x="194" y="334" text-anchor="middle">0″</text>
+<path d="M274 119V308" stroke="#d0d9d8"/>
+<text x="274" y="334" text-anchor="middle">20″</text>
+<path d="M354 119V308" stroke="#d0d9d8"/>
+<text x="354" y="334" text-anchor="middle">40″</text>
+<path d="M434 119V308" stroke="#d0d9d8"/>
+<text x="434" y="334" text-anchor="middle">60″</text>
+<path d="M514 119V308" stroke="#d0d9d8"/>
+<text x="514" y="334" text-anchor="middle">80″</text>
+<path d="M594 119V308" stroke="#d0d9d8"/>
+<text x="594" y="334" text-anchor="middle">100″</text>
+<path d="M674 119V308" stroke="#d0d9d8"/>
+<text x="674" y="334" text-anchor="middle">120″</text>
+<path d="M754 119V308" stroke="#d0d9d8"/>
+<text x="754" y="334" text-anchor="middle">140″</text>
+<text x="22" y="150">Tycho's table</text>
+<path d="M303.89 144H714.76" stroke="#acbbbc" stroke-width="2"/>
+<circle cx="221.89" cy="144" r="7" fill="#963908"/>
+<text x="233.89" y="150" fill="#963908">6.97″</text>
+<rect x="708.76" y="138" width="12" height="12" fill="#06645e"/>
+<text x="727.76" y="150" fill="#06645e">130.19″</text>
+<text x="22" y="196">Spica readings</text>
+<path d="M459.26 190H716.55" stroke="#acbbbc" stroke-width="2"/>
+<circle cx="377.26" cy="190" r="7" fill="#963908"/>
+<text x="389.26" y="196" fill="#963908">45.81″</text>
+<rect x="710.55" y="184" width="12" height="12" fill="#06645e"/>
+<text x="729.55" y="196" fill="#06645e">130.64″</text>
+<text x="22" y="242">Flamsteed</text>
+<path d="M367.35 236H714.76" stroke="#acbbbc" stroke-width="2"/>
+<circle cx="285.35" cy="236" r="7" fill="#963908"/>
+<text x="297.35" y="242" fill="#963908">22.84″</text>
+<rect x="708.76" y="230" width="12" height="12" fill="#06645e"/>
+<text x="727.76" y="242" fill="#06645e">130.19″</text>
+<text x="22" y="288">Standard air</text>
+<path d="M280.57 282H714.83" stroke="#acbbbc" stroke-width="2"/>
+<circle cx="198.57" cy="282" r="7" fill="#963908"/>
+<text x="210.57" y="288" fill="#963908">1.14″</text>
+<rect x="708.83" y="276" width="12" height="12" fill="#06645e"/>
+<text x="727.83" y="288" fill="#06645e">130.21″</text>
+</g></svg>

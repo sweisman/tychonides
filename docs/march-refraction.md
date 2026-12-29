@@ -79,6 +79,8 @@ Tycho’s stellar rule lifts the rays by about **298″ and 350″** on average 
 
 Tycho [recommended comparing evening and morning with refraction allowed on both occasions](https://books.arsastronomica.com/Tycho_Brahe_Thesaurus_Observationum_Tomus_Secundus.pdf#page=636). For the separate question of the place at opposition he [particularly recommended March 4 and 10](https://books.arsastronomica.com/Tycho_Brahe_Thesaurus_Observationum_Tomus_Secundus.pdf#page=634), citing the care, conditions and two methods. The altitude and latitude parallaxes of 3′55″ and 3′36″ on [March 7](https://books.arsastronomica.com/Tycho_Brahe_Thesaurus_Observationum_Tomus_Secundus.pdf#page=627) belong to that earlier calculation. No final step applying a particular correction to each of the March 10 Mars rays has been identified here.
 
+[Two later worksheets](hven-reductions.md) show the actual subtractions for Mars in 1594. Try replacing the lift with one inferred from Tycho’s sights of Spica. The December result changes by only 1.1″ if the parallax term is also divided by twenty. The November result changes by 43.3″.
+
 ## Reproduction
 
 Run [the optical calculations](../examples/optical_records.py) with NumPy and SciPy.

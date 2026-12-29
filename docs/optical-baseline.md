@@ -39,6 +39,8 @@ Now displace the second camera’s vertical pixel coordinate by (*x*² + *y*²) 
 
 This example shows why the sideways check alone cannot validate the measurement. Before using the planet, plot the signed errors of the omitted stars against detector position, separately for each orientation. Repeat after moving the field on the detector. Include stars near the planet’s image, and repeat on a field of comparable altitude and color range. Freeze the selection and the distortion correction before inspecting the planetary shift. The synthetic errors are neither a measured camera specification nor a bound on atmospheric errors. [Reproduce the rehearsal](march-refraction.md#reproduction)
 
+A [rehearsal with Mars and 24 stars](mars-rehearsal.md) tests a second failure. A misplaced center on the disk can imitate the smaller shift even when the stars line up. Turn one camera and measure the disk edges separately from its center of light.
+
 ## Keep the sign of the shift
 
 Before solving for a distance, use `--pair` on exactly two synchronized rows per group in the site format below. For the site vector from the first station to the second, subtract its projection along the mean of the two unit rays. The remaining length `projected` is the transverse baseline in Earth radii.

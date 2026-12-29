@@ -41,6 +41,8 @@ Main recognized the negative parallax as a warning. [Downing](https://academic.o
 
 Other instruments and sites supplied separate determinations. [Böhme and Fricke, Table IX](https://doi.org/10.1017/S0074180900105017), list 20.489″ from Greenwich in 1911–36 and 20.511″ from Paris in 1956–61. Our question concerns what the two sites could establish **in the same year**, with the instruments and reference stars they used then.
 
+[Giving Main a stationary star](calibration-1859.md) tests the role of his starting value. The same equations return 0.001″ for zero input and 20.585″ for a daily error placed at the most misleading hour. The latter is a deliberate experiment.
+
 ## The two-observatory test
 
 This is the original design. The [first fits and the repeated-pair comparison](annual-motion-1859.md#the-first-fit-and-why-it-needed-a-second-test) describe where the observations required changes and which uncertainties remain.

@@ -71,6 +71,8 @@ These examples assume uniform pressure across the beam and a weak, steady gradie
 
 **Under the telescope.** An angular change of 18.5″ corresponds to only **0.090 mm per meter**, from 1,000 × tan(18.5° / 3,600). In a [laboratory heating experiment, §§3–4](https://pmc.ncbi.nlm.nih.gov/articles/PMC6721010/), a 1.5-meter concrete pillar moved 0.99 mm at the top with cross-section temperature differences of 13.0 to 16.2 °C. Structural displacement of adequate size is possible under strong unequal heating. A sideways translation alone leaves a star’s direction unchanged. What matters is rotation or flexure relative to the plumb line, wires or other reference after the observer’s checks. These experiments establish no such daily rotation at Bradley’s instrument, Greenwich or Paris.
 
+[Giving each pair an equal vote](stellar-sampling.md) leaves the annual rule ahead in five of eight comparisons. On dates chosen in advance of scoring for their ability to separate the predictions, it leads in all eight. The [recorded level adjustment](calibration-1859.md) at Greenwich supplies little of the required swing.
+
 ## How to tell the causes apart
 
 1. **Measure the instrument independently.** Read an illuminated collimator and a gravity reference before and after the star passages. Record both axes. Reverse the instrument where possible and record which errors reverse with it. Look for the predicted 36–41″ full east–west swing, including a daytime check of the reference.
