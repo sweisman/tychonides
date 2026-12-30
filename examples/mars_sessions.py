@@ -80,12 +80,17 @@ def sight(sky_model, row):
     return (sky_model.up(t), sky_model.planet(t)[0], sky_model.star(row["hip"], t))
 
 
+def parallaxes_at_sight(row):
+    """Horizontal parallaxes in arcseconds at the recorded local time."""
+    place = log.theory_place(round(log.local(row), 6))
+    return angles(scales.spatial_ratio(place))
+
+
 def corrections(row, dated, held, large):
     """Precompute geometry without using the observed angles."""
     ray = sight(dated, row)
     frozen = sight(held, row)
-    ratio = scales.spatial_ratio(log.theory_place(round(log.local(row), 6)))
-    trials = {k: (ray, p) for k, p in angles(ratio).items()}
+    trials = {k: (ray, p) for k, p in parallaxes_at_sight(row).items()}
     trials.update(fixed25=(frozen, 25), fixed_log=(frozen, large))
     return trials
 

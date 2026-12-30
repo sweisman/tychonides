@@ -294,9 +294,7 @@ def project_rays(rows, scale, rules, laws):
     ctx = log.LogSky("1587")
     for r in rows:
         up, mars, star = sessions.sight(ctx, r)
-        p = sessions.angles(sessions.plan.spatial_ratio(log.theory_place(round(log.local(r), 6))))[
-            scale
-        ]
+        p = sessions.parallaxes_at_sight(r)[scale]
         local = base.unit(mars - up * np.sin(p / sky.ARCSECONDS))
         true = sky.angle(mars, star)
         near = sky.angle(local, star)
