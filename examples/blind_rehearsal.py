@@ -17,11 +17,11 @@ CASES = [
     ("F03", "near", 0, 0, "Bennett", ""),
     ("F04", "null", 0, 0, "none", ""),
     ("F05", "null", 6.5, 180, "none", ""),
-    ("F06", "near", -123.64, 0, "none", ""),
+    ("F06", "near", -123.47, 0, "none", ""),
     ("F07", "far", 0, 0, "none", "distortion"),
     ("F08", "null", 0, 0, "none", "late"),
     ("F09", "far", 0, 0, "none", "bad check"),
-    ("F10", "near", -123.64, 180, "none", ""),
+    ("F10", "near", -123.47, 180, "none", ""),
     ("F11", "far", 6.5, 90, "none", ""),
     ("F12", "far", 0, 0, "none", "outside"),
 ]
@@ -43,9 +43,10 @@ def exercise():
         for model, shift in shifts.items():
             key.writerow([group, model, shift])
         for j, station in enumerate("AB"):
-            stamp = "2027-02-19T00:00:00Z"
+            # Fixed dummy epoch for testing the paired timestamp check.
+            stamp = "2000-01-01T00:00:00Z"
             if fault == "late" and j:
-                stamp = "2027-02-19T00:00:02Z"
+                stamp = "2000-01-01T00:00:02Z"
             theta = np.deg2rad(turn if j == 0 else 0)
             rotation = np.array([[np.cos(theta), np.sin(theta)], [-np.sin(theta), np.cos(theta)]])
             for i, ray in enumerate([*sim.stars(), rays[j]]):

@@ -2,7 +2,7 @@
 
 In Book IV of [*Machina Coelestis* II](https://www.digitale-sammlungen.de/en/view/bsb10861030), Hevelius asks how Tycho’s principal stellar distances agree with the sky. He sets other authors’ figures beside his own. The preface to the second part explains how to distinguish distances reported from Tycho’s observations and letters from those worked out from his coordinates. A stellar pair lets us examine the instrument and atmosphere without first calculating the motion of Mars.
 
-**The closest link to the Mars experiment is a pair Tycho actually used to assess refraction.** On p. 371 Hevelius’s median for Regulus and Spica differs by 5″ from the median of the five reported Tychonic values. For other pairs the difference can run to minutes.
+**Tycho used one of these pairs to check refraction during his March 1587 observations of Mars.** On p. 371 Hevelius’s median for Regulus and Spica differs by 5″ from the median of the five reported Tychonic values. For other pairs the difference can run to minutes.
 
 [All comparisons by heading](figures/optical/hevelius-blocks.csv) · [Entries and source identifiers](figures/optical/hevelius-entries.csv) · [Tycho’s original log entries](figures/optical/regulus-spica.csv)
 

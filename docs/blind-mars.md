@@ -1,6 +1,6 @@
 # Can we measure Mars before seeing the forecast?
 
-Tycho wanted to establish whether Mars came nearer than the Sun. For our two-site observation, the first question is simpler. **How far does the image of Mars shift against the surrounding stars, and in which direction?** Each site can answer its part before anyone converts the shift to a distance.
+Tycho wanted to establish whether Mars came nearer than the Sun. In this two-camera simulation, the first question is simpler. **How far does the image of Mars shift against the surrounding stars, and in which direction?** Each site can answer its part before anyone converts the shift to a distance.
 
 The exercise below uses synthetic images represented by their measured centers. It tests everything from those centers through registration and comparison. It does not test the extraction of a center from real saturated or blurred pixels.
 
@@ -28,30 +28,30 @@ python examples/blind_mars.py reveal measured.json RECEIPT docs/figures/optical/
 
 ## What can fool the observer?
 
-Each of twelve trials puts 16 stars around the outside of a field and reserves eight inside as independent checks on the fit. The simulated plate has one arcsecond per pixel at the center. The projected baseline is half an Earth radius. The forecast comes from the [Danish February 19 trial](tycho-mars.md#what-should-two-cameras-see-in-february-2027) under two scale choices. The observation time and geometry are illustrative.
+Each of twelve trials puts 16 stars around the outside of a field and reserves eight inside as independent checks on the fit. The simulated plate has one arcsecond per pixel at the center. The projected baseline is half an Earth radius. The [fixed-ratio example](tycho-mars.md#how-does-the-scale-change-the-angle) supplies the two distances. The time labels are placeholders for testing whether two exposures match.
 
 | Group | Hidden condition | Measured along baseline | What the checks saw |
 | --- | --- | ---: | --- |
-| F01 | More distant Mars, standard air | +6.57″ | Pass |
+| F01 | More distant Mars, standard air | +6.56″ | Pass |
 | F02 | Zero shift, disk misplaced by 6.5 pixels | +6.50″ | Pass |
-| F03 | Nearer Mars, standard air | +130.23″ | Pass |
+| F03 | Nearer Mars, standard air | +130.05″ | Pass |
 | F04 | Zero shift, no bias | 0.00″ | Pass |
 | F05 | F02 after a half-turn | −6.50″ | Pass |
-| F06 | Nearer Mars, large disk error | +6.54″ | Pass |
-| F07 | Quadratic field distortion | +2.04″ | Fit and check stars fail |
+| F06 | Nearer Mars, large disk error | +6.53″ | Pass |
+| F07 | Quadratic field distortion | +2.03″ | Fit and check stars fail |
 | F08 | Different timestamps | — | Invalid |
-| F09 | Check stars displaced together | +6.51″ | Check stars fail |
-| F10 | F06 after a half-turn | +253.82″ | Pass |
-| F11 | Disk error after a quarter-turn | +6.51″ | Sideways error −6.50″ |
+| F09 | Check stars displaced together | +6.50″ | Check stars fail |
+| F10 | F06 after a half-turn | +253.47″ | Pass |
+| F11 | Disk error after a quarter-turn | +6.50″ | Sideways error −6.50″ |
 | F12 | Disk beyond the reference stars | — | Invalid |
 
-**F01, F02 and F06 look almost identical.** Their inputs were a small shift, no shift and a large shift. In F06 we deliberately put the center 123.64 pixels off in camera A, almost exactly the separation of the forecasts. That is a severe artificial mistake. This experiment says nothing about how often such an error occurs.
+**F01, F02 and F06 look almost identical.** Their inputs were a small shift, no shift and a large shift. In F06 we deliberately put the center 123.47 pixels off in camera A, almost exactly the separation of the forecasts. That is a severe artificial mistake. This experiment says nothing about how often such an error occurs.
 
-The half-turn supplies information the surrounding stars cannot. Average F02 and F05 and the false shift vanishes. Average F06 and F10 and the result is +130.18″. Half their difference gives the detector error. This works for an error fixed in detector coordinates when the geometry stays fixed. A bias fixed on the sky, a rotating asymmetric point-spread function, a changing atmosphere or a changing projected baseline requires a separate test.
+The half-turn supplies information the surrounding stars cannot. Average F02 and F05 and the false shift vanishes. Average F06 and F10 and the result is +130.00″. Half their difference gives the detector error. This works for an error fixed in detector coordinates when the geometry stays fixed. A bias fixed on the sky, a rotating asymmetric point-spread function, a changing atmosphere or a changing projected baseline requires a separate test.
 
 ## At the telescope
 
-- Photograph the same star field at both orientations with short and long exposures. Include a bright disk of known center in the rehearsal. Check unsaturated Mars exposures against the bracketing star exposures. Log focus, filter, altitude, color, temperature and pressure.
+- Photograph the same star field at both orientations with short and long exposures. Include a bright disk of known center in a calibration test. Check unsaturated Mars exposures against the bracketing star exposures. Log focus, filter, altitude, color, temperature and pressure.
 - Turn one camera by 180° and repeat promptly. Reverse the order in a second sequence. Compare the two signed results at their actual epochs and projected baselines. Use the difference as a diagnostic before pooling them. A pair of individually passing exposures can still fail this test.
 - Verify the shutter midpoints independently. The program checks identical epoch labels. It cannot verify a clock or shutter. A failed pair stays in the report.
 - Hold back several stars around the disk. A small residual on the fitted stars is only one check. Look for trends with detector position, local vertical and color. Repeat with subsets of stars and carry the measured scatter and orientation differences into the uncertainty budget.

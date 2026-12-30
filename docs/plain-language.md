@@ -144,7 +144,7 @@ The low Sun appears higher because of refraction and lower because of parallax. 
 Try an experiment. Hold up a finger and look at it with one eye, then the
 other. Its apparent position against a distant wall changes. Move the finger
 farther away and try again. Two observers photographing Mars use the same
-idea. [See what the cameras would measure](tycho-mars.md#what-should-two-cameras-see-in-february-2027).
+idea. [Try a simulated pair of photographs](optical-baseline.md).
 A second check asks [how the air shifts the stars themselves](refraction-parallax.md#six-mornings-with-spica).
 
 ## Why would a star shift every year?

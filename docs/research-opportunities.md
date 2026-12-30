@@ -10,7 +10,7 @@ The numbers keep each question in the same place in the survey. A **comparison**
 
 The [next studies and revisions](research-plan.md#next-studies-and-revisions) separate observing priorities, work possible with the existing records and tests needing further evidence.
 
-The [blind rehearsal](blind-mars.md) tests a disk error which ordinary star checks can miss. Can the actual cameras recover the shift after a half-turn? [The change of distance scale](optical-ladder.md) traces the optical estimates. [Three noons](optical-ladder.md#can-the-equation-of-time-supply-a-separate-check) test the clock, provided the observers kept an independent running rate.
+The [blind simulation](blind-mars.md) shows how turning a camera can reveal a disk error that the star checks miss. [The change of distance scale](optical-ladder.md) traces the optical estimates. [Three noons](optical-ladder.md#can-the-equation-of-time-supply-a-separate-check) test the clock, provided the observers kept an independent running rate.
 
 The [optical distance program](optical-program.md) follows the instrument, geometry and observing tests behind questions 44–52. It excludes radar measurements and radar-calibrated ephemerides.
 

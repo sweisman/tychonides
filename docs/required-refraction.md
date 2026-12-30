@@ -55,7 +55,7 @@ Imagine first replacing the observations by an ideal annual pattern. How closely
 
 The annual scale stays near 20″ in both cities. That survival matters, but the most flexible fit at Greenwich uses 201 independent adjustment directions for 423 overlapping comparisons. It can accommodate highly unrealistic air changes. At Paris 75 corrected changes exceed 60″ in absolute value, one reaching 36,004.3″. [Omitting those cases](figures/optical/required-refraction-sessions.csv) changes the last Paris estimate to 20.02″. Their [large discrepancies](annual-motion-1859.md#the-first-fit-and-why-it-needed-a-second-test) still need explanation.
 
-[Daily changes and sideways bending](anomalous-refraction.md), [instrument checks](calibration-1859.md) and [unequal sampling of the stars](stellar-sampling.md) address different alternatives. A high-value check for [the Mars campaign](optical-baseline.md) is to photograph several comparison stars **simultaneously** with Mars. Save their individual heights, colors and positions. Withhold some stars from the calibration so that the images can show whether a shared correction worked.
+[Daily changes and sideways bending](anomalous-refraction.md), [instrument checks](calibration-1859.md) and [unequal sampling of the stars](stellar-sampling.md) address different alternatives. A [photographic check](optical-baseline.md) records several comparison stars **simultaneously** with the planet. Save their individual heights, colors and positions. Withhold some stars from the calibration so that the images can show whether a shared correction worked.
 
 ## Reproduction
 

@@ -39,7 +39,7 @@ The [explorer guide](explorer-guide.md) explains controls, scales and downloads.
 
 ## Mars and Venus
 
-[Blind Mars rehearsal](blind-mars.md) · [Practice fields](figures/optical/blind-fields.csv) · [Forecasts to keep separate](figures/optical/blind-key.csv) · [Results after the reveal](figures/optical/blind-results.csv)
+[Six distance scales](tycho-mars.md#how-does-the-scale-change-the-angle) · [Calculated angles](figures/optical/mars-six-scales.csv) · [Blind Mars simulation](blind-mars.md) · [Practice fields](figures/optical/blind-fields.csv) · [Simulation key](figures/optical/blind-key.csv) · [Results after the reveal](figures/optical/blind-results.csv)
 
 | Study and evidence | Open a figure |
 | --- | --- |

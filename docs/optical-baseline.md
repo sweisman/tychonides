@@ -1,6 +1,6 @@
 # Measuring Mars from two sites
 
-Can two observers measure the distance of Mars from one simultaneous pair of photographs? The [planned February 2027 experiment](research-plan.md#calibrating-the-tychonic-system) measures an angle from each site against the same stars. With both lines expressed in the same axes, their intersection locates Mars in units of the measured baseline. This is a preparation study. **All numerical results on this page are synthetic.** The [separate historical predictions](tycho-mars.md#what-should-two-cameras-see-in-february-2027) let an instructor compare the measured shift with Tycho’s scale after the reduction.
+Can two observers measure the distance of Mars from one simultaneous pair of photographs? Each observer measures the position of Mars against the same stars. Once both lines of sight are expressed in the same axes, their intersection locates Mars in units of the measured baseline. **All numerical results on this page are synthetic.** [Compare six distance scales](tycho-mars.md#how-does-the-scale-change-the-angle).
 
 ## How far apart should the sites be?
 
@@ -27,19 +27,19 @@ The signal here is a hypothetical **Mars** parallax. A solar distance enters onl
 
 ### Check the air before measuring Mars
 
-Repeat [Tycho’s comparison at matched heights](march-refraction.md#the-comparison-at-the-same-height) at each site. Observe a star field as it passes through the planned Mars altitudes. Reserve stars near the expected position of Mars and at different heights and colors. Fit the field without them. Plot their signed errors along the local vertical and along the projected baseline, before and after each correction. Keep results from the two sites separate before differencing them.
+Repeat [Tycho’s comparison at matched heights](march-refraction.md#the-comparison-at-the-same-height) at each site. Observe a star field as it passes through the same range of altitudes as Mars. Reserve stars near the expected position of Mars and at different heights and colors. Fit the field without them. Plot their signed errors along the local vertical and along the projected baseline, before and after each correction. Keep results from the two sites separate before differencing them.
 
 A large common lift can leave a tiny gap between nearby stars. A height-dependent error can survive the calibration. [The same star high and low](refraction-checks.md#one-star-seen-twice) illustrates the difference. Keep the correction chosen from stars fixed when comparing the Mars predictions.
 
 ## Can a camera imitate the expected shift?
 
-Try a rehearsal with **no planetary displacement**. Put 25 artificial stars on a square grid. Use two sites half an Earth radius apart in projection at field center, with one camera rotated 90°. In turn remove each of the nine interior stars from both calibrations, fit a separate affine plate on the remaining 24 stars in each camera and treat the omitted star as Mars. All nine shifts are zero to the precision of the [control table](figures/optical/plate-controls.csv).
+Try a simulation with **no planetary displacement**. Put 25 artificial stars on a square grid. Use two sites half an Earth radius apart in projection at field center, with one camera rotated 90°. In turn remove each of the nine interior stars from both calibrations, fit a separate affine plate on the remaining 24 stars in each camera and treat the omitted star as Mars. All nine shifts are zero to the precision of the [control table](figures/optical/plate-controls.csv).
 
 Now displace the second camera’s vertical pixel coordinate by (*x*² + *y*²) / 8 pixels, with grid indices −2 through +2 and spacing 500 pixels. This reaches one pixel at the corners. The simulated plate scale is about 1.24″ per pixel. There is no random noise. **All nine inferred shifts have the same sign**, from +0.34″ to +0.64″ along the baseline. The cross component rounds to zero for every star. The affine plate absorbs part of the distortion but leaves a position-dependent bias.
 
-This example shows why the sideways check alone cannot validate the measurement. Before using the planet, plot the signed errors of the omitted stars against detector position, separately for each orientation. Repeat after moving the field on the detector. Include stars near the planet’s image, and repeat on a field of comparable altitude and color range. Freeze the selection and the distortion correction before inspecting the planetary shift. The synthetic errors are neither a measured camera specification nor a bound on atmospheric errors. [Reproduce the rehearsal](march-refraction.md#reproduction)
+This example shows why the sideways check alone cannot validate the measurement. Before using the planet, plot the signed errors of the omitted stars against detector position, separately for each orientation. Repeat after moving the field on the detector. Include stars near the planet’s image, and repeat on a field of comparable altitude and color range. Freeze the selection and the distortion correction before inspecting the planetary shift. The synthetic errors are neither a measured camera specification nor a bound on atmospheric errors. [Reproduce the simulation](march-refraction.md#reproduction)
 
-A [rehearsal with Mars and 24 stars](mars-rehearsal.md) tests a second failure. A misplaced center on the disk can imitate the smaller shift even when the stars line up. Turn one camera and measure the disk edges separately from its center of light.
+A [simulation with Mars and 24 stars](mars-rehearsal.md) tests a second failure. A misplaced center on the disk can imitate a 6.5″ shift even when the stars line up. Turn one camera and measure the disk edges separately from its center of light.
 
 ## Keep the sign of the shift
 

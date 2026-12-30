@@ -4,7 +4,7 @@ Tycho measured the bending of light himself. He watched Spica rise, compared the
 
 **The choice can change the sign of the estimate.** On Tycho’s 152 distances from Mars to stars in 1582–83, using his stellar table on both bodies gives −37″. Using his solar table on Mars alone gives +120″. A correction built from his 41 Spica sights gives −34″. In every case the observed changes are closer to those predicted with 25″ of Mars parallax than with 286″. The observations have little power to distinguish 25″ from zero. In [the later campaign of 1587](#what-changed-in-1587) the choice can even reverse which trial fits better.
 
-[Tycho’s system and the February experiment](tycho-mars.md) · [Reproduce the analysis](#reproduction) · [All individual directions](figures/optical/air-directions.csv)
+[Tycho’s system and the distance of Mars](tycho-mars.md) · [Reproduce the analysis](#reproduction) · [All individual directions](figures/optical/air-directions.csv)
 
 ![Vertical lift inferred from 41 observations of Spica compared with Tycho’s two tables and Bennett’s formula. In all seven displayed trials, the Mars residual is smaller at 25 arcseconds than at 286.](figures/optical/air-comparison.png)
 
@@ -183,4 +183,4 @@ Run the [calculation](../examples/refraction_parallax.py) with NumPy, SciPy and 
 python examples/refraction_parallax.py docs/figures/optical --figure
 ```
 
-The historical inputs are the [printed tables](refraction-tables.md), the linked log selections and [Flamsteed’s table](../examples/flamsteed-refraction.csv). The modern comparison uses Bennett’s refraction formula at 1010 hPa and 10 °C, 1000 hPa and 20 °C, and 1030 hPa and −10 °C. These are assumed atmospheric conditions. No radar range, modern planetary ephemeris or modern position of Spica enters this experiment. Use [the observation protocol](optical-baseline.md) for independent measurements of the shift and the local atmosphere.
+The historical inputs are the [printed tables](refraction-tables.md), the linked log selections and [Flamsteed’s table](../examples/flamsteed-refraction.csv). The modern comparison uses Bennett’s refraction formula at 1010 hPa and 10 °C, 1000 hPa and 20 °C, and 1030 hPa and −10 °C. These are assumed atmospheric conditions. No radar range, modern planetary ephemeris or modern position of Spica enters this experiment. The [camera simulation](mars-rehearsal.md) illustrates how the air can move Mars and the surrounding stars together.

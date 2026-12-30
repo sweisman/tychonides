@@ -4,7 +4,7 @@
 <rect width="820" height="352" fill="#fffefa"/>
 <g font-family="sans-serif" font-size="18" fill="#17354a">
 <text x="22" y="33" font-size="23" font-weight="bold">How much of the shift survives at 13°?</text>
-<text x="22" y="63">Simulation · 130.19″ before bending · half an Earth radius across the view</text>
+<text x="22" y="63">Simulation · 130.01″ before bending · half an Earth radius across the view</text>
 <circle cx="30" cy="94" r="6" fill="#963908"/>
 <text x="48" y="100">Mars directions alone</text>
 <rect x="316" y="88" width="12" height="12" fill="#06645e"/>
@@ -26,27 +26,27 @@
 <path d="M754 119V308" stroke="#d0d9d8"/>
 <text x="754" y="334" text-anchor="middle">140″</text>
 <text x="22" y="150">Tycho's table</text>
-<path d="M303.89 144H714.76" stroke="#acbbbc" stroke-width="2"/>
-<circle cx="221.89" cy="144" r="7" fill="#963908"/>
-<text x="233.89" y="150" fill="#963908">6.97″</text>
-<rect x="708.76" y="138" width="12" height="12" fill="#06645e"/>
-<text x="727.76" y="150" fill="#06645e">130.19″</text>
+<path d="M303.18 144H714.04" stroke="#acbbbc" stroke-width="2"/>
+<circle cx="221.18" cy="144" r="7" fill="#963908"/>
+<text x="233.18" y="150" fill="#963908">6.80″</text>
+<rect x="708.04" y="138" width="12" height="12" fill="#06645e"/>
+<text x="727.04" y="150" fill="#06645e">130.01″</text>
 <text x="22" y="196">Spica readings</text>
-<path d="M459.26 190H716.55" stroke="#acbbbc" stroke-width="2"/>
-<circle cx="377.26" cy="190" r="7" fill="#963908"/>
-<text x="389.26" y="196" fill="#963908">45.81″</text>
-<rect x="710.55" y="184" width="12" height="12" fill="#06645e"/>
-<text x="729.55" y="196" fill="#06645e">130.64″</text>
+<path d="M458.55 190H715.83" stroke="#acbbbc" stroke-width="2"/>
+<circle cx="376.55" cy="190" r="7" fill="#963908"/>
+<text x="388.55" y="196" fill="#963908">45.64″</text>
+<rect x="709.83" y="184" width="12" height="12" fill="#06645e"/>
+<text x="728.83" y="196" fill="#06645e">130.46″</text>
 <text x="22" y="242">Flamsteed</text>
-<path d="M367.35 236H714.76" stroke="#acbbbc" stroke-width="2"/>
-<circle cx="285.35" cy="236" r="7" fill="#963908"/>
-<text x="297.35" y="242" fill="#963908">22.84″</text>
-<rect x="708.76" y="230" width="12" height="12" fill="#06645e"/>
-<text x="727.76" y="242" fill="#06645e">130.19″</text>
+<path d="M366.64 236H714.04" stroke="#acbbbc" stroke-width="2"/>
+<circle cx="284.64" cy="236" r="7" fill="#963908"/>
+<text x="296.64" y="242" fill="#963908">22.66″</text>
+<rect x="708.04" y="230" width="12" height="12" fill="#06645e"/>
+<text x="727.04" y="242" fill="#06645e">130.01″</text>
 <text x="22" y="288">Standard air</text>
-<path d="M280.57 282H714.83" stroke="#acbbbc" stroke-width="2"/>
-<circle cx="198.57" cy="282" r="7" fill="#963908"/>
-<text x="210.57" y="288" fill="#963908">1.14″</text>
-<rect x="708.83" y="276" width="12" height="12" fill="#06645e"/>
-<text x="727.83" y="288" fill="#06645e">130.21″</text>
+<path d="M279.86 282H714.12" stroke="#acbbbc" stroke-width="2"/>
+<circle cx="197.86" cy="282" r="7" fill="#963908"/>
+<text x="209.86" y="288" fill="#963908">0.96″</text>
+<rect x="708.12" y="276" width="12" height="12" fill="#06645e"/>
+<text x="727.12" y="288" fill="#06645e">130.03″</text>
 </g></svg>

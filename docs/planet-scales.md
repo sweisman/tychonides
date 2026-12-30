@@ -25,7 +25,7 @@ For example, compare Tycho with Riccioli’s own scale. The Sun’s distance gro
 
 ## Put the Sun at the same distance
 
-Divide each planet’s mean distance by the mean distance of the Sun in its own column. For the last column only, put the Sun at 23,000 Earth radii and multiply it by each of Riccioli’s four proportions. Divide those hypothetical distances by Tycho’s printed ones. This uses the same twentyfold trial as the [Mars experiment](tycho-mars.md#what-should-two-cameras-see-in-february-2027).
+Divide each planet’s mean distance by the mean distance of the Sun in its own column. For the last column only, put the Sun at 23,000 Earth radii and multiply it by each of Riccioli’s four proportions. Divide those hypothetical distances by Tycho’s printed ones. This uses the same twentyfold trial as the [six-scale example for Mars](tycho-mars.md#how-does-the-scale-change-the-angle).
 
 | Body | Tycho’s proportion | Range in Riccioli | Change in the proportion from Tycho | Multiplier if the Sun is placed 20 times farther away |
 | --- | ---: | ---: | ---: | ---: |

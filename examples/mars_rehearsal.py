@@ -1,6 +1,6 @@
 """How a two-camera Mars signal responds to air, registration and a center error.
 
-Distances and rates for the synthetic tests come from the Danish February trial.
+Distances use a fixed illustrative ratio. The motion is a synthetic linear drift.
 Run with one positional argument, the output directory for tables and diagram.
 """
 
@@ -11,6 +11,7 @@ from pathlib import Path
 
 import numpy as np
 
+import mars_six_scales
 import optical_baseline as ob
 import refraction_parallax as ref
 
@@ -27,24 +28,13 @@ def read(name):
 
 
 @cache
-def forecast():
-    return {
-        (name, int(r["gregorian"][-2:])): r
-        for r in read("mars-2027.csv")
-        for name, scale in SCALES.items()
-        if r["path"] == "as directed" and r["scale"] == scale
-    }
-
-
-def direction(row):
-    a, b = np.radians([float(row["longitude"]), float(row["latitude"])])
-    return np.array([np.cos(a) * np.cos(b), np.sin(a) * np.cos(b), np.sin(b)])
+def distances():
+    rows = {row["scale"]: row for row in mars_six_scales.comparison()}
+    return {name: rows[scale] for name, scale in SCALES.items()}
 
 
 def rates():
-    # A two-day average of the Danish angular path, for a timing illustration.
-    a, b = (direction(forecast()["near", day]) for day in (18, 20))
-    trial = ref.sky.angle(a, b) / (2 * 86400)
+    trial = 0.01  # Illustrative signed drift along the baseline, arcseconds per second.
     log = [r for r in read("march-shifts.csv") if r["law"] == "none" and r["scale"] == "tycho"]
     if len(log) != 10:
         raise ValueError("Expected ten Mars–Arcturus readings")
@@ -63,7 +53,7 @@ def scene(height, case):
     if case == "null":
         rays = np.tile(AXIS, (2, 1))
     else:
-        d = float(forecast()[case, 19]["mars_radii"])
+        d = distances()[case]["mars_radii"]
         rays = ob.unit(d * AXIS - sites)
     return sites, rays
 
@@ -145,9 +135,7 @@ def atmosphere():
 def thresholds():
     speed, historical = rates()
     for first, last in (("null", "far"), ("far", "near"), ("near", "far"), ("null", "near")):
-        p, q = [
-            float(forecast()[c, 19]["mars_parallax"]) if c != "null" else 0.0 for c in (first, last)
-        ]
+        p, q = [distances()[c]["mars_parallax"] if c != "null" else 0.0 for c in (first, last)]
         for baseline in (0.1, 0.5, 1.0):
             change = (q - p) * baseline
             yield dict(
@@ -160,9 +148,9 @@ def thresholds():
                 opposed_per_site=abs(change) / 2,
                 scale_factor=q / p if p else None,
                 assumed_baseline=baseline * p / q if p else None,
-                rate_danish=speed,
+                rate_trial=speed,
                 rate_log=historical,
-                seconds_danish=abs(change) / speed,
+                seconds_trial=abs(change) / speed,
                 seconds_log=abs(change / historical),
             )
 
@@ -214,7 +202,7 @@ def diagram(out, records):
         '<rect width="820" height="352" fill="#fffefa"/>',
         '<g font-family="sans-serif" font-size="18" fill="#17354a">',
         '<text x="22" y="33" font-size="23" font-weight="bold">How much of the shift survives at 13°?</text>',
-        '<text x="22" y="63">Simulation · 130.19″ before bending · half an Earth radius across the view</text>',
+        f'<text x="22" y="63">Simulation · {selected[0]["vacuum"]:.2f}″ before bending · half an Earth radius across the view</text>',
         f'<circle cx="30" cy="94" r="6" fill="{brown}"/>',
         '<text x="48" y="100">Mars directions alone</text>',
         f'<rect x="316" y="88" width="12" height="12" fill="{teal}"/>',

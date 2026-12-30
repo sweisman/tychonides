@@ -1,23 +1,14 @@
-"""Conditional forecasts from Danica for the 2027 Mars experiment.
-
-No readings or plate fits enter here. All dates are Gregorian, at nominal
-noon on the meridian of the historical tables.
-"""
+"""Compare six solar distances at one illustrative Mars-to-Sun distance ratio."""
 
 import argparse
 import csv
-from datetime import date
 from functools import cache
 from math import asin, cos, radians, degrees, sin
 from pathlib import Path
 
-import longomontanus_mars as lm
-import longomontanus_sun as ls
 from mars_scale_geometry import orb
 
-
-def noon(day):
-    return day.toordinal() + 1721425
+TRIAL_RATIO = 0.69  # Dimensionless classroom example, independent of date and direction.
 
 
 @cache
@@ -49,33 +40,24 @@ def spatial_ratio(place):
     return (place["seen_distance"] / orb()) / cos(radians(place["latitude"]))
 
 
-def forecasts(day):
-    for path, theory in lm.theories().items():
-        p = theory.place(noon(day) - ls.EPOCH)
-        projected = p["seen_distance"] / orb()
-        ratio = spatial_ratio(p)
-        for name, mean, source in scales():
-            distance = mean * ratio
-            parallax = degrees(asin(1 / distance)) * 3600
-            yield dict(
-                gregorian=day.isoformat(),
-                path=path,
-                scale=name,
-                mean_sun=mean,
-                longitude=p["longitude"],
-                latitude=p["latitude"],
-                projected_ratio=projected,
-                ratio=ratio,
-                mars_radii=distance,
-                mars_parallax=parallax,
-                split_half_radius=0.5 * parallax,
-                source=source,
-            )
+def comparison(ratio=TRIAL_RATIO):
+    for name, mean, source in scales():
+        distance = mean * ratio
+        parallax = degrees(asin(1 / distance)) * 3600
+        yield dict(
+            scale=name,
+            mean_sun=mean,
+            ratio=ratio,
+            mars_radii=distance,
+            mars_parallax=parallax,
+            split_half_radius=0.5 * parallax,
+            source=source,
+        )
 
 
 def write(file):
     file.parent.mkdir(parents=True, exist_ok=True)
-    rows = [row for i in range(1, 29) for row in forecasts(date(2027, 2, i))]
+    rows = list(comparison())
     with file.open("w", encoding="utf8", newline="") as stream:
         writer = csv.DictWriter(stream, fieldnames=list(rows[0]), lineterminator="\n")
         writer.writeheader()

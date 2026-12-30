@@ -74,7 +74,7 @@ How much of the longitude change comes from the subtraction? Keep the worksheet�
 
 ## What to preserve next time
 
-For the [photographic Mars campaign](optical-baseline.md), retain the raw views of the planet and stars at the same time. Keep some stars outside the calibration and follow their errors through changes of height. Record how the field’s starting direction and angular scale were established. A final corrected position alone can leave us unable to recover which of two opposing effects went into it.
+A [photographic comparison](optical-baseline.md) can preserve the original images of a planet and the surrounding stars together. Keep some stars outside the calibration and follow their errors through changes of height. Record how the field’s starting direction and angular scale were established. A final corrected position alone can leave us unable to recover which of two opposing effects went into it.
 
 ## Reproduction
 

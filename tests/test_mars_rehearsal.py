@@ -1,4 +1,4 @@
-"""Synthetic atmospheric and detector checks before the two-site Mars campaign."""
+"""Synthetic atmospheric and detector checks for the two-camera simulation."""
 
 import importlib.util
 from pathlib import Path
@@ -22,16 +22,16 @@ class Rehearsal(unittest.TestCase):
             if case != "null":
                 estimate = mr.ob.intersect(sites, rays)
                 self.assertAlmostEqual(
-                    estimate["distance"], float(mr.forecast()[case, 19]["mars_radii"]), places=5
+                    estimate["distance"], mr.distances()[case]["mars_radii"], places=5
                 )
 
     def test_low_field(self):
         sites, rays = mr.scene(13, "near")
         for law, expected in (
-            ("Tycho", 6.97),
-            ("Flamsteed", 22.84),
-            ("Bennett", 1.14),
-            ("readings", 45.81),
+            ("Tycho", 6.795),
+            ("Flamsteed", 22.659),
+            ("Bennett", 0.965),
+            ("readings", 45.636),
         ):
             row = mr.image(sites, rays, (law, law))
             self.assertAlmostEqual(row["direct"], expected, places=2)
@@ -59,8 +59,8 @@ class Rehearsal(unittest.TestCase):
     def test_error_budget(self):
         cases = {(r["start"], r["end"]): r for r in mr.thresholds() if r["baseline"] == 0.5}
         row = cases["near", "far"]
-        self.assertAlmostEqual(row["change"], -123.64, places=2)
+        self.assertAlmostEqual(row["change"], -123.47, places=2)
         self.assertAlmostEqual(row["change"], -cases["far", "near"]["change"])
         self.assertAlmostEqual(row["rate_log"], -30 / 3150)
-        self.assertAlmostEqual(row["seconds_danish"], 7381, delta=1)
+        self.assertAlmostEqual(row["seconds_trial"], 12347, delta=1)
         self.assertIsNone(cases["null", "far"]["scale_factor"])

@@ -6,7 +6,7 @@ Browse by subject to see how the recorded observations bear on each historical q
 
 ## Mars
 
-- **Can we measure the shift before seeing a forecast?** [Run the blind two-site rehearsal](blind-mars.md). Three simulated fields give almost the same answer for very different reasons.
+- **Can we measure the shift before seeing a forecast?** [Try the blind camera simulation](blind-mars.md). Three simulated fields give almost the same answer for very different reasons.
 - **When does the same observation appear twice?** [Trace 79 more Mars longitudes](mars-worksheets.md) through the worksheets and comparison tables. [Change the two corrections](observation-lab.html#measurement) by hand.
 
 - **Can a large parallax almost disappear?** [Follow ten sightings of Mars](figures/refraction-checks.html), then [test the air with stars](refraction-checks.md). Compare Tycho’s own mornings with Spica, Flamsteed’s reductions and one star seen twice at Greenwich.
@@ -17,12 +17,12 @@ Browse by subject to see how the recorded observations bear on each historical q
 - **Could earlier observations predict both turns in 1595?** [Leave the entire retrograde passage out of the fit](mars-apparent-motion.md#can-the-earlier-observations-predict-the-loop) and compare the dates, duration and arc.
 
 - **Why did Tycho think he could tell whether Mars came nearer than the Sun?** Compare [two quadrants on the same night](tycho-mars.md#how-tycho-judged-a-measurement) and [his conclusions of 1584 and 1588](tycho-mars.md#what-tycho-concluded-about-mars). Follow [his warning about wind and a faint star](refraction-parallax.md#the-observations-tycho-questioned) into the calculation.
-- **What would Tycho’s system predict for our cameras?** [Teach the geometry through Mars](tycho-mars.md) and compare six scales for February 2027. Use the [signed measurement](optical-baseline.md#keep-the-sign-of-the-shift) before solving for a distance.
-- **Could the cameras give the wrong distance?** [Rehearse the February observation](mars-rehearsal.md) with simulated air, clocks and a displaced image of Mars.
+- **How does distance affect the angle we see?** [Compare six distance scales](tycho-mars.md#how-does-the-scale-change-the-angle) at one fixed proportion. The [two-camera simulation](optical-baseline.md#keep-the-sign-of-the-shift) shows why the sign matters.
+- **Could a camera give the wrong distance?** [Change the air, timing or center of the disk](mars-rehearsal.md) in simulated images of Mars.
 - **How well could Tycho repeat a measurement?** [Compare nine groups with the same clock label](mars-sessions.md), then cover a session and predict its angles. See why the stars disagree in March 1587 and [test Flamsteed’s overnight changes](mars-sessions.md#what-would-flamsteed-have-seen).
 - **Could refraction hide the displacement?** [Tycho’s 41 Spica sights and his June solar experiment](refraction-parallax.md) give checks on the corrections. Apply ten treatments to the same readings in 1582–83, [1587](refraction-parallax.md#what-changed-in-1587) and at Greenwich.
 
-- **Can a fixed star calibrate a planetary measurement?** The [Greenwich sextant study](optical-scale.md) compares 7,652 paired readings. Correcting the Mars readings by the discrepancy on fixed stars makes the two scales disagree more. Follow the [optical distance program](optical-program.md) from historical observations to a [photographic test at two sites](optical-baseline.md).
+- **Can a fixed star calibrate a planetary measurement?** The [Greenwich sextant study](optical-scale.md) compares 7,652 paired readings. Correcting the Mars readings by the discrepancy on fixed stars makes the two scales disagree more. Follow the [optical distance program](optical-program.md) from historical observations to a [simulation with two cameras](optical-baseline.md).
 
 - **Would Flamsteed’s corrections have let Tycho measure the Sun’s distance?** [From Tycho to Flamsteed, 1582–1681](diurnal-mars.md) tests their evening and morning readings with one Earth-centered theory. [Vary the distance and refraction](figures/diurnal-mars.html)
 

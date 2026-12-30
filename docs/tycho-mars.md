@@ -4,7 +4,7 @@ Could Mars sometimes come nearer to Earth than the Sun? Tycho chose an observati
 
 **Begin with the sky Tycho proposed.** Earth is at rest. The Moon and Sun circle Earth. Mercury, Venus, Mars, Jupiter and Saturn circle the Sun as it travels around Earth. The daily revolution of the heavens carries the sky past the observer. [Tycho’s description of the planets’ centers](jupiter-orb.md) · [His objection to a turning Earth](https://en.wikisource.org/wiki/Page%3ATycho_brahe.djvu/232) · [A different Earth-centered system with daily rotation](ursus.md)
 
-[How Tycho checked a reading](#how-tycho-judged-a-measurement) · [His conclusions](#what-tycho-concluded-about-mars) · [Questions for instructors](#before-teaching-the-experiment) · [Work through a night](mars-parallax-worksheets.md) · [Check refraction against Tycho’s own sights](refraction-parallax.md) · [Prepare for February 2027](#what-should-two-cameras-see-in-february-2027) · [Observe independently](optical-baseline.md)
+[How Tycho checked a reading](#how-tycho-judged-a-measurement) · [His conclusions](#what-tycho-concluded-about-mars) · [Questions for instructors](#questions-for-instructors) · [Work through a night](mars-parallax-worksheets.md) · [Check refraction against Tycho’s own sights](refraction-parallax.md) · [Compare six scales](#how-does-the-scale-change-the-angle) · [Simulate two cameras](optical-baseline.md)
 
 ## How Tycho judged a measurement
 
@@ -59,16 +59,16 @@ Switch to **Tycho’s stellar table**. The changes average +13″ and −208.5�
 - **Hevelius** distinguished separations reported by Tycho from those computed from Tycho’s star coordinates. [Book IV](hevelius-parallax.md#which-claims-to-test-next) gives 557 entries attributed to his observations or letters and 4,490 calculated entries. Counting both groups as fresh observations would give the catalog undue weight.
 - **Francis Baily** published Tycho’s catalog again in 1843, with notes and identifications against Flamsteed or Lacaille where possible. [Royal Astronomical Society, volume XIII](https://www.mhs.ox.ac.uk/collections/library/catalogue-simple/authors/index32b5.html?id=1390137)
 
-## Before teaching the experiment
+## Questions for instructors
 
 Have each instructor answer the same questions independently. Compare the answers with the log open.
 
 1. **Which claim are we testing?** Give the date and passage. Is the claim about the order of Mars and the Sun, a distance in Earth radii, or the daily motion of the sky?
 2. **What can the observer read directly?** Draw the two lines of sight. Mark what the instrument reads, what comes from a table and what has to be inferred. Give each angle a unit and a sign.
 3. **Which correction could change the answer?** Specify the correction to Mars and to each star. Name a comparison that would check it independently. Record when a reading should be repeated or set aside.
-4. **Which result would change our minds?** Write down the expected shift and uncertainty for each proposed distance before opening the images. Include a result too uncertain to decide and a result inconsistent with both predictions.
+4. **Which result would change our minds?** Write down the expected shift and uncertainty for each proposed distance before uncovering the readings. Include a result too uncertain to decide and a result inconsistent with both predictions.
 
-One useful exercise is to have each person predict the other’s result from the same drawing and assumptions. If the answers differ, find the first line of the calculation where they diverge. [Terms in plain language](plain-language.md) · [Two-site protocol](optical-baseline.md)
+One useful exercise is to have each person predict the other’s result from the same drawing and assumptions. If the answers differ, find the first line of the calculation where they diverge. [Terms in plain language](plain-language.md) · [Three classroom experiments](observation-lab.html)
 
 Try it with [three covered groups in March 1587](mars-sessions.md#why-the-answer-changes-in-1587). Have one reader use Tycho’s printed stellar refraction table and another use his Spica measurements. Compare the predictions for Regulus and Arcturus separately before deciding how to combine them.
 
@@ -102,39 +102,31 @@ Tycho later adopted **1,150**. For comparison, a solar horizontal parallax of **
 
 The number **23,500** also occurs in the [*Astronomia Danica*, p. 347](../examples/longomontanus-mars-inputs.csv). There it is the maximum of one contribution to the annual radius, in a scale giving the radius of Mars’s orb 1,000,000 parts. Its dimensionless value is 0.0235. Reading it as a distance in Earth radii would change both quantity and unit. To compare any two planetary distances, record the reference center, date, mean or extreme, and unit first. [Work through the annual radius](longomontanus-mars.md#the-theory-as-he-prints-it)
 
-## What should two cameras see in February 2027?
+## How does the scale change the angle?
 
-These are **predictions for a proposed experiment**. Tycho did not leave this forecast. The angular theory and distance proportions are those of his assistant Longomontanus. Apply Tycho’s scale, Longomontanus’s own scale and three explicit alternatives to the same computed geometry. No observed 2027 position, radar range or modern planetary ephemeris enters the predictions.
+Suppose Mars is **0.69 times as far away as the mean Sun**. This is a round number chosen for a classroom exercise. Hold that proportion fixed and change only the size of the system. On Tycho’s adopted scale, Mars would be 0.69 × 1,150 = 793.5 Earth radii away. Its horizontal parallax would be arcsin(1/793.5), or about 260″.
 
-For a worked example take **February 19, 2027**, Gregorian, at nominal noon on the meridian of the historical tables. With the annual radius as directed, the Earth–Mars distance is approximately 0.68905 of the mean solar distance. A projected baseline is the part of the site-to-site vector perpendicular to the view of Mars. For a short baseline in comparison with the planet’s distance, the angular difference is approximately the horizontal parallax multiplied by that baseline in Earth radii.
+Imagine looking at Mars from two points on Earth. The part of the line between them that runs across the view is the **projected baseline**. If that length is half an Earth radius, the angle between the two sight lines is approximately half the horizontal parallax.
 
-| Adopted mean solar distance | Mars in Earth radii | Mars horizontal parallax | Shift for a projected half Earth radius |
+| Mean solar distance in Earth radii | Mars in Earth radii | Mars horizontal parallax | Shift for a projected half Earth radius |
 | --- | ---: | ---: | ---: |
-| 1,142, Tycho’s earlier input | 787 | 262.1″ | 131.1″ |
-| 1,150, Tycho’s adopted mean | 792 | 260.3″ | 130.2″ |
-| 1,288, Longomontanus | 887 | 232.4″ | 116.2″ |
-| 20,626, the 10″ boundary | 14,213 | 14.5″ | 7.3″ |
-| 20,700, 18 times Tycho’s mean | 14,263 | 14.5″ | 7.2″ |
-| 23,000, 20 times Tycho’s mean | 15,848 | 13.0″ | 6.5″ |
+| 1,142, Tycho’s earlier input | 787.98 | 261.8″ | 130.88″ |
+| 1,150, Tycho’s adopted mean | 793.50 | 259.9″ | 129.97″ |
+| 1,288, Longomontanus | 888.72 | 232.1″ | 116.05″ |
+| 20,626.48, the 10″ boundary | 14,232.27 | 14.5″ | 7.25″ |
+| 20,700, 18 times Tycho’s mean | 14,283.00 | 14.4″ | 7.22″ |
+| 23,000, 20 times Tycho’s mean | 15,870.00 | 13.0″ | 6.50″ |
 
-[All 28 days, two annual-radius prescriptions and six scales](figures/optical/mars-2027.csv) · [Calculation](../examples/mars_2027.py)
+The scales of 1,150 and 23,000 give shifts about **123.47″** apart. The last two rows differ by only **0.72″**. An instrument could distinguish the first pair easily yet have trouble separating the second. The extra digits show the arithmetic of the example.
 
-The first experimental distinction is large. On this baseline the 1,150 and 23,000 trials differ by about **124″**. Separating 18 times from 20 times calls for much better precision, since they differ by only **0.72″**. The actual projection must come from the measured sites and sight line. These examples give neither an observing window nor a pointing instruction. Test the historical angular prediction against the photographed sky too. The four-century extrapolation could miss the planet’s direction or its distance ratio.
+[Try the camera simulation](mars-rehearsal.md) to see how the atmosphere can reduce a shift of 130″ to about 7″ when only the planet is considered. What happens when the surrounding stars are included? [Test a hidden image error](blind-mars.md).
 
-## Measure first and compare afterward
+A distance measurement alone cannot distinguish physical systems that predict the same relative positions of the sites, stars and Mars. [The coordinate test](optical-scale.md#which-evidence-requires-a-moving-earth)
 
-1. Give the observers the [photographic protocol](optical-baseline.md). Save site positions, calibration, star selection, timing, atmosphere, center definition and exclusion rules before measuring the shift.
-2. Register simultaneous images using common stars with Mars masked. Withhold stars in turn. Treat each withheld star like Mars and record its spurious shift. Test whether a change follows the zenith, detector orientation, color, exposure or one station.
-3. Use the [signed pair calculation](optical-baseline.md#keep-the-sign-of-the-shift) to preserve the along-baseline shift, including zero and either sign. A cross-baseline discrepancy is a check on the reduction. Estimate the uncertainty from control stars, repeated groups and shared systematic errors. Freeze this result before comparing it with predictions.
-4. Compare the measured angle with each prediction on the **actual projected baseline**. Report the compatible range and any inconsistent directions. Use full forward-ray geometry for a positive distance. Derive a solar distance only after stating the additional planetary ratio.
-5. Repeat the reduction with [Tycho’s observed and tabulated corrections](refraction-parallax.md), Flamsteed’s table and the measured weather. Apply the same treatment to the reference field and Mars, keeping any separate planetary correction labeled. Avoid correcting the same distortion twice when fitting a plate.
-
-A shift near the larger prediction would favor the shorter Mars distance for that geometry. A small shift with adequate control precision would favor the longer distance. A measurement inconsistent with both calls for checking the geometry, uncertainty and predictions. A distance measurement alone cannot distinguish physical systems that predict the same relative positions of the sites, stars and Mars. [The coordinate test](optical-scale.md#which-evidence-requires-a-moving-earth)
-
-## Reproduce the predictions
+## Reproduce the comparison
 
 ```sh
-python examples/mars_2027.py docs/figures/optical/mars-2027.csv
+python examples/mars_six_scales.py docs/figures/optical/mars-six-scales.csv
 ```
 
-The calculation uses the Gregorian noon day number and the Danish epoch. Longitude and latitude are in degrees. Divide the planar sight distance by the mean annual radius and by the cosine of the model latitude to obtain the spatial ratio. The table preserves both ratios. Earlier [diurnal fits](diurnal-mars.md) use the projected convention. The two prescriptions for the least annual radius test a textual difference. Their spread does not measure the uncertainty of the historical theory in 2027. The prediction script reads historical coefficients and [scale inputs](../examples/distance-scale-inputs.csv). The separate measurement script accepts no assumed planetary distance.
+The [calculation](../examples/mars_six_scales.py) uses the [historical scale inputs](../examples/distance-scale-inputs.csv). The [six rows](figures/optical/mars-six-scales.csv) give the illustrative ratio and the resulting distances and angles. For a comparison using the Danish ratio calculated separately at each recorded hour, see [Tycho’s Mars sessions](mars-sessions.md).

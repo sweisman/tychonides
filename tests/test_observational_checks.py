@@ -41,7 +41,7 @@ class Blind(unittest.TestCase):
         self.assertAlmostEqual(r["F02"]["along"], 6.5, places=5)
         self.assertAlmostEqual(r["F05"]["along"], -6.5, places=5)
         self.assertEqual(r["F06"]["status"], "pass")
-        self.assertAlmostEqual((r["F06"]["along"] + r["F10"]["along"]) / 2, 130.18, places=2)
+        self.assertAlmostEqual((r["F06"]["along"] + r["F10"]["along"]) / 2, 130.00, places=2)
 
     def test_freeze_and_reveal(self):
         receipt = blind.digest(self.frozen)

@@ -4,7 +4,7 @@ Tycho asked whether Mars could come closer than the Sun. Flamsteed tried to use 
 
 **Evidence rule.** This program excludes radar observations and radar-calibrated planetary ephemerides, including indirect use as a calibration, prior, reference distance or test of accuracy. An older study may contain a separate modern comparison. Only the explicitly identified historical or observation-only portion enters here. Record the measurement first, then the correction, the estimated motion, the geometrical projection and any ratio used to infer a solar distance. A mathematical change of coordinates alone cannot test the physical cause of the motion.
 
-[Tycho’s system and predictions](tycho-mars.md) · [Refraction tests](refraction-parallax.md) · [New optical comparisons](optical-scale.md) · [Photographic protocol and simulator](optical-baseline.md) · [Next studies and revisions](research-plan.md#next-studies-and-revisions)
+[Tycho’s system and the scale of Mars](tycho-mars.md) · [Refraction tests](refraction-parallax.md) · [New optical comparisons](optical-scale.md) · [Photographic protocol and simulator](optical-baseline.md) · [Next studies and revisions](research-plan.md#next-studies-and-revisions)
 
 The 54 entries below track 12 results, 19 trials, eight leads and 15 open tasks. Their numbering is local to this program. A **result** answers the stated test within its limits. A **trial** depends on a specified choice. A **lead** locates evidence still to be reduced. An **open** item names a missing observation, source or calculation. A source link by itself does not certify a transcription or an independent distance.
 
@@ -97,16 +97,16 @@ For Greenwich, take the October 26, 1900 entry in [the Eros plate list, Table I,
 
 Multiply the right ascension difference in seconds of time by 15 cos(52.8°) and combine it in quadrature with the declination difference in arcseconds. Switching the star list shifts the derived position by **0.038″ to 0.273″**, median **0.157″**. The two reductions share the planet image. The 26 exposures give neither 26 independent calibrations nor a fresh distance. Recover star identities and plate constants before comparing evening with morning. [Seven plate calculations](figures/optical/eros-plates.csv) · [Reproduction](march-refraction.md#reproduction). The input columns use milliseconds of time and hundredths of an arcsecond.
 
-## Photographic experiment
+## Photographic geometry and simulated images
 
 | No. | Test | Evidence and remaining work |
 | ---: | --- | --- |
-| 43 | February 2027 preparation | **Trial.** [Conditional predictions](tycho-mars.md#what-should-two-cameras-see-in-february-2027), the [observing protocol](optical-baseline.md) and a [camera distortion test](optical-baseline.md#can-a-camera-imitate-the-expected-shift) are ready. A [simulated disk error](mars-rehearsal.md) mimics 6.5″ and reverses when one camera turns. [Blind trials](blind-mars.md) show three ways to obtain about 6.5″. Test both orientations with a bright disk. Actual sites, weather windows, clocks and images remain open. |
-| 44 | Single site | **Trial.** Fit a smooth trend and a measured vertical projection. Reject indistinguishable columns. Await a timed sequence. |
-| 45 | Simultaneous sites | **Trial.** Keep the [signed displacement and cross component](optical-baseline.md#keep-the-sign-of-the-shift), then intersect the rays. Await synchronized observations. |
+| 43 | Image distortion | **Trial.** [Distortion across the field](optical-baseline.md#can-a-camera-imitate-the-expected-shift) and [a misplaced disk center](mars-rehearsal.md) produce different errors. The [blind simulation](blind-mars.md) shows how three cases give about 6.5″. Turning one detector reverses the error fixed to it. |
+| 44 | Single site | **Trial.** The [single-site calculation](optical-baseline.md#inputs-and-limits) fits a smooth trend and a vertical projection. A nearly quadratic projection can be hard to distinguish from motion. |
+| 45 | Simultaneous sites | **Trial.** The [signed displacement and cross component](optical-baseline.md#keep-the-sign-of-the-shift) retain information that a positive distance alone would lose. |
 | 46 | Image scale | **Trial.** Check each reference star in turn against the others. Audit the origin of real star coordinates and optical distortion. |
 | 47 | Distance in Earth radii | **Open.** Exact synthetic recoveries check the solver. A physical distance requires surveyed sites and calibrated rays. |
-| 48 | Sun distance by theory | **Open.** The [Danish ratios](figures/optical/mars-2027.csv) are ready for a conditional conversion. Other theories need separate ratios. Await an observed Mars distance. |
+| 48 | Sun distance by theory | **Open.** The [six-scale example](tycho-mars.md#how-does-the-scale-change-the-angle) holds the ratio fixed. To infer the distance of the Sun from Mars, each theory must supply its own ratio for the date of the observation. |
 | 49 | Independent comparison | **Open.** Preserve predictions, exclusions and uncertainty estimates before comparing independent optical determinations. |
 
 ## What establishes the distance?
@@ -117,7 +117,7 @@ Multiply the right ascension difference in seconds of time by 15 cos(52.8°) and
 | 51 | Instrument limits | **Trial.** [Greenwich checks](optical-scale.md) measure disagreement. [Uraniborg trials](optical-scale.md#how-often-would-a-small-shift-stand-out) measure sensitivity. Neither alone calibrates absolute accuracy. |
 | 52 | Circularity audit | **Trial.** Follow the paths below. Flag any input obtained from the distance being tested. |
 | 53 | Motion of Earth | **Result.** Overnight angles alone cannot separate two coordinate descriptions of identical relative motion. A broader physical comparison requires independent predictions. |
-| 54 | Independent optical scale | **Open.** Requires the observations in 44–47 and separately evaluated ratios in 48. No combined scale is inferred yet. |
+| 54 | Independent optical scale | **Open.** The simulations test the calculations in 44–47. An independent optical scale would require observed angles, a known baseline and separately evaluated ratios in 48. |
 
 | Starting evidence | Operations and assumptions | Quantity reached |
 | --- | --- | --- |

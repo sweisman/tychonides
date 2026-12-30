@@ -44,7 +44,7 @@ class Sessions(unittest.TestCase):
         self.assertEqual(summary[1]["nights_below_tycho"], 2)
 
     def test_scales(self):
-        surface = study.plan.spatial_ratio({"seen_distance": study.plan.orb(), "latitude": 60})
+        surface = study.scales.spatial_ratio({"seen_distance": study.scales.orb(), "latitude": 60})
         self.assertAlmostEqual(surface, 2)
         distances = study.angles(surface)
         self.assertEqual(distances["zero"], 0)

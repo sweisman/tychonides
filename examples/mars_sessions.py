@@ -12,7 +12,7 @@ from pathlib import Path
 
 import numpy as np
 
-import mars_2027 as plan
+import mars_six_scales as scales
 import refraction_parallax as ref
 from refraction_parallax import dm, log, optical, sky
 
@@ -21,7 +21,7 @@ TRIALS = ("early", "tycho", "danish", "ten", "x18", "x20")
 
 def angles(ratio):
     result = {"zero": 0.0}
-    for name, (_, solar, _) in zip(TRIALS, plan.scales(), strict=True):
+    for name, (_, solar, _) in zip(TRIALS, scales.scales(), strict=True):
         result[name] = sky.ARCSECONDS * np.arcsin(1 / (ratio * solar))
     return result
 
@@ -84,7 +84,7 @@ def corrections(row, dated, held, large):
     """Precompute geometry without using the observed angles."""
     ray = sight(dated, row)
     frozen = sight(held, row)
-    ratio = plan.spatial_ratio(log.theory_place(round(log.local(row), 6)))
+    ratio = scales.spatial_ratio(log.theory_place(round(log.local(row), 6)))
     trials = {k: (ray, p) for k, p in angles(ratio).items()}
     trials.update(fixed25=(frozen, 25), fixed_log=(frozen, large))
     return trials
@@ -158,7 +158,7 @@ def greenwich(laws):
     for r in settings:
         up, mars, star, _, _ = optical.directions(r)
         _, place = dm.place(r["day"], r["seconds"], True, "as directed")
-        geometry.append(((up, mars, star), angles(plan.spatial_ratio(place))))
+        geometry.append(((up, mars, star), angles(scales.spatial_ratio(place))))
         ids[r["day"], r["star"], r["field"]].append(r["setting"])
     for name, law in laws.items():
         grouped = {}

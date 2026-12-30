@@ -2,19 +2,19 @@
 
 [Tycho used stars at the height Mars had occupied](march-refraction.md#the-comparison-at-the-same-height) to check how much the air had bent its light. A camera can take that idea a step further. Photograph Mars and nearby stars **through the same air at the same moment**. Compare that photograph with one made at a second station.
 
-**This is a simulation for February 2027.** No stations, weather, cameras or measured Mars positions enter the results. We try three possible shifts, including zero. A double prime (″) means an arcsecond, one 3,600th of a degree. Keep the sign of the shift throughout.
+**All the images here are simulated.** No stations, weather, cameras or measured Mars positions enter the results. We try three possible shifts, including zero. A double prime (″) means an arcsecond, one 3,600th of a degree. Keep the sign of the shift throughout.
 
-[Run the blind rehearsal](blind-mars.md) to see how a camera can pass the star checks while giving the wrong shift for a disk.
+[Try the blind simulation](blind-mars.md) to see how a camera can pass the star checks while giving the wrong shift for a disk.
 
 ## How 130 arcseconds could look like seven
 
-Take the [February 19 example](tycho-mars.md#what-should-two-cameras-see-in-february-2027). Apply Tycho’s adopted distance scale to Longomontanus’s theory. Place the stations half an Earth radius apart across the line of sight. Choose a deliberately difficult view with the center of the field only **13° above the horizon** at both stations. In this geometry each observer’s local vertical tilts toward a different side of the star field.
+Use the [classroom example](tycho-mars.md#how-does-the-scale-change-the-angle) with Mars at 0.69 of the mean solar distance. The near trial puts Mars at 793.5 Earth radii and the far trial at 15,870. Place the stations half an Earth radius apart across the line of sight. Choose a deliberately difficult view with the center of the field only **13° above the horizon** at both stations. In this geometry each observer’s local vertical tilts toward a different side of the star field.
 
-Before bending the rays, the two lines to Mars differ by 130.19″. Now apply Tycho’s stellar refraction table at both stations. If each telescope could read the direction of the planet against an independent set of axes, the difference would be just **6.97″**. That happens to be close to the **6.51″** expected before bending for a planet twenty times farther away.
+Before bending the rays, the two lines to Mars differ by 130.01″. Now apply Tycho’s stellar refraction table at both stations. If each telescope could read the direction of the planet against an independent set of axes, the difference would be just **6.80″**. That happens to be close to the **6.50″** expected before bending for a planet twenty times farther away.
 
-But a photograph also records stars. Put 24 of them around Mars in a square half a degree wide. Use their images to measure the position of Mars in the same stellar grid at both sites. The answer returns to **130.19″**. Most of the air’s displacement moved the entire field. Fitting the stars also absorbed the part that changed steadily across the image.
+But a photograph also records stars. Put 24 of them around Mars in a square half a degree wide. Use their images to measure the position of Mars in the same stellar grid at both sites. The answer returns to **130.01″**. Most of the air’s displacement moved the entire field. Fitting the stars also absorbed the part that changed steadily across the image.
 
-![At 13° the separate Mars directions differ by 1.14″ to 45.81″ under four refraction rules. Fitting 24 stars recovers 130.19″ to 130.64″.](figures/optical/mars-rehearsal-air.svg)
+![At 13° the separate Mars directions differ by 0.96″ to 45.64″ under four refraction rules. Fitting 24 stars recovers 130.01″ to 130.46″.](figures/optical/mars-rehearsal-air.svg)
 
 Each row generates a fresh pair of images with one rule applied to both Mars and the stars. The Spica row uses [Tycho’s empirical bands](refraction-parallax.md#six-mornings-with-spica), and the last row uses Bennett’s formula for standard air. The dots and squares are two ways to read each pair of images.
 
@@ -24,10 +24,10 @@ Keep the same transverse separation and change the synthetic station positions. 
 
 | Height | Near trial before air | Near trial, Mars alone | Near trial with stars | Far trial with stars | Zero trial with stars |
 | ---: | ---: | ---: | ---: | ---: | ---: |
-| 10° | 130.179 | −33.777 | 130.218 | 6.553 | +0.046 |
-| 13° | 130.187 | +1.143 | 130.208 | 6.532 | +0.024 |
-| 30° | 130.232 | +70.662 | 130.235 | 6.511 | +0.003 |
-| 60° | 130.293 | +95.773 | 130.294 | 6.509 | +0.001 |
+| 10° | 130.000 | −33.954 | 130.039 | 6.544 | +0.046 |
+| 13° | 130.008 | +0.965 | 130.029 | 6.523 | +0.024 |
+| 30° | 130.053 | +70.483 | 130.057 | 6.502 | +0.003 |
+| 60° | 130.114 | +95.594 | 130.115 | 6.500 | +0.001 |
 
 [All 120 trials](figures/optical/mars-rehearsal-air.csv) include no air, each historical rule, standard air, different weather at the two stations and a change in the bending of Mars alone.
 
@@ -47,15 +47,15 @@ At 30° give a target with zero parallax a center error of 6½ pixels along the 
 
 The first photograph pair passes a sideways check and looks like the far trial. All three fits give the same 0.005″ typical error on stars left out of the calibration. **The planted error turns with the camera.** Compare this with an error tied to the illuminated side of the disk, which can stay in the same sky direction when the camera turns. Measure the limbs and the brightness center separately.
 
-[All 36 detector trials](figures/optical/mars-rehearsal-detector.csv) include an intentionally extreme 124-pixel offset. At 0° this turns a 6.51″ input into 130.56″. At 180° it turns a 130.23″ input into 6.19″. These are stress tests. They do not establish that a real camera could misplace a fitted limb by that amount.
+[All 36 detector trials](figures/optical/mars-rehearsal-detector.csv) include an intentionally extreme 124-pixel offset. At 0° this turns a 6.50″ input into 130.55″. At 180° it turns a 130.05″ input into 6.01″. These are stress tests. They do not establish that a real camera could misplace a fitted limb by that amount.
 
 ## How big an error should we look for?
 
-For planning, multiply horizontal parallax by the projected baseline in Earth radii. The half-radius approximation gives 130.15″ and 6.51″. The table above uses the actual lines from the synthetic stations, which accounts for the small differences. [Other baselines and error sizes](figures/optical/mars-rehearsal-errors.csv)
+For a first approximation, multiply horizontal parallax by the projected baseline in Earth radii. A projected half radius gives 129.97″ and 6.50″. The table above uses the actual lines from the synthetic stations, which accounts for the small differences. [Other baselines and error sizes](figures/optical/mars-rehearsal-errors.csv)
 
-- **Center or exposure alignment.** A change of 123.64″ would swap the two distance predictions. It takes 61.82″ per station if the errors are equal and opposite. Just 3.25″ each could turn zero into the smaller signal. Divide these angles by the measured arcseconds per pixel to check an image. Compare unsaturated short exposures with bracketing stellar exposures.
-- **Scale and projection.** Turning 6.51″ into 130.15″ by angular calibration alone takes about a twentyfold scale error. Keeping the angle correct but using 0.025 Earth radius instead of the actual 0.5 would similarly inflate the inferred parallax. A wrong direction for the baseline can project 130″ down to 6½″, but would leave about 130″ across it. A reversed station order on only one side of the calculation flips the sign.
-- **Timing.** The [Danish directions](figures/optical/mars-2027.csv) on February 18 and 20 give a two-day average rate of 0.01675″ per second. If that were the whole rate along the baseline, an offset of 6.51″ would require about 6½ minutes and 123.64″ about 123 minutes. For comparison, [Tycho’s first and last Mars–Arcturus readings](figures/optical/march-shifts.csv) on March 10, 1587 change by −30″ in 3,150 seconds. That historical gap includes changing air and viewpoint. Neither rate bounds the actual topocentric motion in 2027. Measure it against the stars in adjacent frames at each site and multiply by the shutter timing uncertainty.
+- **Center or exposure alignment.** A change of 123.47″ would swap the two distance predictions. It takes 61.74″ per station if the errors are equal and opposite. Just 3.25″ each could turn zero into the smaller signal. Divide these angles by the measured arcseconds per pixel to check an image. Compare unsaturated short exposures with bracketing stellar exposures.
+- **Scale and projection.** Turning 6.50″ into 129.97″ by angular calibration alone takes about a twentyfold scale error. Keeping the angle correct but using 0.025 Earth radius instead of the actual 0.5 would similarly inflate the inferred parallax. A wrong direction for the baseline can project 130″ down to 6½″, but would leave about 130″ across it. A reversed station order on only one side of the calculation flips the sign.
+- **Timing.** Suppose the planet drifts along the baseline at a constant 0.01″ per second. A clock difference of 650 seconds would then imitate 6.50″. To imitate 123.47″ would take about 3 hours 26 minutes. For comparison, [Tycho’s first and last Mars–Arcturus readings](figures/optical/march-shifts.csv) on March 10, 1587 change by −30″ in 3,150 seconds. That historical change includes the effects of air and viewpoint. The rate along a particular baseline must be measured separately.
 
 ## At the telescope
 
@@ -66,7 +66,7 @@ For planning, multiply horizontal parallax by the projected baseline in Earth ra
 
 ## Reproduction
 
-Run `python examples/mars_rehearsal.py docs/figures/optical` with the project’s analysis dependencies. The [calculation](../examples/mars_rehearsal.py) uses the [historical forecast](../examples/mars_2027.py) with the annual radius as directed. No radar or modern planetary ephemeris enters.
+Run `python examples/mars_rehearsal.py docs/figures/optical` with the project’s analysis dependencies. The [calculation](../examples/mars_rehearsal.py) uses two distances from the [six-scale calculation](../examples/mars_six_scales.py). No radar or modern planetary ephemeris enters.
 
 The field points along the third axis. The unit station vectors have first components −¼ and +¼, common third component sin(height) and positive second component fixed by unit length. Put the planet at the tabulated distance along the third axis. The zero trial uses parallel rays. The stars lie on a five-by-five tangent grid at 450″ spacing with the center omitted.
 

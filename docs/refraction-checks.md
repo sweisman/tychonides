@@ -139,7 +139,7 @@ Tycho had good reason to investigate the air with stars. His measurements predic
 
 **The surviving checks do not tell us the exact bending along the two Mars rays in 1587 or 1679.** Greenwich used its own calibrated instrument, local weather and adopted pole position. Its success in 1859 cannot validate Flamsteed’s earlier reductions. The strongest further check would use stars observed with the same instrument, at the relevant heights and close in time to the planet.
 
-For the [two-site Mars experiment](optical-baseline.md#observing-protocol), keep some stars out of the calibration at each site. Predict their positions first. If those stars appear shifted in the same direction as Mars, measure how the error varies with height, color and position in the image before interpreting a planetary distance.
+In a [two-site comparison](optical-baseline.md#observing-protocol), keep some stars out of the calibration at each site. Predict their positions first. If those stars appear shifted in the same direction as Mars, measure how the error varies with height, color and position in the image before interpreting a planetary distance.
 
 ## Reproduction
 
